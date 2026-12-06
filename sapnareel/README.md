@@ -54,6 +54,8 @@ npx wrangler secret put RAZORPAY_KEY_ID          # rzp_test_... (pehle test) ya 
 npx wrangler secret put RAZORPAY_KEY_SECRET      # Razorpay Dashboard → Account & Settings → API Keys
 npx wrangler secret put RAZORPAY_WEBHOOK_SECRET  # neeche webhook step me jo text rakhoge, wahi
 npx wrangler secret put RESEND_API_KEY           # optional: "password bhool gaye" email ke liye
+npx wrangler secret put GOOGLE_CLIENT_ID         # optional: Google Drive (neeche "Google Drive" section)
+npx wrangler secret put GOOGLE_CLIENT_SECRET
 ```
 
 ### `wrangler.jsonc` me apni details
@@ -175,6 +177,8 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `src/billing.js` — Razorpay webhook, payment history, admin stats
 - `src/autopay.js` — Autopay (Razorpay Subscriptions): start/verify/cancel, webhook events, invoice check
 - `src/access.js` — plans + prices, pass extend karna, Razorpay API helper
+- `src/media.js` — pictures/awaaz kahan save hon (R2 → Google Drive → D1) aur serve karna
+- `src/drive.js` — Google Drive connect, media upload, roz ka backup
 - `src/util.js` — helpers (HMAC, rate limit, JSON)
 - `schema.sql` — D1 tables (`users`, `payments`, `subscriptions`, `settings`, `stories`, `scenes`, `password_resets`, `rate_limits`)
 - `public/app.js` — router, Home, Create, Watch
@@ -185,9 +189,32 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `public/sw.js` — offline cache
 - `wrangler.jsonc` — Cloudflare bindings + settings
 
-## Google Drive (Gemini/AI Pro storage) ke baare me
+## Google Drive (aapka Google One / AI Pro storage)
 
-Drive se public users ko video stream karna theek nahi (rate limits, "too many users" block, personal account). Videos R2 se serve karo; Drive ko sirf **backup** ke liye rakho — export ki hui MP4 files wahan upload kar sakte ho.
+Drive connect karne par:
+- **Nayi stories ki pictures + awaaz** aapke Drive me `SapnaReel/media` folder me save hoti hain. App unhe Worker ke through dikhata hai, aur Cloudflare ka edge cache copy rakhta hai, isliye Drive se har file ek region me lagbhag ek hi baar padhi jaati hai.
+- **Roz database ka backup** (users, payments, autopay, stories) JSON file ban kar `SapnaReel/backups` me jaata hai (roz 07:47 IST, last 30 rakhe jaate hain). Admin page pe **Back up now** button bhi hai.
+- Drive connect nahi hai ya upload fail ho jaaye, to file D1 me save hoti hai, app rukta nahi. R2 bind karoge to R2 sabse pehle use hoga.
+- Users ka login/payment data hamesha D1 me hi rehta hai. Drive database nahi hai, sirf files rakhta hai.
+- Permission sirf `drive.file` hai: app sirf apni banayi files dekh sakta hai, aapki baaki Drive nahi.
+- Backup me password hash aur emails hote hain; `SapnaReel` folder kisi ke saath share mat karna.
+
+**Setup (ek baar, ~10 minute):**
+1. https://console.cloud.google.com → naya project (jaise `SapnaReel`).
+2. **APIs & Services → Library → Google Drive API → Enable**.
+3. **Google Auth Platform / OAuth consent screen:** User type **External**, app name `SapnaReel`, apna support email. **Data access / Scopes** me `.../auth/drive.file` add karo. Phir **Audience → Publish app** (In production) karo. Testing mode me Google 7 din baad connection tod deta hai. `drive.file` sensitive scope nahi hai, isliye Google verification nahi maangta.
+4. **Clients / Credentials → Create OAuth client → Web application**:
+   - Authorized redirect URI: `https://sapnareel.docbrisk.com/api/admin/drive/callback`
+5. Client ID aur Client secret Cloudflare me secrets ki tarah daalo:
+   ```bash
+   npx wrangler secret put GOOGLE_CLIENT_ID
+   npx wrangler secret put GOOGLE_CLIENT_SECRET
+   ```
+   (ya Dashboard → Workers → sapnareel → Settings → Variables and Secrets → type **Secret**)
+6. App me admin email se login → `#/admin` → **Connect Google Drive** → apna Google account chuno → Allow.
+
+`SESSION_SECRET` badaloge to Drive ka saved token khul nahi payega; bas dobara **Connect** kar dena. Har nayi connection naya `SapnaReel` folder banati hai (`drive.file` purane folder nahi dekh sakta), par purani files ka link D1 me yaad rehta hai, isliye wo bhi chalti rehti hain.
+
 ## API
 
 | Method | Path | Kaun | Kaam |
@@ -204,6 +231,9 @@ Drive se public users ko video stream karna theek nahi (rate limits, "too many u
 | POST | `/api/billing/autopay/verify` | login | Checkout signature (`payment_id\|subscription_id`) → trial/pass on |
 | POST | `/api/billing/autopay/cancel` | login | aage ke debits band |
 | GET | `/api/admin/stats` | admin | users, active passes, revenue |
+| GET | `/api/admin/drive` | admin | Google Drive status |
+| GET | `/api/admin/drive/connect` → `callback` | admin | Google login → Drive connect |
+| POST | `/api/admin/drive/backup` / `disconnect` | admin | abhi backup / Drive hatao |
 | GET | `/api/stories` | sab | catalogue (home) |
 | POST | `/api/stories` | pass | `{idea, style, scenes, lang, voice, mood?}` → script |
 | GET | `/api/stories/:id` | pass | story + scenes |

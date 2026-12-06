@@ -100,3 +100,12 @@ CREATE TABLE IF NOT EXISTS media (
   data BLOB NOT NULL,
   created_at INTEGER NOT NULL
 );
+
+-- Story media saved in Google Drive (src/drive.js): our key -> Drive file id.
+CREATE TABLE IF NOT EXISTS drive_files (
+  key TEXT PRIMARY KEY,
+  file_id TEXT NOT NULL,
+  type TEXT NOT NULL,
+  size INTEGER NOT NULL,
+  created_at INTEGER NOT NULL
+);

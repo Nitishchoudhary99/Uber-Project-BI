@@ -385,11 +385,12 @@ function autopayText(sub) {
   return map[sub.status] || sub.status;
 }
 
-export async function adminView() {
+export async function adminView(message) {
   app().innerHTML = `<p class="hint">Loading…</p>`;
   let s;
+  let drive;
   try {
-    s = await api("/api/admin/stats");
+    [s, drive] = await Promise.all([api("/api/admin/stats"), api("/api/admin/drive").catch(() => null)]);
   } catch (err) {
     if (!err.redirected) app().innerHTML = `<div class="empty"><h1>Admins only</h1><p>${esc(err.message)}</p></div>`;
     return;
@@ -406,6 +407,7 @@ export async function adminView() {
         ${tile("Autopay on", s.autopay_on)}
         ${tile("Stories", s.stories)}
       </div>
+      ${driveSection(drive, message)}
       <h2>Recent payments</h2>
       ${s.recent.length ? `
         <div class="table-wrap"><table>
@@ -415,4 +417,64 @@ export async function adminView() {
             <td>${rupees(p.amount)}</td><td>${esc(p.status)}</td><td class="mono">${esc(p.payment_id || "—")}</td></tr>`).join("")}
           </tbody></table></div>` : `<p class="hint">No payments yet.</p>`}
     </section>`;
+  bindDrive();
+}
+
+function driveSection(d, message) {
+  if (!d) return "";
+  let note = "";
+  if (message) {
+    let text = message;
+    try {
+      text = decodeURIComponent(message);
+    } catch {}
+    const ok = text === "connected" || text.startsWith("Backup saved");
+    note = `<p class="pay-status ${ok ? "ok" : "error"}">${text === "connected" ? "Google Drive is connected ✓" : esc(text)}</p>`;
+  }
+  const size = (b) => (b > 1e9 ? `${(b / 1e9).toFixed(1)} GB` : `${(b / 1e6).toFixed(1)} MB`);
+  if (!d.configured) {
+    return `<h2>Google Drive</h2>${note}
+      <p class="hint">Save story pictures and daily database backups in your Google Drive. Add the secrets
+      <code>GOOGLE_CLIENT_ID</code> and <code>GOOGLE_CLIENT_SECRET</code> first (see README → Google Drive).</p>`;
+  }
+  if (!d.connected) {
+    return `<h2>Google Drive</h2>${note}
+      <p class="hint">Not connected. New story pictures are saved in the database for now.</p>
+      <div class="actions"><a class="btn btn-primary" href="/api/admin/drive/connect">Connect Google Drive</a></div>`;
+  }
+  return `<h2>Google Drive</h2>${note}
+    <div class="account-card">
+      <div><span class="hint">Account</span><strong class="ok">${esc(d.email || "Connected")}</strong></div>
+      <div><span class="hint">Story files in Drive</span><strong>${d.media_files} · ${size(d.media_bytes)}</strong></div>
+      <div><span class="hint">Last backup</span><strong>${d.last_backup ? formatDate(d.last_backup) : "Not yet"}</strong></div>
+    </div>
+    ${d.last_error ? `<p class="pay-status error">${esc(d.last_error)}</p>` : ""}
+    <p class="pay-status" id="drive-status" role="status"></p>
+    <div class="actions">
+      ${d.folder_url ? `<a class="btn" href="${esc(d.folder_url)}" target="_blank" rel="noopener">Open folder in Drive</a>` : ""}
+      <button class="btn btn-primary" id="drive-backup">Back up now</button>
+      <button class="btn btn-ghost" id="drive-disconnect">Disconnect</button>
+    </div>`;
+}
+
+function bindDrive() {
+  const statusEl = document.getElementById("drive-status");
+  document.getElementById("drive-backup")?.addEventListener("click", async (e) => {
+    e.currentTarget.disabled = true;
+    statusEl.className = "pay-status";
+    statusEl.textContent = "Backing up…";
+    try {
+      const r = await api("/api/admin/drive/backup", { method: "POST", body: {} });
+      location.hash = `#/admin/${encodeURIComponent(`Backup saved: ${r.file}`)}`;
+    } catch (err) {
+      statusEl.className = "pay-status error";
+      statusEl.textContent = err.message;
+      e.currentTarget.disabled = false;
+    }
+  });
+  document.getElementById("drive-disconnect")?.addEventListener("click", async () => {
+    if (!confirm("Disconnect Google Drive? Files already in Drive stay there; new pictures are saved in the database.")) return;
+    await api("/api/admin/drive/disconnect", { method: "POST", body: {} });
+    location.hash = "#/admin";
+  });
 }

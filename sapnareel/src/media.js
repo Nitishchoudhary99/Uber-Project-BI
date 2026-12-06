@@ -1,10 +1,13 @@
-// Story pictures and narration audio.
-//
-// Stored in R2 when the MEDIA bucket is bound (best for many stories), otherwise in the D1
-// table `media` (no R2 needed: D1's free 5 GB is plenty to start; one file may be up to ~2 MB,
-// a Flux picture is about 100-300 KB). Switching to R2 later only affects new stories.
+// Story pictures and narration audio. New files go to the first of:
+//   1. R2, when the MEDIA bucket is bound;
+//   2. Google Drive, when an admin connected it (src/drive.js);
+//   3. the D1 table `media` (D1's free 5 GB; one file may be up to ~2 MB, a picture is ~100-300 KB).
+// Reading finds a file wherever it was saved, so switching later only affects new stories.
+// Files from Drive and D1 are kept in Cloudflare's edge cache (on a custom domain), so each is
+// read from storage about once per region.
 
 import { httpError } from "./util.js";
+import { driveReady, drivePut, driveGet, driveDeletePrefix } from "./drive.js";
 
 const encoder = new TextEncoder();
 
@@ -14,6 +17,14 @@ export async function putMedia(env, key, data, type) {
   if (env.MEDIA) {
     await env.MEDIA.put(key, bytes, { httpMetadata: { contentType: type } });
     return;
+  }
+  if (await driveReady(env)) {
+    try {
+      await drivePut(env, key, bytes, type);
+      return;
+    } catch (err) {
+      console.error("Drive upload failed, saving in D1 instead:", err.message);
+    }
   }
   await env.DB.prepare(
     `INSERT INTO media (key, type, data, created_at) VALUES (?, ?, ?, ?)
@@ -31,35 +42,56 @@ export async function deleteMediaPrefix(env, prefix) {
       cursor = page.truncated ? page.cursor : undefined;
     } while (cursor);
   }
-  // Also clear D1, in case the story was made before R2 was bound.
+  // Also clear Drive and D1, wherever the story's files were saved.
+  await driveDeletePrefix(env, prefix);
   await env.DB.prepare("DELETE FROM media WHERE substr(key, 1, ?) = ?").bind(prefix.length, prefix).run();
 }
 
 /** GET /media/<key>, with byte ranges (audio seeking). */
-export async function serveMedia(request, env, key) {
+export async function serveMedia(request, env, key, ctx) {
   if (!key || key.includes("..")) throw httpError(400, "Bad key");
   if (env.MEDIA) {
     const res = await serveFromR2(request, env, key);
     if (res) return res;
   }
-  const row = await env.DB.prepare("SELECT type, data FROM media WHERE key = ?").bind(key).first();
-  if (!row) throw httpError(404, "Media not found");
-  const bytes = new Uint8Array(row.data); // D1 returns a BLOB as an array of numbers
+  // Edge cache, keyed by the plain URL (no Range), holds full 200 responses.
+  const cache = typeof caches !== "undefined" ? caches.default : null;
+  const cacheKey = new Request(new URL(request.url).toString(), { method: "GET" });
+  let full = cache ? await cache.match(cacheKey) : null;
+  if (!full) {
+    full = await driveGet(env, key).catch((err) => {
+      console.error("Drive read failed:", err.message);
+      return null;
+    });
+    if (!full) {
+      const row = await env.DB.prepare("SELECT type, data FROM media WHERE key = ?").bind(key).first();
+      if (!row) throw httpError(404, "Media not found");
+      full = new Response(new Uint8Array(row.data), { // D1 returns a BLOB as an array of numbers
+        headers: { "content-type": row.type, "cache-control": "public, max-age=31536000, immutable" },
+      });
+    }
+    if (cache) {
+      const copy = full.clone();
+      const put = cache.put(cacheKey, copy).catch(() => null);
+      if (ctx?.waitUntil) ctx.waitUntil(put);
+    }
+  }
+  const range = request.headers.get("range");
   const headers = new Headers({
-    "content-type": row.type,
+    "content-type": full.headers.get("content-type") || "application/octet-stream",
     "accept-ranges": "bytes",
     "cache-control": "public, max-age=31536000, immutable",
   });
-  const range = parseRange(request.headers.get("range"), bytes.length);
-  if (range === "invalid") {
+  if (!range) return new Response(full.body, { status: 200, headers });
+  const bytes = new Uint8Array(await full.arrayBuffer());
+  const r = parseRange(range, bytes.length);
+  if (r === "invalid") {
     headers.set("content-range", `bytes */${bytes.length}`);
     return new Response(null, { status: 416, headers });
   }
-  if (range) {
-    headers.set("content-range", `bytes ${range.start}-${range.end}/${bytes.length}`);
-    return new Response(bytes.slice(range.start, range.end + 1), { status: 206, headers });
-  }
-  return new Response(bytes, { status: 200, headers });
+  if (!r) return new Response(bytes, { status: 200, headers });
+  headers.set("content-range", `bytes ${r.start}-${r.end}/${bytes.length}`);
+  return new Response(bytes.slice(r.start, r.end + 1), { status: 206, headers });
 }
 
 async function serveFromR2(request, env, key) {

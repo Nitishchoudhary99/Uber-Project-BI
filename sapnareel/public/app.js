@@ -5,7 +5,7 @@
 //   #/login #/signup #/forgot #/reset/:token
 //   #/plans        autopay: Rs 1 trial, then Rs 299 every 15 days (Razorpay)
 //   #/account      pass status, payments, logout
-//   #/admin        admin dashboard
+//   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (Razorpay needs them)
 import { state, api, app, esc, mediaUrl, goAfter } from "/lib.js";
 import { MOODS } from "/music.js";
@@ -65,7 +65,7 @@ function route() {
     reset: () => resetView(id),
     plans: plansView,
     account: accountView,
-    admin: adminView,
+    admin: () => adminView(id),
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };
   (views[section] || homeView)();

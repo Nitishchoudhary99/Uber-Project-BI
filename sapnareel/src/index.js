@@ -13,6 +13,7 @@ import { json, httpError, isMock, clamp, readJson } from "./util.js";
 import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { routeBilling, paymentsMode } from "./billing.js";
 import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
+import { routeDrive, backup } from "./drive.js";
 
 const TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
@@ -26,13 +27,14 @@ const MIN_SCENES = 3;
 const MAX_SCENES = 10;
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     try {
       if (url.pathname.startsWith("/media/")) {
-        return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)));
+        return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)), ctx);
       }
       if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
+      if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
       if (url.pathname.startsWith("/api/billing/") || url.pathname.startsWith("/api/admin/")) {
         return await routeBilling(request, env, url.pathname, url);
       }
@@ -44,6 +46,11 @@ export default {
       if (!err.status) console.error(err);
       return json({ error: err.status ? err.message : "Server error", code: err.code }, err.status || 500);
     }
+  },
+
+  // Cron (wrangler.jsonc "triggers"): daily database backup to Google Drive, when connected.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(backup(env).then((r) => console.log("drive backup:", JSON.stringify(r))));
   },
 };
 

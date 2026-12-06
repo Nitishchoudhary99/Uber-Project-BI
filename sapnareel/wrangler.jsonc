@@ -11,6 +11,9 @@
   ],
   "workers_dev": true,
 
+  // Daily database backup to Google Drive (when connected on #/admin). 02:17 UTC = 07:47 IST.
+  "triggers": { "crons": ["17 2 * * *"] },
+
   // PWA frontend (public/) is served as static assets; /api and /media go to the Worker.
   "assets": {
     "directory": "./public",
@@ -53,6 +56,8 @@
   //   RAZORPAY_KEY_SECRET     Razorpay key secret (order way)
   //   RAZORPAY_WEBHOOK_SECRET webhook secret (safety net; see src/billing.js)
   //   RESEND_API_KEY          optional, for password-reset emails
+  //   GOOGLE_CLIENT_ID        optional, Google Drive storage + backup (see src/drive.js)
+  //   GOOGLE_CLIENT_SECRET    optional, same
 
   // `npm run dev:mock`: fake AI for local UI testing. No AI binding, so no
   // Cloudflare login and no neurons used.
