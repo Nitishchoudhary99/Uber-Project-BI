@@ -54,8 +54,8 @@ npx wrangler secret put RAZORPAY_KEY_ID          # rzp_test_... (pehle test) ya 
 npx wrangler secret put RAZORPAY_KEY_SECRET      # Razorpay Dashboard → Account & Settings → API Keys
 npx wrangler secret put RAZORPAY_WEBHOOK_SECRET  # neeche webhook step me jo text rakhoge, wahi
 npx wrangler secret put RESEND_API_KEY           # optional: "password bhool gaye" email ke liye
-npx wrangler secret put GOOGLE_CLIENT_ID         # optional: Google Drive (neeche "Google Drive" section)
-npx wrangler secret put GOOGLE_CLIENT_SECRET
+npx wrangler secret put GDRIVE_CLIENT_ID         # optional: Google Drive (neeche "Google Drive" section)
+npx wrangler secret put GDRIVE_CLIENT_SECRET
 ```
 
 ### `wrangler.jsonc` me apni details
@@ -199,19 +199,17 @@ Drive connect karne par:
 - Permission sirf `drive.file` hai: app sirf apni banayi files dekh sakta hai, aapki baaki Drive nahi.
 - Backup me password hash aur emails hote hain; `SapnaReel` folder kisi ke saath share mat karna.
 
-**Setup (ek baar, ~10 minute):**
-1. https://console.cloud.google.com → naya project (jaise `SapnaReel`).
-2. **APIs & Services → Library → Google Drive API → Enable**.
-3. **Google Auth Platform / OAuth consent screen:** User type **External**, app name `SapnaReel`, apna support email. **Data access / Scopes** me `.../auth/drive.file` add karo. Phir **Audience → Publish app** (In production) karo. Testing mode me Google 7 din baad connection tod deta hai. `drive.file` sensitive scope nahi hai, isliye Google verification nahi maangta.
-4. **Clients / Credentials → Create OAuth client → Web application**:
-   - Authorized redirect URI: `https://sapnareel.docbrisk.com/api/admin/drive/callback`
-5. Client ID aur Client secret Cloudflare me secrets ki tarah daalo:
-   ```bash
-   npx wrangler secret put GOOGLE_CLIENT_ID
-   npx wrangler secret put GOOGLE_CLIENT_SECRET
-   ```
-   (ya Dashboard → Workers → sapnareel → Settings → Variables and Secrets → type **Secret**)
-6. App me admin email se login → `#/admin` → **Connect Google Drive** → apna Google account chuno → Allow.
+**Setup — SmartTrader ERP wala Google OAuth client hi use hota hai (~3 minute):**
+1. https://console.cloud.google.com → ERP wala project → **Google Auth Platform → Clients** → ERP ka Web client kholo.
+2. **Authorized redirect URIs → Add URI:** `https://sapnareel.docbrisk.com/api/admin/drive/callback` → **Save**. (ERP ka `https://erp.docbrisk.com/api/gdrive/callback` waisa hi rehne do.)
+3. Cloudflare → Workers & Pages → **sapnareel** → Settings → Variables and Secrets → type **Secret**:
+   - `GDRIVE_CLIENT_ID` = ERP wale client ka Client ID
+   - `GDRIVE_CLIENT_SECRET` = uska Client secret. Purana secret na mile to Google me client pe **Add secret** se naya bana lo; ERP ka purana secret chalta rehta hai.
+4. App me admin email se login → `#/admin` → **Connect Google Drive** → apna Google account → Allow. Google ke page pe naam "SmartTrader ERP" dikhega, kyunki client wahi hai.
+
+Same client hone se `drive.file` ke andar SapnaReel ko ERP ki banayi files bhi dikh sakti hain, par app sirf apne `SapnaReel` folder me kaam karta hai.
+
+Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets usse bhar do.
 
 `SESSION_SECRET` badaloge to Drive ka saved token khul nahi payega; bas dobara **Connect** kar dena. Har nayi connection naya `SapnaReel` folder banati hai (`drive.file` purane folder nahi dekh sakta), par purani files ka link D1 me yaad rehta hai, isliye wo bhi chalti rehti hain.
 

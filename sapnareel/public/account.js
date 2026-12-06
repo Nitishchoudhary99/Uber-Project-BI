@@ -435,7 +435,7 @@ function driveSection(d, message) {
   if (!d.configured) {
     return `<h2>Google Drive</h2>${note}
       <p class="hint">Save story pictures and daily database backups in your Google Drive. Add the secrets
-      <code>GOOGLE_CLIENT_ID</code> and <code>GOOGLE_CLIENT_SECRET</code> first (see README → Google Drive).</p>`;
+      <code>GDRIVE_CLIENT_ID</code> and <code>GDRIVE_CLIENT_SECRET</code> first (the same Google client as SmartTrader ERP; see README → Google Drive).</p>`;
   }
   if (!d.connected) {
     return `<h2>Google Drive</h2>${note}

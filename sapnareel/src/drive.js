@@ -2,7 +2,8 @@
 //
 // Setup (once): a Google Cloud OAuth client (Web) with the redirect URI
 //   https://<your-app>/api/admin/drive/callback
-// and the secrets GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET. Then an admin clicks
+// and the secrets GDRIVE_CLIENT_ID + GDRIVE_CLIENT_SECRET (the same client and names as SmartTrader ERP;
+// GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET work too). Then an admin clicks
 // "Connect Google Drive" on #/admin. Scope `drive.file`: the app sees only the files it made.
 //
 // Once connected:
@@ -35,7 +36,10 @@ function g(env) {
   };
 }
 
-export const driveConfigured = (env) => !!(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.SESSION_SECRET);
+const clientId = (env) => env.GDRIVE_CLIENT_ID || env.GOOGLE_CLIENT_ID;
+const clientSecret = (env) => env.GDRIVE_CLIENT_SECRET || env.GOOGLE_CLIENT_SECRET;
+
+export const driveConfigured = (env) => !!(clientId(env) && clientSecret(env) && env.SESSION_SECRET);
 
 // ---------- Admin routes ----------
 
@@ -71,11 +75,11 @@ async function status(env) {
 }
 
 async function connect(request, env, user) {
-  if (!driveConfigured(env)) throw httpError(503, "Add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET first (see README).");
+  if (!driveConfigured(env)) throw httpError(503, "Add GDRIVE_CLIENT_ID and GDRIVE_CLIENT_SECRET first (see README).");
   const payload = `${user.id}.${Date.now() + STATE_TTL_MS}.${randomHex(8)}`;
   const state = `${payload}.${await hmacHex(env.SESSION_SECRET, `drive-state:${payload}`)}`;
   const q = new URLSearchParams({
-    client_id: env.GOOGLE_CLIENT_ID,
+    client_id: clientId(env),
     redirect_uri: redirectUri(request),
     response_type: "code",
     scope: SCOPE,
@@ -237,7 +241,7 @@ async function tokenRequest(env, params) {
     res = await fetch(g(env).token, {
       method: "POST",
       headers: { "content-type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, ...params }),
+      body: new URLSearchParams({ client_id: clientId(env), client_secret: clientSecret(env), ...params }),
     });
   } catch {
     throw httpError(502, "Could not reach Google.");
