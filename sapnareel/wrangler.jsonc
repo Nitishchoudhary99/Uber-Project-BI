@@ -24,13 +24,34 @@
     { "binding": "MEDIA", "bucket_name": "sapnareel-media" }
   ],
 
-  "vars": { "MOCK_AI": "0" },
+  "vars": {
+    "MOCK_AI": "0",
+    // Comma-separated emails with full access, no pass needed, admin dashboard at #/admin.
+    "ADMIN_EMAILS": "",
+    // Stories one user may create per 24 hours (protects the AI budget).
+    "DAILY_STORY_LIMIT": "5",
+    // Password hashing cost; 30000 fits the free plan's CPU limit. Paid plan: 100000.
+    "PBKDF2_ITERATIONS": "30000",
+    // Sender for password-reset mails, e.g. "SapnaReel <no-reply@yourdomain.com>" (needs RESEND_API_KEY).
+    "MAIL_FROM": "",
+    // Shown on the Contact / Terms / Refund pages (Razorpay checks these before going live).
+    "BUSINESS_NAME": "",
+    "SUPPORT_EMAIL": "",
+    "SUPPORT_PHONE": "",
+    "BUSINESS_ADDRESS": ""
+  },
+  // Secrets (never in this file):  npx wrangler secret put <NAME>
+  //   SESSION_SECRET          long random text that signs login cookies (required)
+  //   RAZORPAY_KEY_ID         Razorpay key id (rzp_live_... or rzp_test_...)
+  //   RAZORPAY_KEY_SECRET     Razorpay key secret (order way)
+  //   RAZORPAY_WEBHOOK_SECRET webhook secret (safety net; see src/billing.js)
+  //   RESEND_API_KEY          optional, for password-reset emails
 
   // `npm run dev:mock`: fake AI for local UI testing. No AI binding, so no
   // Cloudflare login and no neurons used.
   "env": {
     "mock": {
-      "vars": { "MOCK_AI": "1" },
+      "vars": { "MOCK_AI": "1", "ADMIN_EMAILS": "admin@example.com", "DAILY_STORY_LIMIT": "5", "PBKDF2_ITERATIONS": "30000", "MAIL_FROM": "", "SUPPORT_EMAIL": "support@example.com" },
       "d1_databases": [
         { "binding": "DB", "database_name": "sapnareel", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
       ],

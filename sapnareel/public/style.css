@@ -36,6 +36,7 @@ img { display: block; }
 .topbar nav a:not(.btn):hover { color: var(--text); }
 
 .banner { margin: 0 20px 12px; padding: 10px 14px; border-radius: 10px; background: #3a2a00; color: #ffd98a; font-size: 14px; }
+.banner a { color: #fff; font-weight: 700; }
 
 main { padding: 0 20px 48px; max-width: 1400px; margin: 0 auto; outline: none; }
 
@@ -172,3 +173,54 @@ textarea { min-height: 120px; resize: vertical; }
 @media (prefers-reduced-motion: reduce) {
   .layer { animation: none !important; transition: none; }
 }
+
+/* ---------- Accounts, plans, admin ---------- */
+.btn-block { width: 100%; }
+.small { font-size: 13px; }
+.topbar nav { flex-wrap: wrap; justify-content: flex-end; }
+.auth { max-width: 420px; margin: 24px auto; background: var(--surface); padding: 28px; border-radius: var(--radius); }
+.auth h1 { margin: 0 0 4px; font-size: 26px; }
+.auth > .hint { margin: 0 0 20px; }
+.auth-switch { text-align: center; color: var(--muted); margin: 18px 0 0; font-size: 14px; }
+.form-error { color: var(--danger); margin: 0 0 12px; }
+.form-ok { color: #7ee2a8; margin: 0 0 12px; }
+
+.plans { max-width: 820px; margin: 0 auto; text-align: center; }
+.plans h1 { font-size: 34px; margin: 8px 0 6px; letter-spacing: -0.02em; }
+.plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 24px 0 12px; text-align: left; }
+.plan { background: var(--surface); border: 1px solid #2c2c3a; border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
+.plan.best { border-color: var(--accent-2); box-shadow: 0 0 0 1px var(--accent-2), 0 20px 60px -30px var(--accent-2); }
+.plan.used { opacity: .6; }
+.plan h2 { font-size: 44px; margin: 4px 0 0; letter-spacing: -0.03em; }
+.plan .per { color: var(--muted); margin: 0 0 12px; }
+.plan ul { margin: 0 0 20px; padding-left: 18px; color: #d6d6e0; flex: 1; }
+.plan li { margin: 4px 0; }
+.pass-status { background: var(--surface-2); border-radius: 10px; padding: 10px 14px; display: inline-block; }
+.pass-status.ok, .ok { color: #7ee2a8; }
+.pay-status { min-height: 1.5em; font-weight: 600; }
+.pay-status.ok { color: #7ee2a8; }
+.pay-status.error { color: var(--danger); }
+
+.account { max-width: 900px; margin: 0 auto; }
+.account h1 { font-size: 30px; margin: 8px 0 16px; }
+.account h2 { font-size: 20px; margin: 28px 0 10px; }
+.account-card, .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.account-card > div, .tile { background: var(--surface); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.tile strong { font-size: 22px; }
+.table-wrap { overflow-x: auto; background: var(--surface); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #262634; white-space: nowrap; }
+th { color: var(--muted); font-weight: 600; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+@media (max-width: 600px) {
+  .topbar nav a[href="#/plans"], .topbar nav a[href="#/"]:not(.brand) { display: none; }
+}
+
+.footer { border-top: 1px solid #1f1f2b; margin-top: 40px; padding: 20px; text-align: center; color: var(--muted); font-size: 13px; }
+.footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-bottom: 6px; }
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--text); }
+.policy { max-width: 760px; margin: 0 auto; line-height: 1.65; }
+.policy h1 { font-size: 30px; margin: 8px 0 6px; }
+.policy h2 { font-size: 19px; margin: 24px 0 6px; }
+.policy a { color: #ff8a70; }

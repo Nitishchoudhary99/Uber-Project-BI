@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Free AI story TV PWA on Cloudflare Workers, Workers AI, D1 and R2",
+  "type": "module",
   "scripts": {
     "dev": "wrangler dev",
     "dev:mock": "wrangler dev --env mock",

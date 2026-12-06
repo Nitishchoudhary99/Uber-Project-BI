@@ -1,5 +1,47 @@
+CREATE TABLE IF NOT EXISTS users (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  email         TEXT NOT NULL UNIQUE,
+  name          TEXT NOT NULL,
+  pw_hash       TEXT NOT NULL,              -- pbkdf2$iterations$salt$hash
+  pw_changed_at INTEGER NOT NULL,           -- ms; a change ends older sessions
+  access_until  INTEGER NOT NULL DEFAULT 0, -- ms; pass is active while this is in the future
+  trial_used    INTEGER NOT NULL DEFAULT 0,
+  created_at    INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS payments (
+  id           INTEGER PRIMARY KEY AUTOINCREMENT,
+  ref          TEXT NOT NULL UNIQUE,        -- our id, also in Razorpay notes.ref
+  user_id      INTEGER NOT NULL REFERENCES users(id),
+  plan         TEXT NOT NULL,               -- 'trial' | 'pass15'
+  paise        INTEGER NOT NULL,
+  days         INTEGER NOT NULL,
+  status       TEXT NOT NULL DEFAULT 'created', -- 'created' | 'paid' | 'amount_mismatch'
+  order_id     TEXT,                        -- Razorpay order id (order way)
+  payment_id   TEXT,                        -- Razorpay payment id
+  method       TEXT,
+  created_at   INTEGER NOT NULL,
+  paid_at      INTEGER,
+  access_until INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_payments_user ON payments (user_id, id DESC);
+CREATE INDEX IF NOT EXISTS idx_payments_order ON payments (order_id);
+
+CREATE TABLE IF NOT EXISTS password_resets (
+  token_hash TEXT PRIMARY KEY,
+  user_id    INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS rate_limits (
+  k        TEXT PRIMARY KEY,
+  n        INTEGER NOT NULL,
+  reset_at INTEGER NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS stories (
   id          TEXT PRIMARY KEY,
+  user_id     INTEGER REFERENCES users(id),
   title       TEXT NOT NULL,
   idea        TEXT NOT NULL,
   style       TEXT NOT NULL,
@@ -23,3 +65,4 @@ CREATE TABLE IF NOT EXISTS scenes (
 );
 
 CREATE INDEX IF NOT EXISTS idx_stories_status_created ON stories (status, created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_stories_user ON stories (user_id, created_at DESC);

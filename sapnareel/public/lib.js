@@ -1,0 +1,70 @@
+// Shared helpers and app state.
+
+export const state = {
+  me: null, // logged-in user, see userOut() in src/auth.js
+  config: { mock: false, payments: "off" },
+};
+
+export const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+export const mediaUrl = (key) => `/media/${key.split("/").map(encodeURIComponent).join("/")}`;
+export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export const app = () => document.getElementById("app");
+
+/**
+ * Calls the API. When the server says "log in first" or "no active pass", the
+ * user is sent to the login or plans page and comes back here afterwards.
+ */
+export async function api(path, { method = "GET", body } = {}) {
+  const headers = {};
+  if (body) headers["content-type"] = "application/json";
+  const res = await fetch(path, { method, headers, body: body ? JSON.stringify(body) : undefined, credentials: "same-origin" });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const err = new Error(data.error || `Request failed (${res.status})`);
+    err.status = res.status;
+    err.code = data.code;
+    if (data.code === "login") {
+      state.me = null;
+      goAfter("#/login");
+      err.redirected = true;
+    } else if (data.code === "plan") {
+      goAfter("#/plans");
+      err.redirected = true;
+    }
+    throw err;
+  }
+  return data;
+}
+
+/** Go to `hash` and remember where to return to afterwards. */
+export function goAfter(hash) {
+  if (!location.hash.startsWith("#/login") && !location.hash.startsWith("#/plans") && !location.hash.startsWith("#/signup")) {
+    sessionStorage.setItem("sapnareel-next", location.hash || "#/");
+  }
+  location.hash = hash;
+}
+
+export function returnToNext() {
+  const next = sessionStorage.getItem("sapnareel-next") || "#/";
+  sessionStorage.removeItem("sapnareel-next");
+  location.hash = next;
+}
+
+export const rupees = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
+
+export function formatDate(ms) {
+  return new Date(ms).toLocaleString("en-IN", { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit" });
+}
+
+/** "2 days 4 hours" style time left until `ms`. */
+export function timeLeft(ms) {
+  const diff = ms - Date.now();
+  if (diff <= 0) return "ended";
+  const days = Math.floor(diff / 864e5);
+  const hours = Math.floor((diff % 864e5) / 36e5);
+  if (days > 0) return `${days} day${days > 1 ? "s" : ""}${hours ? ` ${hours} hr` : ""}`;
+  const mins = Math.max(1, Math.floor((diff % 36e5) / 6e4));
+  return hours ? `${hours} hr ${mins} min` : `${mins} min`;
+}

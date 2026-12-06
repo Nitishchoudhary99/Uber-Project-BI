@@ -1,4 +1,5 @@
 // SapnaReel API: Cloudflare Worker + Workers AI + D1 + R2.
+// Accounts live in src/auth.js, Razorpay passes in src/billing.js.
 //
 // Flow (the browser drives it step by step, so every request stays small and
 // fits the free plan's limits):
@@ -8,6 +9,10 @@
 // The "movie" is played in the browser (Ken Burns motion + narration + subtitles)
 // and can be exported to a video file there, so no paid video model is needed.
 
+import { json, httpError, isMock, clamp, readJson } from "./util.js";
+import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
+import { routeBilling, razorpayMode } from "./billing.js";
+
 const TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
 const TTS_MODEL = "@cf/myshell-ai/melotts";
@@ -15,6 +20,7 @@ const TTS_MODEL = "@cf/myshell-ai/melotts";
 const CAMERAS = ["zoom-in", "zoom-out", "pan-left", "pan-right"];
 // Background music moods; the music itself is composed in the browser (public/music.js).
 const MOODS = ["calm", "happy", "adventure", "mystery", "sad", "epic", "romantic"];
+const DEFAULT_DAILY_STORY_LIMIT = 5; // per user, protects the AI budget; set DAILY_STORY_LIMIT to change
 const MIN_SCENES = 3;
 const MAX_SCENES = 10;
 
@@ -25,13 +31,17 @@ export default {
       if (url.pathname.startsWith("/media/")) {
         return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)));
       }
+      if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
+      if (url.pathname.startsWith("/api/billing/") || url.pathname.startsWith("/api/admin/")) {
+        return await routeBilling(request, env, url.pathname, url);
+      }
       if (url.pathname.startsWith("/api/")) {
         return await routeApi(request, env, url);
       }
       return env.ASSETS.fetch(request);
     } catch (err) {
       if (!err.status) console.error(err);
-      return json({ error: err.message || "Server error" }, err.status || 500);
+      return json({ error: err.status ? err.message : "Server error", code: err.code }, err.status || 500);
     }
   },
 };
@@ -41,45 +51,61 @@ async function routeApi(request, env, url) {
   const parts = url.pathname.split("/").filter(Boolean); // ["api", "stories", id, ...]
 
   if (method === "GET" && url.pathname === "/api/config") {
-    return json({ createKeyRequired: Boolean(env.CREATE_KEY), mock: isMock(env) });
+    return json({
+      mock: isMock(env),
+      payments: razorpayMode(env),
+      daily_limit: Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT,
+      business_name: env.BUSINESS_NAME || "",
+      support_email: env.SUPPORT_EMAIL || "",
+      support_phone: env.SUPPORT_PHONE || "",
+      business_address: env.BUSINESS_ADDRESS || "",
+    });
   }
   if (parts[1] !== "stories") throw httpError(404, "Not found");
 
+  // Browsing the catalogue is open to everyone; watching and creating need an active pass.
   const id = parts[2];
   if (!id) {
-    if (method === "GET") return listStories(env);
-    if (method === "POST") {
-      requireKey(request, env);
-      return createStory(request, env);
-    }
+    if (method === "GET") return listStories(env, request);
+    if (method === "POST") return createStory(request, env, await requireAccess(env, request));
   } else if (parts.length === 3) {
-    if (method === "GET") return json(await getStory(env, id));
-    if (method === "DELETE") {
-      requireKey(request, env);
-      return deleteStory(env, id);
+    if (method === "GET") {
+      await requireAccess(env, request);
+      return json(await getStory(env, id));
     }
+    if (method === "DELETE") return deleteStory(env, id, await requireAccess(env, request));
   } else if (method === "POST" && parts[3] === "finish" && parts.length === 4) {
-    requireKey(request, env);
+    const user = await requireAccess(env, request);
+    await requireOwner(env, id, user);
     return finishStory(env, id);
   } else if (method === "POST" && parts[3] === "scenes" && parts[5] === "render" && parts.length === 6) {
-    requireKey(request, env);
+    const user = await requireAccess(env, request);
+    await requireOwner(env, id, user);
     return renderScene(env, id, Number.parseInt(parts[4], 10));
   }
   throw httpError(404, "Not found");
 }
 
+async function requireOwner(env, id, user) {
+  const row = await env.DB.prepare("SELECT user_id FROM stories WHERE id = ?").bind(id).first();
+  if (!row) throw httpError(404, "Story not found");
+  if (row.user_id !== user.id && !isAdmin(env, user)) throw httpError(403, "This is not your story.");
+}
+
 // ---------- Stories ----------
 
-async function listStories(env) {
+async function listStories(env, request) {
+  const user = await currentUser(env, request);
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
+            (s.user_id = ?) AS mine,
             (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count
        FROM stories s
       WHERE s.status = 'ready'
       ORDER BY s.created_at DESC, s.rowid DESC
-      LIMIT 100`
-  ).all();
-  return json(results);
+      LIMIT 200`
+  ).bind(user ? user.id : -1).all();
+  return json(results.map((r) => ({ ...r, mine: !!r.mine })));
 }
 
 async function getStory(env, id) {
@@ -91,10 +117,17 @@ async function getStory(env, id) {
   return { ...story, scenes: results };
 }
 
-async function createStory(request, env) {
-  const body = await request.json().catch(() => ({}));
+async function createStory(request, env, user) {
+  const body = await readJson(request);
   const idea = String(body.idea || "").trim().slice(0, 1000);
   if (!idea) throw httpError(400, "Story idea is required");
+
+  if (!isAdmin(env, user)) {
+    const limit = Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT;
+    const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM stories WHERE user_id = ? AND created_at > ?")
+      .bind(user.id, Math.floor(Date.now() / 1000) - 86400).first();
+    if (n >= limit) throw httpError(429, `You can create ${limit} stories a day. Please come back tomorrow.`);
+  }
 
   const count = clamp(Number.parseInt(body.scenes, 10) || 6, MIN_SCENES, MAX_SCENES);
   const style = String(body.style || "cinematic photoreal").trim().slice(0, 120);
@@ -108,8 +141,8 @@ async function createStory(request, env) {
 
   const id = crypto.randomUUID();
   await env.DB.batch([
-    env.DB.prepare("INSERT INTO stories (id, title, idea, style, lang, voice, mood) VALUES (?, ?, ?, ?, ?, ?, ?)")
-      .bind(id, plan.title, idea, style, lang, voice, mood),
+    env.DB.prepare("INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(id, user.id, plan.title, idea, style, lang, voice, mood),
     ...plan.scenes.map((s, idx) =>
       env.DB.prepare("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera) VALUES (?, ?, ?, ?, ?)")
         .bind(id, idx, s.narration, s.image_prompt, s.camera)
@@ -230,7 +263,8 @@ async function finishStory(env, id) {
   return json(await getStory(env, id));
 }
 
-async function deleteStory(env, id) {
+async function deleteStory(env, id, user) {
+  await requireOwner(env, id, user);
   let cursor;
   do {
     const page = await env.MEDIA.list({ prefix: `${id}/`, cursor });
@@ -270,33 +304,6 @@ async function serveMedia(request, env, key) {
 }
 
 // ---------- Helpers ----------
-
-function requireKey(request, env) {
-  if (env.CREATE_KEY && request.headers.get("x-create-key") !== env.CREATE_KEY) {
-    throw httpError(401, "Wrong or missing create key");
-  }
-}
-
-function isMock(env) {
-  return env.MOCK_AI === "1" || env.MOCK_AI === "true";
-}
-
-function json(data, status = 200) {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
-  });
-}
-
-function httpError(status, message) {
-  const err = new Error(message);
-  err.status = status;
-  return err;
-}
-
-function clamp(n, min, max) {
-  return Math.min(max, Math.max(min, n));
-}
 
 function parseJsonLoose(text) {
   try {
