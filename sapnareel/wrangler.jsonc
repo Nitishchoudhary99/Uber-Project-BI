@@ -4,9 +4,11 @@
   "main": "src/index.js",
   "compatibility_date": "2025-11-01",
 
-  // Address: https://sapnareel.docbrisk.com (docbrisk.com is already on this Cloudflare account;
-  // the first deploy creates the DNS record and certificate). sapnareel.<you>.workers.dev keeps working too.
+  // Address: https://kahanitv.docbrisk.com (docbrisk.com is already on this Cloudflare account;
+  // the first deploy creates the DNS record and certificate). The old address sapnareel.docbrisk.com
+  // and sapnareel.<you>.workers.dev keep working too.
   "routes": [
+    { "pattern": "kahanitv.docbrisk.com", "custom_domain": true },
     { "pattern": "sapnareel.docbrisk.com", "custom_domain": true }
   ],
   "workers_dev": true,

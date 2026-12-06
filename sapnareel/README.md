@@ -60,12 +60,12 @@ npx wrangler secret put ADMIN_PHONES             # optional: admin mobile number
 ```
 
 **Sabse aasaan setup — app ke andar:** `ADMIN_EMAILS` (Cloudflare secret) daal ke us email se login karo →
-`https://sapnareel.docbrisk.com/#/setup`. Wahan Google client, Razorpay keys (+ webhook secret banane ka button),
+`https://kahanitv.docbrisk.com/#/setup`. Wahan Google client, Razorpay keys (+ webhook secret banane ka button),
 Resend key, business details aur Firebase seedhe app me daal sakte ho — keys aapke D1 me encrypt hokar save
 hoti hain (`src/settings.js`), dobara kabhi dikhti nahi, aur **Check** button Razorpay/Resend ko try karke batata
 hai kya kami hai. Cloudflare me daali value app wali se upar rehti hai.
 
-**Sab set hua ya nahi:** admin login karke `https://sapnareel.docbrisk.com/#/setup` kholo — har cheez ✓ / ✗ ke saath
+**Sab set hua ya nahi:** admin login karke `https://kahanitv.docbrisk.com/#/setup` kholo — har cheez ✓ / ✗ ke saath
 dikhti hai aur kya missing hai (jab tak koi admin set nahi, koi bhi logged-in user ye page dekh sakta hai).
 
 ### Apni details (Cloudflare dashboard → sapnareel → Settings → Variables and Secrets, type *Text*)
@@ -78,10 +78,10 @@ dikhti hai aur kya missing hai (jab tak koi admin set nahi, koi bhi logged-in us
 `wrangler.jsonc` me `"keep_vars": true` hai, isliye dashboard me daale variables Git deploy pe mitte nahi.
 
 ```bash
-npm run deploy        # app khulega: https://sapnareel.docbrisk.com (aur https://sapnareel.<aapka-naam>.workers.dev)
+npm run deploy        # app khulega: https://kahanitv.docbrisk.com (aur https://sapnareel.<aapka-naam>.workers.dev)
 ```
 
-`sapnareel.docbrisk.com` `wrangler.jsonc` ke `routes` me set hai. docbrisk.com isi Cloudflare account pe hona chahiye (SmartTrader ka `erp.docbrisk.com` bhi wahi hai); pehle deploy pe DNS record aur SSL apne aap ban jaate hain (pehli baar 1–5 minute lag sakte hain). Doosra address chahiye to `routes` me `pattern` badal do.
+`kahanitv.docbrisk.com` (aur purana `sapnareel.docbrisk.com`) `wrangler.jsonc` ke `routes` me set hai. docbrisk.com isi Cloudflare account pe hona chahiye (SmartTrader ka `erp.docbrisk.com` bhi wahi hai); pehle deploy pe DNS record aur SSL apne aap ban jaate hain (pehli baar 1–5 minute lag sakte hain). Doosra address chahiye to `routes` me `pattern` badal do.
 
 ### Login: "Continue with Google" + email code (dono free)
 
@@ -91,8 +91,8 @@ Mobile OTP aur email+password neeche "Other ways" me hain.
 **Google login** — ERP wala hi Google OAuth client (`GDRIVE_CLIENT_ID` / `GDRIVE_CLIENT_SECRET` secrets):
 1. https://console.cloud.google.com → ERP wala project → **APIs & Services → Credentials** → ERP ka
    *OAuth 2.0 Client ID* (Web application) kholo.
-2. **Authorized redirect URIs** me add karo: `https://sapnareel.docbrisk.com/api/auth/google/callback`
-   aur **Authorized JavaScript origins** me `https://sapnareel.docbrisk.com` (Google One Tap ke liye) → Save.
+2. **Authorized redirect URIs** me add karo: `https://kahanitv.docbrisk.com/api/auth/google/callback`
+   aur **Authorized JavaScript origins** me `https://kahanitv.docbrisk.com` (Google One Tap ke liye) → Save.
 3. **OAuth consent screen** (Google Auth Platform → Audience): *Publishing status* **In production** hona chahiye.
    *Testing* me sirf "test users" login kar paate hain. Login ke scopes (`openid email profile`) ke liye
    Google verification nahi maangta.
@@ -121,7 +121,7 @@ yahi pehle dikhta hai). OTP SMS Google Firebase bhejta hai — DLT registration 
 1. https://console.firebase.google.com → **Add project** → apna ERP wala Google Cloud project chuno
    (ya naya project). Google Analytics band rakh sakte ho.
 2. **Build → Authentication → Get started → Sign-in method → Phone → Enable → Save.**
-3. **Authentication → Settings → Authorized domains → Add domain:** `sapnareel.docbrisk.com`
+3. **Authentication → Settings → Authorized domains → Add domain:** `kahanitv.docbrisk.com`
 4. **Project settings (⚙️) → Your apps → Web (`</>`)** → naam `sapnareel` → Register.
    Jo config dikhega usme se `apiKey` aur `projectId` copy karo (ye public values hain, secret nahi).
 5. Cloudflare → Workers & Pages → **sapnareel** → Settings → Variables and Secrets → Add (type *Text*):
@@ -145,7 +145,7 @@ App sirf **Autopay** bechta hai, isliye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET
 
 1. **Pehle test mode:** Razorpay Dashboard ko Test Mode pe karo, `rzp_test_` key id/secret daalo, deploy karo, aur Plans page pe "Start ₹1 trial" karo. Account page pe pass "Active" aur Autopay "On · trial running" dikhna chahiye.
 2. **Webhook (zaroori — har 15 din wale debit isi se aate hain):** Dashboard → Settings → Webhooks → Add New Webhook
-   - URL: `https://sapnareel.docbrisk.com/api/billing/webhook`
+   - URL: `https://kahanitv.docbrisk.com/api/billing/webhook`
    - Secret: koi lamba random text (wahi `RAZORPAY_WEBHOOK_SECRET` me)
    - Events: `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed`
 
@@ -291,7 +291,7 @@ Drive connect karne par:
 
 **Setup — SmartTrader ERP wala Google OAuth client hi use hota hai (~3 minute):**
 1. https://console.cloud.google.com → ERP wala project → **Google Auth Platform → Clients** → ERP ka Web client kholo.
-2. **Authorized redirect URIs → Add URI:** `https://sapnareel.docbrisk.com/api/admin/drive/callback` → **Save**. (ERP ka `https://erp.docbrisk.com/api/gdrive/callback` waisa hi rehne do.)
+2. **Authorized redirect URIs → Add URI:** `https://kahanitv.docbrisk.com/api/admin/drive/callback` → **Save**. (ERP ka `https://erp.docbrisk.com/api/gdrive/callback` waisa hi rehne do.)
 3. Cloudflare → Workers & Pages → **sapnareel** → Settings → Variables and Secrets → type **Secret**:
    - `GDRIVE_CLIENT_ID` = ERP wale client ka Client ID
    - `GDRIVE_CLIENT_SECRET` = uska Client secret. Purana secret na mile to Google me client pe **Add secret** se naya bana lo; ERP ka purana secret chalta rehta hai.
@@ -364,6 +364,6 @@ YouTube pe "Best Kahani TV" stories channel aur Pakistan me "Geo Kahani" channel
 2. Domain (`kahanitv.com` / `.in`) aur Play Store / App Store pe naam check karo.
 3. Pasand aaye to trademark file kar do (individual/startup ke liye fee kam hai).
 
-Andar ke naam (Worker `sapnareel`, D1 `sapnareel`, address `sapnareel.docbrisk.com`, cookies, Razorpay `notes.product`)
+Andar ke naam (Worker `sapnareel`, D1 `sapnareel`, purana address `sapnareel.docbrisk.com` (naya `kahanitv.docbrisk.com`; dono chalte hain), cookies, Razorpay `notes.product`)
 jaan-boojh ke nahi badle: unhe badalne se deploy, purane login aur payment matching toot jaate.
 Dikhne wala naam: `public/index.html`, `public/manifest.webmanifest`, `public/policies.js`, emails (`src/login.js`, `src/auth.js`).
