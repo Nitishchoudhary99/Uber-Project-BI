@@ -21,20 +21,20 @@
   // Workers AI: script (LLM), images (Flux) and narration (MeloTTS).
   "ai": { "binding": "AI" },
 
-  // Story + scene metadata. Run `npx wrangler d1 create sapnareel` and paste the id here.
+  // Users, payments, stories (and story media while R2 is off). Made with `npx wrangler d1 create sapnareel`.
   "d1_databases": [
-    { "binding": "DB", "database_name": "sapnareel", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
+    { "binding": "DB", "database_name": "sapnareel", "database_id": "3e5f25a3-3034-4fc0-baa1-a466f2b44432" }
   ],
 
-  // Images and audio. Run `npx wrangler r2 bucket create sapnareel-media`.
-  "r2_buckets": [
-    { "binding": "MEDIA", "bucket_name": "sapnareel-media" }
-  ],
+  // Pictures and audio are stored in D1 for now (src/media.js). To use R2 instead (better once there
+  // are many stories): enable R2 in the Cloudflare dashboard, run
+  // `npx wrangler r2 bucket create sapnareel-media`, then add here:
+  //   "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "sapnareel-media" }],
 
   "vars": {
     "MOCK_AI": "0",
-    // Comma-separated emails with full access, no pass needed, admin dashboard at #/admin.
-    "ADMIN_EMAILS": "",
+    // ADMIN_EMAILS (comma-separated emails with full access and the #/admin dashboard) is set as a
+    // secret, so it stays out of this public repo:  npx wrangler secret put ADMIN_EMAILS
     // Stories one user may create per 24 hours (protects the AI budget).
     "DAILY_STORY_LIMIT": "5",
     // Password hashing cost; 30000 fits the free plan's CPU limit. Paid plan: 100000.
@@ -60,10 +60,7 @@
     "mock": {
       "vars": { "MOCK_AI": "1", "ADMIN_EMAILS": "admin@example.com", "DAILY_STORY_LIMIT": "5", "PBKDF2_ITERATIONS": "30000", "MAIL_FROM": "", "SUPPORT_EMAIL": "support@example.com" },
       "d1_databases": [
-        { "binding": "DB", "database_name": "sapnareel", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
-      ],
-      "r2_buckets": [
-        { "binding": "MEDIA", "bucket_name": "sapnareel-media" }
+        { "binding": "DB", "database_name": "sapnareel", "database_id": "3e5f25a3-3034-4fc0-baa1-a466f2b44432" }
       ]
     }
   }

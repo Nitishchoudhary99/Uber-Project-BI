@@ -92,3 +92,11 @@ CREATE TABLE IF NOT EXISTS scenes (
 
 CREATE INDEX IF NOT EXISTS idx_stories_status_created ON stories (status, created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_stories_user ON stories (user_id, created_at DESC);
+
+-- Story pictures + narration when no R2 bucket is bound (see src/media.js).
+CREATE TABLE IF NOT EXISTS media (
+  key TEXT PRIMARY KEY,
+  type TEXT NOT NULL,
+  data BLOB NOT NULL,
+  created_at INTEGER NOT NULL
+);

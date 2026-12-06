@@ -38,9 +38,9 @@ npx wrangler login                          # browser me Cloudflare login
 npx wrangler d1 create sapnareel            # output me "database_id" aayega
 # ↑ us id ko wrangler.jsonc me dono jagah REPLACE_WITH_YOUR_D1_ID ki jagah paste karo
 
-npx wrangler r2 bucket create sapnareel-media
-# (Pehli baar R2 dashboard me "enable" karna pad sakta hai; card maang sakta hai,
-#  free limit ke andar charge nahi hota.)
+# R2 (optional): pictures/awaaz abhi D1 me save hote hain (src/media.js), isliye R2 ke bina bhi chalta hai.
+# Baad me R2 chahiye to: Dashboard me R2 enable karo, `npx wrangler r2 bucket create sapnareel-media`,
+# aur wrangler.jsonc me r2_buckets wali line uncomment karo.
 
 npm run db:init                             # D1 me saari tables banao
 ```
@@ -49,6 +49,7 @@ npm run db:init                             # D1 me saari tables banao
 
 ```bash
 openssl rand -hex 32 | npx wrangler secret put SESSION_SECRET    # login cookies sign karta hai (zaroori)
+npx wrangler secret put ADMIN_EMAILS             # aapka email (admin dashboard); secret hai taaki public repo me na dikhe
 npx wrangler secret put RAZORPAY_KEY_ID          # rzp_test_... (pehle test) ya rzp_live_...
 npx wrangler secret put RAZORPAY_KEY_SECRET      # Razorpay Dashboard → Account & Settings → API Keys
 npx wrangler secret put RAZORPAY_WEBHOOK_SECRET  # neeche webhook step me jo text rakhoge, wahi
@@ -57,7 +58,7 @@ npx wrangler secret put RESEND_API_KEY           # optional: "password bhool gay
 
 ### `wrangler.jsonc` me apni details
 
-- `ADMIN_EMAILS`: aapka email → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
+- `ADMIN_EMAILS` (secret, upar dekho): aapka email → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
 - `BUSINESS_NAME`, `SUPPORT_EMAIL`, `SUPPORT_PHONE`, `BUSINESS_ADDRESS`: Contact/Terms/Refund pages pe dikhte hain.
 - `MAIL_FROM`: password-reset email ka sender (Resend me verified domain), jaise `SapnaReel <no-reply@docbrisk.com>`.
 - `DAILY_STORY_LIMIT`: ek user din me kitni stories bana sakta hai (default 5).

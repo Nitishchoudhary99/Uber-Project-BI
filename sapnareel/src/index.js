@@ -1,4 +1,4 @@
-// SapnaReel API: Cloudflare Worker + Workers AI + D1 + R2.
+// SapnaReel API: Cloudflare Worker + Workers AI + D1 (+ R2 for media, optional: see media.js).
 // Accounts live in src/auth.js, Razorpay passes in src/billing.js.
 //
 // Flow (the browser drives it step by step, so every request stays small and
@@ -12,6 +12,7 @@
 import { json, httpError, isMock, clamp, readJson } from "./util.js";
 import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { routeBilling, paymentsMode } from "./billing.js";
+import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
 
 const TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
@@ -232,7 +233,7 @@ async function renderScene(env, id, idx) {
 
   if (isMock(env)) {
     imageKey = `${id}/${idx}.svg`;
-    await env.MEDIA.put(imageKey, mockImage(scene.narration, idx), { httpMetadata: { contentType: "image/svg+xml" } });
+    await putMedia(env, imageKey, mockImage(scene.narration, idx), "image/svg+xml");
   } else {
     const img = await env.AI.run(IMAGE_MODEL, {
       prompt: `${scene.image_prompt}. Style: ${story.style}. Cinematic film still, widescreen composition, dramatic lighting, highly detailed, no text.`,
@@ -240,13 +241,13 @@ async function renderScene(env, id, idx) {
     });
     if (!img?.image) throw httpError(502, "Image model returned no image");
     imageKey = `${id}/${idx}.jpg`;
-    await env.MEDIA.put(imageKey, base64ToBytes(img.image), { httpMetadata: { contentType: "image/jpeg" } });
+    await putMedia(env, imageKey, base64ToBytes(img.image), "image/jpeg");
 
     if (story.voice === "ai") {
       const tts = await env.AI.run(TTS_MODEL, { prompt: scene.narration, lang: "en" });
       if (!tts?.audio) throw httpError(502, "Voice model returned no audio");
       audioKey = `${id}/${idx}.mp3`;
-      await env.MEDIA.put(audioKey, base64ToBytes(tts.audio), { httpMetadata: { contentType: "audio/mpeg" } });
+      await putMedia(env, audioKey, base64ToBytes(tts.audio), "audio/mpeg");
     }
   }
 
@@ -265,42 +266,12 @@ async function finishStory(env, id) {
 
 async function deleteStory(env, id, user) {
   await requireOwner(env, id, user);
-  let cursor;
-  do {
-    const page = await env.MEDIA.list({ prefix: `${id}/`, cursor });
-    if (page.objects.length) await env.MEDIA.delete(page.objects.map((o) => o.key));
-    cursor = page.truncated ? page.cursor : undefined;
-  } while (cursor);
+  await deleteMediaPrefix(env, `${id}/`);
   await env.DB.batch([
     env.DB.prepare("DELETE FROM scenes WHERE story_id = ?").bind(id),
     env.DB.prepare("DELETE FROM stories WHERE id = ?").bind(id),
   ]);
   return json({ deleted: id });
-}
-
-// ---------- Media (R2) ----------
-
-async function serveMedia(request, env, key) {
-  if (!key || key.includes("..")) throw httpError(400, "Bad key");
-  const obj = await env.MEDIA.get(key, { range: request.headers });
-  if (!obj) throw httpError(404, "Media not found");
-
-  const headers = new Headers();
-  obj.writeHttpMetadata(headers);
-  headers.set("etag", obj.httpEtag);
-  headers.set("accept-ranges", "bytes");
-  headers.set("cache-control", "public, max-age=31536000, immutable");
-
-  let status = 200;
-  if (request.headers.has("range") && obj.range) {
-    const r = obj.range;
-    const start = r.suffix != null ? obj.size - r.suffix : (r.offset ?? 0);
-    const length = r.suffix != null ? r.suffix : (r.length ?? obj.size - start);
-    headers.set("content-range", `bytes ${start}-${start + length - 1}/${obj.size}`);
-    headers.set("content-length", String(length));
-    status = 206;
-  }
-  return new Response(obj.body, { status, headers });
 }
 
 // ---------- Helpers ----------
