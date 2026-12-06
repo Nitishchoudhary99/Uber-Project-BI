@@ -35,9 +35,18 @@ const DEFAULT_DAILY_STORY_LIMIT = 5; // per user, protects the AI budget; set DA
 const MIN_SCENES = 3;
 const MAX_SCENES = 10;
 
+// The app moved from sapnareel.docbrisk.com to kahanitv.docbrisk.com. Pages on the old address redirect;
+// /api and /media keep answering there so logins in progress and payment webhooks don't break.
+const OLD_HOSTS = ["sapnareel.docbrisk.com"];
+const NEW_ORIGIN = "https://kahanitv.docbrisk.com";
+
 export default {
   async fetch(request, rawEnv, ctx) {
     const url = new URL(request.url);
+    if (OLD_HOSTS.includes(url.hostname) && (request.method === "GET" || request.method === "HEAD")
+      && !url.pathname.startsWith("/api/") && !url.pathname.startsWith("/media/") && url.pathname !== "/sw.js") {
+      return new Response(null, { status: 301, headers: { location: NEW_ORIGIN + url.pathname + url.search, "cache-control": "no-store" } });
+    }
     try {
       if (!url.pathname.startsWith("/api/") && !url.pathname.startsWith("/media/")) return rawEnv.ASSETS.fetch(request);
       if (url.pathname.startsWith("/api/")) await ensureSchema(rawEnv);

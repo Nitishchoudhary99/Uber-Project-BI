@@ -1,15 +1,33 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v13";
+const SHELL_CACHE = "sapnareel-shell-v14";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/account.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
 
+// The app moved to kahanitv.docbrisk.com. On the old address this worker clears its caches,
+// sends open tabs (and the installed app) to the new address and removes itself.
+const NEW_ORIGIN = "https://kahanitv.docbrisk.com";
+const MOVED = self.location.hostname === "sapnareel.docbrisk.com";
+
 self.addEventListener("install", (event) => {
+  if (MOVED) return self.skipWaiting();
   event.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
+  if (MOVED) {
+    event.waitUntil((async () => {
+      await Promise.all((await caches.keys()).map((k) => caches.delete(k)));
+      await self.clients.claim();
+      for (const c of await self.clients.matchAll({ type: "window", includeUncontrolled: true })) {
+        const u = new URL(c.url);
+        c.navigate(NEW_ORIGIN + u.pathname + u.search + u.hash).catch(() => {});
+      }
+      await self.registration.unregister();
+    })());
+    return;
+  }
   const keep = [SHELL_CACHE, MEDIA_CACHE, API_CACHE];
   event.waitUntil(
     caches.keys()
@@ -20,7 +38,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const req = event.request;
-  if (req.method !== "GET") return;
+  if (MOVED || req.method !== "GET") return; // old address: let the server redirect
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 

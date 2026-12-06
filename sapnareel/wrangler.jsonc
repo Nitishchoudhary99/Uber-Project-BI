@@ -17,10 +17,11 @@
   "triggers": { "crons": ["17 2 * * *"] },
 
   // PWA frontend (public/) is served as static assets; /api and /media go to the Worker.
+  // "/" and "/index.html" also go to the Worker so the old address can redirect to the new one.
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/media/*"]
+    "run_worker_first": ["/api/*", "/media/*", "/", "/index.html"]
   },
 
   // Workers AI: script (LLM), images (Flux) and narration (MeloTTS).
