@@ -1,5 +1,6 @@
 // SapnaReel frontend: a small hash router.
 //   #/             home (open to everyone)
+//   #/reels[/:id]  swipe-up feed of story videos (everyone; a 15 s taste without a pass)
 //   #/watch/:id    player            (login + pass)
 //   #/create       create a story    (login + pass)
 //   #/login #/signup #/forgot #/reset/:token
@@ -11,6 +12,7 @@ import { state, api, app, esc, mediaUrl, goAfter } from "/lib.js";
 import { MOODS } from "/music.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
+import { startOneTap } from "/onetap.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
 let activePlayer = null;
@@ -27,6 +29,15 @@ async function init() {
   renderAccountArea();
   await refreshMe();
   route();
+  // Logged-out visitors: Google's one-tap "Continue as …" (fastest sign-up), not on the login pages.
+  if (!/^#\/(login|signup)/.test(location.hash)) {
+    startOneTap((user, isNew) => {
+      state.me = user;
+      refreshMe();
+      if (isNew && !user.has_access) location.hash = "#/plans";
+      else route();
+    });
+  }
 }
 
 // "Install app" button, shown when the browser offers PWA installation.
@@ -58,6 +69,7 @@ function route() {
   const [, section, id, extra] = path.split("/");
   const views = {
     watch: () => watchView(id, extra),
+    reels: () => reelsView(id),
     create: createView,
     login: () => authView("login", id && decodeURIComponent(id)),
     signup: () => authView("signup"),
@@ -75,6 +87,8 @@ function route() {
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };
   (views[section] || homeView)();
+  document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === (section || "home") ||
+    (a.dataset.tab === "account" && ["login", "signup", "plans", "account"].includes(section))));
   window.scrollTo(0, 0);
 }
 
@@ -128,6 +142,7 @@ async function homeView() {
         <p>${esc(hero.idea)}</p>
         <div class="actions">
           <a class="btn btn-primary" href="#/watch/${hero.id}">▶ Play</a>
+          <a class="btn" href="#/reels">▶ Reels</a>
           ${me && me.has_access ? "" : cta.replace("btn-primary", "")}
         </div>
       </div>
@@ -425,4 +440,166 @@ async function deleteStory(story) {
   } catch (err) {
     if (!err.redirected) alert(err.message);
   }
+}
+
+// ---------- Reels (#/reels, #/reels/:id): swipe up for the next story ----------
+
+const PREVIEW_SECONDS = 15; // without a pass: a taste of each video, then the ₹1 offer
+let soundOn = false;
+
+async function reelsView(startId) {
+  app().innerHTML = `<p class="hint">Loading…</p>`;
+  let stories;
+  try {
+    stories = await api("/api/stories");
+  } catch (err) {
+    app().innerHTML = `<div class="empty"><h1>Can't load reels</h1><p>${esc(err.message)}</p></div>`;
+    return;
+  }
+  if (!stories.length) {
+    app().innerHTML = `<div class="empty"><h1>No reels yet</h1><p>Create the first story.</p><a class="btn btn-primary" href="#/create">+ Create a story</a></div>`;
+    return;
+  }
+  // Stories with a video first (they play right here), newest first within each group.
+  stories.sort((a, b) => (!!b.video_key - !!a.video_key) || b.created_at - a.created_at);
+  const start = Math.max(0, stories.findIndex((s) => s.id === startId));
+  const canWatch = !!state.me?.has_access;
+  const gate = !state.me
+    ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
+    : `<a class="btn btn-primary" href="#/plans">${state.me.trial_used ? "Turn on autopay" : "Start your ₹1 trial"}</a>`;
+
+  document.body.classList.add("reels-mode");
+  app().innerHTML = `
+    <section class="reels" id="reels" aria-label="Reels. Swipe up for the next story.">
+      ${stories.map((s) => `
+        <article class="reel" data-id="${s.id}">
+          <div class="reel-bg" style="background-image:url('${mediaUrl(s.cover_key)}')"></div>
+          ${s.video_key
+            ? `<video class="reel-media" playsinline loop muted preload="none" poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
+               <div class="reel-paused" hidden>▶</div>`
+            : `<a class="reel-media reel-still" href="#/watch/${s.id}" style="background-image:url('${mediaUrl(s.cover_key)}')">
+                 <span class="reel-play">▶ Play story</span></a>`}
+          <div class="reel-info">
+            <strong>${esc(s.title)}</strong>
+            <p>${esc(s.idea)}</p>
+            <span>by ${esc(s.author)} · ${s.scene_count} scenes · ${esc(MOODS[s.mood] || "")}</span>
+          </div>
+          <div class="reel-side">
+            ${s.video_key ? `<button class="reel-btn" data-act="sound" aria-label="Sound">${soundOn ? "🔊" : "🔇"}</button>` : ""}
+            <a class="reel-btn" href="#/watch/${s.id}" aria-label="Open full player">⤢</a>
+            <button class="reel-btn" data-act="share" aria-label="Share">↗</button>
+          </div>
+          ${s.video_key ? `<div class="reel-progress"><i></i></div>` : ""}
+          ${canWatch ? "" : `<div class="reel-gate" hidden><p>Enjoying it? Watch every story in full.</p>${gate}</div>`}
+        </article>`).join("")}
+    </section>`;
+
+  const feed = document.getElementById("reels");
+  const reels = [...feed.querySelectorAll(".reel")];
+  fitReels();
+  let active = null;
+
+  const videoOf = (reel) => reel?.querySelector("video");
+  const load = (reel) => {
+    const v = videoOf(reel);
+    if (v && !v.src) {
+      v.src = v.dataset.src;
+      v.preload = "auto";
+    }
+  };
+  const play = (reel) => {
+    const v = videoOf(reel);
+    if (!v) return;
+    v.muted = !soundOn;
+    v.play().then(() => (reel.querySelector(".reel-paused").hidden = true)).catch(() => {
+      reel.querySelector(".reel-paused").hidden = false; // the browser wants a tap first
+    });
+  };
+  const activate = (reel) => {
+    if (active === reel) return;
+    if (active) videoOf(active)?.pause();
+    active = reel;
+    load(reel);
+    load(reel.nextElementSibling); // the next one starts loading early, so swiping is instant
+    play(reel);
+    history.replaceState(null, "", `#/reels/${reel.dataset.id}`);
+  };
+  const observer = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting && e.intersectionRatio >= 0.6) activate(e.target);
+  }, { root: feed, threshold: [0.6] });
+  reels.forEach((r) => observer.observe(r));
+
+  reels.forEach((reel) => {
+    const v = videoOf(reel);
+    if (!v) return;
+    const bar = reel.querySelector(".reel-progress i");
+    const gateEl = reel.querySelector(".reel-gate");
+    v.addEventListener("timeupdate", () => {
+      if (v.duration) bar.style.width = `${(v.currentTime / v.duration) * 100}%`;
+      if (gateEl && v.currentTime >= PREVIEW_SECONDS) {
+        v.pause();
+        gateEl.hidden = false;
+      }
+    });
+    v.addEventListener("click", () => {
+      if (gateEl && !gateEl.hidden) return;
+      if (v.paused) play(reel);
+      else {
+        v.pause();
+        reel.querySelector(".reel-paused").hidden = false;
+      }
+    });
+    reel.querySelector(".reel-paused").addEventListener("click", () => play(reel));
+  });
+
+  feed.addEventListener("click", async (e) => {
+    const btn = e.target.closest("[data-act]");
+    if (!btn) return;
+    const reel = btn.closest(".reel");
+    if (btn.dataset.act === "sound") {
+      soundOn = !soundOn;
+      feed.querySelectorAll('[data-act="sound"]').forEach((b) => (b.textContent = soundOn ? "🔊" : "🔇"));
+      if (videoOf(active)) videoOf(active).muted = !soundOn;
+      if (reel === active && videoOf(reel)?.paused) play(reel);
+    } else if (btn.dataset.act === "share") {
+      const story = stories.find((s) => s.id === reel.dataset.id);
+      const url = `${location.origin}/#/reels/${story.id}`;
+      if (navigator.share) navigator.share({ title: story.title, url }).catch(() => {});
+      else navigator.clipboard?.writeText(url).then(() => { btn.textContent = "✓"; setTimeout(() => (btn.textContent = "↗"), 1500); });
+    }
+  });
+
+  const onKey = (e) => {
+    if (e.target.closest("input, textarea, select")) return;
+    const i = reels.indexOf(active);
+    if (e.key === "ArrowDown" || e.key === "j") { e.preventDefault(); reels[Math.min(reels.length - 1, i + 1)]?.scrollIntoView({ behavior: "smooth" }); }
+    if (e.key === "ArrowUp" || e.key === "k") { e.preventDefault(); reels[Math.max(0, i - 1)]?.scrollIntoView({ behavior: "smooth" }); }
+    if (e.key === " " && videoOf(active)) { e.preventDefault(); videoOf(active).click(); }
+    if (e.key === "m") active?.querySelector('[data-act="sound"]')?.click();
+  };
+  document.addEventListener("keydown", onKey);
+  window.addEventListener("resize", fitReels);
+
+  reels[start].scrollIntoView({ block: "start" });
+  activate(reels[start]);
+
+  activePlayer = {
+    destroy() {
+      observer.disconnect();
+      document.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", fitReels);
+      feed.querySelectorAll("video").forEach((v) => { v.pause(); v.removeAttribute("src"); v.load(); });
+      document.body.classList.remove("reels-mode");
+    },
+  };
+}
+
+/** Reels fill the screen between the top bar and the bottom tab bar. */
+function fitReels() {
+  const feed = document.getElementById("reels");
+  if (!feed) return;
+  const top = feed.getBoundingClientRect().top + window.scrollY;
+  const tabbar = document.querySelector(".tabbar");
+  const bottom = tabbar && getComputedStyle(tabbar).display !== "none" ? tabbar.offsetHeight : 0;
+  feed.style.height = `${Math.max(320, window.innerHeight - top - bottom)}px`;
 }

@@ -5,9 +5,13 @@
 //      https://<your-app>/api/auth/google/callback
 //      GET /api/auth/google?signup=1   -> Google -> /api/auth/google/callback -> #/signed-in/<ok|new>
 //
+//    Google One Tap: the page shows Google's "Continue as …" prompt (accounts.google.com/gsi/client) and
+//    sends its ID token here; we check its signature against Google's public keys.
+//      POST /api/auth/google/one-tap { credential }   (needs https://<your-app> under Authorized JavaScript origins)
+//
 // 2. Email OTP: a 6-digit code by email through Resend (RESEND_API_KEY + MAIL_FROM, free tier).
 //      POST /api/auth/otp/send   { email }
-//      POST /api/auth/otp/verify { email, code, name? }  -> { need_name } for a new email
+//      POST /api/auth/otp/verify { email, code, name? }  (a new email is signed up at once)
 //    Test mode (MOCK_AI=1) without Resend: no email is sent and the code is 123456.
 //
 // Both log in to the account with that email, or make one.
@@ -34,6 +38,7 @@ function google(env) {
   return {
     auth: base ? `${base}/auth` : "https://accounts.google.com/o/oauth2/v2/auth",
     token: base ? `${base}/token` : "https://oauth2.googleapis.com/token",
+    certs: base ? `${base}/certs` : "https://www.googleapis.com/oauth2/v3/certs",
   };
 }
 
@@ -41,6 +46,7 @@ export async function routeLogin(request, env, path) {
   const m = request.method;
   if (m === "GET" && path === "/api/auth/google") return googleStart(request, env);
   if (m === "GET" && path === "/api/auth/google/callback") return googleCallback(request, env);
+  if (m === "POST" && path === "/api/auth/google/one-tap") return googleOneTap(request, env);
   if (m === "POST" && path === "/api/auth/otp/send") return otpSend(request, env);
   if (m === "POST" && path === "/api/auth/otp/verify") return otpVerify(request, env);
   throw httpError(404, "Not found");
@@ -55,9 +61,15 @@ async function userForEmail(env, email, name) {
   const now = Date.now();
   const made = await env.DB.prepare(
     "INSERT INTO users (email, name, pw_hash, pw_changed_at, created_at) VALUES (?, ?, '', ?, ?) ON CONFLICT (email) DO NOTHING RETURNING *"
-  ).bind(email, String(name || email.split("@")[0]).trim().slice(0, 80), now, now).first();
+  ).bind(email, String(name || nameFromEmail(email)).trim().slice(0, 80), now, now).first();
   // Two logins at the same moment: the other one made the account.
   return made ? { user: made, created: true } : { user: await env.DB.prepare("SELECT * FROM users WHERE email = ?").bind(email).first(), created: false };
+}
+
+/** "ravi.kumar99@x.com" -> "Ravi Kumar": a starting name, changeable on the account page. */
+function nameFromEmail(email) {
+  const words = email.split("@")[0].replace(/[0-9]+/g, " ").split(/[._\-+\s]+/).filter(Boolean).slice(0, 2);
+  return words.map((w) => w[0].toUpperCase() + w.slice(1)).join(" ") || "Friend";
 }
 
 // ---------- Google ----------
@@ -155,6 +167,65 @@ async function googleCallback(request, env) {
   return go(`#/signed-in/${created ? "new" : "ok"}`, [await loginCookie(env, request, user)]);
 }
 
+// ---------- Google One Tap ----------
+
+const RS256 = { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" };
+let googleKeys = { until: 0, keys: null };
+
+async function googleCerts(env) {
+  if (googleKeys.keys && googleKeys.until > Date.now()) return googleKeys.keys;
+  const res = await fetch(google(env).certs).catch(() => null);
+  if (!res || !res.ok) throw httpError(502, "Could not reach Google. Please try again.");
+  const keys = Object.fromEntries(((await res.json()).keys || []).map((k) => [k.kid, k]));
+  const maxAge = Number(/max-age=(\d+)/.exec(res.headers.get("cache-control") || "")?.[1]) || 3600;
+  googleKeys = { until: Date.now() + maxAge * 1000, keys };
+  return keys;
+}
+
+const b64urlBytes = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), (c) => c.charCodeAt(0));
+
+/** Checks a Google ID token (signature, audience, issuer, expiry); returns its claims. */
+async function verifyGoogleIdToken(env, token) {
+  const parts = String(token || "").split(".");
+  if (parts.length !== 3) throw httpError(400, "Google login failed. Please try again.");
+  let header;
+  let claims;
+  try {
+    header = JSON.parse(new TextDecoder().decode(b64urlBytes(parts[0])));
+    claims = JSON.parse(new TextDecoder().decode(b64urlBytes(parts[1])));
+  } catch {
+    throw httpError(400, "Google login failed. Please try again.");
+  }
+  if (header.alg !== "RS256") throw httpError(401, "Google login failed.");
+  let jwk = (await googleCerts(env))[header.kid];
+  if (!jwk) {
+    googleKeys = { until: 0, keys: null }; // Google may have just rotated its keys
+    jwk = (await googleCerts(env))[header.kid];
+  }
+  if (!jwk) throw httpError(401, "Google login failed. Please try again.");
+  const key = await crypto.subtle.importKey("jwk", { kty: jwk.kty, n: jwk.n, e: jwk.e, alg: "RS256", ext: true }, RS256, false, ["verify"]);
+  const ok = await crypto.subtle.verify(RS256, key, b64urlBytes(parts[2]), new TextEncoder().encode(`${parts[0]}.${parts[1]}`));
+  if (!ok) throw httpError(401, "Google login failed.");
+  const now = Date.now() / 1000;
+  const issOk = claims.iss === "https://accounts.google.com" || claims.iss === "accounts.google.com";
+  if (!issOk || claims.aud !== googleId(env) || !(claims.exp > now) || (claims.nbf && claims.nbf > now + 300)) {
+    throw httpError(401, "Google login failed or expired. Please try again.");
+  }
+  return claims;
+}
+
+async function googleOneTap(request, env) {
+  if (!googleLoginReady(env)) throw httpError(503, "Google login is not set up yet.");
+  await rateLimit(env, `google:${clientIp(request)}`, 30, 900);
+  const body = await readJson(request);
+  const claims = await verifyGoogleIdToken(env, body.credential);
+  if (!claims.email || !(claims.email_verified === true || claims.email_verified === "true")) {
+    throw httpError(400, "Your Google account has no verified email. Please use another way to log in.");
+  }
+  const { user, created } = await userForEmail(env, cleanEmail(claims.email), claims.name);
+  return json({ user: userOut(env, user), created }, created ? 201 : 200, { "set-cookie": await loginCookie(env, request, user) });
+}
+
 // ---------- Email OTP ----------
 
 const codeHash = (env, email, code) => hmacHex(sessionSecret(env), `email-otp:${email}:${code}`);
@@ -230,9 +301,7 @@ async function otpVerify(request, env) {
     throw httpError(400, "That code is not right. Check the email and try again.");
   }
 
-  const existing = await env.DB.prepare("SELECT id FROM users WHERE email = ?").bind(email).first();
   const name = String(body.name || "").trim();
-  if (!existing && !name) return json({ need_name: true, email }); // the code stays valid for the next step
 
   // Used once: delete it, and only the request that deleted it goes on.
   const used = await env.DB.prepare("DELETE FROM email_otps WHERE email = ? AND code_hash = ? RETURNING email").bind(email, row.code_hash).first();

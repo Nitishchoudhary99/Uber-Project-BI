@@ -100,11 +100,7 @@ function quickView(mode, message) {
         <button class="btn btn-primary btn-block" type="submit" id="verify-code">Verify &amp; continue</button>
         <p class="auth-switch"><a href="#" id="change-mail">Change email</a> · <button type="button" class="link-btn" id="resend-code" disabled>Resend code</button></p>
       </form>
-      <form id="name-form" novalidate hidden>
-        <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="80" required></div>
-        <p class="form-error" id="name-error" role="alert" hidden></p>
-        <button class="btn btn-primary btn-block" type="submit">Continue</button>
-      </form>` : ""}
+` : ""}
       <p class="auth-switch" id="other-ways">Other ways: ${others}</p>
     </section>`;
   if (cfg.email_otp) bindEmailCode();
@@ -157,17 +153,8 @@ function bindEmailCode() {
     }
   };
 
-  const verify = async (name) => {
-    const out = await api("/api/auth/otp/verify", { method: "POST", body: { email, code, ...(name ? { name } : {}) } });
-    if (out.need_name) {
-      $("code-form").hidden = true;
-      $("other-ways").hidden = true;
-      $("google-btn")?.setAttribute("hidden", "");
-      document.querySelector(".auth .or")?.setAttribute("hidden", "");
-      $("name-form").hidden = false;
-      $("name").focus();
-      return;
-    }
+  const verify = async () => {
+    const out = await api("/api/auth/otp/verify", { method: "POST", body: { email, code } });
     clearInterval(timer);
     loggedIn(out.user, !!out.created);
   };
@@ -202,16 +189,6 @@ function bindEmailCode() {
     } finally {
       $("verify-code").disabled = false;
       $("verify-code").textContent = "Verify & continue";
-    }
-  });
-  $("name-form").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const name = $("name").value.trim();
-    if (!name) return showError("name-error", "Please enter your name.");
-    try {
-      await verify(name);
-    } catch (err) {
-      showError("name-error", err.message);
     }
   });
   $("mail").focus();
@@ -336,11 +313,6 @@ function phoneView(mode) {
         <button class="btn btn-primary btn-block" type="submit" id="verify-otp">Verify &amp; continue</button>
         <p class="auth-switch"><a href="#" id="change-number">Change number</a> · <button type="button" class="link-btn" id="resend" disabled>Resend OTP</button></p>
       </form>
-      <form id="name-form" novalidate hidden>
-        <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="80" required></div>
-        <p class="form-error" id="name-error" role="alert" hidden></p>
-        <button class="btn btn-primary btn-block" type="submit">Continue</button>
-      </form>
       <div id="recaptcha"></div>
       <p class="auth-switch" id="email-link">${state.config.google_login || state.config.email_otp
         ? `<a href="#/${signup ? "signup" : "login"}">Use Google or email instead</a>`
@@ -414,15 +386,8 @@ function phoneView(mode) {
     }
   };
 
-  const finish = async (name) => {
-    const out = await api("/api/auth/phone", { method: "POST", body: { id_token: idToken, ...(name ? { name } : {}) } });
-    if (out.need_name) {
-      $("otp-form").hidden = true;
-      $("email-link").hidden = true;
-      $("name-form").hidden = false;
-      $("name").focus();
-      return;
-    }
+  const finish = async () => {
+    const out = await api("/api/auth/phone", { method: "POST", body: { id_token: idToken } });
     if (!test && firebase) firebase.lib.signOut(firebase.auth).catch(() => {}); // our own cookie keeps the login
     clearInterval(resendTimer);
     loggedIn(out.user, !!out.created);
@@ -464,16 +429,6 @@ function phoneView(mode) {
     } finally {
       $("verify-otp").disabled = false;
       $("verify-otp").textContent = "Verify & continue";
-    }
-  });
-  $("name-form").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const name = $("name").value.trim();
-    if (!name) return showError("name-error", "Please enter your name.");
-    try {
-      await finish(name);
-    } catch (err) {
-      showError("name-error", err.message);
     }
   });
   $("phone").focus();
@@ -703,7 +658,7 @@ export async function accountView() {
     <section class="account">
       <h1>Your account</h1>
       <div class="account-card">
-        <div><span class="hint">Name</span><strong>${esc(me.name)}</strong></div>
+        <div><span class="hint">Name</span><strong>${esc(me.name)} <button type="button" class="link-btn small" id="edit-name">Edit</button></strong></div>
         <div><span class="hint">${me.phone ? "Mobile" : "Email"}</span><strong>${esc(me.phone || me.email)}</strong></div>
         <div><span class="hint">Pass</span><strong class="${me.has_access ? "ok" : ""}">${passText}</strong></div>
       </div>
@@ -733,6 +688,17 @@ export async function accountView() {
           </tbody></table></div>` : `<p class="hint">No payments yet.</p>`}
     </section>`;
   document.getElementById("logout").addEventListener("click", logout);
+  document.getElementById("edit-name").addEventListener("click", async () => {
+    const name = prompt("Your name", me.name);
+    if (!name || !name.trim() || name.trim() === me.name) return;
+    try {
+      state.me = (await api("/api/auth/profile", { method: "POST", body: { name } })).user;
+      renderAccountArea();
+      accountView();
+    } catch (err) {
+      alert(err.message);
+    }
+  });
   document.getElementById("cancel-autopay")?.addEventListener("click", async (e) => {
     if (!confirm("Cancel autopay? No more automatic debits. The days you already paid for stay active.")) return;
     e.currentTarget.disabled = true;
@@ -923,6 +889,7 @@ const SETUP_STEPS = [
     how: (o) => `Google Cloud console → your ERP project → <b>APIs &amp; Services → Credentials</b> → the ERP's
       <i>OAuth 2.0 Client ID</i>. Under <b>Authorized redirect URIs</b> add both:
       ${copyRow(`${o}/api/auth/google/callback`)}${copyRow(`${o}/api/admin/drive/callback`)}
+      Under <b>Authorized JavaScript origins</b> add (for one-tap sign-up): ${copyRow(o)}
       Save, then copy that client's <b>Client ID</b> and <b>Client secret</b> below.
       On the <b>OAuth consent screen</b> (Audience) the status must be <b>In production</b>.`,
   },

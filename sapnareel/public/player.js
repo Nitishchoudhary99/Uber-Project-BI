@@ -55,6 +55,20 @@ export class Player {
     };
     document.addEventListener("keydown", this.onKey);
 
+    // Easy on phones: tap the picture to pause / play, swipe left / right for the next / previous scene.
+    this.stage.addEventListener("click", (e) => {
+      if (e.target.closest("button, a")) return;
+      if (this.index >= 0 && this.overlay.hidden) this.toggle();
+    });
+    let x0 = null;
+    this.stage.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    this.stage.addEventListener("touchend", (e) => {
+      if (x0 == null || this.index < 0) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      x0 = null;
+      if (Math.abs(dx) > 50) root.querySelector(dx < 0 ? "#next" : "#prev").click();
+    });
+
     if (story.scenes[0]) this.showImage(0, false);
   }
 

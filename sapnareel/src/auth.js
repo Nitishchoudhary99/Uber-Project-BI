@@ -2,7 +2,8 @@
 // Same approach as SmartTrader: PBKDF2 password hashes, an HMAC-signed
 // stateless session, D1 rate limits, and password reset mails through Resend.
 //
-//   POST /api/auth/phone   { id_token, name? }  Firebase ID token after the OTP; { need_name } for a new number
+//   POST /api/auth/phone   { id_token, name? }  Firebase ID token after the OTP (a new number is signed up at once)
+//   POST /api/auth/profile { name }             change your name
 //   POST /api/auth/phone/test-token { phone, code }  test mode only (OTP 123456)
 //   GET  /api/auth/google, POST /api/auth/otp/send|verify   Google login and email OTP: see login.js
 //   POST /api/auth/signup  { name, email, password }
@@ -150,6 +151,7 @@ export async function routeAuth(request, env, path) {
   if (path === "/api/auth/phone/test-token") return phoneTestToken(request, env);
   if (path === "/api/auth/signup") return signup(request, env);
   if (path === "/api/auth/login") return login(request, env);
+  if (path === "/api/auth/profile") return profile(request, env);
   if (path === "/api/auth/logout") return json({ ok: true }, 200, { "set-cookie": clearCookie(request) });
   if (path === "/api/auth/forgot") return forgot(request, env);
   if (path === "/api/auth/reset") return reset(request, env);
@@ -163,8 +165,8 @@ async function phoneLogin(request, env) {
   const { phone } = await verifyFirebaseToken(env, body.id_token);
   let user = await env.DB.prepare("SELECT * FROM users WHERE phone = ?").bind(phone).first();
   if (!user) {
-    const name = String(body.name || "").trim().slice(0, 80);
-    if (!name) return json({ need_name: true, phone });
+    // No extra step: a new number gets a simple name, changeable on the account page.
+    const name = String(body.name || "").trim().slice(0, 80) || `User ${phone.slice(-4)}`;
     const now = Date.now();
     user = await env.DB.prepare(
       "INSERT INTO users (phone, name, pw_hash, pw_changed_at, created_at) VALUES (?, ?, '', ?, ?) ON CONFLICT (phone) DO NOTHING RETURNING *"
@@ -182,6 +184,15 @@ async function phoneTestToken(request, env) {
   const phone = cleanPhone(body.phone);
   if (String(body.code || "").trim() !== MOCK_OTP) throw httpError(400, `Wrong OTP. In test mode the OTP is ${MOCK_OTP}.`);
   return json({ id_token: await mockIdToken(env, phone) });
+}
+
+async function profile(request, env) {
+  const user = await requireUser(env, request);
+  const body = await readJson(request);
+  const name = String(body.name || "").trim().slice(0, 80);
+  if (!name) throw httpError(400, "Please enter your name.");
+  const updated = await env.DB.prepare("UPDATE users SET name = ? WHERE id = ? RETURNING *").bind(name, user.id).first();
+  return json({ user: userOut(env, updated) });
 }
 
 async function signup(request, env) {

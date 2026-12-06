@@ -84,6 +84,7 @@ async function routeApi(request, env, url) {
       daily_limit: Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT,
       firebase: firebaseConfig(env),
       google_login: googleLoginReady(env),
+      google_client_id: googleLoginReady(env) ? env.GDRIVE_CLIENT_ID || env.GOOGLE_CLIENT_ID : null,
       email_otp: emailOtpReady(env),
       drive_video: await driveReady(env).catch(() => false),
       business_name: env.BUSINESS_NAME || "",
@@ -134,14 +135,15 @@ async function listStories(env, request) {
   const user = await currentUser(env, request);
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
-            (s.user_id = ?) AS mine,
+            s.video_key, (s.user_id = ?) AS mine,
+            (SELECT u.name FROM users u WHERE u.id = s.user_id) AS author,
             (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count
        FROM stories s
       WHERE s.status = 'ready'
       ORDER BY s.created_at DESC, s.rowid DESC
       LIMIT 200`
   ).bind(user ? user.id : -1).all();
-  return json(results.map((r) => ({ ...r, mine: !!r.mine })));
+  return json(results.map((r) => ({ ...r, mine: !!r.mine, author: String(r.author || "SapnaReel").split(" ")[0] })));
 }
 
 async function getStory(env, id) {

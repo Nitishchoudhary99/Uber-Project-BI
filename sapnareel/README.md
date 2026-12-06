@@ -91,7 +91,8 @@ Mobile OTP aur email+password neeche "Other ways" me hain.
 **Google login** — ERP wala hi Google OAuth client (`GDRIVE_CLIENT_ID` / `GDRIVE_CLIENT_SECRET` secrets):
 1. https://console.cloud.google.com → ERP wala project → **APIs & Services → Credentials** → ERP ka
    *OAuth 2.0 Client ID* (Web application) kholo.
-2. **Authorized redirect URIs** me add karo: `https://sapnareel.docbrisk.com/api/auth/google/callback` → Save.
+2. **Authorized redirect URIs** me add karo: `https://sapnareel.docbrisk.com/api/auth/google/callback`
+   aur **Authorized JavaScript origins** me `https://sapnareel.docbrisk.com` (Google One Tap ke liye) → Save.
 3. **OAuth consent screen** (Google Auth Platform → Audience): *Publishing status* **In production** hona chahiye.
    *Testing* me sirf "test users" login kar paate hain. Login ke scopes (`openid email profile`) ke liye
    Google verification nahi maangta.
@@ -104,6 +105,10 @@ Mobile OTP aur email+password neeche "Other ways" me hain.
    wo Cloudflare DNS me daalo → Verify.
 2. **API Keys → Create** → `npx wrangler secret put RESEND_API_KEY` (ya dashboard me Secret).
 3. Dashboard me Text variable `MAIL_FROM` = `SapnaReel <login@docbrisk.com>`.
+
+**Google One Tap** — site kholte hi (logged-out) Google ka "Continue as …" popup aata hai: ek tap = account ready.
+Iske liye upar wala *Authorized JavaScript origins* zaroori hai. Naam ka step nahi hai: naam Google/email se
+apne aap aata hai (`ravi.kumar99@…` → "Ravi Kumar", phone → "User 1234"); Account page pe **Edit** se badlo.
 
 Code 10 minute chalta hai, 5 galat try ke baad naya maangna padta hai, ek email pe 30 sec me ek hi code.
 Google ya code se login karne wala usi email ke purane account me hi login hota hai.
@@ -191,6 +196,12 @@ App har debit ko Razorpay ke payment id se sirf ek baar credit karta hai. Ye cre
 ### Phone pe
 
 URL kholo → browser menu → **"Add to Home screen" / "Install app"** (ya header me "Install app" button).
+Phone pe neeche tab bar hai: **Home · Reels · Create · Me**.
+
+**Reels (`#/reels`)** — Instagram jaisa feed: upar swipe = agli story, video apne aap chalta hai (pehle mute,
+🔊 dabao to awaaz), tap = pause/play, ⤢ = full player, ↗ = share. Agla video pehle se load hota hai.
+Bina pass wale ko har video ke 15 sec dikhte hain, phir "Start for ₹1". Computer pe j/k ya ↑/↓, space, m.
+Full player me bhi tap = pause/play aur left/right swipe = agla/pichla scene.
 
 ## Local pe chalana
 
@@ -304,8 +315,10 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | GET | `/api/admin/drive/videos-missing` | admin | bina video wali stories |
 | GET | `/api/setup` | admin | setup checklist (kya set hai, kya missing; values kabhi nahi) |
 | GET | `/api/auth/google` | sab | Google login (wapas `/api/auth/google/callback` → `#/signed-in/new\|ok`) |
+| POST | `/api/auth/google/one-tap` | sab | `{credential}` — Google One Tap ID token → `{user, created}` |
+| POST | `/api/auth/profile` | login | `{name}` — naam badlo |
 | POST | `/api/auth/otp/send` / `otp/verify` | sab | `{email}` / `{email, code, name?}` — email code login |
-| POST | `/api/auth/phone` | sab | `{id_token, name?}` — Firebase OTP ke baad; naye number pe pehle `{need_name:true}` |
+| POST | `/api/auth/phone` | sab | `{id_token, name?}` — Firebase OTP ke baad; naya number turant sign up |
 | POST | `/api/auth/signup` | sab | `{name, email, password}` |
 | POST | `/api/auth/login` | sab | `{email, password}` |
 | POST | `/api/auth/logout` | login | |
