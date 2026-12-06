@@ -85,7 +85,7 @@ async function start(request, env) {
   if (mode === "razorpay") {
     const body = { plan_id: await planId(env), total_count: TOTAL_CYCLES, quantity: 1, customer_notify: 1, notes };
     if (startAt) body.start_at = Math.floor(startAt / 1000);
-    if (trial) body.addons = [{ item: { name: "Kahaanivaala 1-day trial", amount: TRIAL_PAISE, currency: "INR" } }];
+    if (trial) body.addons = [{ item: { name: "KahaniTV 1-day trial", amount: TRIAL_PAISE, currency: "INR" } }];
     const r = await rzpApi(env, "POST", "/subscriptions", body);
     if (!r.ok || !r.data?.id) {
       console.error("Razorpay subscription create failed", r.status, JSON.stringify(r.data?.error || {}));
@@ -107,7 +107,7 @@ async function start(request, env) {
     ref,
     subscription_id: rzpId,
     key_id: env.RAZORPAY_KEY_ID || null,
-    name: "Kahaanivaala",
+    name: "KahaniTV",
     description: trial ? "₹1 today, then ₹299 every 15 days" : "₹299 every 15 days",
     trial,
     start_at: startAt,
@@ -216,7 +216,7 @@ async function planId(env) {
   const r = await rzpApi(env, "POST", "/plans", {
     period: "daily",
     interval: PASS_DAYS, // Razorpay allows daily plans from 7 days up
-    item: { name: "Kahaanivaala 15-day pass", amount: PASS_PAISE, currency: "INR", description: "Auto-renewing 15-day pass" },
+    item: { name: "KahaniTV 15-day pass", amount: PASS_PAISE, currency: "INR", description: "Auto-renewing 15-day pass" },
     notes: { product: PRODUCT },
   });
   if (!r.ok || !r.data?.id) {

@@ -44,7 +44,7 @@
     "PBKDF2_ITERATIONS": "30000",
     // Set these in the Cloudflare dashboard (Worker -> Settings -> Variables and Secrets, type Text);
     // "keep_vars" below keeps them when a Git push deploys:
-    //   MAIL_FROM            sender for login codes / password reset, e.g. "Kahaanivaala <login@docbrisk.com>"
+    //   MAIL_FROM            sender for login codes / password reset, e.g. "KahaniTV <login@docbrisk.com>"
     //   FIREBASE_API_KEY, FIREBASE_PROJECT_ID   optional SMS OTP login (README)
     //   BUSINESS_NAME, SUPPORT_EMAIL, SUPPORT_PHONE, BUSINESS_ADDRESS   Contact / Terms / Refund pages
     //                        (Razorpay checks these before going live)

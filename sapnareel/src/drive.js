@@ -7,12 +7,12 @@
 // "Connect Google Drive" on #/admin. Scope `drive.file`: the app sees only the files it made.
 //
 // Once connected:
-//   - new pictures / narration are uploaded to Drive (folder "Kahaanivaala/media") and served through
+//   - new pictures / narration are uploaded to Drive (folder "KahaniTV/media") and served through
 //     this Worker; Cloudflare's edge cache keeps a copy, so Drive is read about once per file per region.
 //   - story videos (recorded in the browser) are uploaded to the same folder in chunks;
 //   - files saved before Drive was connected are moved in ("Move to Drive" on #/admin, and a few
 //     every day from the cron);
-//   - every day (cron in wrangler.jsonc) the database is saved as JSON to "Kahaanivaala/backups"
+//   - every day (cron in wrangler.jsonc) the database is saved as JSON to "KahaniTV/backups"
 //     (the last 30 are kept). "Back up now" on #/admin does the same.
 // The refresh token is stored in D1, encrypted with a key derived from SESSION_SECRET.
 
@@ -128,8 +128,8 @@ async function callback(request, env) {
   try {
     const about = await driveJson(env, "GET", "/about?fields=user(emailAddress)");
     await setSetting(env, "drive_email", about.user?.emailAddress || "");
-    // Folders: Kahaanivaala/{media,backups}. A new connection makes new folders (drive.file cannot see old ones).
-    const root = await createFolder(env, "Kahaanivaala", null);
+    // Folders: KahaniTV/{media,backups}. A new connection makes new folders (drive.file cannot see old ones).
+    const root = await createFolder(env, "KahaniTV", null);
     const media = await createFolder(env, "media", root);
     const backups = await createFolder(env, "backups", root);
     await setSettings(env, { drive_root: root, drive_media: media, drive_backups: backups, drive_last_error: "" });

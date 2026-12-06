@@ -264,9 +264,9 @@ async function otpSend(request, env) {
         body: JSON.stringify({
           from: env.MAIL_FROM,
           to: email,
-          subject: `${code} is your Kahaanivaala login code`,
-          text: `Your Kahaanivaala login code is ${code}\n\nIt works for 10 minutes. If you did not ask for it, ignore this email.`,
-          html: `<p>Your Kahaanivaala login code is</p>
+          subject: `${code} is your KahaniTV login code`,
+          text: `Your KahaniTV login code is ${code}\n\nIt works for 10 minutes. If you did not ask for it, ignore this email.`,
+          html: `<p>Your KahaniTV login code is</p>
 <p style="font-size:28px;font-weight:700;letter-spacing:6px;margin:8px 0">${escapeHtml(code)}</p>
 <p style="color:#666;font-size:13px">It works for 10 minutes. If you did not ask for it, ignore this email.</p>`,
         }),

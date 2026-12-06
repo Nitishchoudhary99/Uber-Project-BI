@@ -9,7 +9,7 @@ const UPDATED = "6 December 2026";
 function details() {
   const c = state.config;
   return {
-    name: esc(c.business_name || "Kahaanivaala"),
+    name: esc(c.business_name || "KahaniTV"),
     email: esc(c.support_email || (c.mock ? "support@example.com" : "")),
     phone: esc(c.support_phone || ""),
     address: esc(c.business_address || ""),
@@ -33,11 +33,11 @@ const PAGES = {
   terms: (d) => `
     <h1>Terms of use</h1>
     <p class="hint">Last updated ${UPDATED}</p>
-    <p>Kahaanivaala is run by ${d.name}. By creating an account you agree to these terms.</p>
+    <p>KahaniTV is run by ${d.name}. By creating an account you agree to these terms.</p>
     <h2>Accounts</h2>
     <p>You need an account and an active pass (paid days) to watch and create stories. You can log in with Google, a code sent to your email, a code sent to your mobile number, or a password. Keep your email, phone, Google account and password secure; you are responsible for activity on your account.</p>
     <h2>Plan and autopay</h2>
-    <p>Kahaanivaala is sold only as an autopay plan: ₹1 for a 1-day trial (once per account), then ₹299 every 15 days. Prices include applicable taxes unless stated otherwise. Payments are processed by Razorpay.</p>
+    <p>KahaniTV is sold only as an autopay plan: ₹1 for a 1-day trial (once per account), then ₹299 every 15 days. Prices include applicable taxes unless stated otherwise. Payments are processed by Razorpay.</p>
     <p>When you turn on autopay, you authorise us, through Razorpay (UPI Autopay, card or e-mandate), to debit ₹299 every 15 days. With the ₹1 trial, ₹1 is charged today and the first ₹299 is debited when the 24-hour trial ends; without the trial, debits start immediately or when your current pass ends. Each successful debit adds 15 days to your pass. Your bank or Razorpay may notify you before each debit.</p>
     <p>You can cancel autopay at any time from your account page. Cancelling stops all future debits; the days you have already paid for stay active. If a debit fails, Razorpay may retry it; if it keeps failing, autopay stops and your pass ends when its paid days run out.</p>
     <h2>AI-generated content</h2>
@@ -82,7 +82,7 @@ const PAGES = {
   delivery: (d) => `
     <h1>Delivery policy</h1>
     <p class="hint">Last updated ${UPDATED}</p>
-    <p>Kahaanivaala sells digital access only; nothing is shipped. Your pass is delivered instantly: it switches on as soon as the payment is confirmed (usually within a few seconds) and you can see it on your <a href="#/account">account page</a>.</p>
+    <p>KahaniTV sells digital access only; nothing is shipped. Your pass is delivered instantly: it switches on as soon as the payment is confirmed (usually within a few seconds) and you can see it on your <a href="#/account">account page</a>.</p>
     <p>If it has not switched on within 30 minutes, email ${mail(d)} with your Payment ID.</p>`,
 };
 

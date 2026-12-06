@@ -257,7 +257,7 @@ async function forgot(request, env) {
       body: JSON.stringify({
         from: env.MAIL_FROM,
         to: email,
-        subject: "Reset your Kahaanivaala password",
+        subject: "Reset your KahaniTV password",
         html: `<p>Hi ${escapeHtml(user.name)},</p>
 <p>Click the link below to set a new password. It works once, for ${RESET_MINUTES} minutes.</p>
 <p><a href="${link}">${link}</a></p>

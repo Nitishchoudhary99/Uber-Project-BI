@@ -1,4 +1,4 @@
-// Kahaanivaala frontend: a small hash router.
+// KahaniTV frontend: a small hash router.
 //   #/             home (open to everyone)
 //   #/reels[/:id]  swipe-up feed of story videos (everyone; a 15 s taste without a pass)
 //   #/watch/:id    player            (login + pass)
@@ -420,7 +420,7 @@ async function shareStory(story) {
   const status = document.getElementById("export-status");
   if (navigator.share) {
     try {
-      await navigator.share({ title: story.title, text: `Watch “${story.title}” on Kahaanivaala`, url });
+      await navigator.share({ title: story.title, text: `Watch “${story.title}” on KahaniTV`, url });
     } catch { /* cancelled */ }
     return;
   }
