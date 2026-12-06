@@ -1,9 +1,9 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v7";
+const SHELL_CACHE = "sapnareel-shell-v8";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
-const SHELL = ["/", "/index.html", "/app.js", "/lib.js", "/player.js", "/account.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
+const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/account.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -59,14 +59,18 @@ async function networkFirst(req, cacheName) {
   }
 }
 
+// Every page is the same app shell ("/"). Browsers refuse a redirected response for a page load
+// (/index.html answers with a redirect to /), so such a response is copied before it is used.
+const plain = (res) => (res && res.redirected ? new Response(res.body, { status: res.status, statusText: res.statusText, headers: res.headers }) : res);
+
 async function staleWhileRevalidate(req) {
   const cache = await caches.open(SHELL_CACHE);
-  const key = req.mode === "navigate" ? "/index.html" : req;
-  const hit = await cache.match(key);
-  const update = fetch(req)
+  const key = req.mode === "navigate" ? "/" : req;
+  const hit = plain(await cache.match(key));
+  const update = fetch(req.mode === "navigate" ? "/" : req)
     .then((res) => {
-      if (res.ok) cache.put(key, res.clone());
-      return res;
+      if (res.ok) cache.put(key, plain(res).clone());
+      return plain(res);
     })
     .catch(() => hit);
   return hit || update;

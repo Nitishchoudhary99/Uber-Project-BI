@@ -11,6 +11,7 @@
 
 import { json, httpError, isMock, clamp, readJson } from "./util.js";
 import { ensureSchema } from "./migrate.js";
+import { routeLogin, googleLoginReady, emailOtpReady } from "./login.js";
 import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { firebaseConfig } from "./phone.js";
 import { routeBilling, paymentsMode } from "./billing.js";
@@ -39,6 +40,9 @@ export default {
         return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)), ctx);
       }
       if (url.pathname.startsWith("/api/")) await ensureSchema(env);
+      if (url.pathname.startsWith("/api/auth/google") || url.pathname.startsWith("/api/auth/otp/")) {
+        return await routeLogin(request, env, url.pathname);
+      }
       if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
       if (url.pathname.startsWith("/api/billing/") || url.pathname.startsWith("/api/admin/")) {
@@ -70,6 +74,8 @@ async function routeApi(request, env, url) {
       payments: paymentsMode(env),
       daily_limit: Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT,
       firebase: firebaseConfig(env),
+      google_login: googleLoginReady(env),
+      email_otp: emailOtpReady(env),
       business_name: env.BUSINESS_NAME || "",
       support_email: env.SUPPORT_EMAIL || "",
       support_phone: env.SUPPORT_PHONE || "",

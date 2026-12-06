@@ -62,6 +62,15 @@ CREATE TABLE IF NOT EXISTS password_resets (
   expires_at INTEGER NOT NULL
 );
 
+-- Email login codes (src/login.js); one live code per email.
+CREATE TABLE IF NOT EXISTS email_otps (
+  email      TEXT PRIMARY KEY,
+  code_hash  TEXT NOT NULL,
+  expires_at INTEGER NOT NULL,
+  tries      INTEGER NOT NULL DEFAULT 0,
+  sent_at    INTEGER NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS rate_limits (
   k        TEXT PRIMARY KEY,
   n        INTEGER NOT NULL,

@@ -42,20 +42,22 @@
     "DAILY_STORY_LIMIT": "5",
     // Password hashing cost; 30000 fits the free plan's CPU limit. Paid plan: 100000.
     "PBKDF2_ITERATIONS": "30000",
-    // Sender for password-reset mails, e.g. "SapnaReel <no-reply@yourdomain.com>" (needs RESEND_API_KEY).
-    "MAIL_FROM": "",
-    // Shown on the Contact / Terms / Refund pages (Razorpay checks these before going live).
-    "BUSINESS_NAME": "",
-    "SUPPORT_EMAIL": "",
-    "SUPPORT_PHONE": "",
-    "BUSINESS_ADDRESS": ""
+    // Set these in the Cloudflare dashboard (Worker -> Settings -> Variables and Secrets, type Text);
+    // "keep_vars" below keeps them when a Git push deploys:
+    //   MAIL_FROM            sender for login codes / password reset, e.g. "SapnaReel <login@docbrisk.com>"
+    //   FIREBASE_API_KEY, FIREBASE_PROJECT_ID   optional SMS OTP login (README)
+    //   BUSINESS_NAME, SUPPORT_EMAIL, SUPPORT_PHONE, BUSINESS_ADDRESS   Contact / Terms / Refund pages
+    //                        (Razorpay checks these before going live)
   },
+  // Keep variables added in the dashboard on deploy (otherwise each Git deploy would remove them).
+  "keep_vars": true,
   // Secrets (never in this file):  npx wrangler secret put <NAME>
   //   SESSION_SECRET          long random text that signs login cookies (required)
   //   RAZORPAY_KEY_ID         Razorpay key id (rzp_live_... or rzp_test_...)
   //   RAZORPAY_KEY_SECRET     Razorpay key secret (order way)
   //   RAZORPAY_WEBHOOK_SECRET webhook secret (safety net; see src/billing.js)
-  //   RESEND_API_KEY          optional, for password-reset emails
+  //   RESEND_API_KEY          optional, email login codes + password-reset emails (resend.com, free tier)
+  //   ADMIN_PHONES            optional, admin mobile numbers
   //   GDRIVE_CLIENT_ID        optional, Google Drive storage + backup (same Google client as SmartTrader ERP)
   //   GDRIVE_CLIENT_SECRET    optional, same
 

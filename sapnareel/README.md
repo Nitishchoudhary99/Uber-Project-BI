@@ -53,18 +53,20 @@ npx wrangler secret put ADMIN_EMAILS             # aapka email (admin dashboard)
 npx wrangler secret put RAZORPAY_KEY_ID          # rzp_test_... (pehle test) ya rzp_live_...
 npx wrangler secret put RAZORPAY_KEY_SECRET      # Razorpay Dashboard → Account & Settings → API Keys
 npx wrangler secret put RAZORPAY_WEBHOOK_SECRET  # neeche webhook step me jo text rakhoge, wahi
-npx wrangler secret put RESEND_API_KEY           # optional: "password bhool gaye" email ke liye
+npx wrangler secret put RESEND_API_KEY           # email login code + "password bhool gaye" (resend.com, free)
 npx wrangler secret put GDRIVE_CLIENT_ID         # optional: Google Drive (neeche "Google Drive" section)
 npx wrangler secret put GDRIVE_CLIENT_SECRET
 npx wrangler secret put ADMIN_PHONES             # optional: admin mobile number(s), comma se alag (phone login ke liye)
 ```
 
-### `wrangler.jsonc` me apni details
+### Apni details (Cloudflare dashboard → sapnareel → Settings → Variables and Secrets, type *Text*)
 
 - `ADMIN_EMAILS` / `ADMIN_PHONES` (secrets, upar dekho): aapka email / mobile → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
 - `BUSINESS_NAME`, `SUPPORT_EMAIL`, `SUPPORT_PHONE`, `BUSINESS_ADDRESS`: Contact/Terms/Refund pages pe dikhte hain.
-- `MAIL_FROM`: password-reset email ka sender (Resend me verified domain), jaise `SapnaReel <no-reply@docbrisk.com>`.
-- `DAILY_STORY_LIMIT`: ek user din me kitni stories bana sakta hai (default 5).
+- `MAIL_FROM`: login code + password-reset email ka sender (Resend me verified domain), jaise `SapnaReel <login@docbrisk.com>`.
+- `DAILY_STORY_LIMIT` (`wrangler.jsonc` me): ek user din me kitni stories bana sakta hai (default 5).
+
+`wrangler.jsonc` me `"keep_vars": true` hai, isliye dashboard me daale variables Git deploy pe mitte nahi.
 
 ```bash
 npm run deploy        # app khulega: https://sapnareel.docbrisk.com (aur https://sapnareel.<aapka-naam>.workers.dev)
@@ -72,10 +74,35 @@ npm run deploy        # app khulega: https://sapnareel.docbrisk.com (aur https:/
 
 `sapnareel.docbrisk.com` `wrangler.jsonc` ke `routes` me set hai. docbrisk.com isi Cloudflare account pe hona chahiye (SmartTrader ka `erp.docbrisk.com` bhi wahi hai); pehle deploy pe DNS record aur SSL apne aap ban jaate hain (pehli baar 1–5 minute lag sakte hain). Doosra address chahiye to `routes` me `pattern` badal do.
 
-### Phone number + OTP login (Firebase)
+### Login: "Continue with Google" + email code (dono free)
 
-Login page pe pehle **mobile number → OTP** aata hai (email/password neeche link se ab bhi chalta hai).
-OTP SMS Google Firebase bhejta hai — DLT registration ki zaroorat nahi.
+Login page pe **Continue with Google** button aur **email pe 6-digit code** aata hai (password nahi chahiye).
+Mobile OTP aur email+password neeche "Other ways" me hain.
+
+**Google login** — ERP wala hi Google OAuth client (`GDRIVE_CLIENT_ID` / `GDRIVE_CLIENT_SECRET` secrets):
+1. https://console.cloud.google.com → ERP wala project → **APIs & Services → Credentials** → ERP ka
+   *OAuth 2.0 Client ID* (Web application) kholo.
+2. **Authorized redirect URIs** me add karo: `https://sapnareel.docbrisk.com/api/auth/google/callback` → Save.
+3. **OAuth consent screen** (Google Auth Platform → Audience): *Publishing status* **In production** hona chahiye.
+   *Testing* me sirf "test users" login kar paate hain. Login ke scopes (`openid email profile`) ke liye
+   Google verification nahi maangta.
+4. Google ke login page pe consent screen ka **app naam** dikhta hai (abhi ERP wala). Badalna ho to
+   Google Auth Platform → Branding me badlo — ye naam ERP ke Google login pe bhi dikhega.
+   Branding → *Authorized domains* me `docbrisk.com` hona chahiye.
+
+**Email code** — Resend free (3,000 email/mahina, 100/din):
+1. https://resend.com pe account → **Domains → Add domain** → `docbrisk.com` → jo DNS records dikhaye
+   wo Cloudflare DNS me daalo → Verify.
+2. **API Keys → Create** → `npx wrangler secret put RESEND_API_KEY` (ya dashboard me Secret).
+3. Dashboard me Text variable `MAIL_FROM` = `SapnaReel <login@docbrisk.com>`.
+
+Code 10 minute chalta hai, 5 galat try ke baad naya maangna padta hai, ek email pe 30 sec me ek hi code.
+Google ya code se login karne wala usi email ke purane account me hi login hota hai.
+
+### Phone number + OTP login (Firebase, SMS ka paisa lagta hai)
+
+Ye set ho to login page ke "Other ways" me **Mobile number + OTP** aata hai (Google/email code set na ho to
+yahi pehle dikhta hai). OTP SMS Google Firebase bhejta hai — DLT registration ki zaroorat nahi.
 
 1. https://console.firebase.google.com → **Add project** → apna ERP wala Google Cloud project chuno
    (ya naya project). Google Analytics band rakh sakte ho.
@@ -215,6 +242,7 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `public/policies.js` — Contact/Terms/Privacy/Refund/Delivery pages (templates — apne hisaab se edit karo)
 - `public/sw.js` — offline cache
 - `wrangler.jsonc` — Cloudflare bindings + settings
+- `src/login.js` — Google login + email code
 - `src/phone.js` — Firebase phone-OTP token check
 - `public/vendor/` — Firebase web SDK (Apache-2.0), self-hosted
 - `src/migrate.js` + `migrations/` — purane database ko apne aap naya banata hai
@@ -247,6 +275,8 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 
 | Method | Path | Kaun | Kaam |
 |---|---|---|---|
+| GET | `/api/auth/google` | sab | Google login (wapas `/api/auth/google/callback` → `#/signed-in/new\|ok`) |
+| POST | `/api/auth/otp/send` / `otp/verify` | sab | `{email}` / `{email, code, name?}` — email code login |
 | POST | `/api/auth/phone` | sab | `{id_token, name?}` — Firebase OTP ke baad; naye number pe pehle `{need_name:true}` |
 | POST | `/api/auth/signup` | sab | `{name, email, password}` |
 | POST | `/api/auth/login` | sab | `{email, password}` |

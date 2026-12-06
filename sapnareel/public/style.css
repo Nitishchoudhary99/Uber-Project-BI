@@ -236,3 +236,11 @@ th { color: var(--muted); font-weight: 600; }
 .otp-input { letter-spacing: 0.5em; font-size: 22px; text-align: center; }
 .link-btn { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; }
 .link-btn:disabled { color: var(--muted); cursor: default; text-decoration: none; }
+
+/* Login: Google button + "or" divider */
+.btn-google { display: flex; align-items: center; justify-content: center; gap: 10px; background: #fff; color: #1f1f1f; border: 1px solid #dadce0; font-weight: 600; text-decoration: none; }
+.btn-google:hover { background: #f2f2f2; }
+.or { display: flex; align-items: center; gap: 12px; margin: 18px 0; color: var(--muted); font-size: 14px; }
+.or::before, .or::after { content: ""; flex: 1; height: 1px; background: #2c2c3a; }
+.auth > .form-error { margin-bottom: 14px; }
+.auth-switch a { white-space: nowrap; }

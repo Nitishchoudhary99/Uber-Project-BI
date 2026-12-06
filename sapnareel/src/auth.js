@@ -1,9 +1,10 @@
-// Accounts: phone + OTP (Firebase, see phone.js) or email + password, with a signed session cookie.
+// Accounts: Google, email OTP (login.js), phone + OTP (Firebase, phone.js) or email + password, with a signed session cookie.
 // Same approach as SmartTrader: PBKDF2 password hashes, an HMAC-signed
 // stateless session, D1 rate limits, and password reset mails through Resend.
 //
 //   POST /api/auth/phone   { id_token, name? }  Firebase ID token after the OTP; { need_name } for a new number
 //   POST /api/auth/phone/test-token { phone, code }  test mode only (OTP 123456)
+//   GET  /api/auth/google, POST /api/auth/otp/send|verify   Google login and email OTP: see login.js
 //   POST /api/auth/signup  { name, email, password }
 //   POST /api/auth/login   { email, password }
 //   POST /api/auth/logout
@@ -52,7 +53,7 @@ function passwordProblem(pw) {
   return null;
 }
 
-function cleanEmail(raw) {
+export function cleanEmail(raw) {
   const email = String(raw || "").trim().toLowerCase();
   if (email.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw httpError(400, "Enter a valid email address.");
   return email;
@@ -60,7 +61,7 @@ function cleanEmail(raw) {
 
 // ---------- Sessions ----------
 
-function sessionSecret(env) {
+export function sessionSecret(env) {
   if (env.SESSION_SECRET) return env.SESSION_SECRET;
   if (isMock(env)) return "local-mock-only-secret";
   throw httpError(500, "SESSION_SECRET is not set. Run: npx wrangler secret put SESSION_SECRET");
@@ -77,6 +78,8 @@ async function issueSession(env, user) {
 const secureFlag = (request) => (new URL(request.url).protocol === "https:" ? "; Secure" : "");
 const sessionCookie = (token, request) =>
   `${COOKIE}=${token}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${SESSION_DAYS * 86400}${secureFlag(request)}`;
+/** Set-Cookie value that logs `user` in. */
+export const loginCookie = async (env, request, user) => sessionCookie(await issueSession(env, user), request);
 const clearCookie = (request) => `${COOKIE}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0${secureFlag(request)}`;
 
 /** The logged-in user row, or null. A password change ends older sessions. */
@@ -270,6 +273,6 @@ async function reset(request, env) {
   return json({ user: userOut(env, user) }, 200, { "set-cookie": sessionCookie(await issueSession(env, user), request) });
 }
 
-function escapeHtml(s) {
+export function escapeHtml(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }

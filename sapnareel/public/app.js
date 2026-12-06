@@ -11,7 +11,7 @@ import { state, api, app, esc, mediaUrl, goAfter } from "/lib.js";
 import { MOODS } from "/music.js";
 import { Player, exportStory } from "/player.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
-import { refreshMe, renderAccountArea, updateBanner, authView, forgotView, resetView, plansView, accountView, adminView } from "/account.js";
+import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView } from "/account.js";
 
 let activePlayer = null;
 
@@ -59,8 +59,11 @@ function route() {
   const views = {
     watch: () => watchView(id),
     create: createView,
-    login: () => authView("login"),
+    login: () => authView("login", id && decodeURIComponent(id)),
     signup: () => authView("signup"),
+    "login-phone": () => authView("login-phone"),
+    "signup-phone": () => authView("signup-phone"),
+    "signed-in": () => signedInView(id),
     "login-email": () => authView("login-email"),
     "signup-email": () => authView("signup-email"),
     forgot: forgotView,

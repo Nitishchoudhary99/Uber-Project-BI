@@ -5,7 +5,7 @@ let ready = null;
 
 export function ensureSchema(env) {
   if (!ready) {
-    ready = phoneLogin(env).catch((err) => {
+    ready = Promise.all([phoneLogin(env), emailOtps(env)]).catch((err) => {
       ready = null; // try again on the next request
       throw err;
     });
@@ -44,4 +44,15 @@ async function phoneLogin(env) {
     const again = await env.DB.prepare("SELECT name FROM pragma_table_info('users') WHERE name = 'phone'").first();
     if (!again) throw err;
   }
+}
+
+// Dec 2026: email OTP codes (src/login.js).
+async function emailOtps(env) {
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS email_otps (
+  email      TEXT PRIMARY KEY,
+  code_hash  TEXT NOT NULL,
+  expires_at INTEGER NOT NULL,
+  tries      INTEGER NOT NULL DEFAULT 0,
+  sent_at    INTEGER NOT NULL
+)`).run();
 }

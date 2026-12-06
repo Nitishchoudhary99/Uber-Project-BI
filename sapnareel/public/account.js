@@ -48,10 +48,185 @@ export function updateBanner() {
 
 // ---------- Login / signup ----------
 
-export function authView(mode) {
+/**
+ * Login / signup. mode: "login" | "signup" (Google + email code), "login-phone" | "signup-phone"
+ * (SMS OTP), "login-email" | "signup-email" (password). `message` comes from #/login/<message>.
+ */
+export function authView(mode, message) {
   if (state.me) return returnToNext();
-  if (state.config.firebase && !mode.endsWith("-email")) return phoneView(mode);
-  const signup = mode.startsWith("signup");
+  const cfg = state.config;
+  const quick = cfg.google_login || cfg.email_otp;
+  if (mode.endsWith("-phone") && cfg.firebase) return phoneView(mode.replace("-phone", ""));
+  if (!mode.includes("-")) {
+    if (quick) return quickView(mode, message);
+    if (cfg.firebase) return phoneView(mode);
+  }
+  return passwordView(mode.replace(/-.*/, ""));
+}
+
+const GOOGLE_G = `<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>`;
+
+/** Google button + email code: both free, no password. */
+function quickView(mode, message) {
+  const cfg = state.config;
+  const signup = mode === "signup";
+  const test = !!cfg.mock;
+  const others = [
+    cfg.firebase ? `<a href="#/${mode}-phone">Mobile number + OTP</a>` : "",
+    `<a href="#/${mode}-email">Email + password</a>`,
+  ].filter(Boolean).join(" · ");
+  app().innerHTML = `
+    <section class="auth">
+      <h1>${signup ? "Start watching" : "Welcome back"}</h1>
+      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch and create stories."}</p>
+      ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
+      ${cfg.google_login ? `<a class="btn btn-google btn-block" href="/api/auth/google" id="google-btn">${GOOGLE_G}<span>Continue with Google</span></a>` : ""}
+      ${cfg.google_login && cfg.email_otp ? `<div class="or"><span>or</span></div>` : ""}
+      ${cfg.email_otp ? `
+      <form id="mail-form" novalidate>
+        <div class="field"><label for="mail">Email</label><input id="mail" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required></div>
+        <p class="form-error" id="mail-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit" id="send-code">Email me a login code</button>
+        ${test ? `<p class="hint small">Test mode: no email is sent; the code is 123456.</p>` : ""}
+      </form>
+      <form id="code-form" novalidate hidden>
+        <div class="field">
+          <label for="code">Code sent to <strong id="code-to"></strong></label>
+          <input id="code" class="otp-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="••••••" required>
+          <div class="hint small">Not in your inbox? Check Spam / Promotions.</div>
+        </div>
+        <p class="form-error" id="code-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit" id="verify-code">Verify &amp; continue</button>
+        <p class="auth-switch"><a href="#" id="change-mail">Change email</a> · <button type="button" class="link-btn" id="resend-code" disabled>Resend code</button></p>
+      </form>
+      <form id="name-form" novalidate hidden>
+        <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="80" required></div>
+        <p class="form-error" id="name-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit">Continue</button>
+      </form>` : ""}
+      <p class="auth-switch" id="other-ways">Other ways: ${others}</p>
+    </section>`;
+  if (cfg.email_otp) bindEmailCode();
+  else document.getElementById("google-btn")?.focus();
+}
+
+function bindEmailCode() {
+  const $ = (id) => document.getElementById(id);
+  const showError = (id, msg) => {
+    $(id).textContent = msg;
+    $(id).hidden = !msg;
+  };
+  let email = "";
+  let code = "";
+  let timer = null;
+
+  const startTimer = () => {
+    let left = 30;
+    const tick = () => {
+      $("resend-code").disabled = left > 0;
+      $("resend-code").textContent = left > 0 ? `Resend code (${left}s)` : "Resend code";
+      if (left-- <= 0) clearInterval(timer);
+    };
+    clearInterval(timer);
+    tick();
+    timer = setInterval(tick, 1000);
+  };
+
+  const send = async () => {
+    showError("mail-error", "");
+    showError("code-error", "");
+    const value = $("mail").value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) return showError("mail-error", "Enter a valid email address.");
+    email = value;
+    $("send-code").disabled = true;
+    $("send-code").textContent = "Sending…";
+    try {
+      await api("/api/auth/otp/send", { method: "POST", body: { email } });
+      $("code-to").textContent = email;
+      $("mail-form").hidden = true;
+      $("code-form").hidden = false;
+      $("code").value = "";
+      $("code").focus();
+      startTimer();
+    } catch (err) {
+      showError($("mail-form").hidden ? "code-error" : "mail-error", err.message);
+    } finally {
+      $("send-code").disabled = false;
+      $("send-code").textContent = "Email me a login code";
+    }
+  };
+
+  const verify = async (name) => {
+    const out = await api("/api/auth/otp/verify", { method: "POST", body: { email, code, ...(name ? { name } : {}) } });
+    if (out.need_name) {
+      $("code-form").hidden = true;
+      $("other-ways").hidden = true;
+      $("google-btn")?.setAttribute("hidden", "");
+      document.querySelector(".auth .or")?.setAttribute("hidden", "");
+      $("name-form").hidden = false;
+      $("name").focus();
+      return;
+    }
+    clearInterval(timer);
+    loggedIn(out.user, !!out.created);
+  };
+
+  $("mail-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    send();
+  });
+  $("resend-code").addEventListener("click", () => send());
+  $("change-mail").addEventListener("click", (e) => {
+    e.preventDefault();
+    clearInterval(timer);
+    $("code-form").hidden = true;
+    $("mail-form").hidden = false;
+    $("mail").focus();
+  });
+  $("code").addEventListener("input", () => {
+    $("code").value = $("code").value.replace(/\D/g, "").slice(0, 6);
+    if ($("code").value.length === 6) $("code-form").requestSubmit();
+  });
+  $("code-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    code = $("code").value.trim();
+    if (!/^\d{6}$/.test(code)) return showError("code-error", "Enter the 6-digit code.");
+    showError("code-error", "");
+    $("verify-code").disabled = true;
+    $("verify-code").textContent = "Checking…";
+    try {
+      await verify();
+    } catch (err) {
+      showError("code-error", err.message);
+    } finally {
+      $("verify-code").disabled = false;
+      $("verify-code").textContent = "Verify & continue";
+    }
+  });
+  $("name-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const name = $("name").value.trim();
+    if (!name) return showError("name-error", "Please enter your name.");
+    try {
+      await verify(name);
+    } catch (err) {
+      showError("name-error", err.message);
+    }
+  });
+  $("mail").focus();
+}
+
+/** #/signed-in/<new|ok>: back from Google. The page has just loaded, so state.me is fresh. */
+export function signedInView(kind) {
+  if (!state.me) {
+    location.hash = "#/login";
+    return;
+  }
+  loggedIn(state.me, kind === "new");
+}
+
+function passwordView(mode) {
+  const signup = mode === "signup";
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Create your account" : "Welcome back"}</h1>
@@ -69,9 +244,9 @@ export function authView(mode) {
       </form>
       <p class="auth-switch">
         ${signup
-          ? `Already have an account? <a href="#/login${state.config.firebase ? "-email" : ""}">Log in</a>`
-          : `New here? <a href="#/signup${state.config.firebase ? "-email" : ""}">Create an account</a> · <a href="#/forgot">Forgot password?</a>`}
-        ${state.config.firebase ? `<br><a href="#/login">Use mobile number + OTP instead</a>` : ""}
+          ? `Already have an account? <a href="#/login-email">Log in</a>`
+          : `New here? <a href="#/signup-email">Create an account</a> · <a href="#/forgot">Forgot password?</a>`}
+        ${state.config.google_login || state.config.email_otp || state.config.firebase ? `<br><a href="#/${signup ? "signup" : "login"}">Log in without a password</a>` : ""}
       </p>
     </section>`;
   const form = document.getElementById("auth-form");
@@ -166,7 +341,9 @@ function phoneView(mode) {
         <button class="btn btn-primary btn-block" type="submit">Continue</button>
       </form>
       <div id="recaptcha"></div>
-      <p class="auth-switch" id="email-link"><a href="#/${signup ? "signup" : "login"}-email">Use email and password instead</a></p>
+      <p class="auth-switch" id="email-link">${state.config.google_login || state.config.email_otp
+        ? `<a href="#/${signup ? "signup" : "login"}">Use Google or email instead</a>`
+        : `<a href="#/${signup ? "signup" : "login"}-email">Use email and password instead</a>`}</p>
     </section>`;
 
   const $ = (id) => document.getElementById(id);
