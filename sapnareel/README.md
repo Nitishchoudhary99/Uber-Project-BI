@@ -59,6 +59,12 @@ npx wrangler secret put GDRIVE_CLIENT_SECRET
 npx wrangler secret put ADMIN_PHONES             # optional: admin mobile number(s), comma se alag (phone login ke liye)
 ```
 
+**Sabse aasaan setup — app ke andar:** `ADMIN_EMAILS` (Cloudflare secret) daal ke us email se login karo →
+`https://sapnareel.docbrisk.com/#/setup`. Wahan Google client, Razorpay keys (+ webhook secret banane ka button),
+Resend key, business details aur Firebase seedhe app me daal sakte ho — keys aapke D1 me encrypt hokar save
+hoti hain (`src/settings.js`), dobara kabhi dikhti nahi, aur **Check** button Razorpay/Resend ko try karke batata
+hai kya kami hai. Cloudflare me daali value app wali se upar rehti hai.
+
 **Sab set hua ya nahi:** admin login karke `https://sapnareel.docbrisk.com/#/setup` kholo — har cheez ✓ / ✗ ke saath
 dikhti hai aur kya missing hai (jab tak koi admin set nahi, koi bhi logged-in user ye page dekh sakta hai).
 
@@ -248,6 +254,7 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `src/login.js` — Google login + email code
 - `src/setup.js` — `#/setup` checklist
 - `src/video.js` — story video → Google Drive (chunked upload)
+- `src/settings.js` — `#/setup` pe daali keys (encrypted, D1)
 - `src/phone.js` — Firebase phone-OTP token check
 - `public/vendor/` — Firebase web SDK (Apache-2.0), self-hosted
 - `src/migrate.js` + `migrations/` — purane database ko apne aap naya banata hai
@@ -255,9 +262,10 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 ## Google Drive (aapka Google One / AI Pro storage)
 
 Drive connect karne par:
-- **Story ki video file** (MP4/WebM, 720p) Drive me `SapnaReel/media` me save hoti hai: story banane wala
-  (ya admin) story page pe **🎬 Save as video in Google Drive** dabata hai (story banne ke baad bhi ye
-  button aata hai). Browser story ko video me record karta hai (story jitna time, tab khula rakhna), phir
+- **Story ki video file** (MP4/WebM, 720p) Drive me `SapnaReel/media` me save hoti hai: story bante hi
+  app **apne aap** video banana shuru kar deta hai (story page pe chalti dikhti hai). Tab band ho gaya ho to
+  story page ka **🎬 Make video (Google Drive)** button, ya admin page ka **Make N missing videos** button
+  (saari bachi stories ek ke baad ek). Browser story ko video me record karta hai (story jitna time, tab khula rakhna), phir
   8 MB ke tukdon me Worker ke through Drive me upload hota hai. Uske baad **sab log wahi video Drive se
   dekhte hain** (seek bhi chalta hai) aur **⬇ Download video** bhi Drive wali file deta hai.
   ~1 minute ki story ≈ 10–20 MB. Story delete karo to Drive se video bhi hat jaati hai.
@@ -292,6 +300,8 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | PUT | `/api/stories/:id/video/chunk?start=N` | owner/admin | video ka 8 MB tukda → Drive |
 | GET | `/media/:id/video.mp4` | sab | video Drive se stream (Range/seek; `?download=1`) |
 | POST | `/api/admin/drive/move` | admin | D1 ki purani files Drive me (25 per call) |
+| GET/POST | `/api/admin/settings` (+ `/check`, `/webhook-secret`) | admin | app me keys save / try karna |
+| GET | `/api/admin/drive/videos-missing` | admin | bina video wali stories |
 | GET | `/api/setup` | admin | setup checklist (kya set hai, kya missing; values kabhi nahi) |
 | GET | `/api/auth/google` | sab | Google login (wapas `/api/auth/google/callback` → `#/signed-in/new\|ok`) |
 | POST | `/api/auth/otp/send` / `otp/verify` | sab | `{email}` / `{email, code, name?}` — email code login |

@@ -135,3 +135,4 @@ CREATE TABLE IF NOT EXISTS video_uploads (
   next        INTEGER NOT NULL DEFAULT 0,
   created_at  INTEGER NOT NULL
 );
+

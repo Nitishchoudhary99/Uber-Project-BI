@@ -329,7 +329,7 @@ export async function renderVideo(story, onStatus, previewHost) {
     const tick = () => {
       const t = performance.now() / 1000 - wallT0;
       drawFrame(Math.max(0, t));
-      onStatus(`Recording… ${Math.min(100, Math.round((t / total) * 100))}% (keep this tab open)`);
+      onStatus(`Making the video… ${Math.min(100, Math.round((t / total) * 100))}% (keep this tab open)`);
       if (t >= total) resolve();
       else requestAnimationFrame(tick);
     };

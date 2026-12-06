@@ -1,6 +1,6 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v9";
+const SHELL_CACHE = "sapnareel-shell-v10";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/account.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
@@ -24,7 +24,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (/^\/media\/.+\/video\.(mp4|webm)$/.test(url.pathname)) {
+  if (/^\/media\/.+\/video\.(mp4|webm|mov)$/.test(url.pathname)) {
     return; // story videos stream from Google Drive with byte ranges; too big to cache here
   } else if (url.pathname.startsWith("/media/")) {
     event.respondWith(mediaCacheFirst(url));

@@ -56,7 +56,7 @@ export async function serveMedia(request, env, key, ctx) {
     if (res) return res;
   }
   // Story videos are big: streamed from Drive as asked (byte ranges passed through), not buffered.
-  if (/\/video\.(mp4|webm)$/.test(key)) {
+  if (/\/video\.(mp4|webm|mov)$/.test(key)) {
     const res = await driveStream(env, key, request.headers.get("range"));
     if (!res) throw httpError(404, "Video not found");
     if (new URL(request.url).searchParams.has("download")) {

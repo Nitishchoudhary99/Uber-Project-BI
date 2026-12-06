@@ -1,5 +1,6 @@
 // Login / signup / password reset, plans + Razorpay checkout, account and admin pages.
 import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext } from "/lib.js";
+import { saveVideoToDrive } from "/player.js";
 
 export async function refreshMe() {
   try {
@@ -828,15 +829,18 @@ function driveSection(d, message) {
       <div><span class="hint">Story files in Drive</span><strong>${d.media_files} · ${size(d.media_bytes)}</strong></div>
       <div><span class="hint">Last backup</span><strong>${d.last_backup ? formatDate(d.last_backup) : "Not yet"}</strong></div>
       ${d.not_in_drive ? `<div><span class="hint">Older files not in Drive yet</span><strong id="drive-left">${d.not_in_drive}</strong></div>` : ""}
+      <div><span class="hint">Stories without a video</span><strong>${d.stories_without_video || 0}</strong></div>
     </div>
     ${d.last_error ? `<p class="pay-status error">${esc(d.last_error)}</p>` : ""}
     <p class="pay-status" id="drive-status" role="status"></p>
     <div class="actions">
       ${d.folder_url ? `<a class="btn" href="${esc(d.folder_url)}" target="_blank" rel="noopener">Open folder in Drive</a>` : ""}
       ${d.not_in_drive ? `<button class="btn btn-primary" id="drive-move">Move ${d.not_in_drive} older files to Drive</button>` : ""}
-      <button class="btn${d.not_in_drive ? "" : " btn-primary"}" id="drive-backup">Back up now</button>
+      ${d.stories_without_video ? `<button class="btn btn-primary" id="drive-videos">Make ${d.stories_without_video} missing videos</button>` : ""}
+      <button class="btn${d.not_in_drive || d.stories_without_video ? "" : " btn-primary"}" id="drive-backup">Back up now</button>
       <button class="btn btn-ghost" id="drive-disconnect">Disconnect</button>
-    </div>`;
+    </div>
+    <div id="drive-preview"></div>`;
 }
 
 function bindDrive() {
@@ -861,6 +865,33 @@ function bindDrive() {
       btn.disabled = false;
     }
   });
+  document.getElementById("drive-videos")?.addEventListener("click", async (e) => {
+    // Each story is recorded here (it plays while recording) and saved to Drive, one after another.
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    statusEl.className = "pay-status";
+    let done = 0;
+    let failed = 0;
+    try {
+      const { stories } = await api("/api/admin/drive/videos-missing");
+      for (const [i, item] of stories.entries()) {
+        const label = `Video ${i + 1} of ${stories.length} — “${item.title}”`;
+        try {
+          const story = await api(`/api/stories/${item.id}`);
+          await saveVideoToDrive(story, (msg) => { statusEl.textContent = `${label}: ${msg}`; }, document.getElementById("drive-preview"));
+          done++;
+        } catch (err) {
+          failed++;
+          console.error(item.id, err);
+        }
+      }
+      location.hash = `#/admin/${encodeURIComponent(`Moved ${done} videos to Google Drive${failed ? ` (${failed} failed)` : ""}`)}`;
+    } catch (err) {
+      statusEl.className = "pay-status error";
+      statusEl.textContent = err.message;
+      btn.disabled = false;
+    }
+  });
   document.getElementById("drive-backup")?.addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     btn.disabled = true;
@@ -882,33 +913,174 @@ function bindDrive() {
   });
 }
 
-// ---------- Setup checklist (#/setup) ----------
+
+// ---------- Setup (#/setup): checklist + keys entered right here ----------
+
+const SETUP_STEPS = [
+  {
+    group: "google",
+    title: "1. Google — login with Google + Google Drive",
+    how: (o) => `Google Cloud console → your ERP project → <b>APIs &amp; Services → Credentials</b> → the ERP's
+      <i>OAuth 2.0 Client ID</i>. Under <b>Authorized redirect URIs</b> add both:
+      ${copyRow(`${o}/api/auth/google/callback`)}${copyRow(`${o}/api/admin/drive/callback`)}
+      Save, then copy that client's <b>Client ID</b> and <b>Client secret</b> below.
+      On the <b>OAuth consent screen</b> (Audience) the status must be <b>In production</b>.`,
+  },
+  {
+    group: "razorpay",
+    title: "2. Razorpay — ₹1 trial + ₹299 autopay",
+    how: (o) => `Razorpay Dashboard → <b>Account &amp; Settings → API Keys → Generate</b>; paste both keys below.
+      Subscriptions must be enabled on your account (the check below tells you).
+      Then <b>Webhooks → Add new webhook</b>: URL ${copyRow(`${o}/api/billing/webhook`)}
+      secret: press <b>Make a webhook secret</b> below and paste it there; events: all <b>subscription.*</b>.`,
+    check: "razorpay",
+  },
+  {
+    group: "email",
+    title: "3. Email login codes (Resend, free)",
+    how: () => `resend.com → <b>Domains → Add domain</b> <code>docbrisk.com</code> → add the DNS records it shows in
+      Cloudflare DNS → Verify. Then <b>API Keys → Create</b> (Full access) and paste it below.`,
+    check: "resend",
+  },
+  {
+    group: "business",
+    title: "4. Business details (Contact / Terms pages; Razorpay checks them)",
+    how: () => "",
+  },
+  {
+    group: "sms",
+    title: "5. Mobile number OTP — optional (SMS is paid)",
+    how: () => `Firebase console → your project → Authentication → Phone → Enable; Authorized domains: add
+      <code>${esc(location.hostname)}</code>; Project settings → Web app → copy apiKey and projectId.`,
+  },
+];
+
+function copyRow(text) {
+  return `<span class="copy-row"><code>${esc(text)}</code><button type="button" class="btn btn-sm" data-copy="${esc(text)}">Copy</button></span>`;
+}
 
 export async function setupView() {
   app().innerHTML = `<p class="hint">Loading…</p>`;
   let s;
+  let cfg = null;
+  let drive = null;
   try {
     s = await api("/api/setup");
+    if (state.me?.is_admin) {
+      [cfg, drive] = await Promise.all([api("/api/admin/settings"), api("/api/admin/drive").catch(() => null)]);
+    }
   } catch (err) {
-    if (!err.redirected) app().innerHTML = `<div class="empty"><h1>Setup checklist</h1><p>${esc(err.message)}</p></div>`;
+    if (!err.redirected) app().innerHTML = `<div class="empty"><h1>Setup</h1><p>${esc(err.message)}</p></div>`;
     return;
   }
+  const origin = location.origin;
   const groups = [...new Set(s.items.map((i) => i.group))];
   const row = (i) => `
     <li class="check ${i.done ? "ok" : i.optional ? "opt" : "todo"}">
       <span class="mark" aria-hidden="true">${i.done ? "✓" : i.optional ? "–" : "✗"}</span>
       <div>
         <strong>${esc(i.label)}</strong>${i.optional && !i.done ? ` <span class="hint small">(optional)</span>` : ""}
-        ${i.done ? (i.note && (i.always || /^Using/.test(i.note)) ? `<div class="hint small">${esc(i.note)}</div>` : "") : `
-          <div class="hint small">Missing: ${i.missing.map((m) => `<code>${esc(m)}</code>`).join(", ")}</div>
-          ${i.note ? `<div class="hint small">${esc(i.note)}</div>` : ""}`}
+        ${i.done ? "" : `<div class="hint small">Missing: ${i.missing.map((m) => `<code>${esc(m)}</code>`).join(", ")}</div>`}
       </div>
     </li>`;
+  const field = (f) => `
+    <div class="field">
+      <label for="cfg-${f.name}">${esc(f.label)}</label>
+      ${f.source === "cloudflare"
+        ? `<input id="cfg-${f.name}" value="${f.secret ? `set in Cloudflare ${esc(f.hint || "")}` : esc(f.value)}" disabled>`
+        : `<input id="cfg-${f.name}" name="${f.name}" ${f.secret ? `type="password" autocomplete="off" placeholder="${f.set ? `saved ${esc(f.hint || "")} — type to replace` : ""}"` : `value="${esc(f.value)}"`}
+             spellcheck="false" autocapitalize="off">`}
+    </div>`;
+  const stepCard = (step) => {
+    const fields = cfg.fields.filter((f) => f.group === step.group);
+    const how = step.how(origin);
+    return `
+      <form class="setup-step" data-group="${step.group}">
+        <h3>${step.title} ${fields.every((f) => f.set) ? `<span class="pill ok">done</span>` : ""}</h3>
+        ${how ? `<p class="hint small">${how}</p>` : ""}
+        ${fields.map(field).join("")}
+        ${step.group === "razorpay" && !fields.find((f) => f.name === "RAZORPAY_WEBHOOK_SECRET").source?.startsWith("cloud")
+          ? `<p><button type="button" class="btn btn-sm" data-webhook>Make a webhook secret</button> <span class="hint small" data-webhook-out></span></p>` : ""}
+        <p class="pay-status" role="status" data-out></p>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Save</button>
+          ${step.check ? `<button class="btn" type="button" data-check="${step.check}">Check</button>` : ""}
+          ${step.group === "google" && drive?.configured && !drive.connected ? `<a class="btn" href="/api/admin/drive/connect">Connect Google Drive</a>` : ""}
+          ${step.group === "google" && drive?.connected ? `<span class="pill ok">Drive connected: ${esc(drive.email || "")}</span>` : ""}
+        </div>
+      </form>`;
+  };
+
   app().innerHTML = `
-    <section class="account">
-      <h1>Setup checklist</h1>
-      <p class="hint">${s.ready ? "Everything needed is in place." : "Add the missing items in Cloudflare → Workers &amp; Pages → sapnareel → Settings → Variables and Secrets, then reload this page."}</p>
+    <section class="account setup">
+      <h1>Setup</h1>
+      <p class="hint">${s.ready ? "Everything needed is in place. 🎉" : "Fill the steps below. Keys are saved encrypted in your own database and never shown again."}</p>
       ${groups.map((g) => `<h2>${esc(g)}</h2><ul class="checklist">${s.items.filter((i) => i.group === g).map(row).join("")}</ul>`).join("")}
+      ${cfg ? `<h2>Enter keys</h2>${cfg.can_save ? SETUP_STEPS.map(stepCard).join("") : `<p class="pay-status error">SESSION_SECRET is missing in Cloudflare, so keys can't be saved safely.</p>`}`
+        : `<p class="pay-status">Log in as the admin (ADMIN_EMAILS) to enter keys here.</p>`}
       <p><a class="btn" href="#/admin">Admin dashboard</a></p>
     </section>`;
+
+  const root = app();
+  root.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(b.dataset.copy);
+      b.textContent = "Copied";
+    } catch {
+      b.textContent = "Select & copy";
+    }
+    setTimeout(() => (b.textContent = "Copy"), 1500);
+  }));
+  root.querySelectorAll("form.setup-step").forEach((form) => {
+    const out = form.querySelector("[data-out]");
+    const say = (msg, ok) => {
+      out.textContent = msg;
+      out.className = `pay-status ${ok === true ? "ok" : ok === false ? "error" : ""}`;
+    };
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const body = {};
+      form.querySelectorAll("input[name]").forEach((i) => {
+        // Empty secret boxes mean "keep the saved one"; empty plain boxes clear the value.
+        if (i.type === "password" && !i.value) return;
+        body[i.name] = i.value;
+      });
+      say("Saving…");
+      try {
+        await api("/api/admin/settings", { method: "POST", body });
+        await refreshConfig();
+        setupView();
+      } catch (err) {
+        say(err.message, false);
+      }
+    });
+    form.querySelector("[data-check]")?.addEventListener("click", async (e) => {
+      say("Checking…");
+      try {
+        const r = await api("/api/admin/settings/check", { method: "POST", body: { what: e.currentTarget.dataset.check } });
+        say(r.message, r.ok);
+      } catch (err) {
+        say(err.message, false);
+      }
+    });
+    form.querySelector("[data-webhook]")?.addEventListener("click", async (e) => {
+      const target = form.querySelector("[data-webhook-out]");
+      if (!confirm("Make a new webhook secret? If Razorpay already has an older one, paste this new one there too.")) return;
+      try {
+        const r = await api("/api/admin/settings/webhook-secret", { method: "POST", body: {} });
+        target.innerHTML = `Paste this in Razorpay (shown only now): ${copyRow(r.secret)}`;
+        target.querySelector("[data-copy]").addEventListener("click", (ev) => navigator.clipboard.writeText(r.secret).then(() => (ev.currentTarget.textContent = "Copied")).catch(() => {}));
+        e.currentTarget.hidden = true;
+      } catch (err) {
+        say(err.message, false);
+      }
+    });
+  });
+}
+
+/** Re-reads /api/config after keys change (login buttons, payments, Drive). */
+async function refreshConfig() {
+  try {
+    Object.assign(state.config, await api("/api/config"));
+  } catch {}
 }

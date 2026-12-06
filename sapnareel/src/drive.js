@@ -56,6 +56,11 @@ export async function routeDrive(request, env, path, ctx) {
   if (m === "POST" && path === "/api/admin/drive/backup") return json(await backup(env, { force: true }));
   if (m === "POST" && path === "/api/admin/drive/disconnect") return disconnect(env);
   if (m === "POST" && path === "/api/admin/drive/move") return json(await moveMediaToDrive(env, 25));
+  if (m === "GET" && path === "/api/admin/drive/videos-missing") {
+    const { results } = await env.DB.prepare(
+      "SELECT id, title FROM stories WHERE status = 'ready' AND video_key IS NULL ORDER BY created_at DESC LIMIT 100").all();
+    return json({ stories: results });
+  }
   throw httpError(404, "Not found");
 }
 
@@ -66,6 +71,7 @@ async function status(env) {
     ? await env.DB.prepare("SELECT COUNT(*) AS n, COALESCE(SUM(size), 0) AS bytes FROM drive_files").first()
     : { n: 0, bytes: 0 };
   const local = await env.DB.prepare("SELECT COUNT(*) AS n FROM media").first();
+  const noVideo = await env.DB.prepare("SELECT COUNT(*) AS n FROM stories WHERE status = 'ready' AND video_key IS NULL").first();
   return {
     configured: driveConfigured(env),
     connected,
@@ -77,6 +83,7 @@ async function status(env) {
     media_files: files.n,
     media_bytes: files.bytes,
     not_in_drive: local.n,
+    stories_without_video: noVideo.n,
   };
 }
 
@@ -333,7 +340,7 @@ async function aesKey(env) {
   return crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["encrypt", "decrypt"]);
 }
 
-async function encrypt(env, text) {
+export async function encrypt(env, text) {
   const iv = crypto.getRandomValues(new Uint8Array(12));
   const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, await aesKey(env), new TextEncoder().encode(text)));
   const all = new Uint8Array(iv.length + ct.length);
@@ -342,7 +349,7 @@ async function encrypt(env, text) {
   return btoa(String.fromCharCode(...all));
 }
 
-async function decrypt(env, b64) {
+export async function decrypt(env, b64) {
   const all = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
   const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: all.slice(0, 12) }, await aesKey(env), all.slice(12));
   return new TextDecoder().decode(pt);

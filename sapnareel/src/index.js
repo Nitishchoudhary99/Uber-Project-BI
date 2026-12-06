@@ -12,6 +12,7 @@
 import { json, httpError, isMock, clamp, readJson } from "./util.js";
 import { ensureSchema } from "./migrate.js";
 import { setupStatus } from "./setup.js";
+import { withSettings, routeSettings } from "./settings.js";
 import { routeLogin, googleLoginReady, emailOtpReady } from "./login.js";
 import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { firebaseConfig } from "./phone.js";
@@ -35,25 +36,26 @@ const MIN_SCENES = 3;
 const MAX_SCENES = 10;
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, rawEnv, ctx) {
     const url = new URL(request.url);
     try {
+      if (!url.pathname.startsWith("/api/") && !url.pathname.startsWith("/media/")) return rawEnv.ASSETS.fetch(request);
+      if (url.pathname.startsWith("/api/")) await ensureSchema(rawEnv);
+      // Keys saved on #/setup fill in what Cloudflare's settings don't have (src/settings.js).
+      const env = await withSettings(rawEnv);
       if (url.pathname.startsWith("/media/")) {
         return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)), ctx);
       }
-      if (url.pathname.startsWith("/api/")) await ensureSchema(env);
       if (url.pathname.startsWith("/api/auth/google") || url.pathname.startsWith("/api/auth/otp/")) {
         return await routeLogin(request, env, url.pathname);
       }
       if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
+      if (url.pathname.startsWith("/api/admin/settings")) return await routeSettings(request, env, rawEnv, url.pathname);
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
       if (url.pathname.startsWith("/api/billing/") || url.pathname.startsWith("/api/admin/")) {
         return await routeBilling(request, env, url.pathname, url);
       }
-      if (url.pathname.startsWith("/api/")) {
-        return await routeApi(request, env, url);
-      }
-      return env.ASSETS.fetch(request);
+      return await routeApi(request, env, url);
     } catch (err) {
       if (!err.status) console.error(err);
       return json({ error: err.status ? err.message : "Server error", code: err.code }, err.status || 500);
@@ -61,8 +63,10 @@ export default {
   },
 
   // Cron (wrangler.jsonc "triggers"): daily database backup to Google Drive, when connected.
-  async scheduled(event, env, ctx) {
+  async scheduled(event, rawEnv, ctx) {
     ctx.waitUntil((async () => {
+      await ensureSchema(rawEnv);
+      const env = await withSettings(rawEnv);
       console.log("drive backup:", JSON.stringify(await backup(env)));
       console.log("move to drive:", JSON.stringify(await moveMediaToDrive(env, 40).catch((e) => ({ error: e.message }))));
     })());

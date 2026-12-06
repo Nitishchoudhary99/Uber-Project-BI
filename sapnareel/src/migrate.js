@@ -80,3 +80,4 @@ async function storyVideos(env) {
   created_at  INTEGER NOT NULL
 )`).run();
 }
+

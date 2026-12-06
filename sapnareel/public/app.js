@@ -288,8 +288,13 @@ async function generate(input, story) {
     status.textContent = "Finishing up…";
     await api(`/api/stories/${story.id}/finish`, { method: "POST" });
     status.textContent = `“${story.title}” is ready!`;
-    actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>
-      ${state.config.drive_video ? `<a class="btn" href="#/watch/${story.id}/save">🎬 Save as video in Google Drive</a>` : ""}`;
+    actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>`;
+    // With Google Drive connected the story goes straight on to become a video file there:
+    // the story page records it (it plays while recording) and uploads it.
+    if (state.config.drive_video) {
+      status.textContent = `“${story.title}” is ready! Making the video and saving it to Google Drive…`;
+      setTimeout(() => { location.hash = `#/watch/${story.id}/save`; }, 1200);
+    }
   } catch (err) {
     if (err.redirected) return;
     errorBox.hidden = false;
@@ -357,7 +362,7 @@ async function watchView(id, extra) {
           ${video
             ? `<a class="btn" href="${video}?download=1" download>⬇ Download video</a>`
             : `<button class="btn" id="export">⬇ Download as video</button>`}
-          ${canSave ? `<button class="btn" id="save-drive">🎬 ${video ? "Make the video again" : "Save as video in Google Drive"}</button>` : ""}
+          ${canSave ? `<button class="btn" id="save-drive">🎬 ${video ? "Make the video again" : "Make video (Google Drive)"}</button>` : ""}
           <button class="btn" id="share">↗ Share</button>
           ${canDelete ? `<button class="btn btn-ghost" id="delete">🗑 Delete</button>` : ""}
         </div>
