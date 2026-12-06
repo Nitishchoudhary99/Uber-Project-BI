@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "story-tv",
+  "name": "sapnareel",
   "main": "src/index.js",
   "compatibility_date": "2025-11-01",
 
@@ -14,14 +14,14 @@
   // Workers AI: script (LLM), images (Flux) and narration (MeloTTS).
   "ai": { "binding": "AI" },
 
-  // Story + scene metadata. Run `npx wrangler d1 create story-tv` and paste the id here.
+  // Story + scene metadata. Run `npx wrangler d1 create sapnareel` and paste the id here.
   "d1_databases": [
-    { "binding": "DB", "database_name": "story-tv", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
+    { "binding": "DB", "database_name": "sapnareel", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
   ],
 
-  // Images and audio. Run `npx wrangler r2 bucket create story-tv-media`.
+  // Images and audio. Run `npx wrangler r2 bucket create sapnareel-media`.
   "r2_buckets": [
-    { "binding": "MEDIA", "bucket_name": "story-tv-media" }
+    { "binding": "MEDIA", "bucket_name": "sapnareel-media" }
   ],
 
   "vars": { "MOCK_AI": "0" },
@@ -32,10 +32,10 @@
     "mock": {
       "vars": { "MOCK_AI": "1" },
       "d1_databases": [
-        { "binding": "DB", "database_name": "story-tv", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
+        { "binding": "DB", "database_name": "sapnareel", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
       ],
       "r2_buckets": [
-        { "binding": "MEDIA", "bucket_name": "story-tv-media" }
+        { "binding": "MEDIA", "bucket_name": "sapnareel-media" }
       ]
     }
   }

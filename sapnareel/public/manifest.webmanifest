@@ -1,7 +1,7 @@
 {
-  "name": "Story TV",
-  "short_name": "Story TV",
-  "description": "AI stories, told like a movie.",
+  "name": "SapnaReel",
+  "short_name": "SapnaReel",
+  "description": "Your ideas, told like a film.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

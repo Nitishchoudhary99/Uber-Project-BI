@@ -5,6 +5,7 @@ CREATE TABLE IF NOT EXISTS stories (
   style       TEXT NOT NULL,
   lang        TEXT NOT NULL DEFAULT 'en',   -- 'en' | 'hi'
   voice       TEXT NOT NULL DEFAULT 'ai',   -- 'ai' (MeloTTS, stored) | 'browser' (device voice, live)
+  mood        TEXT NOT NULL DEFAULT 'calm', -- background music mood, see public/music.js
   status      TEXT NOT NULL DEFAULT 'draft',-- 'draft' | 'ready'
   cover_key   TEXT,
   created_at  INTEGER NOT NULL DEFAULT (unixepoch())

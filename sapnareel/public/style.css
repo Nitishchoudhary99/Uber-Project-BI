@@ -152,6 +152,7 @@ textarea { min-height: 120px; resize: vertical; }
 .controls .btn { padding: 8px 12px; font-size: 15px; }
 .controls .count { color: var(--muted); font-size: 14px; margin: 0 8px; font-variant-numeric: tabular-nums; }
 .controls .spacer { flex: 1; }
+.controls .btn.off { opacity: 0.4; text-decoration: line-through; }
 .timeline { display: flex; gap: 4px; padding: 0 12px 12px; background: #0f0f16; }
 .timeline button { flex: 1; height: 6px; border: 0; padding: 0; border-radius: 4px; background: #2d2d3b; cursor: pointer; }
 .timeline button.done { background: #6d6d85; }

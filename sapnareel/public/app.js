@@ -1,8 +1,9 @@
-// Story TV frontend: tiny hash router with three screens (home, create, watch).
+// SapnaReel frontend: tiny hash router with three screens (home, create, watch).
+import { MOODS, renderMusic, MusicPlayer } from "/music.js";
 
 const app = document.getElementById("app");
 const banner = document.getElementById("banner");
-const KEY_STORAGE = "story-tv-create-key";
+const KEY_STORAGE = "sapnareel-create-key";
 let config = { createKeyRequired: false, mock: false };
 let activePlayer = null;
 
@@ -35,7 +36,27 @@ async function init() {
     banner.textContent = "Mock mode: AI is faked (no neurons used). Set MOCK_AI to 0 for real stories.";
   }
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  setupInstallButton();
   route();
+}
+
+// "Install app" button, shown when the browser offers PWA installation.
+function setupInstallButton() {
+  const btn = document.getElementById("install");
+  let deferred = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferred = e;
+    btn.hidden = false;
+  });
+  btn.addEventListener("click", async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    await deferred.userChoice.catch(() => {});
+    deferred = null;
+    btn.hidden = true;
+  });
+  window.addEventListener("appinstalled", () => { btn.hidden = true; });
 }
 
 function route() {
@@ -81,9 +102,16 @@ async function homeView() {
         <a class="btn btn-primary" href="#/watch/${hero.id}">▶ Play</a>
       </div>
     </section>
+    ${row("Latest", [hero, ...rest].slice(0, 20))}
+    ${Object.entries(MOODS).map(([mood, label]) => row(label, stories.filter((s) => s.mood === mood))).join("")}`;
+}
+
+function row(title, items) {
+  if (!items.length) return "";
+  return `
     <section class="row">
-      <h2>All stories</h2>
-      <div class="rail">${[hero, ...rest].map(card).join("")}</div>
+      <h2>${esc(title)}</h2>
+      <div class="rail">${items.map(card).join("")}</div>
     </section>`;
 }
 
@@ -91,7 +119,7 @@ function card(s) {
   return `
     <a class="card" href="#/watch/${s.id}">
       <div class="thumb" style="background-image:url('${mediaUrl(s.cover_key)}')"></div>
-      <div class="meta"><strong>${esc(s.title)}</strong><span>${s.scene_count} scenes · ${esc(s.style)}</span></div>
+      <div class="meta"><strong>${esc(s.title)}</strong><span>${s.scene_count} scenes · ${esc(MOODS[s.mood] || "")} · ${s.lang === "hi" ? "हिन्दी" : "English"}</span></div>
     </a>`;
 }
 
@@ -126,6 +154,13 @@ function createView() {
           <div class="field">
             <label for="scenes">Scenes</label>
             <select id="scenes">${[3, 4, 5, 6, 7, 8, 10].map((n) => `<option ${n === 6 ? "selected" : ""}>${n}</option>`).join("")}</select>
+          </div>
+          <div class="field">
+            <label for="mood">Background music</label>
+            <select id="mood">
+              <option value="">Auto (AI picks to fit the story)</option>
+              ${Object.entries(MOODS).map(([v, label]) => `<option value="${v}">${esc(label)}</option>`).join("")}
+            </select>
           </div>
           <div class="field">
             <label for="lang">Language</label>
@@ -175,6 +210,7 @@ function createView() {
       scenes: Number(document.getElementById("scenes").value),
       lang: lang.value,
       voice: voice.value,
+      mood: document.getElementById("mood").value || undefined,
     };
     await generate(input, null);
     submit.disabled = false;
@@ -247,7 +283,7 @@ async function watchView(id) {
     app.innerHTML = `<div class="empty"><h1>Story not found</h1><p>${esc(err.message)}</p><a class="btn" href="#/">Back home</a></div>`;
     return;
   }
-  const hasAudio = story.scenes.every((s) => s.audio_key);
+  const hasVoiceAudio = story.scenes.every((s) => s.audio_key);
   app.innerHTML = `
     <section class="watch">
       <div class="player" id="player">
@@ -267,6 +303,7 @@ async function watchView(id) {
           <button class="btn btn-ghost" id="next" aria-label="Next scene">⏭</button>
           <span class="count" id="count">0 / ${story.scenes.length}</span>
           <span class="spacer"></span>
+          <button class="btn btn-ghost" id="music" aria-pressed="true" title="Background music">🎵</button>
           <button class="btn btn-ghost" id="fs" aria-label="Full screen">⛶</button>
         </div>
         <div class="timeline" id="timeline">
@@ -275,17 +312,56 @@ async function watchView(id) {
       </div>
       <div class="story-info">
         <h1>${esc(story.title)}</h1>
-        <p>${story.scenes.length} scenes · ${esc(story.style)} · ${story.lang === "hi" ? "Hindi" : "English"}</p>
+        <p>${story.scenes.length} scenes · ${esc(story.style)} · ${esc(MOODS[story.mood] || "Calm")} music · ${story.lang === "hi" ? "Hindi" : "English"}</p>
         <div class="actions">
           <button class="btn" id="export">⬇ Download as video</button>
-          <span class="export-status" id="export-status">${hasAudio ? "" : "Device-voice stories export with subtitles only (no sound)."}</span>
+          <button class="btn" id="share">↗ Share</button>
+          <button class="btn btn-ghost" id="delete">🗑 Delete</button>
         </div>
+        <p class="export-status" id="export-status">${hasVoiceAudio ? "" : "Device voice can't be recorded: the video gets music and subtitles, no narration."}</p>
         <div id="export-preview"></div>
       </div>
     </section>`;
 
   activePlayer = new Player(story, document.getElementById("player"));
   document.getElementById("export").addEventListener("click", (e) => exportStory(story, e.currentTarget));
+  document.getElementById("share").addEventListener("click", () => shareStory(story));
+  document.getElementById("delete").addEventListener("click", () => deleteStory(story));
+}
+
+async function shareStory(story) {
+  const url = `${location.origin}/#/watch/${story.id}`;
+  const status = document.getElementById("export-status");
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: story.title, text: `Watch “${story.title}” on SapnaReel`, url });
+    } catch { /* cancelled */ }
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    status.textContent = "Link copied!";
+  } catch {
+    status.textContent = url;
+  }
+}
+
+async function deleteStory(story) {
+  if (!confirm(`Delete “${story.title}”? Its images and audio are removed for good.`)) return;
+  try {
+    await api(`/api/stories/${story.id}`, { method: "DELETE" });
+  } catch (err) {
+    if (!/key/i.test(err.message)) return alert(err.message);
+    const key = prompt("Enter the create key to delete this story:");
+    if (!key) return;
+    localStorage.setItem(KEY_STORAGE, key);
+    try {
+      await api(`/api/stories/${story.id}`, { method: "DELETE" });
+    } catch (err2) {
+      return alert(err2.message);
+    }
+  }
+  location.hash = "#/";
 }
 
 class Player {
@@ -303,6 +379,16 @@ class Player {
     this.token = 0;
     this.index = -1;
     this.paused = false;
+    this.music = new MusicPlayer();
+    this.musicBuffer = renderMusic(story.mood, story.id); // composed while the viewer reads the title
+    this.musicOn = false;
+    this.musicBtn = root.querySelector("#music");
+    this.syncMusicButton();
+    this.musicBtn.addEventListener("click", () => {
+      this.music.setEnabled(!this.music.enabled);
+      this.syncMusicButton();
+      if (this.music.enabled && this.musicOn) this.music.start(this.musicBuffer);
+    });
 
     // Preload every image so scene changes are instant.
     story.scenes.forEach((s) => { new Image().src = mediaUrl(s.image_key); });
@@ -327,6 +413,7 @@ class Player {
       if (e.key === "ArrowRight") root.querySelector("#next").click();
       if (e.key === "ArrowLeft") root.querySelector("#prev").click();
       if (e.key === "f") root.querySelector("#fs").click();
+      if (e.key === "m") this.musicBtn.click();
     };
     document.addEventListener("keydown", this.onKey);
 
@@ -336,7 +423,13 @@ class Player {
   async playFrom(i) {
     const t = ++this.token;
     this.stopNarration();
+    if (this.paused) this.music.resume();
     this.setPaused(false);
+    if (!this.overlay.hidden || !this.musicOn) {
+      // Starting (or replaying) the story: start the music from the top.
+      this.musicOn = true;
+      this.music.start(this.musicBuffer);
+    }
     this.overlay.hidden = true;
     for (let k = i; k < this.story.scenes.length; k++) {
       if (t !== this.token) return;
@@ -366,7 +459,13 @@ class Player {
     this.front = 1 - this.front;
   }
 
-  narrate(k) {
+  async narrate(k) {
+    this.music.duck(true);
+    await this.speak(k);
+    this.music.duck(false);
+  }
+
+  speak(k) {
     const scene = this.story.scenes[k];
     this.subtitle.innerHTML = `<span>${esc(scene.narration)}</span>`;
     const fallbackMs = estimateSeconds(scene.narration) * 1000;
@@ -403,9 +502,11 @@ class Player {
     this.setPaused(!this.paused);
     if (this.paused) {
       this.audio.pause();
+      this.music.pause();
       if ("speechSynthesis" in window) speechSynthesis.pause();
     } else {
       if (this.audio.src && !this.audio.ended) this.audio.play().catch(() => {});
+      this.music.resume();
       if ("speechSynthesis" in window) speechSynthesis.resume();
     }
   }
@@ -423,6 +524,12 @@ class Player {
     if ("speechSynthesis" in window) speechSynthesis.cancel();
   }
 
+  syncMusicButton() {
+    this.musicBtn.setAttribute("aria-pressed", String(this.music.enabled));
+    this.musicBtn.setAttribute("aria-label", this.music.enabled ? "Turn music off" : "Turn music on");
+    this.musicBtn.classList.toggle("off", !this.music.enabled);
+  }
+
   updateUi() {
     this.count.textContent = `${this.index + 1} / ${this.story.scenes.length}`;
     this.root.querySelectorAll("#timeline button").forEach((b, i) => {
@@ -432,6 +539,8 @@ class Player {
   }
 
   end() {
+    this.musicOn = false;
+    this.music.stop(3);
     this.subtitle.innerHTML = "";
     this.overlay.hidden = false;
     this.overlay.innerHTML = `
@@ -447,6 +556,7 @@ class Player {
   destroy() {
     this.token++;
     this.stopNarration();
+    this.music.destroy();
     document.removeEventListener("keydown", this.onKey);
   }
 }
@@ -484,7 +594,9 @@ async function renderVideo(story, onStatus, previewHost) {
     throw new Error("this browser can't record video (try Chrome or Edge)");
   }
   const W = 1280, H = 720, TITLE = 3, END = 3, PAD = 0.8;
-  onStatus("Loading scenes…");
+  const withMusic = localStorage.getItem("sapnareel-music") !== "off";
+  onStatus("Loading scenes and composing music…");
+  const musicBuffer = withMusic ? await renderMusic(story.mood, story.id) : null;
   const images = await Promise.all(story.scenes.map((s) => loadImage(mediaUrl(s.image_key))));
   const ac = new AudioContext();
   const dest = ac.createMediaStreamDestination();
@@ -507,7 +619,7 @@ async function renderVideo(story, onStatus, previewHost) {
   canvas.className = "export-preview";
   previewHost.appendChild(canvas);
   const stream = canvas.captureStream(30);
-  if (buffers.some(Boolean)) dest.stream.getAudioTracks().forEach((t) => stream.addTrack(t));
+  if (musicBuffer || buffers.some(Boolean)) dest.stream.getAudioTracks().forEach((t) => stream.addTrack(t));
   const mime = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4", "video/webm;codecs=vp9,opus", "video/webm"]
     .find((m) => MediaRecorder.isTypeSupported(m));
   const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 5_000_000 });
@@ -528,6 +640,30 @@ async function renderVideo(story, onStatus, previewHost) {
     src.connect(dest);
     src.start(audioT0 + starts[i]);
   });
+  if (musicBuffer) {
+    // Music loops under the whole video: fades in, dips under each line of
+    // narration, and fades out over the end card.
+    const music = ac.createBufferSource();
+    music.buffer = musicBuffer;
+    music.loop = true;
+    const gain = ac.createGain();
+    const LEVEL = 0.55, DUCK = 0.22;
+    const g = gain.gain;
+    g.setValueAtTime(0, audioT0);
+    g.linearRampToValueAtTime(LEVEL, audioT0 + 2);
+    buffers.forEach((b, i) => {
+      if (!b) return;
+      const s = audioT0 + starts[i];
+      g.setTargetAtTime(DUCK, s - 0.2, 0.15);
+      g.setTargetAtTime(LEVEL, s + b.duration, 0.3);
+    });
+    const endAt = audioT0 + total;
+    g.setTargetAtTime(LEVEL, endAt - END - 0.5, 0.2);
+    g.linearRampToValueAtTime(0, endAt);
+    music.connect(gain).connect(dest);
+    music.start(audioT0);
+    music.stop(endAt + 0.1);
+  }
   rec.start(1000);
 
   const drawFrame = (t) => {

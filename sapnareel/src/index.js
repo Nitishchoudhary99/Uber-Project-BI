@@ -1,4 +1,4 @@
-// Story TV API: Cloudflare Worker + Workers AI + D1 + R2.
+// SapnaReel API: Cloudflare Worker + Workers AI + D1 + R2.
 //
 // Flow (the browser drives it step by step, so every request stays small and
 // fits the free plan's limits):
@@ -13,6 +13,8 @@ const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
 const TTS_MODEL = "@cf/myshell-ai/melotts";
 
 const CAMERAS = ["zoom-in", "zoom-out", "pan-left", "pan-right"];
+// Background music moods; the music itself is composed in the browser (public/music.js).
+const MOODS = ["calm", "happy", "adventure", "mystery", "sad", "epic", "romantic"];
 const MIN_SCENES = 3;
 const MAX_SCENES = 10;
 
@@ -70,11 +72,11 @@ async function routeApi(request, env, url) {
 
 async function listStories(env) {
   const { results } = await env.DB.prepare(
-    `SELECT s.id, s.title, s.idea, s.style, s.lang, s.cover_key, s.created_at,
+    `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
             (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count
        FROM stories s
       WHERE s.status = 'ready'
-      ORDER BY s.created_at DESC
+      ORDER BY s.created_at DESC, s.rowid DESC
       LIMIT 100`
   ).all();
   return json(results);
@@ -99,13 +101,15 @@ async function createStory(request, env) {
   const lang = body.lang === "hi" ? "hi" : "en";
   // MeloTTS on Workers AI has no Hindi voice, so Hindi stories use the device voice.
   const voice = lang === "en" && body.voice !== "browser" ? "ai" : "browser";
+  const chosenMood = MOODS.includes(body.mood) ? body.mood : null; // null = let the AI choose
 
   const plan = isMock(env) ? mockPlan(idea, count) : await writeScript(env, { idea, style, count, lang });
+  const mood = chosenMood || plan.mood;
 
   const id = crypto.randomUUID();
   await env.DB.batch([
-    env.DB.prepare("INSERT INTO stories (id, title, idea, style, lang, voice) VALUES (?, ?, ?, ?, ?, ?)")
-      .bind(id, plan.title, idea, style, lang, voice),
+    env.DB.prepare("INSERT INTO stories (id, title, idea, style, lang, voice, mood) VALUES (?, ?, ?, ?, ?, ?, ?)")
+      .bind(id, plan.title, idea, style, lang, voice, mood),
     ...plan.scenes.map((s, idx) =>
       env.DB.prepare("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera) VALUES (?, ?, ?, ?, ?)")
         .bind(id, idx, s.narration, s.image_prompt, s.camera)
@@ -119,6 +123,7 @@ async function writeScript(env, { idea, style, count, lang }) {
     type: "object",
     properties: {
       title: { type: "string" },
+      mood: { type: "string", enum: MOODS },
       scenes: {
         type: "array",
         items: {
@@ -132,7 +137,7 @@ async function writeScript(env, { idea, style, count, lang }) {
         },
       },
     },
-    required: ["title", "scenes"],
+    required: ["title", "mood", "scenes"],
   };
 
   const langRule =
@@ -147,6 +152,7 @@ async function writeScript(env, { idea, style, count, lang }) {
     `image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}".`,
     "Describe each main character's look the same way in every image_prompt so they stay consistent. No text or captions inside the image.",
     `camera: one of ${CAMERAS.join(", ")}, chosen to fit the moment.`,
+    `mood: the background music mood that fits the whole story, one of ${MOODS.join(", ")}.`,
     langRule,
     "Respond with JSON only.",
   ].join("\n");
@@ -173,7 +179,11 @@ async function writeScript(env, { idea, style, count, lang }) {
   })).filter((s) => s.narration && s.image_prompt);
   if (scenes.length === 0) throw httpError(502, "The script came back empty. Please try again.");
 
-  return { title: String(data.title || idea).trim().slice(0, 120), scenes };
+  return {
+    title: String(data.title || idea).trim().slice(0, 120),
+    mood: MOODS.includes(data.mood) ? data.mood : "calm",
+    scenes,
+  };
 }
 
 async function renderScene(env, id, idx) {
@@ -316,6 +326,7 @@ function mockPlan(idea, count) {
   const beats = ["It begins quietly", "Something unexpected happens", "The stakes rise", "A hard choice", "A surprising ally", "The darkest moment", "A brave step", "The turn", "The final push", "A new beginning"];
   return {
     title: `Demo: ${idea.slice(0, 50)}`,
+    mood: MOODS[idea.length % MOODS.length],
     scenes: Array.from({ length: count }, (_, i) => ({
       narration: `${beats[i % beats.length]}. This is scene ${i + 1} of a demo story about ${idea.slice(0, 80)}.`,
       image_prompt: `Demo frame ${i + 1} for: ${idea}`,
