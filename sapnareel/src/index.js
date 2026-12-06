@@ -175,7 +175,7 @@ async function writeScript(env, { idea, style, count, lang }) {
     `Turn the user's idea into a short film told in exactly ${count} scenes, with a clear beginning, a turning point and a satisfying ending.`,
     "For each scene write:",
     "- narration: what the narrator reads aloud: 2 or 3 vivid, complete sentences, 25 to 45 words, so the scenes together tell the whole story.",
-    `- image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}". Describe each main character's look the same way in every image_prompt so they stay consistent. No text or captions inside the image.`,
+    `- image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}". The image model sees one image_prompt at a time and knows no names, so in every image_prompt describe each character fully (what they are, e.g. "a small brown monkey", plus size, colours and clothes), never by name alone, using the same words in every scene so they look the same. No text or captions inside the image.`,
     `- camera: one of ${CAMERAS.join(", ")}, chosen to fit the moment.`,
     `Also give the film a title and a mood for the background music: one of ${MOODS.join(", ")}.`,
     langRule,
