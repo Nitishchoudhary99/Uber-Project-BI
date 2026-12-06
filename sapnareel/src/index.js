@@ -4,7 +4,7 @@
 // Flow (the browser drives it step by step, so every request stays small and
 // fits the free plan's limits):
 //   POST /api/stories                         -> LLM writes the script (title + scenes)
-//   POST /api/stories/:id/scenes/:idx/render  -> Flux paints the scene, MeloTTS narrates it
+//   POST /api/stories/:id/scenes/:idx/render  -> Flux paints the scene, Deepgram Aura narrates it
 //   POST /api/stories/:id/finish              -> marks the story ready for the home feed
 // The "movie" is played in the browser (Ken Burns motion + narration + subtitles)
 // and can be exported to a video file there, so no paid video model is needed.
@@ -15,9 +15,12 @@ import { routeBilling, paymentsMode } from "./billing.js";
 import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
 import { routeDrive, backup } from "./drive.js";
 
-const TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+// Script writers, tried in order: Llama 4 Scout (good stories, cheaper output), then Llama 3.3.
+const TEXT_MODELS = ["@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
-const TTS_MODEL = "@cf/myshell-ai/melotts";
+// MeloTTS was retired on Workers AI on 2026-11-20; Aura is the English voice now.
+const TTS_MODEL = "@cf/deepgram/aura-1";
+const TTS_SPEAKER = "asteria";
 
 const CAMERAS = ["zoom-in", "zoom-out", "pan-left", "pan-right"];
 // Background music moods; the music itself is composed in the browser (public/music.js).
@@ -140,7 +143,7 @@ async function createStory(request, env, user) {
   const count = clamp(Number.parseInt(body.scenes, 10) || 6, MIN_SCENES, MAX_SCENES);
   const style = String(body.style || "cinematic photoreal").trim().slice(0, 120);
   const lang = body.lang === "hi" ? "hi" : "en";
-  // MeloTTS on Workers AI has no Hindi voice, so Hindi stories use the device voice.
+  // The Workers AI voice (Aura) is English only, so Hindi stories use the device voice.
   const voice = lang === "en" && body.voice !== "browser" ? "ai" : "browser";
   const chosenMood = MOODS.includes(body.mood) ? body.mood : null; // null = let the AI choose
 
@@ -160,58 +163,45 @@ async function createStory(request, env, user) {
 }
 
 async function writeScript(env, { idea, style, count, lang }) {
-  const schema = {
-    type: "object",
-    properties: {
-      title: { type: "string" },
-      mood: { type: "string", enum: MOODS },
-      scenes: {
-        type: "array",
-        items: {
-          type: "object",
-          properties: {
-            narration: { type: "string" },
-            image_prompt: { type: "string" },
-            camera: { type: "string", enum: CAMERAS },
-          },
-          required: ["narration", "image_prompt", "camera"],
-        },
-      },
-    },
-    required: ["title", "mood", "scenes"],
-  };
-
   const langRule =
     lang === "hi"
-      ? "Write the title and every narration in Hindi (Devanagari script). Write every image_prompt in English."
+      ? "Write the title and every narration in Hindi using Devanagari script (for example: एक छोटी लड़की), even if the idea is typed in English letters. Never write Hindi in Roman letters. Write every image_prompt in English."
       : "Write everything in English.";
 
+  // Plain JSON in the prompt, not response_format: Workers AI's JSON mode moved to a model that
+  // returns empty or one-line scenes (seen Dec 2026), while this prompt gives full narration.
   const system = [
     "You are a film director and storyteller.",
-    `Turn the user's idea into a short story told in exactly ${count} scenes, with a clear beginning, a turning point and a satisfying ending.`,
-    "narration: what the narrator says in this scene, 1-3 sentences, at most 45 words.",
-    `image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}".`,
-    "Describe each main character's look the same way in every image_prompt so they stay consistent. No text or captions inside the image.",
-    `camera: one of ${CAMERAS.join(", ")}, chosen to fit the moment.`,
-    `mood: the background music mood that fits the whole story, one of ${MOODS.join(", ")}.`,
+    `Turn the user's idea into a short film told in exactly ${count} scenes, with a clear beginning, a turning point and a satisfying ending.`,
+    "For each scene write:",
+    "- narration: what the narrator reads aloud: 2 or 3 vivid, complete sentences, 25 to 45 words, so the scenes together tell the whole story.",
+    `- image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}". Describe each main character's look the same way in every image_prompt so they stay consistent. No text or captions inside the image.`,
+    `- camera: one of ${CAMERAS.join(", ")}, chosen to fit the moment.`,
+    `Also give the film a title and a mood for the background music: one of ${MOODS.join(", ")}.`,
     langRule,
-    "Respond with JSON only.",
+    "Answer with one JSON object only, no markdown, in this shape:",
+    '{"title": "...", "mood": "...", "scenes": [{"narration": "...", "image_prompt": "...", "camera": "..."}]}',
   ].join("\n");
 
-  const res = await env.AI.run(TEXT_MODEL, {
-    messages: [
-      { role: "system", content: system },
-      { role: "user", content: idea },
-    ],
-    response_format: { type: "json_schema", json_schema: schema },
-    max_tokens: 2500,
-  });
-
-  let data = res?.response;
-  if (typeof data === "string") data = parseJsonLoose(data);
-  if (!data || !Array.isArray(data.scenes) || data.scenes.length === 0) {
-    throw httpError(502, "The script model returned an unexpected answer. Please try again.");
+  let data = null;
+  for (const model of TEXT_MODELS) {
+    try {
+      const res = await env.AI.run(model, {
+        messages: [
+          { role: "system", content: system },
+          { role: "user", content: idea },
+        ],
+        max_tokens: 2500,
+      });
+      data = res?.response ?? res?.choices?.[0]?.message?.content;
+      if (typeof data === "string") data = parseJsonLoose(data);
+      if (data && Array.isArray(data.scenes) && data.scenes.some((sc) => sc?.narration && sc?.image_prompt)) break;
+      data = null;
+    } catch (err) {
+      console.error(`Script model ${model} failed:`, err.message);
+    }
   }
+  if (!data) throw httpError(502, "The script model returned an unexpected answer. Please try again.");
 
   const scenes = data.scenes.slice(0, count).map((s) => ({
     narration: String(s.narration || "").trim().slice(0, 600),
@@ -221,7 +211,7 @@ async function writeScript(env, { idea, style, count, lang }) {
   if (scenes.length === 0) throw httpError(502, "The script came back empty. Please try again.");
 
   return {
-    title: String(data.title || idea).trim().slice(0, 120),
+    title: String(data.title || idea).trim().replace(/^[:\s"']+|["'\s]+$/g, "").slice(0, 120) || idea.slice(0, 120),
     mood: MOODS.includes(data.mood) ? data.mood : "calm",
     scenes,
   };
@@ -251,10 +241,16 @@ async function renderScene(env, id, idx) {
     await putMedia(env, imageKey, base64ToBytes(img.image), "image/jpeg");
 
     if (story.voice === "ai") {
-      const tts = await env.AI.run(TTS_MODEL, { prompt: scene.narration, lang: "en" });
-      if (!tts?.audio) throw httpError(502, "Voice model returned no audio");
-      audioKey = `${id}/${idx}.mp3`;
-      await putMedia(env, audioKey, base64ToBytes(tts.audio), "audio/mpeg");
+      // If the voice fails, the scene keeps no audio and the player reads it with the device voice.
+      try {
+        const bytes = await audioBytes(await env.AI.run(TTS_MODEL, { text: scene.narration, speaker: TTS_SPEAKER, encoding: "mp3" }));
+        if (bytes && bytes.byteLength > 0) {
+          audioKey = `${id}/${idx}.mp3`;
+          await putMedia(env, audioKey, bytes, "audio/mpeg");
+        }
+      } catch (err) {
+        console.error("Voice model failed, using the device voice:", err.message);
+      }
     }
   }
 
@@ -282,6 +278,16 @@ async function deleteStory(env, id, user) {
 }
 
 // ---------- Helpers ----------
+
+/** Audio from a Workers AI voice model: a stream, bytes, or { audio: base64 }. */
+async function audioBytes(out) {
+  if (!out) return null;
+  if (out instanceof ReadableStream) return new Uint8Array(await new Response(out).arrayBuffer());
+  if (out instanceof ArrayBuffer) return new Uint8Array(out);
+  if (ArrayBuffer.isView(out)) return new Uint8Array(out.buffer, out.byteOffset, out.byteLength);
+  if (typeof out.audio === "string") return base64ToBytes(out.audio);
+  return null;
+}
 
 function parseJsonLoose(text) {
   try {

@@ -8,9 +8,9 @@ Sab kuch **Cloudflare free plan** pe chalta hai:
 
 | Kaam | Service | Free limit |
 |---|---|---|
-| Script (story + scenes) | Workers AI – `llama-3.3-70b-instruct-fp8-fast` | 10,000 neurons/day (sab AI milake) |
+| Script (story + scenes) | Workers AI – `llama-4-scout-17b-16e-instruct` (fail ho to `llama-3.3-70b`) | 10,000 neurons/day (sab AI milake) |
 | Scene images | Workers AI – `flux-1-schnell` | ↑ |
-| Narration (English) | Workers AI – `melotts` | ↑ |
+| Narration (English) | Workers AI – `deepgram/aura-1` (MeloTTS 20 Nov 2026 ko band hua) | ↑ (~₹1.3 per 1000 akshar) |
 | Narration (Hindi) | Device ki apni voice (Web Speech API) | Free, unlimited |
 | Background music | Browser me compose hota hai (`public/music.js`) | Free, unlimited, copyright-free |
 | Images + audio storage | R2 | 10 GB, download free |
@@ -160,7 +160,7 @@ Story ka id music ka "seed" hai, isliye har story ki dhun thodi alag hoti hai, l
 Browser (PWA)                         Worker (src/index.js)                Cloudflare
 ────────────                          ─────────────────────                ──────────
 Create → POST /api/stories      ──►   LLM se JSON script          ──►     Workers AI
-       → POST …/scenes/0/render ──►   Flux image + MeloTTS audio  ──►     Workers AI → R2
+       → POST …/scenes/0/render ──►   Flux image + Aura audio  ──►     Workers AI → R2
        → … har scene ke liye …
        → POST …/finish          ──►   status = ready              ──►     D1
 Watch  → GET /api/stories/:id   ──►   scenes list                 ──►     D1
