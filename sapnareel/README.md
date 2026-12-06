@@ -63,8 +63,10 @@ npx wrangler secret put RESEND_API_KEY           # optional: "password bhool gay
 - `DAILY_STORY_LIMIT`: ek user din me kitni stories bana sakta hai (default 5).
 
 ```bash
-npm run deploy        # URL milega: https://sapnareel.<aapka-naam>.workers.dev
+npm run deploy        # app khulega: https://sapnareel.docbrisk.com (aur https://sapnareel.<aapka-naam>.workers.dev)
 ```
+
+`sapnareel.docbrisk.com` `wrangler.jsonc` ke `routes` me set hai. docbrisk.com isi Cloudflare account pe hona chahiye (SmartTrader ka `erp.docbrisk.com` bhi wahi hai); pehle deploy pe DNS record aur SSL apne aap ban jaate hain (pehli baar 1–5 minute lag sakte hain). Doosra address chahiye to `routes` me `pattern` badal do.
 
 ### Razorpay setup (SmartTrader jaisa)
 
@@ -72,7 +74,7 @@ App sirf **Autopay** bechta hai, isliye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET
 
 1. **Pehle test mode:** Razorpay Dashboard ko Test Mode pe karo, `rzp_test_` key id/secret daalo, deploy karo, aur Plans page pe "Start ₹1 trial" karo. Account page pe pass "Active" aur Autopay "On · trial running" dikhna chahiye.
 2. **Webhook (zaroori — har 15 din wale debit isi se aate hain):** Dashboard → Settings → Webhooks → Add New Webhook
-   - URL: `https://<aapka-app>/api/billing/webhook`
+   - URL: `https://sapnareel.docbrisk.com/api/billing/webhook`
    - Secret: koi lamba random text (wahi `RAZORPAY_WEBHOOK_SECRET` me)
    - Events: `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed`
 

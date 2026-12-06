@@ -4,6 +4,13 @@
   "main": "src/index.js",
   "compatibility_date": "2025-11-01",
 
+  // Address: https://sapnareel.docbrisk.com (docbrisk.com is already on this Cloudflare account;
+  // the first deploy creates the DNS record and certificate). sapnareel.<you>.workers.dev keeps working too.
+  "routes": [
+    { "pattern": "sapnareel.docbrisk.com", "custom_domain": true }
+  ],
+  "workers_dev": true,
+
   // PWA frontend (public/) is served as static assets; /api and /media go to the Worker.
   "assets": {
     "directory": "./public",
