@@ -14,7 +14,7 @@ import { ensureSchema } from "./migrate.js";
 import { setupStatus } from "./setup.js";
 import { withSettings, routeSettings } from "./settings.js";
 import { routeLogin, googleLoginReady, emailOtpReady } from "./login.js";
-import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
+import { routeAuth, currentUser, requireUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { firebaseConfig } from "./phone.js";
 import { routeBilling, paymentsMode } from "./billing.js";
 import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
@@ -34,6 +34,9 @@ const MOODS = ["calm", "happy", "adventure", "mystery", "sad", "epic", "romantic
 const DEFAULT_DAILY_STORY_LIMIT = 5; // per user, protects the AI budget; set DAILY_STORY_LIMIT to change
 const MIN_SCENES = 3;
 const MAX_SCENES = 10;
+const MAX_EPISODES = 30;
+// A story's id, or for an episode the id of episode 1: likes, My List and the episode list hang off it.
+const SERIES = "COALESCE(s.series_id, s.id)";
 
 // The app moved from sapnareel.docbrisk.com to kahanitv.docbrisk.com. Pages on the old address redirect;
 // /api and /media keep answering there so logins in progress and payment webhooks don't break.
@@ -111,11 +114,12 @@ async function routeApi(request, env, url) {
     if (method === "GET") return listStories(env, request);
     if (method === "POST") return createStory(request, env, await requireAccess(env, request));
   } else if (parts.length === 3) {
-    if (method === "GET") {
-      await requireAccess(env, request);
-      return json(await getStory(env, id));
-    }
+    if (method === "GET") return json(await getStory(env, id, await requireAccess(env, request)));
     if (method === "DELETE") return deleteStory(env, id, await requireAccess(env, request));
+  } else if (method === "POST" && (parts[3] === "like" || parts[3] === "save") && parts.length === 4) {
+    return toggleMark(request, env, id, parts[3], await requireUser(env, request));
+  } else if (method === "PUT" && parts[3] === "progress" && parts.length === 4) {
+    return saveProgress(request, env, id, await requireAccess(env, request));
   } else if (method === "POST" && parts[3] === "finish" && parts.length === 4) {
     const user = await requireAccess(env, request);
     await requireOwner(env, id, user);
@@ -142,32 +146,103 @@ async function requireOwner(env, id, user) {
 
 async function listStories(env, request) {
   const user = await currentUser(env, request);
+  const uid = user ? user.id : -1;
+  // Every ready episode; the app groups them into series. Likes / My List / progress are this user's.
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
-            s.video_key, (s.user_id = ?) AS mine,
+            s.video_key, s.format, s.episode, ${SERIES} AS series_id, s.views, (s.user_id = ?1) AS mine,
             (SELECT u.name FROM users u WHERE u.id = s.user_id) AS author,
-            (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count
+            (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count,
+            (SELECT COUNT(*) FROM story_likes l WHERE l.series_id = ${SERIES}) AS likes,
+            EXISTS (SELECT 1 FROM story_likes l WHERE l.series_id = ${SERIES} AND l.user_id = ?1) AS liked,
+            EXISTS (SELECT 1 FROM story_saves v WHERE v.series_id = ${SERIES} AND v.user_id = ?1) AS saved,
+            p.position, p.duration, p.updated_at AS watched_at
        FROM stories s
+       LEFT JOIN watch_progress p ON p.story_id = s.id AND p.user_id = ?1
       WHERE s.status = 'ready'
       ORDER BY s.created_at DESC, s.rowid DESC
-      LIMIT 200`
-  ).bind(user ? user.id : -1).all();
-  return json(results.map((r) => ({ ...r, mine: !!r.mine, author: String(r.author || "KahaniTV").split(" ")[0] })));
+      LIMIT 400`
+  ).bind(uid).all();
+  return json(results.map((r) => ({
+    ...r, mine: !!r.mine, liked: !!r.liked, saved: !!r.saved, author: String(r.author || "KahaniTV").split(" ")[0],
+  })));
 }
 
-async function getStory(env, id) {
+async function getStory(env, id, user = null) {
   const story = await env.DB.prepare("SELECT * FROM stories WHERE id = ?").bind(id).first();
   if (!story) throw httpError(404, "Story not found");
-  const { results } = await env.DB.prepare(
-    "SELECT idx, narration, image_prompt, camera, image_key, audio_key FROM scenes WHERE story_id = ? ORDER BY idx"
-  ).bind(id).all();
-  return { ...story, scenes: results };
+  const series = story.series_id || story.id;
+  const uid = user ? user.id : -1;
+  const [scenes, episodes, marks, progress] = await env.DB.batch([
+    env.DB.prepare("SELECT idx, narration, image_prompt, camera, image_key, audio_key FROM scenes WHERE story_id = ? ORDER BY idx").bind(id),
+    env.DB.prepare(
+      `SELECT s.id, s.episode, s.title, s.cover_key, s.video_key, s.status,
+              (SELECT position FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS position,
+              (SELECT duration FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS duration
+         FROM stories s WHERE ${SERIES} = ?1 AND (s.status = 'ready' OR s.id = ?3) ORDER BY s.episode, s.created_at`
+    ).bind(series, uid, id),
+    env.DB.prepare(
+      `SELECT (SELECT COUNT(*) FROM story_likes WHERE series_id = ?1) AS likes,
+              EXISTS (SELECT 1 FROM story_likes WHERE series_id = ?1 AND user_id = ?2) AS liked,
+              EXISTS (SELECT 1 FROM story_saves WHERE series_id = ?1 AND user_id = ?2) AS saved,
+              (SELECT title FROM stories WHERE id = ?1) AS series_title`
+    ).bind(series, uid),
+    env.DB.prepare("SELECT position, duration FROM watch_progress WHERE user_id = ? AND story_id = ?").bind(uid, id),
+  ]);
+  const m = marks.results[0] || {};
+  return {
+    ...story,
+    series_id: series,
+    series_title: m.series_title || story.title,
+    likes: m.likes || 0,
+    liked: !!m.liked,
+    saved: !!m.saved,
+    progress: progress.results[0] || null,
+    episodes: episodes.results,
+    scenes: scenes.results,
+  };
+}
+
+/** Like or add to My List (per series): body { on: true | false }. */
+async function toggleMark(request, env, id, kind, user) {
+  const row = await env.DB.prepare(`SELECT ${SERIES} AS series FROM stories s WHERE s.id = ?`).bind(id).first();
+  if (!row) throw httpError(404, "Story not found");
+  const body = await readJson(request);
+  const table = kind === "like" ? "story_likes" : "story_saves";
+  const on = body.on !== false;
+  await (on
+    ? env.DB.prepare(`INSERT OR IGNORE INTO ${table} (user_id, series_id, created_at) VALUES (?, ?, ?)`).bind(user.id, row.series, Date.now())
+    : env.DB.prepare(`DELETE FROM ${table} WHERE user_id = ? AND series_id = ?`).bind(user.id, row.series)).run();
+  if (kind === "save") return json({ saved: on });
+  const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM story_likes WHERE series_id = ?").bind(row.series).first();
+  return json({ liked: on, likes: n });
+}
+
+/** "Continue watching": where this user is in an episode. A new watch (first time, or 6 h later) counts a view. */
+async function saveProgress(request, env, id, user) {
+  const body = await readJson(request);
+  const duration = Number(body.duration);
+  const position = Number(body.position);
+  if (!(duration > 0 && duration < 36000) || !(position >= 0)) throw httpError(400, "Bad position");
+  const row = await env.DB.prepare(`SELECT ${SERIES} AS series FROM stories s WHERE s.id = ?`).bind(id).first();
+  if (!row) throw httpError(404, "Story not found");
+  const now = Date.now();
+  const last = await env.DB.prepare("SELECT updated_at FROM watch_progress WHERE user_id = ? AND story_id = ?").bind(user.id, id).first();
+  const ops = [
+    env.DB.prepare(
+      `INSERT INTO watch_progress (user_id, story_id, series_id, position, duration, updated_at) VALUES (?, ?, ?, ?, ?, ?)
+       ON CONFLICT (user_id, story_id) DO UPDATE SET position = excluded.position, duration = excluded.duration, updated_at = excluded.updated_at`
+    ).bind(user.id, id, row.series, Math.min(position, duration), duration, now),
+  ];
+  if (!last || now - last.updated_at > 6 * 3600e3) ops.push(env.DB.prepare("UPDATE stories SET views = views + 1 WHERE id = ?").bind(id));
+  await env.DB.batch(ops);
+  return json({ ok: true });
 }
 
 async function createStory(request, env, user) {
   const body = await readJson(request);
   const idea = String(body.idea || "").trim().slice(0, 1000);
-  if (!idea) throw httpError(400, "Story idea is required");
+  if (!idea && !body.continue_of) throw httpError(400, "Story idea is required");
 
   if (!isAdmin(env, user)) {
     const limit = Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT;
@@ -177,28 +252,69 @@ async function createStory(request, env, user) {
   }
 
   const count = clamp(Number.parseInt(body.scenes, 10) || 6, MIN_SCENES, MAX_SCENES);
-  const style = String(body.style || "cinematic photoreal").trim().slice(0, 120);
-  const lang = body.lang === "hi" ? "hi" : "en";
-  // The Workers AI voice (Aura) is English only, so Hindi stories use the device voice.
-  const voice = lang === "en" && body.voice !== "browser" ? "ai" : "browser";
   const chosenMood = MOODS.includes(body.mood) ? body.mood : null; // null = let the AI choose
-
-  const plan = isMock(env) ? mockPlan(idea, count) : await writeScript(env, { idea, style, count, lang });
-  const mood = chosenMood || plan.mood;
-
   const id = crypto.randomUUID();
+  let style, lang, voice, format, seriesId, episode, continuation = null;
+
+  if (body.continue_of) {
+    // The next episode of a series: same look, language, voice and characters; the AI carries the story on.
+    const parent = await env.DB.prepare("SELECT * FROM stories WHERE id = ?").bind(String(body.continue_of)).first();
+    if (!parent) throw httpError(404, "Story not found");
+    await requireOwner(env, parent.id, user);
+    seriesId = parent.series_id || parent.id;
+    ({ style, lang, voice, format } = parent);
+    const { results: eps } = await env.DB.prepare(
+      `SELECT s.id, s.episode, s.title, s.mood FROM stories s WHERE ${SERIES} = ? AND s.status = 'ready' ORDER BY s.episode`
+    ).bind(seriesId).all();
+    if (!eps.length) throw httpError(409, "Finish the earlier episode first.");
+    episode = eps[eps.length - 1].episode + 1;
+    if (episode > MAX_EPISODES) throw httpError(400, `A series can have up to ${MAX_EPISODES} episodes.`);
+    continuation = { episode, ...(await storySoFar(env, eps)), hint: idea };
+    if (!chosenMood) body.mood = eps[eps.length - 1].mood;
+  } else {
+    style = String(body.style || "cinematic photoreal").trim().slice(0, 120);
+    lang = body.lang === "hi" ? "hi" : "en";
+    // The Workers AI voice (Aura) is English only, so Hindi stories use the device voice.
+    voice = lang === "en" && body.voice !== "browser" ? "ai" : "browser";
+    format = body.format === "wide" ? "wide" : "vertical"; // vertical = full phone screen, like short-drama apps
+    seriesId = id;
+    episode = 1;
+  }
+  const cliffhanger = !!continuation || body.series === true;
+
+  const plan = isMock(env)
+    ? mockPlan(continuation ? `${continuation.seriesTitle.replace(/^Demo: /, "")}, episode ${episode}` : idea, count)
+    : await writeScript(env, { idea, style, count, lang, continuation, cliffhanger });
+  const mood = (MOODS.includes(body.mood) && body.mood) || plan.mood;
+
   await env.DB.batch([
-    env.DB.prepare("INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
-      .bind(id, user.id, plan.title, idea, style, lang, voice, mood),
+    env.DB.prepare("INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood, format, series_id, episode) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(id, user.id, plan.title, idea || `Episode ${episode}`, style, lang, voice, mood, format, seriesId, episode),
     ...plan.scenes.map((s, idx) =>
       env.DB.prepare("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera) VALUES (?, ?, ?, ?, ?)")
         .bind(id, idx, s.narration, s.image_prompt, s.camera)
     ),
   ]);
-  return json(await getStory(env, id), 201);
+  return json(await getStory(env, id, user), 201);
 }
 
-async function writeScript(env, { idea, style, count, lang }) {
+/** What the script writer needs to know to continue a series: the story so far and how the characters look. */
+async function storySoFar(env, eps) {
+  const last = eps.slice(-2);
+  const { results } = await env.DB.prepare(
+    `SELECT story_id, idx, narration, image_prompt FROM scenes WHERE story_id IN (${last.map(() => "?").join(",")}, ?) ORDER BY story_id, idx`
+  ).bind(...last.map((e) => e.id), eps[0].id).all();
+  const by = (sid) => results.filter((r) => r.story_id === sid);
+  const lines = eps.slice(0, -2).map((e) => `Episode ${e.episode}: "${e.title}".`);
+  for (const e of last) lines.push(`Episode ${e.episode}: "${e.title}": ${by(e.id).map((r) => r.narration).join(" ")}`);
+  return {
+    seriesTitle: eps[0].title,
+    previously: lines.join("\n").slice(-6000),
+    looks: by(eps[0].id).slice(0, 2).map((r) => r.image_prompt).join(" | ").slice(0, 1500),
+  };
+}
+
+async function writeScript(env, { idea, style, count, lang, continuation = null, cliffhanger = false }) {
   const langRule =
     lang === "hi"
       ? "Write the title and every narration in Hindi using Devanagari script (for example: एक छोटी लड़की), even if the idea is typed in English letters. Never write Hindi in Roman letters. Write every image_prompt in English."
@@ -206,9 +322,20 @@ async function writeScript(env, { idea, style, count, lang }) {
 
   // Plain JSON in the prompt, not response_format: Workers AI's JSON mode moved to a model that
   // returns empty or one-line scenes (seen Dec 2026), while this prompt gives full narration.
+  const c = continuation;
   const system = [
-    "You are a film director and storyteller.",
-    `Turn the user's idea into a short film told in exactly ${count} scenes, with a clear beginning, a turning point and a satisfying ending.`,
+    "You are a film director and storyteller writing for a short-drama app watched on phones.",
+    c
+      ? [
+        `This is episode ${c.episode} of the series "${c.seriesTitle}". The story so far:`,
+        c.previously,
+        `Write episode ${c.episode} in exactly ${count} scenes. Start right where the last episode ended, keep the same characters and world, and move the story forward with a new twist.`,
+        `Describe the characters in every image_prompt exactly as in these earlier frames, so they look the same: ${c.looks}`,
+        c.hint ? `The creator wants this to happen in this episode: ${c.hint}` : "",
+        "Give this episode its own short title (no episode number in it).",
+      ].filter(Boolean).join("\n")
+      : `Turn the user's idea into a short film told in exactly ${count} scenes, with a clear beginning, a turning point and ${cliffhanger ? "an ending" : "a satisfying ending"}.`,
+    cliffhanger ? "Open with a strong hook in the first scene, and end the last scene on a cliffhanger that makes the viewer want the next episode." : "",
     "For each scene write:",
     "- narration: what the narrator reads aloud: 2 or 3 vivid, complete sentences, 25 to 45 words, so the scenes together tell the whole story.",
     `- image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}". The image model sees one image_prompt at a time and knows no names, so in every image_prompt describe each character fully (what they are, e.g. "a small brown monkey", plus size, colours and clothes), never by name alone, using the same words in every scene so they look the same. No text or captions inside the image.`,
@@ -217,7 +344,7 @@ async function writeScript(env, { idea, style, count, lang }) {
     langRule,
     "Answer with one JSON object only, no markdown, in this shape:",
     '{"title": "...", "mood": "...", "scenes": [{"narration": "...", "image_prompt": "...", "camera": "..."}]}',
-  ].join("\n");
+  ].filter(Boolean).join("\n");
 
   let data = null;
   for (const model of TEXT_MODELS) {
@@ -225,7 +352,7 @@ async function writeScript(env, { idea, style, count, lang }) {
       const res = await env.AI.run(model, {
         messages: [
           { role: "system", content: system },
-          { role: "user", content: idea },
+          { role: "user", content: c ? `Write episode ${c.episode}.` : idea },
         ],
         max_tokens: 2500,
       });
@@ -255,7 +382,7 @@ async function writeScript(env, { idea, style, count, lang }) {
 
 async function renderScene(env, id, idx) {
   if (!Number.isInteger(idx) || idx < 0) throw httpError(400, "Bad scene index");
-  const story = await env.DB.prepare("SELECT style, voice FROM stories WHERE id = ?").bind(id).first();
+  const story = await env.DB.prepare("SELECT style, voice, format FROM stories WHERE id = ?").bind(id).first();
   if (!story) throw httpError(404, "Story not found");
   const scene = await env.DB.prepare("SELECT narration, image_prompt FROM scenes WHERE story_id = ? AND idx = ?")
     .bind(id, idx).first();
@@ -269,7 +396,10 @@ async function renderScene(env, id, idx) {
     await putMedia(env, imageKey, mockImage(scene.narration, idx), "image/svg+xml");
   } else {
     const img = await env.AI.run(IMAGE_MODEL, {
-      prompt: `${scene.image_prompt}. Style: ${story.style}. Cinematic film still, widescreen composition, dramatic lighting, highly detailed, no text.`,
+      // Flux paints a square; vertical stories show its middle on a phone screen, so keep the subject centred.
+      prompt: `${scene.image_prompt}. Style: ${story.style}. Cinematic film still, ${story.format === "vertical"
+        ? "main subject centred and fully in frame, vertical phone-screen framing"
+        : "widescreen composition"}, dramatic lighting, highly detailed, no text.`,
       steps: 4,
     });
     if (!img?.image) throw httpError(502, "Image model returned no image");
@@ -309,6 +439,7 @@ async function deleteStory(env, id, user) {
   await env.DB.batch([
     env.DB.prepare("DELETE FROM scenes WHERE story_id = ?").bind(id),
     env.DB.prepare("DELETE FROM video_uploads WHERE story_id = ?").bind(id),
+    env.DB.prepare("DELETE FROM watch_progress WHERE story_id = ?").bind(id),
     env.DB.prepare("DELETE FROM stories WHERE id = ?").bind(id),
   ]);
   return json({ deleted: id });

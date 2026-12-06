@@ -3,9 +3,12 @@ import { esc, mediaUrl, sleep } from "/lib.js";
 import { renderMusic, MusicPlayer } from "/music.js";
 
 export class Player {
-  constructor(story, root) {
+  /** opts: { rate, onScene(i), onEnd() }: the watch page draws its own end card and progress. */
+  constructor(story, root, opts = {}) {
     this.story = story;
     this.root = root;
+    this.opts = opts;
+    this.rate = opts.rate || 1;
     this.stage = root.querySelector("#stage");
     this.layers = [...root.querySelectorAll(".layer")];
     this.front = 0;
@@ -36,38 +39,11 @@ export class Player {
     root.querySelector("#next").addEventListener("click", () => {
       if (this.index < story.scenes.length - 1) this.playFrom(this.index + 1);
     });
-    this.toggleBtn.addEventListener("click", () => this.toggle());
-    root.querySelector("#fs").addEventListener("click", () => {
-      if (document.fullscreenElement) document.exitFullscreen();
-      else root.requestFullscreen?.();
-    });
     root.querySelector("#timeline").addEventListener("click", (e) => {
       const i = e.target.dataset?.i;
       if (i != null) this.playFrom(Number(i));
     });
-    this.onKey = (e) => {
-      if (e.target.closest("input, textarea, select")) return;
-      if (e.key === " ") { e.preventDefault(); this.toggle(); }
-      if (e.key === "ArrowRight") root.querySelector("#next").click();
-      if (e.key === "ArrowLeft") root.querySelector("#prev").click();
-      if (e.key === "f") root.querySelector("#fs").click();
-      if (e.key === "m") this.musicBtn.click();
-    };
-    document.addEventListener("keydown", this.onKey);
-
-    // Easy on phones: tap the picture to pause / play, swipe left / right for the next / previous scene.
-    this.stage.addEventListener("click", (e) => {
-      if (e.target.closest("button, a")) return;
-      if (this.index >= 0 && this.overlay.hidden) this.toggle();
-    });
-    let x0 = null;
-    this.stage.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
-    this.stage.addEventListener("touchend", (e) => {
-      if (x0 == null || this.index < 0) return;
-      const dx = e.changedTouches[0].clientX - x0;
-      x0 = null;
-      if (Math.abs(dx) > 50) root.querySelector(dx < 0 ? "#next" : "#prev").click();
-    });
+    // Play / pause, keyboard and gestures belong to the watch page (public/watch.js).
 
     if (story.scenes[0]) this.showImage(0, false);
   }
@@ -90,7 +66,7 @@ export class Player {
       this.showImage(k, true);
       await this.narrate(k);
       if (t !== this.token) return;
-      await sleep(500);
+      await sleep(500 / this.rate);
     }
     if (t === this.token) this.end();
   }
@@ -120,10 +96,11 @@ export class Player {
   speak(k) {
     const scene = this.story.scenes[k];
     this.subtitle.innerHTML = `<span>${esc(scene.narration)}</span>`;
-    const fallbackMs = estimateSeconds(scene.narration) * 1000;
+    const fallbackMs = (estimateSeconds(scene.narration) * 1000) / this.rate;
     return new Promise((resolve) => {
       if (scene.audio_key) {
         this.audio.src = mediaUrl(scene.audio_key);
+        this.audio.playbackRate = this.rate;
         this.audio.onended = resolve;
         this.audio.onerror = () => setTimeout(resolve, fallbackMs);
         this.audio.play().catch(() => setTimeout(resolve, fallbackMs));
@@ -132,7 +109,7 @@ export class Player {
         u.lang = this.story.lang === "hi" ? "hi-IN" : "en-US";
         const voice = speechSynthesis.getVoices().find((v) => v.lang.replace("_", "-").startsWith(u.lang.slice(0, 2)));
         if (voice) u.voice = voice;
-        u.rate = 0.95;
+        u.rate = Math.min(2, 0.95 * this.rate);
         let started = false;
         u.onstart = () => { started = true; };
         u.onend = resolve;
@@ -163,10 +140,16 @@ export class Player {
     }
   }
 
+  /** Narration speed (0.75 - 2); the next line of narration uses it. */
+  setRate(r) {
+    this.rate = r;
+    this.audio.playbackRate = r;
+  }
+
   setPaused(p) {
     this.paused = p;
     this.stage.classList.toggle("paused", p);
-    this.toggleBtn.textContent = p ? "▶" : "⏸";
+    this.toggleBtn.textContent = p ? "▶" : "❚❚";
     this.toggleBtn.setAttribute("aria-label", p ? "Play" : "Pause");
   }
 
@@ -183,6 +166,7 @@ export class Player {
   }
 
   updateUi() {
+    this.opts.onScene?.(this.index);
     this.count.textContent = `${this.index + 1} / ${this.story.scenes.length}`;
     this.root.querySelectorAll("#timeline button").forEach((b, i) => {
       b.classList.toggle("done", i < this.index);
@@ -194,6 +178,10 @@ export class Player {
     this.musicOn = false;
     this.music.stop(3);
     this.subtitle.innerHTML = "";
+    if (this.opts.onEnd) {
+      this.index = -1;
+      return this.opts.onEnd();
+    }
     this.overlay.hidden = false;
     this.overlay.innerHTML = `
       <h1>The End</h1>
@@ -209,7 +197,6 @@ export class Player {
     this.token++;
     this.stopNarration();
     this.music.destroy();
-    document.removeEventListener("keydown", this.onKey);
   }
 }
 
@@ -245,7 +232,10 @@ export async function renderVideo(story, onStatus, previewHost) {
   if (!("MediaRecorder" in window) || !HTMLCanvasElement.prototype.captureStream) {
     throw new Error("this browser can't record video (try Chrome or Edge)");
   }
-  const W = 1280, H = 720, TITLE = 3, END = 3, PAD = 0.8;
+  // Vertical stories become 720x1280 phone videos (like short-drama apps); older ones stay 1280x720.
+  const vertical = story.format === "vertical";
+  const W = vertical ? 720 : 1280, H = vertical ? 1280 : 720, TITLE = 3, END = 3, PAD = 0.8;
+  const titleText = story.episode > 1 ? `Episode ${story.episode}\n${story.title}` : story.title;
   const withMusic = localStorage.getItem("sapnareel-music") !== "off";
   onStatus("Loading scenes and composing music…");
   const musicBuffer = withMusic ? await renderMusic(story.mood, story.id) : null;
@@ -323,7 +313,7 @@ export async function renderVideo(story, onStatus, previewHost) {
     ctx.fillStyle = "#000";
     ctx.fillRect(0, 0, W, H);
     if (t < TITLE) {
-      drawCard(ctx, W, H, story.title, Math.min(1, t / 0.8, (TITLE - t) / 0.6));
+      drawCard(ctx, W, H, titleText, Math.min(1, t / 0.8, (TITLE - t) / 0.6));
       return;
     }
     if (t >= total - END) {
@@ -392,20 +382,22 @@ function drawCard(ctx, W, H, text, alpha) {
   ctx.fillStyle = "#fff";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.font = "700 56px system-ui, 'Noto Sans Devanagari', sans-serif";
-  wrapLines(ctx, text, W * 0.8).forEach((line, i, all) => {
-    ctx.fillText(line, W / 2, H / 2 + (i - (all.length - 1) / 2) * 68);
+  ctx.font = `700 ${W < H ? 50 : 56}px system-ui, 'Noto Sans Devanagari', sans-serif`;
+  String(text).split("\n").flatMap((part) => wrapLines(ctx, part, W * 0.82)).forEach((line, i, all) => {
+    ctx.fillText(line, W / 2, H / 2 + (i - (all.length - 1) / 2) * 64);
   });
   ctx.globalAlpha = 1;
 }
 
 function drawSubtitle(ctx, W, H, text) {
-  ctx.font = "600 32px system-ui, 'Noto Sans Devanagari', sans-serif";
+  const tall = W < H;
+  ctx.font = `600 ${tall ? 34 : 32}px system-ui, 'Noto Sans Devanagari', sans-serif`;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  const lines = wrapLines(ctx, text, W * 0.8);
-  const lh = 44;
-  const top = H - 50 - lines.length * lh;
+  const lines = wrapLines(ctx, text, W * (tall ? 0.86 : 0.8));
+  const lh = tall ? 46 : 44;
+  // On a phone video the subtitle sits above where apps put their buttons and titles.
+  const top = H - (tall ? 300 : 50) - lines.length * lh;
   const width = Math.max(...lines.map((l) => ctx.measureText(l).width)) + 40;
   ctx.fillStyle = "rgba(0,0,0,0.5)";
   ctx.fillRect((W - width) / 2, top - 10, width, lines.length * lh + 20);

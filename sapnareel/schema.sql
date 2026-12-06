@@ -91,6 +91,10 @@ CREATE TABLE IF NOT EXISTS stories (
   video_key   TEXT,                         -- recorded video in Google Drive (src/video.js)
   video_type  TEXT,
   video_size  INTEGER,
+  series_id   TEXT,                         -- episode 1's id; every episode of a series shares it
+  episode     INTEGER NOT NULL DEFAULT 1,
+  format      TEXT NOT NULL DEFAULT 'wide', -- 'vertical' (9:16, phones) | 'wide' (16:9, older stories)
+  views       INTEGER NOT NULL DEFAULT 0,
   created_at  INTEGER NOT NULL DEFAULT (unixepoch())
 );
 
@@ -107,6 +111,31 @@ CREATE TABLE IF NOT EXISTS scenes (
 
 CREATE INDEX IF NOT EXISTS idx_stories_status_created ON stories (status, created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_stories_user ON stories (user_id, created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_stories_series ON stories (series_id, episode);
+
+-- Likes and "My List" are per series; watch progress is per episode ("Continue watching").
+CREATE TABLE IF NOT EXISTS story_likes (
+  user_id    INTEGER NOT NULL,
+  series_id  TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, series_id)
+);
+CREATE TABLE IF NOT EXISTS story_saves (
+  user_id    INTEGER NOT NULL,
+  series_id  TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, series_id)
+);
+CREATE TABLE IF NOT EXISTS watch_progress (
+  user_id    INTEGER NOT NULL,
+  story_id   TEXT NOT NULL,
+  series_id  TEXT NOT NULL,
+  position   REAL NOT NULL,
+  duration   REAL NOT NULL,
+  updated_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, story_id)
+);
+CREATE INDEX IF NOT EXISTS idx_progress_user ON watch_progress (user_id, updated_at DESC);
 
 -- Story pictures + narration when no R2 bucket is bound (see src/media.js).
 CREATE TABLE IF NOT EXISTS media (

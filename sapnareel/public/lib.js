@@ -13,6 +13,22 @@ export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export const app = () => document.getElementById("app");
 
+/** The page's current player / feed; the router calls destroy() on it before showing another page. */
+export const view = { active: null };
+
+/** Sends the visitor to log in / buy a pass first. Returns true when they may continue. */
+export function needsAccess() {
+  if (!state.me) {
+    goAfter("#/login");
+    return false;
+  }
+  if (!state.me.has_access) {
+    goAfter("#/plans");
+    return false;
+  }
+  return true;
+}
+
 /**
  * Calls the API. When the server says "log in first" or "no active pass", the
  * user is sent to the login or plans page and comes back here afterwards.

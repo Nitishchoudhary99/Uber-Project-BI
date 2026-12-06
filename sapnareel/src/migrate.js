@@ -5,7 +5,7 @@ let ready = null;
 
 export function ensureSchema(env) {
   if (!ready) {
-    ready = Promise.all([phoneLogin(env), emailOtps(env), storyVideos(env)]).catch((err) => {
+    ready = Promise.all([phoneLogin(env), emailOtps(env), storyVideos(env).then(() => storySeries(env))]).catch((err) => {
       ready = null; // try again on the next request
       throw err;
     });
@@ -81,3 +81,47 @@ async function storyVideos(env) {
 )`).run();
 }
 
+
+// Dec 2026: KahaniTV series (episodes), likes, My List, watch progress, vertical videos.
+async function storySeries(env) {
+  const cols = await env.DB.prepare("SELECT name FROM pragma_table_info('stories')").all();
+  const names = (cols.results || []).map((c) => c.name);
+  const add = [
+    ["series_id", "series_id TEXT"],
+    ["episode", "episode INTEGER NOT NULL DEFAULT 1"],
+    ["format", "format TEXT NOT NULL DEFAULT 'wide'"],
+    ["views", "views INTEGER NOT NULL DEFAULT 0"],
+  ].filter(([name]) => names.length && !names.includes(name));
+  for (const [name, def] of add) {
+    await env.DB.prepare(`ALTER TABLE stories ADD COLUMN ${def}`).run().catch(async (err) => {
+      // Another instance may have added it at the same moment.
+      const again = await env.DB.prepare("SELECT name FROM pragma_table_info('stories') WHERE name = ?").bind(name).first();
+      if (!again) throw err;
+    });
+  }
+  await env.DB.batch([
+    env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_stories_series ON stories (series_id, episode)"),
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS story_likes (
+  user_id    INTEGER NOT NULL,
+  series_id  TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, series_id)
+)`),
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS story_saves (
+  user_id    INTEGER NOT NULL,
+  series_id  TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, series_id)
+)`),
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS watch_progress (
+  user_id    INTEGER NOT NULL,
+  story_id   TEXT NOT NULL,
+  series_id  TEXT NOT NULL,
+  position   REAL NOT NULL,
+  duration   REAL NOT NULL,
+  updated_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, story_id)
+)`),
+    env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_progress_user ON watch_progress (user_id, updated_at DESC)"),
+  ]);
+}

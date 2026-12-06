@@ -1,0 +1,173 @@
+// Create a story (#/create) and the step-by-step pipeline that also makes the next episode of a series.
+import { state, api, app, esc, mediaUrl, needsAccess } from "/lib.js";
+import { MOODS } from "/music.js";
+
+const STYLES = [
+  "cinematic photoreal, 35mm film",
+  "3D animated family film",
+  "anime, hand-drawn, soft light",
+  "watercolor storybook illustration",
+  "dark fantasy oil painting",
+  "black and white film noir",
+  "retro sci-fi, neon, 1980s",
+];
+
+export function createView() {
+  if (!needsAccess()) return;
+  app().innerHTML = `
+    <section class="create">
+      <h1>Create a story</h1>
+      <p>Write the idea. AI writes the script, paints each scene, narrates it and picks the music.</p>
+      <form id="create-form">
+        <div class="field">
+          <label for="idea">Story idea</label>
+          <textarea id="idea" required maxlength="1000" placeholder="A lonely lighthouse keeper finds a message in a bottle that predicts tomorrow's storm…"></textarea>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="kind">Story type</label>
+            <select id="kind">
+              <option value="series">Series: episode 1, ends on a cliffhanger</option>
+              <option value="single">Complete story</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="format">Screen</label>
+            <select id="format">
+              <option value="vertical">Phone screen (vertical, like reels)</option>
+              <option value="wide">Wide (TV / laptop)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="style">Visual style</label>
+            <select id="style">${STYLES.map((s) => `<option>${esc(s)}</option>`).join("")}</select>
+          </div>
+          <div class="field">
+            <label for="scenes">Scenes</label>
+            <select id="scenes">${[3, 4, 5, 6, 7, 8, 10].map((n) => `<option ${n === 6 ? "selected" : ""}>${n}</option>`).join("")}</select>
+          </div>
+          <div class="field">
+            <label for="mood">Background music</label>
+            <select id="mood">
+              <option value="">Auto (AI picks to fit the story)</option>
+              ${Object.entries(MOODS).map(([v, label]) => `<option value="${v}">${esc(label)}</option>`).join("")}
+            </select>
+          </div>
+          <div class="field">
+            <label for="lang">Language</label>
+            <select id="lang"><option value="en">English</option><option value="hi">Hindi (हिन्दी)</option></select>
+          </div>
+          <div class="field">
+            <label for="voice">Narrator</label>
+            <select id="voice">
+              <option value="ai">AI voice (saved, exportable)</option>
+              <option value="browser">Device voice (live only)</option>
+            </select>
+            <div class="hint" id="voice-hint"></div>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">✨ Generate story</button>
+        <span class="hint small">Up to ${state.config.daily_limit || 5} stories a day.</span>
+      </form>
+      <div id="progress"></div>
+    </section>`;
+
+  const form = document.getElementById("create-form");
+  const lang = document.getElementById("lang");
+  const voice = document.getElementById("voice");
+  const syncVoice = () => {
+    const hindi = lang.value === "hi";
+    voice.querySelector('[value="ai"]').disabled = hindi;
+    voice.value = hindi ? "browser" : "ai";
+    document.getElementById("voice-hint").textContent = hindi
+      ? "The free AI voice has no Hindi yet, so your device's Hindi voice reads it."
+      : "";
+  };
+  lang.addEventListener("change", syncVoice);
+  syncVoice();
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const submit = form.querySelector("button[type=submit]");
+    submit.disabled = true;
+    const input = {
+      idea: document.getElementById("idea").value.trim(),
+      style: document.getElementById("style").value,
+      scenes: Number(document.getElementById("scenes").value),
+      lang: lang.value,
+      voice: voice.value,
+      mood: document.getElementById("mood").value || undefined,
+      series: document.getElementById("kind").value === "series",
+      format: document.getElementById("format").value,
+    };
+    await generate(input, null);
+    submit.disabled = false;
+  });
+}
+
+// Runs (or resumes) the pipeline: script -> each scene -> finish.
+export async function generate(input, story) {
+  const box = document.getElementById("progress");
+  box.innerHTML = `
+    <div class="progress" aria-live="polite">
+      <div class="status" id="p-status">Writing the script…</div>
+      <div class="bar"><div id="p-bar"></div></div>
+      <div class="thumbs" id="p-thumbs"></div>
+      <div class="error" id="p-error" hidden></div>
+      <div class="actions" id="p-actions"></div>
+    </div>`;
+  const status = document.getElementById("p-status");
+  const bar = document.getElementById("p-bar");
+  const thumbs = document.getElementById("p-thumbs");
+  const errorBox = document.getElementById("p-error");
+  const actions = document.getElementById("p-actions");
+
+  try {
+    if (!story) {
+      if (input.continue_of) status.textContent = "Writing the next episode…";
+      story = await api("/api/stories", { method: "POST", body: input });
+    }
+    const total = story.scenes.length;
+    thumbs.innerHTML = story.scenes.map((s) => `
+      <figure>
+        <div class="ph" id="ph-${s.idx}" ${s.image_key ? `style="background-image:url('${mediaUrl(s.image_key)}')"` : ""}></div>
+        <figcaption>${s.idx + 1}. ${esc(s.narration)}</figcaption>
+      </figure>`).join("");
+
+    const updateBar = () => {
+      const done = story.scenes.filter((x) => x.image_key).length;
+      bar.style.width = `${Math.round((done / total) * 100)}%`;
+    };
+    updateBar();
+    for (const s of story.scenes) {
+      if (s.image_key) continue;
+      status.textContent = `“${story.title}” — painting scene ${s.idx + 1} of ${total}…`;
+      const ph = document.getElementById(`ph-${s.idx}`);
+      ph.classList.add("busy");
+      const out = await api(`/api/stories/${story.id}/scenes/${s.idx}/render`, { method: "POST" });
+      Object.assign(s, out);
+      ph.classList.remove("busy");
+      ph.style.backgroundImage = `url('${mediaUrl(s.image_key)}')`;
+      updateBar();
+    }
+    status.textContent = "Finishing up…";
+    await api(`/api/stories/${story.id}/finish`, { method: "POST" });
+    const name = story.episode > 1 ? `Episode ${story.episode}: “${story.title}”` : `“${story.title}”`;
+    status.textContent = `${name} is ready!`;
+    actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>`;
+    // With Google Drive connected the story goes straight on to become a video file there:
+    // the story page records it (it plays while recording) and uploads it.
+    if (state.config.drive_video) {
+      status.textContent = `${name} is ready! Making the video and saving it to Google Drive…`;
+      setTimeout(() => { location.hash = `#/watch/${story.id}/save`; }, 1200);
+    }
+  } catch (err) {
+    if (err.redirected) return;
+    errorBox.hidden = false;
+    errorBox.textContent = err.message;
+    status.textContent = story ? "Paused — a scene failed." : "Couldn't write the script.";
+    actions.innerHTML = `<button class="btn" type="button" id="retry">↻ ${story ? "Continue" : "Try again"}</button>`;
+    document.getElementById("retry").addEventListener("click", () => generate(input, story));
+  }
+}
+

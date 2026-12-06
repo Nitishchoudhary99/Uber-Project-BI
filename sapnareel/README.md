@@ -198,10 +198,32 @@ App har debit ko Razorpay ke payment id se sirf ek baar credit karta hai. Ye cre
 URL kholo → browser menu → **"Add to Home screen" / "Install app"** (ya header me "Install app" button).
 Phone pe neeche tab bar hai: **Home · Reels · Create · Me**.
 
-**Reels (`#/reels`)** — Instagram jaisa feed: upar swipe = agli story, video apne aap chalta hai (pehle mute,
-🔊 dabao to awaaz), tap = pause/play, ⤢ = full player, ↗ = share. Agla video pehle se load hota hai.
-Bina pass wale ko har video ke 15 sec dikhte hain, phir "Start for ₹1". Computer pe j/k ya ↑/↓, space, m.
-Full player me bhi tap = pause/play aur left/right swipe = agla/pichla scene.
+**Reels (`#/reels`)** — short-drama apps jaisa feed: upar swipe = agla episode (ek series ke episode kram se aate hain),
+video khatam hote hi agla khud aa jaata hai. ❤ like, ＋ My List, 🔊 awaaz, ⤢ full player, ↗ share. Agla video pehle se
+load hota hai. Bina pass wale ko har video ke 15 sec dikhte hain, phir "Start for ₹1". Computer pe j/k ya ↑/↓, space, m.
+
+## KahaniTV: Story TV jaisa, usse behtar
+
+**Series / episodes** — Create pe *Story type* = "Series" chuno: episode 1 cliffhanger pe khatam hota hai.
+Story ke page pe **"Aage kya hua? Make episode N"**: AI pichhle episodes padh ke kahani aage badhata hai, wahi
+characters aur wahi look (image prompts me same description), naya twist, phir cliffhanger. Chaho to likh do kya hona
+chahiye. Ek series me 30 tak episode. Drive juda ho to naya episode bhi apne aap video ban ke Drive me jaata hai.
+
+**Vertical (phone screen)** — nayi stories default me 9:16 hoti hain (video 720x1280), jaise short-drama apps. Purani /
+"Wide" stories 16:9 rehti hain. Flux square picture banata hai, isliye prompt me subject ko beech me rakhne ko kehte hain.
+
+**Player (`#/watch/:id`, public/watch.js)**
+- tap = play/pause · double-tap left/right = 10 sec peeche/aage (scene story me pichla/agla scene) · dabaa ke rakho = 2x
+- speed 0.75x / 1x / 1.25x / 1.5x / 2x (yaad rehti hai) · seek bar kheencho · full screen · picture-in-picture
+- jahan chhoda tha wahin se shuru ("Resumed at 1:20 · Start over") — har device pe, kyunki server pe save hota hai
+- episode khatam → "Up next" card, 5 sec me agla episode (band karne ka switch page pe) · Episodes sheet (☰)
+- lock screen / headphone controls (Media Session) · keyboard: space/k, j/l ya ←/→, f, m, n (agla episode), < > speed
+- ❤ like, ＋ My List, ↗ share; owner ke liye Download, Make video (Drive), Delete
+
+**Home** — Trending hero, search, genre chips (mood), **Continue watching** (progress bar ke saath), **My List**,
+**Top 10**, New episodes, My stories, aur har genre ki row. Har series ek poster card (episodes ki ginti, views).
+
+**Logo** — `public/icons/icon.svg` (TV + speech bubble + play); PNG: 192, 512, maskable 512, apple-touch 180, favicon 32.
 
 ## Local pe chalana
 
@@ -335,8 +357,10 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | GET | `/api/admin/drive/connect` → `callback` | admin | Google login → Drive connect |
 | POST | `/api/admin/drive/backup` / `disconnect` | admin | abhi backup / Drive hatao |
 | GET | `/api/stories` | sab | catalogue (home) |
-| POST | `/api/stories` | pass | `{idea, style, scenes, lang, voice, mood?}` → script |
-| GET | `/api/stories/:id` | pass | story + scenes |
+| POST | `/api/stories` | pass | `{idea, style, scenes, lang, voice, mood?, series?, format?}` → script; agla episode: `{continue_of, idea?, scenes}` (sirf owner) |
+| GET | `/api/stories/:id` | pass | story + scenes + episodes + likes/liked/saved + progress |
+| POST | `/api/stories/:id/like` / `save` | login | `{on}` — like / My List (poori series pe) |
+| PUT | `/api/stories/:id/progress` | pass | `{position, duration}` — Continue watching; naya watch = +1 view |
 | POST | `/api/stories/:id/scenes/:idx/render` | owner | ek scene ki image (+ audio) |
 | POST | `/api/stories/:id/finish` | owner | story ko home feed me daalo |
 | DELETE | `/api/stories/:id` | owner/admin | story + media delete |

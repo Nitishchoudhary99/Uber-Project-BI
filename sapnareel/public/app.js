@@ -1,21 +1,22 @@
 // KahaniTV frontend: a small hash router.
 //   #/             home (open to everyone)
 //   #/reels[/:id]  swipe-up feed of story videos (everyone; a 15 s taste without a pass)
-//   #/watch/:id    player            (login + pass)
-//   #/create       create a story    (login + pass)
+//   #/watch/:id    player + episodes (login + pass)  public/watch.js
+//   #/create       create a story / series        public/make.js
 //   #/login #/signup #/forgot #/reset/:token
 //   #/plans        autopay: Rs 1 trial, then Rs 299 every 15 days (Razorpay)
 //   #/account      pass status, payments, logout
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (Razorpay needs them)
-import { state, api, app, esc, mediaUrl, goAfter } from "/lib.js";
+import { state, api, app, esc, mediaUrl, view } from "/lib.js";
 import { MOODS } from "/music.js";
-import { Player, exportStory, saveVideoToDrive } from "/player.js";
+import { watchView } from "/watch.js";
+import { createView } from "/make.js";
+import { groupSeries, fmtCount, setMark } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
-let activePlayer = null;
 
 window.addEventListener("hashchange", route);
 init();
@@ -60,9 +61,9 @@ function setupInstallButton() {
 }
 
 function route() {
-  if (activePlayer) {
-    activePlayer.destroy();
-    activePlayer = null;
+  if (view.active) {
+    view.active.destroy();
+    view.active = null;
   }
   updateBanner();
   const path = location.hash.slice(1) || "/";
@@ -92,20 +93,9 @@ function route() {
   window.scrollTo(0, 0);
 }
 
-/** Sends the visitor to log in / buy a pass first. Returns true when they may continue. */
-function needsAccess() {
-  if (!state.me) {
-    goAfter("#/login");
-    return false;
-  }
-  if (!state.me.has_access) {
-    goAfter("#/plans");
-    return false;
-  }
-  return true;
-}
+// ---------- Home: like a short-drama app ----------
 
-// ---------- Home ----------
+let homeFilter = { mood: "", q: "" };
 
 async function homeView() {
   app().innerHTML = `<p class="hint">Loading…</p>`;
@@ -116,6 +106,7 @@ async function homeView() {
     app().innerHTML = `<div class="empty"><h1>Can't load stories</h1><p>${esc(err.message)}</p></div>`;
     return;
   }
+  if (location.hash.replace(/^#\/?/, "") !== "") return; // the visitor already went elsewhere
   const me = state.me;
   const cta = !me
     ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
@@ -126,342 +117,128 @@ async function homeView() {
   if (!stories.length) {
     app().innerHTML = `
       <div class="empty">
-        <h1>Your ideas, told like a film</h1>
-        <p>Write one line. AI writes the script, paints every scene, narrates it and adds music.</p>
+        <h1>Har idea ki kahaani, film ki tarah</h1>
+        <p>Write one line. AI writes the script, paints every scene, narrates it and adds music, episode after episode.</p>
         ${cta}
       </div>`;
     return;
   }
-  const [hero] = stories;
-  const mine = stories.filter((s) => s.mine);
+
+  const all = groupSeries(stories);
+  const score = (s) => s.views + s.likes * 3 + s.count;
+  const byNew = [...all].sort((a, b) => b.created_at - a.created_at);
+  const trending = [...all].sort((a, b) => score(b) - score(a) || b.created_at - a.created_at);
+  const hero = trending[0];
+  const continueRow = all.filter((s) => s.last && !(s.last === s.resume && s.last.duration && s.last.position >= s.last.duration * 0.92))
+    .sort((a, b) => b.watched_at - a.watched_at);
+
   app().innerHTML = `
     <section class="hero" style="background-image:url('${mediaUrl(hero.cover_key)}')">
       <div class="hero-body">
-        <span class="tag">New episode</span>
+        <span class="tag">🔥 Trending${hero.count > 1 ? ` · ${hero.count} episodes` : ""}</span>
         <h1>${esc(hero.title)}</h1>
         <p>${esc(hero.idea)}</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#/watch/${hero.id}">▶ Play</a>
-          <a class="btn" href="#/reels">▶ Reels</a>
+          <a class="btn btn-primary" href="#/watch/${hero.resume.id}">▶ ${hero.last ? `Continue EP ${hero.resume.episode}` : "Play"}</a>
+          <a class="btn" href="#/reels/${hero.episodes[0].id}">▶ Reels</a>
           ${me && me.has_access ? "" : cta.replace("btn-primary", "")}
         </div>
       </div>
     </section>
-    ${row("My stories", mine)}
-    ${row("Latest", stories.slice(0, 20))}
-    ${Object.entries(MOODS).map(([mood, label]) => row(label, stories.filter((s) => s.mood === mood))).join("")}`;
-}
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search stories…" value="${esc(homeFilter.q)}" aria-label="Search stories">
+      <div class="chips" role="group" aria-label="Genre">
+        <button class="chip ${homeFilter.mood ? "" : "on"}" data-mood="">All</button>
+        ${Object.entries(MOODS).map(([m, label]) => `<button class="chip ${homeFilter.mood === m ? "on" : ""}" data-mood="${m}">${esc(label)}</button>`).join("")}
+      </div>
+    </div>
+    <div id="rows"></div>`;
 
-function row(title, items) {
-  if (!items.length) return "";
-  return `
-    <section class="row">
-      <h2>${esc(title)}</h2>
-      <div class="rail">${items.map(card).join("")}</div>
-    </section>`;
-}
-
-function card(s) {
-  return `
-    <a class="card" href="#/watch/${s.id}">
-      <div class="thumb" style="background-image:url('${mediaUrl(s.cover_key)}')"></div>
-      <div class="meta"><strong>${esc(s.title)}</strong><span>${s.scene_count} scenes · ${esc(MOODS[s.mood] || "")} · ${s.lang === "hi" ? "हिन्दी" : "English"}</span></div>
-    </a>`;
-}
-
-// ---------- Create ----------
-
-const STYLES = [
-  "cinematic photoreal, 35mm film",
-  "3D animated family film",
-  "anime, hand-drawn, soft light",
-  "watercolor storybook illustration",
-  "dark fantasy oil painting",
-  "black and white film noir",
-  "retro sci-fi, neon, 1980s",
-];
-
-function createView() {
-  if (!needsAccess()) return;
-  app().innerHTML = `
-    <section class="create">
-      <h1>Create a story</h1>
-      <p>Write the idea. AI writes the script, paints each scene, narrates it and picks the music.</p>
-      <form id="create-form">
-        <div class="field">
-          <label for="idea">Story idea</label>
-          <textarea id="idea" required maxlength="1000" placeholder="A lonely lighthouse keeper finds a message in a bottle that predicts tomorrow's storm…"></textarea>
-        </div>
-        <div class="grid-2">
-          <div class="field">
-            <label for="style">Visual style</label>
-            <select id="style">${STYLES.map((s) => `<option>${esc(s)}</option>`).join("")}</select>
-          </div>
-          <div class="field">
-            <label for="scenes">Scenes</label>
-            <select id="scenes">${[3, 4, 5, 6, 7, 8, 10].map((n) => `<option ${n === 6 ? "selected" : ""}>${n}</option>`).join("")}</select>
-          </div>
-          <div class="field">
-            <label for="mood">Background music</label>
-            <select id="mood">
-              <option value="">Auto (AI picks to fit the story)</option>
-              ${Object.entries(MOODS).map(([v, label]) => `<option value="${v}">${esc(label)}</option>`).join("")}
-            </select>
-          </div>
-          <div class="field">
-            <label for="lang">Language</label>
-            <select id="lang"><option value="en">English</option><option value="hi">Hindi (हिन्दी)</option></select>
-          </div>
-          <div class="field">
-            <label for="voice">Narrator</label>
-            <select id="voice">
-              <option value="ai">AI voice (saved, exportable)</option>
-              <option value="browser">Device voice (live only)</option>
-            </select>
-            <div class="hint" id="voice-hint"></div>
-          </div>
-        </div>
-        <button class="btn btn-primary" type="submit">✨ Generate story</button>
-        <span class="hint small">Up to ${state.config.daily_limit || 5} stories a day.</span>
-      </form>
-      <div id="progress"></div>
-    </section>`;
-
-  const form = document.getElementById("create-form");
-  const lang = document.getElementById("lang");
-  const voice = document.getElementById("voice");
-  const syncVoice = () => {
-    const hindi = lang.value === "hi";
-    voice.querySelector('[value="ai"]').disabled = hindi;
-    voice.value = hindi ? "browser" : "ai";
-    document.getElementById("voice-hint").textContent = hindi
-      ? "The free AI voice has no Hindi yet, so your device's Hindi voice reads it."
-      : "";
+  const draw = () => {
+    const q = homeFilter.q.toLowerCase();
+    const match = (s) => (!homeFilter.mood || s.mood === homeFilter.mood) &&
+      (!q || `${s.title} ${s.idea} ${s.episodes.map((e) => e.title).join(" ")}`.toLowerCase().includes(q));
+    const rows = document.getElementById("rows");
+    if (homeFilter.mood || q) {
+      const found = trending.filter(match);
+      rows.innerHTML = found.length
+        ? `<section class="row"><h2>${found.length} result${found.length > 1 ? "s" : ""}</h2><div class="grid">${found.map((s) => poster(s)).join("")}</div></section>`
+        : `<p class="hint">Nothing found. Try another word.</p>`;
+      return;
+    }
+    rows.innerHTML = [
+      row("Continue watching", continueRow, (s) => poster(s, { progress: true })),
+      row("My List", all.filter((s) => s.saved).sort((a, b) => b.created_at - a.created_at), poster),
+      row("Top 10 today", trending.slice(0, 10), (s, i) => poster(s, { rank: i + 1 }), "top10"),
+      row("New episodes", byNew.slice(0, 20), poster),
+      row("My stories", byNew.filter((s) => s.mine), poster),
+      ...Object.entries(MOODS).map(([mood, label]) => row(label, trending.filter((s) => s.mood === mood), poster)),
+    ].join("");
   };
-  lang.addEventListener("change", syncVoice);
-  syncVoice();
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const submit = form.querySelector("button[type=submit]");
-    submit.disabled = true;
-    const input = {
-      idea: document.getElementById("idea").value.trim(),
-      style: document.getElementById("style").value,
-      scenes: Number(document.getElementById("scenes").value),
-      lang: lang.value,
-      voice: voice.value,
-      mood: document.getElementById("mood").value || undefined,
-    };
-    await generate(input, null);
-    submit.disabled = false;
+  draw();
+  let t = 0;
+  document.getElementById("q").addEventListener("input", (e) => {
+    clearTimeout(t);
+    t = setTimeout(() => { homeFilter.q = e.target.value.trim(); draw(); }, 150);
+  });
+  document.querySelector(".chips").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    homeFilter.mood = b.dataset.mood;
+    document.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c === b));
+    draw();
   });
 }
 
-// Runs (or resumes) the pipeline: script -> each scene -> finish.
-async function generate(input, story) {
-  const box = document.getElementById("progress");
-  box.innerHTML = `
-    <div class="progress" aria-live="polite">
-      <div class="status" id="p-status">Writing the script…</div>
-      <div class="bar"><div id="p-bar"></div></div>
-      <div class="thumbs" id="p-thumbs"></div>
-      <div class="error" id="p-error" hidden></div>
-      <div class="actions" id="p-actions"></div>
-    </div>`;
-  const status = document.getElementById("p-status");
-  const bar = document.getElementById("p-bar");
-  const thumbs = document.getElementById("p-thumbs");
-  const errorBox = document.getElementById("p-error");
-  const actions = document.getElementById("p-actions");
-
-  try {
-    if (!story) story = await api("/api/stories", { method: "POST", body: input });
-    const total = story.scenes.length;
-    thumbs.innerHTML = story.scenes.map((s) => `
-      <figure>
-        <div class="ph" id="ph-${s.idx}" ${s.image_key ? `style="background-image:url('${mediaUrl(s.image_key)}')"` : ""}></div>
-        <figcaption>${s.idx + 1}. ${esc(s.narration)}</figcaption>
-      </figure>`).join("");
-
-    const updateBar = () => {
-      const done = story.scenes.filter((x) => x.image_key).length;
-      bar.style.width = `${Math.round((done / total) * 100)}%`;
-    };
-    updateBar();
-    for (const s of story.scenes) {
-      if (s.image_key) continue;
-      status.textContent = `“${story.title}” — painting scene ${s.idx + 1} of ${total}…`;
-      const ph = document.getElementById(`ph-${s.idx}`);
-      ph.classList.add("busy");
-      const out = await api(`/api/stories/${story.id}/scenes/${s.idx}/render`, { method: "POST" });
-      Object.assign(s, out);
-      ph.classList.remove("busy");
-      ph.style.backgroundImage = `url('${mediaUrl(s.image_key)}')`;
-      updateBar();
-    }
-    status.textContent = "Finishing up…";
-    await api(`/api/stories/${story.id}/finish`, { method: "POST" });
-    status.textContent = `“${story.title}” is ready!`;
-    actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>`;
-    // With Google Drive connected the story goes straight on to become a video file there:
-    // the story page records it (it plays while recording) and uploads it.
-    if (state.config.drive_video) {
-      status.textContent = `“${story.title}” is ready! Making the video and saving it to Google Drive…`;
-      setTimeout(() => { location.hash = `#/watch/${story.id}/save`; }, 1200);
-    }
-  } catch (err) {
-    if (err.redirected) return;
-    errorBox.hidden = false;
-    errorBox.textContent = err.message;
-    status.textContent = story ? "Paused — a scene failed." : "Couldn't write the script.";
-    actions.innerHTML = `<button class="btn" type="button" id="retry">↻ ${story ? "Continue" : "Try again"}</button>`;
-    document.getElementById("retry").addEventListener("click", () => generate(input, story));
-  }
-}
-
-// ---------- Watch ----------
-
-async function watchView(id, extra) {
-  if (!needsAccess()) return;
-  app().innerHTML = `<p class="hint">Loading…</p>`;
-  let story;
-  try {
-    story = await api(`/api/stories/${id}`);
-  } catch (err) {
-    if (!err.redirected) {
-      app().innerHTML = `<div class="empty"><h1>Story not found</h1><p>${esc(err.message)}</p><a class="btn" href="#/">Back home</a></div>`;
-    }
-    return;
-  }
-  const me = state.me;
-  const canDelete = me && (me.is_admin || story.user_id === me.id);
-  const hasVoiceAudio = story.scenes.every((s) => s.audio_key);
-  const isOwner = me && (me.is_admin || story.user_id === me.id);
-  const canSave = isOwner && state.config.drive_video;
-  const video = story.video_key ? mediaUrl(story.video_key) : null;
-  const playerHtml = video
-    ? `<div class="player video-player"><video id="video" controls playsinline preload="metadata"
-         ${story.cover_key ? `poster="${mediaUrl(story.cover_key)}"` : ""} src="${video}"></video></div>`
-    : `<div class="player" id="player">
-        <div class="stage" id="stage">
-          <img class="layer" alt="">
-          <img class="layer" alt="">
-          <div class="subtitle" id="subtitle"></div>
-          <div class="overlay" id="overlay">
-            <h1>${esc(story.title)}</h1>
-            <p>${esc(story.idea)}</p>
-            <button class="btn btn-primary big-play" id="start" aria-label="Play">▶</button>
-          </div>
-        </div>
-        <div class="controls">
-          <button class="btn btn-ghost" id="prev" aria-label="Previous scene">⏮</button>
-          <button class="btn btn-ghost" id="toggle" aria-label="Pause">⏸</button>
-          <button class="btn btn-ghost" id="next" aria-label="Next scene">⏭</button>
-          <span class="count" id="count">0 / ${story.scenes.length}</span>
-          <span class="spacer"></span>
-          <button class="btn btn-ghost" id="music" aria-pressed="true" title="Background music">🎵</button>
-          <button class="btn btn-ghost" id="fs" aria-label="Full screen">⛶</button>
-        </div>
-        <div class="timeline" id="timeline">
-          ${story.scenes.map((s) => `<button aria-label="Scene ${s.idx + 1}" data-i="${s.idx}"></button>`).join("")}
-        </div>
-      </div>`;
-  app().innerHTML = `
-    <section class="watch">
-      ${playerHtml}
-      <div class="story-info">
-        <h1>${esc(story.title)}</h1>
-        <p>${story.scenes.length} scenes · ${esc(story.style)} · ${esc(MOODS[story.mood] || "Calm")} music · ${story.lang === "hi" ? "Hindi" : "English"}</p>
-        <div class="actions">
-          ${video
-            ? `<a class="btn" href="${video}?download=1" download>⬇ Download video</a>`
-            : `<button class="btn" id="export">⬇ Download as video</button>`}
-          ${canSave ? `<button class="btn" id="save-drive">🎬 ${video ? "Make the video again" : "Make video (Google Drive)"}</button>` : ""}
-          <button class="btn" id="share">↗ Share</button>
-          ${canDelete ? `<button class="btn btn-ghost" id="delete">🗑 Delete</button>` : ""}
-        </div>
-        <p class="export-status" id="export-status">${video ? `Video saved in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB` : hasVoiceAudio ? "" : "Device voice can't be recorded: the video gets music and subtitles, no narration."}</p>
-        <div id="export-preview"></div>
-      </div>
+function row(title, items, render, cls = "") {
+  if (!items.length) return "";
+  return `
+    <section class="row ${cls}">
+      <h2>${esc(title)}</h2>
+      <div class="rail">${items.map(render).join("")}</div>
     </section>`;
-
-  if (!video) activePlayer = new Player(story, document.getElementById("player"));
-  document.getElementById("export")?.addEventListener("click", (e) => exportStory(story, e.currentTarget));
-  const saveBtn = document.getElementById("save-drive");
-  saveBtn?.addEventListener("click", () => saveToDrive(story, saveBtn));
-  if (extra === "save" && saveBtn && !video) saveToDrive(story, saveBtn);
-  document.getElementById("share").addEventListener("click", () => shareStory(story));
-  document.getElementById("delete")?.addEventListener("click", () => deleteStory(story));
 }
 
-/** Records the story as a video in this tab and saves it in Google Drive; then everyone watches that file. */
-async function saveToDrive(story, button) {
-  const status = document.getElementById("export-status");
-  const exportBtn = document.getElementById("export");
-  button.disabled = true;
-  if (exportBtn) exportBtn.disabled = true;
-  // Stop the live player while recording, so the two don't play over each other.
-  if (activePlayer && activePlayer.index >= 0 && !activePlayer.paused) activePlayer.toggle();
-  try {
-    await saveVideoToDrive(story, (msg) => { status.textContent = msg; }, document.getElementById("export-preview"));
-    status.textContent = "Saved in Google Drive.";
-    if (location.hash === `#/watch/${story.id}`) watchView(story.id);
-    else location.hash = `#/watch/${story.id}`;
-  } catch (err) {
-    status.textContent = `Could not save the video: ${err.message}`;
-    button.disabled = false;
-    if (exportBtn) exportBtn.disabled = false;
-  }
+/** A tall poster card for a series: cover, episode count, and where you are in it. */
+function poster(s, opts = {}) {
+  const target = s.resume || s.episodes[0];
+  const p = opts.progress && s.last?.duration ? Math.min(1, s.last.position / s.last.duration) : 0;
+  return `
+    <a class="card poster" href="#/watch/${target.id}">
+      ${opts.rank ? `<span class="rank">${opts.rank}</span>` : ""}
+      <div class="thumb" style="background-image:url('${mediaUrl(s.cover_key)}')">
+        ${s.count > 1 ? `<span class="badge">${s.count} EP</span>` : ""}
+        ${s.views ? `<span class="views">▶ ${fmtCount(s.views)}</span>` : ""}
+        ${opts.progress ? `<i class="cw" style="width:${Math.max(4, Math.round(p * 100))}%"></i>` : ""}
+      </div>
+      <div class="meta"><strong>${esc(s.title)}</strong><span>${opts.progress ? `EP ${target.episode}` : esc(MOODS[s.mood] || "")} · ${s.lang === "hi" ? "हिन्दी" : "English"}</span></div>
+    </a>`;
 }
 
-async function shareStory(story) {
-  const url = `${location.origin}/#/watch/${story.id}`;
-  const status = document.getElementById("export-status");
-  if (navigator.share) {
-    try {
-      await navigator.share({ title: story.title, text: `Watch “${story.title}” on KahaniTV`, url });
-    } catch { /* cancelled */ }
-    return;
-  }
-  try {
-    await navigator.clipboard.writeText(url);
-    status.textContent = "Link copied!";
-  } catch {
-    status.textContent = url;
-  }
-}
-
-async function deleteStory(story) {
-  if (!confirm(`Delete “${story.title}”? Its images and audio are removed for good.`)) return;
-  try {
-    await api(`/api/stories/${story.id}`, { method: "DELETE" });
-    location.hash = "#/";
-  } catch (err) {
-    if (!err.redirected) alert(err.message);
-  }
-}
-
-// ---------- Reels (#/reels, #/reels/:id): swipe up for the next story ----------
+// ---------- Reels (#/reels, #/reels/:id): swipe up for the next episode / story ----------
 
 const PREVIEW_SECONDS = 15; // without a pass: a taste of each video, then the ₹1 offer
 let soundOn = false;
 
 async function reelsView(startId) {
   app().innerHTML = `<p class="hint">Loading…</p>`;
-  let stories;
+  let list;
   try {
-    stories = await api("/api/stories");
+    list = await api("/api/stories");
   } catch (err) {
     app().innerHTML = `<div class="empty"><h1>Can't load reels</h1><p>${esc(err.message)}</p></div>`;
     return;
   }
-  if (!stories.length) {
+  if (!location.hash.startsWith("#/reels")) return;
+  if (!list.length) {
     app().innerHTML = `<div class="empty"><h1>No reels yet</h1><p>Create the first story.</p><a class="btn btn-primary" href="#/create">+ Create a story</a></div>`;
     return;
   }
-  // Stories with a video first (they play right here), newest first within each group.
-  stories.sort((a, b) => (!!b.video_key - !!a.video_key) || b.created_at - a.created_at);
+  // Series with videos first, newest first; inside a series the episodes follow in order,
+  // so swiping up inside a drama plays the next episode, like short-drama apps.
+  const series = groupSeries(list).sort((a, b) =>
+    (b.episodes.some((e) => e.video_key) - a.episodes.some((e) => e.video_key)) || b.created_at - a.created_at);
+  const stories = series.flatMap((s) => s.episodes.map((e) => ({ ...e, series: s })));
   const start = Math.max(0, stories.findIndex((s) => s.id === startId));
   const canWatch = !!state.me?.has_access;
   const gate = !state.me
@@ -470,27 +247,30 @@ async function reelsView(startId) {
 
   document.body.classList.add("reels-mode");
   app().innerHTML = `
-    <section class="reels" id="reels" aria-label="Reels. Swipe up for the next story.">
+    <section class="reels" id="reels" aria-label="Reels. Swipe up for the next episode.">
       ${stories.map((s) => `
-        <article class="reel" data-id="${s.id}">
+        <article class="reel ${s.format === "vertical" ? "tall" : ""}" data-id="${s.id}">
           <div class="reel-bg" style="background-image:url('${mediaUrl(s.cover_key)}')"></div>
           ${s.video_key
-            ? `<video class="reel-media" playsinline loop muted preload="none" poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
+            ? `<video class="reel-media" playsinline muted preload="none" poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
                <div class="reel-paused" hidden>▶</div>`
             : `<a class="reel-media reel-still" href="#/watch/${s.id}" style="background-image:url('${mediaUrl(s.cover_key)}')">
-                 <span class="reel-play">▶ Play story</span></a>`}
+                 <span class="reel-play">▶ Play ${s.series.count > 1 ? `EP ${s.episode}` : "story"}</span></a>`}
           <div class="reel-info">
-            <strong>${esc(s.title)}</strong>
-            <p>${esc(s.idea)}</p>
-            <span>by ${esc(s.author)} · ${s.scene_count} scenes · ${esc(MOODS[s.mood] || "")}</span>
+            ${s.series.count > 1 ? `<span class="reel-ep">EP ${s.episode} / ${s.series.count}</span>` : ""}
+            <strong>${esc(s.series.title)}</strong>
+            <p>${esc(s.episode > 1 ? s.title : s.idea)}</p>
+            <span>by ${esc(s.author)} · ${fmtCount(s.series.views)} views · ${esc(MOODS[s.mood] || "")}</span>
           </div>
           <div class="reel-side">
-            ${s.video_key ? `<button class="reel-btn" data-act="sound" aria-label="Sound">${soundOn ? "🔊" : "🔇"}</button>` : ""}
-            <a class="reel-btn" href="#/watch/${s.id}" aria-label="Open full player">⤢</a>
-            <button class="reel-btn" data-act="share" aria-label="Share">↗</button>
+            <button class="reel-btn ${s.series.liked ? "on" : ""}" data-act="like" aria-label="Like"><b>${s.series.liked ? "❤" : "♡"}</b><small>${fmtCount(s.series.likes)}</small></button>
+            <button class="reel-btn ${s.series.saved ? "on" : ""}" data-act="save" aria-label="My List"><b>${s.series.saved ? "✓" : "＋"}</b><small>List</small></button>
+            ${s.video_key ? `<button class="reel-btn" data-act="sound" aria-label="Sound"><b>${soundOn ? "🔊" : "🔇"}</b></button>` : ""}
+            <a class="reel-btn" href="#/watch/${s.id}" aria-label="Open full player"><b>⤢</b><small>${s.series.count > 1 ? "EPs" : "Open"}</small></a>
+            <button class="reel-btn" data-act="share" aria-label="Share"><b>↗</b></button>
           </div>
           ${s.video_key ? `<div class="reel-progress"><i></i></div>` : ""}
-          ${canWatch ? "" : `<div class="reel-gate" hidden><p>Enjoying it? Watch every story in full.</p>${gate}</div>`}
+          ${canWatch ? "" : `<div class="reel-gate" hidden><p>Enjoying it? Watch every episode in full.</p>${gate}</div>`}
         </article>`).join("")}
     </section>`;
 
@@ -541,6 +321,12 @@ async function reelsView(startId) {
         gateEl.hidden = false;
       }
     });
+    // At the end, the next reel (usually the next episode) slides in by itself.
+    v.addEventListener("ended", () => {
+      const nextReel = reel.nextElementSibling;
+      if (nextReel) nextReel.scrollIntoView({ behavior: "smooth" });
+      else { v.currentTime = 0; play(reel); }
+    });
     v.addEventListener("click", () => {
       if (gateEl && !gateEl.hidden) return;
       if (v.paused) play(reel);
@@ -556,16 +342,30 @@ async function reelsView(startId) {
     const btn = e.target.closest("[data-act]");
     if (!btn) return;
     const reel = btn.closest(".reel");
-    if (btn.dataset.act === "sound") {
+    const story = stories.find((s) => s.id === reel.dataset.id);
+    const act = btn.dataset.act;
+    if (act === "sound") {
       soundOn = !soundOn;
-      feed.querySelectorAll('[data-act="sound"]').forEach((b) => (b.textContent = soundOn ? "🔊" : "🔇"));
+      feed.querySelectorAll('[data-act="sound"] b').forEach((b) => (b.textContent = soundOn ? "🔊" : "🔇"));
       if (videoOf(active)) videoOf(active).muted = !soundOn;
       if (reel === active && videoOf(reel)?.paused) play(reel);
-    } else if (btn.dataset.act === "share") {
-      const story = stories.find((s) => s.id === reel.dataset.id);
+    } else if (act === "like" || act === "save") {
+      const s = story.series;
+      const on = !(act === "like" ? s.liked : s.saved);
+      const out = await setMark(story.id, act, on).catch(() => null);
+      if (!out) return;
+      if (act === "like") { s.liked = out.liked; s.likes = out.likes; } else s.saved = out.saved;
+      // Every episode of this series shows the same like / list state.
+      reels.filter((r) => stories.find((x) => x.id === r.dataset.id).series === s).forEach((r) => {
+        const b = r.querySelector(`[data-act="${act}"]`);
+        b.classList.toggle("on", act === "like" ? s.liked : s.saved);
+        b.querySelector("b").textContent = act === "like" ? (s.liked ? "❤" : "♡") : (s.saved ? "✓" : "＋");
+        if (act === "like") b.querySelector("small").textContent = fmtCount(s.likes);
+      });
+    } else if (act === "share") {
       const url = `${location.origin}/#/reels/${story.id}`;
-      if (navigator.share) navigator.share({ title: story.title, url }).catch(() => {});
-      else navigator.clipboard?.writeText(url).then(() => { btn.textContent = "✓"; setTimeout(() => (btn.textContent = "↗"), 1500); });
+      if (navigator.share) navigator.share({ title: story.series.title, url }).catch(() => {});
+      else navigator.clipboard?.writeText(url).then(() => { btn.querySelector("b").textContent = "✓"; setTimeout(() => (btn.querySelector("b").textContent = "↗"), 1500); });
     }
   });
 
@@ -583,7 +383,7 @@ async function reelsView(startId) {
   reels[start].scrollIntoView({ block: "start" });
   activate(reels[start]);
 
-  activePlayer = {
+  view.active = {
     destroy() {
       observer.disconnect();
       document.removeEventListener("keydown", onKey);

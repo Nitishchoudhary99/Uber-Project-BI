@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6a3d"/>
+      <stop offset="0.55" stop-color="#f0266f"/>
+      <stop offset="1" stop-color="#8e1bd6"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff3d77"/>
+    </linearGradient>
+  </defs><rect width="512" height="512" fill="url(#bg)"/><g transform="translate(256 262) scale(0.78) translate(-256 -262)">
+  <!-- antenna -->
+  <path d="M206 92 L256 140 L306 92" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="206" cy="88" r="16" fill="#fff"/>
+  <circle cx="306" cy="88" r="16" fill="#fff"/>
+  <!-- TV screen shaped like a speech bubble: a story being told -->
+  <path d="M120 140 H392 A44 44 0 0 1 436 184 V340 A44 44 0 0 1 392 384 H214 L150 430 L160 384 H120 A44 44 0 0 1 76 340 V184 A44 44 0 0 1 120 140 Z" fill="#fff"/>
+  <path d="M132 166 H380 A28 28 0 0 1 408 194 V330 A28 28 0 0 1 380 358 H132 A28 28 0 0 1 104 330 V194 A28 28 0 0 1 132 166 Z" fill="#14101c"/>
+  <!-- play -->
+  <path d="M224 210 Q224 194 238 202 L318 250 Q330 262 318 274 L238 322 Q224 330 224 314 Z" fill="url(#play)"/>
+
+</g></svg>
