@@ -66,7 +66,7 @@ async function info(request, env) {
 async function start(request, env) {
   const user = await requireUser(env, request);
   const mode = autopayMode(env);
-  if (mode === "off") throw httpError(503, "Autopay is not set up yet. Please use a one-time pass.");
+  if (mode === "off") throw httpError(503, "Payments are not set up yet. Please try again later.");
   await rateLimit(env, `autopay-start:${user.id}`, 10, 3600);
   const existing = await latestSub(env, user.id);
   if (existing && LIVE.includes(existing.status)) throw httpError(409, "Autopay is already on for your account.");

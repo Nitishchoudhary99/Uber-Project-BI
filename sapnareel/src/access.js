@@ -1,12 +1,12 @@
-// Shared by one-time passes (billing.js) and autopay (autopay.js).
+// Prices and pass days, used by autopay (autopay.js) and payment history (billing.js).
 import { httpError } from "./util.js";
 
 export const PRODUCT = "sapnareel"; // Razorpay notes.product: keeps this app's payments apart from SmartTrader's
 export const DAY_MS = 864e5;
 
 export const PLANS = {
-  trial: { label: "1-day trial", paise: 100, days: 1, once: true },
-  pass15: { label: "15-day pass", paise: 29900, days: 15, once: false },
+  trial: { label: "1-day trial", paise: 100, days: 1 }, // charged with the autopay setup, once per account
+  pass15: { label: "15 days", paise: 29900, days: 15 }, // debited automatically every 15 days
 };
 
 /** Adds `days` to the user's pass (from now, or from the end of the current pass). Returns the updated user. */

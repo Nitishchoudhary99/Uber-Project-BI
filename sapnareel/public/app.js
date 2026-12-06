@@ -3,7 +3,7 @@
 //   #/watch/:id    player            (login + pass)
 //   #/create       create a story    (login + pass)
 //   #/login #/signup #/forgot #/reset/:token
-//   #/plans        Rs 1 trial / Rs 299 for 15 days (Razorpay)
+//   #/plans        autopay: Rs 1 trial, then Rs 299 every 15 days (Razorpay)
 //   #/account      pass status, payments, logout
 //   #/admin        admin dashboard
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (Razorpay needs them)
@@ -100,7 +100,7 @@ async function homeView() {
   const cta = !me
     ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
     : !me.has_access
-      ? `<a class="btn btn-primary" href="#/plans">${me.trial_used ? "Continue for ₹299 / 15 days" : "Start your ₹1 trial"}</a>`
+      ? `<a class="btn btn-primary" href="#/plans">${me.trial_used ? "Turn on autopay · ₹299 / 15 days" : "Start your ₹1 trial"}</a>`
       : `<a class="btn btn-primary" href="#/create">+ Create a story</a>`;
 
   if (!stories.length) {

@@ -11,7 +11,7 @@
 
 import { json, httpError, isMock, clamp, readJson } from "./util.js";
 import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
-import { routeBilling, razorpayMode } from "./billing.js";
+import { routeBilling, paymentsMode } from "./billing.js";
 
 const TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
@@ -53,7 +53,7 @@ async function routeApi(request, env, url) {
   if (method === "GET" && url.pathname === "/api/config") {
     return json({
       mock: isMock(env),
-      payments: razorpayMode(env),
+      payments: paymentsMode(env),
       daily_limit: Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT,
       business_name: env.BUSINESS_NAME || "",
       support_email: env.SUPPORT_EMAIL || "",
