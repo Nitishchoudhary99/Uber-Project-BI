@@ -1,4 +1,4 @@
-// Payments, through Razorpay. SapnaReel sells one thing: Autopay (Razorpay Subscriptions).
+// Payments, through Razorpay. Kahaanivaala sells one thing: Autopay (Razorpay Subscriptions).
 //
 //   Rs 1 today for a 1-day trial (once per account), then Rs 299 is debited automatically every
 //   15 days until the user cancels. The autopay itself lives in autopay.js.

@@ -60,7 +60,7 @@ export async function serveMedia(request, env, key, ctx) {
     const res = await driveStream(env, key, request.headers.get("range"));
     if (!res) throw httpError(404, "Video not found");
     if (new URL(request.url).searchParams.has("download")) {
-      res.headers.set("content-disposition", `attachment; filename="sapnareel-${key.split("/")[0]}.${key.split(".").pop()}"`);
+      res.headers.set("content-disposition", `attachment; filename="kahaanivaala-${key.split("/")[0]}.${key.split(".").pop()}"`);
     }
     return res;
   }

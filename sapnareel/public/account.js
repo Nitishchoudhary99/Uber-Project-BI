@@ -516,7 +516,7 @@ export async function plansView() {
           : "";
   app().innerHTML = `
     <section class="plans plans-single">
-      <h1>${auto.trial_eligible ? "Start for ₹1" : "SapnaReel autopay"}</h1>
+      <h1>${auto.trial_eligible ? "Start for ₹1" : "Kahaanivaala autopay"}</h1>
       <p class="hint">Watch every story, create up to ${state.config.daily_limit || 5} AI stories a day, download them as videos.</p>
       ${statusLine}
       <div class="plan-grid">

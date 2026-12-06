@@ -1,4 +1,4 @@
-// SapnaReel API: Cloudflare Worker + Workers AI + D1 (+ R2 for media, optional: see media.js).
+// Kahaanivaala API: Cloudflare Worker + Workers AI + D1 (+ R2 for media, optional: see media.js).
 // Accounts live in src/auth.js, Razorpay passes in src/billing.js.
 //
 // Flow (the browser drives it step by step, so every request stays small and
@@ -143,7 +143,7 @@ async function listStories(env, request) {
       ORDER BY s.created_at DESC, s.rowid DESC
       LIMIT 200`
   ).bind(user ? user.id : -1).all();
-  return json(results.map((r) => ({ ...r, mine: !!r.mine, author: String(r.author || "SapnaReel").split(" ")[0] })));
+  return json(results.map((r) => ({ ...r, mine: !!r.mine, author: String(r.author || "Kahaanivaala").split(" ")[0] })));
 }
 
 async function getStory(env, id) {

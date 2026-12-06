@@ -1,6 +1,6 @@
-# SapnaReel — free AI story "movies" (PWA)
+# Kahaanivaala — free AI story "movies" (PWA)
 
-*Sapne jo film ban jaayein.* Ek line ka idea likho → AI script likhta hai → har scene ki cinematic image banata hai → narrator bolta hai → **background music** bajta hai → app use **movie ki tarah** chalata hai (slow zoom/pan, crossfade, subtitles). Video file bhi browser me hi ban jaati hai (MP4/WebM download, music ke saath).
+*Har idea ki kahaani, film ki tarah.* Ek line ka idea likho → AI script likhta hai → har scene ki cinematic image banata hai → narrator bolta hai → **background music** bajta hai → app use **movie ki tarah** chalata hai (slow zoom/pan, crossfade, subtitles). Video file bhi browser me hi ban jaati hai (MP4/WebM download, music ke saath).
 
 **Features:** login/signup (email + password, password reset) · **Sirf Autopay (Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 15 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana (English/Hindi, 7 visual styles, 3–10 scenes) · AI ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
 
@@ -72,7 +72,7 @@ dikhti hai aur kya missing hai (jab tak koi admin set nahi, koi bhi logged-in us
 
 - `ADMIN_EMAILS` / `ADMIN_PHONES` (secrets, upar dekho): aapka email / mobile → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
 - `BUSINESS_NAME`, `SUPPORT_EMAIL`, `SUPPORT_PHONE`, `BUSINESS_ADDRESS`: Contact/Terms/Refund pages pe dikhte hain.
-- `MAIL_FROM`: login code + password-reset email ka sender (Resend me verified domain), jaise `SapnaReel <login@docbrisk.com>`.
+- `MAIL_FROM`: login code + password-reset email ka sender (Resend me verified domain), jaise `Kahaanivaala <login@docbrisk.com>`.
 - `DAILY_STORY_LIMIT` (`wrangler.jsonc` me): ek user din me kitni stories bana sakta hai (default 5).
 
 `wrangler.jsonc` me `"keep_vars": true` hai, isliye dashboard me daale variables Git deploy pe mitte nahi.
@@ -104,7 +104,7 @@ Mobile OTP aur email+password neeche "Other ways" me hain.
 1. https://resend.com pe account → **Domains → Add domain** → `docbrisk.com` → jo DNS records dikhaye
    wo Cloudflare DNS me daalo → Verify.
 2. **API Keys → Create** → `npx wrangler secret put RESEND_API_KEY` (ya dashboard me Secret).
-3. Dashboard me Text variable `MAIL_FROM` = `SapnaReel <login@docbrisk.com>`.
+3. Dashboard me Text variable `MAIL_FROM` = `Kahaanivaala <login@docbrisk.com>`.
 
 **Google One Tap** — site kholte hi (logged-out) Google ka "Continue as …" popup aata hai: ek tap = account ready.
 Iske liye upar wala *Authorized JavaScript origins* zaroori hai. Naam ka step nahi hai: naam Google/email se
@@ -153,7 +153,7 @@ App sirf **Autopay** bechta hai, isliye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET
 3. **Auto-capture:** Settings → Payment Capture → Automatic hona chahiye (default yahi hota hai).
 4. **Live:** Razorpay website verification me ye pages maangta hai — app me already hain: `/#/contact`, `/#/terms`, `/#/privacy`, `/#/refund`, `/#/delivery` (footer me links). Inhe ek baar padh kar apne hisaab se edit kar lo (`public/policies.js`). Phir live keys (`rzp_live_`) daal kar dobara `npm run deploy`.
 
-**SmartTrader ke saath ek hi Razorpay account:** har SapnaReel payment pe `notes.product = "sapnareel"` lagta hai aur SmartTrader `smarttrader-erp` lagata hai. Dono apps doosre ke payments ignore karte hain, isliye dono ka webhook ek hi account me alag-alag URL pe add kar sakte ho.
+**SmartTrader ke saath ek hi Razorpay account:** har Kahaanivaala payment pe `notes.product = "sapnareel"` lagta hai aur SmartTrader `smarttrader-erp` lagata hai. Dono apps doosre ke payments ignore karte hain, isliye dono ka webhook ek hi account me alag-alag URL pe add kar sakte ho.
 
 ### Plans aur price badalna
 
@@ -273,21 +273,21 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 ## Google Drive (aapka Google One / AI Pro storage)
 
 Drive connect karne par:
-- **Story ki video file** (MP4/WebM, 720p) Drive me `SapnaReel/media` me save hoti hai: story bante hi
+- **Story ki video file** (MP4/WebM, 720p) Drive me `Kahaanivaala/media` me save hoti hai: story bante hi
   app **apne aap** video banana shuru kar deta hai (story page pe chalti dikhti hai). Tab band ho gaya ho to
   story page ka **🎬 Make video (Google Drive)** button, ya admin page ka **Make N missing videos** button
   (saari bachi stories ek ke baad ek). Browser story ko video me record karta hai (story jitna time, tab khula rakhna), phir
   8 MB ke tukdon me Worker ke through Drive me upload hota hai. Uske baad **sab log wahi video Drive se
   dekhte hain** (seek bhi chalta hai) aur **⬇ Download video** bhi Drive wali file deta hai.
   ~1 minute ki story ≈ 10–20 MB. Story delete karo to Drive se video bhi hat jaati hai.
-- **Nayi stories ki pictures + awaaz** aapke Drive me `SapnaReel/media` folder me save hoti hain. App unhe Worker ke through dikhata hai, aur Cloudflare ka edge cache copy rakhta hai, isliye Drive se har file ek region me lagbhag ek hi baar padhi jaati hai.
-- **Roz database ka backup** (users, payments, autopay, stories) JSON file ban kar `SapnaReel/backups` me jaata hai (roz 07:47 IST, last 30 rakhe jaate hain). Admin page pe **Back up now** button bhi hai.
+- **Nayi stories ki pictures + awaaz** aapke Drive me `Kahaanivaala/media` folder me save hoti hain. App unhe Worker ke through dikhata hai, aur Cloudflare ka edge cache copy rakhta hai, isliye Drive se har file ek region me lagbhag ek hi baar padhi jaati hai.
+- **Roz database ka backup** (users, payments, autopay, stories) JSON file ban kar `Kahaanivaala/backups` me jaata hai (roz 07:47 IST, last 30 rakhe jaate hain). Admin page pe **Back up now** button bhi hai.
 - Drive connect nahi hai ya upload fail ho jaaye, to picture/awaaz D1 me save hoti hai, app rukta nahi. Aisi purani
   files admin page ke **Move … older files to Drive** button se (aur roz cron se 40-40 karke) Drive me chali jaati hain.
   R2 bind karoge to R2 sabse pehle use hoga. Video sirf Drive me save hoti hai.
 - Users ka login/payment data hamesha D1 me hi rehta hai. Drive database nahi hai, sirf files rakhta hai.
 - Permission sirf `drive.file` hai: app sirf apni banayi files dekh sakta hai, aapki baaki Drive nahi.
-- Backup me password hash aur emails hote hain; `SapnaReel` folder kisi ke saath share mat karna.
+- Backup me password hash aur emails hote hain; `Kahaanivaala` folder kisi ke saath share mat karna.
 
 **Setup — SmartTrader ERP wala Google OAuth client hi use hota hai (~3 minute):**
 1. https://console.cloud.google.com → ERP wala project → **Google Auth Platform → Clients** → ERP ka Web client kholo.
@@ -297,11 +297,11 @@ Drive connect karne par:
    - `GDRIVE_CLIENT_SECRET` = uska Client secret. Purana secret na mile to Google me client pe **Add secret** se naya bana lo; ERP ka purana secret chalta rehta hai.
 4. App me admin email se login → `#/admin` → **Connect Google Drive** → apna Google account → Allow. Google ke page pe naam "SmartTrader ERP" dikhega, kyunki client wahi hai.
 
-Same client hone se `drive.file` ke andar SapnaReel ko ERP ki banayi files bhi dikh sakti hain, par app sirf apne `SapnaReel` folder me kaam karta hai.
+Same client hone se `drive.file` ke andar Kahaanivaala ko ERP ki banayi files bhi dikh sakti hain, par app sirf apne `Kahaanivaala` folder me kaam karta hai.
 
 Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets usse bhar do.
 
-`SESSION_SECRET` badaloge to Drive ka saved token khul nahi payega; bas dobara **Connect** kar dena. Har nayi connection naya `SapnaReel` folder banati hai (`drive.file` purane folder nahi dekh sakta), par purani files ka link D1 me yaad rehta hai, isliye wo bhi chalti rehti hain.
+`SESSION_SECRET` badaloge to Drive ka saved token khul nahi payega; bas dobara **Connect** kar dena. Har nayi connection naya `Kahaanivaala` folder banati hai (`drive.file` purane folder nahi dekh sakta), par purani files ka link D1 me yaad rehta hai, isliye wo bhi chalti rehti hain.
 
 ## API
 
@@ -354,10 +354,15 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 
 ## Naam ke baare me
 
-"SapnaReel" (sapna = dream, reel = film) ke naam se search me koi app/brand nahi mila (Dec 2026). Launch se pehle phir bhi:
+App ka naam **Kahaanivaala** hai (Dec 2026 me pehle "Kahaanivaala" tha). Is exact spelling ka koi app/brand search me nahi mila.
+Milta-julta: **kahaniwaala.com** (Hindi animated kahani videos ki website) aur "Kahaniwala" Hindi podcast; aur
+"Kahaani TV" naam ka short-drama app Play Store pe hai, isliye wo naam nahi liya. Launch se pehle:
 
-1. **IP India trademark search** (ipindiaonline.gov.in → Trade Marks → Public Search) me "SapnaReel" aur milte-julte naam check karo, class 9 (apps) aur class 41 (entertainment).
-2. Domain (`sapnareel.com` / `.in` / `.app`) aur Play Store / App Store pe naam check karo.
+1. **IP India trademark search** (ipindiaonline.gov.in → Trade Marks → Public Search) me "Kahaanivaala", "Kahaniwala",
+   "Kahaniwaala" check karo, class 9 (apps) aur class 41 (entertainment).
+2. Domain (`kahaanivaala.com` / `.in`) aur Play Store / App Store pe naam check karo.
 3. Pasand aaye to trademark file kar do (individual/startup ke liye fee kam hai).
 
-Naam badalna ho to: `public/index.html`, `public/manifest.webmanifest`, `wrangler.jsonc` (`name`) me badlo.
+Andar ke naam (Worker `sapnareel`, D1 `sapnareel`, address `sapnareel.docbrisk.com`, cookies, Razorpay `notes.product`)
+jaan-boojh ke nahi badle: unhe badalne se deploy, purane login aur payment matching toot jaate.
+Dikhne wala naam: `public/index.html`, `public/manifest.webmanifest`, `public/policies.js`, emails (`src/login.js`, `src/auth.js`).

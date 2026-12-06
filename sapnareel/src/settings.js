@@ -19,7 +19,7 @@ export const FIELDS = [
   { name: "RAZORPAY_KEY_SECRET", group: "razorpay", label: "Razorpay Key secret", secret: true },
   { name: "RAZORPAY_WEBHOOK_SECRET", group: "razorpay", label: "Razorpay webhook secret", secret: true },
   { name: "RESEND_API_KEY", group: "email", label: "Resend API key (re_…)", secret: true },
-  { name: "MAIL_FROM", group: "email", label: "Sender, e.g. SapnaReel <login@docbrisk.com>" },
+  { name: "MAIL_FROM", group: "email", label: "Sender, e.g. Kahaanivaala <login@docbrisk.com>" },
   { name: "BUSINESS_NAME", group: "business", label: "Business / legal name" },
   { name: "SUPPORT_EMAIL", group: "business", label: "Support email" },
   { name: "SUPPORT_PHONE", group: "business", label: "Support phone" },
@@ -175,7 +175,7 @@ async function checkResend(env) {
     if (!res.ok) return { ok: false, message: `Resend answered ${res.status}.` };
     const domains = (await res.json()).data || [];
     const from = /@([^>\s]+)/.exec(env.MAIL_FROM || "")?.[1]?.toLowerCase();
-    if (!from) return { ok: false, message: "Add the sender (MAIL_FROM), e.g. SapnaReel <login@docbrisk.com>." };
+    if (!from) return { ok: false, message: "Add the sender (MAIL_FROM), e.g. Kahaanivaala <login@docbrisk.com>." };
     const d = domains.find((x) => x.name.toLowerCase() === from);
     if (!d) return { ok: false, message: `${from} is not added in Resend yet: Resend → Domains → Add domain.` };
     if (d.status !== "verified") return { ok: false, message: `${from} is in Resend but ${d.status}: add its DNS records in Cloudflare DNS, then Verify in Resend.` };

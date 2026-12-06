@@ -28,7 +28,7 @@ export async function setupStatus(request, env) {
     item("Login", "Continue with Google", googleLoginReady(env) ? [] : missing("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET"),
       { note: `Google Cloud → the ERP OAuth client → Authorized redirect URIs: https://${host}/api/auth/google/callback. Consent screen: In production.`, always: true }),
     item("Login", "Email login code", missing("RESEND_API_KEY", "MAIL_FROM"),
-      { note: "resend.com: verify docbrisk.com, create an API key. MAIL_FROM e.g. SapnaReel <login@docbrisk.com>." }),
+      { note: "resend.com: verify docbrisk.com, create an API key. MAIL_FROM e.g. Kahaanivaala <login@docbrisk.com>." }),
     item("Login", "Mobile number + OTP (optional, SMS is paid)", missing("FIREBASE_API_KEY", "FIREBASE_PROJECT_ID"), { optional: true }),
 
     item("Payments", "Razorpay keys", missing("RAZORPAY_KEY_ID", "RAZORPAY_KEY_SECRET"),

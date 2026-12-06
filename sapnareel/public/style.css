@@ -280,6 +280,7 @@ th { color: var(--muted); font-weight: 600; }
   .tabbar a[data-tab="create"] span { background: var(--accent); color: #fff; border-radius: 10px; padding: 2px 12px; }
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   .topbar nav a[href="#/reels"] { display: none; }
+  .topbar nav a[href="#/create"] { display: none; } /* "Create" is in the tab bar */
 }
 
 /* Reels feed: one story per screen, swipe up for the next */
