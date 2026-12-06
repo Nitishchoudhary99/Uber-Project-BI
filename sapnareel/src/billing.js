@@ -70,7 +70,7 @@ async function adminStats(request, env) {
     env.DB.prepare("SELECT COALESCE(SUM(paise), 0) AS p, COUNT(*) AS n FROM payments WHERE status = 'paid' AND paid_at > ?").bind(now - DAY_MS),
     env.DB.prepare("SELECT COUNT(*) AS n FROM stories WHERE status = 'ready'"),
     env.DB.prepare(
-      `SELECT p.plan, p.paise, p.status, p.payment_id, p.method, p.paid_at, p.created_at, u.email
+      `SELECT p.plan, p.paise, p.status, p.payment_id, p.method, p.paid_at, p.created_at, COALESCE(u.email, u.phone) AS email
          FROM payments p JOIN users u ON u.id = p.user_id
         WHERE p.status != 'created' ORDER BY p.id DESC LIMIT 30`
     ),

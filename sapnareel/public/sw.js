@@ -1,6 +1,6 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v6";
+const SHELL_CACHE = "sapnareel-shell-v7";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const SHELL = ["/", "/index.html", "/app.js", "/lib.js", "/player.js", "/account.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];

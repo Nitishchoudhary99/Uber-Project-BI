@@ -226,3 +226,13 @@ th { color: var(--muted); font-weight: 600; }
 .policy h2 { font-size: 19px; margin: 24px 0 6px; }
 .policy a { color: #ff8a70; }
 .plan h2 small { font-size: 18px; font-weight: 600; color: var(--muted); margin-left: 4px; }
+
+/* Phone + OTP login */
+.phone-input { display: flex; align-items: stretch; border-radius: 10px; overflow: hidden; border: 1px solid #2c2c3a; background: var(--surface); }
+.phone-input span { display: flex; align-items: center; padding: 0 12px; color: var(--muted); border-right: 1px solid #2c2c3a; font-weight: 600; }
+.phone-input input { border: 0; border-radius: 0; flex: 1; min-width: 0; background: transparent; }
+.phone-input input:focus-visible { outline: none; }
+.phone-input:focus-within { outline: 2px solid #fff; outline-offset: 2px; }
+.otp-input { letter-spacing: 0.5em; font-size: 22px; text-align: center; }
+.link-btn { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; }
+.link-btn:disabled { color: var(--muted); cursor: default; text-decoration: none; }

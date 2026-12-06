@@ -56,11 +56,12 @@ npx wrangler secret put RAZORPAY_WEBHOOK_SECRET  # neeche webhook step me jo tex
 npx wrangler secret put RESEND_API_KEY           # optional: "password bhool gaye" email ke liye
 npx wrangler secret put GDRIVE_CLIENT_ID         # optional: Google Drive (neeche "Google Drive" section)
 npx wrangler secret put GDRIVE_CLIENT_SECRET
+npx wrangler secret put ADMIN_PHONES             # optional: admin mobile number(s), comma se alag (phone login ke liye)
 ```
 
 ### `wrangler.jsonc` me apni details
 
-- `ADMIN_EMAILS` (secret, upar dekho): aapka email → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
+- `ADMIN_EMAILS` / `ADMIN_PHONES` (secrets, upar dekho): aapka email / mobile → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
 - `BUSINESS_NAME`, `SUPPORT_EMAIL`, `SUPPORT_PHONE`, `BUSINESS_ADDRESS`: Contact/Terms/Refund pages pe dikhte hain.
 - `MAIL_FROM`: password-reset email ka sender (Resend me verified domain), jaise `SapnaReel <no-reply@docbrisk.com>`.
 - `DAILY_STORY_LIMIT`: ek user din me kitni stories bana sakta hai (default 5).
@@ -70,6 +71,32 @@ npm run deploy        # app khulega: https://sapnareel.docbrisk.com (aur https:/
 ```
 
 `sapnareel.docbrisk.com` `wrangler.jsonc` ke `routes` me set hai. docbrisk.com isi Cloudflare account pe hona chahiye (SmartTrader ka `erp.docbrisk.com` bhi wahi hai); pehle deploy pe DNS record aur SSL apne aap ban jaate hain (pehli baar 1–5 minute lag sakte hain). Doosra address chahiye to `routes` me `pattern` badal do.
+
+### Phone number + OTP login (Firebase)
+
+Login page pe pehle **mobile number → OTP** aata hai (email/password neeche link se ab bhi chalta hai).
+OTP SMS Google Firebase bhejta hai — DLT registration ki zaroorat nahi.
+
+1. https://console.firebase.google.com → **Add project** → apna ERP wala Google Cloud project chuno
+   (ya naya project). Google Analytics band rakh sakte ho.
+2. **Build → Authentication → Get started → Sign-in method → Phone → Enable → Save.**
+3. **Authentication → Settings → Authorized domains → Add domain:** `sapnareel.docbrisk.com`
+4. **Project settings (⚙️) → Your apps → Web (`</>`)** → naam `sapnareel` → Register.
+   Jo config dikhega usme se `apiKey` aur `projectId` copy karo (ye public values hain, secret nahi).
+5. Cloudflare → Workers & Pages → **sapnareel** → Settings → Variables and Secrets → Add (type *Text*):
+   `FIREBASE_API_KEY` = apiKey, `FIREBASE_PROJECT_ID` = projectId → Deploy.
+   (`FIREBASE_AUTH_DOMAIN` optional; default `<projectId>.firebaseapp.com`.)
+6. SMS ka kharcha: asli users ko OTP bhejne ke liye Firebase project ko **Blaze (pay as you go)** plan pe
+   rakhna padega; har SMS ka chhota charge lagta hai (rate Firebase/Google Cloud pricing page pe).
+   Testing ke liye Authentication → Sign-in method → Phone → *Phone numbers for testing* me
+   apna number + fixed OTP daal sakte ho (SMS nahi jaata, paisa nahi lagta).
+
+Jab tak ye do variables nahi daale, login page email/password wala hi dikhata hai.
+Server Firebase ka ID token Google ki public keys se verify karta hai (`src/phone.js`), phir apna session cookie deta hai.
+
+Purana database (Dec 2026 se pehle bana) deploy ke baad pehli request pe apne aap update ho jaata hai
+(`src/migrate.js`: email optional + phone column). Haath se karna ho to:
+`npx wrangler d1 execute sapnareel --remote --file=migrations/0001_phone_login.sql`
 
 ### Razorpay setup (SmartTrader jaisa)
 
@@ -188,6 +215,9 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `public/policies.js` — Contact/Terms/Privacy/Refund/Delivery pages (templates — apne hisaab se edit karo)
 - `public/sw.js` — offline cache
 - `wrangler.jsonc` — Cloudflare bindings + settings
+- `src/phone.js` — Firebase phone-OTP token check
+- `public/vendor/` — Firebase web SDK (Apache-2.0), self-hosted
+- `src/migrate.js` + `migrations/` — purane database ko apne aap naya banata hai
 
 ## Google Drive (aapka Google One / AI Pro storage)
 
@@ -217,6 +247,7 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 
 | Method | Path | Kaun | Kaam |
 |---|---|---|---|
+| POST | `/api/auth/phone` | sab | `{id_token, name?}` — Firebase OTP ke baad; naye number pe pehle `{need_name:true}` |
 | POST | `/api/auth/signup` | sab | `{name, email, password}` |
 | POST | `/api/auth/login` | sab | `{email, password}` |
 | POST | `/api/auth/logout` | login | |

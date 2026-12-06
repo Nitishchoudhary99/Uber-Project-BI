@@ -1,7 +1,9 @@
-// Accounts: email + password login with a signed session cookie.
+// Accounts: phone + OTP (Firebase, see phone.js) or email + password, with a signed session cookie.
 // Same approach as SmartTrader: PBKDF2 password hashes, an HMAC-signed
 // stateless session, D1 rate limits, and password reset mails through Resend.
 //
+//   POST /api/auth/phone   { id_token, name? }  Firebase ID token after the OTP; { need_name } for a new number
+//   POST /api/auth/phone/test-token { phone, code }  test mode only (OTP 123456)
 //   POST /api/auth/signup  { name, email, password }
 //   POST /api/auth/login   { email, password }
 //   POST /api/auth/logout
@@ -10,6 +12,7 @@
 //   POST /api/auth/reset   { token, password }
 
 import { json, httpError, isMock, randomHex, hmacHex, sha256Hex, sameText, clientIp, rateLimit, readJson, toHex } from "./util.js";
+import { verifyFirebaseToken, mockIdToken, cleanPhone, firebaseConfig, MOCK_OTP } from "./phone.js";
 
 const COOKIE = "sr_session";
 const SESSION_DAYS = 30;
@@ -93,8 +96,14 @@ export async function currentUser(env, request) {
   return user && user.pw_changed_at === p.v ? user : null;
 }
 
+const listOf = (v) => String(v || "").toLowerCase().split(/[\s,;]+/).filter(Boolean);
+const last10 = (v) => String(v || "").replace(/\D/g, "").slice(-10);
+
+/** Admins: ADMIN_EMAILS (emails) or ADMIN_PHONES (mobile numbers, last 10 digits compared). */
 export const isAdmin = (env, user) =>
-  !!user && String(env.ADMIN_EMAILS || "").toLowerCase().split(/[\s,;]+/).filter(Boolean).includes(user.email);
+  !!user &&
+  ((!!user.email && listOf(env.ADMIN_EMAILS).includes(user.email)) ||
+    (!!user.phone && listOf(env.ADMIN_PHONES).some((p) => last10(p).length === 10 && last10(p) === last10(user.phone))));
 
 export const hasAccess = (env, user) => !!user && (isAdmin(env, user) || user.access_until > Date.now());
 
@@ -116,7 +125,8 @@ export function userOut(env, user) {
   return {
     id: user.id,
     name: user.name,
-    email: user.email,
+    email: user.email || null,
+    phone: user.phone || null,
     access_until: user.access_until || 0,
     trial_used: !!user.trial_used,
     is_admin: isAdmin(env, user),
@@ -133,12 +143,42 @@ export async function routeAuth(request, env, path) {
   }
   if (method !== "POST") throw httpError(404, "Not found");
 
+  if (path === "/api/auth/phone") return phoneLogin(request, env);
+  if (path === "/api/auth/phone/test-token") return phoneTestToken(request, env);
   if (path === "/api/auth/signup") return signup(request, env);
   if (path === "/api/auth/login") return login(request, env);
   if (path === "/api/auth/logout") return json({ ok: true }, 200, { "set-cookie": clearCookie(request) });
   if (path === "/api/auth/forgot") return forgot(request, env);
   if (path === "/api/auth/reset") return reset(request, env);
   throw httpError(404, "Not found");
+}
+
+// Phone + OTP: the page proves the number with a Firebase ID token.
+async function phoneLogin(request, env) {
+  const body = await readJson(request);
+  await rateLimit(env, `phone:${clientIp(request)}`, 30, 900);
+  const { phone } = await verifyFirebaseToken(env, body.id_token);
+  let user = await env.DB.prepare("SELECT * FROM users WHERE phone = ?").bind(phone).first();
+  if (!user) {
+    const name = String(body.name || "").trim().slice(0, 80);
+    if (!name) return json({ need_name: true, phone });
+    const now = Date.now();
+    user = await env.DB.prepare(
+      "INSERT INTO users (phone, name, pw_hash, pw_changed_at, created_at) VALUES (?, ?, '', ?, ?) ON CONFLICT (phone) DO NOTHING RETURNING *"
+    ).bind(phone, name, now, now).first();
+    // Two tabs at once: the other one made the account.
+    user = user || (await env.DB.prepare("SELECT * FROM users WHERE phone = ?").bind(phone).first());
+    return json({ user: userOut(env, user), created: true }, 201, { "set-cookie": sessionCookie(await issueSession(env, user), request) });
+  }
+  return json({ user: userOut(env, user) }, 200, { "set-cookie": sessionCookie(await issueSession(env, user), request) });
+}
+
+async function phoneTestToken(request, env) {
+  if (!firebaseConfig(env)?.mock) throw httpError(404, "Not found");
+  const body = await readJson(request);
+  const phone = cleanPhone(body.phone);
+  if (String(body.code || "").trim() !== MOCK_OTP) throw httpError(400, `Wrong OTP. In test mode the OTP is ${MOCK_OTP}.`);
+  return json({ id_token: await mockIdToken(env, phone) });
 }
 
 async function signup(request, env) {

@@ -112,7 +112,7 @@ async function start(request, env) {
     trial,
     start_at: startAt,
     notes,
-    prefill: { name: user.name, email: user.email },
+    prefill: { name: user.name, ...(user.email ? { email: user.email } : {}), ...(user.phone ? { contact: user.phone } : {}) },
   });
 }
 

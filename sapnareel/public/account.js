@@ -17,7 +17,7 @@ export function renderAccountArea() {
   if (state.me) {
     link.textContent = state.me.name.split(" ")[0];
     link.href = "#/account";
-    link.title = state.me.email;
+    link.title = state.me.phone || state.me.email || "";
   } else {
     link.textContent = "Log in";
     link.href = "#/login";
@@ -50,7 +50,8 @@ export function updateBanner() {
 
 export function authView(mode) {
   if (state.me) return returnToNext();
-  const signup = mode === "signup";
+  if (state.config.firebase && !mode.endsWith("-email")) return phoneView(mode);
+  const signup = mode.startsWith("signup");
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Create your account" : "Welcome back"}</h1>
@@ -68,8 +69,9 @@ export function authView(mode) {
       </form>
       <p class="auth-switch">
         ${signup
-          ? `Already have an account? <a href="#/login">Log in</a>`
-          : `New here? <a href="#/signup">Create an account</a> · <a href="#/forgot">Forgot password?</a>`}
+          ? `Already have an account? <a href="#/login${state.config.firebase ? "-email" : ""}">Log in</a>`
+          : `New here? <a href="#/signup${state.config.firebase ? "-email" : ""}">Create an account</a> · <a href="#/forgot">Forgot password?</a>`}
+        ${state.config.firebase ? `<br><a href="#/login">Use mobile number + OTP instead</a>` : ""}
       </p>
     </section>`;
   const form = document.getElementById("auth-form");
@@ -83,12 +85,7 @@ export function authView(mode) {
       const body = { email: document.getElementById("email").value, password: document.getElementById("password").value };
       if (signup) body.name = document.getElementById("name").value;
       const out = await api(`/api/auth/${signup ? "signup" : "login"}`, { method: "POST", body });
-      state.me = out.user;
-      renderAccountArea();
-      updateBanner();
-      // New accounts go straight to the plans; others back to where they were.
-      if (signup && !state.me.has_access) location.hash = "#/plans";
-      else returnToNext();
+      loggedIn(out.user, signup);
     } catch (err) {
       errorEl.textContent = err.message;
       errorEl.hidden = false;
@@ -97,6 +94,211 @@ export function authView(mode) {
     }
   });
   form.querySelector("input").focus();
+}
+
+function loggedIn(user, isNew) {
+  state.me = user;
+  renderAccountArea();
+  updateBanner();
+  // New accounts go straight to the plans; others back to where they were.
+  if (isNew && !state.me.has_access) location.hash = "#/plans";
+  else returnToNext();
+}
+
+// ---------- Phone + OTP (Firebase) ----------
+
+const FIREBASE_ERRORS = {
+  "auth/invalid-phone-number": "That mobile number doesn't look right.",
+  "auth/missing-phone-number": "Enter your mobile number.",
+  "auth/too-many-requests": "Too many tries from this device. Please wait a while and try again.",
+  "auth/quota-exceeded": "OTP limit reached for today. Please try again later or use email.",
+  "auth/invalid-verification-code": "That OTP is not right. Check the SMS and try again.",
+  "auth/code-expired": "This OTP has expired. Tap “Resend OTP”.",
+  "auth/captcha-check-failed": "The security check failed. Please reload the page and try again.",
+  "auth/network-request-failed": "No internet connection. Please try again.",
+  "auth/operation-not-allowed": "Phone login is switched off in Firebase (Authentication → Sign-in method → Phone).",
+  "auth/unauthorized-domain": "This website is not added in Firebase (Authentication → Settings → Authorized domains).",
+  "auth/billing-not-enabled": "SMS needs the Firebase Blaze plan. Please use email for now.",
+};
+const firebaseMessage = (err) => FIREBASE_ERRORS[err?.code] || err?.message || "Something went wrong. Please try again.";
+
+let firebase = null; // { auth, lib } once loaded
+
+async function loadFirebase() {
+  if (!firebase) {
+    const [{ initializeApp }, lib] = await Promise.all([import("/vendor/firebase-app.js"), import("/vendor/firebase-auth.js")]);
+    const cfg = state.config.firebase;
+    const auth = lib.getAuth(initializeApp({ apiKey: cfg.apiKey, authDomain: cfg.authDomain, projectId: cfg.projectId }));
+    auth.useDeviceLanguage();
+    firebase = { auth, lib };
+  }
+  return firebase;
+}
+
+function phoneView(mode) {
+  const signup = mode === "signup";
+  const test = !!state.config.firebase.mock;
+  app().innerHTML = `
+    <section class="auth">
+      <h1>${signup ? "Start watching" : "Welcome back"}</h1>
+      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in with your mobile number."}</p>
+      <form id="phone-form" novalidate>
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <div class="phone-input"><span>+91</span><input id="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" placeholder="98765 43210" required></div>
+        </div>
+        <p class="form-error" id="phone-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit" id="send-otp">Send OTP</button>
+        ${test ? `<p class="hint small">Test mode: no SMS is sent; the OTP is 123456.</p>` : `<p class="hint small">We'll send a 6-digit OTP by SMS.</p>`}
+      </form>
+      <form id="otp-form" novalidate hidden>
+        <div class="field">
+          <label for="otp">OTP sent to <strong id="otp-to"></strong></label>
+          <input id="otp" class="otp-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="••••••" required>
+        </div>
+        <p class="form-error" id="otp-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit" id="verify-otp">Verify &amp; continue</button>
+        <p class="auth-switch"><a href="#" id="change-number">Change number</a> · <button type="button" class="link-btn" id="resend" disabled>Resend OTP</button></p>
+      </form>
+      <form id="name-form" novalidate hidden>
+        <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="80" required></div>
+        <p class="form-error" id="name-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit">Continue</button>
+      </form>
+      <div id="recaptcha"></div>
+      <p class="auth-switch" id="email-link"><a href="#/${signup ? "signup" : "login"}-email">Use email and password instead</a></p>
+    </section>`;
+
+  const $ = (id) => document.getElementById(id);
+  const showError = (id, msg) => {
+    $(id).textContent = msg;
+    $(id).hidden = !msg;
+  };
+  let phone = "";
+  let confirmation = null; // Firebase ConfirmationResult
+  let verifier = null;
+  let idToken = "";
+  let resendTimer = null;
+
+  const startResendTimer = () => {
+    let left = 30;
+    $("resend").disabled = true;
+    $("resend").textContent = `Resend OTP (${left}s)`;
+    clearInterval(resendTimer);
+    resendTimer = setInterval(() => {
+      left -= 1;
+      if (left <= 0) {
+        clearInterval(resendTimer);
+        $("resend").disabled = false;
+        $("resend").textContent = "Resend OTP";
+      } else {
+        $("resend").textContent = `Resend OTP (${left}s)`;
+      }
+    }, 1000);
+  };
+
+  const sendOtp = async () => {
+    showError("phone-error", "");
+    showError("otp-error", "");
+    const digits = $("phone").value.replace(/\D/g, "").replace(/^(91|0)(?=\d{10}$)/, "");
+    if (!/^[6-9]\d{9}$/.test(digits)) {
+      showError("phone-error", "Enter your 10-digit mobile number.");
+      return false;
+    }
+    phone = `+91${digits}`;
+    $("send-otp").disabled = true;
+    $("send-otp").textContent = "Sending OTP…";
+    try {
+      if (!test) {
+        const { auth, lib } = await loadFirebase();
+        if (!verifier) verifier = new lib.RecaptchaVerifier(auth, "recaptcha", { size: "invisible" });
+        confirmation = await lib.signInWithPhoneNumber(auth, phone, verifier);
+      }
+      $("otp-to").textContent = `+91 ${digits.slice(0, 5)} ${digits.slice(5)}`;
+      $("phone-form").hidden = true;
+      $("otp-form").hidden = false;
+      $("otp").value = "";
+      $("otp").focus();
+      startResendTimer();
+      return true;
+    } catch (err) {
+      showError($("phone-form").hidden ? "otp-error" : "phone-error", firebaseMessage(err));
+      // A used or failed reCAPTCHA can't be reused.
+      try {
+        verifier?.clear();
+      } catch {}
+      verifier = null;
+      $("recaptcha").innerHTML = "";
+      return false;
+    } finally {
+      $("send-otp").disabled = false;
+      $("send-otp").textContent = "Send OTP";
+    }
+  };
+
+  const finish = async (name) => {
+    const out = await api("/api/auth/phone", { method: "POST", body: { id_token: idToken, ...(name ? { name } : {}) } });
+    if (out.need_name) {
+      $("otp-form").hidden = true;
+      $("email-link").hidden = true;
+      $("name-form").hidden = false;
+      $("name").focus();
+      return;
+    }
+    if (!test && firebase) firebase.lib.signOut(firebase.auth).catch(() => {}); // our own cookie keeps the login
+    clearInterval(resendTimer);
+    loggedIn(out.user, !!out.created);
+  };
+
+  $("phone-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    sendOtp();
+  });
+  $("resend").addEventListener("click", () => sendOtp());
+  $("change-number").addEventListener("click", (e) => {
+    e.preventDefault();
+    clearInterval(resendTimer);
+    $("otp-form").hidden = true;
+    $("phone-form").hidden = false;
+    $("phone").focus();
+  });
+  $("otp").addEventListener("input", () => {
+    $("otp").value = $("otp").value.replace(/\D/g, "").slice(0, 6);
+    if ($("otp").value.length === 6) $("otp-form").requestSubmit();
+  });
+  $("otp-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const code = $("otp").value.trim();
+    if (!/^\d{6}$/.test(code)) return showError("otp-error", "Enter the 6-digit OTP.");
+    showError("otp-error", "");
+    $("verify-otp").disabled = true;
+    $("verify-otp").textContent = "Checking…";
+    try {
+      if (test) {
+        idToken = (await api("/api/auth/phone/test-token", { method: "POST", body: { phone, code } })).id_token;
+      } else {
+        const cred = await confirmation.confirm(code);
+        idToken = await cred.user.getIdToken();
+      }
+      await finish();
+    } catch (err) {
+      showError("otp-error", err.code ? firebaseMessage(err) : err.message);
+    } finally {
+      $("verify-otp").disabled = false;
+      $("verify-otp").textContent = "Verify & continue";
+    }
+  });
+  $("name-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const name = $("name").value.trim();
+    if (!name) return showError("name-error", "Please enter your name.");
+    try {
+      await finish(name);
+    } catch (err) {
+      showError("name-error", err.message);
+    }
+  });
+  $("phone").focus();
 }
 
 export function forgotView() {
@@ -324,7 +526,7 @@ export async function accountView() {
       <h1>Your account</h1>
       <div class="account-card">
         <div><span class="hint">Name</span><strong>${esc(me.name)}</strong></div>
-        <div><span class="hint">Email</span><strong>${esc(me.email)}</strong></div>
+        <div><span class="hint">${me.phone ? "Mobile" : "Email"}</span><strong>${esc(me.phone || me.email)}</strong></div>
         <div><span class="hint">Pass</span><strong class="${me.has_access ? "ok" : ""}">${passText}</strong></div>
       </div>
       ${autoInfo.mode === "off" ? "" : `

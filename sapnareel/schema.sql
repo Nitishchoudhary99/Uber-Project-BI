@@ -1,8 +1,11 @@
+-- A user logs in with a phone number (OTP) or an email + password; at least one of the two is set.
+-- Databases made before phone login: run migrations/0001_phone_login.sql once.
 CREATE TABLE IF NOT EXISTS users (
   id            INTEGER PRIMARY KEY AUTOINCREMENT,
-  email         TEXT NOT NULL UNIQUE,
+  email         TEXT UNIQUE,
+  phone         TEXT UNIQUE,                -- +919876543210
   name          TEXT NOT NULL,
-  pw_hash       TEXT NOT NULL,              -- pbkdf2$iterations$salt$hash
+  pw_hash       TEXT NOT NULL DEFAULT '',   -- pbkdf2$iterations$salt$hash ('' for phone-only accounts)
   pw_changed_at INTEGER NOT NULL,           -- ms; a change ends older sessions
   access_until  INTEGER NOT NULL DEFAULT 0, -- ms; pass is active while this is in the future
   trial_used    INTEGER NOT NULL DEFAULT 0,

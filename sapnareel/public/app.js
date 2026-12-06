@@ -61,6 +61,8 @@ function route() {
     create: createView,
     login: () => authView("login"),
     signup: () => authView("signup"),
+    "login-email": () => authView("login-email"),
+    "signup-email": () => authView("signup-email"),
     forgot: forgotView,
     reset: () => resetView(id),
     plans: plansView,
