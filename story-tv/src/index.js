@@ -1,0 +1,339 @@
+// Story TV API: Cloudflare Worker + Workers AI + D1 + R2.
+//
+// Flow (the browser drives it step by step, so every request stays small and
+// fits the free plan's limits):
+//   POST /api/stories                         -> LLM writes the script (title + scenes)
+//   POST /api/stories/:id/scenes/:idx/render  -> Flux paints the scene, MeloTTS narrates it
+//   POST /api/stories/:id/finish              -> marks the story ready for the home feed
+// The "movie" is played in the browser (Ken Burns motion + narration + subtitles)
+// and can be exported to a video file there, so no paid video model is needed.
+
+const TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
+const TTS_MODEL = "@cf/myshell-ai/melotts";
+
+const CAMERAS = ["zoom-in", "zoom-out", "pan-left", "pan-right"];
+const MIN_SCENES = 3;
+const MAX_SCENES = 10;
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    try {
+      if (url.pathname.startsWith("/media/")) {
+        return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)));
+      }
+      if (url.pathname.startsWith("/api/")) {
+        return await routeApi(request, env, url);
+      }
+      return env.ASSETS.fetch(request);
+    } catch (err) {
+      if (!err.status) console.error(err);
+      return json({ error: err.message || "Server error" }, err.status || 500);
+    }
+  },
+};
+
+async function routeApi(request, env, url) {
+  const { method } = request;
+  const parts = url.pathname.split("/").filter(Boolean); // ["api", "stories", id, ...]
+
+  if (method === "GET" && url.pathname === "/api/config") {
+    return json({ createKeyRequired: Boolean(env.CREATE_KEY), mock: isMock(env) });
+  }
+  if (parts[1] !== "stories") throw httpError(404, "Not found");
+
+  const id = parts[2];
+  if (!id) {
+    if (method === "GET") return listStories(env);
+    if (method === "POST") {
+      requireKey(request, env);
+      return createStory(request, env);
+    }
+  } else if (parts.length === 3) {
+    if (method === "GET") return json(await getStory(env, id));
+    if (method === "DELETE") {
+      requireKey(request, env);
+      return deleteStory(env, id);
+    }
+  } else if (method === "POST" && parts[3] === "finish" && parts.length === 4) {
+    requireKey(request, env);
+    return finishStory(env, id);
+  } else if (method === "POST" && parts[3] === "scenes" && parts[5] === "render" && parts.length === 6) {
+    requireKey(request, env);
+    return renderScene(env, id, Number.parseInt(parts[4], 10));
+  }
+  throw httpError(404, "Not found");
+}
+
+// ---------- Stories ----------
+
+async function listStories(env) {
+  const { results } = await env.DB.prepare(
+    `SELECT s.id, s.title, s.idea, s.style, s.lang, s.cover_key, s.created_at,
+            (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count
+       FROM stories s
+      WHERE s.status = 'ready'
+      ORDER BY s.created_at DESC
+      LIMIT 100`
+  ).all();
+  return json(results);
+}
+
+async function getStory(env, id) {
+  const story = await env.DB.prepare("SELECT * FROM stories WHERE id = ?").bind(id).first();
+  if (!story) throw httpError(404, "Story not found");
+  const { results } = await env.DB.prepare(
+    "SELECT idx, narration, image_prompt, camera, image_key, audio_key FROM scenes WHERE story_id = ? ORDER BY idx"
+  ).bind(id).all();
+  return { ...story, scenes: results };
+}
+
+async function createStory(request, env) {
+  const body = await request.json().catch(() => ({}));
+  const idea = String(body.idea || "").trim().slice(0, 1000);
+  if (!idea) throw httpError(400, "Story idea is required");
+
+  const count = clamp(Number.parseInt(body.scenes, 10) || 6, MIN_SCENES, MAX_SCENES);
+  const style = String(body.style || "cinematic photoreal").trim().slice(0, 120);
+  const lang = body.lang === "hi" ? "hi" : "en";
+  // MeloTTS on Workers AI has no Hindi voice, so Hindi stories use the device voice.
+  const voice = lang === "en" && body.voice !== "browser" ? "ai" : "browser";
+
+  const plan = isMock(env) ? mockPlan(idea, count) : await writeScript(env, { idea, style, count, lang });
+
+  const id = crypto.randomUUID();
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO stories (id, title, idea, style, lang, voice) VALUES (?, ?, ?, ?, ?, ?)")
+      .bind(id, plan.title, idea, style, lang, voice),
+    ...plan.scenes.map((s, idx) =>
+      env.DB.prepare("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera) VALUES (?, ?, ?, ?, ?)")
+        .bind(id, idx, s.narration, s.image_prompt, s.camera)
+    ),
+  ]);
+  return json(await getStory(env, id), 201);
+}
+
+async function writeScript(env, { idea, style, count, lang }) {
+  const schema = {
+    type: "object",
+    properties: {
+      title: { type: "string" },
+      scenes: {
+        type: "array",
+        items: {
+          type: "object",
+          properties: {
+            narration: { type: "string" },
+            image_prompt: { type: "string" },
+            camera: { type: "string", enum: CAMERAS },
+          },
+          required: ["narration", "image_prompt", "camera"],
+        },
+      },
+    },
+    required: ["title", "scenes"],
+  };
+
+  const langRule =
+    lang === "hi"
+      ? "Write the title and every narration in Hindi (Devanagari script). Write every image_prompt in English."
+      : "Write everything in English.";
+
+  const system = [
+    "You are a film director and storyteller.",
+    `Turn the user's idea into a short story told in exactly ${count} scenes, with a clear beginning, a turning point and a satisfying ending.`,
+    "narration: what the narrator says in this scene, 1-3 sentences, at most 45 words.",
+    `image_prompt: one detailed film frame for this scene (subject, action, setting, time of day, lighting, lens, mood), in the visual style "${style}".`,
+    "Describe each main character's look the same way in every image_prompt so they stay consistent. No text or captions inside the image.",
+    `camera: one of ${CAMERAS.join(", ")}, chosen to fit the moment.`,
+    langRule,
+    "Respond with JSON only.",
+  ].join("\n");
+
+  const res = await env.AI.run(TEXT_MODEL, {
+    messages: [
+      { role: "system", content: system },
+      { role: "user", content: idea },
+    ],
+    response_format: { type: "json_schema", json_schema: schema },
+    max_tokens: 2500,
+  });
+
+  let data = res?.response;
+  if (typeof data === "string") data = parseJsonLoose(data);
+  if (!data || !Array.isArray(data.scenes) || data.scenes.length === 0) {
+    throw httpError(502, "The script model returned an unexpected answer. Please try again.");
+  }
+
+  const scenes = data.scenes.slice(0, count).map((s) => ({
+    narration: String(s.narration || "").trim().slice(0, 600),
+    image_prompt: String(s.image_prompt || "").trim().slice(0, 1500),
+    camera: CAMERAS.includes(s.camera) ? s.camera : "zoom-in",
+  })).filter((s) => s.narration && s.image_prompt);
+  if (scenes.length === 0) throw httpError(502, "The script came back empty. Please try again.");
+
+  return { title: String(data.title || idea).trim().slice(0, 120), scenes };
+}
+
+async function renderScene(env, id, idx) {
+  if (!Number.isInteger(idx) || idx < 0) throw httpError(400, "Bad scene index");
+  const story = await env.DB.prepare("SELECT style, voice FROM stories WHERE id = ?").bind(id).first();
+  if (!story) throw httpError(404, "Story not found");
+  const scene = await env.DB.prepare("SELECT narration, image_prompt FROM scenes WHERE story_id = ? AND idx = ?")
+    .bind(id, idx).first();
+  if (!scene) throw httpError(404, "Scene not found");
+
+  let imageKey;
+  let audioKey = null;
+
+  if (isMock(env)) {
+    imageKey = `${id}/${idx}.svg`;
+    await env.MEDIA.put(imageKey, mockImage(scene.narration, idx), { httpMetadata: { contentType: "image/svg+xml" } });
+  } else {
+    const img = await env.AI.run(IMAGE_MODEL, {
+      prompt: `${scene.image_prompt}. Style: ${story.style}. Cinematic film still, widescreen composition, dramatic lighting, highly detailed, no text.`,
+      steps: 4,
+    });
+    if (!img?.image) throw httpError(502, "Image model returned no image");
+    imageKey = `${id}/${idx}.jpg`;
+    await env.MEDIA.put(imageKey, base64ToBytes(img.image), { httpMetadata: { contentType: "image/jpeg" } });
+
+    if (story.voice === "ai") {
+      const tts = await env.AI.run(TTS_MODEL, { prompt: scene.narration, lang: "en" });
+      if (!tts?.audio) throw httpError(502, "Voice model returned no audio");
+      audioKey = `${id}/${idx}.mp3`;
+      await env.MEDIA.put(audioKey, base64ToBytes(tts.audio), { httpMetadata: { contentType: "audio/mpeg" } });
+    }
+  }
+
+  await env.DB.prepare("UPDATE scenes SET image_key = ?, audio_key = ? WHERE story_id = ? AND idx = ?")
+    .bind(imageKey, audioKey, id, idx).run();
+  return json({ idx, image_key: imageKey, audio_key: audioKey });
+}
+
+async function finishStory(env, id) {
+  const story = await getStory(env, id);
+  if (story.scenes.some((s) => !s.image_key)) throw httpError(409, "Some scenes are not rendered yet");
+  await env.DB.prepare("UPDATE stories SET status = 'ready', cover_key = ? WHERE id = ?")
+    .bind(story.scenes[0].image_key, id).run();
+  return json(await getStory(env, id));
+}
+
+async function deleteStory(env, id) {
+  let cursor;
+  do {
+    const page = await env.MEDIA.list({ prefix: `${id}/`, cursor });
+    if (page.objects.length) await env.MEDIA.delete(page.objects.map((o) => o.key));
+    cursor = page.truncated ? page.cursor : undefined;
+  } while (cursor);
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM scenes WHERE story_id = ?").bind(id),
+    env.DB.prepare("DELETE FROM stories WHERE id = ?").bind(id),
+  ]);
+  return json({ deleted: id });
+}
+
+// ---------- Media (R2) ----------
+
+async function serveMedia(request, env, key) {
+  if (!key || key.includes("..")) throw httpError(400, "Bad key");
+  const obj = await env.MEDIA.get(key, { range: request.headers });
+  if (!obj) throw httpError(404, "Media not found");
+
+  const headers = new Headers();
+  obj.writeHttpMetadata(headers);
+  headers.set("etag", obj.httpEtag);
+  headers.set("accept-ranges", "bytes");
+  headers.set("cache-control", "public, max-age=31536000, immutable");
+
+  let status = 200;
+  if (request.headers.has("range") && obj.range) {
+    const r = obj.range;
+    const start = r.suffix != null ? obj.size - r.suffix : (r.offset ?? 0);
+    const length = r.suffix != null ? r.suffix : (r.length ?? obj.size - start);
+    headers.set("content-range", `bytes ${start}-${start + length - 1}/${obj.size}`);
+    headers.set("content-length", String(length));
+    status = 206;
+  }
+  return new Response(obj.body, { status, headers });
+}
+
+// ---------- Helpers ----------
+
+function requireKey(request, env) {
+  if (env.CREATE_KEY && request.headers.get("x-create-key") !== env.CREATE_KEY) {
+    throw httpError(401, "Wrong or missing create key");
+  }
+}
+
+function isMock(env) {
+  return env.MOCK_AI === "1" || env.MOCK_AI === "true";
+}
+
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+  });
+}
+
+function httpError(status, message) {
+  const err = new Error(message);
+  err.status = status;
+  return err;
+}
+
+function clamp(n, min, max) {
+  return Math.min(max, Math.max(min, n));
+}
+
+function parseJsonLoose(text) {
+  try {
+    return JSON.parse(text);
+  } catch {
+    const start = text.indexOf("{");
+    const end = text.lastIndexOf("}");
+    if (start === -1 || end <= start) return null;
+    try {
+      return JSON.parse(text.slice(start, end + 1));
+    } catch {
+      return null;
+    }
+  }
+}
+
+function base64ToBytes(b64) {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return bytes;
+}
+
+// ---------- Mock mode (local testing without spending neurons) ----------
+
+function mockPlan(idea, count) {
+  const beats = ["It begins quietly", "Something unexpected happens", "The stakes rise", "A hard choice", "A surprising ally", "The darkest moment", "A brave step", "The turn", "The final push", "A new beginning"];
+  return {
+    title: `Demo: ${idea.slice(0, 50)}`,
+    scenes: Array.from({ length: count }, (_, i) => ({
+      narration: `${beats[i % beats.length]}. This is scene ${i + 1} of a demo story about ${idea.slice(0, 80)}.`,
+      image_prompt: `Demo frame ${i + 1} for: ${idea}`,
+      camera: CAMERAS[i % CAMERAS.length],
+    })),
+  };
+}
+
+function mockImage(text, idx) {
+  const hue = (idx * 47 + 200) % 360;
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="hsl(${hue},55%,30%)"/><stop offset="1" stop-color="hsl(${(hue + 60) % 360},60%,12%)"/>
+  </linearGradient></defs>
+  <rect width="1024" height="1024" fill="url(#g)"/>
+  <circle cx="${300 + idx * 60}" cy="380" r="140" fill="hsl(${(hue + 30) % 360},70%,60%)" opacity="0.35"/>
+  <text x="512" y="560" font-family="sans-serif" font-size="96" fill="#fff" text-anchor="middle" opacity="0.9">Scene ${idx + 1}</text>
+  <text x="512" y="640" font-family="sans-serif" font-size="30" fill="#fff" text-anchor="middle" opacity="0.7">${esc(text.slice(0, 48))}</text>
+</svg>`;
+}

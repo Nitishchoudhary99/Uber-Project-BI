@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "story-tv",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-01",
+
+  // PWA frontend (public/) is served as static assets; /api and /media go to the Worker.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/media/*"]
+  },
+
+  // Workers AI: script (LLM), images (Flux) and narration (MeloTTS).
+  "ai": { "binding": "AI" },
+
+  // Story + scene metadata. Run `npx wrangler d1 create story-tv` and paste the id here.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "story-tv", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
+  ],
+
+  // Images and audio. Run `npx wrangler r2 bucket create story-tv-media`.
+  "r2_buckets": [
+    { "binding": "MEDIA", "bucket_name": "story-tv-media" }
+  ],
+
+  "vars": { "MOCK_AI": "0" },
+
+  // `npm run dev:mock`: fake AI for local UI testing. No AI binding, so no
+  // Cloudflare login and no neurons used.
+  "env": {
+    "mock": {
+      "vars": { "MOCK_AI": "1" },
+      "d1_databases": [
+        { "binding": "DB", "database_name": "story-tv", "database_id": "REPLACE_WITH_YOUR_D1_ID" }
+      ],
+      "r2_buckets": [
+        { "binding": "MEDIA", "bucket_name": "story-tv-media" }
+      ]
+    }
+  }
+}
