@@ -185,9 +185,9 @@ textarea { min-height: 120px; resize: vertical; }
 .form-error { color: var(--danger); margin: 0 0 12px; }
 .form-ok { color: #7ee2a8; margin: 0 0 12px; }
 
-.plans { max-width: 820px; margin: 0 auto; text-align: center; }
+.plans { max-width: 1040px; margin: 0 auto; text-align: center; }
 .plans h1 { font-size: 34px; margin: 8px 0 6px; letter-spacing: -0.02em; }
-.plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 24px 0 12px; text-align: left; }
+.plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 24px 0 12px; text-align: left; }
 .plan { background: var(--surface); border: 1px solid #2c2c3a; border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
 .plan.best { border-color: var(--accent-2); box-shadow: 0 0 0 1px var(--accent-2), 0 20px 60px -30px var(--accent-2); }
 .plan.used { opacity: .6; }
@@ -224,3 +224,4 @@ th { color: var(--muted); font-weight: 600; }
 .policy h1 { font-size: 30px; margin: 8px 0 6px; }
 .policy h2 { font-size: 19px; margin: 24px 0 6px; }
 .policy a { color: #ff8a70; }
+.plan h2 small { font-size: 18px; font-weight: 600; color: var(--muted); margin-left: 4px; }

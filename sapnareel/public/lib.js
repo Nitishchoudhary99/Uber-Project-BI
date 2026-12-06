@@ -2,6 +2,7 @@
 
 export const state = {
   me: null, // logged-in user, see userOut() in src/auth.js
+  autopay: null, // the user's autopay (Razorpay subscription), see subOut() in src/autopay.js
   config: { mock: false, payments: "off" },
 };
 

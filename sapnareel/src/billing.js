@@ -15,17 +15,14 @@
 //
 //   Every way ends in activate(): it claims the payment row first, so a pass is added exactly once.
 //   MOCK_AI=1 without Razorpay keys gives a fake checkout for local testing.
+//   Autopay (Razorpay Subscriptions) lives in autopay.js; its webhook events arrive here too.
 
 import { json, httpError, isMock, randomHex, hmacHex, sameText, rateLimit, readJson } from "./util.js";
 import { currentUser, requireUser, userOut, isAdmin } from "./auth.js";
+import { PRODUCT, PLANS, DAY_MS, extendAccess } from "./access.js";
+import { routeAutopay, handleSubscriptionEvent } from "./autopay.js";
 
-export const PRODUCT = "sapnareel";
-const DAY_MS = 864e5;
-
-export const PLANS = {
-  trial: { label: "1-day trial", paise: 100, days: 1, once: true },
-  pass15: { label: "15-day pass", paise: 29900, days: 15, once: false },
-};
+export { PRODUCT, PLANS };
 
 export function razorpayMode(env) {
   if (env.RAZORPAY_KEY_ID && env.RAZORPAY_KEY_SECRET) return "order";
@@ -36,6 +33,7 @@ export function razorpayMode(env) {
 
 export async function routeBilling(request, env, path, url) {
   const { method } = request;
+  if (path === "/api/billing/autopay" || path.startsWith("/api/billing/autopay/")) return routeAutopay(request, env, path);
   if (method === "GET" && path === "/api/billing/plans") return plans(request, env);
   if (method === "POST" && path === "/api/billing/start") return start(request, env);
   if (method === "POST" && path === "/api/billing/verify") return verify(request, env);
@@ -148,6 +146,7 @@ async function webhook(request, env) {
   } catch {
     return json({ ok: true, ignored: "body" });
   }
+  if (String(ev?.event || "").startsWith("subscription.")) return json(await handleSubscriptionEvent(env, ev));
   const pay = ev?.payload?.payment?.entity;
   // Anything that is not ours gets a 200, so Razorpay does not keep retrying it.
   if (!pay || !["payment.captured", "order.paid"].includes(ev.event)) return json({ ok: true, ignored: "event" });
@@ -183,10 +182,15 @@ async function status(request, env, url) {
 async function history(request, env) {
   const user = await requireUser(env, request);
   const { results } = await env.DB.prepare(
-    `SELECT ref, plan, paise, days, status, payment_id, created_at, paid_at, access_until
+    `SELECT ref, plan, paise, days, status, payment_id, method, created_at, paid_at, access_until
        FROM payments WHERE user_id = ? AND status != 'created' ORDER BY id DESC LIMIT 50`
   ).bind(user.id).all();
-  return json(results.map((r) => ({ ...r, amount: r.paise / 100, label: PLANS[r.plan]?.label || r.plan })));
+  return json(results.map((r) => ({ ...r, amount: r.paise / 100, label: paymentLabel(r) })));
+}
+
+function paymentLabel(r) {
+  const base = PLANS[r.plan]?.label || "Autopay mandate check (refundable)";
+  return r.method === "autopay" && PLANS[r.plan] ? `${base} · autopay` : base;
 }
 
 async function activate(env, rec, paymentId, paidPaise) {
@@ -205,12 +209,7 @@ async function activate(env, rec, paymentId, paidPaise) {
     const fresh = await env.DB.prepare("SELECT * FROM payments WHERE id = ?").bind(rec.id).first();
     return statusOut(fresh, user0, env);
   }
-  const user = await env.DB.prepare(
-    `UPDATE users
-        SET access_until = MAX(access_until, ?) + ?,
-            trial_used = CASE WHEN ? = 'trial' THEN 1 ELSE trial_used END
-      WHERE id = ? RETURNING *`
-  ).bind(now, rec.days * DAY_MS, rec.plan, rec.user_id).first();
+  const user = await extendAccess(env, rec.user_id, rec.days, rec.plan === "trial");
   await env.DB.prepare("UPDATE payments SET access_until = ? WHERE id = ?").bind(user.access_until, rec.id).run();
   return statusOut({ ...rec, status: "paid", payment_id: paymentId, paid_at: now, access_until: user.access_until }, user, env);
 }
@@ -230,17 +229,18 @@ async function adminStats(request, env) {
   const user = await requireUser(env, request);
   if (!isAdmin(env, user)) throw httpError(403, "Admins only.");
   const now = Date.now();
-  const [users, active, revenue, today, stories, recent] = await env.DB.batch([
+  const [users, active, revenue, today, stories, recent, autopay] = await env.DB.batch([
     env.DB.prepare("SELECT COUNT(*) AS n FROM users"),
     env.DB.prepare("SELECT COUNT(*) AS n FROM users WHERE access_until > ?").bind(now),
     env.DB.prepare("SELECT COALESCE(SUM(paise), 0) AS p, COUNT(*) AS n FROM payments WHERE status = 'paid'"),
     env.DB.prepare("SELECT COALESCE(SUM(paise), 0) AS p, COUNT(*) AS n FROM payments WHERE status = 'paid' AND paid_at > ?").bind(now - DAY_MS),
     env.DB.prepare("SELECT COUNT(*) AS n FROM stories WHERE status = 'ready'"),
     env.DB.prepare(
-      `SELECT p.plan, p.paise, p.status, p.payment_id, p.paid_at, p.created_at, u.email
+      `SELECT p.plan, p.paise, p.status, p.payment_id, p.method, p.paid_at, p.created_at, u.email
          FROM payments p JOIN users u ON u.id = p.user_id
         WHERE p.status != 'created' ORDER BY p.id DESC LIMIT 30`
     ),
+    env.DB.prepare("SELECT COUNT(*) AS n FROM subscriptions WHERE status IN ('authenticated', 'active', 'pending')"),
   ]);
   return json({
     users: users.results[0].n,
@@ -250,6 +250,7 @@ async function adminStats(request, env) {
     revenue_24h: today.results[0].p / 100,
     paid_24h: today.results[0].n,
     stories: stories.results[0].n,
-    recent: recent.results.map((r) => ({ ...r, amount: r.paise / 100, label: PLANS[r.plan]?.label || r.plan })),
+    autopay_on: autopay.results[0].n,
+    recent: recent.results.map((r) => ({ ...r, amount: r.paise / 100, label: paymentLabel(r) })),
   });
 }

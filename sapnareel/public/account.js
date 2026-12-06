@@ -4,6 +4,7 @@ import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNe
 export async function refreshMe() {
   try {
     state.me = (await api("/api/auth/me")).user;
+    state.autopay = state.me ? (await api("/api/billing/autopay")).subscription : null;
   } catch {
     /* offline: keep what we had */
   }
@@ -30,7 +31,10 @@ export function updateBanner() {
   const parts = [];
   if (state.config.mock) parts.push("Test mode: AI and payments are fake.");
   const me = state.me;
-  if (me && !me.is_admin) {
+  const auto = state.autopay;
+  if (me && auto && ["pending", "halted"].includes(auto.status)) {
+    parts.push(`Autopay could not debit ₹${auto.price}. Razorpay will retry; you can also <a href="#/plans">pay once</a> to keep watching.`);
+  } else if (me && !me.is_admin && !(auto && auto.on)) {
     const left = me.access_until - Date.now();
     if (left > 0 && left < 2 * 864e5) {
       parts.push(`Your pass ends in ${timeLeft(me.access_until)}. <a href="#/plans">Extend 15 days for ₹299</a>`);
@@ -152,6 +156,7 @@ export function resetView(token) {
 export async function logout() {
   await api("/api/auth/logout", { method: "POST", body: {} }).catch(() => {});
   state.me = null;
+  state.autopay = null;
   renderAccountArea();
   updateBanner();
   location.hash = "#/";
@@ -161,8 +166,9 @@ export async function logout() {
 
 export async function plansView() {
   app().innerHTML = `<p class="hint">Loading…</p>`;
-  const data = await api("/api/billing/plans");
+  const [data, auto] = await Promise.all([api("/api/billing/plans"), api("/api/billing/autopay")]);
   if (data.user) state.me = data.user;
+  state.autopay = auto.subscription;
   const me = state.me;
   const byId = Object.fromEntries(data.plans.map((p) => [p.id, p]));
   const active = me && me.has_access && !me.is_admin;
@@ -183,8 +189,9 @@ export async function plansView() {
       <p class="hint">Watch every story, create up to ${state.config.daily_limit || 5} AI stories a day, download them as videos.</p>
       ${statusLine}
       <div class="plan-grid">
+        ${autopayCard(auto)}
         <article class="plan ${trial.available ? "" : "used"}">
-          <span class="tag">Try it</span>
+          <span class="tag">Try once</span>
           <h2>${rupees(trial.price)}</h2>
           <p class="per">for ${trial.days} day</p>
           <ul><li>Full access for 24 hours</li><li>Once per account</li></ul>
@@ -192,8 +199,8 @@ export async function plansView() {
             ${trial.available ? `Start trial for ${rupees(trial.price)}` : "Trial already used"}
           </button>
         </article>
-        <article class="plan best">
-          <span class="tag">Best value</span>
+        <article class="plan">
+          <span class="tag">Pay once</span>
           <h2>${rupees(pass.price)}</h2>
           <p class="per">for ${pass.days} days · about ${rupees(Math.round(pass.price / pass.days))}/day</p>
           <ul><li>Unlimited watching</li><li>Create stories every day</li><li>Leftover days are never lost</li></ul>
@@ -201,11 +208,104 @@ export async function plansView() {
         </article>
       </div>
       <p class="pay-status" id="pay-status" role="status"></p>
-      <p class="hint small">Secure payment by Razorpay: UPI, cards, netbanking and wallets. No auto-debit: you pay again only when you want more days.</p>
+      <p class="hint small">Secure payment by Razorpay: UPI, cards, netbanking and wallets. Autopay renews every 15 days until you cancel (one tap on your account page). One-time passes never auto-debit.</p>
     </section>`;
   app().querySelectorAll("[data-plan]").forEach((btn) => {
     btn.addEventListener("click", () => buy(btn.dataset.plan, btn));
   });
+  app().querySelector("[data-autopay]")?.addEventListener("click", (e) => startAutopay(e.currentTarget));
+}
+
+function autopayCard(auto) {
+  if (auto.mode === "off") return "";
+  const sub = auto.subscription;
+  if (sub && sub.on) {
+    return `
+      <article class="plan best">
+        <span class="tag">Autopay is on ✓</span>
+        <h2>${rupees(auto.price)}</h2>
+        <p class="per">every ${auto.days} days, automatically</p>
+        <ul>
+          <li>${sub.charge_at ? `Next debit on <strong>${formatDate(sub.charge_at)}</strong>` : "Next debit is scheduled"}</li>
+          <li>Cancel any time; paid days stay</li>
+        </ul>
+        <a class="btn btn-block" href="#/account">Manage autopay</a>
+      </article>`;
+  }
+  const trial = auto.trial_eligible;
+  return `
+    <article class="plan best">
+      <span class="tag">Recommended · Autopay</span>
+      <h2>${trial ? `${rupees(auto.trial_price)}<small> today</small>` : rupees(auto.price)}</h2>
+      <p class="per">${trial ? `then ${rupees(auto.price)} every ${auto.days} days` : `every ${auto.days} days, automatically`}</p>
+      <ul>
+        ${trial ? `<li>1-day trial now, first ${rupees(auto.price)} after 24 hours</li>` : `<li>Starts when your current pass ends</li>`}
+        <li>Never miss a day: renews by itself</li>
+        <li>UPI Autopay, cards or e-mandate</li>
+        <li>Cancel any time in one tap</li>
+      </ul>
+      <button class="btn btn-primary btn-block" data-autopay>${trial ? `Start ₹1 trial with autopay` : "Turn on autopay"}</button>
+    </article>`;
+}
+
+async function startAutopay(button) {
+  const statusEl = document.getElementById("pay-status");
+  if (!state.me) return goAfter("#/login");
+  button.disabled = true;
+  statusEl.className = "pay-status";
+  statusEl.textContent = "Setting up autopay…";
+  try {
+    const sub = await api("/api/billing/autopay/start", { method: "POST", body: {} });
+    let result;
+    if (sub.mode === "mock") {
+      if (!confirm(`Test mode: pretend to approve autopay (${sub.description})?`)) {
+        statusEl.textContent = "Autopay cancelled.";
+        return;
+      }
+      result = await api("/api/billing/autopay/mock-auth", { method: "POST", body: { ref: sub.ref } });
+    } else {
+      await loadRazorpay();
+      const resp = await new Promise((resolve) => {
+        const rz = new window.Razorpay({
+          key: sub.key_id,
+          subscription_id: sub.subscription_id,
+          name: sub.name,
+          description: sub.description,
+          prefill: sub.prefill,
+          notes: sub.notes,
+          theme: { color: "#e0237f" },
+          handler: (r) => resolve(r),
+          modal: { ondismiss: () => resolve(null) },
+        });
+        rz.on("payment.failed", (r) => {
+          statusEl.className = "pay-status error";
+          statusEl.textContent = `Autopay setup failed: ${r.error?.description || "please try again"}.`;
+        });
+        rz.open();
+      });
+      if (!resp) {
+        statusEl.textContent = "Autopay setup cancelled.";
+        return;
+      }
+      statusEl.textContent = "Confirming autopay…";
+      result = await api("/api/billing/autopay/verify", { method: "POST", body: { ...resp, ref: sub.ref } });
+    }
+    state.me = result.user;
+    state.autopay = result.subscription;
+    renderAccountArea();
+    updateBanner();
+    statusEl.className = "pay-status ok";
+    statusEl.textContent = state.me.has_access
+      ? `Autopay is on! Your pass is active until ${formatDate(state.me.access_until)}.`
+      : "Autopay is on! Your pass will switch on within a few minutes.";
+    setTimeout(returnToNext, 2200);
+  } catch (err) {
+    if (err.redirected) return;
+    statusEl.className = "pay-status error";
+    statusEl.textContent = err.message;
+  } finally {
+    button.disabled = false;
+  }
 }
 
 function loadRazorpay() {
@@ -310,7 +410,12 @@ export async function accountView() {
   await refreshMe();
   const me = state.me;
   if (!me) return goAfter("#/login");
-  const payments = await api("/api/billing/history").catch(() => []);
+  const [payments, autoInfo] = await Promise.all([
+    api("/api/billing/history").catch(() => []),
+    api("/api/billing/autopay").catch(() => ({ mode: "off" })),
+  ]);
+  const sub = autoInfo.subscription;
+  state.autopay = sub;
   const passText = me.is_admin
     ? "Admin: full access"
     : me.has_access
@@ -324,6 +429,19 @@ export async function accountView() {
         <div><span class="hint">Email</span><strong>${esc(me.email)}</strong></div>
         <div><span class="hint">Pass</span><strong class="${me.has_access ? "ok" : ""}">${passText}</strong></div>
       </div>
+      ${autoInfo.mode === "off" ? "" : `
+      <h2>Autopay</h2>
+      <div class="account-card">
+        <div><span class="hint">Status</span><strong class="${sub && sub.on ? "ok" : ""}">${autopayText(sub)}</strong></div>
+        ${sub && sub.on && sub.charge_at ? `<div><span class="hint">Next debit</span><strong>${rupees(sub.price)} on ${formatDate(sub.charge_at)}</strong></div>` : ""}
+      </div>
+      <div class="actions">
+        ${sub && (sub.on || ["halted", "paused"].includes(sub.status))
+          ? `<button class="btn" id="cancel-autopay">Cancel autopay</button>
+             ${autoInfo.mode === "mock" ? `<button class="btn btn-ghost" id="mock-charge">Simulate next debit (test mode)</button>` : ""}`
+          : `<a class="btn" href="#/plans">Turn on autopay</a>`}
+      </div>`}
+      <h2>Pass</h2>
       <div class="actions">
         <a class="btn btn-primary" href="#/plans">${me.has_access ? "Add 15 days" : "Choose a pass"}</a>
         ${me.is_admin ? `<a class="btn" href="#/admin">Admin dashboard</a>` : ""}
@@ -339,6 +457,36 @@ export async function accountView() {
           </tbody></table></div>` : `<p class="hint">No payments yet.</p>`}
     </section>`;
   document.getElementById("logout").addEventListener("click", logout);
+  document.getElementById("cancel-autopay")?.addEventListener("click", async (e) => {
+    if (!confirm("Cancel autopay? No more automatic debits. The days you already paid for stay active.")) return;
+    e.currentTarget.disabled = true;
+    try {
+      await api("/api/billing/autopay/cancel", { method: "POST", body: {} });
+      accountView();
+    } catch (err) {
+      alert(err.message);
+      e.currentTarget.disabled = false;
+    }
+  });
+  document.getElementById("mock-charge")?.addEventListener("click", async () => {
+    await api("/api/billing/autopay/mock-charge", { method: "POST", body: {} });
+    accountView();
+  });
+}
+
+function autopayText(sub) {
+  if (!sub) return "Off";
+  const map = {
+    authenticated: sub.trial ? "On · trial running" : "On · starts soon",
+    active: "On",
+    pending: "Debit failed, Razorpay is retrying",
+    halted: "Stopped: debits kept failing",
+    paused: "Paused",
+    cancelled: "Cancelled",
+    completed: "Completed",
+    expired: "Expired",
+  };
+  return map[sub.status] || sub.status;
 }
 
 export async function adminView() {
@@ -359,6 +507,7 @@ export async function adminView() {
         ${tile("Active passes", s.active_passes)}
         ${tile("Revenue (24h)", `${rupees(s.revenue_24h)} · ${s.paid_24h} paid`)}
         ${tile("Revenue (all time)", `${rupees(s.revenue)} · ${s.paid_count} paid`)}
+        ${tile("Autopay on", s.autopay_on)}
         ${tile("Stories", s.stories)}
       </div>
       <h2>Recent payments</h2>

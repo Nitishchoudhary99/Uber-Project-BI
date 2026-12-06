@@ -2,7 +2,7 @@
 
 *Sapne jo film ban jaayein.* Ek line ka idea likho → AI script likhta hai → har scene ki cinematic image banata hai → narrator bolta hai → **background music** bajta hai → app use **movie ki tarah** chalata hai (slow zoom/pan, crossfade, subtitles). Video file bhi browser me hi ban jaati hai (MP4/WebM download, music ke saath).
 
-**Features:** login/signup (email + password, password reset) · **Razorpay passes: ₹1 = 1 din trial, phir ₹299 = 15 din** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana (English/Hindi, 7 visual styles, 3–10 scenes) · AI ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
+**Features:** login/signup (email + password, password reset) · **Razorpay passes: ₹1 = 1 din trial, phir ₹299 = 15 din — ek baar ka payment ya Autopay (har 15 din apne aap debit)** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana (English/Hindi, 7 visual styles, 3–10 scenes) · AI ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
 
 Sab kuch **Cloudflare free plan** pe chalta hai:
 
@@ -82,7 +82,7 @@ npm run deploy        # URL milega: https://sapnareel.<aapka-naam>.workers.dev
 
 ### Plans aur price badalna
 
-`src/billing.js` me `PLANS`:
+`src/access.js` me `PLANS` (ek baar ke pass aur autopay dono yahi price use karte hain):
 
 ```js
 trial:  { label: "1-day trial", paise: 100,   days: 1,  once: true },   // ₹1, ek account pe ek baar
@@ -90,7 +90,34 @@ pass15: { label: "15-day pass", paise: 29900, days: 15, once: false },  // ₹29
 ```
 
 - Price **final** hai (GST alag nahi joda jaata). GST registered ho to apne CA se pooch lo ki price GST-inclusive rakhna hai ya upar se jodna hai.
-- **Auto-debit nahi hai:** trial ke 1 din baad pass band ho jaata hai aur app user ko "₹299 me 15 din continue karo" dikhata hai (banner + plans page). Pass khatam hone se 2 din pehle "renew" reminder bhi aata hai. Pehle renew karne par bache hue din nahi katte, naye din upar jud jaate hain. Har 15 din apne aap paisa katna (UPI Autopay/e-mandate) Razorpay Subscriptions se ho sakta hai, par uske liye Razorpay se Subscriptions feature activate karwana padta hai.
+- **Ek baar ka pass:** trial ke 1 din baad pass band ho jaata hai aur app user ko "₹299 me 15 din continue karo" dikhata hai (banner + plans page). Pass khatam hone se 2 din pehle "renew" reminder bhi aata hai. Pehle renew karne par bache hue din nahi katte, naye din upar jud jaate hain.
+- **Autopay:** neeche dekho.
+
+### Autopay (har 15 din apne aap ₹299)
+
+Plans page pe sabse pehla card **"Start ₹1 trial with autopay"** hai:
+
+| User | Aaj | Phir |
+|---|---|---|
+| Naya (trial nahi liya) | ₹1 (1 din trial) + autopay mandate | 24 ghante baad ₹299, phir har 15 din ₹299 |
+| Trial le chuka, pass chal raha hai | sirf mandate (Razorpay ka chhota refundable check ho sakta hai) | pass khatam hote hi ₹299, phir har 15 din |
+| Trial le chuka, koi pass nahi | ₹299 | har 15 din ₹299 |
+
+- Har successful debit = +15 din. User account page se ek tap me **Cancel autopay** kar sakta hai; jitne din ka paisa diya hai wo chalte rehte hain.
+- Debit fail ho to Razorpay retry karta hai; app banner dikhata hai "Autopay could not debit…" aur user ek baar ka pass le sakta hai.
+- Account page pe autopay status + agla debit date, admin dashboard pe "Autopay on" count.
+
+**Setup (ek baar):**
+1. Razorpay Dashboard me **Subscriptions** product chalu karwao (Dashboard → Subscriptions; zaroorat ho to Razorpay support se activate karwana padta hai). UPI Autopay / e-mandate ke liye bhi account pe activation chahiye.
+2. Autopay ke liye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET` dono chahiye (sirf webhook-secret se nahi chalega).
+3. Webhook me ye events bhi tick karo: `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed` (same URL `/api/billing/webhook`).
+4. Razorpay **plan** (daily, interval 15, ₹299) app pehli baar khud bana leta hai aur D1 me yaad rakhta hai. Dashboard me khud banaya ho to uski id `RAZORPAY_PLAN_ID` var me daal do. Price badaloge to naya plan apne aap banega (purane subscribers purane plan pe rahenge).
+
+**Test mode me zaroor check karo** (main yahan asli Razorpay se test nahi kar paya):
+- ₹1 trial "addon" mandate ke saath kat raha hai, aur pehla ₹299 24 ghante baad aa raha hai.
+- Webhook aane par account page pe naye din dikh rahe hain.
+
+App har debit ko Razorpay ke payment id se sirf ek baar credit karta hai. Ye credit teen jagah se aa sakta hai: Checkout, webhook, aur subscription ke invoices ki jaanch. Invoices ki jaanch webhook aane par aur account page khulne par (minute me max ek baar) hoti hai. Isliye koi webhook chhoot jaaye to bhi din jud jaate hain.
 
 ### Phone pe
 
@@ -141,9 +168,11 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 
 - `src/index.js` — router + stories API (script, image, voice, storage)
 - `src/auth.js` — signup/login/logout, password reset, sessions, admin check
-- `src/billing.js` — plans, Razorpay order/verify/webhook, account history, admin stats
+- `src/billing.js` — one-time passes, Razorpay order/verify/webhook, account history, admin stats
+- `src/autopay.js` — Autopay (Razorpay Subscriptions): start/verify/cancel, webhook events, invoice check
+- `src/access.js` — plans + prices, pass extend karna, Razorpay API helper
 - `src/util.js` — helpers (HMAC, rate limit, JSON)
-- `schema.sql` — D1 tables (`users`, `payments`, `stories`, `scenes`, `password_resets`, `rate_limits`)
+- `schema.sql` — D1 tables (`users`, `payments`, `subscriptions`, `settings`, `stories`, `scenes`, `password_resets`, `rate_limits`)
 - `public/app.js` — router, Home, Create, Watch
 - `public/account.js` — Login/Signup, Plans + Razorpay Checkout, Account, Admin
 - `public/player.js` — player + video export
@@ -169,6 +198,10 @@ Drive se public users ko video stream karna theek nahi (rate limits, "too many u
 | POST | `/api/billing/verify` | login | Checkout ka result → signature check → pass on |
 | POST | `/api/billing/webhook` | Razorpay | signed webhook → pass on |
 | GET | `/api/billing/status?ref=` / `history` | login | payment status / history |
+| GET | `/api/billing/autopay` | sab | autopay status (trial available, agla debit) |
+| POST | `/api/billing/autopay/start` | login | Razorpay subscription banao → Checkout |
+| POST | `/api/billing/autopay/verify` | login | Checkout signature (`payment_id\|subscription_id`) → trial/pass on |
+| POST | `/api/billing/autopay/cancel` | login | aage ke debits band |
 | GET | `/api/admin/stats` | admin | users, active passes, revenue |
 | GET | `/api/stories` | sab | catalogue (home) |
 | POST | `/api/stories` | pass | `{idea, style, scenes, lang, voice, mood?}` → script |

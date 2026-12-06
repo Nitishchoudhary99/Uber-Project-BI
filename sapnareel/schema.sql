@@ -22,9 +22,35 @@ CREATE TABLE IF NOT EXISTS payments (
   method       TEXT,
   created_at   INTEGER NOT NULL,
   paid_at      INTEGER,
-  access_until INTEGER
+  access_until INTEGER,
+  subscription_id TEXT                      -- Razorpay subscription id, for autopay debits
 );
 CREATE INDEX IF NOT EXISTS idx_payments_user ON payments (user_id, id DESC);
+-- One Razorpay payment is credited once, however it arrives (Checkout, webhook, invoice check).
+CREATE UNIQUE INDEX IF NOT EXISTS idx_payments_payment_id ON payments (payment_id) WHERE payment_id IS NOT NULL;
+
+-- Autopay (Razorpay Subscriptions)
+CREATE TABLE IF NOT EXISTS subscriptions (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  ref        TEXT NOT NULL UNIQUE,          -- our id, also in Razorpay notes.ref
+  user_id    INTEGER NOT NULL REFERENCES users(id),
+  rzp_id     TEXT NOT NULL UNIQUE,          -- sub_...
+  trial      INTEGER NOT NULL DEFAULT 0,    -- started with the Rs 1 trial addon
+  status     TEXT NOT NULL,                 -- created | authenticated | active | pending | halted | cancelled | completed | ...
+  start_at   INTEGER,                       -- ms; first Rs 299 debit
+  charge_at  INTEGER,                       -- ms; next debit (from Razorpay)
+  created_at INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL,
+  synced_at  INTEGER,
+  ended_at   INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_subscriptions_user ON subscriptions (user_id, id DESC);
+
+-- Small key/value store (e.g. the Razorpay plan id created for autopay)
+CREATE TABLE IF NOT EXISTS settings (
+  k TEXT PRIMARY KEY,
+  v TEXT NOT NULL
+);
 CREATE INDEX IF NOT EXISTS idx_payments_order ON payments (order_id);
 
 CREATE TABLE IF NOT EXISTS password_resets (

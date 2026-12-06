@@ -1,0 +1,39 @@
+// Shared by one-time passes (billing.js) and autopay (autopay.js).
+import { httpError } from "./util.js";
+
+export const PRODUCT = "sapnareel"; // Razorpay notes.product: keeps this app's payments apart from SmartTrader's
+export const DAY_MS = 864e5;
+
+export const PLANS = {
+  trial: { label: "1-day trial", paise: 100, days: 1, once: true },
+  pass15: { label: "15-day pass", paise: 29900, days: 15, once: false },
+};
+
+/** Adds `days` to the user's pass (from now, or from the end of the current pass). Returns the updated user. */
+export async function extendAccess(env, userId, days, isTrial) {
+  return env.DB.prepare(
+    `UPDATE users
+        SET access_until = MAX(access_until, ?) + ?,
+            trial_used = CASE WHEN ? THEN 1 ELSE trial_used END
+      WHERE id = ? RETURNING *`
+  ).bind(Date.now(), days * DAY_MS, isTrial ? 1 : 0, userId).first();
+}
+
+/** Calls the Razorpay REST API with the key id + secret. Returns { ok, status, data }. */
+export async function rzpApi(env, method, path, body) {
+  let res;
+  try {
+    res = await fetch(`https://api.razorpay.com/v1${path}`, {
+      method,
+      headers: {
+        "content-type": "application/json",
+        authorization: `Basic ${btoa(`${env.RAZORPAY_KEY_ID}:${env.RAZORPAY_KEY_SECRET}`)}`,
+      },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw httpError(502, "Could not reach Razorpay. Please try again.");
+  }
+  const data = await res.json().catch(() => ({}));
+  return { ok: res.ok, status: res.status, data };
+}
