@@ -59,6 +59,9 @@ npx wrangler secret put GDRIVE_CLIENT_SECRET
 npx wrangler secret put ADMIN_PHONES             # optional: admin mobile number(s), comma se alag (phone login ke liye)
 ```
 
+**Sab set hua ya nahi:** admin login karke `https://sapnareel.docbrisk.com/#/setup` kholo — har cheez ✓ / ✗ ke saath
+dikhti hai aur kya missing hai (jab tak koi admin set nahi, koi bhi logged-in user ye page dekh sakta hai).
+
 ### Apni details (Cloudflare dashboard → sapnareel → Settings → Variables and Secrets, type *Text*)
 
 - `ADMIN_EMAILS` / `ADMIN_PHONES` (secrets, upar dekho): aapka email / mobile → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
@@ -243,6 +246,7 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `public/sw.js` — offline cache
 - `wrangler.jsonc` — Cloudflare bindings + settings
 - `src/login.js` — Google login + email code
+- `src/setup.js` — `#/setup` checklist
 - `src/phone.js` — Firebase phone-OTP token check
 - `public/vendor/` — Firebase web SDK (Apache-2.0), self-hosted
 - `src/migrate.js` + `migrations/` — purane database ko apne aap naya banata hai
@@ -275,6 +279,7 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 
 | Method | Path | Kaun | Kaam |
 |---|---|---|---|
+| GET | `/api/setup` | admin | setup checklist (kya set hai, kya missing; values kabhi nahi) |
 | GET | `/api/auth/google` | sab | Google login (wapas `/api/auth/google/callback` → `#/signed-in/new\|ok`) |
 | POST | `/api/auth/otp/send` / `otp/verify` | sab | `{email}` / `{email, code, name?}` — email code login |
 | POST | `/api/auth/phone` | sab | `{id_token, name?}` — Firebase OTP ke baad; naye number pe pehle `{need_name:true}` |

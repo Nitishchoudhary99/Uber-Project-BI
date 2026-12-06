@@ -11,6 +11,7 @@
 
 import { json, httpError, isMock, clamp, readJson } from "./util.js";
 import { ensureSchema } from "./migrate.js";
+import { setupStatus } from "./setup.js";
 import { routeLogin, googleLoginReady, emailOtpReady } from "./login.js";
 import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { firebaseConfig } from "./phone.js";
@@ -82,6 +83,7 @@ async function routeApi(request, env, url) {
       business_address: env.BUSINESS_ADDRESS || "",
     });
   }
+  if (method === "GET" && url.pathname === "/api/setup") return setupStatus(request, env);
   if (parts[1] !== "stories") throw httpError(404, "Not found");
 
   // Browsing the catalogue is open to everyone; watching and creating need an active pass.

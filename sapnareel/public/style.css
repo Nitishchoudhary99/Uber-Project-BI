@@ -244,3 +244,12 @@ th { color: var(--muted); font-weight: 600; }
 .or::before, .or::after { content: ""; flex: 1; height: 1px; background: #2c2c3a; }
 .auth > .form-error { margin-bottom: 14px; }
 .auth-switch a { white-space: nowrap; }
+
+/* Setup checklist */
+.checklist { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 10px; }
+.check { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; background: var(--surface); }
+.check .mark { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.check.ok .mark { background: #1f7a4a; color: #fff; }
+.check.todo .mark { background: var(--danger); color: #fff; }
+.check.opt .mark { background: #3a3a4a; color: var(--muted); }
+.check code { font-size: 12px; background: #2c2c3a; padding: 1px 5px; border-radius: 4px; }

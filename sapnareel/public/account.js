@@ -778,6 +778,7 @@ export async function adminView(message) {
   app().innerHTML = `
     <section class="account">
       <h1>Admin dashboard</h1>
+      <p><a href="#/setup">Setup checklist</a> — what is set up and what is still missing</p>
       <div class="tiles">
         ${tile("Users", s.users)}
         ${tile("Active passes", s.active_passes)}
@@ -856,4 +857,35 @@ function bindDrive() {
     await api("/api/admin/drive/disconnect", { method: "POST", body: {} });
     location.hash = "#/admin";
   });
+}
+
+// ---------- Setup checklist (#/setup) ----------
+
+export async function setupView() {
+  app().innerHTML = `<p class="hint">Loading…</p>`;
+  let s;
+  try {
+    s = await api("/api/setup");
+  } catch (err) {
+    if (!err.redirected) app().innerHTML = `<div class="empty"><h1>Setup checklist</h1><p>${esc(err.message)}</p></div>`;
+    return;
+  }
+  const groups = [...new Set(s.items.map((i) => i.group))];
+  const row = (i) => `
+    <li class="check ${i.done ? "ok" : i.optional ? "opt" : "todo"}">
+      <span class="mark" aria-hidden="true">${i.done ? "✓" : i.optional ? "–" : "✗"}</span>
+      <div>
+        <strong>${esc(i.label)}</strong>${i.optional && !i.done ? ` <span class="hint small">(optional)</span>` : ""}
+        ${i.done ? (i.note && (i.always || /^Using/.test(i.note)) ? `<div class="hint small">${esc(i.note)}</div>` : "") : `
+          <div class="hint small">Missing: ${i.missing.map((m) => `<code>${esc(m)}</code>`).join(", ")}</div>
+          ${i.note ? `<div class="hint small">${esc(i.note)}</div>` : ""}`}
+      </div>
+    </li>`;
+  app().innerHTML = `
+    <section class="account">
+      <h1>Setup checklist</h1>
+      <p class="hint">${s.ready ? "Everything needed is in place." : "Add the missing items in Cloudflare → Workers &amp; Pages → sapnareel → Settings → Variables and Secrets, then reload this page."}</p>
+      ${groups.map((g) => `<h2>${esc(g)}</h2><ul class="checklist">${s.items.filter((i) => i.group === g).map(row).join("")}</ul>`).join("")}
+      <p><a class="btn" href="#/admin">Admin dashboard</a></p>
+    </section>`;
 }

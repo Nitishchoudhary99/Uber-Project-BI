@@ -11,7 +11,7 @@ import { state, api, app, esc, mediaUrl, goAfter } from "/lib.js";
 import { MOODS } from "/music.js";
 import { Player, exportStory } from "/player.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
-import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView } from "/account.js";
+import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
 let activePlayer = null;
 
@@ -71,6 +71,7 @@ function route() {
     plans: plansView,
     account: accountView,
     admin: () => adminView(id),
+    setup: setupView,
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };
   (views[section] || homeView)();
