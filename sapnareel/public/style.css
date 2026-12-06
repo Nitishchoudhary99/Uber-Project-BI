@@ -253,3 +253,6 @@ th { color: var(--muted); font-weight: 600; }
 .check.todo .mark { background: var(--danger); color: #fff; }
 .check.opt .mark { background: #3a3a4a; color: var(--muted); }
 .check code { font-size: 12px; background: #2c2c3a; padding: 1px 5px; border-radius: 4px; }
+
+/* Story video from Google Drive */
+.video-player video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }

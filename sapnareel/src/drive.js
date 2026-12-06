@@ -9,6 +9,9 @@
 // Once connected:
 //   - new pictures / narration are uploaded to Drive (folder "SapnaReel/media") and served through
 //     this Worker; Cloudflare's edge cache keeps a copy, so Drive is read about once per file per region.
+//   - story videos (recorded in the browser) are uploaded to the same folder in chunks;
+//   - files saved before Drive was connected are moved in ("Move to Drive" on #/admin, and a few
+//     every day from the cron);
 //   - every day (cron in wrangler.jsonc) the database is saved as JSON to "SapnaReel/backups"
 //     (the last 30 are kept). "Back up now" on #/admin does the same.
 // The refresh token is stored in D1, encrypted with a key derived from SESSION_SECRET.
@@ -52,6 +55,7 @@ export async function routeDrive(request, env, path, ctx) {
   if (m === "GET" && path === "/api/admin/drive/connect") return connect(request, env, user);
   if (m === "POST" && path === "/api/admin/drive/backup") return json(await backup(env, { force: true }));
   if (m === "POST" && path === "/api/admin/drive/disconnect") return disconnect(env);
+  if (m === "POST" && path === "/api/admin/drive/move") return json(await moveMediaToDrive(env, 25));
   throw httpError(404, "Not found");
 }
 
@@ -61,6 +65,7 @@ async function status(env) {
   const files = connected
     ? await env.DB.prepare("SELECT COUNT(*) AS n, COALESCE(SUM(size), 0) AS bytes FROM drive_files").first()
     : { n: 0, bytes: 0 };
+  const local = await env.DB.prepare("SELECT COUNT(*) AS n FROM media").first();
   return {
     configured: driveConfigured(env),
     connected,
@@ -71,6 +76,7 @@ async function status(env) {
     last_error: s.drive_last_error || null,
     media_files: files.n,
     media_bytes: files.bytes,
+    not_in_drive: local.n,
   };
 }
 
@@ -340,4 +346,92 @@ async function decrypt(env, b64) {
   const all = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
   const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: all.slice(0, 12) }, await aesKey(env), all.slice(12));
   return new TextDecoder().decode(pt);
+}
+
+// ---------- Story videos (big files, uploaded in chunks) ----------
+//
+// The browser records the story as a video and sends it in chunks (each a multiple of 256 KiB)
+// to the Worker, which passes them on to a Drive "resumable upload" session. The session URL
+// stays on the server.
+
+export const VIDEO_MAX_BYTES = 300 * 1024 * 1024;
+
+/** Starts a Drive upload session for `key`; returns its URL. */
+export async function driveStartUpload(env, key, type, size) {
+  const folder = await getSetting(env, "drive_media");
+  const res = await driveFetch(env, "POST", `${g(env).upload}/files?uploadType=resumable&fields=id,size,mimeType,parents`, {
+    headers: {
+      "content-type": "application/json; charset=UTF-8",
+      "x-upload-content-type": type,
+      "x-upload-content-length": String(size),
+    },
+    body: JSON.stringify({ name: key.replace(/\//g, "_"), parents: [folder], mimeType: type }),
+  });
+  const url = res.headers.get("location");
+  if (!res.ok || !url) throw httpError(502, `Could not start the upload to Google Drive (${res.status}).`);
+  return url;
+}
+
+/**
+ * Sends one chunk. Returns { done: false, next } while more is expected, or
+ * { done: true, file } with the Drive file once the last byte is in.
+ */
+export async function driveUploadChunk(env, sessionUrl, bytes, start, total) {
+  const end = start + bytes.byteLength - 1;
+  const res = await driveFetch(env, "PUT", sessionUrl, {
+    headers: { "content-range": `bytes ${start}-${end}/${total}` },
+    body: bytes,
+  });
+  if (res.status === 308) {
+    const got = /bytes=0-(\d+)/.exec(res.headers.get("range") || "");
+    return { done: false, next: got ? Number(got[1]) + 1 : 0 };
+  }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}).`);
+  return { done: true, file: data };
+}
+
+/** Records an uploaded Drive file as `key` (replacing an older one). */
+export async function driveRemember(env, key, fileId, type, size) {
+  const old = await env.DB.prepare("SELECT file_id FROM drive_files WHERE key = ?").bind(key).first();
+  await env.DB.prepare(
+    `INSERT INTO drive_files (key, file_id, type, size, created_at) VALUES (?, ?, ?, ?, ?)
+     ON CONFLICT (key) DO UPDATE SET file_id = excluded.file_id, type = excluded.type, size = excluded.size, created_at = excluded.created_at`
+  ).bind(key, fileId, type, size, Date.now()).run();
+  if (old && old.file_id !== fileId) await driveFetch(env, "DELETE", `${g(env).api}/files/${old.file_id}`).catch(() => null);
+}
+
+/** Streams `key` from Drive, passing a byte range through (video seeking); null when not in Drive. */
+export async function driveStream(env, key, range) {
+  const row = await env.DB.prepare("SELECT file_id, type, size FROM drive_files WHERE key = ?").bind(key).first();
+  if (!row) return null;
+  const res = await driveFetch(env, "GET", `${g(env).api}/files/${row.file_id}?alt=media`, range ? { headers: { range } } : {});
+  if (res.status === 404) return null;
+  if (res.status === 416) {
+    return new Response(null, { status: 416, headers: { "content-range": `bytes */${row.size}` } });
+  }
+  if (!res.ok) throw httpError(502, "Could not load this video from Google Drive.");
+  const headers = new Headers({
+    "content-type": row.type,
+    "accept-ranges": "bytes",
+    "cache-control": "public, max-age=86400",
+  });
+  for (const h of ["content-length", "content-range"]) if (res.headers.get(h)) headers.set(h, res.headers.get(h));
+  return new Response(res.body, { status: res.status === 206 ? 206 : 200, headers });
+}
+
+// ---------- Moving older files into Drive ----------
+
+/** Moves up to `limit` files from the D1 `media` table into Drive. Returns { moved, left }. */
+export async function moveMediaToDrive(env, limit = 25) {
+  if (!(await driveReady(env))) return { moved: 0, left: null, skipped: "Drive is not connected" };
+  const { results } = await env.DB.prepare("SELECT key, type, data FROM media ORDER BY created_at LIMIT ?").bind(limit).all();
+  let moved = 0;
+  for (const row of results) {
+    await drivePut(env, row.key, new Uint8Array(row.data), row.type);
+    await env.DB.prepare("DELETE FROM media WHERE key = ?").bind(row.key).run();
+    moved++;
+  }
+  const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM media").first();
+  return { moved, left: n };
 }

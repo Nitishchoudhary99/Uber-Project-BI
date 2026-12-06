@@ -247,6 +247,7 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `wrangler.jsonc` — Cloudflare bindings + settings
 - `src/login.js` — Google login + email code
 - `src/setup.js` — `#/setup` checklist
+- `src/video.js` — story video → Google Drive (chunked upload)
 - `src/phone.js` — Firebase phone-OTP token check
 - `public/vendor/` — Firebase web SDK (Apache-2.0), self-hosted
 - `src/migrate.js` + `migrations/` — purane database ko apne aap naya banata hai
@@ -254,9 +255,17 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 ## Google Drive (aapka Google One / AI Pro storage)
 
 Drive connect karne par:
+- **Story ki video file** (MP4/WebM, 720p) Drive me `SapnaReel/media` me save hoti hai: story banane wala
+  (ya admin) story page pe **🎬 Save as video in Google Drive** dabata hai (story banne ke baad bhi ye
+  button aata hai). Browser story ko video me record karta hai (story jitna time, tab khula rakhna), phir
+  8 MB ke tukdon me Worker ke through Drive me upload hota hai. Uske baad **sab log wahi video Drive se
+  dekhte hain** (seek bhi chalta hai) aur **⬇ Download video** bhi Drive wali file deta hai.
+  ~1 minute ki story ≈ 10–20 MB. Story delete karo to Drive se video bhi hat jaati hai.
 - **Nayi stories ki pictures + awaaz** aapke Drive me `SapnaReel/media` folder me save hoti hain. App unhe Worker ke through dikhata hai, aur Cloudflare ka edge cache copy rakhta hai, isliye Drive se har file ek region me lagbhag ek hi baar padhi jaati hai.
 - **Roz database ka backup** (users, payments, autopay, stories) JSON file ban kar `SapnaReel/backups` me jaata hai (roz 07:47 IST, last 30 rakhe jaate hain). Admin page pe **Back up now** button bhi hai.
-- Drive connect nahi hai ya upload fail ho jaaye, to file D1 me save hoti hai, app rukta nahi. R2 bind karoge to R2 sabse pehle use hoga.
+- Drive connect nahi hai ya upload fail ho jaaye, to picture/awaaz D1 me save hoti hai, app rukta nahi. Aisi purani
+  files admin page ke **Move … older files to Drive** button se (aur roz cron se 40-40 karke) Drive me chali jaati hain.
+  R2 bind karoge to R2 sabse pehle use hoga. Video sirf Drive me save hoti hai.
 - Users ka login/payment data hamesha D1 me hi rehta hai. Drive database nahi hai, sirf files rakhta hai.
 - Permission sirf `drive.file` hai: app sirf apni banayi files dekh sakta hai, aapki baaki Drive nahi.
 - Backup me password hash aur emails hote hain; `SapnaReel` folder kisi ke saath share mat karna.
@@ -279,6 +288,10 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 
 | Method | Path | Kaun | Kaam |
 |---|---|---|---|
+| POST | `/api/stories/:id/video/start` | owner/admin | `{type, size}` → Drive upload shuru |
+| PUT | `/api/stories/:id/video/chunk?start=N` | owner/admin | video ka 8 MB tukda → Drive |
+| GET | `/media/:id/video.mp4` | sab | video Drive se stream (Range/seek; `?download=1`) |
+| POST | `/api/admin/drive/move` | admin | D1 ki purani files Drive me (25 per call) |
 | GET | `/api/setup` | admin | setup checklist (kya set hai, kya missing; values kabhi nahi) |
 | GET | `/api/auth/google` | sab | Google login (wapas `/api/auth/google/callback` → `#/signed-in/new\|ok`) |
 | POST | `/api/auth/otp/send` / `otp/verify` | sab | `{email}` / `{email, code, name?}` — email code login |

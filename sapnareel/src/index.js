@@ -17,7 +17,8 @@ import { routeAuth, currentUser, requireAccess, isAdmin, hasAccess } from "./aut
 import { firebaseConfig } from "./phone.js";
 import { routeBilling, paymentsMode } from "./billing.js";
 import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
-import { routeDrive, backup } from "./drive.js";
+import { routeDrive, backup, moveMediaToDrive, driveReady } from "./drive.js";
+import { startVideo, videoChunk } from "./video.js";
 
 // Script writers, tried in order: Llama 4 Scout (good stories, cheaper output), then Llama 3.3.
 const TEXT_MODELS = ["@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -61,7 +62,10 @@ export default {
 
   // Cron (wrangler.jsonc "triggers"): daily database backup to Google Drive, when connected.
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(backup(env).then((r) => console.log("drive backup:", JSON.stringify(r))));
+    ctx.waitUntil((async () => {
+      console.log("drive backup:", JSON.stringify(await backup(env)));
+      console.log("move to drive:", JSON.stringify(await moveMediaToDrive(env, 40).catch((e) => ({ error: e.message }))));
+    })());
   },
 };
 
@@ -77,6 +81,7 @@ async function routeApi(request, env, url) {
       firebase: firebaseConfig(env),
       google_login: googleLoginReady(env),
       email_otp: emailOtpReady(env),
+      drive_video: await driveReady(env).catch(() => false),
       business_name: env.BUSINESS_NAME || "",
       support_email: env.SUPPORT_EMAIL || "",
       support_phone: env.SUPPORT_PHONE || "",
@@ -101,6 +106,10 @@ async function routeApi(request, env, url) {
     const user = await requireAccess(env, request);
     await requireOwner(env, id, user);
     return finishStory(env, id);
+  } else if (parts[3] === "video" && parts.length === 5 && ((method === "POST" && parts[4] === "start") || (method === "PUT" && parts[4] === "chunk"))) {
+    const user = await requireAccess(env, request);
+    await requireOwner(env, id, user);
+    return parts[4] === "start" ? startVideo(request, env, id) : videoChunk(request, env, id, url);
   } else if (method === "POST" && parts[3] === "scenes" && parts[5] === "render" && parts.length === 6) {
     const user = await requireAccess(env, request);
     await requireOwner(env, id, user);
@@ -284,6 +293,7 @@ async function deleteStory(env, id, user) {
   await deleteMediaPrefix(env, `${id}/`);
   await env.DB.batch([
     env.DB.prepare("DELETE FROM scenes WHERE story_id = ?").bind(id),
+    env.DB.prepare("DELETE FROM video_uploads WHERE story_id = ?").bind(id),
     env.DB.prepare("DELETE FROM stories WHERE id = ?").bind(id),
   ]);
   return json({ deleted: id });

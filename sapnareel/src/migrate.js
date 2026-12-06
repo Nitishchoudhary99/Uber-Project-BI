@@ -5,7 +5,7 @@ let ready = null;
 
 export function ensureSchema(env) {
   if (!ready) {
-    ready = Promise.all([phoneLogin(env), emailOtps(env)]).catch((err) => {
+    ready = Promise.all([phoneLogin(env), emailOtps(env), storyVideos(env)]).catch((err) => {
       ready = null; // try again on the next request
       throw err;
     });
@@ -54,5 +54,29 @@ async function emailOtps(env) {
   expires_at INTEGER NOT NULL,
   tries      INTEGER NOT NULL DEFAULT 0,
   sent_at    INTEGER NOT NULL
+)`).run();
+}
+
+// Dec 2026: story videos in Google Drive (src/video.js).
+async function storyVideos(env) {
+  const cols = await env.DB.prepare("SELECT name FROM pragma_table_info('stories')").all();
+  const names = (cols.results || []).map((c) => c.name);
+  if (names.length && !names.includes("video_key")) {
+    await env.DB.batch(["video_key TEXT", "video_type TEXT", "video_size INTEGER"].map((c) =>
+      env.DB.prepare(`ALTER TABLE stories ADD COLUMN ${c}`)))
+      .catch(async (err) => {
+        // Another instance may have added them at the same moment.
+        const again = await env.DB.prepare("SELECT name FROM pragma_table_info('stories') WHERE name = 'video_key'").first();
+        if (!again) throw err;
+      });
+  }
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS video_uploads (
+  story_id    TEXT PRIMARY KEY,
+  video_key   TEXT NOT NULL,
+  session_url TEXT NOT NULL,
+  type        TEXT NOT NULL,
+  size        INTEGER NOT NULL,
+  next        INTEGER NOT NULL DEFAULT 0,
+  created_at  INTEGER NOT NULL
 )`).run();
 }

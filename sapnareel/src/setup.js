@@ -39,8 +39,8 @@ export async function setupStatus(request, env) {
       { note: "Text variables. Razorpay checks these pages before going live." }),
 
     item("Storage", "Google Drive client", driveConfigured(env) ? [] : missing("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET"),
-      { note: `Same client; redirect URI https://${host}/api/admin/drive/callback`, optional: true, always: true }),
-    item("Storage", "Google Drive connected", (await setting("drive_refresh_token")) ? [] : ["Connect Google Drive on #/admin"], { optional: true }),
+      { note: `Same client; redirect URI https://${host}/api/admin/drive/callback`, always: true }),
+    item("Storage", "Google Drive connected (story videos, pictures, backups)", (await setting("drive_refresh_token")) ? [] : ["Connect Google Drive on #/admin"]),
   ];
   return json({ mock: isMock(env), items, ready: items.every((i) => i.done || i.optional) });
 }

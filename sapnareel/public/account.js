@@ -808,13 +808,13 @@ function driveSection(d, message) {
     try {
       text = decodeURIComponent(message);
     } catch {}
-    const ok = text === "connected" || text.startsWith("Backup saved");
+    const ok = text === "connected" || text.startsWith("Backup saved") || text.startsWith("Moved ");
     note = `<p class="pay-status ${ok ? "ok" : "error"}">${text === "connected" ? "Google Drive is connected ✓" : esc(text)}</p>`;
   }
   const size = (b) => (b > 1e9 ? `${(b / 1e9).toFixed(1)} GB` : `${(b / 1e6).toFixed(1)} MB`);
   if (!d.configured) {
     return `<h2>Google Drive</h2>${note}
-      <p class="hint">Save story pictures and daily database backups in your Google Drive. Add the secrets
+      <p class="hint">Save story videos, pictures and daily database backups in your Google Drive. Add the secrets
       <code>GDRIVE_CLIENT_ID</code> and <code>GDRIVE_CLIENT_SECRET</code> first (the same Google client as SmartTrader ERP; see README → Google Drive).</p>`;
   }
   if (!d.connected) {
@@ -827,20 +827,43 @@ function driveSection(d, message) {
       <div><span class="hint">Account</span><strong class="ok">${esc(d.email || "Connected")}</strong></div>
       <div><span class="hint">Story files in Drive</span><strong>${d.media_files} · ${size(d.media_bytes)}</strong></div>
       <div><span class="hint">Last backup</span><strong>${d.last_backup ? formatDate(d.last_backup) : "Not yet"}</strong></div>
+      ${d.not_in_drive ? `<div><span class="hint">Older files not in Drive yet</span><strong id="drive-left">${d.not_in_drive}</strong></div>` : ""}
     </div>
     ${d.last_error ? `<p class="pay-status error">${esc(d.last_error)}</p>` : ""}
     <p class="pay-status" id="drive-status" role="status"></p>
     <div class="actions">
       ${d.folder_url ? `<a class="btn" href="${esc(d.folder_url)}" target="_blank" rel="noopener">Open folder in Drive</a>` : ""}
-      <button class="btn btn-primary" id="drive-backup">Back up now</button>
+      ${d.not_in_drive ? `<button class="btn btn-primary" id="drive-move">Move ${d.not_in_drive} older files to Drive</button>` : ""}
+      <button class="btn${d.not_in_drive ? "" : " btn-primary"}" id="drive-backup">Back up now</button>
       <button class="btn btn-ghost" id="drive-disconnect">Disconnect</button>
     </div>`;
 }
 
 function bindDrive() {
   const statusEl = document.getElementById("drive-status");
+  document.getElementById("drive-move")?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    statusEl.className = "pay-status";
+    let moved = 0;
+    try {
+      // The server moves a few files per call; keep calling until none are left.
+      for (;;) {
+        const r = await api("/api/admin/drive/move", { method: "POST", body: {} });
+        moved += r.moved;
+        statusEl.textContent = `Moved ${moved} files to Google Drive… ${r.left} left`;
+        if (!r.left || !r.moved) break;
+      }
+      location.hash = `#/admin/${encodeURIComponent(`Moved ${moved} files to Google Drive`)}`;
+    } catch (err) {
+      statusEl.className = "pay-status error";
+      statusEl.textContent = `${err.message} (moved ${moved} so far; you can try again)`;
+      btn.disabled = false;
+    }
+  });
   document.getElementById("drive-backup")?.addEventListener("click", async (e) => {
-    e.currentTarget.disabled = true;
+    const btn = e.currentTarget;
+    btn.disabled = true;
     statusEl.className = "pay-status";
     statusEl.textContent = "Backing up…";
     try {
@@ -849,7 +872,7 @@ function bindDrive() {
     } catch (err) {
       statusEl.className = "pay-status error";
       statusEl.textContent = err.message;
-      e.currentTarget.disabled = false;
+      btn.disabled = false;
     }
   });
   document.getElementById("drive-disconnect")?.addEventListener("click", async () => {

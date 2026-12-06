@@ -227,7 +227,7 @@ export async function exportStory(story, button) {
   }
 }
 
-async function renderVideo(story, onStatus, previewHost) {
+export async function renderVideo(story, onStatus, previewHost) {
   if (!("MediaRecorder" in window) || !HTMLCanvasElement.prototype.captureStream) {
     throw new Error("this browser can't record video (try Chrome or Edge)");
   }
@@ -260,7 +260,8 @@ async function renderVideo(story, onStatus, previewHost) {
   if (musicBuffer || buffers.some(Boolean)) dest.stream.getAudioTracks().forEach((t) => stream.addTrack(t));
   const mime = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4", "video/webm;codecs=vp9,opus", "video/webm"]
     .find((m) => MediaRecorder.isTypeSupported(m));
-  const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 5_000_000 });
+  // 2.5 Mbit/s is plenty for 720p pictures that move slowly, and keeps uploads to Drive small.
+  const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 2_500_000 });
   const chunks = [];
   rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
   const stopped = new Promise((r) => { rec.onstop = r; });
@@ -413,4 +414,43 @@ function wrapLines(ctx, text, maxWidth) {
   }
   if (line) lines.push(line);
   return lines;
+}
+
+// ---------- Save the video to Google Drive (through our server) ----------
+
+/** Records the story and uploads it to Drive in chunks. Calls onStatus with progress text. */
+export async function saveVideoToDrive(story, onStatus, previewHost) {
+  const blob = await renderVideo(story, onStatus, previewHost);
+  const type = blob.type || "video/webm";
+  const start = await fetch(`/api/stories/${story.id}/video/start`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ type, size: blob.size }),
+  });
+  const info = await start.json().catch(() => ({}));
+  if (!start.ok) throw new Error(info.error || `Could not start the upload (${start.status}).`);
+
+  let pos = 0;
+  let tries = 0;
+  while (pos < blob.size) {
+    const chunk = blob.slice(pos, Math.min(blob.size, pos + info.chunk_size));
+    onStatus(`Saving to Google Drive… ${Math.round((pos / blob.size) * 100)}% (${(blob.size / 1e6).toFixed(1)} MB)`);
+    let res;
+    let out = {};
+    try {
+      res = await fetch(`/api/stories/${story.id}/video/chunk?start=${pos}`, { method: "PUT", body: chunk });
+      out = await res.json().catch(() => ({}));
+    } catch {
+      res = null; // offline for a moment: try the same chunk again
+    }
+    if (res && (res.ok || res.status === 409) && typeof out.next === "number" && !out.done) {
+      pos = out.next;
+      tries = 0;
+      continue;
+    }
+    if (res?.ok && out.done) return { key: out.video_key, blob };
+    if (++tries > 3) throw new Error(out.error || "The upload to Google Drive stopped. Please try again.");
+    await new Promise((r) => setTimeout(r, 1500 * tries));
+  }
+  throw new Error("The upload ended early. Please try again.");
 }

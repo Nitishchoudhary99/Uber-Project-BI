@@ -3,11 +3,12 @@
 //   2. Google Drive, when an admin connected it (src/drive.js);
 //   3. the D1 table `media` (D1's free 5 GB; one file may be up to ~2 MB, a picture is ~100-300 KB).
 // Reading finds a file wherever it was saved, so switching later only affects new stories.
+// Story videos (src/video.js) live only in Drive and are streamed from there.
 // Files from Drive and D1 are kept in Cloudflare's edge cache (on a custom domain), so each is
 // read from storage about once per region.
 
 import { httpError } from "./util.js";
-import { driveReady, drivePut, driveGet, driveDeletePrefix } from "./drive.js";
+import { driveReady, drivePut, driveGet, driveDeletePrefix, driveStream } from "./drive.js";
 
 const encoder = new TextEncoder();
 
@@ -53,6 +54,15 @@ export async function serveMedia(request, env, key, ctx) {
   if (env.MEDIA) {
     const res = await serveFromR2(request, env, key);
     if (res) return res;
+  }
+  // Story videos are big: streamed from Drive as asked (byte ranges passed through), not buffered.
+  if (/\/video\.(mp4|webm)$/.test(key)) {
+    const res = await driveStream(env, key, request.headers.get("range"));
+    if (!res) throw httpError(404, "Video not found");
+    if (new URL(request.url).searchParams.has("download")) {
+      res.headers.set("content-disposition", `attachment; filename="sapnareel-${key.split("/")[0]}.${key.split(".").pop()}"`);
+    }
+    return res;
   }
   // Edge cache, keyed by the plain URL (no Range), holds full 200 responses.
   const cache = typeof caches !== "undefined" ? caches.default : null;

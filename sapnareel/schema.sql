@@ -88,6 +88,9 @@ CREATE TABLE IF NOT EXISTS stories (
   mood        TEXT NOT NULL DEFAULT 'calm', -- background music mood, see public/music.js
   status      TEXT NOT NULL DEFAULT 'draft',-- 'draft' | 'ready'
   cover_key   TEXT,
+  video_key   TEXT,                         -- recorded video in Google Drive (src/video.js)
+  video_type  TEXT,
+  video_size  INTEGER,
   created_at  INTEGER NOT NULL DEFAULT (unixepoch())
 );
 
@@ -120,4 +123,15 @@ CREATE TABLE IF NOT EXISTS drive_files (
   type TEXT NOT NULL,
   size INTEGER NOT NULL,
   created_at INTEGER NOT NULL
+);
+
+-- A story video on its way to Google Drive (src/video.js).
+CREATE TABLE IF NOT EXISTS video_uploads (
+  story_id    TEXT PRIMARY KEY,
+  video_key   TEXT NOT NULL,
+  session_url TEXT NOT NULL,
+  type        TEXT NOT NULL,
+  size        INTEGER NOT NULL,
+  next        INTEGER NOT NULL DEFAULT 0,
+  created_at  INTEGER NOT NULL
 );

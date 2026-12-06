@@ -9,7 +9,7 @@
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (Razorpay needs them)
 import { state, api, app, esc, mediaUrl, goAfter } from "/lib.js";
 import { MOODS } from "/music.js";
-import { Player, exportStory } from "/player.js";
+import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
@@ -55,9 +55,9 @@ function route() {
   }
   updateBanner();
   const path = location.hash.slice(1) || "/";
-  const [, section, id] = path.split("/");
+  const [, section, id, extra] = path.split("/");
   const views = {
-    watch: () => watchView(id),
+    watch: () => watchView(id, extra),
     create: createView,
     login: () => authView("login", id && decodeURIComponent(id)),
     signup: () => authView("signup"),
@@ -288,7 +288,8 @@ async function generate(input, story) {
     status.textContent = "Finishing up…";
     await api(`/api/stories/${story.id}/finish`, { method: "POST" });
     status.textContent = `“${story.title}” is ready!`;
-    actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>`;
+    actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>
+      ${state.config.drive_video ? `<a class="btn" href="#/watch/${story.id}/save">🎬 Save as video in Google Drive</a>` : ""}`;
   } catch (err) {
     if (err.redirected) return;
     errorBox.hidden = false;
@@ -301,7 +302,7 @@ async function generate(input, story) {
 
 // ---------- Watch ----------
 
-async function watchView(id) {
+async function watchView(id, extra) {
   if (!needsAccess()) return;
   app().innerHTML = `<p class="hint">Loading…</p>`;
   let story;
@@ -316,9 +317,13 @@ async function watchView(id) {
   const me = state.me;
   const canDelete = me && (me.is_admin || story.user_id === me.id);
   const hasVoiceAudio = story.scenes.every((s) => s.audio_key);
-  app().innerHTML = `
-    <section class="watch">
-      <div class="player" id="player">
+  const isOwner = me && (me.is_admin || story.user_id === me.id);
+  const canSave = isOwner && state.config.drive_video;
+  const video = story.video_key ? mediaUrl(story.video_key) : null;
+  const playerHtml = video
+    ? `<div class="player video-player"><video id="video" controls playsinline preload="metadata"
+         ${story.cover_key ? `poster="${mediaUrl(story.cover_key)}"` : ""} src="${video}"></video></div>`
+    : `<div class="player" id="player">
         <div class="stage" id="stage">
           <img class="layer" alt="">
           <img class="layer" alt="">
@@ -341,24 +346,53 @@ async function watchView(id) {
         <div class="timeline" id="timeline">
           ${story.scenes.map((s) => `<button aria-label="Scene ${s.idx + 1}" data-i="${s.idx}"></button>`).join("")}
         </div>
-      </div>
+      </div>`;
+  app().innerHTML = `
+    <section class="watch">
+      ${playerHtml}
       <div class="story-info">
         <h1>${esc(story.title)}</h1>
         <p>${story.scenes.length} scenes · ${esc(story.style)} · ${esc(MOODS[story.mood] || "Calm")} music · ${story.lang === "hi" ? "Hindi" : "English"}</p>
         <div class="actions">
-          <button class="btn" id="export">⬇ Download as video</button>
+          ${video
+            ? `<a class="btn" href="${video}?download=1" download>⬇ Download video</a>`
+            : `<button class="btn" id="export">⬇ Download as video</button>`}
+          ${canSave ? `<button class="btn" id="save-drive">🎬 ${video ? "Make the video again" : "Save as video in Google Drive"}</button>` : ""}
           <button class="btn" id="share">↗ Share</button>
           ${canDelete ? `<button class="btn btn-ghost" id="delete">🗑 Delete</button>` : ""}
         </div>
-        <p class="export-status" id="export-status">${hasVoiceAudio ? "" : "Device voice can't be recorded: the video gets music and subtitles, no narration."}</p>
+        <p class="export-status" id="export-status">${video ? `Video saved in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB` : hasVoiceAudio ? "" : "Device voice can't be recorded: the video gets music and subtitles, no narration."}</p>
         <div id="export-preview"></div>
       </div>
     </section>`;
 
-  activePlayer = new Player(story, document.getElementById("player"));
-  document.getElementById("export").addEventListener("click", (e) => exportStory(story, e.currentTarget));
+  if (!video) activePlayer = new Player(story, document.getElementById("player"));
+  document.getElementById("export")?.addEventListener("click", (e) => exportStory(story, e.currentTarget));
+  const saveBtn = document.getElementById("save-drive");
+  saveBtn?.addEventListener("click", () => saveToDrive(story, saveBtn));
+  if (extra === "save" && saveBtn && !video) saveToDrive(story, saveBtn);
   document.getElementById("share").addEventListener("click", () => shareStory(story));
   document.getElementById("delete")?.addEventListener("click", () => deleteStory(story));
+}
+
+/** Records the story as a video in this tab and saves it in Google Drive; then everyone watches that file. */
+async function saveToDrive(story, button) {
+  const status = document.getElementById("export-status");
+  const exportBtn = document.getElementById("export");
+  button.disabled = true;
+  if (exportBtn) exportBtn.disabled = true;
+  // Stop the live player while recording, so the two don't play over each other.
+  if (activePlayer && activePlayer.index >= 0 && !activePlayer.paused) activePlayer.toggle();
+  try {
+    await saveVideoToDrive(story, (msg) => { status.textContent = msg; }, document.getElementById("export-preview"));
+    status.textContent = "Saved in Google Drive.";
+    if (location.hash === `#/watch/${story.id}`) watchView(story.id);
+    else location.hash = `#/watch/${story.id}`;
+  } catch (err) {
+    status.textContent = `Could not save the video: ${err.message}`;
+    button.disabled = false;
+    if (exportBtn) exportBtn.disabled = false;
+  }
 }
 
 async function shareStory(story) {
