@@ -21,9 +21,9 @@ Sab kuch **Cloudflare free plan** pe chalta hai:
 
 | Payments | Razorpay | Setup free; har payment pe ~2% fee |
 
-Narration ab neurons nahi khaati (awaaz phone par banti hai), isliye neurons sirf script + images me lagte hain. Purana andaaza: 6 scenes wali ek story ≈ 600–800 neurons (awaaz ke saath) → free plan me **poore app ke liye roz lagbhag 12–15 stories**. (Ye andaaza hai; asli usage Cloudflare dashboard → Workers AI me dikhega.)
+Narration ab neurons nahi khaati (awaaz phone par banti hai), isliye neurons sirf script + images me lagte hain. Asli usage (6 Dec 2026, Cloudflare analytics): Flux ek picture ≈ 170 neurons, script ≈ 50 neurons, aur purani server-awaaz (Aura) ek scene ≈ 260 neurons. Yaani 6 scenes wali story ab ≈ **1,100 neurons** (pehle Aura ke saath ≈ 2,600) → free plan me roz lagbhag **8–9 stories**. Dhyan do: 10,000 neurons/day poore Cloudflare account ke hain, isliye same account ki doosri apps bhi isi me se khaati hain.
 
-> **Paying users aane par:** free neurons jaldi khatam honge. Cloudflare **Workers Paid ($5/month)** le lo: tab extra AI ~₹0.7 per story padta hai, aur `PBKDF2_ITERATIONS` ko 100000 kar sakte ho. Ek ₹299 pass hi ye kharcha cover kar deta hai.
+> **Users badhne par:** stories sirf admin banata hai, isliye AI ka kharcha users ke saath nahi badhta (dekhna free hai). Roz 8–9 se zyada stories banani hon to Cloudflare **Workers Paid ($5/month)** le lo; tab extra AI ~₹1 per story padta hai, aur `PBKDF2_ITERATIONS` ko 100000 kar sakte ho. Ek ₹299 pass hi ye kharcha cover kar deta hai.
 
 > Paid video models (Kling, LTX, Wan, Seedance…) Workers AI pe hain, lekin per second paise lagte hain. Ye app unke bina "cinematic" feel deta hai. Baad me kisi ek scene ko video model se animate karna ho to `renderScene` me add kar sakte ho.
 
