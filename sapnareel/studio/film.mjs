@@ -1,0 +1,268 @@
+#!/usr/bin/env node
+// KahaniTV Studio: turns a series script (studio/series/*.json) into finished vertical films (1080x1920 MP4),
+// one per episode: AI pictures (Cloudflare Workers AI, Flux 2 klein, with earlier pictures as references so
+// the characters keep their faces), the free AI narration (voice.mjs), slow camera moves, cross-fades,
+// Hindi/English subtitles, a soft music bed, title and end cards, film grain.
+//
+//   CF_ACCOUNT_ID=... CF_API_TOKEN=... node film.mjs series/aakhri-chitthi.json [--episodes 1,2]
+//
+// Needs ffmpeg (with libass) and a Devanagari font such as Noto Sans Devanagari (apt install fonts-noto-core).
+// Everything is kept in studio/.state/, so a re-run only makes what is missing.
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { speak } from "./voice.mjs";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const args = process.argv.slice(2);
+const file = args.find((a) => !a.startsWith("--") && a.endsWith(".json"));
+if (!file) {
+  console.error("Usage: node film.mjs series/<name>.json [--episodes 1,2]");
+  process.exit(2);
+}
+const series = JSON.parse(fs.readFileSync(file, "utf8"));
+const slug = path.basename(file, ".json");
+const pick = args.includes("--episodes") ? args[args.indexOf("--episodes") + 1].split(",").map(Number) : null;
+const STATE = path.join(HERE, ".state");
+const WORK = path.join(STATE, "film", slug);
+fs.mkdirSync(WORK, { recursive: true });
+
+const MODEL = "@cf/black-forest-labs/flux-2-klein-4b";
+const W = 1080, H = 1920, FPS = 30;
+const XF = 0.7; // cross-fade seconds
+const LEAD = 0.6; // picture before the voice starts
+const TAIL = 0.9; // picture after the voice ends (the next cross-fade eats part of it)
+
+const ff = (...a) => execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", ...a], { stdio: ["ignore", "inherit", "inherit"] });
+const sh = (bin, a) => execFileSync(bin, a, { encoding: "utf8" }).trim();
+const pic = (e, s) => path.join(STATE, `${slug}-e${e}-s${s}.jpg`);
+const wav = (e, s) => path.join(STATE, `${slug}-e${e}-s${s}.wav`);
+const secondsOf = (f) => Number(sh("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]));
+
+// ---------- 1. Pictures ----------
+
+async function paint(e, s, scene) {
+  const out = pic(e, s);
+  if (fs.existsSync(out)) return;
+  const refs = (scene.refs || []).map((r) => r.split(".").map(Number)).map(([re, rs]) => pic(re, rs));
+  for (const r of refs) if (!fs.existsSync(r)) throw new Error(`Scene ${e}.${s} needs picture ${r} first.`);
+  const keep = refs.length
+    ? `Keep every person looking exactly like in the reference image${refs.length > 1 ? "s" : ""}: same face, age, hair and clothes. `
+    : "";
+  const prompt = `${keep}${scene.image_prompt}. Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
+    + "main subject well inside the frame, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
+  const form = new FormData();
+  form.append("prompt", prompt);
+  form.append("width", "768");
+  form.append("height", "1344");
+  refs.forEach((r, i) => form.append(`input_image_${i}`, new Blob([fs.readFileSync(r)], { type: "image/jpeg" }), path.basename(r)));
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/ai/run/${MODEL}`, {
+      method: "POST",
+      headers: { authorization: `Bearer ${process.env.CF_API_TOKEN}` },
+      body: form,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.result?.image) {
+      fs.writeFileSync(out, Buffer.from(data.result.image, "base64"));
+      console.log(`  picture ${e}.${s}`);
+      return;
+    }
+    const msg = JSON.stringify(data.errors || data).slice(0, 300);
+    if (/4006|daily free allocation/i.test(msg)) throw new Error("Today's free Workers AI limit is used up; run again after 00:00 UTC (05:30 IST).");
+    if (attempt >= 3) throw new Error(`Picture ${e}.${s} failed (${res.status}): ${msg}`);
+    await new Promise((r) => setTimeout(r, 3000 * attempt));
+  }
+}
+
+// ---------- 2. Film ----------
+
+const assTime = (t) => {
+  const cs = Math.max(0, Math.round(t * 100));
+  const h = Math.floor(cs / 360000), m = Math.floor(cs / 6000) % 60, s = Math.floor(cs / 100) % 60;
+  return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}.${String(cs % 100).padStart(2, "0")}`;
+};
+const assText = (t) => t.replace(/[{}\\]/g, "");
+
+/** Narration cut into short subtitle lines (by clause, then about 7 words), timed by length. */
+function subtitleLines(text, start, seconds) {
+  const clauses = text.replace(/\s+/g, " ").split(/(?<=[,।.!?…])\s+/).filter(Boolean);
+  const lines = [];
+  for (const c of clauses) {
+    const words = c.split(" ");
+    const n = Math.ceil(words.length / 7);
+    const per = Math.ceil(words.length / n);
+    for (let i = 0; i < words.length; i += per) lines.push(words.slice(i, i + per).join(" "));
+  }
+  const weight = (l) => [...l].length + 6; // a little time for every line, plus its length
+  const total = lines.reduce((a, l) => a + weight(l), 0);
+  let t = start;
+  return lines.map((l) => {
+    const d = (seconds * weight(l)) / total;
+    const out = { from: t, to: t + d, text: l.replace(/[,।]$/, "") };
+    t += d;
+    return out;
+  });
+}
+
+function sceneClip(image, seconds, camera, out, { dim = false } = {}) {
+  const n = Math.round(seconds * FPS);
+  const p = `(on/${n})`;
+  const move = {
+    "zoom-in": [`1+0.14*${p}`, "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"],
+    "zoom-out": [`1.14-0.14*${p}`, "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"],
+    "pan-right": ["1.12", `(iw-iw/zoom)*${p}`, "ih/2-(ih/zoom/2)"],
+    "pan-left": ["1.12", `(iw-iw/zoom)*(1-${p})`, "ih/2-(ih/zoom/2)"],
+  }[camera] || ["1+0.08*" + p, "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"];
+  const vf = [
+    "crop=756:1344", // 9:16
+    `scale=${W * 3}:${H * 3}:flags=lanczos`, // zoom from a big frame, so the slow move does not shake
+    `zoompan=z='${move[0]}':x='${move[1]}':y='${move[2]}':d=${n}:s=${W}x${H}:fps=${FPS}`,
+    dim ? "gblur=sigma=6,eq=brightness=-0.22:saturation=0.7" : null,
+    "format=yuv420p",
+  ].filter(Boolean).join(",");
+  ff("-i", image, "-vf", vf, "-frames:v", String(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
+}
+
+const CHORDS = {
+  mystery: [[110, 130.81, 164.81], [87.31, 130.81, 174.61]],
+  sad: [[110, 130.81, 164.81], [98, 146.83, 196]],
+  romantic: [[87.31, 110, 130.81], [130.81, 164.81, 196]],
+  happy: [[130.81, 164.81, 196], [98, 123.47, 146.83]],
+  calm: [[130.81, 164.81, 196], [87.31, 110, 130.81]],
+  adventure: [[98, 123.47, 146.83], [110, 130.81, 164.81]],
+  epic: [[73.42, 110, 146.83], [87.31, 130.81, 174.61]],
+};
+
+/** A soft pad that drifts between two chords: original, made from sine waves, free to use. */
+function musicExpr(mood) {
+  const [a, b] = CHORDS[mood] || CHORDS.calm;
+  const tone = (fs) => fs.map((f) => `sin(2*PI*${f}*t)+0.35*sin(4*PI*${f}*t)`).join("+");
+  const w = "(0.5+0.5*sin(2*PI*t/20))";
+  return `0.05*(0.8+0.2*sin(2*PI*t/7))*(${w}*(${tone(a)})+(1-${w})*(${tone(b)}))`;
+}
+
+function film(e, ep) {
+  const dir = path.join(WORK, `e${e}`);
+  fs.mkdirSync(dir, { recursive: true });
+  const clips = [];
+  const events = [];
+  const voices = [];
+  let at = 0; // where the next clip starts on the timeline
+
+  const [seriesName, epName] = ep.title.includes(" — ") ? ep.title.split(" — ") : [series.series, ep.title];
+  const last = e === series.episodes.length;
+
+  // Title card over the first picture.
+  const TITLE = 4;
+  sceneClip(pic(e, 1), TITLE + XF, "zoom-in", path.join(dir, "c00.mp4"), { dim: true });
+  clips.push({ file: path.join(dir, "c00.mp4"), seconds: TITLE + XF });
+  events.push(`Dialogue: 0,${assTime(0.3)},${assTime(TITLE)},Small,,0,0,0,,{\\fad(400,400)}एपिसोड ${e}`);
+  events.push(`Dialogue: 0,${assTime(0.3)},${assTime(TITLE)},Title,,0,0,0,,{\\fad(600,400)}${assText(seriesName)}`);
+  events.push(`Dialogue: 0,${assTime(0.8)},${assTime(TITLE)},Sub2,,0,0,0,,{\\fad(500,400)}${assText(epName)}`);
+  at = TITLE;
+
+  ep.scenes.forEach((sc, i) => {
+    const s = i + 1;
+    const voice = secondsOf(wav(e, s));
+    const seconds = LEAD + voice + TAIL + XF;
+    const out = path.join(dir, `c${String(s).padStart(2, "0")}.mp4`);
+    if (!fs.existsSync(out)) sceneClip(pic(e, s), seconds, sc.camera, out);
+    clips.push({ file: out, seconds });
+    const start = at + LEAD;
+    voices.push({ file: wav(e, s), start });
+    for (const l of subtitleLines(sc.narration, start, voice)) {
+      events.push(`Dialogue: 0,${assTime(l.from)},${assTime(l.to)},Sub,,0,0,0,,${assText(l.text)}`);
+    }
+    at += seconds - XF;
+  });
+
+  // End card.
+  const END = 4.5;
+  sceneClip(pic(e, ep.scenes.length), END, "zoom-out", path.join(dir, "c99.mp4"), { dim: true });
+  clips.push({ file: path.join(dir, "c99.mp4"), seconds: END });
+  const endText = last ? "समाप्त" : "अगले एपिसोड में…";
+  events.push(`Dialogue: 0,${assTime(at + 0.5)},${assTime(at + END - 0.2)},Title,,0,0,0,,{\\fad(500,500)}${endText}`);
+  events.push(`Dialogue: 0,${assTime(at + 1)},${assTime(at + END - 0.2)},Small,,0,0,0,,{\\fad(500,500)}KahaniTV`);
+  const total = at + END;
+
+  const ass = path.join(dir, "subs.ass");
+  fs.writeFileSync(ass, `[Script Info]
+ScriptType: v4.00+
+PlayResX: ${W}
+PlayResY: ${H}
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Noto Sans Devanagari,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,4,2,2,90,90,330,1
+Style: Title,Noto Serif Devanagari,120,&H00D8F0FF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,3,4,5,60,60,0,1
+Style: Sub2,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,3,2,8,80,80,1080,1
+Style: Small,Noto Sans Devanagari,54,&H0080C8FF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2,2,2,60,60,640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+${events.join("\n")}
+`);
+
+  // Pictures joined with cross-fades, then grade, grain and subtitles.
+  const inputs = clips.flatMap((c) => ["-i", c.file]);
+  let chain = "";
+  let prev = "[0:v]";
+  let offset = 0;
+  for (let k = 1; k < clips.length; k++) {
+    offset += clips[k - 1].seconds - XF;
+    const label = k === clips.length - 1 ? "[vx]" : `[v${k}]`;
+    chain += `${prev}[${k}:v]xfade=transition=fade:duration=${XF}:offset=${offset.toFixed(3)}${label};`;
+    prev = label;
+  }
+  const assPath = ass.replace(/\\/g, "/").replace(/:/g, "\\:").replace(/'/g, "\\'");
+  chain += `[vx]eq=contrast=1.05:saturation=1.05,vignette=PI/5,noise=alls=3:allf=t,fade=t=in:d=0.6,fade=t=out:st=${(total - 1).toFixed(2)}:d=1,ass='${assPath}':shaping=complex,format=yuv420p[v];`;
+
+  // Narration at its places, music bed underneath.
+  const n0 = clips.length;
+  const vin = voices.flatMap((v) => ["-i", v.file]);
+  voices.forEach((v, k) => {
+    const ms = Math.round(v.start * 1000);
+    chain += `[${n0 + k}:a]aresample=48000,adelay=${ms}|${ms}[a${k}];`;
+  });
+  const m = n0 + voices.length;
+  chain += `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus];`;
+  chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0[nar];`;
+  chain += `[nar][mus]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=48000[a]`;
+
+  const out = path.join(STATE, `${slug}-episode-${e}.mp4`);
+  ff(
+    ...inputs, ...vin,
+    "-f", "lavfi", "-t", total.toFixed(2), "-i", `aevalsrc='${musicExpr(ep.mood)}':s=48000:c=stereo`,
+    "-filter_complex", chain,
+    "-map", "[v]", "-map", "[a]", "-t", total.toFixed(2),
+    "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-profile:v", "high", "-pix_fmt", "yuv420p",
+    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out
+  );
+  console.log(`  film: ${out} (${Math.round(total)} s)`);
+  return out;
+}
+
+// ---------- Run ----------
+
+const needPictures = series.episodes.some((ep, i) => (!pick || pick.includes(i + 1)) && ep.scenes.some((_, s) => !fs.existsSync(pic(i + 1, s + 1))));
+if (needPictures && (!process.env.CF_ACCOUNT_ID || !process.env.CF_API_TOKEN)) {
+  console.error("Set CF_ACCOUNT_ID and CF_API_TOKEN (a token with Workers AI access) to make the pictures.");
+  process.exit(2);
+}
+const gender = series.voice === "ai-male" ? "male" : "female";
+for (const [i, ep] of series.episodes.entries()) {
+  const e = i + 1;
+  if (pick && !pick.includes(e)) continue;
+  console.log(`Episode ${e}: ${ep.title}`);
+  for (const [j, sc] of ep.scenes.entries()) {
+    await paint(e, j + 1, sc);
+    if (!fs.existsSync(wav(e, j + 1))) {
+      const { wav: bytes } = await speak(sc.narration, { lang: series.lang, voice: gender });
+      fs.writeFileSync(wav(e, j + 1), bytes);
+    }
+  }
+  film(e, ep);
+}

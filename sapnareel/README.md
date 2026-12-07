@@ -443,3 +443,22 @@ node upload.mjs series/aakhri-chitthi.json --voice-only   # sirf awaaz banao, pe
 
 Token wala "KahaniTV Studio" account (`studio@kahanitv.invalid`, bina password) sirf apni stories bana/badal sakta hai:
 admin page, payments, users kuch nahi. Band karna ho to `STUDIO_TOKEN` secret delete kar do.
+
+### Cinematic film (MP4) banana: `studio/film.mjs`
+
+Ek series ke har episode ki poori vertical film (1080×1920, phone/Reels/Shorts ke liye) computer par banti hai:
+
+- **Tasveerein:** Workers AI ka `flux-2-klein-4b` (768×1344, seedha vertical). Har scene ke `refs` (jaise `"1.1"` = episode 1 scene 1)
+  pichhli tasveerein reference ki tarah bhejte hain, isliye Meera/Harish ka chehra aur kapde har scene me wahi rehte hain.
+- **Awaaz:** wahi free Kokoro (`voice.mjs`).
+- **Film:** dheema camera move (zoom/pan), scenes ke beech cross-fade, Hindi subtitle (Noto Sans Devanagari, complex shaping),
+  title card, "अगले एपिसोड में…"/"समाप्त" card, halka music (sine waves se, apna banaya), vignette aur film grain.
+
+```bash
+sudo apt install -y ffmpeg fonts-noto-core
+cd studio && npm install
+CF_ACCOUNT_ID=... CF_API_TOKEN=... node film.mjs series/aakhri-chitthi.json          # sab episodes
+node film.mjs series/aakhri-chitthi.json --episodes 2                                 # sirf episode 2
+```
+
+`CF_API_TOKEN` ko sirf *Workers AI* permission chahiye. Films `studio/.state/<series>-episode-N.mp4` me bante hain.
