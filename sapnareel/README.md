@@ -2,7 +2,7 @@
 
 *Har idea ki kahaani, film ki tarah.* Ek line ka idea likho → AI script likhta hai → har scene ki cinematic image banata hai → narrator bolta hai → **background music** bajta hai → app use **movie ki tarah** chalata hai (slow zoom/pan, crossfade, subtitles). Video file bhi browser me hi ban jaati hai (MP4/WebM download, music ke saath).
 
-**Features:** login/signup (email + password, password reset) · **Sirf Autopay (Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 15 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana (English/Hindi, 7 visual styles, 3–10 scenes) · AI ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
+**Features:** login/signup (email + password, password reset) · **Sirf Autopay (Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 15 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana (English/Hindi, 7 visual styles, 3–10 scenes) · **free AI narrator, Hindi + English (aurat/aadmi), video me bhi** ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
 
 Sab kuch **Cloudflare free plan** pe chalta hai:
 
@@ -10,8 +10,9 @@ Sab kuch **Cloudflare free plan** pe chalta hai:
 |---|---|---|
 | Script (story + scenes) | Workers AI – `llama-4-scout-17b-16e-instruct` (fail ho to `llama-3.3-70b`) | 10,000 neurons/day (sab AI milake) |
 | Scene images | Workers AI – `flux-1-schnell` | ↑ |
-| Narration (English) | Workers AI – `deepgram/aura-1` (MeloTTS 20 Nov 2026 ko band hua) | ↑ (~₹1.3 per 1000 akshar) |
-| Narration (Hindi) | Device ki apni voice (Web Speech API) | Free, unlimited |
+| Narration (Hindi + English) | **Kokoro-82M** (Apache-2.0), story banane wale ke phone/computer ke browser me (`public/voice-worker.js`) | Free, unlimited (server ka kharcha 0) |
+| Narration fallback (English) | Workers AI – `deepgram/aura-1`, sirf jab device Kokoro na chala sake | ↑ neurons |
+| Narration "device voice" | Device ki apni voice (Web Speech API), sirf live, video me nahi | Free, unlimited |
 | Background music | Browser me compose hota hai (`public/music.js`) | Free, unlimited, copyright-free |
 | Images + audio storage | R2 | 10 GB, download free |
 | Stories ka data | D1 (SQLite) | 5 GB |
@@ -20,7 +21,7 @@ Sab kuch **Cloudflare free plan** pe chalta hai:
 
 | Payments | Razorpay | Setup free; har payment pe ~2% fee |
 
-Andaaza: 6 scenes wali ek story ≈ 600–800 neurons → free plan me **poore app ke liye roz lagbhag 12–15 stories**. (Ye andaaza hai; asli usage Cloudflare dashboard → Workers AI me dikhega.)
+Narration ab neurons nahi khaati (awaaz phone par banti hai), isliye neurons sirf script + images me lagte hain. Purana andaaza: 6 scenes wali ek story ≈ 600–800 neurons (awaaz ke saath) → free plan me **poore app ke liye roz lagbhag 12–15 stories**. (Ye andaaza hai; asli usage Cloudflare dashboard → Workers AI me dikhega.)
 
 > **Paying users aane par:** free neurons jaldi khatam honge. Cloudflare **Workers Paid ($5/month)** le lo: tab extra AI ~₹0.7 per story padta hai, aur `PBKDF2_ITERATIONS` ko 100000 kar sakte ho. Ek ₹299 pass hi ye kharcha cover kar deta hai.
 
@@ -256,7 +257,9 @@ Story ka id music ka "seed" hai, isliye har story ki dhun thodi alag hoti hai, l
 Browser (PWA)                         Worker (src/index.js)                Cloudflare
 ────────────                          ─────────────────────                ──────────
 Create → POST /api/stories      ──►   LLM se JSON script          ──►     Workers AI
-       → POST …/scenes/0/render ──►   Flux image + Aura audio  ──►     Workers AI → R2
+       → POST …/scenes/0/render ──►   Flux image                  ──►     Workers AI → R2
+       → (saath-saath) Kokoro awaaz phone par banti hai
+       → PUT …/scenes/0/audio   ──►   WAV save                    ──►     Drive / R2 / D1
        → … har scene ke liye …
        → POST …/finish          ──►   status = ready              ──►     D1
 Watch  → GET /api/stories/:id   ──►   scenes list                 ──►     D1
@@ -361,7 +364,9 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | GET | `/api/stories/:id` | pass | story + scenes + episodes + likes/liked/saved + progress |
 | POST | `/api/stories/:id/like` / `save` | login | `{on}` — like / My List (poori series pe) |
 | PUT | `/api/stories/:id/progress` | pass | `{position, duration}` — Continue watching; naya watch = +1 view |
-| POST | `/api/stories/:id/scenes/:idx/render` | owner | ek scene ki image (+ audio) |
+| POST | `/api/stories/:id/scenes/:idx/render` | owner | ek scene ki image |
+| PUT | `/api/stories/:id/scenes/:idx/audio?voice=ai\|ai-male` | owner | phone par bani narration (WAV/MP3/WebM/Ogg, max 1.9 MB) save karo |
+| POST | `/api/stories/:id/scenes/:idx/voice` | owner | `{voice}` — server ki English awaaz (Aura), jab device na bana sake |
 | POST | `/api/stories/:id/finish` | owner | story ko home feed me daalo |
 | DELETE | `/api/stories/:id` | owner/admin | story + media delete |
 | GET | `/media/:key` | sab | R2 se image/audio |
@@ -391,3 +396,25 @@ YouTube pe "Best Kahani TV" stories channel aur Pakistan me "Geo Kahani" channel
 Andar ke naam (Worker `sapnareel`, D1 `sapnareel`, purana address `sapnareel.docbrisk.com` (naya `kahanitv.docbrisk.com`; dono chalte hain), cookies, Razorpay `notes.product`)
 jaan-boojh ke nahi badle: unhe badalne se deploy, purane login aur payment matching toot jaate.
 Dikhne wala naam: `public/index.html`, `public/manifest.webmanifest`, `public/policies.js`, emails (`src/login.js`, `src/auth.js`).
+
+## Free AI awaaz (Hindi + English)
+
+Story ki narration ab **bilkul free** hai: awaaz story banane wale ke apne phone/computer ke browser me banti hai,
+server par nahi. Isliye na API key chahiye, na credits, na Workers AI ke neurons.
+
+- **Model:** [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, commercial use allowed).
+  Awaazein: Hindi aurat `hf_alpha`, Hindi aadmi `hm_omega`, English aurat `af_heart`, English aadmi `am_michael`.
+- **Kaise:** `public/voice-worker.js` (Web Worker) eSpeak NG se shabdon ki awaaz (phonemes) nikalta hai, ONNX Runtime Web
+  me Kokoro chalata hai aur WAV banata hai. `public/voice.js` har scene ki WAV `PUT …/scenes/:idx/audio` se save karta hai.
+  Images server par bante rehte hain aur awaaz saath-saath phone par, isliye zyada time nahi lagta.
+- **Pehli baar** lagbhag **125 MB** download hota hai (model Hugging Face se, baaki is app se), phir browser cache me rehta hai.
+  Test me (laptop jaisa CPU): pehli line download + load ke saath ~12 s, uske baad ek scene kuch second.
+  Purane/sasta phone par zyada time lag sakta hai.
+- **Video me awaaz:** narration story ke saath save hoti hai, isliye Drive wali video me bhi record hoti hai.
+- **Purani stories:** watch page par owner ko **🎙 Add AI voice (free)** button dikhta hai (aurat/aadmi chuno).
+  Awaaz jud jaati hai aur Drive wali video dobara ban jaati hai.
+- **Agar device na chala sake** (bahut purana browser, download fail): English ke liye server ki Aura awaaz aati hai,
+  Hindi ke liye device ki apni Hindi voice (live) padhti hai, aur baad me button se AI awaaz jod sakte ho.
+- **Kyun Piper nahi:** Piper ki Hindi awaazein (Priyamvada, Pratham) CC BY-NC-SA (non-commercial) license par hain,
+  aur KahaniTV paid app hai. Inworld/ElevenLabs jaisi Hindi awaazein paid hain.
+- Licenses aur source: `public/vendor/NOTICE.md` (eSpeak NG GPL-3.0 hai; uska license text `public/vendor/piper/` me hai).

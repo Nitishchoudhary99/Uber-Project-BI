@@ -1,6 +1,7 @@
 // Create a story (#/create) and the step-by-step pipeline that also makes the next episode of a series.
 import { state, api, app, esc, mediaUrl, needsAccess } from "/lib.js";
 import { MOODS } from "/music.js";
+import { narrateStory, isAiVoice, voiceSupported } from "/voice.js";
 
 const STYLES = [
   "cinematic photoreal, 35mm film",
@@ -60,8 +61,9 @@ export function createView() {
           <div class="field">
             <label for="voice">Narrator</label>
             <select id="voice">
-              <option value="ai">AI voice (saved, exportable)</option>
-              <option value="browser">Device voice (live only)</option>
+              <option value="ai">AI voice — woman (free, goes in the video)</option>
+              <option value="ai-male">AI voice — man (free, goes in the video)</option>
+              <option value="browser">Device voice (live only, not in the video)</option>
             </select>
             <div class="hint" id="voice-hint"></div>
           </div>
@@ -76,14 +78,13 @@ export function createView() {
   const lang = document.getElementById("lang");
   const voice = document.getElementById("voice");
   const syncVoice = () => {
-    const hindi = lang.value === "hi";
-    voice.querySelector('[value="ai"]').disabled = hindi;
-    voice.value = hindi ? "browser" : "ai";
-    document.getElementById("voice-hint").textContent = hindi
-      ? "The free AI voice has no Hindi yet, so your device's Hindi voice reads it."
-      : "";
+    const ai = isAiVoice(voice.value);
+    document.getElementById("voice-hint").textContent = !ai ? ""
+      : !voiceSupported() ? "This browser can't make the AI voice; use Chrome, Edge or Safari, or the device voice."
+      : `The AI voice${lang.value === "hi" ? " speaks Hindi and" : ""} is made free on this device. The first time it downloads about 125 MB (once; Wi-Fi is better).`;
   };
   lang.addEventListener("change", syncVoice);
+  voice.addEventListener("change", syncVoice);
   syncVoice();
 
   form.addEventListener("submit", async (e) => {
@@ -139,27 +140,45 @@ export async function generate(input, story) {
       bar.style.width = `${Math.round((done / total) * 100)}%`;
     };
     updateBar();
+    // The AI voice is made on this device while the server paints the pictures.
+    let painting = "";
+    let voiceNote = "";
+    const show = () => { status.textContent = [painting, voiceNote].filter(Boolean).join(" · "); };
+    const narrating = isAiVoice(story.voice) && story.scenes.some((s) => !s.audio_key)
+      ? narrateStory(story, {
+        voice: story.voice,
+        onStatus: (msg) => { voiceNote = msg; show(); },
+      }).then(
+        (n) => { voiceNote = n < total ? "AI voice made for some scenes; the device voice reads the rest." : ""; },
+        (err) => { voiceNote = `AI voice not made (${err.message}); the device voice will read it.`; },
+      )
+      : null;
     for (const s of story.scenes) {
       if (s.image_key) continue;
-      status.textContent = `“${story.title}” — painting scene ${s.idx + 1} of ${total}…`;
+      painting = `“${story.title}” — painting scene ${s.idx + 1} of ${total}…`;
+      show();
       const ph = document.getElementById(`ph-${s.idx}`);
       ph.classList.add("busy");
       const out = await api(`/api/stories/${story.id}/scenes/${s.idx}/render`, { method: "POST" });
-      Object.assign(s, out);
+      s.image_key = out.image_key;
       ph.classList.remove("busy");
       ph.style.backgroundImage = `url('${mediaUrl(s.image_key)}')`;
       updateBar();
     }
+    painting = narrating ? "Pictures ready" : "";
+    show();
+    if (narrating) await narrating;
+    const voiceResult = voiceNote;
     status.textContent = "Finishing up…";
     await api(`/api/stories/${story.id}/finish`, { method: "POST" });
     const name = story.episode > 1 ? `Episode ${story.episode}: “${story.title}”` : `“${story.title}”`;
-    status.textContent = `${name} is ready!`;
+    status.textContent = `${name} is ready!${voiceResult ? ` ${voiceResult}` : ""}`;
     actions.innerHTML = `<a class="btn btn-primary" href="#/watch/${story.id}">▶ Watch now</a>`;
     // With Google Drive connected the story goes straight on to become a video file there:
     // the story page records it (it plays while recording) and uploads it.
     if (state.config.drive_video) {
-      status.textContent = `${name} is ready! Making the video and saving it to Google Drive…`;
-      setTimeout(() => { location.hash = `#/watch/${story.id}/save`; }, 1200);
+      status.textContent = `${name} is ready!${voiceResult ? ` ${voiceResult}` : ""} Making the video and saving it to Google Drive…`;
+      setTimeout(() => { location.hash = `#/watch/${story.id}/save`; }, voiceResult ? 4000 : 1200);
     }
   } catch (err) {
     if (err.redirected) return;

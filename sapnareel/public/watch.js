@@ -7,6 +7,7 @@ import { state, api, app, esc, mediaUrl, view, needsAccess } from "/lib.js";
 import { MOODS } from "/music.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
+import { narrateStory } from "/voice.js";
 import { fmtTime, fmtCount, setMark, shareLink, ProgressSaver } from "/series.js";
 
 const SPEEDS = [0.75, 1, 1.25, 1.5, 2];
@@ -115,9 +116,17 @@ export async function watchView(id, extra) {
             ? `<a class="btn" href="${video}?download=1" download>⬇ Download</a>`
             : `<button class="btn" id="export">⬇ Download as video</button>`}
           ${isOwner && state.config.drive_video ? `<button class="btn" id="save-drive">🎬 ${video ? "Make the video again" : "Make video (Google Drive)"}</button>` : ""}
+          ${isOwner && !hasVoiceAudio ? `<span class="voice-add">
+            <button class="btn" id="add-voice">🎙 Add AI voice (free)</button>
+            <select id="voice-pick" aria-label="AI voice">
+              <option value="ai" ${story.voice !== "ai-male" ? "selected" : ""}>Woman</option>
+              <option value="ai-male" ${story.voice === "ai-male" ? "selected" : ""}>Man</option>
+            </select></span>` : ""}
           ${isOwner ? `<button class="btn btn-ghost" id="delete">🗑 Delete</button>` : ""}
         </div>
-        <p class="export-status" id="export-status">${video ? `Video saved in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB` : hasVoiceAudio ? "" : "Device voice can't be recorded: the video gets music and subtitles, no narration."}</p>
+        <p class="export-status" id="export-status">${video ? `Video saved in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB` : hasVoiceAudio ? "" : isOwner
+          ? "Without the AI voice the video gets music and subtitles but no narration (the device voice can't be recorded). Add the free AI voice to fix that."
+          : "Device voice can't be recorded: the video gets music and subtitles, no narration."}</p>
         <div id="export-preview"></div>
 
         ${eps.length > 1 || isOwner ? `<h2>Episodes</h2>${episodeGrid(eps, story.id, isOwner)}` : ""}
@@ -138,6 +147,7 @@ export async function watchView(id, extra) {
   saveBtn?.addEventListener("click", () => saveToDrive(story, saveBtn, ctl));
   if (extra === "save" && saveBtn && !video) saveToDrive(story, saveBtn, ctl);
   document.getElementById("delete")?.addEventListener("click", () => deleteStory(story));
+  document.getElementById("add-voice")?.addEventListener("click", (e) => addVoice(story, e.currentTarget, ctl));
   document.getElementById("autonext").addEventListener("change", (e) => {
     localStorage.setItem("kahanitv-autonext", e.target.checked ? "on" : "off");
   });
@@ -641,6 +651,26 @@ async function saveToDrive(story, button, ctl) {
     status.textContent = `Could not save the video: ${err.message}`;
     button.disabled = false;
     if (exportBtn) exportBtn.disabled = false;
+  }
+}
+
+/** Gives an older story (or one made with the device voice) the free AI narrator, then remakes its video. */
+async function addVoice(story, button, ctl) {
+  const status = document.getElementById("export-status");
+  const pick = document.getElementById("voice-pick");
+  button.disabled = true;
+  pick.disabled = true;
+  ctl.pause();
+  try {
+    await narrateStory(story, { voice: pick.value, onStatus: (msg) => { status.textContent = msg; } });
+    status.textContent = story.scenes.every((s) => s.audio_key) ? "AI voice added." : "AI voice added to some scenes; the device voice reads the rest.";
+    const saveBtn = document.getElementById("save-drive");
+    if (saveBtn) return saveToDrive(story, saveBtn, ctl); // the saved video gets the narration too
+    watchView(story.id);
+  } catch (err) {
+    status.textContent = `Could not add the AI voice: ${err.message}`;
+    button.disabled = false;
+    pick.disabled = false;
   }
 }
 

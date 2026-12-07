@@ -1,9 +1,9 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v15";
+const SHELL_CACHE = "sapnareel-shell-v16";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
-const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/watch.js", "/make.js", "/series.js", "/account.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
+const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/watch.js", "/make.js", "/series.js", "/voice.js", "/voice-worker.js", "/account.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
 
 // The app moved to kahanitv.docbrisk.com. On the old address this worker clears its caches,
 // sends open tabs (and the installed app) to the new address and removes itself.
@@ -28,7 +28,7 @@ self.addEventListener("activate", (event) => {
     })());
     return;
   }
-  const keep = [SHELL_CACHE, MEDIA_CACHE, API_CACHE];
+  const keep = [SHELL_CACHE, MEDIA_CACHE, API_CACHE, "kahanitv-voice-v1"]; // the AI voice files (about 125 MB) are kept
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => !keep.includes(k)).map((k) => caches.delete(k))))
@@ -42,7 +42,9 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (/^\/media\/.+\/video\.(mp4|webm|mov)$/.test(url.pathname)) {
+  if (/^\/vendor\/(ort|piper)\//.test(url.pathname)) {
+    return; // the voice engine's big files: voice-worker.js keeps them in its own cache
+  } else if (/^\/media\/.+\/video\.(mp4|webm|mov)$/.test(url.pathname)) {
     return; // story videos stream from Google Drive with byte ranges; too big to cache here
   } else if (url.pathname.startsWith("/media/")) {
     event.respondWith(mediaCacheFirst(url));

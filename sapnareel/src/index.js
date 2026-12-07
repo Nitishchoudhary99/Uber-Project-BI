@@ -4,12 +4,14 @@
 // Flow (the browser drives it step by step, so every request stays small and
 // fits the free plan's limits):
 //   POST /api/stories                         -> LLM writes the script (title + scenes)
-//   POST /api/stories/:id/scenes/:idx/render  -> Flux paints the scene, Deepgram Aura narrates it
+//   POST /api/stories/:id/scenes/:idx/render  -> Flux paints the scene
+//   PUT  /api/stories/:id/scenes/:idx/audio   -> narration made free on the creator's device (Kokoro, Hindi + English)
+//   POST /api/stories/:id/scenes/:idx/voice   -> or Deepgram Aura on the server (English, for devices that can't)
 //   POST /api/stories/:id/finish              -> marks the story ready for the home feed
 // The "movie" is played in the browser (Ken Burns motion + narration + subtitles)
 // and can be exported to a video file there, so no paid video model is needed.
 
-import { json, httpError, isMock, clamp, readJson } from "./util.js";
+import { json, httpError, isMock, clamp, readJson, randomHex } from "./util.js";
 import { ensureSchema } from "./migrate.js";
 import { setupStatus } from "./setup.js";
 import { withSettings, routeSettings } from "./settings.js";
@@ -24,9 +26,13 @@ import { startVideo, videoChunk } from "./video.js";
 // Script writers, tried in order: Llama 4 Scout (good stories, cheaper output), then Llama 3.3.
 const TEXT_MODELS = ["@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
-// MeloTTS was retired on Workers AI on 2026-11-20; Aura is the English voice now.
+// The AI narrator is made for free on the creator's own device (public/voice-worker.js) and
+// uploaded per scene. Aura (Workers AI, English only) is the fallback for devices that can't run it.
 const TTS_MODEL = "@cf/deepgram/aura-1";
-const TTS_SPEAKER = "asteria";
+const TTS_SPEAKERS = { ai: "asteria", "ai-male": "orion" };
+const VOICE_CHOICES = ["ai", "ai-male", "browser"];
+const MAX_SCENE_AUDIO = 1_900_000; // bytes; fits a D1 row when Drive/R2 are not set up
+const AUDIO_TYPES = { "audio/wav": "wav", "audio/mpeg": "mp3", "audio/webm": "webm", "audio/ogg": "ogg" };
 
 const CAMERAS = ["zoom-in", "zoom-out", "pan-left", "pan-right"];
 // Background music moods; the music itself is composed in the browser (public/music.js).
@@ -132,6 +138,11 @@ async function routeApi(request, env, url) {
     const user = await requireAccess(env, request);
     await requireOwner(env, id, user);
     return renderScene(env, id, Number.parseInt(parts[4], 10));
+  } else if (parts[3] === "scenes" && parts.length === 6 && ((method === "PUT" && parts[5] === "audio") || (method === "POST" && parts[5] === "voice"))) {
+    const user = await requireAccess(env, request);
+    await requireOwner(env, id, user);
+    const idx = Number.parseInt(parts[4], 10);
+    return parts[5] === "audio" ? saveSceneAudio(request, env, id, idx, url) : serverVoice(request, env, id, idx);
   }
   throw httpError(404, "Not found");
 }
@@ -274,8 +285,8 @@ async function createStory(request, env, user) {
   } else {
     style = String(body.style || "cinematic photoreal").trim().slice(0, 120);
     lang = body.lang === "hi" ? "hi" : "en";
-    // The Workers AI voice (Aura) is English only, so Hindi stories use the device voice.
-    voice = lang === "en" && body.voice !== "browser" ? "ai" : "browser";
+    // "ai" / "ai-male": the free AI narrator (Hindi and English), saved with the story and put in the video.
+    voice = VOICE_CHOICES.includes(body.voice) ? body.voice : "ai";
     format = body.format === "wide" ? "wide" : "vertical"; // vertical = full phone screen, like short-drama apps
     seriesId = id;
     episode = 1;
@@ -382,14 +393,13 @@ async function writeScript(env, { idea, style, count, lang, continuation = null,
 
 async function renderScene(env, id, idx) {
   if (!Number.isInteger(idx) || idx < 0) throw httpError(400, "Bad scene index");
-  const story = await env.DB.prepare("SELECT style, voice, format FROM stories WHERE id = ?").bind(id).first();
+  const story = await env.DB.prepare("SELECT style, format FROM stories WHERE id = ?").bind(id).first();
   if (!story) throw httpError(404, "Story not found");
-  const scene = await env.DB.prepare("SELECT narration, image_prompt FROM scenes WHERE story_id = ? AND idx = ?")
+  const scene = await env.DB.prepare("SELECT narration, image_prompt, audio_key FROM scenes WHERE story_id = ? AND idx = ?")
     .bind(id, idx).first();
   if (!scene) throw httpError(404, "Scene not found");
 
   let imageKey;
-  let audioKey = null;
 
   if (isMock(env)) {
     imageKey = `${id}/${idx}.svg`;
@@ -405,24 +415,77 @@ async function renderScene(env, id, idx) {
     if (!img?.image) throw httpError(502, "Image model returned no image");
     imageKey = `${id}/${idx}.jpg`;
     await putMedia(env, imageKey, base64ToBytes(img.image), "image/jpeg");
-
-    if (story.voice === "ai") {
-      // If the voice fails, the scene keeps no audio and the player reads it with the device voice.
-      try {
-        const bytes = await audioBytes(await env.AI.run(TTS_MODEL, { text: scene.narration, speaker: TTS_SPEAKER, encoding: "mp3" }));
-        if (bytes && bytes.byteLength > 0) {
-          audioKey = `${id}/${idx}.mp3`;
-          await putMedia(env, audioKey, bytes, "audio/mpeg");
-        }
-      } catch (err) {
-        console.error("Voice model failed, using the device voice:", err.message);
-      }
-    }
   }
 
-  await env.DB.prepare("UPDATE scenes SET image_key = ?, audio_key = ? WHERE story_id = ? AND idx = ?")
-    .bind(imageKey, audioKey, id, idx).run();
-  return json({ idx, image_key: imageKey, audio_key: audioKey });
+  // Narration is added separately (saveSceneAudio / serverVoice), so a scene's audio is kept here.
+  await env.DB.prepare("UPDATE scenes SET image_key = ? WHERE story_id = ? AND idx = ?").bind(imageKey, id, idx).run();
+  return json({ idx, image_key: imageKey, audio_key: scene.audio_key || null });
+}
+
+/** PUT /api/stories/:id/scenes/:idx/audio?voice=ai|ai-male — narration made on the creator's device. */
+async function saveSceneAudio(request, env, id, idx, url) {
+  const scene = await sceneRow(env, id, idx);
+  const type = (request.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
+  if (!AUDIO_TYPES[type]) throw httpError(415, "Send the narration as WAV, MP3, WebM or Ogg audio.");
+  if (Number(request.headers.get("content-length")) > MAX_SCENE_AUDIO) throw httpError(413, "This scene's narration is too long.");
+  const bytes = new Uint8Array(await request.arrayBuffer());
+  if (bytes.length > MAX_SCENE_AUDIO) throw httpError(413, "This scene's narration is too long.");
+  if (!looksLikeAudio(bytes, type)) throw httpError(400, "That is not an audio file.");
+  return json(await storeSceneAudio(env, id, scene.idx, bytes, type, url.searchParams.get("voice")));
+}
+
+/** POST /api/stories/:id/scenes/:idx/voice {voice} — the server's English voice, for devices that can't make one. */
+async function serverVoice(request, env, id, idx) {
+  const scene = await sceneRow(env, id, idx);
+  const story = await env.DB.prepare("SELECT lang FROM stories WHERE id = ?").bind(id).first();
+  if (story.lang !== "en") throw httpError(409, "The server voice speaks English only; Hindi stories use the voice made on your device.");
+  const { voice } = await readJson(request).catch(() => ({}));
+  if (isMock(env)) return json(await storeSceneAudio(env, id, scene.idx, silentWav(1), "audio/wav", voice));
+  let bytes;
+  try {
+    bytes = await audioBytes(await env.AI.run(TTS_MODEL, { text: scene.narration, speaker: TTS_SPEAKERS[voice] || TTS_SPEAKERS.ai, encoding: "mp3" }));
+  } catch (err) {
+    console.error("Server voice failed:", err.message);
+    throw httpError(502, "The server voice is not available right now (the free daily limit may be used up). Try again later.");
+  }
+  if (!bytes?.byteLength) throw httpError(502, "The server voice returned no audio.");
+  return json(await storeSceneAudio(env, id, scene.idx, bytes, "audio/mpeg", voice));
+}
+
+async function sceneRow(env, id, idx) {
+  if (!Number.isInteger(idx) || idx < 0) throw httpError(400, "Bad scene index");
+  const scene = await env.DB.prepare("SELECT idx, narration FROM scenes WHERE story_id = ? AND idx = ?").bind(id, idx).first();
+  if (!scene) throw httpError(404, "Scene not found");
+  return scene;
+}
+
+async function storeSceneAudio(env, id, idx, bytes, type, voice) {
+  // A new name each time: media URLs are cached for good, so a replaced narration must not reuse one.
+  const key = `${id}/${idx}-${randomHex(4)}.${AUDIO_TYPES[type]}`;
+  await putMedia(env, key, bytes, type);
+  const stmts = [env.DB.prepare("UPDATE scenes SET audio_key = ? WHERE story_id = ? AND idx = ?").bind(key, id, idx)];
+  if (voice === "ai" || voice === "ai-male") stmts.push(env.DB.prepare("UPDATE stories SET voice = ? WHERE id = ?").bind(voice, id));
+  await env.DB.batch(stmts);
+  return { idx, audio_key: key };
+}
+
+function looksLikeAudio(b, type) {
+  const ascii = (at, s) => [...s].every((c, i) => b[at + i] === c.charCodeAt(0));
+  if (type === "audio/wav") return ascii(0, "RIFF") && ascii(8, "WAVE");
+  if (type === "audio/mpeg") return ascii(0, "ID3") || (b[0] === 0xff && (b[1] & 0xe0) === 0xe0);
+  if (type === "audio/webm") return b[0] === 0x1a && b[1] === 0x45 && b[2] === 0xdf && b[3] === 0xa3;
+  return ascii(0, "OggS");
+}
+
+function silentWav(seconds, rate = 8000) {
+  const n = Math.round(seconds * rate);
+  const b = new Uint8Array(44 + n * 2);
+  const v = new DataView(b.buffer);
+  const str = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  str(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); str(8, "WAVE"); str(12, "fmt ");
+  v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, rate, true);
+  v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); str(36, "data"); v.setUint32(40, n * 2, true);
+  return b;
 }
 
 async function finishStory(env, id) {

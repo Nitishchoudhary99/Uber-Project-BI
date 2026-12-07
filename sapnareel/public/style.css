@@ -436,3 +436,7 @@ body.reels-mode { overflow: hidden; }
 .reel-btn.on b { color: #ff4d6d; }
 .reel-btn[data-act="save"].on b { color: #7ee2a8; }
 .reel-ep { display: inline-block; background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: #fff; font-size: 11px !important; font-weight: 800; padding: 2px 8px; border-radius: 6px; margin-bottom: 6px; opacity: 1 !important; }
+
+/* Watch page: "Add AI voice" with a woman / man choice */
+.voice-add { display: inline-flex; gap: 6px; align-items: center; }
+.voice-add select { width: auto; padding: 8px 10px; }
