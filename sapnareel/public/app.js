@@ -25,7 +25,18 @@ async function init() {
   try {
     state.config = await api("/api/config");
   } catch { /* offline: keep defaults */ }
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) {
+    // A new version of the app takes over: reload once so the screen shows it straight away,
+    // unless a story or video is being made right now (then it shows on the next open).
+    const hadOld = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadOld || reloading || document.querySelector("#progress .progress, .export-preview, #add-voice:disabled")) return;
+      reloading = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register("/sw.js").catch(() => {});
+  }
   setupInstallButton();
   renderAccountArea();
   await refreshMe();
