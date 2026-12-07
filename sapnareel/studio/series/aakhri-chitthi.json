@@ -87,7 +87,7 @@
         },
         {
           "narration": "पीछे से सूखे पत्तों के चरमराने की आवाज़ आई। मीरा पलटी। वही बुज़ुर्ग थे, चाय की दुकान वाले। इस बार वो भागे नहीं।",
-          "image_prompt": "Inside the burnt mansion ruins, dappled light, Meera (26, long black braid, khaki postal jacket, red woollen scarf) turning around startled, in the doorway stands Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) leaning on a wooden walking stick, dramatic tension",
+          "image_prompt": "Inside the burnt mansion ruins, dappled light, Meera (26, long black braid, khaki postal jacket, red woollen scarf) standing on foot among broken bricks, no bicycle, turning around startled, in the broken doorway stands Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) leaning on a wooden walking stick, dramatic tension",
           "camera": "pan-left",
           "refs": [
             "1.1",
@@ -96,7 +96,7 @@
         },
         {
           "narration": "उन्होंने धीमे से कहा, मेरा नाम हरीश बिष्ट है। वो चिट्ठी मैंने लिखी थी। और दरवाज़े के नीचे वो काग़ज़ भी मैंने ही डाला था, क्योंकि कुछ यादें जलाकर ही चैन मिलता है।",
-          "image_prompt": "Emotional close-up portrait of Harish (62-year-old Indian man, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), eyes wet with tears, soft forest light falling on his face, burnt stone wall behind him, shallow depth of field",
+          "image_prompt": "Emotional close-up portrait of Harish (62-year-old Indian man, grey beard, round metal glasses, grey woollen Pahadi cap, brown woollen shawl), eyes wet with tears, soft forest light falling on his face, burnt blackened stone wall of a ruined mansion behind him, shallow depth of field",
           "camera": "zoom-in",
           "refs": [
             "1.5"
@@ -125,7 +125,7 @@
         },
         {
           "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
-          "image_prompt": "Extreme close-up of a yellowed diary page with faded blue ink handwriting and one line written in red ink at the bottom, blurred so no letters are readable, a single tear drop falling onto the page, oil lamp light, cinematic suspense",
+          "image_prompt": "Extreme close-up of a yellowed old diary page filled with faded blue ink handwriting, all writing soft and out of focus so nothing can be read, a small smudge of red ink near the bottom of the page, a single tear drop falling onto the paper, oil lamp light, cinematic suspense",
           "camera": "zoom-in"
         }
       ]
