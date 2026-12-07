@@ -11,7 +11,7 @@
 // The "movie" is played in the browser (Ken Burns motion + narration + subtitles)
 // and can be exported to a video file there, so no paid video model is needed.
 
-import { json, httpError, isMock, clamp, readJson, randomHex } from "./util.js";
+import { json, httpError, isMock, clamp, readJson, randomHex, sameText } from "./util.js";
 import { ensureSchema } from "./migrate.js";
 import { setupStatus } from "./setup.js";
 import { withSettings, routeSettings } from "./settings.js";
@@ -31,6 +31,7 @@ const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
 const TTS_MODEL = "@cf/deepgram/aura-1";
 const TTS_SPEAKERS = { ai: "asteria", "ai-male": "orion" };
 const VOICE_CHOICES = ["ai", "ai-male", "browser"];
+const STUDIO_EMAIL = "studio@kahanitv.invalid"; // ".invalid" never receives mail, so nobody can log in to it
 const MAX_SCENE_AUDIO = 1_900_000; // bytes; fits a D1 row when Drive/R2 are not set up
 const AUDIO_TYPES = { "audio/wav": "wav", "audio/mpeg": "mp3", "audio/webm": "webm", "audio/ogg": "ogg" };
 
@@ -145,11 +146,29 @@ async function routeApi(request, env, url) {
   throw httpError(404, "Not found");
 }
 
-/** Only the KahaniTV team (ADMIN_EMAILS) makes and edits stories; everyone else watches them. */
+/** Only the KahaniTV team (ADMIN_EMAILS, or the studio token) makes and edits stories; everyone else watches them. */
 async function requireCreator(env, request) {
+  const studio = await studioUser(env, request);
+  if (studio) return studio;
   const user = await requireUser(env, request);
   if (!isAdmin(env, user)) throw httpError(403, "Only the KahaniTV team makes stories.");
   return user;
+}
+
+/**
+ * "Authorization: Bearer <STUDIO_TOKEN>" lets a tool upload stories without anyone's login: it acts as the
+ * "KahaniTV Studio" account, which can only make and edit its own stories (no admin pages, payments or users).
+ * Set STUDIO_TOKEN (32+ characters) as a Cloudflare secret to turn it on; delete the secret to turn it off.
+ */
+async function studioUser(env, request) {
+  const auth = request.headers.get("authorization") || "";
+  if (!auth.startsWith("Bearer ")) return null;
+  const token = String(env.STUDIO_TOKEN || "");
+  if (token.length < 32 || !sameText(auth.slice(7).trim(), token)) throw httpError(401, "Wrong studio token.");
+  const now = Date.now();
+  await env.DB.prepare("INSERT INTO users (email, name, pw_hash, pw_changed_at, created_at) VALUES (?, 'KahaniTV Studio', '', ?, ?) ON CONFLICT (email) DO NOTHING")
+    .bind(STUDIO_EMAIL, now, now).run();
+  return env.DB.prepare("SELECT * FROM users WHERE email = ?").bind(STUDIO_EMAIL).first();
 }
 
 async function requireOwner(env, id, user) {
@@ -257,7 +276,8 @@ async function saveProgress(request, env, id, user) {
 
 async function createStory(request, env, user) {
   const body = await readJson(request);
-  const idea = String(body.idea || "").trim().slice(0, 1000);
+  const own = body.script ? ownScript(body.script) : null; // a script written by the team, used as it is
+  const idea = String(body.idea || own?.title || "").trim().slice(0, 1000);
   if (!idea && !body.continue_of) throw httpError(400, "Story idea is required");
 
   const count = clamp(Number.parseInt(body.scenes, 10) || 6, MIN_SCENES, MAX_SCENES);
@@ -291,9 +311,9 @@ async function createStory(request, env, user) {
   }
   const cliffhanger = !!continuation || body.series === true;
 
-  const plan = isMock(env)
+  const plan = own || (isMock(env)
     ? mockPlan(continuation ? `${continuation.seriesTitle.replace(/^Demo: /, "")}, episode ${episode}` : idea, count)
-    : await writeScript(env, { idea, style, count, lang, continuation, cliffhanger });
+    : await writeScript(env, { idea, style, count, lang, continuation, cliffhanger }));
   const mood = (MOODS.includes(body.mood) && body.mood) || plan.mood;
 
   await env.DB.batch([
@@ -305,6 +325,25 @@ async function createStory(request, env, user) {
     ),
   ]);
   return json(await getStory(env, id, user), 201);
+}
+
+/** A finished script sent with the request: { title, mood?, scenes: [{ narration, image_prompt, camera? }] }. */
+function ownScript(raw) {
+  const text = (v, max) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+  const scenes = Array.isArray(raw?.scenes) ? raw.scenes : [];
+  if (scenes.length < MIN_SCENES || scenes.length > MAX_SCENES) throw httpError(400, `A script needs ${MIN_SCENES}-${MAX_SCENES} scenes.`);
+  const title = text(raw.title, 120);
+  if (!title) throw httpError(400, "The script needs a title.");
+  return {
+    title,
+    mood: MOODS.includes(raw.mood) ? raw.mood : "calm",
+    scenes: scenes.map((sc, i) => {
+      const narration = text(sc?.narration, 700);
+      const imagePrompt = text(sc?.image_prompt, 900);
+      if (!narration || !imagePrompt) throw httpError(400, `Scene ${i + 1} needs narration and image_prompt.`);
+      return { narration, image_prompt: imagePrompt, camera: CAMERAS.includes(sc.camera) ? sc.camera : CAMERAS[i % CAMERAS.length] };
+    }),
+  };
 }
 
 /** What the script writer needs to know to continue a series: the story so far and how the characters look. */

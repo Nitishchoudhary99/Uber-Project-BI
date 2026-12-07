@@ -360,6 +360,7 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | POST | `/api/admin/drive/backup` / `disconnect` | admin | abhi backup / Drive hatao |
 | GET | `/api/stories` | sab | catalogue (home) |
 | POST | `/api/stories` | admin | `{idea, style, scenes, lang, voice, mood?, series?, format?}` → script; agla episode: `{continue_of, idea?, scenes}` (sirf owner) |
+| POST | `/api/stories` + `script` | admin/studio | `{script: {title, mood?, scenes: [{narration, image_prompt, camera?}]}, lang, voice, format, style}` — apni likhi script, AI script nahi (agla episode: `{continue_of, script}`) |
 | GET | `/api/stories/:id` | pass | story + scenes + episodes + likes/liked/saved + progress |
 | POST | `/api/stories/:id/like` / `save` | login | `{on}` — like / My List (poori series pe) |
 | PUT | `/api/stories/:id/progress` | pass | `{position, duration}` — Continue watching; naya watch = +1 view |
@@ -370,6 +371,7 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | DELETE | `/api/stories/:id` | owner/admin | story + media delete |
 | GET | `/media/:key` | sab | R2 se image/audio |
 
+"admin" wale sab rasto par `Authorization: Bearer <STUDIO_TOKEN>` bhi chalta hai (neeche **Studio** dekho).
 "pass" = login + active pass (ya admin). Errors: `401 {code:"login"}`, `402 {code:"plan"}`.
 
 ## Security notes
@@ -417,3 +419,27 @@ server par nahi. Isliye na API key chahiye, na credits, na Workers AI ke neurons
 - **Kyun Piper nahi:** Piper ki Hindi awaazein (Priyamvada, Pratham) CC BY-NC-SA (non-commercial) license par hain,
   aur KahaniTV paid app hai. Inworld/ElevenLabs jaisi Hindi awaazein paid hain.
 - Licenses aur source: `public/vendor/NOTICE.md` (eSpeak NG GPL-3.0 hai; uska license text `public/vendor/piper/` me hai).
+
+## Studio: team ki likhi series upload karna
+
+`studio/` folder se KahaniTV team apni likhi hui series (jaise `studio/series/aakhri-chitthi.json`) seedha app par daal sakti hai,
+bina kisi ke login ke:
+
+- Script hum khud likhte hain (narration Hindi me, image_prompt English me, har scene me kirdaar ka same hulia,
+  taaki har tasveer me wahi chehra/kapde lage). Isliye script ke liye AI neurons nahi lagte.
+- Tasveerein server par Workers AI (Flux) banata hai: ~170 neurons per scene, yaani 8 scene ke 3 episode ≈ 4,100 neurons.
+- Awaaz `studio/voice.mjs` computer par banata hai (wahi free Kokoro jo app me hai), phir `PUT …/audio` se upload.
+- Kaam ruk jaye (jaise roz ki free limit khatam), to dobara chalao: `studio/.state/` se wahi se aage badhta hai.
+
+```bash
+# ek baar: lamba random token Cloudflare secret me (32+ characters)
+openssl rand -hex 32            # isse copy karo
+npx wrangler secret put STUDIO_TOKEN
+
+cd studio && npm install
+KAHANITV_URL=https://kahanitv.docbrisk.com STUDIO_TOKEN=... node upload.mjs series/aakhri-chitthi.json
+node upload.mjs series/aakhri-chitthi.json --voice-only   # sirf awaaz banao, pehle sun lo
+```
+
+Token wala "KahaniTV Studio" account (`studio@kahanitv.invalid`, bina password) sirf apni stories bana/badal sakta hai:
+admin page, payments, users kuch nahi. Band karna ho to `STUDIO_TOKEN` secret delete kar do.

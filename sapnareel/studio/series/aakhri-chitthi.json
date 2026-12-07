@@ -1,0 +1,148 @@
+{
+  "series": "आख़िरी चिट्ठी",
+  "about": "An original KahaniTV Studio series: a young postwoman in a Himalayan town finds a letter that was never delivered in 1987.",
+  "lang": "hi",
+  "voice": "ai",
+  "format": "vertical",
+  "style": "cinematic photoreal, 35mm film look, soft Himalayan light, shallow depth of field, rich natural colours",
+  "episodes": [
+    {
+      "title": "आख़िरी चिट्ठी — बिना पते की चिट्ठी",
+      "mood": "mystery",
+      "scenes": [
+        {
+          "narration": "पहाड़ों के बीच बसा छोटा सा शहर, रानीखेत। सुबह का कोहरा अभी छँटा भी नहीं था, और मीरा अपनी साइकिल पर डाक का थैला लटकाए, पुराने डाकघर की ओर चल पड़ी थी।",
+          "image_prompt": "Wide shot of a small Himalayan hill town at dawn, pine and deodar forests, thick morning fog in the valley, a young Indian woman (Meera, 26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) riding an old black bicycle with a brown canvas mail bag on a winding mountain road",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "आज डाकघर की सफ़ाई का दिन था। बरसों से बंद पड़ी लकड़ी की अलमारी खोली, तो धूल के बीच से एक नीला लिफ़ाफ़ा नीचे गिर पड़ा।",
+          "image_prompt": "Inside an old dusty colonial-era Indian post office, wooden shelves and sorting boxes, dust floating in a sunbeam from a small window, Meera (26, long black braid, khaki postal jacket, red woollen scarf) opening a tall old wooden cupboard as a faded blue envelope falls out",
+          "camera": "pan-right"
+        },
+        {
+          "narration": "लिफ़ाफ़े पर मोहर थी, मार्च, उन्नीस सौ सत्तासी। पता लिखा था, शांति, देवदार कोठी, रानीखेत। और भेजने वाले की जगह, बस एक अक्षर, ह।",
+          "image_prompt": "Extreme close-up of a weathered pale blue airmail envelope with an old faded postage stamp and a round ink postmark, elegant blurred handwriting that cannot be read, held in a young woman's hands with a silver ring, warm window light, dust in the air",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "मीरा ने पोस्टमास्टर काका से पूछा। काका का चेहरा उतर गया। बोले, देवदार कोठी तो उनतालीस साल पहले एक रात आग में जल गई थी। और शांति, उस रात के बाद किसी ने उसे दोबारा नहीं देखा।",
+          "image_prompt": "An elderly Indian postmaster with thick glasses, grey sweater and woollen Pahadi cap, sitting behind a worn wooden counter with old brass scales and rubber stamps, looking troubled, Meera (26, long black braid, khaki postal jacket, red woollen scarf) standing in front holding a blue envelope, dim warm light",
+          "camera": "pan-left"
+        },
+        {
+          "narration": "शाम को मीरा चाय की दुकान पर बैठी लिफ़ाफ़े को देख रही थी। तभी पास बैठे एक बुज़ुर्ग की नज़र उस लिखावट पर पड़ी, और उनके हाथ से चाय का गिलास छूट गया।",
+          "image_prompt": "A small roadside tea stall in the Himalayan hills at golden sunset, steam rising from a kettle, Meera (26, long black braid, khaki postal jacket, red woollen scarf) sitting on a wooden bench with a blue envelope, beside her a 62-year-old Indian man (Harish, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) staring at the envelope in shock, a glass of tea falling from his hand",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "मीरा कुछ पूछ पाती, उससे पहले ही वो बुज़ुर्ग उठे, और बिना एक शब्द कहे, धुंध भरी गली में कहीं ग़ायब हो गए।",
+          "image_prompt": "A narrow stone lane of an old hill town at dusk, blue fog and warm lamp light, the back of an older man in a brown woollen shawl and grey Pahadi cap walking away into the mist, Meera (long black braid, red woollen scarf) standing in the foreground watching him, moody and mysterious",
+          "camera": "zoom-out"
+        },
+        {
+          "narration": "रात को मीरा ने अपने नानाजी का पुराना संदूक खोला। नानाजी भी कभी इसी डाकघर के पोस्टमास्टर थे। संदूक में चिट्ठियाँ थीं, तस्वीरें थीं, और एक ताले वाली डायरी।",
+          "image_prompt": "A cosy small room in a wooden mountain house at night, a single oil lamp, Meera (26, long black braid, khaki postal jacket, red woollen scarf) kneeling beside an old tin trunk full of yellowed letters and black and white photographs, holding a small leather diary with a tiny brass lock",
+          "camera": "pan-right"
+        },
+        {
+          "narration": "तभी दरवाज़े के नीचे से सरसराता हुआ एक काग़ज़ अंदर आया। उस पर काँपते हाथों से लिखा था, इस चिट्ठी को जला दो। मीरा ने दरवाज़ा खोला, बाहर सिर्फ़ अँधेरा था।",
+          "image_prompt": "Close-up of a folded piece of paper sliding in under an old wooden door at night, a thin line of cold moonlight under the door, Meera's bare feet and the edge of her red scarf in the foreground, tense thriller lighting, no readable text",
+          "camera": "zoom-in"
+        }
+      ]
+    },
+    {
+      "title": "आख़िरी चिट्ठी — देवदार कोठी",
+      "mood": "mystery",
+      "scenes": [
+        {
+          "narration": "अगली सुबह मीरा देवदार कोठी पहुँची। जंगल के बीच, जली हुई दीवारें आज भी खड़ी थीं, जैसे उनतालीस साल से किसी का इंतज़ार कर रही हों।",
+          "image_prompt": "The burnt ruins of an old colonial stone mansion deep in a misty deodar forest, blackened walls, empty arched windows, ivy and moss, morning light rays through tall trees, Meera (26, long black braid, khaki postal jacket, red woollen scarf) walking towards it, small in the frame",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "राख और टूटी ईंटों के बीच, उसे एक अधजली तस्वीर मिली। एक लड़का और एक लड़की, किसी पुल पर खड़े, खिलखिलाकर हँसते हुए।",
+          "image_prompt": "Close-up of a young woman's hand lifting a half-burnt old black and white photograph from ashes and broken bricks, the photo shows a smiling young Indian couple standing on an old iron bridge in the 1980s, burnt edges, soft morning light",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "पीछे से सूखे पत्तों के चरमराने की आवाज़ आई। मीरा पलटी। वही बुज़ुर्ग थे, चाय की दुकान वाले। इस बार वो भागे नहीं।",
+          "image_prompt": "Inside the burnt mansion ruins, dappled light, Meera (26, long black braid, khaki postal jacket, red woollen scarf) turning around startled, in the doorway stands Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) leaning on a wooden walking stick, dramatic tension",
+          "camera": "pan-left"
+        },
+        {
+          "narration": "उन्होंने धीमे से कहा, मेरा नाम हरीश बिष्ट है। वो चिट्ठी मैंने लिखी थी। और दरवाज़े के नीचे वो काग़ज़ भी मैंने ही डाला था, क्योंकि कुछ यादें जलाकर ही चैन मिलता है।",
+          "image_prompt": "Emotional close-up portrait of Harish (62-year-old Indian man, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), eyes wet with tears, soft forest light falling on his face, burnt stone wall behind him, shallow depth of field",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "उन्नीस सौ सत्तासी में हरीश और शांति एक दूसरे से प्यार करते थे। शांति का परिवार इस रिश्ते के ख़िलाफ़ था। इस चिट्ठी में हरीश ने लिखा था, आधी रात को पुराने पुल पर मिलना, हम हमेशा के लिए चले जाएँगे।",
+          "image_prompt": "Flashback scene in 1980s India, warm faded film colours, a young man (23, thin moustache, brown woollen sweater) and a young woman (20, long hair in a braid, green salwar kameez with a cream shawl) laughing together on an old iron bridge over a mountain river, pine forest around them",
+          "camera": "pan-right"
+        },
+        {
+          "narration": "उस रात हरीश पूरी रात पुल पर खड़ा रहा। शांति नहीं आई। और सुबह ख़बर आई, कि देवदार कोठी जल गई है।",
+          "image_prompt": "Flashback at night in the 1980s, a lonely young man in a brown woollen sweater standing alone on an old iron bridge under a full moon, cold blue light, in the far distance an orange glow of a mansion on fire on a forested hill, smoke rising, heartbreaking mood",
+          "camera": "zoom-out"
+        },
+        {
+          "narration": "मीरा घर लौटी, और हिम्मत करके नानाजी की डायरी का ताला तोड़ा। पन्ने पलटते पलटते, एक तारीख़ पर उसकी उँगलियाँ रुक गईं। सत्रह मार्च, उन्नीस सौ सत्तासी।",
+          "image_prompt": "Night interior of a small wooden mountain house, oil lamp light, Meera (26, long black braid, red woollen scarf) sitting at a wooden table reading an old leather diary with yellowed pages and faded handwriting, a broken small brass lock beside it, intense focused expression",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
+          "image_prompt": "Extreme close-up of a yellowed diary page with faded blue ink handwriting and one line written in red ink at the bottom, blurred so no letters are readable, a single tear drop falling onto the page, oil lamp light, cinematic suspense",
+          "camera": "zoom-in"
+        }
+      ]
+    },
+    {
+      "title": "आख़िरी चिट्ठी — पुल के उस पार",
+      "mood": "romantic",
+      "scenes": [
+        {
+          "narration": "डायरी में आगे सब लिखा था। आग वाली रात, नानाजी ने ही शांति को अपनी जीप में बिठाकर अल्मोड़ा पहुँचाया था, ताकि वो अपने परिवार से बच सके। पर चिट्ठी, उन्होंने डर के मारे कभी दी ही नहीं।",
+          "image_prompt": "Flashback at night in the 1980s, an old green army style jeep driving on a dark mountain road, headlights cutting through fog, inside a middle-aged postmaster in a grey coat driving and a frightened young woman (20, long braid, green salwar kameez, cream shawl) in the passenger seat, orange glow of fire far behind on the hill",
+          "camera": "pan-left"
+        },
+        {
+          "narration": "मीरा ने सुबह की पहली बस पकड़ी। हाथ में वही नीला लिफ़ाफ़ा था। उनतालीस साल की देर से ही सही, ये चिट्ठी आज अपने पते पर पहुँचेगी।",
+          "image_prompt": "Inside an old Indian hill state bus at sunrise, golden light through dusty windows, Meera (26, long black braid, khaki postal jacket, red woollen scarf) sitting by the window holding a faded blue envelope close to her chest, green valleys and terraced fields outside",
+          "camera": "pan-right"
+        },
+        {
+          "narration": "अल्मोड़ा के एक पुराने स्कूल में, लोगों ने बताया, शांति दीदी यहाँ तीस साल तक बच्चों को पढ़ाती रहीं। अब वो स्कूल के पीछे वाले छोटे से घर में रहती हैं, अकेली।",
+          "image_prompt": "An old stone school building in Almora in the Himalayas, children in blue school uniforms playing in the courtyard, a big old banyan tree, Meera (26, long black braid, khaki postal jacket, red woollen scarf) talking to a smiling school peon near the iron gate, bright morning light",
+          "camera": "zoom-out"
+        },
+        {
+          "narration": "आँगन में धूप सेंकती एक बुज़ुर्ग महिला ने चश्मा ठीक किया। मीरा ने काँपते हाथों से लिफ़ाफ़ा आगे बढ़ाया, और कहा, आपकी चिट्ठी है, शांति जी। थोड़ी देर से आई है।",
+          "image_prompt": "A sunny courtyard of a small mountain cottage with potted marigolds, an elderly Indian woman (Shanti, 60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) sitting on a wooden chair, Meera (26, long black braid, khaki postal jacket, red woollen scarf) kneeling beside her and offering a faded blue envelope",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "शांति जी ने चिट्ठी पढ़ी। एक बार, फिर दोबारा। आँखों से आँसू बहते रहे, पर होंठों पर एक मुस्कान आ गई। बोलीं, मैं सोचती रही, वो मुझे भूल गया।",
+          "image_prompt": "Emotional close-up of Shanti (elderly Indian woman, 60, silver hair in a bun, reading glasses, cream woollen shawl) reading an old letter, tears on her cheeks and a gentle smile, warm golden sunlight, very shallow depth of field, the letter paper blurred",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "उसी शाम, मीरा शांति जी को लेकर उसी पुराने पुल पर पहुँची। पुल के दूसरे छोर पर, छड़ी के सहारे, हरीश बिष्ट खड़े थे।",
+          "image_prompt": "An old iron bridge over a mountain river at golden sunset, pine forest and Himalayan peaks behind, on one end an elderly woman in a pale yellow saree and cream shawl with Meera (red woollen scarf, long black braid) beside her, on the far end an older man with grey beard, grey Pahadi cap and brown shawl leaning on a walking stick, wide cinematic shot",
+          "camera": "pan-right"
+        },
+        {
+          "narration": "उनतालीस साल बाद, दोनों धीरे धीरे एक दूसरे की ओर बढ़े। किसी ने कुछ नहीं कहा। हरीश ने बस अपना शॉल उतारकर, शांति के कंधों पर डाल दिया।",
+          "image_prompt": "Middle of an old iron bridge at sunset, an elderly Indian couple face to face, the grey-bearded man in a grey Pahadi cap gently placing his brown woollen shawl over the shoulders of the silver-haired woman in a pale yellow saree, both smiling with tears, warm backlight and lens flare, river below",
+          "camera": "zoom-in"
+        },
+        {
+          "narration": "मीरा ने अपनी साइकिल उठाई और मुस्कुराते हुए घर की ओर चल दी। कुछ चिट्ठियाँ देर से पहुँचती हैं, पर जब पहुँचती हैं, तो पूरी ज़िंदगी बदल देती हैं।",
+          "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) riding her old black bicycle with a canvas mail bag along a mountain road at dusk, smiling, the old iron bridge with two small figures far behind her, Himalayan peaks glowing pink, peaceful happy ending",
+          "camera": "zoom-out"
+        }
+      ]
+    }
+  ]
+}

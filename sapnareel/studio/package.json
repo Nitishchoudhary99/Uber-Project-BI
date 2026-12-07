@@ -1,0 +1,12 @@
+{
+  "name": "kahanitv-studio",
+  "private": true,
+  "description": "Uploads series written by the KahaniTV team, with the free AI voice made locally",
+  "type": "module",
+  "scripts": {
+    "upload": "node upload.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-node": "1.31.1"
+  }
+}
