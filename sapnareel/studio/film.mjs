@@ -37,18 +37,22 @@ const TAIL = 0.9; // picture after the voice ends (the next cross-fade eats part
 const ff = (...a) => execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", ...a], { stdio: ["ignore", "inherit", "inherit"] });
 const sh = (bin, a) => execFileSync(bin, a, { encoding: "utf8" }).trim();
 const pic = (e, s) => path.join(STATE, `${slug}-e${e}-s${s}.jpg`);
+const castPic = (key) => path.join(STATE, `${slug}-cast-${key}.jpg`);
+/** A ref is "episode.scene" (an earlier picture) or a cast key (a clean portrait of one character). */
+const refFile = (r) => (/^\d+\.\d+$/.test(r) ? pic(...r.split(".").map(Number)) : castPic(r));
 const wav = (e, s) => path.join(STATE, `${slug}-e${e}-s${s}.wav`);
 const secondsOf = (f) => Number(sh("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]));
 
 // ---------- 1. Pictures ----------
 
-async function paint(e, s, scene) {
-  const out = pic(e, s);
+async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   if (fs.existsSync(out)) return;
-  const refs = (scene.refs || []).map((r) => r.split(".").map(Number)).map(([re, rs]) => pic(re, rs));
-  for (const r of refs) if (!fs.existsSync(r)) throw new Error(`Scene ${e}.${s} needs picture ${r} first.`);
+  for (const r of scene.refs || []) if (!/^\d+\.\d+$/.test(r) && series.cast?.[r]) await paint(0, 0, series.cast[r], castPic(r), `cast ${r}`);
+  const refs = (scene.refs || []).map(refFile);
+  for (const r of refs) if (!fs.existsSync(r)) throw new Error(`Scene ${label} needs picture ${r} first.`);
   const keep = refs.length
-    ? `Keep every person looking exactly like in the reference image${refs.length > 1 ? "s" : ""}: same face, age, hair and clothes. `
+    ? `The reference image${refs.length > 1 ? "s show" : " shows"} only how the characters look: keep their faces, age, hair and clothes, `
+      + "but ignore the backgrounds, objects and poses there. Show only the people this scene describes, each one once. "
     : "";
   const prompt = `${keep}${scene.image_prompt}. Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
     + "main subject well inside the frame, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
@@ -66,12 +70,12 @@ async function paint(e, s, scene) {
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.result?.image) {
       fs.writeFileSync(out, Buffer.from(data.result.image, "base64"));
-      console.log(`  picture ${e}.${s}`);
+      console.log(`  picture ${label}`);
       return;
     }
     const msg = JSON.stringify(data.errors || data).slice(0, 300);
     if (/4006|daily free allocation/i.test(msg)) throw new Error("Today's free Workers AI limit is used up; run again after 00:00 UTC (05:30 IST).");
-    if (attempt >= 3) throw new Error(`Picture ${e}.${s} failed (${res.status}): ${msg}`);
+    if (attempt >= 3) throw new Error(`Picture ${label} failed (${res.status}): ${msg}`);
     await new Promise((r) => setTimeout(r, 3000 * attempt));
   }
 }

@@ -90,8 +90,8 @@
           "image_prompt": "Inside the burnt mansion ruins, dappled light, Meera (26, long black braid, khaki postal jacket, red woollen scarf) standing on foot among broken bricks, no bicycle, turning around startled, in the broken doorway stands Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) leaning on a wooden walking stick, dramatic tension",
           "camera": "pan-left",
           "refs": [
-            "1.1",
-            "1.5"
+            "meera",
+            "harish"
           ]
         },
         {
@@ -99,7 +99,7 @@
           "image_prompt": "Emotional close-up portrait of Harish (62-year-old Indian man, grey beard, round metal glasses, grey woollen Pahadi cap, brown woollen shawl), eyes wet with tears, soft forest light falling on his face, burnt blackened stone wall of a ruined mansion behind him, shallow depth of field",
           "camera": "zoom-in",
           "refs": [
-            "1.5"
+            "harish"
           ]
         },
         {
@@ -136,10 +136,10 @@
       "scenes": [
         {
           "narration": "डायरी में आगे सब लिखा था। आग वाली रात, नानाजी ने ही शांति को अपनी जीप में बिठाकर अल्मोड़ा पहुँचाया था, ताकि वो अपने परिवार से बच सके। पर चिट्ठी, उन्होंने डर के मारे कभी दी ही नहीं।",
-          "image_prompt": "Flashback at night in the 1980s, an old green army style jeep driving on a dark mountain road, headlights cutting through fog, inside a middle-aged postmaster in a grey coat driving and a frightened young woman (20, long braid, green salwar kameez, cream shawl) in the passenger seat, orange glow of fire far behind on the hill",
+          "image_prompt": "Flashback at night in the 1980s, an old green army style jeep driving on a dark mountain road, headlights cutting through fog, seen through the windscreen: a middle-aged postmaster with a moustache in a grey coat at the wheel and a frightened young woman (20, long braid, green salwar kameez, cream shawl) in the passenger seat, only these two people, an orange glow of fire far behind on the hill",
           "camera": "pan-left",
           "refs": [
-            "2.5"
+            "young_shanti"
           ]
         },
         {
@@ -160,37 +160,38 @@
         },
         {
           "narration": "आँगन में धूप सेंकती एक बुज़ुर्ग महिला ने चश्मा ठीक किया। मीरा ने काँपते हाथों से लिफ़ाफ़ा आगे बढ़ाया, और कहा, आपकी चिट्ठी है, शांति जी। थोड़ी देर से आई है।",
-          "image_prompt": "A sunny courtyard of a small mountain cottage with potted marigolds, an elderly Indian woman (Shanti, 60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) sitting on a wooden chair, Meera (26, long black braid, khaki postal jacket, red woollen scarf) kneeling beside her and offering a faded blue envelope",
+          "image_prompt": "A sunny courtyard of a small mountain cottage with potted marigolds, exactly two people: an elderly Indian woman (Shanti, 60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) sitting on a wooden chair, and Meera (26, long black braid, khaki postal jacket, red woollen scarf) kneeling beside her offering a faded blue envelope, no bicycle",
           "camera": "zoom-in",
           "refs": [
-            "1.1"
+            "meera",
+            "shanti"
           ]
         },
         {
           "narration": "शांति जी ने चिट्ठी पढ़ी। एक बार, फिर दोबारा। आँखों से आँसू बहते रहे, पर होंठों पर एक मुस्कान आ गई। बोलीं, मैं सोचती रही, वो मुझे भूल गया।",
-          "image_prompt": "Emotional close-up of Shanti (elderly Indian woman, 60, silver hair in a bun, reading glasses, cream woollen shawl) reading an old letter, tears on her cheeks and a gentle smile, warm golden sunlight, very shallow depth of field, the letter paper blurred",
+          "image_prompt": "Emotional close-up of Shanti (elderly Indian woman, 60, silver hair in a bun, reading glasses, cream woollen shawl) alone, reading an old letter held in her hands, tears on her cheeks and a gentle smile, warm golden sunlight, very shallow depth of field, the letter seen from behind so no writing is visible",
           "camera": "zoom-in",
           "refs": [
-            "3.4"
+            "shanti"
           ]
         },
         {
           "narration": "उसी शाम, मीरा शांति जी को लेकर उसी पुराने पुल पर पहुँची। पुल के दूसरे छोर पर, छड़ी के सहारे, हरीश बिष्ट खड़े थे।",
-          "image_prompt": "An old iron bridge over a mountain river at golden sunset, pine forest and Himalayan peaks behind, on one end an elderly woman in a pale yellow saree and cream shawl with Meera (red woollen scarf, long black braid) beside her, on the far end an older man with grey beard, grey Pahadi cap and brown shawl leaning on a walking stick, wide cinematic shot",
+          "image_prompt": "Wide cinematic shot of an old iron bridge over a mountain river at golden sunset, pine forest and Himalayan peaks behind; at the near end of the bridge an elderly woman in a pale yellow saree and cream shawl stands with Meera (red woollen scarf, long black braid) beside her; far away at the other end of the bridge stands a lone older man with a grey beard, grey Pahadi cap and brown shawl, leaning on a walking stick; nobody is sitting, no bicycle",
           "camera": "pan-right",
           "refs": [
-            "1.1",
-            "1.5",
-            "3.4"
+            "meera",
+            "shanti",
+            "harish"
           ]
         },
         {
           "narration": "उनतालीस साल बाद, दोनों धीरे धीरे एक दूसरे की ओर बढ़े। किसी ने कुछ नहीं कहा। हरीश ने बस अपना शॉल उतारकर, शांति के कंधों पर डाल दिया।",
-          "image_prompt": "Middle of an old iron bridge at sunset, an elderly Indian couple face to face, the grey-bearded man in a grey Pahadi cap gently placing his brown woollen shawl over the shoulders of the silver-haired woman in a pale yellow saree, both smiling with tears, warm backlight and lens flare, river below",
+          "image_prompt": "Middle of an old iron bridge at sunset, exactly two elderly people face to face: the grey-bearded man (62, grey Pahadi cap, round glasses) gently placing his brown woollen shawl over the shoulders of the silver-haired woman (60, pale yellow saree), both smiling with tears in their eyes, warm backlight and lens flare, river below, no other people",
           "camera": "zoom-in",
           "refs": [
-            "1.5",
-            "3.4"
+            "harish",
+            "shanti"
           ]
         },
         {
@@ -203,5 +204,28 @@
         }
       ]
     }
-  ]
+  ],
+  "cast": {
+    "meera": {
+      "refs": [
+        "1.1"
+      ],
+      "image_prompt": "Character portrait of the young woman from the reference image, Meera, 26, Indian, long black braid, small silver nose pin, khaki postal jacket, red woollen scarf, upper body, standing, looking at the camera, plain softly lit grey background, no bicycle"
+    },
+    "harish": {
+      "refs": [
+        "1.5"
+      ],
+      "image_prompt": "Character portrait of the older man from the reference image, Harish, 62, Indian, grey beard, round metal glasses, grey woollen Pahadi cap, brown woollen shawl, upper body, looking at the camera, plain softly lit grey background"
+    },
+    "shanti": {
+      "image_prompt": "Character portrait of Shanti, a 60-year-old Indian woman with a kind face, silver hair in a neat bun, thin reading glasses, pale yellow cotton saree and a cream woollen shawl, upper body, gentle smile, plain softly lit grey background"
+    },
+    "young_shanti": {
+      "refs": [
+        "2.5"
+      ],
+      "image_prompt": "Character portrait of the young woman from the reference image, Shanti at 20 in the 1980s, Indian, long hair in a braid, green salwar kameez with a cream shawl, upper body, plain softly lit grey background, warm faded film colours"
+    }
+  }
 }
