@@ -37,7 +37,6 @@ const AUDIO_TYPES = { "audio/wav": "wav", "audio/mpeg": "mp3", "audio/webm": "we
 const CAMERAS = ["zoom-in", "zoom-out", "pan-left", "pan-right"];
 // Background music moods; the music itself is composed in the browser (public/music.js).
 const MOODS = ["calm", "happy", "adventure", "mystery", "sad", "epic", "romantic"];
-const DEFAULT_DAILY_STORY_LIMIT = 5; // per user, protects the AI budget; set DAILY_STORY_LIMIT to change
 const MIN_SCENES = 3;
 const MAX_SCENES = 10;
 const MAX_EPISODES = 30;
@@ -99,7 +98,6 @@ async function routeApi(request, env, url) {
     return json({
       mock: isMock(env),
       payments: paymentsMode(env),
-      daily_limit: Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT,
       firebase: firebaseConfig(env),
       google_login: googleLoginReady(env),
       google_client_id: googleLoginReady(env) ? env.GDRIVE_CLIENT_ID || env.GOOGLE_CLIENT_ID : null,
@@ -118,7 +116,7 @@ async function routeApi(request, env, url) {
   const id = parts[2];
   if (!id) {
     if (method === "GET") return listStories(env, request);
-    if (method === "POST") return createStory(request, env, await requireAccess(env, request));
+    if (method === "POST") return createStory(request, env, await requireCreator(env, request));
   } else if (parts.length === 3) {
     if (method === "GET") return json(await getStory(env, id, await requireAccess(env, request)));
     if (method === "DELETE") return deleteStory(env, id, await requireAccess(env, request));
@@ -127,24 +125,31 @@ async function routeApi(request, env, url) {
   } else if (method === "PUT" && parts[3] === "progress" && parts.length === 4) {
     return saveProgress(request, env, id, await requireAccess(env, request));
   } else if (method === "POST" && parts[3] === "finish" && parts.length === 4) {
-    const user = await requireAccess(env, request);
+    const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
     return finishStory(env, id);
   } else if (parts[3] === "video" && parts.length === 5 && ((method === "POST" && parts[4] === "start") || (method === "PUT" && parts[4] === "chunk"))) {
-    const user = await requireAccess(env, request);
+    const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
     return parts[4] === "start" ? startVideo(request, env, id) : videoChunk(request, env, id, url);
   } else if (method === "POST" && parts[3] === "scenes" && parts[5] === "render" && parts.length === 6) {
-    const user = await requireAccess(env, request);
+    const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
     return renderScene(env, id, Number.parseInt(parts[4], 10));
   } else if (parts[3] === "scenes" && parts.length === 6 && ((method === "PUT" && parts[5] === "audio") || (method === "POST" && parts[5] === "voice"))) {
-    const user = await requireAccess(env, request);
+    const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
     const idx = Number.parseInt(parts[4], 10);
     return parts[5] === "audio" ? saveSceneAudio(request, env, id, idx, url) : serverVoice(request, env, id, idx);
   }
   throw httpError(404, "Not found");
+}
+
+/** Only the KahaniTV team (ADMIN_EMAILS) makes and edits stories; everyone else watches them. */
+async function requireCreator(env, request) {
+  const user = await requireUser(env, request);
+  if (!isAdmin(env, user)) throw httpError(403, "Only the KahaniTV team makes stories.");
+  return user;
 }
 
 async function requireOwner(env, id, user) {
@@ -254,13 +259,6 @@ async function createStory(request, env, user) {
   const body = await readJson(request);
   const idea = String(body.idea || "").trim().slice(0, 1000);
   if (!idea && !body.continue_of) throw httpError(400, "Story idea is required");
-
-  if (!isAdmin(env, user)) {
-    const limit = Number(env.DAILY_STORY_LIMIT) || DEFAULT_DAILY_STORY_LIMIT;
-    const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM stories WHERE user_id = ? AND created_at > ?")
-      .bind(user.id, Math.floor(Date.now() / 1000) - 86400).first();
-    if (n >= limit) throw httpError(429, `You can create ${limit} stories a day. Please come back tomorrow.`);
-  }
 
   const count = clamp(Number.parseInt(body.scenes, 10) || 6, MIN_SCENES, MAX_SCENES);
   const chosenMood = MOODS.includes(body.mood) ? body.mood : null; // null = let the AI choose

@@ -14,6 +14,8 @@ export async function refreshMe() {
 }
 
 export function renderAccountArea() {
+  // Making stories is for the KahaniTV team only; its buttons show just for admins.
+  document.body.classList.toggle("is-admin", !!state.me?.is_admin);
   const link = document.getElementById("account-link");
   if (state.me) {
     link.textContent = state.me.name.split(" ")[0];
@@ -79,7 +81,7 @@ function quickView(mode, message) {
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Start watching" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch and create stories."}</p>
+      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch the stories."}</p>
       ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
       ${cfg.google_login ? `<a class="btn btn-google btn-block" href="/api/auth/google" id="google-btn">${GOOGLE_G}<span>Continue with Google</span></a>` : ""}
       ${cfg.google_login && cfg.email_otp ? `<div class="or"><span>or</span></div>` : ""}
@@ -208,7 +210,7 @@ function passwordView(mode) {
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Create your account" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch and create stories."}</p>
+      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch the stories."}</p>
       <form id="auth-form" novalidate>
         ${signup ? `<div class="field"><label for="name">Name</label><input id="name" autocomplete="name" maxlength="80" required></div>` : ""}
         <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
@@ -517,7 +519,7 @@ export async function plansView() {
   app().innerHTML = `
     <section class="plans plans-single">
       <h1>${auto.trial_eligible ? "Start for ₹1" : "KahaniTV autopay"}</h1>
-      <p class="hint">Watch every story, create up to ${state.config.daily_limit || 5} AI stories a day, download them as videos.</p>
+      <p class="hint">Watch every story and series, new episodes as they come, and download them as videos.</p>
       ${statusLine}
       <div class="plan-grid">
         ${auto.mode === "off" ? `<article class="plan"><h2>Coming soon</h2><p class="per">Payments are not set up yet. Please try again later.</p></article>` : autopayCard(auto)}

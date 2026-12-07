@@ -42,7 +42,6 @@
     // ADMIN_EMAILS (comma-separated emails with full access and the #/admin dashboard) is set as a
     // secret, so it stays out of this public repo:  npx wrangler secret put ADMIN_EMAILS
     // Stories one user may create per 24 hours (protects the AI budget).
-    "DAILY_STORY_LIMIT": "5",
     // Password hashing cost; 30000 fits the free plan's CPU limit. Paid plan: 100000.
     "PBKDF2_ITERATIONS": "30000",
     // Set these in the Cloudflare dashboard (Worker -> Settings -> Variables and Secrets, type Text);
@@ -68,7 +67,7 @@
   // Cloudflare login and no neurons used.
   "env": {
     "mock": {
-      "vars": { "MOCK_AI": "1", "ADMIN_EMAILS": "admin@example.com", "DAILY_STORY_LIMIT": "5", "PBKDF2_ITERATIONS": "30000", "MAIL_FROM": "", "SUPPORT_EMAIL": "support@example.com" },
+      "vars": { "MOCK_AI": "1", "ADMIN_EMAILS": "admin@example.com", "PBKDF2_ITERATIONS": "30000", "MAIL_FROM": "", "SUPPORT_EMAIL": "support@example.com" },
       "d1_databases": [
         { "binding": "DB", "database_name": "sapnareel", "database_id": "3e5f25a3-3034-4fc0-baa1-a466f2b44432" }
       ]

@@ -35,7 +35,8 @@ export async function watchView(id, extra) {
   if (location.hash.split("/")[2] !== id) return; // the viewer already went elsewhere
 
   const me = state.me;
-  const isOwner = !!me && (me.is_admin || story.user_id === me.id);
+  const isOwner = !!me?.is_admin; // only the KahaniTV team makes and edits stories
+  const canDelete = isOwner || (!!me && story.user_id === me.id);
   const eps = story.episodes.filter((e) => e.status === "ready" || e.id === story.id);
   const at = eps.findIndex((e) => e.id === story.id);
   const next = eps[at + 1] || null;
@@ -122,7 +123,7 @@ export async function watchView(id, extra) {
               <option value="ai" ${story.voice !== "ai-male" ? "selected" : ""}>Woman</option>
               <option value="ai-male" ${story.voice === "ai-male" ? "selected" : ""}>Man</option>
             </select></span>` : ""}
-          ${isOwner ? `<button class="btn btn-ghost" id="delete">🗑 Delete</button>` : ""}
+          ${canDelete ? `<button class="btn btn-ghost" id="delete">🗑 Delete</button>` : ""}
         </div>
         <p class="export-status" id="export-status">${video ? `Video saved in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB` : hasVoiceAudio ? "" : isOwner
           ? "Without the AI voice the video gets music and subtitles but no narration (the device voice can't be recorded). Add the free AI voice to fix that."

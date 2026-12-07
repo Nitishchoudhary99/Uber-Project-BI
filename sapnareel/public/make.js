@@ -15,6 +15,10 @@ const STYLES = [
 
 export function createView() {
   if (!needsAccess()) return;
+  if (!state.me?.is_admin) {
+    app().innerHTML = `<div class="empty"><h1>Stories are made by the KahaniTV team</h1><p>New stories and episodes come regularly. Watch them on Home and Reels.</p><a class="btn btn-primary" href="#/">Back home</a></div>`;
+    return;
+  }
   app().innerHTML = `
     <section class="create">
       <h1>Create a story</h1>
@@ -69,7 +73,6 @@ export function createView() {
           </div>
         </div>
         <button class="btn btn-primary" type="submit">✨ Generate story</button>
-        <span class="hint small">Up to ${state.config.daily_limit || 5} stories a day.</span>
       </form>
       <div id="progress"></div>
     </section>`;

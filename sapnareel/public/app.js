@@ -112,13 +112,15 @@ async function homeView() {
     ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
     : !me.has_access
       ? `<a class="btn btn-primary" href="#/plans">${me.trial_used ? "Turn on autopay · ₹299 / 15 days" : "Start your ₹1 trial"}</a>`
-      : `<a class="btn btn-primary" href="#/create">+ Create a story</a>`;
+      : me.is_admin
+        ? `<a class="btn btn-primary" href="#/create">+ Create a story</a>`
+        : `<a class="btn btn-primary" href="#/reels">▶ Watch reels</a>`;
 
   if (!stories.length) {
     app().innerHTML = `
       <div class="empty">
         <h1>Har idea ki kahaani, film ki tarah</h1>
-        <p>Write one line. AI writes the script, paints every scene, narrates it and adds music, episode after episode.</p>
+        <p>${me?.is_admin ? "Write one line. AI writes the script, paints every scene, narrates it and adds music, episode after episode." : "AI stories with pictures, narration and music, episode after episode. New stories are coming soon."}</p>
         ${cta}
       </div>`;
     return;
@@ -231,7 +233,7 @@ async function reelsView(startId) {
   }
   if (!location.hash.startsWith("#/reels")) return;
   if (!list.length) {
-    app().innerHTML = `<div class="empty"><h1>No reels yet</h1><p>Create the first story.</p><a class="btn btn-primary" href="#/create">+ Create a story</a></div>`;
+    app().innerHTML = `<div class="empty"><h1>No reels yet</h1>${state.me?.is_admin ? `<p>Create the first story.</p><a class="btn btn-primary" href="#/create">+ Create a story</a>` : "<p>New stories are coming soon.</p>"}</div>`;
     return;
   }
   // Series with videos first, newest first; inside a series the episodes follow in order,

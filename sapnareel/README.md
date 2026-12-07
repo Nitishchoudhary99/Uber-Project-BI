@@ -2,7 +2,7 @@
 
 *Har idea ki kahaani, film ki tarah.* Ek line ka idea likho → AI script likhta hai → har scene ki cinematic image banata hai → narrator bolta hai → **background music** bajta hai → app use **movie ki tarah** chalata hai (slow zoom/pan, crossfade, subtitles). Video file bhi browser me hi ban jaati hai (MP4/WebM download, music ke saath).
 
-**Features:** login/signup (email + password, password reset) · **Sirf Autopay (Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 15 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana (English/Hindi, 7 visual styles, 3–10 scenes) · **free AI narrator, Hindi + English (aurat/aadmi), video me bhi** ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
+**Features:** login/signup (email + password, password reset) · **Sirf Autopay (Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 15 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana sirf admin (English/Hindi, 7 visual styles, 3–10 scenes; users sirf dekhte hain) · **free AI narrator, Hindi + English (aurat/aadmi), video me bhi** ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
 
 Sab kuch **Cloudflare free plan** pe chalta hai:
 
@@ -71,10 +71,9 @@ dikhti hai aur kya missing hai (jab tak koi admin set nahi, koi bhi logged-in us
 
 ### Apni details (Cloudflare dashboard → sapnareel → Settings → Variables and Secrets, type *Text*)
 
-- `ADMIN_EMAILS` / `ADMIN_PHONES` (secrets, upar dekho): aapka email / mobile → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete.
+- `ADMIN_EMAILS` / `ADMIN_PHONES` (secrets, upar dekho): aapka email / mobile → bina pass full access + `#/admin` dashboard (revenue, users) + kisi bhi story ko delete. **Stories sirf admin banate hain**: Create button, naye episode, AI awaaz jodna aur video banana sirf inhi ko dikhta hai (server bhi baaki sabko 403 deta hai). Users sirf dekhte hain.
 - `BUSINESS_NAME`, `SUPPORT_EMAIL`, `SUPPORT_PHONE`, `BUSINESS_ADDRESS`: Contact/Terms/Refund pages pe dikhte hain.
 - `MAIL_FROM`: login code + password-reset email ka sender (Resend me verified domain), jaise `KahaniTV <login@docbrisk.com>`.
-- `DAILY_STORY_LIMIT` (`wrangler.jsonc` me): ek user din me kitni stories bana sakta hai (default 5).
 
 `wrangler.jsonc` me `"keep_vars": true` hai, isliye dashboard me daale variables Git deploy pe mitte nahi.
 
@@ -332,8 +331,8 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 
 | Method | Path | Kaun | Kaam |
 |---|---|---|---|
-| POST | `/api/stories/:id/video/start` | owner/admin | `{type, size}` → Drive upload shuru |
-| PUT | `/api/stories/:id/video/chunk?start=N` | owner/admin | video ka 8 MB tukda → Drive |
+| POST | `/api/stories/:id/video/start` | admin | `{type, size}` → Drive upload shuru |
+| PUT | `/api/stories/:id/video/chunk?start=N` | admin | video ka 8 MB tukda → Drive |
 | GET | `/media/:id/video.mp4` | sab | video Drive se stream (Range/seek; `?download=1`) |
 | POST | `/api/admin/drive/move` | admin | D1 ki purani files Drive me (25 per call) |
 | GET/POST | `/api/admin/settings` (+ `/check`, `/webhook-secret`) | admin | app me keys save / try karna |
@@ -360,14 +359,14 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | GET | `/api/admin/drive/connect` → `callback` | admin | Google login → Drive connect |
 | POST | `/api/admin/drive/backup` / `disconnect` | admin | abhi backup / Drive hatao |
 | GET | `/api/stories` | sab | catalogue (home) |
-| POST | `/api/stories` | pass | `{idea, style, scenes, lang, voice, mood?, series?, format?}` → script; agla episode: `{continue_of, idea?, scenes}` (sirf owner) |
+| POST | `/api/stories` | admin | `{idea, style, scenes, lang, voice, mood?, series?, format?}` → script; agla episode: `{continue_of, idea?, scenes}` (sirf owner) |
 | GET | `/api/stories/:id` | pass | story + scenes + episodes + likes/liked/saved + progress |
 | POST | `/api/stories/:id/like` / `save` | login | `{on}` — like / My List (poori series pe) |
 | PUT | `/api/stories/:id/progress` | pass | `{position, duration}` — Continue watching; naya watch = +1 view |
-| POST | `/api/stories/:id/scenes/:idx/render` | owner | ek scene ki image |
-| PUT | `/api/stories/:id/scenes/:idx/audio?voice=ai\|ai-male` | owner | phone par bani narration (WAV/MP3/WebM/Ogg, max 1.9 MB) save karo |
-| POST | `/api/stories/:id/scenes/:idx/voice` | owner | `{voice}` — server ki English awaaz (Aura), jab device na bana sake |
-| POST | `/api/stories/:id/finish` | owner | story ko home feed me daalo |
+| POST | `/api/stories/:id/scenes/:idx/render` | admin | ek scene ki image |
+| PUT | `/api/stories/:id/scenes/:idx/audio?voice=ai\|ai-male` | admin | phone par bani narration (WAV/MP3/WebM/Ogg, max 1.9 MB) save karo |
+| POST | `/api/stories/:id/scenes/:idx/voice` | admin | `{voice}` — server ki English awaaz (Aura), jab device na bana sake |
+| POST | `/api/stories/:id/finish` | admin | story ko home feed me daalo |
 | DELETE | `/api/stories/:id` | owner/admin | story + media delete |
 | GET | `/media/:key` | sab | R2 se image/audio |
 
