@@ -1,6 +1,6 @@
 {
   "series": "आख़िरी चिट्ठी",
-  "about": "An original KahaniTV Studio series: a young postwoman in a Himalayan town finds a letter that was never delivered in 1987. Scene refs (\"episode.scene\") name earlier pictures whose people should look the same.",
+  "about": "An original KahaniTV Studio series: a young postwoman in a Himalayan town finds a letter that was never delivered in 1987. Scene refs (\"episode.scene\") name earlier pictures whose people should look the same. fx: atmosphere on the moving shot (fog, dust, embers, flicker, glow).",
   "lang": "hi",
   "voice": "ai",
   "format": "vertical",
@@ -13,7 +13,10 @@
         {
           "narration": "पहाड़ों के बीच बसा छोटा सा शहर, रानीखेत। सुबह का कोहरा अभी छँटा भी नहीं था, और मीरा अपनी साइकिल पर डाक का थैला लटकाए, पुराने डाकघर की ओर चल पड़ी थी।",
           "image_prompt": "Wide shot of a small Himalayan hill town at dawn, pine and deodar forests, thick morning fog in the valley, a young Indian woman (Meera, 26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) riding an old black bicycle with a brown canvas mail bag on a winding mountain road",
-          "camera": "zoom-in"
+          "camera": "zoom-in",
+          "fx": [
+            "fog"
+          ]
         },
         {
           "narration": "आज डाकघर की सफ़ाई का दिन था। बरसों से बंद पड़ी लकड़ी की अलमारी खोली, तो धूल के बीच से एक नीला लिफ़ाफ़ा नीचे गिर पड़ा।",
@@ -21,12 +24,18 @@
           "camera": "pan-right",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "dust"
           ]
         },
         {
           "narration": "लिफ़ाफ़े पर मोहर थी, मार्च, उन्नीस सौ सत्तासी। पता लिखा था, शांति, देवदार कोठी, रानीखेत। और भेजने वाले की जगह, बस एक अक्षर, ह।",
           "image_prompt": "Extreme close-up of a weathered pale blue airmail envelope with an old faded postage stamp and a round ink postmark, elegant blurred handwriting that cannot be read, held in a young woman's hands with a silver ring, warm window light, dust in the air",
-          "camera": "zoom-in"
+          "camera": "zoom-in",
+          "fx": [
+            "dust"
+          ]
         },
         {
           "narration": "मीरा ने पोस्टमास्टर काका से पूछा। काका का चेहरा उतर गया। बोले, देवदार कोठी तो उनतालीस साल पहले एक रात आग में जल गई थी। और शांति, उस रात के बाद किसी ने उसे दोबारा नहीं देखा।",
@@ -34,6 +43,9 @@
           "camera": "pan-left",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "dust"
           ]
         },
         {
@@ -42,6 +54,10 @@
           "camera": "zoom-in",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "glow",
+            "fog"
           ]
         },
         {
@@ -51,6 +67,9 @@
           "refs": [
             "1.1",
             "1.5"
+          ],
+          "fx": [
+            "fog"
           ]
         },
         {
@@ -59,12 +78,19 @@
           "camera": "pan-right",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "flicker",
+            "dust"
           ]
         },
         {
           "narration": "तभी दरवाज़े के नीचे से सरसराता हुआ एक काग़ज़ अंदर आया। उस पर काँपते हाथों से लिखा था, इस चिट्ठी को जला दो। मीरा ने दरवाज़ा खोला, बाहर सिर्फ़ अँधेरा था।",
           "image_prompt": "Close-up of a folded piece of paper sliding in under an old wooden door at night, a thin line of cold moonlight under the door, Meera's bare feet and the edge of her red scarf in the foreground, tense thriller lighting, no readable text",
-          "camera": "zoom-in"
+          "camera": "zoom-in",
+          "fx": [
+            "dust"
+          ]
         }
       ]
     },
@@ -78,12 +104,19 @@
           "camera": "zoom-in",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "fog",
+            "glow"
           ]
         },
         {
           "narration": "राख और टूटी ईंटों के बीच, उसे एक अधजली तस्वीर मिली। एक लड़का और एक लड़की, किसी पुल पर खड़े, खिलखिलाकर हँसते हुए।",
           "image_prompt": "Close-up of a young woman's hand lifting a half-burnt old black and white photograph from ashes and broken bricks, the photo shows a smiling young Indian couple standing on an old iron bridge in the 1980s, burnt edges, soft morning light",
-          "camera": "zoom-in"
+          "camera": "zoom-in",
+          "fx": [
+            "dust"
+          ]
         },
         {
           "narration": "पीछे से सूखे पत्तों के चरमराने की आवाज़ आई। मीरा पलटी। वही बुज़ुर्ग थे, चाय की दुकान वाले। इस बार वो भागे नहीं।",
@@ -92,6 +125,9 @@
           "refs": [
             "meera",
             "harish"
+          ],
+          "fx": [
+            "dust"
           ]
         },
         {
@@ -100,12 +136,19 @@
           "camera": "zoom-in",
           "refs": [
             "harish"
+          ],
+          "fx": [
+            "dust"
           ]
         },
         {
           "narration": "उन्नीस सौ सत्तासी में हरीश और शांति एक दूसरे से प्यार करते थे। शांति का परिवार इस रिश्ते के ख़िलाफ़ था। इस चिट्ठी में हरीश ने लिखा था, आधी रात को पुराने पुल पर मिलना, हम हमेशा के लिए चले जाएँगे।",
           "image_prompt": "Flashback scene in 1980s India, warm faded film colours, a young man (23, thin moustache, brown woollen sweater) and a young woman (20, long hair in a braid, green salwar kameez with a cream shawl) laughing together on an old iron bridge over a mountain river, pine forest around them",
-          "camera": "pan-right"
+          "camera": "pan-right",
+          "fx": [
+            "glow",
+            "dust"
+          ]
         },
         {
           "narration": "उस रात हरीश पूरी रात पुल पर खड़ा रहा। शांति नहीं आई। और सुबह ख़बर आई, कि देवदार कोठी जल गई है।",
@@ -113,6 +156,10 @@
           "camera": "zoom-out",
           "refs": [
             "2.5"
+          ],
+          "fx": [
+            "embers",
+            "fog"
           ]
         },
         {
@@ -121,12 +168,19 @@
           "camera": "zoom-in",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "flicker",
+            "dust"
           ]
         },
         {
           "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
           "image_prompt": "Extreme close-up of a yellowed old diary page filled with faded blue ink handwriting, all writing soft and out of focus so nothing can be read, a small smudge of red ink near the bottom of the page, a single tear drop falling onto the paper, oil lamp light, cinematic suspense",
-          "camera": "zoom-in"
+          "camera": "zoom-in",
+          "fx": [
+            "flicker"
+          ]
         }
       ]
     },
@@ -140,6 +194,10 @@
           "camera": "pan-left",
           "refs": [
             "young_shanti"
+          ],
+          "fx": [
+            "fog",
+            "embers"
           ]
         },
         {
@@ -148,6 +206,10 @@
           "camera": "pan-right",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "glow",
+            "dust"
           ]
         },
         {
@@ -156,6 +218,9 @@
           "camera": "zoom-out",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "glow"
           ]
         },
         {
@@ -165,6 +230,10 @@
           "refs": [
             "meera",
             "shanti"
+          ],
+          "fx": [
+            "glow",
+            "dust"
           ]
         },
         {
@@ -173,6 +242,10 @@
           "camera": "zoom-in",
           "refs": [
             "shanti"
+          ],
+          "fx": [
+            "glow",
+            "dust"
           ]
         },
         {
@@ -183,6 +256,9 @@
             "meera",
             "shanti",
             "harish"
+          ],
+          "fx": [
+            "glow"
           ]
         },
         {
@@ -192,6 +268,9 @@
           "refs": [
             "harish",
             "shanti"
+          ],
+          "fx": [
+            "glow"
           ]
         },
         {
@@ -200,6 +279,10 @@
           "camera": "zoom-out",
           "refs": [
             "1.1"
+          ],
+          "fx": [
+            "glow",
+            "fog"
           ]
         }
       ]

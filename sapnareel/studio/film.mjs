@@ -25,7 +25,7 @@ const series = JSON.parse(fs.readFileSync(file, "utf8"));
 const slug = path.basename(file, ".json");
 const pick = args.includes("--episodes") ? args[args.indexOf("--episodes") + 1].split(",").map(Number) : null;
 const STATE = path.join(HERE, ".state");
-const WORK = path.join(STATE, "film", slug);
+const WORK = path.join(STATE, args.includes("--flat") ? "film" : "film3d", slug);
 fs.mkdirSync(WORK, { recursive: true });
 
 const MODEL = "@cf/black-forest-labs/flux-2-klein-4b";
@@ -110,7 +110,27 @@ function subtitleLines(text, start, seconds) {
   });
 }
 
-function sceneClip(image, seconds, camera, out, { dim = false } = {}) {
+// 3D motion (motion.py): Depth Anything V2 Small, Apache-2.0. "--flat" uses the plain 2D zoom/pan instead.
+const DEPTH_URL = "https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/4472b7362082ad9968fee890ca0f1e5aca36b93d/onnx/model.onnx";
+const DEPTH = path.join(process.env.KAHANITV_VOICE_CACHE || path.join(HERE, ".cache"), "depth-anything-v2-small.onnx");
+const FLAT = args.includes("--flat");
+
+async function depthModel() {
+  if (FLAT || fs.existsSync(DEPTH)) return;
+  console.log("Downloading the depth model (99 MB, once)…");
+  const res = await fetch(DEPTH_URL);
+  if (!res.ok) throw new Error(`Depth model download failed (${res.status})`);
+  fs.mkdirSync(path.dirname(DEPTH), { recursive: true });
+  fs.writeFileSync(`${DEPTH}.part`, Buffer.from(await res.arrayBuffer()));
+  fs.renameSync(`${DEPTH}.part`, DEPTH);
+}
+
+function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
+  if (!FLAT) {
+    execFileSync("python3", [path.join(HERE, "motion.py"), "--image", image, "--out", out, "--seconds", seconds.toFixed(3),
+      "--camera", camera, "--fx", fx.join(","), "--depth-model", DEPTH, ...(dim ? ["--dim"] : [])], { stdio: ["ignore", "inherit", "inherit"] });
+    return;
+  }
   const n = Math.round(seconds * FPS);
   const p = `(on/${n})`;
   const move = {
@@ -160,7 +180,7 @@ function film(e, ep) {
 
   // Title card over the first picture.
   const TITLE = 4;
-  sceneClip(pic(e, 1), TITLE + XF, "zoom-in", path.join(dir, "c00.mp4"), { dim: true });
+  sceneClip(pic(e, 1), TITLE + XF, "zoom-in", path.join(dir, "c00.mp4"), { dim: true, fx: ep.scenes[0].fx });
   clips.push({ file: path.join(dir, "c00.mp4"), seconds: TITLE + XF });
   events.push(`Dialogue: 0,${assTime(0.3)},${assTime(TITLE)},Small,,0,0,0,,{\\fad(400,400)}एपिसोड ${e}`);
   events.push(`Dialogue: 0,${assTime(0.3)},${assTime(TITLE)},Title,,0,0,0,,{\\fad(600,400)}${assText(seriesName)}`);
@@ -172,7 +192,7 @@ function film(e, ep) {
     const voice = secondsOf(wav(e, s));
     const seconds = LEAD + voice + TAIL + XF;
     const out = path.join(dir, `c${String(s).padStart(2, "0")}.mp4`);
-    if (!fs.existsSync(out)) sceneClip(pic(e, s), seconds, sc.camera, out);
+    if (!fs.existsSync(out)) sceneClip(pic(e, s), seconds, sc.camera, out, { fx: sc.fx });
     clips.push({ file: out, seconds });
     const start = at + LEAD;
     voices.push({ file: wav(e, s), start });
@@ -184,7 +204,7 @@ function film(e, ep) {
 
   // End card.
   const END = 4.5;
-  sceneClip(pic(e, ep.scenes.length), END, "zoom-out", path.join(dir, "c99.mp4"), { dim: true });
+  sceneClip(pic(e, ep.scenes.length), END, "zoom-out", path.join(dir, "c99.mp4"), { dim: true, fx: ep.scenes.at(-1).fx });
   clips.push({ file: path.join(dir, "c99.mp4"), seconds: END });
   const endText = last ? "समाप्त" : "अगले एपिसोड में…";
   events.push(`Dialogue: 0,${assTime(at + 0.5)},${assTime(at + END - 0.2)},Title,,0,0,0,,{\\fad(500,500)}${endText}`);
@@ -257,6 +277,7 @@ if (needPictures && (!process.env.CF_ACCOUNT_ID || !process.env.CF_API_TOKEN)) {
   process.exit(2);
 }
 const gender = series.voice === "ai-male" ? "male" : "female";
+await depthModel();
 for (const [i, ep] of series.episodes.entries()) {
   const e = i + 1;
   if (pick && !pick.includes(e)) continue;

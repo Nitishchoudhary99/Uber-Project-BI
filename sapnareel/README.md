@@ -451,7 +451,11 @@ Ek series ke har episode ki poori vertical film (1080×1920, phone/Reels/Shorts 
 - **Tasveerein:** Workers AI ka `flux-2-klein-4b` (768×1344, seedha vertical). Har scene ke `refs` (jaise `"1.1"` = episode 1 scene 1)
   pichhli tasveerein reference ki tarah bhejte hain, isliye Meera/Harish ka chehra aur kapde har scene me wahi rehte hain.
 - **Awaaz:** wahi free Kokoro (`voice.mjs`).
-- **Film:** dheema camera move (zoom/pan), scenes ke beech cross-fade, Hindi subtitle (Noto Sans Devanagari, complex shaping),
+- **3D motion (`motion.py`):** har tasveer ki depth (Depth Anything V2 Small, Apache-2.0, CPU par) nikal ke camera asli 3D me chalta hai:
+  dolly (aage/peeche) ya truck (side me), jisme paas ki cheezein door ke pahadon se tez sarakti hain. Upar se scene ka `fx`:
+  `fog` (udta kohra), `dust` (roshni me dhool), `embers` (chingariyan), `flicker` (lamp), `glow` (dhoop ki chamak).
+  `--flat` dene par purana 2D zoom/pan. Iske liye `pip install numpy opencv-python-headless onnxruntime`.
+- **Film:** scenes ke beech cross-fade, Hindi subtitle (Noto Sans Devanagari, complex shaping),
   title card, "अगले एपिसोड में…"/"समाप्त" card, halka music (sine waves se, apna banaya), vignette aur film grain.
 
 ```bash
