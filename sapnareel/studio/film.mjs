@@ -46,8 +46,17 @@ const secondsOf = (f) => Number(sh("ffprobe", ["-v", "error", "-show_entries", "
 
 // ---------- 1. Pictures ----------
 
+// Every picture is also kept (smaller) in series/<series>-pictures/, which is committed: a fresh checkout reuses
+// them instead of painting again, and kaggle.mjs reads them from there.
+const KEEP = path.join(path.dirname(path.resolve(file)), `${slug}-pictures`);
+const kept = (out) => path.join(KEEP, path.basename(out).slice(slug.length + 1));
+
 async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   if (fs.existsSync(out)) return;
+  if (fs.existsSync(kept(out))) {
+    fs.copyFileSync(kept(out), out);
+    return;
+  }
   for (const r of scene.refs || []) if (!/^\d+\.\d+$/.test(r) && series.cast?.[r]) await paint(0, 0, series.cast[r], castPic(r), `cast ${r}`);
   const refs = (scene.refs || []).map(refFile);
   // Cast keys bring their written look too, so a scene prompt only has to name the people.
@@ -76,6 +85,8 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.result?.image) {
       fs.writeFileSync(out, Buffer.from(data.result.image, "base64"));
+      fs.mkdirSync(KEEP, { recursive: true });
+      ff("-i", out, "-q:v", "3", kept(out));
       console.log(`  picture ${label}`);
       return;
     }
