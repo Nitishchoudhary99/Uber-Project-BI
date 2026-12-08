@@ -1,0 +1,77 @@
+#!/usr/bin/env node
+// KahaniTV Studio: makes real moving clips on a free Kaggle GPU (kaggle_motion.py), then fetches them.
+//
+//   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs push series/aakhri-chitthi.json 1.1,1.2 [--steps 30 --frames 81]
+//   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs status
+//   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs fetch series/aakhri-chitthi.json
+//
+// The pictures are read from this public GitHub repository (studio/series/<series>-pictures/eN-sM.jpg).
+// Clips are saved as studio/.state/<series>-eN-sM.motion.mp4; film.mjs uses them when present.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const API = "https://www.kaggle.com/api/v1/kernels.KernelsApiService";
+const USER = process.env.KAGGLE_USER;
+const TOKEN = process.env.KAGGLE_API_TOKEN;
+const SLUG = process.env.KAGGLE_SLUG || "kahanitv-motion";
+const RAW = process.env.PICTURES_BASE || "https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/main/sapnareel/studio/series";
+const [cmd, file, list] = process.argv.slice(2);
+const opt = (name, def) => {
+  const i = process.argv.indexOf(`--${name}`);
+  return i > 0 ? Number(process.argv[i + 1]) : def;
+};
+if (!USER || !TOKEN || !cmd) {
+  console.error("Set KAGGLE_USER and KAGGLE_API_TOKEN; commands: push <series.json> <e.s,...> | status | fetch <series.json>");
+  process.exit(2);
+}
+
+async function call(method, body) {
+  const res = await fetch(`${API}/${method}`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${TOKEN}`, "content-type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`${method}: ${res.status} ${text.slice(0, 300)}`);
+  return JSON.parse(text || "{}");
+}
+
+const STATUS = ["queued", "running", "complete", "error", "cancelRequested", "cancelAcknowledged", "newScript"];
+
+if (cmd === "push") {
+  const series = JSON.parse(fs.readFileSync(file, "utf8"));
+  const slug = path.basename(file, ".json");
+  const scenes = list.split(",").map((r) => {
+    const [e, s] = r.split(".").map(Number);
+    const sc = series.episodes[e - 1].scenes[s - 1];
+    if (!sc?.motion) throw new Error(`Scene ${r} has no "motion" line.`);
+    return { name: `e${e}-s${s}`, motion: sc.motion, image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
+  });
+  const job = { scenes, steps: opt("steps", 30), frames: opt("frames", 81), width: opt("width", 480), height: opt("height", 832),
+    budget_s: opt("budget", 10.5 * 3600) };
+  const text = fs.readFileSync(path.join(HERE, "kaggle_motion.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify(job)));
+  const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
+    isPrivate: true, enableGpu: true, enableInternet: true });
+  console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} clips)`);
+} else if (cmd === "status") {
+  const r = await call("GetKernelSessionStatus", { userName: USER, kernelSlug: SLUG });
+  console.log(typeof r.status === "number" ? STATUS[r.status] : r.status || "queued", r.failureMessage || "");
+} else if (cmd === "fetch") {
+  const slug = path.basename(file, ".json");
+  const r = await call("ListKernelSessionOutput", { userName: USER, kernelSlug: SLUG });
+  if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
+  for (const f of r.files || []) {
+    const name = f.fileName || f.file_name;
+    if (!/^e\d+-s\d+\.mp4$/.test(name)) continue;
+    const res = await fetch(f.url);
+    if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
+    const out = path.join(HERE, ".state", `${slug}-${name.replace(".mp4", ".motion.mp4")}`);
+    fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+    console.log("  got", out);
+  }
+} else {
+  console.error("Unknown command", cmd);
+  process.exit(2);
+}
