@@ -149,6 +149,30 @@ function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
   ff("-i", image, "-vf", vf, "-frames:v", String(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
 }
 
+/**
+ * A scene with a real-motion clip: the 3D camera move on the sharp picture first, then a dissolve into the
+ * clip (which starts from that same picture), played a little slower so it fills more of the narration.
+ */
+function motionScene(image, moving, seconds, sc, out) {
+  const SLOW = 0.75;
+  const DIS = 0.6;
+  const clipLen = secondsOf(moving) / SLOW;
+  const motionPart = out.replace(/\.mp4$/, "-clip.mp4");
+  ff("-i", moving, "-vf", `setpts=PTS/${SLOW},fps=${FPS},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=${W}:${H}:flags=lanczos,unsharp=5:5:0.6,format=yuv420p`,
+    "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", motionPart);
+  if (seconds <= clipLen + 1) {
+    ff("-i", motionPart, "-vf", `tpad=stop_mode=clone:stop_duration=${seconds}`, "-t", seconds.toFixed(3),
+      "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
+    return;
+  }
+  const stillLen = seconds - clipLen + DIS;
+  const still = out.replace(/\.mp4$/, "-still.mp4");
+  sceneClip(image, stillLen, "zoom-out", still, { fx: sc.fx });
+  ff("-i", still, "-i", motionPart, "-filter_complex",
+    `[0:v][1:v]xfade=transition=fade:duration=${DIS}:offset=${(stillLen - DIS).toFixed(3)},format=yuv420p[v]`,
+    "-map", "[v]", "-t", seconds.toFixed(3), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
+}
+
 const CHORDS = {
   mystery: [[110, 130.81, 164.81], [87.31, 130.81, 174.61]],
   sad: [[110, 130.81, 164.81], [98, 146.83, 196]],
@@ -192,8 +216,15 @@ function film(e, ep) {
     const voice = secondsOf(wav(e, s));
     const seconds = LEAD + voice + TAIL + XF;
     const out = path.join(dir, `c${String(s).padStart(2, "0")}.mp4`);
-    if (!fs.existsSync(out)) sceneClip(pic(e, s), seconds, sc.camera, out, { fx: sc.fx });
-    clips.push({ file: out, seconds });
+    const moving = path.join(STATE, `${slug}-e${e}-s${s}.motion.mp4`); // a real-motion clip from kaggle.mjs, if made
+    if (fs.existsSync(moving)) {
+      const outM = out.replace(/\.mp4$/, "m.mp4");
+      if (!fs.existsSync(outM)) motionScene(pic(e, s), moving, seconds, sc, outM);
+      clips.push({ file: outM, seconds });
+    } else {
+      if (!fs.existsSync(out)) sceneClip(pic(e, s), seconds, sc.camera, out, { fx: sc.fx });
+      clips.push({ file: out, seconds });
+    }
     const start = at + LEAD;
     voices.push({ file: wav(e, s), start });
     for (const l of subtitleLines(sc.narration, start, voice)) {
