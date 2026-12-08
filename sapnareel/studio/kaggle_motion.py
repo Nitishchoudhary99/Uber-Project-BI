@@ -3,6 +3,8 @@
 # file as a Kaggle script; the clips land in /kaggle/working/<scene>.mp4 and are fetched from there.
 import json
 import os
+
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 import subprocess
 import sys
 import time
@@ -26,8 +28,9 @@ from PIL import Image  # noqa: E402
 
 log("GPUs:", [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())])
 MODEL = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
-dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
-dtype = getattr(torch, JOB.get("dtype", "")) if JOB.get("dtype") else dtype
+# float16: on a T4 (no native bfloat16) only float16 gets the memory-efficient attention kernel;
+# bfloat16 falls back to plain attention and runs out of memory (seen Dec 2026).
+dtype = getattr(torch, JOB.get("dtype") or "float16")
 vae = AutoencoderKLWan.from_pretrained(MODEL, subfolder="vae", torch_dtype=torch.float32)
 pipe = WanImageToVideoPipeline.from_pretrained(MODEL, vae=vae, torch_dtype=dtype)
 pipe.enable_model_cpu_offload()
@@ -68,6 +71,11 @@ for sc in JOB["scenes"]:
         num_inference_steps=JOB.get("steps", 30),
         generator=torch.Generator("cpu").manual_seed(JOB.get("seed", 42)),
     ).frames[0]
+    import numpy as np
+    arr = np.asarray(frames, dtype=np.float32)
+    if not np.isfinite(arr).all() or arr.mean() < 0.02:
+        log(f"clip {name} came out broken (NaN or black, mean {np.nanmean(arr):.3f}); skipped")
+        continue
     export_to_video(frames, f"{OUT}/{name}.mp4", fps=JOB.get("fps", 24))
     done.append({"name": name, "seconds": round(time.time() - t, 1)})
     log(f"clip {name} done in {time.time() - t:.0f}s")
