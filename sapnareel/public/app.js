@@ -19,6 +19,8 @@ import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, for
 
 
 window.addEventListener("hashchange", route);
+// The top bar is see-through over the home banner and turns solid once the page scrolls.
+window.addEventListener("scroll", () => document.querySelector(".topbar").classList.toggle("solid", window.scrollY > 40), { passive: true });
 init();
 
 async function init() {
@@ -98,6 +100,7 @@ function route() {
     setup: setupView,
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };
+  document.body.classList.toggle("is-home", !views[section]);
   (views[section] || homeView)();
   document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === (section || "home") ||
     (a.dataset.tab === "account" && ["login", "signup", "plans", "account"].includes(section))));
@@ -108,16 +111,32 @@ function route() {
 
 let homeFilter = { mood: "", q: "" };
 
+// The last story list is kept on the phone, so Home draws at once and then refreshes quietly.
+const LIST_KEY = "kahanitv-stories";
+// Per account, because the list carries this viewer's likes and progress.
+const listKey = () => `${LIST_KEY}:${state.me?.id || "guest"}`;
+const lastList = () => { try { return JSON.parse(localStorage.getItem(listKey())); } catch { return null; } };
+
 async function homeView() {
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  const cached = lastList();
+  if (cached?.length) drawHome(cached);
+  else app().innerHTML = skeleton();
   let stories;
   try {
     stories = await api("/api/stories");
   } catch (err) {
-    app().innerHTML = `<div class="empty"><h1>Can't load stories</h1><p>${esc(err.message)}</p></div>`;
+    if (!cached?.length) app().innerHTML = `<div class="empty"><h1>Can't load stories</h1><p>${esc(err.message)}</p></div>`;
     return;
   }
+  try { localStorage.setItem(listKey(), JSON.stringify(stories)); } catch { /* storage full: fine */ }
   if (location.hash.replace(/^#\/?/, "") !== "") return; // the visitor already went elsewhere
+  if (cached && JSON.stringify(cached) === JSON.stringify(stories)) return; // nothing changed
+  const y = window.scrollY;
+  drawHome(stories);
+  if (cached?.length) window.scrollTo(0, y);
+}
+
+function drawHome(stories) {
   const me = state.me;
   const cta = !me
     ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
@@ -141,23 +160,41 @@ async function homeView() {
   const score = (s) => s.views + s.likes * 3 + s.count;
   const byNew = [...all].sort((a, b) => b.created_at - a.created_at);
   const trending = [...all].sort((a, b) => score(b) - score(a) || b.created_at - a.created_at);
-  const hero = trending[0];
   const continueRow = all.filter((s) => s.last && !(s.last === s.resume && s.last.duration && s.last.position >= s.last.duration * 0.92))
     .sort((a, b) => b.watched_at - a.watched_at);
 
+  const slides = trending.slice(0, 5);
   app().innerHTML = `
-    <section class="hero" style="background-image:url('${mediaUrl(hero.cover_key)}')">
-      <div class="hero-body">
-        <span class="tag">🔥 Trending${hero.count > 1 ? ` · ${hero.count} episodes` : ""}</span>
-        <h1>${esc(hero.title)}</h1>
-        <p>${esc(hero.idea)}</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#/watch/${hero.resume.id}">▶ ${hero.last ? `Continue EP ${hero.resume.episode}` : "Play"}</a>
-          <a class="btn" href="#/reels/${hero.episodes[0].id}">▶ Reels</a>
-          ${me && me.has_access ? "" : cta.replace("btn-primary", "")}
-        </div>
+    <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured stories">
+      <div class="hero-track">
+        ${slides.map((h, i) => `
+        <article class="slide ${i ? "" : "on"}" aria-hidden="${i ? "true" : "false"}">
+          <div class="slide-bg" ${i ? `data-bg="${mediaUrl(h.cover_key)}"` : `style="background-image:url('${mediaUrl(h.cover_key)}')"`}></div>
+          <div class="hero-body">
+            <span class="tag">${i === 0 ? "🔥 #1 Trending" : `#${i + 1} Trending`}</span>
+            <h1>${esc(h.title)}</h1>
+            <div class="hero-meta">
+              ${MOODS[h.mood] ? `<span>${esc(MOODS[h.mood])}</span>` : ""}
+              <span>${h.lang === "hi" ? "हिन्दी" : "English"}</span>
+              <span>${h.count > 1 ? `${h.count} episodes` : "Full story"}</span>
+              ${h.views ? `<span>▶ ${fmtCount(h.views)}</span>` : ""}
+            </div>
+            <p>${esc(h.idea)}</p>
+            <div class="actions">
+              <a class="btn btn-primary btn-lg" href="#/watch/${h.resume.id}">${PLAY_ICON} ${h.last ? `Continue EP ${h.resume.episode}` : "Watch now"}</a>
+              <a class="btn btn-glass" href="#/reels/${h.episodes[0].id}">Reels</a>
+            </div>
+          </div>
+        </article>`).join("")}
       </div>
+      ${slides.length > 1 ? `<div class="dots">${slides.map((_, i) => `<button class="${i ? "" : "on"}" data-i="${i}" aria-label="Story ${i + 1}"></button>`).join("")}</div>` : ""}
     </section>
+    ${me && me.has_access ? "" : `
+    <a class="promo" href="${me ? "#/plans" : "#/signup"}">
+      <span class="promo-icon">🎬</span>
+      <span><strong>${me?.trial_used ? "Unlock every episode" : "Unlimited stories for ₹1"}</strong><small>${me?.trial_used ? "Turn on autopay · ₹299 / 15 days" : "Start your trial · cancel any time"}</small></span>
+      <span class="promo-go">›</span>
+    </a>`}
     <div class="filters">
       <input type="search" id="q" placeholder="Search stories…" value="${esc(homeFilter.q)}" aria-label="Search stories">
       <div class="chips" role="group" aria-label="Genre">
@@ -189,6 +226,7 @@ async function homeView() {
     ].join("");
   };
   draw();
+  heroCarousel(slides.length);
   let t = 0;
   document.getElementById("q").addEventListener("input", (e) => {
     clearTimeout(t);
@@ -207,24 +245,75 @@ function row(title, items, render, cls = "") {
   if (!items.length) return "";
   return `
     <section class="row ${cls}">
-      <h2>${esc(title)}</h2>
+      <h2>${esc(title)}${items.length > 3 ? ` <small>${items.length}</small>` : ""}</h2>
       <div class="rail">${items.map(render).join("")}</div>
     </section>`;
+}
+
+const PLAY_ICON = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>`;
+const DAY = 86400000;
+
+/** Grey placeholders in the page's shape while the stories load. */
+function skeleton() {
+  const cards = Array.from({ length: 6 }, () => `<div class="card poster sk"><div class="thumb"></div></div>`).join("");
+  return `<div class="skeleton" aria-busy="true" aria-label="Loading">
+    <div class="hero sk"></div>
+    <div class="sk sk-line"></div>
+    ${[1, 2].map(() => `<section class="row"><div class="sk sk-title"></div><div class="rail">${cards}</div></section>`).join("")}
+  </div>`;
+}
+
+/** The featured banner: slides by itself every 6 s, dots and swipes change it. */
+function heroCarousel(n) {
+  const hero = document.getElementById("hero");
+  if (!hero || n < 2) return;
+  const slides = [...hero.querySelectorAll(".slide")];
+  const dots = [...hero.querySelectorAll(".dots button")];
+  let i = 0;
+  let timer = 0;
+  const load = (k) => {
+    const bg = slides[k % n].querySelector(".slide-bg[data-bg]");
+    if (bg) { bg.style.backgroundImage = `url('${bg.dataset.bg}')`; bg.removeAttribute("data-bg"); }
+  };
+  const show = (k) => {
+    i = (k + n) % n;
+    load(i);
+    load(i + 1); // the next picture is ready before it slides in
+    slides.forEach((s, j) => { s.classList.toggle("on", j === i); s.setAttribute("aria-hidden", String(j !== i)); });
+    dots.forEach((d, j) => d.classList.toggle("on", j === i));
+    clearInterval(timer);
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) timer = setInterval(() => document.contains(hero) ? show(i + 1) : clearInterval(timer), 6000);
+  };
+  hero.querySelector(".dots").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) show(Number(b.dataset.i)); });
+  let x0 = null;
+  hero.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  hero.addEventListener("touchend", (e) => {
+    if (x0 == null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+  show(0);
 }
 
 /** A tall poster card for a series: cover, episode count, and where you are in it. */
 function poster(s, opts = {}) {
   const target = s.resume || s.episodes[0];
   const p = opts.progress && s.last?.duration ? Math.min(1, s.last.position / s.last.duration) : 0;
+  const fresh = Date.now() - s.created_at < 3 * DAY;
   return `
-    <a class="card poster" href="#/watch/${target.id}">
-      ${opts.rank ? `<span class="rank">${opts.rank}</span>` : ""}
-      <div class="thumb" style="background-image:url('${mediaUrl(s.cover_key)}')">
-        ${s.count > 1 ? `<span class="badge">${s.count} EP</span>` : ""}
-        ${s.views ? `<span class="views">▶ ${fmtCount(s.views)}</span>` : ""}
+    <a class="card poster" href="#/watch/${target.id}" aria-label="${esc(s.title)}">
+      ${opts.rank ? `<span class="rank" aria-hidden="true">${opts.rank}</span>` : ""}
+      <div class="thumb">
+        <img src="${mediaUrl(s.cover_key)}" alt="" loading="lazy" decoding="async">
+        ${fresh ? `<span class="badge badge-new">NEW</span>` : opts.rank && opts.rank <= 3 ? `<span class="badge badge-hot">HOT</span>` : ""}
+        ${s.count > 1 ? `<span class="eps">${s.count} EP</span>` : ""}
+        <div class="thumb-info">
+          <strong>${esc(s.title)}</strong>
+          <span>${opts.progress ? `EP ${target.episode} of ${s.count}` : esc(MOODS[s.mood] || "")}${s.views && !opts.progress ? ` · ▶ ${fmtCount(s.views)}` : ""}</span>
+        </div>
         ${opts.progress ? `<i class="cw" style="width:${Math.max(4, Math.round(p * 100))}%"></i>` : ""}
       </div>
-      <div class="meta"><strong>${esc(s.title)}</strong><span>${opts.progress ? `EP ${target.episode}` : esc(MOODS[s.mood] || "")} · ${s.lang === "hi" ? "हिन्दी" : "English"}</span></div>
     </a>`;
 }
 
@@ -263,11 +352,11 @@ async function reelsView(startId) {
     <section class="reels" id="reels" aria-label="Reels. Swipe up for the next episode.">
       ${stories.map((s) => `
         <article class="reel ${s.format === "vertical" ? "tall" : ""}" data-id="${s.id}">
-          <div class="reel-bg" style="background-image:url('${mediaUrl(s.cover_key)}')"></div>
+          <div class="reel-bg" data-bg="${mediaUrl(s.cover_key)}"></div>
           ${s.video_key
-            ? `<video class="reel-media" playsinline muted preload="none" poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
+            ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
                <div class="reel-paused" hidden>▶</div>`
-            : `<a class="reel-media reel-still" href="#/watch/${s.id}" style="background-image:url('${mediaUrl(s.cover_key)}')">
+            : `<a class="reel-media reel-still" href="#/watch/${s.id}" data-bg="${mediaUrl(s.cover_key)}">
                  <span class="reel-play">▶ Play ${s.series.count > 1 ? `EP ${s.episode}` : "story"}</span></a>`}
           <div class="reel-info">
             ${s.series.count > 1 ? `<span class="reel-ep">EP ${s.episode} / ${s.series.count}</span>` : ""}
@@ -294,6 +383,10 @@ async function reelsView(startId) {
 
   const videoOf = (reel) => reel?.querySelector("video");
   const load = (reel) => {
+    if (!reel) return;
+    reel.querySelectorAll("[data-bg]").forEach((el) => { el.style.backgroundImage = `url('${el.dataset.bg}')`; el.removeAttribute("data-bg"); });
+    const pv = reel.querySelector("video[data-poster]");
+    if (pv) { pv.poster = pv.dataset.poster; pv.removeAttribute("data-poster"); }
     const v = videoOf(reel);
     if (v && !v.src) {
       v.src = v.dataset.src;
