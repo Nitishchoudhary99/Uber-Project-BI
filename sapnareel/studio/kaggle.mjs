@@ -48,8 +48,11 @@ if (cmd === "push") {
   const scenes = list.split(",").map((r) => {
     const [e, s] = r.split(".").map(Number);
     const sc = series.episodes[e - 1].scenes[s - 1];
-    if (!sc?.motion) throw new Error(`Scene ${r} has no "motion" line.`);
-    return { name: `e${e}-s${s}`, motion: sc.motion, image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
+    if (!sc) throw new Error(`Scene ${r} does not exist.`);
+    // A scene without its own "motion" line gets gentle, natural movement of its picture.
+    const motion = sc.motion || `${sc.image_prompt}. Subtle natural movement: breathing, blinking, hair and cloth stirring, `
+      + `flickering light, drifting dust and mist; slow cinematic camera ${String(sc.camera || "push-in").replace(/-/g, " ")}.`;
+    return { name: `e${e}-s${s}`, motion, image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
   });
   const job = { scenes, steps: opt("steps", 30), frames: opt("frames", 81), width: opt("width", 480), height: opt("height", 832),
     budget_s: opt("budget", 10.5 * 3600) };
