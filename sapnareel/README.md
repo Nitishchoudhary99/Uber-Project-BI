@@ -457,6 +457,11 @@ Ek series ke har episode ki poori vertical film (1080×1920, phone/Reels/Shorts 
   `--flat` dene par purana 2D zoom/pan. Iske liye `pip install numpy opencv-python-headless onnxruntime`.
 - **Film:** scenes ke beech cross-fade, Hindi subtitle (Noto Sans Devanagari, complex shaping),
   title card, "अगले एपिसोड में…"/"समाप्त" card, halka music (sine waves se, apna banaya), vignette aur film grain.
+- **Series ki settings (sab optional):** `cast` me har kirdaar ka `look` (ek line me chehra aur kapde): pehle uska saaf portrait
+  banta hai, aur jis scene ke `refs` me uska naam ho, use wo portrait aur `look` dono milte hain (prompt me sirf naam likhna kaafi).
+  `voice_speed` (jaise 0.9, dheemi awaaz), `pause` (har line ke baad kitne second ruke, default 0.9), `recap: true`
+  (har episode pichhle episode ke aakhri scene se "पिछले एपिसोड में…" ke saath shuru hota hai), `grade` (ffmpeg colour, jaise
+  thanda horror look), aur episode ka `mood: "horror"` (neeche dissonant drone aur dhadkan). Misaal: `series/109vi-seedhi.json`.
 
 ```bash
 sudo apt install -y ffmpeg fonts-noto-core

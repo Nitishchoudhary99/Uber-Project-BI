@@ -32,7 +32,8 @@ const MODEL = "@cf/black-forest-labs/flux-2-klein-4b";
 const W = 1080, H = 1920, FPS = 30;
 const XF = 0.7; // cross-fade seconds
 const LEAD = 0.6; // picture before the voice starts
-const TAIL = 0.9; // picture after the voice ends (the next cross-fade eats part of it)
+const TAIL = series.pause ?? 0.9; // picture after the voice ends (the next cross-fade eats part of it)
+const SPEED = series.voice_speed ?? 1; // narration speed, below 1 is slower
 
 const ff = (...a) => execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", ...a], { stdio: ["ignore", "inherit", "inherit"] });
 const sh = (bin, a) => execFileSync(bin, a, { encoding: "utf8" }).trim();
@@ -49,12 +50,17 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   if (fs.existsSync(out)) return;
   for (const r of scene.refs || []) if (!/^\d+\.\d+$/.test(r) && series.cast?.[r]) await paint(0, 0, series.cast[r], castPic(r), `cast ${r}`);
   const refs = (scene.refs || []).map(refFile);
+  // Cast keys bring their written look too, so a scene prompt only has to name the people.
+  const looks = (scene.refs || []).map((r) => series.cast?.[r]?.look).filter(Boolean);
   for (const r of refs) if (!fs.existsSync(r)) throw new Error(`Scene ${label} needs picture ${r} first.`);
   const keep = refs.length
     ? `The reference image${refs.length > 1 ? "s show" : " shows"} only how the characters look: keep their faces, age, hair and clothes, `
       + "but ignore the backgrounds, objects and poses there. Show only the people this scene describes, each one once. "
     : "";
-  const prompt = `${keep}${scene.image_prompt}. Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
+  const body = scene.image_prompt
+    || `Character portrait of ${scene.look}, upper body, looking at the camera, plain softly lit dark grey background`;
+  const who = looks.length && scene.image_prompt ? ` Characters: ${looks.join("; ")}.` : "";
+  const prompt = `${keep}${body}.${who} Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
     + "main subject well inside the frame, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
   const form = new FormData();
   form.append("prompt", prompt);
@@ -181,6 +187,7 @@ const CHORDS = {
   calm: [[130.81, 164.81, 196], [87.31, 110, 130.81]],
   adventure: [[98, 123.47, 146.83], [110, 130.81, 164.81]],
   epic: [[73.42, 110, 146.83], [87.31, 130.81, 174.61]],
+  horror: [[55, 58.27, 82.41], [51.91, 55, 77.78]], // low clusters a semitone apart: unease
 };
 
 /** A soft pad that drifts between two chords: original, made from sine waves, free to use. */
@@ -188,7 +195,11 @@ function musicExpr(mood) {
   const [a, b] = CHORDS[mood] || CHORDS.calm;
   const tone = (fs) => fs.map((f) => `sin(2*PI*${f}*t)+0.35*sin(4*PI*${f}*t)`).join("+");
   const w = "(0.5+0.5*sin(2*PI*t/20))";
-  return `0.05*(0.8+0.2*sin(2*PI*t/7))*(${w}*(${tone(a)})+(1-${w})*(${tone(b)}))`;
+  const pad = `0.05*(0.8+0.2*sin(2*PI*t/7))*(${w}*(${tone(a)})+(1-${w})*(${tone(b)}))`;
+  if (mood !== "horror") return pad;
+  // A slow heartbeat under the drone: two soft low thumps every 1.6 s.
+  const beat = "0.22*sin(2*PI*48*t)*(exp(-28*mod(t,1.6))+0.7*exp(-28*mod(t-0.28,1.6))*gte(mod(t,1.6),0.28))";
+  return `${pad}+${beat}`;
 }
 
 function film(e, ep) {
@@ -202,14 +213,32 @@ function film(e, ep) {
   const [seriesName, epName] = ep.title.includes(" — ") ? ep.title.split(" — ") : [series.series, ep.title];
   const last = e === series.episodes.length;
 
+  // "Previously": the last scene of the episode before, with its own narration (series.recap).
+  if (series.recap && e > 1) {
+    const prev = series.episodes[e - 2].scenes;
+    const p = prev.length;
+    const voice = secondsOf(wav(e - 1, p));
+    const seconds = LEAD + voice + TAIL + XF;
+    const out = path.join(dir, "r00.mp4");
+    if (!fs.existsSync(out)) sceneClip(pic(e - 1, p), seconds, "zoom-out", out, { fx: prev[p - 1].fx });
+    clips.push({ file: out, seconds });
+    events.push(`Dialogue: 0,${assTime(0.2)},${assTime(seconds - XF)},Small,,0,0,0,,{\\fad(400,400)}पिछले एपिसोड में…`);
+    voices.push({ file: wav(e - 1, p), start: LEAD });
+    for (const l of subtitleLines(prev[p - 1].narration, LEAD, voice)) {
+      events.push(`Dialogue: 0,${assTime(l.from)},${assTime(l.to)},Sub,,0,0,0,,${assText(l.text)}`);
+    }
+    at = seconds - XF;
+  }
+
   // Title card over the first picture.
   const TITLE = 4;
+  const t0 = at;
   sceneClip(pic(e, 1), TITLE + XF, "zoom-in", path.join(dir, "c00.mp4"), { dim: true, fx: ep.scenes[0].fx });
   clips.push({ file: path.join(dir, "c00.mp4"), seconds: TITLE + XF });
-  events.push(`Dialogue: 0,${assTime(0.3)},${assTime(TITLE)},Small,,0,0,0,,{\\fad(400,400)}एपिसोड ${e}`);
-  events.push(`Dialogue: 0,${assTime(0.3)},${assTime(TITLE)},Title,,0,0,0,,{\\fad(600,400)}${assText(seriesName)}`);
-  events.push(`Dialogue: 0,${assTime(0.8)},${assTime(TITLE)},Sub2,,0,0,0,,{\\fad(500,400)}${assText(epName)}`);
-  at = TITLE;
+  events.push(`Dialogue: 0,${assTime(t0 + 0.3)},${assTime(t0 + TITLE)},Small,,0,0,0,,{\\fad(400,400)}एपिसोड ${e}`);
+  events.push(`Dialogue: 0,${assTime(t0 + 0.3)},${assTime(t0 + TITLE)},Title,,0,0,0,,{\\fad(600,400)}${assText(seriesName)}`);
+  events.push(`Dialogue: 0,${assTime(t0 + 0.8)},${assTime(t0 + TITLE)},Sub2,,0,0,0,,{\\fad(500,400)}${assText(epName)}`);
+  at += TITLE;
 
   ep.scenes.forEach((sc, i) => {
     const s = i + 1;
@@ -273,7 +302,7 @@ ${events.join("\n")}
     prev = label;
   }
   const assPath = ass.replace(/\\/g, "/").replace(/:/g, "\\:").replace(/'/g, "\\'");
-  chain += `[vx]eq=contrast=1.05:saturation=1.05,vignette=PI/5,noise=alls=3:allf=t,fade=t=in:d=0.6,fade=t=out:st=${(total - 1).toFixed(2)}:d=1,ass='${assPath}':shaping=complex,format=yuv420p[v];`;
+  chain += `[vx]${series.grade || "eq=contrast=1.05:saturation=1.05"},vignette=PI/5,noise=alls=3:allf=t,fade=t=in:d=0.6,fade=t=out:st=${(total - 1).toFixed(2)}:d=1,ass='${assPath}':shaping=complex,format=yuv420p[v];`;
 
   // Narration at its places, music bed underneath.
   const n0 = clips.length;
@@ -313,11 +342,13 @@ for (const [i, ep] of series.episodes.entries()) {
   const e = i + 1;
   if (pick && !pick.includes(e)) continue;
   console.log(`Episode ${e}: ${ep.title}`);
-  for (const [j, sc] of ep.scenes.entries()) {
-    await paint(e, j + 1, sc);
-    if (!fs.existsSync(wav(e, j + 1))) {
-      const { wav: bytes } = await speak(sc.narration, { lang: series.lang, voice: gender });
-      fs.writeFileSync(wav(e, j + 1), bytes);
+  const need = ep.scenes.map((sc, j) => [e, j + 1, sc]);
+  if (series.recap && e > 1) need.unshift([e - 1, series.episodes[e - 2].scenes.length, series.episodes[e - 2].scenes.at(-1)]);
+  for (const [n, s, sc] of need) {
+    await paint(n, s, sc);
+    if (!fs.existsSync(wav(n, s))) {
+      const { wav: bytes } = await speak(sc.narration, { lang: series.lang, voice: gender, speed: SPEED });
+      fs.writeFileSync(wav(n, s), bytes);
     }
   }
   film(e, ep);
