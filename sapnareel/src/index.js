@@ -463,6 +463,32 @@ async function writeScript(env, { idea, style, count, lang, continuation = null,
   };
 }
 
+const GEMINI_IMAGE_MODEL = "gemini-2.5-flash-image";
+
+/** A picture from Gemini, or null when no key is set or Gemini fails (quota, safety block, outage). */
+async function geminiImage(env, prompt, format) {
+  if (!env.GEMINI_API_KEY) return null;
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_IMAGE_MODEL}:generateContent`, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: format === "vertical" ? "9:16" : "16:9" } },
+      }),
+    });
+    if (!res.ok) { console.error("Gemini image failed:", res.status, (await res.text()).slice(0, 300)); return null; }
+    const data = await res.json();
+    const part = (data.candidates?.[0]?.content?.parts || []).find((p) => p.inlineData?.data);
+    if (!part) return null;
+    const type = part.inlineData.mimeType || "image/png";
+    return { bytes: base64ToBytes(part.inlineData.data), type, ext: type.includes("jpeg") ? "jpg" : type.split("/")[1] || "png" };
+  } catch (err) {
+    console.error("Gemini image error:", err.message);
+    return null;
+  }
+}
+
 async function renderScene(env, id, idx) {
   if (!Number.isInteger(idx) || idx < 0) throw httpError(400, "Bad scene index");
   const story = await env.DB.prepare("SELECT style, format FROM stories WHERE id = ?").bind(id).first();
@@ -477,16 +503,21 @@ async function renderScene(env, id, idx) {
     imageKey = `${id}/${idx}.svg`;
     await putMedia(env, imageKey, mockImage(scene.narration, idx), "image/svg+xml");
   } else {
-    const img = await env.AI.run(IMAGE_MODEL, {
+    const prompt = `${scene.image_prompt}. Style: ${story.style}. Cinematic film still, ${story.format === "vertical"
+      ? "main subject centred and fully in frame, vertical phone-screen framing"
+      : "widescreen composition"}, dramatic lighting, highly detailed, no text.`;
+    // Gemini first when its key is set (no Workers AI daily limit); Workers AI if Gemini fails.
+    const gem = await geminiImage(env, prompt, story.format);
+    if (gem) {
+      imageKey = `${id}/${idx}.${gem.ext}`;
+      await putMedia(env, imageKey, gem.bytes, gem.type);
+    } else {
       // Flux paints a square; vertical stories show its middle on a phone screen, so keep the subject centred.
-      prompt: `${scene.image_prompt}. Style: ${story.style}. Cinematic film still, ${story.format === "vertical"
-        ? "main subject centred and fully in frame, vertical phone-screen framing"
-        : "widescreen composition"}, dramatic lighting, highly detailed, no text.`,
-      steps: 4,
-    });
-    if (!img?.image) throw httpError(502, "Image model returned no image");
-    imageKey = `${id}/${idx}.jpg`;
-    await putMedia(env, imageKey, base64ToBytes(img.image), "image/jpeg");
+      const img = await env.AI.run(IMAGE_MODEL, { prompt, steps: 4 });
+      if (!img?.image) throw httpError(502, "Image model returned no image");
+      imageKey = `${id}/${idx}.jpg`;
+      await putMedia(env, imageKey, base64ToBytes(img.image), "image/jpeg");
+    }
   }
 
   // Narration is added separately (saveSceneAudio / serverVoice), so a scene's audio is kept here.
