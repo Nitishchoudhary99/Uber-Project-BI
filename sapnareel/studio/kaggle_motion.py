@@ -31,14 +31,38 @@ MODEL = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
 # float16: on a T4 (no native bfloat16) only float16 gets the memory-efficient attention kernel;
 # bfloat16 falls back to plain attention and runs out of memory (seen Dec 2026).
 dtype = getattr(torch, JOB.get("dtype") or "float16")
+NEG = ("blurry, low quality, distorted face, deformed hands, extra fingers, extra people, morphing, flicker, "
+       "text, watermark, subtitles, static image, frozen")
+prompt_of = lambda sc: f"{sc['motion']}. Cinematic film shot, natural realistic motion, steady camera, consistent faces."
+
+# 1. The text encoder (UMT5, ~11 GB) alone on the second GPU, in bfloat16 (float16 overflows in T5 models):
+#    every scene's prompt is turned into embeddings first, then the encoder is freed.
+#    (One T4 cannot hold the encoder and the 5B video model together; that ran out of memory, Dec 2026.)
+two = torch.cuda.device_count() > 1
+enc_dev = "cuda:1" if two else "cuda:0"
+tp = WanImageToVideoPipeline.from_pretrained(MODEL, transformer=None, vae=None, torch_dtype=torch.bfloat16)
+tp.text_encoder.to(enc_dev)
+embeds = {}
+with torch.no_grad():
+    for sc in JOB["scenes"]:
+        pe, ne = tp.encode_prompt(prompt=prompt_of(sc), negative_prompt=NEG, do_classifier_free_guidance=True,
+                                  device=enc_dev, dtype=torch.float32)
+        embeds[sc["name"]] = (pe.to("cpu", dtype), ne.to("cpu", dtype))
+del tp
+torch.cuda.empty_cache()
+log("prompts encoded")
+
+# 2. The video model and the VAE on the first GPU, taking turns (CPU offload), VAE in tiles.
 vae = AutoencoderKLWan.from_pretrained(MODEL, subfolder="vae", torch_dtype=torch.float32)
-pipe = WanImageToVideoPipeline.from_pretrained(MODEL, vae=vae, torch_dtype=dtype)
-pipe.enable_model_cpu_offload()
+pipe = WanImageToVideoPipeline.from_pretrained(MODEL, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dtype)
+pipe.enable_model_cpu_offload(gpu_id=0)
+try:
+    pipe.vae.enable_tiling()
+except Exception as err:  # older diffusers
+    log("no VAE tiling:", err)
 log("model ready, dtype", dtype)
 
 W, H = JOB.get("width", 480), JOB.get("height", 832)
-NEG = ("blurry, low quality, distorted face, deformed hands, extra fingers, extra people, morphing, flicker, "
-       "text, watermark, subtitles, static image, frozen")
 done = []
 for sc in JOB["scenes"]:
     name = sc["name"]
@@ -60,10 +84,11 @@ for sc in JOB["scenes"]:
         img = img.crop((0, (ih - nh) // 2, iw, (ih - nh) // 2 + nh))
     img = img.resize((W, H), Image.LANCZOS)
     t = time.time()
+    pe, ne = embeds[name]
     frames = pipe(
         image=img,
-        prompt=f"{sc['motion']}. Cinematic film shot, natural realistic motion, steady camera, consistent faces.",
-        negative_prompt=NEG,
+        prompt_embeds=pe.to("cuda:0"),
+        negative_prompt_embeds=ne.to("cuda:0"),
         height=H,
         width=W,
         num_frames=JOB.get("frames", 81),
