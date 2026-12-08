@@ -54,6 +54,7 @@ if (cmd === "push") {
   const text = fs.readFileSync(path.join(HERE, "kaggle_motion.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify(job)));
   const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
     isPrivate: true, enableGpu: true, enableInternet: true });
+  if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
   console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} clips)`);
 } else if (cmd === "status") {
   const r = await call("GetKernelSessionStatus", { userName: USER, kernelSlug: SLUG });
