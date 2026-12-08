@@ -43,7 +43,9 @@ async function api(method, url, body, type = "application/json") {
     body: body == null ? undefined : type === "application/json" ? JSON.stringify(body) : body,
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(`${method} ${url}: ${res.status} ${data.error || ""}`.trim());
+  // Making a story answers 200 at once (kept alive while it works) and sends a failure as { error, status }.
+  const status = res.ok && typeof data.error === "string" && Number.isInteger(data.status) ? data.status : res.status;
+  if (!res.ok || status !== res.status) throw new Error(`${method} ${url}: ${status} ${data.error || ""}`.trim());
   return data;
 }
 

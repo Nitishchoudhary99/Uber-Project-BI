@@ -24,7 +24,9 @@ import { routeDrive, backup, moveMediaToDrive, driveReady } from "./drive.js";
 import { startVideo, videoChunk } from "./video.js";
 
 // Script writers, tried in order: Llama 4 Scout (good stories, cheaper output), then Llama 3.3.
-const TEXT_MODELS = ["@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
+// The fast 70B first: about 10 s for a full Hindi script (Scout took 23-45 s in Dec 2026, long enough for some
+// phones and networks to drop the request). Scout stays as the fallback.
+const TEXT_MODELS = ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-4-scout-17b-16e-instruct"];
 const IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell";
 // The AI narrator is made for free on the creator's own device (public/voice-worker.js) and
 // uploaded per scene. Aura (Workers AI, English only) is the fallback for devices that can't run it.
@@ -117,7 +119,10 @@ async function routeApi(request, env, url) {
   const id = parts[2];
   if (!id) {
     if (method === "GET") return listStories(env, request);
-    if (method === "POST") return createStory(request, env, await requireCreator(env, request));
+    if (method === "POST") {
+      const user = await requireCreator(env, request);
+      return keepAlive(() => createStory(request, env, user));
+    }
   } else if (parts.length === 3) {
     if (method === "GET") return json(await getStory(env, id, await requireAccess(env, request)));
     if (method === "DELETE") return deleteStory(env, id, await requireAccess(env, request));
@@ -144,6 +149,36 @@ async function routeApi(request, env, url) {
     return parts[5] === "audio" ? saveSceneAudio(request, env, id, idx, url) : serverVoice(request, env, id, idx);
   }
   throw httpError(404, "Not found");
+}
+
+/**
+ * Writing a script with the AI can take a while, and some phones and mobile networks drop a request that sends
+ * nothing back for about 30 s. So the answer starts at once and a space (valid before JSON) goes out every
+ * few seconds until it is ready. The status is then always 200: a failure comes as {error, status, code},
+ * which lib.js api() turns back into an error.
+ */
+function keepAlive(work) {
+  const enc = new TextEncoder();
+  let timer = null;
+  const body = new ReadableStream({
+    async start(ctrl) {
+      const send = (t) => { try { ctrl.enqueue(enc.encode(t)); } catch { /* the client left */ } };
+      send(" ");
+      timer = setInterval(() => send(" "), 4000);
+      let text;
+      try {
+        text = await (await work()).text();
+      } catch (err) {
+        if (!err.status) console.error(err);
+        text = JSON.stringify({ error: err.status ? err.message : "Server error", status: err.status || 500, code: err.code });
+      }
+      clearInterval(timer);
+      send(text);
+      try { ctrl.close(); } catch { /* already closed */ }
+    },
+    cancel() { clearInterval(timer); },
+  });
+  return new Response(body, { status: 200, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 }
 
 /** Only the KahaniTV team (ADMIN_EMAILS, or the studio token) makes and edits stories; everyone else watches them. */

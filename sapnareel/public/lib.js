@@ -38,9 +38,12 @@ export async function api(path, { method = "GET", body } = {}) {
   if (body) headers["content-type"] = "application/json";
   const res = await fetch(path, { method, headers, body: body ? JSON.stringify(body) : undefined, credentials: "same-origin" });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    const err = new Error(data.error || `Request failed (${res.status})`);
-    err.status = res.status;
+  // A long call (making a story) always answers 200 and sends a failure as { error, status }.
+  const failed = !res.ok || (data && typeof data.error === "string" && Number.isInteger(data.status));
+  if (failed) {
+    const status = res.ok ? data.status : res.status;
+    const err = new Error(data.error || `Request failed (${status})`);
+    err.status = status;
     err.code = data.code;
     if (data.code === "login") {
       state.me = null;
