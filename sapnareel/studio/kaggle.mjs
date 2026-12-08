@@ -18,6 +18,8 @@ const TOKEN = process.env.KAGGLE_API_TOKEN;
 const SLUG = process.env.KAGGLE_SLUG || "kahanitv-motion";
 const RAW = process.env.PICTURES_BASE || "https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/main/sapnareel/studio/series";
 const [cmd, file, list] = process.argv.slice(2);
+// GPU type, e.g. NvidiaTeslaP100 when the T4 queue is long; default: Kaggle's choice (T4).
+const MACHINE = process.argv.includes("--machine") ? process.argv[process.argv.indexOf("--machine") + 1] : null;
 const opt = (name, def) => {
   const i = process.argv.indexOf(`--${name}`);
   return i > 0 ? Number(process.argv[i + 1]) : def;
@@ -53,7 +55,7 @@ if (cmd === "push") {
     budget_s: opt("budget", 10.5 * 3600) };
   const text = fs.readFileSync(path.join(HERE, "kaggle_motion.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify(job)));
   const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
-    isPrivate: true, enableGpu: true, enableInternet: true });
+    isPrivate: true, enableGpu: true, enableInternet: true, ...(MACHINE ? { machineShape: MACHINE } : {}) });
   if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
   console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} clips)`);
 } else if (cmd === "status") {
