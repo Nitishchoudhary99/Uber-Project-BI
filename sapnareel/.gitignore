@@ -3,3 +3,4 @@ node_modules
 .dev.vars
 studio/.cache/
 studio/.state/
+__pycache__/
