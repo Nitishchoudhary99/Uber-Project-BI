@@ -805,6 +805,7 @@ function driveSection(d, message) {
       ${d.folder_url ? `<a class="btn" href="${esc(d.folder_url)}" target="_blank" rel="noopener">Open folder in Drive</a>` : ""}
       ${d.not_in_drive ? `<button class="btn btn-primary" id="drive-move">Move ${d.not_in_drive} older files to Drive</button>` : ""}
       ${d.stories_without_video ? `<button class="btn btn-primary" id="drive-videos">Make ${d.stories_without_video} missing videos</button>` : ""}
+      <button class="btn btn-primary" id="import-videos" hidden>Import studio videos</button>
       <button class="btn" id="light-images">Make pictures light (faster app)</button>
       <button class="btn${d.not_in_drive || d.stories_without_video ? "" : " btn-primary"}" id="drive-backup">Back up now</button>
       <button class="btn btn-ghost" id="drive-disconnect">Disconnect</button>
@@ -814,6 +815,39 @@ function driveSection(d, message) {
 
 function bindDrive() {
   const statusEl = document.getElementById("drive-status");
+  const imp = document.getElementById("import-videos");
+  if (imp) {
+    api("/api/admin/drive/imports").then(({ imports }) => {
+      if (!imports.length) return;
+      imp.hidden = false;
+      imp.textContent = `Import ${imports.length} studio videos`;
+      imp.onclick = async () => {
+        imp.disabled = true;
+        statusEl.className = "pay-status";
+        let n = 0;
+        try {
+          for (const it of imports) {
+            // The server moves one 8 MB piece per call into Google Drive.
+            for (let tries = 0; ;) {
+              try {
+                const r = await api("/api/admin/drive/import-video", { method: "POST", body: { story_id: it.story_id } });
+                statusEl.textContent = `${n + 1}/${imports.length} “${it.title}” — ${r.percent}%`;
+                if (r.done) break;
+              } catch (err) {
+                if (++tries > 3) throw err;
+              }
+            }
+            n++;
+          }
+          statusEl.textContent = `Done: ${n} videos are in the app.`;
+        } catch (err) {
+          statusEl.className = "pay-status error";
+          statusEl.textContent = `${err.message} (${n} done; tap again to continue)`;
+          imp.disabled = false;
+        }
+      };
+    }).catch(() => {});
+  }
   document.getElementById("light-images")?.addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     btn.disabled = true;

@@ -16,7 +16,7 @@
 //     (the last 30 are kept). "Back up now" on #/admin does the same.
 // The refresh token is stored in D1, encrypted with a key derived from SESSION_SECRET.
 
-import { json, httpError, isMock, randomHex, hmacHex, sameText } from "./util.js";
+import { json, httpError, readJson, isMock, randomHex, hmacHex, sameText } from "./util.js";
 import { requireUser, isAdmin } from "./auth.js";
 
 const SCOPE = "https://www.googleapis.com/auth/drive.file";
@@ -55,6 +55,15 @@ export async function routeDrive(request, env, path, ctx) {
   if (m === "GET" && path === "/api/admin/drive/connect") return connect(request, env, user);
   if (m === "POST" && path === "/api/admin/drive/backup") return json(await backup(env, { force: true }));
   if (m === "POST" && path === "/api/admin/drive/disconnect") return disconnect(env);
+  if (m === "GET" && path === "/api/admin/drive/imports") {
+    const { results } = await env.DB.prepare(
+      "SELECT i.story_id, s.title FROM video_imports i JOIN stories s ON s.id = i.story_id ORDER BY s.series_id, s.episode").all();
+    return json({ imports: results });
+  }
+  if (m === "POST" && path === "/api/admin/drive/import-video") {
+    const { importVideoStep } = await import("./video.js");
+    return json(await importVideoStep(env, (await readJson(request)).story_id));
+  }
   if (m === "POST" && path === "/api/admin/drive/move") return json(await moveMediaToDrive(env, 25));
   if (m === "GET" && path === "/api/admin/drive/videos-missing") {
     const { results } = await env.DB.prepare(

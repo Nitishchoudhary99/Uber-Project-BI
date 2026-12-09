@@ -165,3 +165,9 @@ CREATE TABLE IF NOT EXISTS video_uploads (
   created_at  INTEGER NOT NULL
 );
 
+
+-- Videos made in the studio, waiting to be pulled into Google Drive (src/video.js importVideoStep).
+CREATE TABLE IF NOT EXISTS video_imports (
+  story_id TEXT PRIMARY KEY,
+  url      TEXT NOT NULL
+);

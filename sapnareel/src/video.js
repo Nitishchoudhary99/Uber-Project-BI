@@ -71,3 +71,40 @@ export async function videoChunk(request, env, id, url) {
     .bind(out.key, out.type, out.size, id).run();
   return json({ done: true, video_key: out.key });
 }
+
+// ---------- Videos made in the studio (studio/film.mjs), pulled into Drive by the server ----------
+// The studio lists them in the video_imports table (story id -> public URL on GitHub); the admin page calls
+// POST /api/admin/drive/import-video { story_id } again and again, and each call moves one 8 MB piece.
+
+const IMPORT_HOSTS = ["github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com", "raw.githubusercontent.com"];
+
+export async function importVideoStep(env, storyId) {
+  const row = await env.DB.prepare("SELECT url FROM video_imports WHERE story_id = ?").bind(String(storyId || "")).first();
+  if (!row) throw httpError(404, "Nothing to import for this story.");
+  if (!IMPORT_HOSTS.includes(new URL(row.url).hostname)) throw httpError(400, "That video address is not allowed.");
+  let up = await env.DB.prepare("SELECT * FROM video_uploads WHERE story_id = ?").bind(storyId).first();
+  if (!up || up.created_at < Date.now() - SESSION_TTL_MS) {
+    const probe = await fetch(row.url, { headers: { range: "bytes=0-0" } });
+    const size = Number((probe.headers.get("content-range") || "").split("/")[1]);
+    await probe.body?.cancel();
+    if (!size) throw httpError(502, `Could not read the video (${probe.status}).`);
+    await beginUpload(env, storyId, `${storyId}/video`, "video/mp4", size);
+    up = await env.DB.prepare("SELECT * FROM video_uploads WHERE story_id = ?").bind(storyId).first();
+  }
+  const end = Math.min(up.size, up.next + CHUNK_SIZE) - 1;
+  const part = await fetch(row.url, { headers: { range: `bytes=${up.next}-${end}` } });
+  if (part.status !== 206) throw httpError(502, `Could not read the video (${part.status}).`);
+  const bytes = new Uint8Array(await part.arrayBuffer());
+  const out = await driveUploadChunk(env, up.session_url, bytes, up.next, up.size);
+  if (!out.done) {
+    await env.DB.prepare("UPDATE video_uploads SET next = ? WHERE story_id = ?").bind(out.next, storyId).run();
+    return { done: false, percent: Math.round((out.next / up.size) * 100) };
+  }
+  await driveRemember(env, up.video_key, out.file.id, up.type, up.size);
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM video_uploads WHERE story_id = ?").bind(storyId),
+    env.DB.prepare("DELETE FROM video_imports WHERE story_id = ?").bind(storyId),
+    env.DB.prepare("UPDATE stories SET video_key = ?, video_type = ?, video_size = ? WHERE id = ?").bind(up.video_key, up.type, up.size, storyId),
+  ]);
+  return { done: true, percent: 100 };
+}
