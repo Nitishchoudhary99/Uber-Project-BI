@@ -79,10 +79,13 @@ def main():
         sid = ids.setdefault(str(e), str(uuid.uuid4()))
         series_id = ids.setdefault("1", str(uuid.uuid4()))
         scenes = []
+        # New names on every import: media URLs are cached for good.
+        tag = uuid.uuid4().hex[:6]
+        q("DELETE FROM media WHERE key LIKE ?", (f"{sid}/%",))
         for i, sc in enumerate(ep["scenes"]):
             s = i + 1
-            img_key = f"{sid}/{i}-studio.webp"
-            aud_key = f"{sid}/{i}-studio.ogg"
+            img_key = f"{sid}/{i}-{tag}.webp"
+            aud_key = f"{sid}/{i}-{tag}.ogg"
             ff("-i", os.path.join(pics, f"e{e}-s{s}.jpg"), "-vf", "scale=540:-2", "-q:v", "62", f"{tmp}/p.webp")
             ff("-i", os.path.join(state, f"{slug}-e{e}-s{s}.wav"), "-ac", "1", "-c:a", "libopus", "-b:a", "20k", f"{tmp}/a.ogg")
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
