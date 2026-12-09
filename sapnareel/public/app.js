@@ -179,7 +179,7 @@ function drawHome(stories) {
               <span>${h.count > 1 ? `${h.count} episodes` : "Full story"}</span>
               ${h.views ? `<span>▶ ${fmtCount(h.views)}</span>` : ""}
             </div>
-            <p>${esc(h.idea)}</p>
+            <p class="teaser">${esc(h.teaser || h.idea)}</p>
             <div class="actions">
               <a class="btn btn-primary btn-lg" href="#/watch/${h.resume.id}">${PLAY_ICON} ${h.last ? `Continue EP ${h.resume.episode}` : "Watch now"}</a>
               <a class="btn btn-glass" href="#/reels/${h.episodes[0].id}">Reels</a>
@@ -361,7 +361,7 @@ async function reelsView(startId) {
           <div class="reel-info">
             ${s.series.count > 1 ? `<span class="reel-ep">EP ${s.episode} / ${s.series.count}</span>` : ""}
             <strong>${esc(s.series.title)}</strong>
-            <p>${esc(s.episode > 1 ? s.title : s.idea)}</p>
+            <p>${esc(s.episode > 1 ? s.title : s.teaser || s.idea)}</p>
             <span>by ${esc(s.author)} · ${fmtCount(s.series.views)} views · ${esc(MOODS[s.mood] || "")}</span>
           </div>
           <div class="reel-side">

@@ -72,6 +72,14 @@ export default {
       if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
       if (url.pathname.startsWith("/api/admin/settings")) return await routeSettings(request, env, rawEnv, url.pathname);
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
+      if (url.pathname === "/api/admin/heavy-images" && request.method === "GET") {
+        await requireCreator(env, request);
+        // Scene pictures still in the AI's big format; the admin's browser makes light WebP copies (lightImage).
+        const { results } = await env.DB.prepare(
+          `SELECT story_id, idx, image_key FROM scenes WHERE image_key IS NOT NULL
+             AND image_key NOT LIKE '%.webp' AND image_key NOT LIKE '%.svg' LIMIT 500`).all();
+        return json({ images: results });
+      }
       if (url.pathname.startsWith("/api/billing/") || url.pathname.startsWith("/api/admin/")) {
         return await routeBilling(request, env, url.pathname, url);
       }
@@ -142,6 +150,10 @@ async function routeApi(request, env, url) {
     const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
     return renderScene(env, id, Number.parseInt(parts[4], 10));
+  } else if (method === "PUT" && parts[3] === "scenes" && parts[5] === "image" && parts.length === 6) {
+    const user = await requireCreator(env, request);
+    await requireOwner(env, id, user);
+    return saveLightImage(request, env, id, Number.parseInt(parts[4], 10));
   } else if (parts[3] === "scenes" && parts.length === 6 && ((method === "PUT" && parts[5] === "audio") || (method === "POST" && parts[5] === "voice"))) {
     const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
@@ -220,6 +232,7 @@ async function listStories(env, request) {
   // Every ready episode; the app groups them into series. Likes / My List / progress are this user's.
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
+            (SELECT substr(narration, 1, 160) FROM scenes WHERE story_id = s.id AND idx = 0) AS teaser,
             s.video_key, s.format, s.episode, ${SERIES} AS series_id, s.views, (s.user_id = ?1) AS mine,
             (SELECT u.name FROM users u WHERE u.id = s.user_id) AS author,
             (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count,
@@ -523,6 +536,31 @@ async function renderScene(env, id, idx) {
   // Narration is added separately (saveSceneAudio / serverVoice), so a scene's audio is kept here.
   await env.DB.prepare("UPDATE scenes SET image_key = ? WHERE story_id = ? AND idx = ?").bind(imageKey, id, idx).run();
   return json({ idx, image_key: imageKey, audio_key: scene.audio_key || null });
+}
+
+const MAX_LIGHT_IMAGE = 400 * 1024;
+/**
+ * PUT /api/stories/:id/scenes/:idx/image — a smaller WebP copy of a scene's picture, made on the creator's or
+ * admin's device (the server has no image encoder). Pictures from the AI are 0.5–1.5 MB; this makes Home fast.
+ */
+async function saveLightImage(request, env, id, idx) {
+  const scene = await sceneRow(env, id, idx);
+  const type = (request.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
+  if (type !== "image/webp") throw httpError(415, "Send the picture as WebP.");
+  const bytes = new Uint8Array(await request.arrayBuffer());
+  if (!bytes.length || bytes.length > MAX_LIGHT_IMAGE) throw httpError(413, "The picture is too big.");
+  const tag = String.fromCharCode(...bytes.slice(0, 4)) + String.fromCharCode(...bytes.slice(8, 12));
+  if (tag !== "RIFFWEBP") throw httpError(400, "That is not a WebP picture.");
+  const old = await env.DB.prepare("SELECT image_key FROM scenes WHERE story_id = ? AND idx = ?").bind(id, scene.idx).first();
+  if (!old?.image_key) throw httpError(409, "This scene has no picture yet.");
+  // A new name: media URLs are cached for good.
+  const key = `${id}/${scene.idx}-${randomHex(4)}.webp`;
+  await putMedia(env, key, bytes, "image/webp");
+  await env.DB.batch([
+    env.DB.prepare("UPDATE scenes SET image_key = ? WHERE story_id = ? AND idx = ?").bind(key, id, scene.idx),
+    env.DB.prepare("UPDATE stories SET cover_key = ? WHERE id = ? AND cover_key = ?").bind(key, id, old.image_key),
+  ]);
+  return json({ idx: scene.idx, image_key: key });
 }
 
 /** PUT /api/stories/:id/scenes/:idx/audio?voice=ai|ai-male — narration made on the creator's device. */

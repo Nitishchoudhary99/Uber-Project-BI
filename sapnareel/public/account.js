@@ -1,5 +1,5 @@
 // Login / signup / password reset, plans + Razorpay checkout, account and admin pages.
-import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext } from "/lib.js";
+import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
 import { saveVideoToDrive } from "/player.js";
 
 export async function refreshMe() {
@@ -805,6 +805,7 @@ function driveSection(d, message) {
       ${d.folder_url ? `<a class="btn" href="${esc(d.folder_url)}" target="_blank" rel="noopener">Open folder in Drive</a>` : ""}
       ${d.not_in_drive ? `<button class="btn btn-primary" id="drive-move">Move ${d.not_in_drive} older files to Drive</button>` : ""}
       ${d.stories_without_video ? `<button class="btn btn-primary" id="drive-videos">Make ${d.stories_without_video} missing videos</button>` : ""}
+      <button class="btn" id="light-images">Make pictures light (faster app)</button>
       <button class="btn${d.not_in_drive || d.stories_without_video ? "" : " btn-primary"}" id="drive-backup">Back up now</button>
       <button class="btn btn-ghost" id="drive-disconnect">Disconnect</button>
     </div>
@@ -813,6 +814,25 @@ function driveSection(d, message) {
 
 function bindDrive() {
   const statusEl = document.getElementById("drive-status");
+  document.getElementById("light-images")?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    statusEl.className = "pay-status";
+    try {
+      const { images } = await api("/api/admin/heavy-images");
+      let n = 0;
+      for (const im of images) {
+        const k = await lightImage(im.story_id, im.idx, im.image_key);
+        if (k !== im.image_key) n++;
+        statusEl.textContent = `Made ${n} of ${images.length} pictures light…`;
+      }
+      statusEl.textContent = images.length ? `Done: ${n} of ${images.length} pictures are now light.` : "All pictures are already light.";
+    } catch (err) {
+      statusEl.className = "pay-status error";
+      statusEl.textContent = err.message;
+    }
+    btn.disabled = false;
+  });
   document.getElementById("drive-move")?.addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     btn.disabled = true;
