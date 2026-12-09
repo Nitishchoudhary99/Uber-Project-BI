@@ -23,6 +23,7 @@ export function groupSeries(stories) {
       id: first.series_id,
       title: first.title,
       idea: first.idea,
+      teaser: first.teaser,
       cover_key: first.cover_key,
       mood: first.mood,
       lang: first.lang,

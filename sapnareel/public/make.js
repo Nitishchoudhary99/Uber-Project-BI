@@ -1,5 +1,5 @@
 // Create a story (#/create) and the step-by-step pipeline that also makes the next episode of a series.
-import { state, api, app, esc, mediaUrl, needsAccess } from "/lib.js";
+import { state, api, app, esc, mediaUrl, needsAccess, lightImage } from "/lib.js";
 import { MOODS } from "/music.js";
 import { narrateStory, isAiVoice, voiceSupported } from "/voice.js";
 
@@ -163,7 +163,7 @@ export async function generate(input, story) {
       const ph = document.getElementById(`ph-${s.idx}`);
       ph.classList.add("busy");
       const out = await api(`/api/stories/${story.id}/scenes/${s.idx}/render`, { method: "POST" });
-      s.image_key = out.image_key;
+      s.image_key = await lightImage(story.id, s.idx, out.image_key);
       ph.classList.remove("busy");
       ph.style.backgroundImage = `url('${mediaUrl(s.image_key)}')`;
       updateBar();

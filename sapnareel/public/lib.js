@@ -88,3 +88,30 @@ export function timeLeft(ms) {
   const mins = Math.max(1, Math.floor((diff % 36e5) / 6e4));
   return hours ? `${hours} hr ${mins} min` : `${mins} min`;
 }
+
+/**
+ * Swaps a scene's AI picture (0.5–1.5 MB) for a 720px WebP copy (~60–90 KB) made on this device, so the app loads fast.
+ * Returns the new key, or the old one when it is already light or the browser can't make WebP.
+ */
+export async function lightImage(storyId, idx, key) {
+  if (!key || key.endsWith(".webp") || key.endsWith(".svg")) return key;
+  try {
+    const img = new Image();
+    img.src = mediaUrl(key);
+    await img.decode();
+    const scale = Math.min(1, 720 / img.naturalWidth);
+    const c = document.createElement("canvas");
+    c.width = Math.round(img.naturalWidth * scale);
+    c.height = Math.round(img.naturalHeight * scale);
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    const blob = await new Promise((r) => c.toBlob(r, "image/webp", 0.74));
+    if (!blob || blob.type !== "image/webp") return key;
+    const res = await fetch(`/api/stories/${storyId}/scenes/${idx}/image`, {
+      method: "PUT", headers: { "content-type": "image/webp" }, body: blob, credentials: "same-origin",
+    });
+    if (!res.ok) return key;
+    return (await res.json()).image_key || key;
+  } catch {
+    return key;
+  }
+}
