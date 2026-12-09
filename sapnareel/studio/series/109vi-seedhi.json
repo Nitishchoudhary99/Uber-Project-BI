@@ -100,6 +100,12 @@
      ],
      "fx": [
       "glow"
+     ],
+     "shots": [
+      "Aarav stares at the laptop, the screen glow flickers on his tired face, he rubs his eyes",
+      "He scrolls slowly, the falling graph reflected in his eyes, he sighs and leans back",
+      "A fan turns overhead, papers stir, Aarav drops his head into his hands",
+      "He lifts his head and looks out at the dark city, lights blinking far away"
      ]
     },
     {
@@ -112,6 +118,12 @@
      ],
      "fx": [
       "dust"
+     ],
+     "shots": [
+      "Kabir unfolds the yellowed newspaper clipping and holds it under the lamp",
+      "Aarav leans closer, his eyes move across the faded photo of the stepwell",
+      "Kabir taps the photo with his finger and grins, the lamp flickers",
+      "Both men look at each other in silence, shadows sway on the wall"
      ]
     },
     {
@@ -123,6 +135,12 @@
      ],
      "fx": [
       "flicker"
+     ],
+     "shots": [
+      "Slow push in on Aarav's eyes, the screen light flickers across his face",
+      "His pupils widen, a faint smile forms at the corner of his mouth",
+      "He breathes in slowly, the light in his eyes grows brighter",
+      "He blinks once and his face turns determined, shadows deepen"
      ]
     },
     {
@@ -137,7 +155,13 @@
      "fx": [
       "dust"
      ],
-     "motion": "The jeep drives along the desert road, dust trailing behind it, heat haze shimmering"
+     "motion": "The jeep drives along the desert road, dust trailing behind it, heat haze shimmering",
+     "shots": [
+      "The jeep drives along the desert road, dust trailing behind it, heat haze shimmering",
+      "Riya's hair blows in the hot wind, she looks out at the endless dunes",
+      "Kabir films the dunes from the back seat, the jeep bounces on the road",
+      "The jeep moves on toward the setting sun, sand blowing across the road"
+     ]
     },
     {
      "narration": "शाम ढलते-ढलते वे कालीसर पहुँचे। गाँव जैसे साँस रोके खड़ा था। हर दरवाज़ा बंद, हर खिड़की पर काला कपड़ा, और गलियों में एक भी इंसान नहीं।",
@@ -145,6 +169,12 @@
      "camera": "zoom-out",
      "fx": [
       "dust"
+     ],
+     "shots": [
+      "Slow camera glide down the empty lane, black cloth flutters on the windows",
+      "A wooden door creaks slightly shut, dust drifts in the red light",
+      "A crow takes off from a rooftop, the blood-red sky darkens",
+      "The lane stays silent and empty, the black cloths sway in the wind"
      ]
     },
     {
@@ -154,7 +184,13 @@
      "fx": [
       "fog"
      ],
-     "motion": "The camera slowly descends; ripples spread on the dark water at the bottom; mist drifts over the steps"
+     "motion": "The camera slowly descends; ripples spread on the dark water at the bottom; mist drifts over the steps",
+     "shots": [
+      "The camera slowly descends; ripples spread on the dark water at the bottom; mist drifts over the steps",
+      "Mist rolls down the stone steps, the dead thorn trees sway",
+      "A slow ripple spreads from the centre of the green water as if something moved below",
+      "The camera hangs over the dark water, the mist thickens, light fades"
+     ]
     },
     {
      "narration": "तभी पीछे से एक काँपती आवाज़ आई। 'सूरज ढलने के बाद बावड़ी मत जाना।' मुड़कर देखा, तो एक बहुत बूढ़ी औरत खड़ी थी — केसर दादी।",
@@ -167,7 +203,13 @@
       "dust",
       "flicker"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "shots": [
+      "Dadi Kesar stands still, her white odhni ripples in the wind, the lantern flame wavers",
+      "She takes one slow step forward, the lantern swinging gently",
+      "Her cloudy eye stares straight ahead, her lips tremble",
+      "Dust swirls around her feet as the light fades to dusk"
+     ]
     },
     {
      "narration": "दादी की धुंधली आँख आरव पर टिक गई। उसका हाथ काँपने लगा। वो फुसफुसाई, 'तू... तू लौट आया? एक सौ तीस बरस बाद?'",
@@ -181,7 +223,13 @@
       "flicker"
      ],
      "motion": "The old woman's hand tightens on his wrist, the lantern flame trembles, her lips move in a whisper",
-     "who": "kesar"
+     "who": "kesar",
+     "shots": [
+      "The old woman's hand tightens on his wrist, the lantern flame trembles, her lips move in a whisper",
+      "Aarav pulls back slightly, his eyes wide, breathing hard",
+      "Her bony fingers tremble, her eye fills with tears and fear",
+      "The lantern flame flickers wildly, shadows jump across both faces"
+     ]
     }
    ]
   },

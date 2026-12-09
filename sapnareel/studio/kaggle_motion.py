@@ -45,9 +45,11 @@ tp.text_encoder.to(enc_dev)
 embeds = {}
 with torch.no_grad():
     for sc in JOB["scenes"]:
-        pe, ne = tp.encode_prompt(prompt=prompt_of(sc), negative_prompt=NEG, do_classifier_free_guidance=True,
+      # A scene may be several shots in a row (sc["shots"]), each continuing from the last frame of the one before.
+      for k, m in enumerate(sc.get("shots") or [sc["motion"]]):
+        pe, ne = tp.encode_prompt(prompt=prompt_of({"motion": m}), negative_prompt=NEG, do_classifier_free_guidance=True,
                                   device=enc_dev, dtype=torch.float32)
-        embeds[sc["name"]] = (pe.to("cpu", dtype), ne.to("cpu", dtype))
+        embeds[(sc["name"], k)] = (pe.to("cpu", dtype), ne.to("cpu", dtype))
 del tp
 torch.cuda.empty_cache()
 log("prompts encoded")
@@ -84,25 +86,37 @@ for sc in JOB["scenes"]:
         img = img.crop((0, (ih - nh) // 2, iw, (ih - nh) // 2 + nh))
     img = img.resize((W, H), Image.LANCZOS)
     t = time.time()
-    pe, ne = embeds[name]
-    frames = pipe(
-        image=img,
-        prompt_embeds=pe.to("cuda:0"),
-        negative_prompt_embeds=ne.to("cuda:0"),
-        height=H,
-        width=W,
-        num_frames=JOB.get("frames", 81),
-        guidance_scale=JOB.get("guidance", 5.0),
-        num_inference_steps=JOB.get("steps", 30),
-        generator=torch.Generator("cpu").manual_seed(JOB.get("seed", 42)),
-    ).frames[0]
     import numpy as np
-    arr = np.asarray(frames, dtype=np.float32)
-    if not np.isfinite(arr).all() or arr.mean() < 0.02:
-        log(f"clip {name} came out broken (NaN or black, mean {np.nanmean(arr):.3f}); skipped")
+    shots = sc.get("shots") or [sc["motion"]]
+    allf = []
+    for k in range(len(shots)):
+        if k and time.time() - t0 > JOB.get("budget_s", 10 * 3600):
+            log("time budget used up inside", name)
+            break
+        pe, ne = embeds[(name, k)]
+        frames = pipe(
+            image=img,
+            prompt_embeds=pe.to("cuda:0"),
+            negative_prompt_embeds=ne.to("cuda:0"),
+            height=H,
+            width=W,
+            num_frames=JOB.get("frames", 81),
+            guidance_scale=JOB.get("guidance", 5.0),
+            num_inference_steps=JOB.get("steps", 30),
+            generator=torch.Generator("cpu").manual_seed(JOB.get("seed", 42) + k),
+        ).frames[0]
+        arr = np.asarray(frames, dtype=np.float32)
+        if not np.isfinite(arr).all() or arr.mean() < 0.02:
+            log(f"shot {name}#{k} came out broken (NaN or black, mean {np.nanmean(arr):.3f}); stopping this scene")
+            break
+        allf += list(frames[1:] if k else frames)
+        last = frames[-1]
+        img = last if isinstance(last, Image.Image) else Image.fromarray((np.clip(np.asarray(last), 0, 1) * 255).astype("uint8"))
+        log(f"shot {name}#{k} done ({time.time() - t:.0f}s so far)")
+        # Saved after every shot, so a time-out still leaves the shots made so far.
+        export_to_video(allf, f"{OUT}/{name}.mp4", fps=JOB.get("fps", 24))
+    if not allf:
         continue
-    export_to_video(frames, f"{OUT}/{name}.mp4", fps=JOB.get("fps", 24))
-    done.append({"name": name, "seconds": round(time.time() - t, 1)})
-    log(f"clip {name} done in {time.time() - t:.0f}s")
+    done.append({"name": name, "shots": k + 1, "seconds": round(time.time() - t, 1)})
     json.dump(done, open(f"{OUT}/done.json", "w"))
 log("all done:", done)
