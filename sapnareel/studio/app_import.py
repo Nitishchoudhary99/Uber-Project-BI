@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 import uuid
 
@@ -31,7 +32,17 @@ def q(sql, params=()):
         data=json.dumps({"sql": sql, "params": list(params)}).encode(),
         headers={"authorization": f"Bearer {TOKEN}", "content-type": "application/json"},
     )
-    out = json.load(urllib.request.urlopen(req))
+    for wait in (0, 20, 60, 120, 300, 300):
+        time.sleep(wait)
+        try:
+            out = json.load(urllib.request.urlopen(req))
+            break
+        except urllib.error.HTTPError as err:  # 429: the Cloudflare API allows about 1200 calls per 5 minutes
+            if err.code != 429:
+                raise
+    else:
+        raise SystemExit("D1: too many requests; try again later")
+    time.sleep(0.25)
     if not out.get("success"):
         raise SystemExit(f"D1: {out.get('errors')}")
     return out["result"][0]["results"]
@@ -86,8 +97,8 @@ def main():
             s = i + 1
             img_key = f"{sid}/{i}-{tag}.webp"
             aud_key = f"{sid}/{i}-{tag}.ogg"
-            ff("-i", os.path.join(pics, f"e{e}-s{s}.jpg"), "-vf", "scale=540:-2", "-q:v", "62", f"{tmp}/p.webp")
-            ff("-i", os.path.join(state, f"{slug}-e{e}-s{s}.wav"), "-ac", "1", "-c:a", "libopus", "-b:a", "20k", f"{tmp}/a.ogg")
+            ff("-i", os.path.join(pics, f"e{e}-s{s}.jpg"), "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/p.webp")
+            ff("-i", os.path.join(state, f"{slug}-e{e}-s{s}.wav"), "-ac", "1", "-c:a", "libopus", "-b:a", "48k", f"{tmp}/a.ogg")
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
             put_media(aud_key, f"{tmp}/a.ogg", "audio/ogg")
             scenes.append((i, sc["narration"], sc["image_prompt"], sc.get("camera", "zoom-in"), img_key, aud_key))
@@ -104,7 +115,7 @@ def main():
               (sid, *row))
         if video:
             ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "medium",
-               "-crf", "26", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "96k", f"{tmp}/v.mp4")
+               "-crf", "21", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
             data = open(f"{tmp}/v.mp4", "rb").read()
             q("DELETE FROM video_parts WHERE story_id = ?", (sid,))
             for n in range(0, (len(data) + PART - 1) // PART):
