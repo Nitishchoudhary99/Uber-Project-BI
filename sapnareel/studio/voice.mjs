@@ -87,12 +87,12 @@ function pieces(list) {
   return out;
 }
 
-/** Narration for `text` as WAV bytes. lang "hi" | "en", voice "female" | "male", speed 1 = normal. */
+/** Narration for `text` as WAV bytes. lang "hi" | "en", voice "female" | "male" or a voice name such as hf_beta, speed 1 = normal. */
 export async function speak(text, { lang = "hi", voice = "female", speed = 1 } = {}) {
   const parts = sentences(String(text || "")).slice(0, 60);
   if (!parts.length) throw new Error("Nothing to read.");
   const { ort, session, vocab, phonemizer } = await load();
-  const vbuf = fs.readFileSync(await cached(`voices/${VOICES[lang][voice]}.bin`));
+  const vbuf = fs.readFileSync(await cached(`voices/${VOICES[lang][voice] || voice}.bin`));
   const styles = new Float32Array(vbuf.buffer, vbuf.byteOffset, vbuf.byteLength / 4);
   const chunks = [];
   for (const ps of pieces(phonemes(phonemizer, parts, lang))) {

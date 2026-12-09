@@ -11,34 +11,79 @@
  "grade": "eq=contrast=1.12:saturation=0.78:brightness=-0.02,colorbalance=bs=0.06:bm=0.03",
  "cast": {
   "aarav": {
-   "look": "Aarav, 28, Indian man, short messy black hair, light stubble, black hooded sweatshirt"
+   "look": "Aarav, 28, Indian man, short messy black hair, light stubble, black hooded sweatshirt",
+   "voice": "hm_psi",
+   "voice_speed": 1,
+   "pitch": 1
   },
   "riya": {
-   "look": "Riya, 25, Indian woman, shoulder-length wavy dark hair, small gold hoop earrings, olive-green field jacket over a white T-shirt"
+   "look": "Riya, 25, Indian woman, shoulder-length wavy dark hair, small gold hoop earrings, olive-green field jacket over a white T-shirt",
+   "voice": "hf_beta",
+   "voice_speed": 1,
+   "pitch": 1
   },
   "kabir": {
-   "look": "Kabir, 27, Indian man, full black beard, thick black-framed glasses, maroon flannel shirt"
+   "look": "Kabir, 27, Indian man, full black beard, thick black-framed glasses, maroon flannel shirt",
+   "voice": "hm_psi",
+   "voice_speed": 1.05,
+   "pitch": 1.1
   },
   "kesar": {
-   "look": "Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, silver nose ring, faded white odhni over her head, thick silver bangles, cloudy white left eye"
+   "look": "Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, silver nose ring, faded white odhni over her head, thick silver bangles, cloudy white left eye",
+   "voice": "hf_alpha",
+   "voice_speed": 0.85,
+   "pitch": 0.88
   },
   "rukmini": {
-   "look": "the ghost bride Rukmini, torn faded red Rajasthani bridal lehenga, long wet black hair hanging over her face, pale grey skin, silver anklets, dripping water"
+   "look": "the ghost bride Rukmini, torn faded red Rajasthani bridal lehenga, long wet black hair hanging over her face, pale grey skin, silver anklets, dripping water",
+   "voice": "hf_beta",
+   "voice_speed": 0.85,
+   "pitch": 0.92
   },
   "rukmini_alive": {
-   "look": "Rukmini, 19, beautiful Rajasthani village girl in 1897, kohl-lined eyes, gold nose ring, red odhni with a gold border, silver anklets"
+   "look": "Rukmini, 19, beautiful Rajasthani village girl in 1897, kohl-lined eyes, gold nose ring, red odhni with a gold border, silver anklets",
+   "voice": "hf_beta",
+   "voice_speed": 1,
+   "pitch": 1.04
   },
   "mohan": {
-   "look": "Mohan, 22, lean sun-tanned Rajasthani stonemason in 1897, short moustache, white kurta and dhoti, orange safa turban"
+   "look": "Mohan, 22, lean sun-tanned Rajasthani stonemason in 1897, short moustache, white kurta and dhoti, orange safa turban",
+   "voice": "hm_psi",
+   "voice_speed": 1,
+   "pitch": 1.06
   },
   "jaswant": {
    "refs": [
     "aarav"
    ],
-   "look": "Thakur Jaswant Singh, 45, cruel Rajput lord in 1897 with the same face as the man in the reference image, thick upturned moustache, maroon safa turban with a jewel, embroidered angarkha, a sword at his waist"
+   "look": "Thakur Jaswant Singh, 45, cruel Rajput lord in 1897 with the same face as the man in the reference image, thick upturned moustache, maroon safa turban with a jewel, embroidered angarkha, a sword at his waist",
+   "voice": "hm_omega",
+   "voice_speed": 0.9,
+   "pitch": 0.86
   },
   "bhairav": {
-   "look": "Baba Bhairavnath, 65, ash-smeared tantric holy man, long matted grey hair, rudraksha beads, black cloth, red tilak on the forehead"
+   "look": "Baba Bhairavnath, 65, ash-smeared tantric holy man, long matted grey hair, rudraksha beads, black cloth, red tilak on the forehead",
+   "voice": "hm_omega",
+   "voice_speed": 0.85,
+   "pitch": 0.8
+  },
+  "sarpanch": {
+   "voice": "hm_omega",
+   "voice_speed": 0.95,
+   "pitch": 0.93,
+   "paint": false
+  },
+  "nani": {
+   "voice": "hf_alpha",
+   "voice_speed": 0.9,
+   "pitch": 0.95,
+   "paint": false
+  },
+  "bapu": {
+   "voice": "hm_psi",
+   "voice_speed": 0.9,
+   "pitch": 0.88,
+   "paint": false
   }
  },
  "episodes": [
@@ -121,7 +166,8 @@
      "fx": [
       "dust",
       "flicker"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "दादी की धुंधली आँख आरव पर टिक गई। उसका हाथ काँपने लगा। वो फुसफुसाई, 'तू... तू लौट आया? एक सौ तीस बरस बाद?'",
@@ -134,7 +180,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "The old woman's hand tightens on his wrist, the lantern flame trembles, her lips move in a whisper"
+     "motion": "The old woman's hand tightens on his wrist, the lantern flame trembles, her lips move in a whisper",
+     "who": "kesar"
     }
    ]
   },
@@ -153,7 +200,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "दिन में रिया ने सीढ़ियाँ गिनी थीं — पूरी एक सौ आठ। अब वो फिर गिनती करती हुई नीचे उतर रही थी। एक, दो, तीन... और ठंड हर क़दम पर बढ़ती जा रही थी।",
@@ -201,7 +249,8 @@
      "camera": "zoom-out",
      "fx": [
       "fog"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "कबीर चीख़ा। किसी ने उसके टख़ने को पकड़ा था — ठंडा, गीला हाथ। आरव ने उसे ऊपर खींचा, और तीनों बदहवास होकर सीढ़ियाँ चढ़ने लगे।",
@@ -263,7 +312,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "रात के तीन बजकर सात मिनट। रिया की नींद खुली। गलियारे में कोई चल रहा था। छन्न... छन्न... छन्न।",
@@ -316,7 +366,8 @@
      "fx": [
       "fog",
       "glow"
-     ]
+     ],
+     "who": "rukmini"
     }
    ]
   },
@@ -354,7 +405,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "पानी में हलचल हुई। धीरे-धीरे, सतह पर एक लाल चुनरी तैरती हुई ऊपर आई, जैसे किसी ने नीचे से भेजी हो।",
@@ -383,7 +435,8 @@
      "camera": "zoom-in",
      "fx": [
       "embers"
-     ]
+     ],
+     "who": "sarpanch"
     },
     {
      "narration": "रिया रो रही थी। आरव ग़ुस्से में चिल्लाया, 'आख़िर वो है कौन? चाहती क्या है?' भीड़ में सन्नाटा छा गया।",
@@ -395,7 +448,8 @@
      ],
      "fx": [
       "embers"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "भीड़ को चीरती हुई केसर दादी आगे आई। 'वो तेरे लिए आई है, आरव। उस लड़के को तो उसने बस चारा बनाया है।'",
@@ -409,7 +463,8 @@
       "embers",
       "flicker"
      ],
-     "motion": "The old woman slowly raises her finger towards him, the torches flicker"
+     "motion": "The old woman slowly raises her finger towards him, the torches flicker",
+     "who": "kesar"
     }
    ]
   },
@@ -436,7 +491,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "'रुक्मणी की शादी की रात, बावड़ी ने उसे निगल लिया। बस इतना जानती हूँ। बाक़ी कहानी... बावड़ी ख़ुद सुनाएगी।'",
@@ -447,7 +503,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "उसने आरव की कलाई पर एक काली डोरी बाँधी। 'इसे मत खोलना। जब तक ये बँधी है, वो तुझे सीधा नहीं छू सकती।'",
@@ -455,7 +512,8 @@
      "camera": "zoom-in",
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "रिया की नज़र दीवार पर टँगी एक फटी हुई फ़ोटो पर पड़ी। उसमें बावड़ी के पास एक जवान लड़का खड़ा था, सिर पर केसरिया साफ़ा।",
@@ -561,7 +619,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "रिया ने आवाज़ तेज़ की। कबीर के पीछे से, कैमरे के बहुत क़रीब, कोई और भी साँस ले रहा था। भारी, गीली साँसें।",
@@ -702,7 +761,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "sarpanch"
     },
     {
      "narration": "पहाड़ी पर एक विशाल, टूटी-फूटी हवेली खड़ी थी। झरोखे काले, छतरियाँ टूटी हुईं, और ऊपर गिद्ध मँडरा रहे थे।",
@@ -745,7 +805,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "एक लंबा गलियारा तस्वीरों से भरा था। ठाकुर ख़ानदान की पीढ़ियाँ — कठोर चेहरे, जड़ाऊ पगड़ियाँ, और सबकी आँखें जैसे उन्हें ही घूर रही थीं।",
@@ -797,7 +858,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "नानी बहुत देर चुप रहीं। फिर बोलीं, 'तेरे परदादा राजस्थान से आए थे, बेटा। कालीसर से। उन्होंने नाम बदल लिया था, ताकि वो श्राप पीछे न आए।'",
@@ -805,7 +867,8 @@
      "camera": "zoom-in",
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "nani"
     },
     {
      "narration": "'हमारे ख़ानदान में कोई बेटा पचास पार नहीं करता, आरव। तेरे पापा भी नहीं। वो डूबे थे... एक बावड़ी में।'",
@@ -813,7 +876,8 @@
      "camera": "zoom-in",
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "nani"
     },
     {
      "narration": "आरव ज़मीन पर बैठ गया। उसे हमेशा बताया गया था कि पापा एक हादसे में गए। उसने कभी नहीं पूछा था कि कहाँ।",
@@ -930,7 +994,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "mohan"
     },
     {
      "narration": "एक शाम दोनों सबसे नीचे की सीढ़ी पर बैठे थे। मोहन ने उसकी कलाई पर लाल धागे का कंगन बाँधा। 'ये मेरा वादा है।'",
@@ -942,7 +1007,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "mohan"
     },
     {
      "narration": "रिया रुककर बोली, 'ये सब ठाकुर ने लिखा है... इतने ध्यान से। जैसे वो रोज़ इन्हें देख रहा था।'",
@@ -954,7 +1020,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "और वो देख रहा था। बावड़ी के ऊपर, घोड़े पर बैठा, ठाकुर जसवंत सिंह रुक्मणी को ऐसे घूर रहा था, जैसे शिकारी अपने शिकार को।",
@@ -983,7 +1050,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "jaswant"
     },
     {
      "narration": "बापू ने हाथ जोड़कर मना कर दिया। 'हुकुम, उसका रिश्ता तय है।' अगली ही रात, उनके खेत जला दिए गए।",
@@ -992,7 +1060,8 @@
      "fx": [
       "embers"
      ],
-     "motion": "Flames rise and sway, embers float into the night sky"
+     "motion": "Flames rise and sway, embers float into the night sky",
+     "who": "bapu"
     },
     {
      "narration": "ठाकुर ने गाँव का लगान दुगना कर दिया। जो सिर उठाता, उसे कोड़े पड़ते। पूरा कालीसर डर के साये में जीने लगा।",
@@ -1028,7 +1097,8 @@
      "fx": [
       "flicker",
       "glow"
-     ]
+     ],
+     "who": "mohan"
     },
     {
      "narration": "रुक्मणी ने उसकी हथेली पर सिर रख दिया। 'सात फेरे, मोहन। सात जनम।' बावड़ी का पानी चुपचाप उनकी बातें सुन रहा था।",
@@ -1041,7 +1111,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Moonlight shimmers on the water, gentle ripples"
+     "motion": "Moonlight shimmers on the water, gentle ripples",
+     "who": "rukmini_alive"
     },
     {
      "narration": "पर उस रात बावड़ी अकेली नहीं थी। ऊपर, एक खंभे के पीछे, ठाकुर का एक नौकर साँस रोके खड़ा था।",
@@ -1103,7 +1174,8 @@
      "fx": [
       "embers"
      ],
-     "motion": "Torches flare as the men spread along the rim"
+     "motion": "Torches flare as the men spread along the rim",
+     "who": "jaswant"
     },
     {
      "narration": "मोहन ने रुक्मणी को पीछे किया और लठैतों से भिड़ गया। जो हाथ पत्थर को फूल बनाते थे, आज लहूलुहान थे।",
@@ -1159,7 +1231,8 @@
      "fx": [
       "embers",
       "flicker"
-     ]
+     ],
+     "who": "jaswant"
     }
    ]
   },
@@ -1204,7 +1277,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "rukmini_alive"
     },
     {
      "narration": "चूना लगा, और दीवार बंद हो गई। अंदर से पायल की आवाज़ आती रही। तीन दिन। तीन रातें। फिर सन्नाटा।",
@@ -1232,7 +1306,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "तभी लालटेन अपने आप बुझ गई। और अँधेरी हवेली के किसी कोने से आवाज़ आई। छन्न... छन्न... छन्न।",
@@ -1337,7 +1412,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "Water drips steadily from Kabir as his smile grows"
+     "motion": "Water drips steadily from Kabir as his smile grows",
+     "who": "kabir"
     }
    ]
   },
@@ -1383,7 +1459,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Kabir's eyes slowly drift to look at the camera"
+     "motion": "Kabir's eyes slowly drift to look at the camera",
+     "who": "aarav"
     },
     {
      "narration": "कबीर बिल्कुल ठीक लग रहा था। हँस रहा था, बातें कर रहा था। पर उससे काई और गीली मिट्टी की गंध आती थी।",
@@ -1441,7 +1518,8 @@
      "fx": [
       "dust",
       "flicker"
-     ]
+     ],
+     "who": "rukmini"
     }
    ]
   },
@@ -1467,7 +1545,8 @@
      "camera": "zoom-in",
      "refs": [
       "kabir"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "उस रात कबीर नींद में बोलने लगा। पुरानी, ठेठ मारवाड़ी में। ऐसे शब्द, जो सौ साल से किसी ने नहीं बोले थे।",
@@ -1502,7 +1581,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "रात को आरव की नींद टूटी। उसकी चारपाई के पास कोई खड़ा था। कबीर। हाथ में एक लाल चुनरी।",
@@ -1535,7 +1615,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "rukmini"
     }
    ]
   },
@@ -1571,7 +1652,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "श्मशान गाँव से दूर, रेत के टीलों के बीच था। चिताओं की राख उड़ रही थी, और कौवे चुपचाप देख रहे थे।",
@@ -1606,7 +1688,8 @@
      "fx": [
       "embers",
       "flicker"
-     ]
+     ],
+     "who": "bhairav"
     },
     {
      "narration": "'वो बदला नहीं चाहती। वो अपने फेरे पूरे करना चाहती है। और जिस ख़ून ने उन्हें तोड़ा, वही ख़ून उन्हें पूरा करेगा।'",
@@ -1617,7 +1700,8 @@
      ],
      "fx": [
       "embers"
-     ]
+     ],
+     "who": "bhairav"
     },
     {
      "narration": "बाबा ने कबीर की ओर देखा। 'ये बंधन टूटा, तो ये लड़का मरेगा। और न टूटा... तो तू।'",
@@ -1632,7 +1716,8 @@
      "fx": [
       "embers",
       "flicker"
-     ]
+     ],
+     "who": "bhairav"
     }
    ]
   },
@@ -1676,7 +1761,8 @@
      "fx": [
       "flicker",
       "fog"
-     ]
+     ],
+     "who": "rukmini"
     },
     {
      "narration": "बाबा गरजे, 'कौन है तू? बोल!' आवाज़ ने जवाब दिया, 'मैं रुक्मणी हूँ। और मेरे तीन फेरे बाक़ी हैं।'",
@@ -1689,7 +1775,11 @@
       "embers",
       "dust"
      ],
-     "motion": "Wind whips around the circle, ash swirls into the air"
+     "motion": "Wind whips around the circle, ash swirls into the air",
+     "who": [
+      "bhairav",
+      "rukmini"
+     ]
     },
     {
      "narration": "'अमावस की रात, एक सौ नौवीं सीढ़ी पर, ठाकुर का ख़ून मेरे साथ फेरे लेगा। तभी ये लड़का छूटेगा।'",
@@ -1701,7 +1791,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "rukmini"
     },
     {
      "narration": "अचानक चारों दीये एक साथ बुझ गए। हवा का एक ज़ोरदार झोंका आया, और बाबा दस फ़ुट दूर जा गिरे।",
@@ -1737,7 +1828,8 @@
      ],
      "fx": [
       "embers"
-     ]
+     ],
+     "who": "bhairav"
     }
    ]
   },
@@ -1775,7 +1867,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "'उस रात वो फेरों में गवाह थी। उसी को ये पायल बावड़ी की सीढ़ी पर मिली थी। तब से हमारा परिवार उस बावड़ी का पहरा देता आया है।'",
@@ -1783,7 +1876,8 @@
      "camera": "zoom-in",
      "fx": [
       "fog"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "'सब सोचते हैं वो बदला चाहती है। पर मैंने उसे बचपन से रोते सुना है। वो मोहन को पुकारती है। हर अमावस।'",
@@ -1795,7 +1889,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "'मोहन की लाश कभी नहीं मिली। ठाकुर ने उसे पत्थर के नीचे दबवा दिया था। वो आज भी उसी पानी में है।'",
@@ -1804,7 +1899,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Silt drifts slowly around the stone"
+     "motion": "Silt drifts slowly around the stone",
+     "who": "kesar"
     },
     {
      "narration": "रिया का दिल ज़ोर से धड़का। 'तो अगर मोहन मिल जाए... तो फेरे पूरे हो सकते हैं? आरव के बिना?'",
@@ -1816,7 +1912,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "दादी ने आँखें बंद कर लीं। 'पता नहीं, बिटिया। पर जब तक मोहन नहीं मिलेगा, उसके फेरे कभी पूरे नहीं होंगे।'",
@@ -1827,7 +1924,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kesar"
     }
    ]
   },
@@ -1845,7 +1943,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "जैसलमेर से गोताख़ोरी का सामान आया। ऑक्सीजन सिलेंडर, मास्क, और लंबी रस्सी। गाँव वाले दूर से तमाशा देख रहे थे।",
@@ -2048,7 +2147,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "rukmini"
     },
     {
      "narration": "फिर एक ज़ोर का झटका लगा। आरव के मुँह से पानी निकला। वो बावड़ी की सीढ़ियों पर पड़ा था, और रिया उसके सीने को दबा रही थी।",
@@ -2073,7 +2173,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "केसर दादी सीढ़ियों पर खड़ी थी। 'उसने तुझे लौटाया है, आरव। मारा नहीं। किसी मक़सद से।'",
@@ -2085,7 +2186,8 @@
      "fx": [
       "glow",
       "dust"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "आरव ने अपनी मुट्ठी खोली। उसमें, काई के बीच, लाल धागे का एक पुराना कंगन था। मोहन का कंगन।",
@@ -2154,7 +2256,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "'और तुझे सज़ा नहीं, एक मौक़ा देना चाहती है। वो कहती है, जिसने तोड़ा, वही जोड़ेगा।'",
@@ -2165,7 +2268,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "तभी हवेली हिली। ऊपर से धूल गिरने लगी। झरोखों से आग की लपटें निकलने लगीं।",
@@ -2238,7 +2342,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "sarpanch"
     },
     {
      "narration": "बाबा भैरवनाथ ने आसमान की ओर देखा। 'कल अमावस है। कल रात या तो ये श्राप ख़त्म होगा... या ये लड़का।'",
@@ -2250,7 +2355,8 @@
      "fx": [
       "dust",
       "fog"
-     ]
+     ],
+     "who": "bhairav"
     },
     {
      "narration": "उस शाम रिया आरव के पास बैठी। 'तुम्हें कुछ नहीं होगा। मैं होने नहीं दूँगी।' आरव ने उसका हाथ थाम लिया।",
@@ -2262,7 +2368,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "रात को बावड़ी से एक आवाज़ आई, जैसे पानी उबल रहा हो। पूरा गाँव छतों पर चढ़ गया।",
@@ -2308,7 +2415,8 @@
      "fx": [
       "dust",
       "glow"
-     ]
+     ],
+     "who": "kesar"
     },
     {
      "narration": "बाबा भैरवनाथ ने बावड़ी के मुहाने पर एक बड़ा मंडल बनाया। हल्दी, सिंदूर और राख से। बीच में हवन-कुंड।",
@@ -2330,7 +2438,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "रिया ने उसका कॉलर पकड़ा। 'तुम्हें लौटना होगा, आरव। तुम्हारे बिना ये कहानी कभी पूरी नहीं होगी।'",
@@ -2342,7 +2451,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "कबीर कमज़ोर था, पर साथ खड़ा था। उसकी आँखें अब भूरी थीं। 'इस बार रस्सी मैं पकड़ूँगा, भाई। अपने होश में।'",
@@ -2354,7 +2464,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "who": "kabir"
     },
     {
      "narration": "सूरज डूबा। आख़िरी रोशनी बावड़ी की दीवारों से फिसलकर नीचे पानी में डूब गई।",
@@ -2528,7 +2639,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "rukmini"
     },
     {
      "narration": "आरव की आँखों के आगे अँधेरा छाने लगा। ऊपर रस्सी तनी हुई थी। इस बार कबीर ने उसे छोड़ा नहीं था।",
@@ -2582,7 +2694,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "'मैं लड़ने नहीं आया। तुम्हारा मोहन लौटाने आया हूँ। और अगर इसकी क़ीमत मैं हूँ... तो मैं तैयार हूँ।'",
@@ -2594,7 +2707,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "ऊपर, बावड़ी के किनारे, बाबा भैरवनाथ ने हवन शुरू कर दिया था। दादी काँपती आवाज़ में ब्याह का गीत गा रही थी।",
@@ -2645,7 +2759,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "who": "riya"
     },
     {
      "narration": "नीचे, रुक्मणी ने कंगन को छुआ। वही धागा, जो मोहन ने बाँधा था। और पूरी बावड़ी का पानी घूमने लगा।",
@@ -2776,7 +2891,8 @@
       "glow",
       "embers"
      ],
-     "motion": "The two figures dissolve into rising golden light"
+     "motion": "The two figures dissolve into rising golden light",
+     "who": "rukmini"
     }
    ]
   },
@@ -2851,7 +2967,8 @@
      "fx": [
       "flicker",
       "glow"
-     ]
+     ],
+     "who": "aarav"
     },
     {
      "narration": "उस रात, बहुत दिनों बाद, आरव को चैन की नींद आई। तभी बाथरूम में नल टपकने लगा। टप... टप... और फिर — छन्न।",

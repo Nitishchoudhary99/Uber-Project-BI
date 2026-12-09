@@ -347,6 +347,38 @@ if (needPictures && (!process.env.CF_ACCOUNT_ID || !process.env.CF_API_TOKEN)) {
   console.error("Set CF_ACCOUNT_ID and CF_API_TOKEN (a token with Workers AI access) to make the pictures.");
   process.exit(2);
 }
+/**
+ * A scene's voice: the narrator reads it, and when the scene names who speaks (sc.who: a cast key, or one per quote),
+ * each 'quoted' line is spoken in that character's own voice (cast.voice, voice_speed, pitch).
+ */
+async function sceneVoice(sc, out) {
+  const whos = [].concat(sc.who || []);
+  const parts = whos.length ? sc.narration.split(/'([^']+)'/) : [sc.narration];
+  const files = [];
+  for (const [k, text] of parts.entries()) {
+    if (!text.trim() || !/[\p{L}\p{N}]/u.test(text)) continue;
+    const c = k % 2 ? series.cast?.[whos[Math.min((k - 1) / 2, whos.length - 1)]] : null;
+    const { wav: bytes } = await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) });
+    const f = `${out}.${k}.wav`;
+    fs.writeFileSync(f, bytes);
+    if (c?.pitch && c.pitch !== 1) {
+      // A lower or higher voice, same speed: resample, then stretch back.
+      ff("-i", f, "-af", `asetrate=24000*${c.pitch},aresample=24000,atempo=${(1 / c.pitch).toFixed(4)}`, `${f}.p.wav`);
+      fs.renameSync(`${f}.p.wav`, f);
+    }
+    files.push(f);
+  }
+  if (files.length === 1) fs.renameSync(files[0], out);
+  else {
+    // A short breath between the narrator and the speaker.
+    const inputs = files.flatMap((f) => ["-i", f]);
+    const chain = files.map((_, i) => `[${i}:a]apad=pad_dur=0.25[p${i}]`).join(";")
+      + ";" + files.map((_, i) => `[p${i}]`).join("") + `concat=n=${files.length}:v=0:a=1[a]`;
+    ff(...inputs, "-filter_complex", chain, "-map", "[a]", out);
+    for (const f of files) fs.unlinkSync(f);
+  }
+}
+
 const gender = series.voice === "ai-male" ? "male" : "female";
 await depthModel();
 for (const [i, ep] of series.episodes.entries()) {
@@ -358,8 +390,7 @@ for (const [i, ep] of series.episodes.entries()) {
   for (const [n, s, sc] of need) {
     await paint(n, s, sc);
     if (!fs.existsSync(wav(n, s))) {
-      const { wav: bytes } = await speak(sc.narration, { lang: series.lang, voice: gender, speed: SPEED });
-      fs.writeFileSync(wav(n, s), bytes);
+      await sceneVoice(sc, wav(n, s));
     }
   }
   film(e, ep);
