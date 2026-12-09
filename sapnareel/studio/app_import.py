@@ -6,7 +6,7 @@
 
 For each episode: a story row (series_id = episode 1's id), its scenes with a light WebP picture and
 Opus narration saved in the app's media table, and, with --video, the episode film (.state/<slug>-episode-N.mp4,
-made smaller) in 1 MiB pieces in video_parts, so the admin page's "Import studio videos" button moves it into Google Drive.
+made smaller) in 512 KiB pieces in video_parts, so the admin page's "Import studio videos" button moves it into Google Drive.
 Running it again for an episode updates that episode (same story id), so a re-made video can be imported again.
 """
 import json
@@ -21,7 +21,7 @@ import uuid
 HERE = os.path.dirname(os.path.abspath(__file__))
 ACC = os.environ["CF_ACCOUNT_ID"]
 TOKEN = os.environ["CF_API_TOKEN"]
-PART = 1024 * 1024
+PART = 512 * 1024
 DB = os.environ.get("D1_DATABASE_ID", "3e5f25a3-3034-4fc0-baa1-a466f2b44432")
 
 
@@ -41,12 +41,19 @@ def ff(*args):
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args], check=True)
 
 
+def staged(data):
+    """Sends bytes to D1 as hex text in pieces (a statement is at most 100 KB; joining BLOBs with || turns them
+    into text and loses everything after a zero byte), and returns the SQL that turns them back into a BLOB."""
+    q("CREATE TABLE IF NOT EXISTS import_staging (id INTEGER PRIMARY KEY CHECK (id = 1), hex TEXT NOT NULL)")
+    q("INSERT OR REPLACE INTO import_staging (id, hex) VALUES (1, '')")
+    for i in range(0, len(data), 40000):
+        q("UPDATE import_staging SET hex = hex || ? WHERE id = 1", (data[i:i + 40000].hex(),))
+    return "(SELECT unhex(hex) FROM import_staging WHERE id = 1)"
+
+
 def put_media(key, path, type_):
     data = open(path, "rb").read()
-    # A D1 statement is at most 100 KB, so the file goes in as hex in pieces.
-    q("INSERT OR REPLACE INTO media (key, type, data, created_at) VALUES (?, ?, X'', ?)", (key, type_, int(time.time() * 1000)))
-    for i in range(0, len(data), 45000):
-        q(f"UPDATE media SET data = data || X'{data[i:i + 45000].hex()}' WHERE key = ?", (key,))
+    q(f"INSERT OR REPLACE INTO media (key, type, data, created_at) VALUES (?, ?, {staged(data)}, ?)", (key, type_, int(time.time() * 1000)))
 
 
 def main():
@@ -99,9 +106,7 @@ def main():
             q("DELETE FROM video_parts WHERE story_id = ?", (sid,))
             for n in range(0, (len(data) + PART - 1) // PART):
                 piece = data[n * PART:(n + 1) * PART]
-                q("INSERT INTO video_parts (story_id, n, data) VALUES (?, ?, X'')", (sid, n))
-                for i in range(0, len(piece), 45000):
-                    q(f"UPDATE video_parts SET data = data || X'{piece[i:i + 45000].hex()}' WHERE story_id = ? AND n = ?", (sid, n))
+                q(f"INSERT INTO video_parts (story_id, n, data) VALUES (?, ?, {staged(piece)})", (sid, n))
             q("INSERT OR REPLACE INTO video_imports (story_id, url) VALUES (?, 'd1:')", (sid,))
         json.dump(ids, open(ids_file, "w"), indent=1)
         print(f"episode {e}: story {sid}")

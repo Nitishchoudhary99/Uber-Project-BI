@@ -78,8 +78,8 @@ export async function videoChunk(request, env, id, url) {
 
 const IMPORT_HOSTS = ["github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com", "raw.githubusercontent.com"];
 
-// The studio puts each video in the video_parts table, 1 MiB per row (url "d1:"), or gives a GitHub URL.
-const PART = 1024 * 1024;
+// The studio puts each video in the video_parts table, 512 KiB per row (url "d1:"), or gives a GitHub URL.
+const PART = 512 * 1024;
 
 async function importBytes(env, storyId, url, from, to) {
   if (url === "d1:") {
@@ -118,7 +118,7 @@ export async function importVideoStep(env, storyId) {
     up = await env.DB.prepare("SELECT * FROM video_uploads WHERE story_id = ?").bind(storyId).first();
   }
   // D1 hands a BLOB back as an array of numbers (8 bytes each in memory), so pieces from D1 stay at 2 MiB.
-  const step = row.url === "d1:" ? 2 * PART : CHUNK_SIZE;
+  const step = row.url === "d1:" ? 4 * PART : CHUNK_SIZE;
   const end = Math.min(up.size, up.next + step) - 1;
   const bytes = await importBytes(env, storyId, row.url, up.next, end);
   const out = await driveUploadChunk(env, up.session_url, bytes, up.next, up.size);
