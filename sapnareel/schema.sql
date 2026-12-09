@@ -171,3 +171,9 @@ CREATE TABLE IF NOT EXISTS video_imports (
   story_id TEXT PRIMARY KEY,
   url      TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS video_parts (
+  story_id TEXT NOT NULL,
+  n        INTEGER NOT NULL,   -- 1 MiB pieces of a studio video, in order
+  data     BLOB NOT NULL,
+  PRIMARY KEY (story_id, n)
+);

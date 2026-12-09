@@ -78,23 +78,49 @@ export async function videoChunk(request, env, id, url) {
 
 const IMPORT_HOSTS = ["github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com", "raw.githubusercontent.com"];
 
+// The studio puts each video in the video_parts table, 1 MiB per row (url "d1:"), or gives a GitHub URL.
+const PART = 1024 * 1024;
+
+async function importBytes(env, storyId, url, from, to) {
+  if (url === "d1:") {
+    const { results } = await env.DB.prepare(
+      "SELECT data FROM video_parts WHERE story_id = ? AND n >= ? AND n <= ? ORDER BY n").bind(storyId, Math.floor(from / PART), Math.floor(to / PART)).all();
+    const all = new Uint8Array(results.reduce((a, r) => a + r.data.length, 0));
+    let at = 0;
+    for (const r of results) { all.set(r.data, at); at += r.data.length; }
+    return all.slice(from % PART, from % PART + (to - from + 1));
+  }
+  if (!IMPORT_HOSTS.includes(new URL(url).hostname)) throw httpError(400, "That video address is not allowed.");
+  const part = await fetch(url, { headers: { range: `bytes=${from}-${to}` } });
+  if (part.status !== 206) throw httpError(502, `Could not read the video (${part.status}).`);
+  return new Uint8Array(await part.arrayBuffer());
+}
+
+async function importSize(env, storyId, url) {
+  if (url === "d1:") {
+    const r = await env.DB.prepare("SELECT SUM(length(data)) AS n FROM video_parts WHERE story_id = ?").bind(storyId).first();
+    return r?.n || 0;
+  }
+  if (!IMPORT_HOSTS.includes(new URL(url).hostname)) throw httpError(400, "That video address is not allowed.");
+  const probe = await fetch(url, { headers: { range: "bytes=0-0" } });
+  await probe.body?.cancel();
+  return Number((probe.headers.get("content-range") || "").split("/")[1]);
+}
+
 export async function importVideoStep(env, storyId) {
   const row = await env.DB.prepare("SELECT url FROM video_imports WHERE story_id = ?").bind(String(storyId || "")).first();
   if (!row) throw httpError(404, "Nothing to import for this story.");
-  if (!IMPORT_HOSTS.includes(new URL(row.url).hostname)) throw httpError(400, "That video address is not allowed.");
   let up = await env.DB.prepare("SELECT * FROM video_uploads WHERE story_id = ?").bind(storyId).first();
   if (!up || up.created_at < Date.now() - SESSION_TTL_MS) {
-    const probe = await fetch(row.url, { headers: { range: "bytes=0-0" } });
-    const size = Number((probe.headers.get("content-range") || "").split("/")[1]);
-    await probe.body?.cancel();
-    if (!size) throw httpError(502, `Could not read the video (${probe.status}).`);
+    const size = await importSize(env, storyId, row.url);
+    if (!size) throw httpError(502, "Could not read the video.");
     await beginUpload(env, storyId, `${storyId}/video`, "video/mp4", size);
     up = await env.DB.prepare("SELECT * FROM video_uploads WHERE story_id = ?").bind(storyId).first();
   }
-  const end = Math.min(up.size, up.next + CHUNK_SIZE) - 1;
-  const part = await fetch(row.url, { headers: { range: `bytes=${up.next}-${end}` } });
-  if (part.status !== 206) throw httpError(502, `Could not read the video (${part.status}).`);
-  const bytes = new Uint8Array(await part.arrayBuffer());
+  // D1 hands a BLOB back as an array of numbers (8 bytes each in memory), so pieces from D1 stay at 2 MiB.
+  const step = row.url === "d1:" ? 2 * PART : CHUNK_SIZE;
+  const end = Math.min(up.size, up.next + step) - 1;
+  const bytes = await importBytes(env, storyId, row.url, up.next, end);
   const out = await driveUploadChunk(env, up.session_url, bytes, up.next, up.size);
   if (!out.done) {
     await env.DB.prepare("UPDATE video_uploads SET next = ? WHERE story_id = ?").bind(out.next, storyId).run();
@@ -104,6 +130,7 @@ export async function importVideoStep(env, storyId) {
   await env.DB.batch([
     env.DB.prepare("DELETE FROM video_uploads WHERE story_id = ?").bind(storyId),
     env.DB.prepare("DELETE FROM video_imports WHERE story_id = ?").bind(storyId),
+    env.DB.prepare("DELETE FROM video_parts WHERE story_id = ?").bind(storyId),
     env.DB.prepare("UPDATE stories SET video_key = ?, video_type = ?, video_size = ? WHERE id = ?").bind(up.video_key, up.type, up.size, storyId),
   ]);
   return { done: true, percent: 100 };
