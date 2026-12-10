@@ -1,5 +1,6 @@
 // Login / signup / password reset, plans + Razorpay checkout, account and admin pages.
 import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
+import { passkeySupported, signUpWithPasskey, logInWithPasskey, recoverWithCode, showRecoveryCode } from "/passkey.js";
 import { saveVideoToDrive } from "/player.js";
 
 export async function refreshMe() {
@@ -59,6 +60,8 @@ export function authView(mode, message) {
   if (state.me) return returnToNext();
   const cfg = state.config;
   const quick = cfg.google_login || cfg.email_otp;
+  if (!mode.includes("-") && passkeySupported()) return lockView(mode, message);
+  if (mode.endsWith("-more")) mode = mode.replace("-more", "");
   if (mode.endsWith("-phone") && cfg.firebase) return phoneView(mode.replace("-phone", ""));
   if (!mode.includes("-")) {
     if (quick) return quickView(mode, message);
@@ -68,6 +71,85 @@ export function authView(mode, message) {
 }
 
 const GOOGLE_G = `<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>`;
+
+/** Name + mobile number, secured by the phone's own lock; recovery code for a lost / new phone. */
+function lockView(mode, message) {
+  const signup = mode === "signup";
+  app().innerHTML = `
+    <section class="auth auth-lock">
+      <div class="lock-badge" aria-hidden="true">🔒</div>
+      <h1>${signup ? "Shuru kariye" : "Welcome back"}</h1>
+      <p class="hint">Na password, na OTP. Bas apna naam aur mobile number, aur phone ka lock (fingerprint, face ya PIN).</p>
+      ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
+      <button class="btn btn-primary btn-block btn-lg" id="pk-login">🔓 Log in with phone lock</button>
+      <div class="or"><span>naya account</span></div>
+      <form id="pk-form" novalidate>
+        <div class="field"><label for="pk-name">Aapka naam</label><input id="pk-name" autocomplete="name" placeholder="Naam" maxlength="80" required></div>
+        <div class="field"><label for="pk-phone">Mobile number</label>
+          <div class="phone-input"><span>+91</span><input id="pk-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210" maxlength="14" required></div></div>
+        <button class="btn btn-block" type="submit" id="pk-signup">Create account with phone lock</button>
+      </form>
+      <p class="form-error" id="pk-error" role="alert" hidden></p>
+      <details class="recover">
+        <summary>Phone kho gaya / naya phone? Recovery code se login</summary>
+        <form id="rc-form" novalidate>
+          <div class="field"><label for="rc-phone">Mobile number</label><input id="rc-phone" type="tel" inputmode="numeric" placeholder="98765 43210" required></div>
+          <div class="field"><label for="rc-code">Recovery code</label><input id="rc-code" autocapitalize="characters" placeholder="ABCD-EFGH-JKLM" required></div>
+          <button class="btn btn-block" type="submit">Log in with recovery code</button>
+        </form>
+      </details>
+      <p class="auth-switch">Other ways: <a href="#/${mode}-more">Google / Email</a></p>
+    </section>`;
+  const $ = (id) => document.getElementById(id);
+  const fail = (err) => {
+    if (err.redirected) return;
+    $("pk-error").textContent = err.message;
+    $("pk-error").hidden = false;
+  };
+  // The page may have moved on (recovery code screen) by the time a button is reset.
+  const busy = (btn, on, text) => { if (!btn?.isConnected) return; btn.disabled = on; if (text) btn.textContent = text; };
+  $("pk-login").onclick = async () => {
+    $("pk-error").hidden = true;
+    busy($("pk-login"), true, "Unlock your phone…");
+    try {
+      const out = await logInWithPasskey();
+      loggedIn(out.user, false);
+    } catch (err) {
+      fail(err);
+    } finally {
+      busy(document.getElementById("pk-login"), false, "🔓 Log in with phone lock");
+    }
+  };
+  $("pk-form").onsubmit = async (e) => {
+    e.preventDefault();
+    $("pk-error").hidden = true;
+    const name = $("pk-name").value.trim();
+    const phone = $("pk-phone").value.replace(/\D/g, "");
+    if (!name) return fail(new Error("Apna naam likhiye."));
+    if (!/^[6-9]\d{9}$/.test(phone.slice(-10))) return fail(new Error("Sahi 10-digit mobile number likhiye."));
+    busy($("pk-signup"), true, "Unlock your phone…");
+    try {
+      const out = await signUpWithPasskey(name, phone);
+      state.me = out.user;
+      showRecoveryCode(out.recovery_code, () => loggedIn(out.user, true));
+    } catch (err) {
+      fail(err);
+    } finally {
+      busy(document.getElementById("pk-signup"), false, "Create account with phone lock");
+    }
+  };
+  $("rc-form").onsubmit = async (e) => {
+    e.preventDefault();
+    $("pk-error").hidden = true;
+    try {
+      const out = await recoverWithCode($("rc-phone").value, $("rc-code").value);
+      state.me = out.user;
+      showRecoveryCode(out.recovery_code, () => loggedIn(out.user, false), { addLock: true });
+    } catch (err) {
+      fail(err);
+    }
+  };
+}
 
 /** Google button + email code: both free, no password. */
 function quickView(mode, message) {
