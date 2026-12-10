@@ -21,8 +21,7 @@ const getSpeed = () => {
 const autoNextOn = () => localStorage.getItem("kahanitv-autonext") !== "off";
 
 export async function watchView(id, extra) {
-  if (!needsAccess()) return;
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  app().innerHTML = `<p class="hint">Loading…</p>`; // free episodes open for all; the server sends others to login / plans
   let story;
   try {
     story = await api(`/api/stories/${id}`);
