@@ -110,6 +110,7 @@ async function routeApi(request, env, url) {
     return json({
       mock: isMock(env),
       payments: paymentsMode(env),
+      free_episodes: FREE_EPISODES,
       firebase: firebaseConfig(env),
       google_login: googleLoginReady(env),
       google_client_id: googleLoginReady(env) ? env.GDRIVE_CLIENT_ID || env.GOOGLE_CLIENT_ID : null,
@@ -133,12 +134,12 @@ async function routeApi(request, env, url) {
       return keepAlive(() => createStory(request, env, user));
     }
   } else if (parts.length === 3) {
-    if (method === "GET") return json(await getStory(env, id, await requireAccess(env, request)));
+    if (method === "GET") return json(await getStory(env, id, await freeOrAccess(env, request, id)));
     if (method === "DELETE") return deleteStory(env, id, await requireAccess(env, request));
   } else if (method === "POST" && (parts[3] === "like" || parts[3] === "save") && parts.length === 4) {
     return toggleMark(request, env, id, parts[3], await requireUser(env, request));
   } else if (method === "PUT" && parts[3] === "progress" && parts.length === 4) {
-    return saveProgress(request, env, id, await requireAccess(env, request));
+    return saveProgress(request, env, id, (await freeOrAccess(env, request, id)) || (await requireUser(env, request)));
   } else if (method === "POST" && parts[3] === "finish" && parts.length === 4) {
     const user = await requireCreator(env, request);
     await requireOwner(env, id, user);
@@ -250,6 +251,14 @@ async function listStories(env, request) {
   return json(results.map((r) => ({
     ...r, mine: !!r.mine, liked: !!r.liked, saved: !!r.saved, author: String(r.author || "KahaniTV").split(" ")[0],
   })));
+}
+
+// The first FREE_EPISODES episodes of every series (and single stories) are free for everyone, no login needed.
+const FREE_EPISODES = 5;
+async function freeOrAccess(env, request, id) {
+  const s = await env.DB.prepare("SELECT episode FROM stories WHERE id = ?").bind(id).first();
+  if (s && (s.episode || 1) <= FREE_EPISODES) return await currentUser(env, request).catch(() => null);
+  return requireAccess(env, request);
 }
 
 async function getStory(env, id, user = null) {

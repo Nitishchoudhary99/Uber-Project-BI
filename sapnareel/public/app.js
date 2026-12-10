@@ -48,8 +48,7 @@ async function init() {
     startOneTap((user, isNew) => {
       state.me = user;
       refreshMe();
-      if (isNew && !user.has_access) location.hash = "#/plans";
-      else route();
+      route(); // new users start on the free episodes
     });
   }
 }
@@ -138,10 +137,8 @@ async function homeView() {
 
 function drawHome(stories) {
   const me = state.me;
-  const cta = !me
-    ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
-    : !me.has_access
-      ? `<a class="btn btn-primary" href="#/plans">${me.trial_used ? "Turn on autopay · ₹299 / 15 days" : "Start your ₹1 trial"}</a>`
+  const cta = !me || !me.has_access
+    ? `<a class="btn btn-primary" href="#/reels">▶ Watch 5 episodes free</a>`
       : me.is_admin
         ? `<a class="btn btn-primary" href="#/create">+ Create a story</a>`
         : `<a class="btn btn-primary" href="#/reels">▶ Watch reels</a>`;
@@ -192,7 +189,7 @@ function drawHome(stories) {
     ${me && me.has_access ? "" : `
     <a class="promo" href="${me ? "#/plans" : "#/signup"}">
       <span class="promo-icon">🎬</span>
-      <span><strong>${me?.trial_used ? "Unlock every episode" : "Unlimited stories for ₹1"}</strong><small>${me?.trial_used ? "Turn on autopay · ₹299 / 15 days" : "Start your trial · cancel any time"}</small></span>
+      <span><strong>First 5 episodes free</strong><small>Premium for every episode · 🔒 coming soon</small></span>
       <span class="promo-go">›</span>
     </a>`}
     <div class="filters">
@@ -342,7 +339,7 @@ async function reelsView(startId) {
     (b.episodes.some((e) => e.video_key) - a.episodes.some((e) => e.video_key)) || b.created_at - a.created_at);
   const stories = series.flatMap((s) => s.episodes.map((e) => ({ ...e, series: s })));
   const start = Math.max(0, stories.findIndex((s) => s.id === startId));
-  const canWatch = !!state.me?.has_access;
+  const free = (s) => (s.episode || 1) <= 5; // the first 5 episodes are free for everyone
   const gate = !state.me
     ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
     : `<a class="btn btn-primary" href="#/plans">${state.me.trial_used ? "Turn on autopay" : "Start your ₹1 trial"}</a>`;
@@ -372,7 +369,7 @@ async function reelsView(startId) {
             <button class="reel-btn" data-act="share" aria-label="Share"><b>↗</b></button>
           </div>
           ${s.video_key ? `<div class="reel-progress"><i></i></div>` : ""}
-          ${canWatch ? "" : `<div class="reel-gate" hidden><p>Enjoying it? Watch every episode in full.</p>${gate}</div>`}
+          ${state.me?.has_access || free(s) ? "" : `<div class="reel-gate" hidden><p>Enjoying it? Watch every episode in full.</p>${gate}</div>`}
         </article>`).join("")}
     </section>`;
 
