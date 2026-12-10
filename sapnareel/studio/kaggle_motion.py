@@ -109,9 +109,12 @@ for sc in JOB["scenes"]:
         if not np.isfinite(arr).all() or arr.mean() < 0.02:
             log(f"shot {name}#{k} came out broken (NaN or black, mean {np.nanmean(arr):.3f}); stopping this scene")
             break
-        allf += list(frames[1:] if k else frames)
-        last = frames[-1]
-        img = last if isinstance(last, Image.Image) else Image.fromarray((np.clip(np.asarray(last), 0, 1) * 255).astype("uint8"))
+        allf += list(frames[1:] if k and JOB.get("chain") else frames)
+        if JOB.get("chain"):
+            # Each shot continues from the last frame (drifts after 2-3 shots: faces change, odd objects appear).
+            last = frames[-1]
+            img = last if isinstance(last, Image.Image) else Image.fromarray((np.clip(np.asarray(last), 0, 1) * 255).astype("uint8"))
+        # Otherwise every shot starts again from the painted picture with its own movement: cuts, but no drift.
         log(f"shot {name}#{k} done ({time.time() - t:.0f}s so far)")
         # Saved after every shot, so a time-out still leaves the shots made so far.
         export_to_video(allf, f"{OUT}/{name}.mp4", fps=JOB.get("fps", 24))

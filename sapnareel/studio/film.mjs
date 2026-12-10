@@ -324,8 +324,16 @@ ${events.join("\n")}
   });
   const m = n0 + voices.length;
   chain += `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus];`;
-  chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0[nar];`;
-  chain += `[nar][mus]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=48000[a]`;
+  // Voice: clean low rumble, a little warmth and presence, soft de-essing and compression, a touch of air
+  // (the AI voice is made at 24 kHz, so it has no top end of its own) and a small room so it doesn't sound dry.
+  chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0,`
+    + "highpass=f=75,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=2.5,deesser=i=0.4,"
+    + "acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,aexciter=amount=0.6:drive=6:freq=6500,"
+    + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key];";
+  // Music and effects step back while someone speaks (side-chain ducking), then come up again in the gaps.
+  chain += "[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=30:release=600[duck];";
+  // Phones: -14 LUFS like YouTube / Instagram, peaks kept under -1.5 dB.
+  chain += "[nar][duck]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]";
 
   const out = path.join(STATE, `${slug}-episode-${e}.mp4`);
   ff(
