@@ -13,6 +13,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { speak } from "./voice.mjs";
+import { geminiSpeak } from "./gemini.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -366,10 +367,12 @@ async function sceneVoice(sc, out) {
   for (const [k, text] of parts.entries()) {
     if (!text.trim() || !/[\p{L}\p{N}]/u.test(text)) continue;
     const c = k % 2 ? series.cast?.[whos[Math.min((k - 1) / 2, whos.length - 1)]] : null;
-    const { wav: bytes } = await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) });
+    // Gemini's voice first (each character's gemini_voice, the narrator's series.gemini_voice), else the free voice.
+    const g = await geminiSpeak(text, { voice: c ? c.gemini_voice || "Puck" : series.gemini_voice || "Charon", style: c?.gemini_style || series.gemini_style || "" });
+    const bytes = g || (await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) })).wav;
     const f = `${out}.${k}.wav`;
     fs.writeFileSync(f, bytes);
-    if (c?.pitch && c.pitch !== 1) {
+    if (!g && c?.pitch && c.pitch !== 1) {
       // A lower or higher voice, same speed: resample, then stretch back.
       ff("-i", f, "-af", `asetrate=24000*${c.pitch},aresample=24000,atempo=${(1 / c.pitch).toFixed(4)}`, `${f}.p.wav`);
       fs.renameSync(`${f}.p.wav`, f);
