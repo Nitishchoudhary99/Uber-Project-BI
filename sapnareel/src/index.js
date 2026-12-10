@@ -72,6 +72,7 @@ export default {
       if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
       if (url.pathname.startsWith("/api/admin/settings")) return await routeSettings(request, env, rawEnv, url.pathname);
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
+      if (url.pathname === "/api/studio/gemini" && request.method === "POST") return await studioGemini(request, env);
       if (url.pathname === "/api/admin/heavy-images" && request.method === "GET") {
         await requireCreator(env, request);
         // Scene pictures still in the AI's big format; the admin's browser makes light WebP copies (lightImage).
@@ -536,6 +537,25 @@ async function renderScene(env, id, idx) {
   // Narration is added separately (saveSceneAudio / serverVoice), so a scene's audio is kept here.
   await env.DB.prepare("UPDATE scenes SET image_key = ? WHERE story_id = ? AND idx = ?").bind(imageKey, id, idx).run();
   return json({ idx, image_key: imageKey, audio_key: scene.audio_key || null });
+}
+
+/**
+ * POST /api/studio/gemini { path, body, method } — the studio (studio/gemini.mjs) uses the app's Gemini key
+ * without ever seeing it. Allowed only with the STUDIO_KEY secret, and only for Gemini model calls.
+ */
+async function studioGemini(request, env) {
+  const given = request.headers.get("x-studio-key") || "";
+  if (!env.STUDIO_KEY || !env.GEMINI_API_KEY || !sameText(given, env.STUDIO_KEY)) throw httpError(403, "Not allowed.");
+  const { path = "", body, method = "POST" } = await readJson(request);
+  if (!/^v1beta\/(models\/[\w.-]+:(generateContent|predictLongRunning|predict)|models\/[\w.-]+\/operations\/[\w-]+|files\/[\w-]+:download)$/.test(path)) {
+    throw httpError(400, "That Gemini call is not allowed.");
+  }
+  const res = await fetch(`https://generativelanguage.googleapis.com/${path}${path.endsWith(":download") ? "?alt=media" : ""}`, {
+    method: method === "GET" ? "GET" : "POST",
+    headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+    body: method === "GET" ? undefined : JSON.stringify(body || {}),
+  });
+  return new Response(res.body, { status: res.status, headers: { "content-type": res.headers.get("content-type") || "application/json" } });
 }
 
 const MAX_LIGHT_IMAGE = 400 * 1024;
