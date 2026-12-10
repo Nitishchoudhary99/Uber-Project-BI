@@ -254,7 +254,7 @@ async function listStories(env, request) {
 }
 
 // The first FREE_EPISODES episodes of every series (and single stories) are free for everyone, no login needed.
-const FREE_EPISODES = 5;
+const FREE_EPISODES = 2;
 async function freeOrAccess(env, request, id) {
   const s = await env.DB.prepare("SELECT episode FROM stories WHERE id = ?").bind(id).first();
   if (s && (s.episode || 1) <= FREE_EPISODES) return await currentUser(env, request).catch(() => null);

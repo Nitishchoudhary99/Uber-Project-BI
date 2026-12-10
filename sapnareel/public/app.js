@@ -138,7 +138,7 @@ async function homeView() {
 function drawHome(stories) {
   const me = state.me;
   const cta = !me || !me.has_access
-    ? `<a class="btn btn-primary" href="#/reels">▶ Watch 5 episodes free</a>`
+    ? `<a class="btn btn-primary" href="#/reels">▶ Watch 2 episodes free</a>`
       : me.is_admin
         ? `<a class="btn btn-primary" href="#/create">+ Create a story</a>`
         : `<a class="btn btn-primary" href="#/reels">▶ Watch reels</a>`;
@@ -189,7 +189,7 @@ function drawHome(stories) {
     ${me && me.has_access ? "" : `
     <a class="promo" href="${me ? "#/plans" : "#/signup"}">
       <span class="promo-icon">🎬</span>
-      <span><strong>First 5 episodes free</strong><small>Premium for every episode · 🔒 coming soon</small></span>
+      <span><strong>First 2 episodes free</strong><small>Premium for every episode · 🔒 coming soon</small></span>
       <span class="promo-go">›</span>
     </a>`}
     <div class="filters">
@@ -339,7 +339,7 @@ async function reelsView(startId) {
     (b.episodes.some((e) => e.video_key) - a.episodes.some((e) => e.video_key)) || b.created_at - a.created_at);
   const stories = series.flatMap((s) => s.episodes.map((e) => ({ ...e, series: s })));
   const start = Math.max(0, stories.findIndex((s) => s.id === startId));
-  const free = (s) => (s.episode || 1) <= 5; // the first 5 episodes are free for everyone
+  const free = (s) => (s.episode || 1) <= 2; // the first 2 episodes are free for everyone
   const gate = !state.me
     ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
     : `<a class="btn btn-primary" href="#/plans">${state.me.trial_used ? "Turn on autopay" : "Start your ₹1 trial"}</a>`;
