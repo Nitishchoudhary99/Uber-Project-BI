@@ -52,7 +52,11 @@ if (cmd === "push") {
     // A scene without its own "motion" line gets gentle, natural movement of its picture.
     const motion = sc.motion || `${sc.image_prompt}. Subtle natural movement: breathing, blinking, hair and cloth stirring, `
       + `flickering light, drifting dust and mist; slow cinematic camera ${String(sc.camera || "push-in").replace(/-/g, " ")}.`;
-    return { name: `e${e}-s${s}`, motion, shots: sc.shots, image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
+    // Full-motion scenes: 4 shots in a row; without written shots the scene's movement continues in four steps.
+    const shots = sc.shots || (process.argv.includes("--full")
+      ? [motion, `${motion} The movement continues naturally.`, `The camera slowly moves closer; ${motion}`, `${motion} The light slowly fades.`]
+      : undefined);
+    return { name: `e${e}-s${s}`, motion, shots, image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
   });
   const job = { scenes, steps: opt("steps", 30), frames: opt("frames", 81), width: opt("width", 480), height: opt("height", 832),
     budget_s: opt("budget", 10.5 * 3600) };
