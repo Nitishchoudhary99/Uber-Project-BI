@@ -147,6 +147,14 @@ export async function routeAuth(request, env, path) {
   }
   if (method !== "POST") throw httpError(404, "Not found");
 
+  if (path.startsWith("/api/auth/passkey/") || path.startsWith("/api/auth/recovery")) {
+    const { routePasskey } = await import("./passkey.js");
+    return routePasskey(request, env, path, {
+      requireUser,
+      login: async (user, extra, status) =>
+        json({ user: userOut(env, user), ...extra }, status, { "set-cookie": sessionCookie(await issueSession(env, user), request) }),
+    });
+  }
   if (path === "/api/auth/phone") return phoneLogin(request, env);
   if (path === "/api/auth/phone/test-token") return phoneTestToken(request, env);
   if (path === "/api/auth/signup") return signup(request, env);
