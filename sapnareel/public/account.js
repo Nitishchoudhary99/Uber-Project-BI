@@ -604,7 +604,7 @@ export async function plansView() {
       <p class="hint">Watch every story and series, new episodes as they come, and download them as videos.</p>
       ${statusLine}
       <div class="plan-grid">
-        ${auto.mode === "off" ? `<article class="plan plan-locked"><h2>🔒 Premium</h2><p class="per"><strong>Under process</strong> — premium will open soon.</p><p class="hint">Until then, the first 5 episodes of every series are free. <a href="#/">Watch now ›</a></p></article>` : autopayCard(auto)}
+        ${auto.mode === "off" ? `<article class="plan plan-locked"><h2>🔒 Premium</h2><p class="per"><strong>Under process</strong> — premium will open soon.</p><p class="hint">Until then, the first 2 episodes of every series are free. <a href="#/">Watch now ›</a></p></article>` : autopayCard(auto)}
       </div>
       <p class="pay-status" id="pay-status" role="status"></p>
       <p class="hint small">Secure payment by Razorpay: UPI Autopay, cards or e-mandate. ${rupees(auto.price)} is debited automatically every ${auto.days} days until you cancel (one tap on your account page). Days you have paid for stay active after cancelling. <a href="#/terms">Terms</a> · <a href="#/refund">Refunds</a></p>
