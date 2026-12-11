@@ -30,6 +30,7 @@ const LIVE = ["authenticated", "active", "pending"]; // autopay counts as "on"
 const SYNC_EVERY_MS = 60_000;
 
 export function autopayMode(env) {
+  if (env.PAYMENTS_PAUSED === "1") return "off"; // e.g. while Razorpay onboarding is pending
   if (env.RAZORPAY_KEY_ID && env.RAZORPAY_KEY_SECRET) return "razorpay";
   if (isMock(env)) return "mock";
   return "off";
