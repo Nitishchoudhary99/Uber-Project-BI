@@ -237,7 +237,11 @@ function scoreFile(e, ep) {
   try {
     const [py, script] = process.env.MUSICGEN.split(" ");
     execFileSync(py, ["-I", script, prompt, `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
-    fs.renameSync(`${f}.part.wav`, f);
+    // A seamless loop: the last 4 s cross-fade into the first 4 s, so the repeat has no jump.
+    ff("-i", `${f}.part.wav`, "-filter_complex",
+      "[0:a]asplit=2[x][y];[x]atrim=4,asetpts=PTS-STARTPTS[body];[y]atrim=0:4,asetpts=PTS-STARTPTS[head];[body][head]acrossfade=d=4:c1=tri:c2=tri,highpass=f=40,loudnorm=I=-20[a]",
+      "-map", "[a]", "-ar", "48000", f);
+    fs.unlinkSync(`${f}.part.wav`);
     return f;
   } catch (err) { console.error(`  score failed, using the pad: ${err.message.slice(0, 100)}`); return null; }
 }
@@ -357,7 +361,7 @@ ${events.join("\n")}
   const score = scoreFile(e, ep);
   // A real score (MusicGen) loops softly under the episode; without one, the old synth pad.
   chain += score
-    ? `[${m}:a]aresample=48000,volume=0.55,afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
+    ? `[${m}:a]aresample=48000,volume=0.8,afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
     : `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus0];`;
   // Scene sounds: each fades in and out with its scene.
   amb.forEach((a, k) => {
