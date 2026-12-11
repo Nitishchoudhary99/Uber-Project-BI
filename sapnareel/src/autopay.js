@@ -89,8 +89,10 @@ async function start(request, env) {
     const r = await rzpApi(env, "POST", "/subscriptions", body);
     if (!r.ok || !r.data?.id) {
       console.error("Razorpay subscription create failed", r.status, JSON.stringify(r.data?.error || {}));
+      await env.DB.prepare("INSERT OR REPLACE INTO settings (k, v) VALUES ('rzp_last_error', ?)")
+        .bind(JSON.stringify({ at: Date.now(), step: "subscription create", status: r.status, error: r.data?.error || r.data || null }).slice(0, 2000)).run();
       const why = r.data?.error?.description;
-      throw httpError(502, why ? `Razorpay: ${why}` : "Autopay could not be started. Please try again.");
+      throw httpError(502, why ? `Razorpay: ${why}` : `Autopay could not be started (Razorpay ${r.status}). Please try again.`);
     }
     rzpId = r.data.id;
   } else {
@@ -221,8 +223,10 @@ async function planId(env) {
   });
   if (!r.ok || !r.data?.id) {
     console.error("Razorpay plan create failed", r.status, JSON.stringify(r.data?.error || {}));
+    await env.DB.prepare("INSERT OR REPLACE INTO settings (k, v) VALUES ('rzp_last_error', ?)")
+      .bind(JSON.stringify({ at: Date.now(), step: "plan create", status: r.status, error: r.data?.error || r.data || null }).slice(0, 2000)).run();
     const why = r.data?.error?.description;
-    throw httpError(502, why ? `Razorpay: ${why}` : "Autopay could not be set up. Please try again.");
+    throw httpError(502, why ? `Razorpay: ${why}` : `Autopay could not be set up (Razorpay ${r.status}). Please try again.`);
   }
   await env.DB.prepare("INSERT OR IGNORE INTO settings (k, v) VALUES (?, ?)").bind(key, r.data.id).run();
   return (await env.DB.prepare("SELECT v FROM settings WHERE k = ?").bind(key).first()).v;
