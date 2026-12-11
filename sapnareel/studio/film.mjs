@@ -214,12 +214,41 @@ function musicExpr(mood) {
   return `${pad}+${beat}`;
 }
 
+// Scene sounds made from filtered noise (original, free): keyed by the scene's fx.
+const AMBIENCE = {
+  rain: { input: "anoisesrc=c=pink:a=0.5:r=48000", filter: "highpass=f=500,lowpass=f=9000,volume=0.22,aecho=0.6:0.4:60:0.2" },
+  fog: { input: "anoisesrc=c=brown:a=0.9:r=48000", filter: "bandpass=f=420:w=380,tremolo=f=0.12:d=0.7,volume=0.35" },
+  dust: { input: "anoisesrc=c=brown:a=0.5:r=48000", filter: "lowpass=f=260,volume=0.12" },
+};
+
+const MUSIC_PROMPTS = {
+  horror: "dark cinematic horror film score, low drones, eerie strings, distant temple bells, slow tension, no drums",
+  mystery: "cinematic mystery film score, soft piano, sustained strings, sarangi, slow and haunting, misty mood",
+  drama: "emotional cinematic Indian film score, gentle piano and sarangi, warm strings, slow and tender, melancholic",
+  calm: "soft ambient cinematic piano and strings, peaceful, slow",
+};
+
+/** The episode's score: made once with MusicGen (env MUSICGEN = "python script.py") from ep.music, series.music or the mood. */
+function scoreFile(e, ep) {
+  const f = path.join(STATE, `${slug}-e${e}-score.wav`);
+  if (fs.existsSync(f)) return f;
+  if (!process.env.MUSICGEN) return null;
+  const prompt = ep.music || series.music || MUSIC_PROMPTS[ep.mood] || MUSIC_PROMPTS.calm;
+  try {
+    const [py, script] = process.env.MUSICGEN.split(" ");
+    execFileSync(py, ["-I", script, prompt, `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
+    fs.renameSync(`${f}.part.wav`, f);
+    return f;
+  } catch (err) { console.error(`  score failed, using the pad: ${err.message.slice(0, 100)}`); return null; }
+}
+
 function film(e, ep) {
   const dir = path.join(WORK, `e${e}`);
   fs.mkdirSync(dir, { recursive: true });
   const clips = [];
   const events = [];
   const voices = [];
+  const amb = []; // scene sounds (rain, wind, room) at their places on the timeline
   let at = 0; // where the next clip starts on the timeline
 
   const [seriesName, epName] = ep.title.includes(" — ") ? ep.title.split(" — ") : [series.series, ep.title];
@@ -268,6 +297,7 @@ function film(e, ep) {
     }
     const start = at + LEAD;
     voices.push({ file: wav(e, s), start });
+    for (const f of sc.fx || []) if (AMBIENCE[f]) amb.push({ src: AMBIENCE[f], start: at, len: seconds });
     for (const l of subtitleLines(sc.narration, start, voice)) {
       events.push(`Dialogue: 0,${assTime(l.from)},${assTime(l.to)},Sub,,0,0,0,,${assText(l.text)}`);
     }
@@ -324,7 +354,17 @@ ${events.join("\n")}
     chain += `[${n0 + k}:a]aresample=48000,adelay=${ms}|${ms}[a${k}];`;
   });
   const m = n0 + voices.length;
-  chain += `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus];`;
+  const score = scoreFile(e, ep);
+  // A real score (MusicGen) loops softly under the episode; without one, the old synth pad.
+  chain += score
+    ? `[${m}:a]aresample=48000,volume=0.55,afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
+    : `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus0];`;
+  // Scene sounds: each fades in and out with its scene.
+  amb.forEach((a, k) => {
+    const ms = Math.round(a.start * 1000);
+    chain += `[${m + 1 + k}:a]${a.src.filter},afade=t=in:d=1.2,afade=t=out:st=${(a.len - 1.5).toFixed(2)}:d=1.5,aresample=48000,adelay=${ms}|${ms}[am${k}];`;
+  });
+  chain += amb.length ? `[mus0]${amb.map((_, k) => `[am${k}]`).join("")}amix=inputs=${amb.length + 1}:normalize=0[mus];` : "[mus0]anull[mus];";
   // Voice: clean low rumble, a little warmth and presence, soft de-essing and compression, a touch of air
   // (the AI voice is made at 24 kHz, so it has no top end of its own) and a small room so it doesn't sound dry.
   chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0,`
@@ -339,7 +379,8 @@ ${events.join("\n")}
   const out = path.join(STATE, `${slug}-episode-${e}.mp4`);
   ff(
     ...inputs, ...vin,
-    "-f", "lavfi", "-t", total.toFixed(2), "-i", `aevalsrc='${musicExpr(ep.mood)}':s=48000:c=stereo`,
+    ...(score ? ["-stream_loop", "-1", "-t", total.toFixed(2), "-i", score] : ["-f", "lavfi", "-t", total.toFixed(2), "-i", `aevalsrc='${musicExpr(ep.mood)}':s=48000:c=stereo`]),
+    ...amb.flatMap((a) => ["-f", "lavfi", "-t", a.len.toFixed(2), "-i", a.src.input]),
     "-filter_complex", chain,
     "-map", "[v]", "-map", "[a]", "-t", total.toFixed(2),
     "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-profile:v", "high", "-pix_fmt", "yuv420p",
