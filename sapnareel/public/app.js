@@ -404,6 +404,12 @@ async function reelsView(startId) {
     active = reel;
     load(reel);
     load(reel.nextElementSibling); // the next one starts loading early, so swiping is instant
+    // Far-away reels stop downloading, so the one on screen gets all the bandwidth.
+    for (const r of reels) {
+      if (r === reel || r === reel.nextElementSibling || r === reel.previousElementSibling) continue;
+      const fv = videoOf(r);
+      if (fv?.src) { fv.pause(); fv.removeAttribute("src"); fv.load(); }
+    }
     play(reel);
     history.replaceState(null, "", `#/reels/${reel.dataset.id}`);
   };
