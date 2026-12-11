@@ -73,6 +73,7 @@ export default {
       if (url.pathname.startsWith("/api/admin/settings")) return await routeSettings(request, env, rawEnv, url.pathname);
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
       if (url.pathname === "/api/studio/gemini" && request.method === "POST") return await studioGemini(request, env);
+      if (url.pathname === "/api/studio/import-step" && request.method === "POST") return await studioImportStep(request, env);
       if (url.pathname === "/api/admin/heavy-images" && request.method === "GET") {
         await requireCreator(env, request);
         // Scene pictures still in the AI's big format; the admin's browser makes light WebP copies (lightImage).
@@ -552,6 +553,19 @@ async function renderScene(env, id, idx) {
  * POST /api/studio/gemini { path, body, method } — the studio (studio/gemini.mjs) uses the app's Gemini key
  * without ever seeing it. Allowed only with the STUDIO_KEY secret, and only for Gemini model calls.
  */
+/** POST /api/studio/import-step { story_id? } — the studio moves its waiting videos (video_parts) into Drive, one step a call. */
+async function studioImportStep(request, env) {
+  const given = request.headers.get("x-studio-key") || "";
+  if (!env.STUDIO_KEY || !sameText(given, env.STUDIO_KEY)) throw httpError(403, "Not allowed.");
+  let { story_id: id } = await readJson(request).catch(() => ({}));
+  if (!id) id = (await env.DB.prepare("SELECT story_id FROM video_imports ORDER BY rowid LIMIT 1").first())?.story_id;
+  if (!id) return json({ done: true, left: 0 });
+  const { importVideoStep } = await import("./video.js");
+  const r = await importVideoStep(env, id);
+  const left = (await env.DB.prepare("SELECT COUNT(*) AS n FROM video_imports").first())?.n || 0;
+  return json({ story_id: id, ...r, left });
+}
+
 async function studioGemini(request, env) {
   const given = request.headers.get("x-studio-key") || "";
   if (!env.STUDIO_KEY || !env.GEMINI_API_KEY || !sameText(given, env.STUDIO_KEY)) throw httpError(403, "Not allowed.");
