@@ -237,11 +237,7 @@ function scoreFile(e, ep) {
   try {
     const [py, script] = process.env.MUSICGEN.split(" ");
     execFileSync(py, ["-I", script, prompt, `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
-    // A seamless loop: the last 4 s cross-fade into the first 4 s, so the repeat has no jump.
-    ff("-i", `${f}.part.wav`, "-filter_complex",
-      "[0:a]asplit=2[x][y];[x]atrim=4,asetpts=PTS-STARTPTS[body];[y]atrim=0:4,asetpts=PTS-STARTPTS[head];[body][head]acrossfade=d=4:c1=tri:c2=tri,highpass=f=40,loudnorm=I=-20[a]",
-      "-map", "[a]", "-ar", "48000", f);
-    fs.unlinkSync(`${f}.part.wav`);
+    fs.renameSync(`${f}.part.wav`, f); // gen.py makes it a seamless loop
     return f;
   } catch (err) { console.error(`  score failed, using the pad: ${err.message.slice(0, 100)}`); return null; }
 }
