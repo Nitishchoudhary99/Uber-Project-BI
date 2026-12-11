@@ -57,6 +57,8 @@ export async function serveMedia(request, env, key, ctx) {
   }
   // Story videos are big: streamed from Drive as asked (byte ranges passed through), not buffered.
   if (/\/video\.(mp4|webm|mov)$/.test(key)) {
+    const fast = new URL(request.url).searchParams.has("download") ? null : await videoFromEdge(request, env, key, ctx).catch(() => null);
+    if (fast) return fast;
     const res = await driveStream(env, key, request.headers.get("range"));
     if (!res) throw httpError(404, "Video not found");
     if (new URL(request.url).searchParams.has("download")) {
@@ -141,4 +143,46 @@ function parseRange(header, size) {
   }
   if (start >= size || start > end) return "invalid";
   return { start, end };
+}
+
+// Videos in fixed 1 MiB blocks, kept in Cloudflare's edge cache: Drive is read once per block, and every
+// later play or seek near that spot starts at edge speed. Each answer holds at most one block (a shorter 206 is
+// normal for players; they ask again for the rest).
+const BLOCK = 1 << 20;
+async function videoFromEdge(request, env, key, ctx) {
+  const cache = typeof caches !== "undefined" ? caches.default : null;
+  if (!cache) return null;
+  const row = await env.DB.prepare("SELECT type, size FROM drive_files WHERE key = ?").bind(key).first();
+  if (!row?.size) return null;
+  const size = row.size;
+  const m = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get("range") || "bytes=0-");
+  if (!m || (m[1] === "" && m[2] === "")) return null;
+  let start = m[1] === "" ? Math.max(0, size - Number(m[2])) : Number(m[1]);
+  if (start >= size) return new Response(null, { status: 416, headers: { "content-range": `bytes */${size}` } });
+  const n = Math.floor(start / BLOCK);
+  const bStart = n * BLOCK;
+  const bEnd = Math.min(size, bStart + BLOCK) - 1;
+  let end = m[1] !== "" && m[2] !== "" ? Math.min(Number(m[2]), bEnd) : bEnd;
+  const blockKey = new Request(`https://edge.kahanitv/vblock/${encodeURIComponent(key)}/${size}/${n}`);
+  let block = await cache.match(blockKey);
+  let bytes;
+  if (block) bytes = new Uint8Array(await block.arrayBuffer());
+  else {
+    const res = await driveStream(env, key, `bytes=${bStart}-${bEnd}`);
+    if (!res || res.status !== 206) return null;
+    bytes = new Uint8Array(await res.arrayBuffer());
+    if (bytes.length !== bEnd - bStart + 1) return null;
+    const put = cache.put(blockKey, new Response(bytes, { headers: { "content-type": "application/octet-stream", "cache-control": "public, max-age=2592000" } })).catch(() => null);
+    if (ctx?.waitUntil) ctx.waitUntil(put);
+  }
+  return new Response(bytes.subarray(start - bStart, end - bStart + 1), {
+    status: 206,
+    headers: {
+      "content-type": row.type || "video/mp4",
+      "accept-ranges": "bytes",
+      "content-range": `bytes ${start}-${end}/${size}`,
+      "content-length": String(end - start + 1),
+      "cache-control": "public, max-age=86400",
+    },
+  });
 }
