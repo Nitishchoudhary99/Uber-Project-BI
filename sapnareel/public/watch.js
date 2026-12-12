@@ -1,14 +1,16 @@
 // Watch page (#/watch/:id): a phone-first player like short-drama apps, with more control.
+//   - phones: the series is a swipe-up feed, one episode per screen; the next one comes by itself
 //   - tap: play / pause · double-tap left / right: back / forward 10 s (or a scene) · hold: 2x speed
 //   - speed 0.75x-2x · seek bar you can drag · picture-in-picture · full screen · lock-screen controls
-//   - picks up where you left off · plays the next episode by itself (5 s countdown, can be turned off)
+//   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
-import { state, api, app, esc, mediaUrl, view, needsAccess } from "/lib.js";
+import { state, api, app, esc, mediaUrl, view } from "/lib.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
 import { fmtTime, fmtCount, setMark, shareLink, ProgressSaver, GENRES as MOODS } from "/series.js";
-import { ico } from "/icons.js";
+import { ico, LOGO_MARK } from "/icons.js";
+import { download, isDownloaded, downloading, supported as offlineOk } from "/offline.js";
 
 const SPEEDS = [0.75, 1, 1.25, 1.5, 2];
 const SKIP = 10; // seconds for double-tap / j / l
@@ -19,6 +21,8 @@ const getSpeed = () => {
   return SPEEDS.includes(s) ? s : 1;
 };
 const autoNextOn = () => localStorage.getItem("kahanitv-autonext") !== "off";
+const isPhone = () => matchMedia("(max-width: 700px)").matches;
+const epName = (title, series) => (title && title !== series ? title.split(" — ").pop() : "");
 
 export async function watchView(id, extra) {
   app().innerHTML = `<p class="hint">Loading…</p>`; // free episodes open for all; the server sends others to login / plans
@@ -32,24 +36,44 @@ export async function watchView(id, extra) {
     return;
   }
   if (location.hash.split("/")[2] !== id) return; // the viewer already went elsewhere
+  const c = context(story);
+  if (isPhone()) return feedView(story, c, extra);
 
+  app().innerHTML = `
+    <section class="watch ${c.vertical ? "is-vertical" : "is-wide"}">
+      ${playerHtml(story, c)}
+      <div class="watch-info">${infoHtml(story, c)}</div>
+    </section>`;
+  const ep = mountEpisode(story, c, document.getElementById("pl"), extra);
+  view.active = { destroy: ep.destroy };
+}
+
+/** What every part of the page needs to know about this episode and its viewer. */
+function context(story) {
   const me = state.me;
   const isOwner = !!me?.is_admin; // only the KahaniTV team makes and edits stories
-  const canDelete = isOwner || (!!me && story.user_id === me.id);
   const eps = story.episodes.filter((e) => e.status === "ready" || e.id === story.id);
   const at = eps.findIndex((e) => e.id === story.id);
-  const next = eps[at + 1] || null;
-  const vertical = story.format === "vertical";
-  const video = story.video_key ? mediaUrl(story.video_key) : null;
-  const hasVoiceAudio = story.scenes.every((s) => s.audio_key);
-  const epLabel = eps.length > 1 || story.episode > 1 ? `EP ${story.episode}` : "";
-  const cover = story.cover_key ? mediaUrl(story.cover_key) : "";
-  // Episodes past the free ones show a small lock until the viewer has a pass.
   const free = state.config.free_episodes || 2;
-  const locked = (e) => !(me?.has_access || me?.is_admin) && (e.episode || 1) > free;
+  const pass = !!(me?.has_access || me?.is_admin);
+  return {
+    me, isOwner, pass, free, eps, at,
+    canDelete: isOwner || (!!me && story.user_id === me.id),
+    next: eps[at + 1] || null,
+    // Episodes past the free ones need a pass, unless they were downloaded earlier.
+    locked: (e) => !pass && (e.episode || 1) > free && !isDownloaded(e.id),
+    vertical: story.format === "vertical",
+    video: story.video_key ? mediaUrl(story.video_key) : null,
+    hasVoiceAudio: story.scenes.every((s) => s.audio_key),
+    epLabel: eps.length > 1 || story.episode > 1 ? `EP ${story.episode}` : "",
+    cover: story.cover_key ? mediaUrl(story.cover_key) : "",
+  };
+}
 
+function playerHtml(story, c, { feed = false } = {}) {
+  const { eps, next, video, cover, epLabel, isOwner } = c;
   const media = video
-    ? `<video id="video" playsinline preload="auto" ${cover ? `poster="${cover}"` : ""} src="${video}"></video>`
+    ? `<video id="video" playsinline preload="auto" ${cover ? `poster="${cover}"` : ""} src="${offlineSrc(story, video)}"></video>`
     : `<div class="stage" id="stage">
          <img class="layer" alt=""><img class="layer" alt="">
          <div class="subtitle" id="subtitle"></div>
@@ -61,18 +85,17 @@ export async function watchView(id, extra) {
            </div>
          </div>
        </div>`;
-
-  app().innerHTML = `
-    <section class="watch ${vertical ? "is-vertical" : "is-wide"}">
+  return `
       <div class="pl ${video ? "pl-video" : "pl-scenes"}" id="pl" tabindex="-1">
         ${cover ? `<div class="pl-bg" style="background-image:url('${cover}')"></div>` : ""}
         ${media}
         <div class="pl-tap" id="pl-tap" aria-hidden="true"></div>
+        ${LOGO_MARK}
         <div class="pl-flash" id="pl-flash" aria-live="polite"></div>
         <div class="pl-toast" id="pl-toast" hidden></div>
         <div class="pl-top">
           <a class="pl-icon" href="#/" id="pl-back" aria-label="Back">${ico("back", 22)}</a>
-          <div class="pl-title"><strong>${esc(story.series_title)}</strong>${epLabel ? `<span>${epLabel ? `Episode ${story.episode}${eps.length > 1 ? ` of ${eps.length}` : ""}` : ""}</span>` : ""}</div>
+          <div class="pl-title"><strong>${esc(story.series_title)}</strong>${epLabel ? `<span>Episode ${story.episode}${eps.length > 1 ? ` of ${eps.length}` : ""}</span>` : ""}</div>
         </div>
         <div class="pl-side">
           <button class="pl-act ${story.liked ? "on" : ""}" id="like" aria-pressed="${story.liked}" aria-label="Like"><b>${ico(story.liked ? "heartOn" : "heart", 28)}</b><span>${fmtCount(story.likes)}</span></button>
@@ -104,77 +127,250 @@ export async function watchView(id, extra) {
         <div class="pl-end" id="pl-end" hidden></div>
         <div class="pl-sheet" id="pl-sheet" hidden>
           <div class="sheet-head"><strong>${esc(story.series_title)}</strong><span>${eps.length} episode${eps.length > 1 ? "s" : ""}</span><button class="pl-icon" id="sheet-close" aria-label="Close">${ico("close", 20)}</button></div>
-          ${episodeGrid(eps, story.id, isOwner, locked)}
+          ${episodeGrid(eps, story.id, isOwner, c.locked)}
+          ${feed ? `<div class="sheet-more">
+            <p class="wi-ep">Episode ${story.episode}${epName(story.title, story.series_title) ? ` · ${esc(epName(story.title, story.series_title))}` : ""}</p>
+            <p class="wi-idea">${esc(synopsis(story))}</p>
+            ${toolsHtml(story, c)}
+            ${autoNextHtml()}
+            ${ownerHtml(story, c)}
+          </div>` : ""}
         </div>
-      </div>
+      </div>`;
+}
 
-      <div class="watch-info">
+// A downloaded episode plays from its own address, so the browser never mixes it with streamed parts.
+const offlineSrc = (story, video) => (isDownloaded(story.id) ? `${video}?offline=1` : video);
+
+const synopsis = (story) => (story.idea.length > 60 || !story.scenes[0]?.narration ? story.idea : story.scenes[0].narration);
+const autoNextHtml = () => `<label class="switch"><span>Play the next episode automatically</span><input type="checkbox" id="autonext" ${autoNextOn() ? "checked" : ""}></label>`;
+
+/** My List, share and Download (kept inside the app for offline watching). */
+function toolsHtml(story, c) {
+  const saved = isDownloaded(story.id);
+  return `<div class="wi-tools">
+    <button class="wi-tool ${story.saved ? "on" : ""}" id="wi-save">${ico(story.saved ? "check" : "plus", 24)}<span>My List</span></button>
+    <button class="wi-tool" id="wi-share">${ico("share", 24)}<span>Share</span></button>
+    ${c.video && offlineOk() ? `<button class="wi-tool ${saved ? "on" : ""}" id="dl-btn">${ico(saved ? "check" : "download", 24)}<span>${saved ? "Downloaded" : "Download"}</span></button>` : ""}
+  </div>
+  <p class="export-status" id="export-status"></p>`;
+}
+
+function ownerHtml(story, c) {
+  const { isOwner, canDelete, video, hasVoiceAudio, eps } = c;
+  if (!isOwner && !canDelete) return `<div id="export-preview"></div>`;
+  return `<div class="owner-tools">
+    <p>${isOwner ? "Team tools" : "Your story"}</p>
+    ${video && isOwner ? `<p class="hint small">Video in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB</p>` : !video && !hasVoiceAudio && isOwner
+      ? `<p class="hint small">Without the AI voice the video gets music and subtitles but no narration. Add the free AI voice to fix that.</p>` : ""}
+    <div class="actions">
+      ${isOwner && video ? `<a class="btn btn-sm" href="${video}?download=1" download>${ico("download", 18)} Video file</a>` : ""}
+      ${isOwner && !video ? `<button class="btn btn-sm" id="export">${ico("download", 18)} Download as video</button>` : ""}
+      ${isOwner && state.config.drive_video ? `<button class="btn btn-sm" id="save-drive">${ico("film", 18)} ${video ? "Make the video again" : "Make video (Google Drive)"}</button>` : ""}
+      ${isOwner && !hasVoiceAudio ? `<span class="voice-add">
+        <button class="btn btn-sm" id="add-voice">${ico("mic", 18)} Add AI voice</button>
+        <select id="voice-pick" aria-label="AI voice">
+          <option value="ai" ${story.voice !== "ai-male" ? "selected" : ""}>Woman</option>
+          <option value="ai-male" ${story.voice === "ai-male" ? "selected" : ""}>Man</option>
+        </select></span>` : ""}
+      ${canDelete ? `<button class="btn btn-sm btn-ghost" id="delete">${ico("trash", 18)} Delete</button>` : ""}
+    </div>
+    <div id="export-preview"></div>
+    ${isOwner ? nextEpisodeForm(eps[eps.length - 1]) : ""}
+  </div>`;
+}
+
+/** Wide screens: details and episodes beside / under the player. */
+function infoHtml(story, c) {
+  const { eps, next, free, pass, locked } = c;
+  return `
         <h1>${esc(story.series_title)}</h1>
-        ${epLabel ? `<p class="wi-ep">Episode ${story.episode}${story.title && story.title !== story.series_title ? ` · ${esc(story.title.split(" — ").pop())}` : ""}</p>` : ""}
+        ${c.epLabel ? `<p class="wi-ep">Episode ${story.episode}${epName(story.title, story.series_title) ? ` · ${esc(epName(story.title, story.series_title))}` : ""}</p>` : ""}
         <p class="wi-meta">${[MOODS[story.mood], eps.length > 1 ? `${eps.length} episodes` : "", story.lang === "hi" ? "हिन्दी" : "English", story.views ? `${fmtCount(story.views)} views` : ""]
           .filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("")}</p>
-        <p class="wi-idea">${esc(story.idea.length > 60 || !story.scenes[0]?.narration ? story.idea : story.scenes[0].narration)}</p>
+        <p class="wi-idea">${esc(synopsis(story))}</p>
         ${next ? `<div class="wi-actions"><a class="btn btn-play" href="#/watch/${next.id}">${ico(locked(next) ? "lock" : "play", 20)} Next · Episode ${next.episode}</a></div>` : ""}
-        <div class="wi-tools">
-          <button class="wi-tool ${story.saved ? "on" : ""}" id="wi-save">${ico(story.saved ? "check" : "plus", 24)}<span>My List</span></button>
-          <button class="wi-tool" id="wi-share">${ico("share", 24)}<span>Share</span></button>
-          ${video
-            ? (me?.has_access || me?.is_admin ? `<a class="wi-tool" href="${video}?download=1" download>${ico("download", 24)}<span>Download</span></a>` : "")
-            : `<button class="wi-tool" id="export">${ico("download", 24)}<span>Download</span></button>`}
-        </div>
-        <p class="export-status" id="export-status"></p>
+        ${toolsHtml(story, c)}
+        ${eps.length > 1 || c.isOwner ? `<h2>Episodes <small>${eps.length}${!pass && eps.length > free ? ` · first ${free} free` : ""}</small></h2>${episodeGrid(eps, story.id, c.isOwner, locked)}` : ""}
+        ${autoNextHtml()}
+        ${ownerHtml(story, c)}`;
+}
 
-        ${eps.length > 1 || isOwner ? `<h2>Episodes <small>${eps.length}${free && !(me?.has_access || me?.is_admin) && eps.length > free ? ` · first ${free} free` : ""}</small></h2>${episodeGrid(eps, story.id, isOwner, locked)}` : ""}
-        <label class="switch"><span>Play the next episode automatically</span><input type="checkbox" id="autonext" ${autoNextOn() ? "checked" : ""}></label>
-
-        ${isOwner || canDelete ? `<div class="owner-tools">
-          <p>${isOwner ? "Team tools" : "Your story"}</p>
-          ${video && isOwner ? `<p class="hint small">Video in Google Drive · ${(story.video_size / 1e6).toFixed(1)} MB</p>` : !video && !hasVoiceAudio && isOwner
-            ? `<p class="hint small">Without the AI voice the video gets music and subtitles but no narration. Add the free AI voice to fix that.</p>` : ""}
-          <div class="actions">
-            ${isOwner && state.config.drive_video ? `<button class="btn btn-sm" id="save-drive">${ico("film", 18)} ${video ? "Make the video again" : "Make video (Google Drive)"}</button>` : ""}
-            ${isOwner && !hasVoiceAudio ? `<span class="voice-add">
-              <button class="btn btn-sm" id="add-voice">${ico("mic", 18)} Add AI voice</button>
-              <select id="voice-pick" aria-label="AI voice">
-                <option value="ai" ${story.voice !== "ai-male" ? "selected" : ""}>Woman</option>
-                <option value="ai-male" ${story.voice === "ai-male" ? "selected" : ""}>Man</option>
-              </select></span>` : ""}
-            ${canDelete ? `<button class="btn btn-sm btn-ghost" id="delete">${ico("trash", 18)} Delete</button>` : ""}
-          </div>
-          <div id="export-preview"></div>
-          ${isOwner ? nextEpisodeForm(eps[eps.length - 1]) : ""}
-        </div>` : `<div id="export-preview"></div>`}
-      </div>
-    </section>`;
-
-  const pl = document.getElementById("pl");
-  const ctl = video ? videoControls(story, pl) : sceneControls(story, pl);
-  const shell = playerShell(story, pl, ctl, { next, isOwner, eps });
-  view.active = { destroy() { shell.destroy(); ctl.destroy(); } };
+/** Starts one episode in its player and wires up its buttons. Returns { destroy }. */
+function mountEpisode(story, c, pl, extra, opts = {}) {
+  const ctl = c.video ? videoControls(story, pl) : sceneControls(story, pl);
+  const shell = playerShell(story, pl, ctl, { next: c.next, isOwner: c.isOwner, eps: c.eps, goNext: opts.goNext, onPick: opts.onPick });
   ctl.autostart?.();
 
-  // Info area buttons
-  document.getElementById("export")?.addEventListener("click", (e) => exportStory(story, e.currentTarget));
-  const saveBtn = document.getElementById("save-drive");
+  const $ = (id) => document.getElementById(id);
+  $("export")?.addEventListener("click", (e) => exportStory(story, e.currentTarget));
+  const saveBtn = $("save-drive");
   saveBtn?.addEventListener("click", () => saveToDrive(story, saveBtn, ctl));
-  if (extra === "save" && saveBtn && !video) saveToDrive(story, saveBtn, ctl);
-  document.getElementById("delete")?.addEventListener("click", () => deleteStory(story));
-  document.getElementById("add-voice")?.addEventListener("click", (e) => addVoice(story, e.currentTarget, ctl));
-  document.getElementById("autonext").addEventListener("change", (e) => {
+  if (extra === "save" && saveBtn && !c.video) saveToDrive(story, saveBtn, ctl);
+  $("delete")?.addEventListener("click", () => deleteStory(story));
+  $("add-voice")?.addEventListener("click", (e) => addVoice(story, e.currentTarget, ctl));
+  $("autonext")?.addEventListener("change", (e) => {
     localStorage.setItem("kahanitv-autonext", e.target.checked ? "on" : "off");
   });
-  document.getElementById("next-ep-form")?.addEventListener("submit", (e) => {
+  $("next-ep-form")?.addEventListener("submit", (e) => {
     e.preventDefault();
     const f = e.currentTarget;
     f.querySelector("button[type=submit]").disabled = true;
     ctl.pause();
-    generate({ continue_of: eps[eps.length - 1].id, idea: f.hint.value.trim(), scenes: Number(f.scenes.value) }, null);
+    generate({ continue_of: c.eps[c.eps.length - 1].id, idea: f.hint.value.trim(), scenes: Number(f.scenes.value) }, null);
   });
   document.querySelectorAll("[data-new-ep]").forEach((b) => b.addEventListener("click", () => {
-    document.getElementById("pl-sheet").hidden = true;
-    document.getElementById("next-ep-form")?.scrollIntoView({ behavior: "smooth", block: "center" });
-    document.getElementById("hint")?.focus({ preventScroll: true });
+    if (!isPhone()) $("pl-sheet").hidden = true;
+    $("next-ep-form")?.scrollIntoView({ behavior: "smooth", block: "center" });
+    $("hint")?.focus({ preventScroll: true });
   }));
+
+  // Download: the episode is kept inside the app (Downloads tab) and plays without internet.
+  const dl = $("dl-btn");
+  if (dl) {
+    const label = dl.querySelector("span");
+    const progress = (p) => {
+      label.textContent = p >= 1 ? "Downloaded" : `${Math.round(p * 100)}%`;
+      if (p >= 1) { dl.classList.add("on"); dl.querySelector("svg").outerHTML = ico("check", 24); }
+    };
+    const start = async () => {
+      dl.disabled = true;
+      try {
+        await download(story, progress);
+        // Carry on from the same second, now from the copy on the phone.
+        const v = pl.querySelector("#video");
+        if (v && document.contains(v) && !v.src.includes("offline=1")) {
+          v.dataset.resumeAt = String(v.currentTime);
+          v.src = offlineSrc(story, c.video);
+        }
+        ctl.toast?.(`Saved in <a href="#/downloads">Downloads</a> · plays without internet`, 4000);
+      } catch (err) {
+        if (err.name !== "AbortError") { label.textContent = "Download"; alert(err.message); }
+      } finally {
+        dl.disabled = false;
+      }
+    };
+    if (downloading(story.id)) start();
+    dl.addEventListener("click", () => (isDownloaded(story.id) ? (location.hash = "#/downloads") : start()));
+  }
+  return { ctl, destroy() { shell.destroy(); ctl.destroy(); } };
+}
+
+// ---------- Phones: the series as a swipe-up feed, one episode per screen ----------
+
+function feedView(first, c0, extra) {
+  // Without a pass, the feed ends at the first locked episode (one Premium card, not twenty).
+  const firstLocked = c0.eps.find((e) => c0.locked(e));
+  const eps = c0.eps.filter((e) => !c0.locked(e) || e === firstLocked);
+  const known = new Map([[first.id, Promise.resolve(first)]]);
+  const getEp = (id) => {
+    if (!known.has(id)) {
+      known.set(id, fetch(`/api/stories/${id}`, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+    }
+    return known.get(id);
+  };
+  document.body.classList.add("feed-mode");
+  app().innerHTML = `
+    <section class="ep-feed" id="ep-feed" aria-label="${esc(first.series_title)}. Swipe up for the next episode.">
+      ${eps.map((e) => `
+        <article class="ep-slide ${c0.vertical ? "" : "wide"}" data-id="${e.id}">
+          <div class="ep-cover" data-bg="${e.cover_key ? mediaUrl(e.cover_key) : ""}"></div>
+          ${LOGO_MARK}
+          <a class="pl-icon ep-back" href="#/" aria-label="Back">${ico("back", 22)}</a>
+          <div class="ep-cap"><strong>${esc(first.series_title)}</strong><span>Episode ${e.episode}${epName(e.title, first.series_title) ? ` · ${esc(epName(e.title, first.series_title))}` : ""}</span></div>
+          ${c0.locked(e) ? lockCard(e, c0) : `<div class="ep-wait" aria-hidden="true"></div>`}
+        </article>`).join("")}
+    </section>`;
+
+  const feed = document.getElementById("ep-feed");
+  const slides = [...feed.querySelectorAll(".ep-slide")];
+  const start = Math.max(0, eps.findIndex((e) => e.id === first.id));
+  const goTo = (slide, smooth = true) => slide?.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  const pick = (id) => {
+    const k = eps.findIndex((e) => e.id === id);
+    goTo(slides[k >= 0 ? k : eps.indexOf(firstLocked)], false);
+  };
+  let cur = null, mounted = null, token = 0;
+
+  const cover = (s) => {
+    const el = s?.querySelector(".ep-cover[data-bg]");
+    if (!el) return;
+    if (el.dataset.bg) el.style.backgroundImage = `url('${el.dataset.bg}')`;
+    el.removeAttribute("data-bg");
+  };
+  const unmount = () => {
+    if (!mounted) return;
+    mounted.ep.destroy();
+    mounted.pl.remove();
+    mounted.slide.classList.remove("live");
+    mounted = null;
+  };
+  const activate = async (slide) => {
+    if (cur === slide) return;
+    cur = slide;
+    const my = ++token;
+    unmount();
+    const i = slides.indexOf(slide);
+    [i - 1, i, i + 1].forEach((k) => cover(slides[k]));
+    const e = eps[i];
+    history.replaceState(null, "", `#/watch/${e.id}`);
+    if (c0.locked(e)) return;
+    const story = await getEp(e.id);
+    if (my !== token) return; // already swiped on
+    if (!story) {
+      if (!slide.querySelector(".ep-lock")) slide.insertAdjacentHTML("beforeend", lockCard(e, c0));
+      return;
+    }
+    const c = context(story);
+    slide.insertAdjacentHTML("beforeend", playerHtml(story, c, { feed: true }));
+    const pl = slide.querySelector(".pl");
+    slide.classList.add("live");
+    const nextSlide = slides[i + 1];
+    mounted = { slide, pl, ep: mountEpisode(story, c, pl, i === start ? extra : "", { goNext: nextSlide ? () => goTo(nextSlide) : null, onPick: pick }) };
+    // The next episode gets ready while this one plays, so the swipe is instant.
+    const n = eps[i + 1];
+    if (n && !c0.locked(n)) getEp(n.id).then(warmVideo);
+  };
+  const io = new IntersectionObserver((entries) => {
+    for (const en of entries) if (en.isIntersecting && en.intersectionRatio >= 0.6) activate(en.target);
+  }, { root: feed, threshold: [0.6] });
+  slides.forEach((s) => io.observe(s));
+  const onKey = (e) => {
+    if (e.target.closest("input, textarea, select")) return;
+    const i = slides.indexOf(cur);
+    if (e.key === "ArrowDown") { e.preventDefault(); goTo(slides[i + 1]); }
+    if (e.key === "ArrowUp") { e.preventDefault(); goTo(slides[i - 1]); }
+  };
+  document.addEventListener("keydown", onKey);
+  goTo(slides[start], false);
+  activate(slides[start]);
+  view.active = {
+    destroy() {
+      io.disconnect();
+      token++;
+      unmount();
+      document.removeEventListener("keydown", onKey);
+      document.body.classList.remove("feed-mode");
+    },
+  };
+}
+
+/** The Premium card shown in place of a locked episode. */
+function lockCard(e, c) {
+  const off = state.config.payments === "off";
+  return `<div class="ep-lock">
+    <span class="mark">${ico("lock", 26)}</span>
+    <h2>Episode ${e.episode} is Premium</h2>
+    <p>${off ? `Premium is coming soon. The first ${c.free} episodes of every series are free.` : "Unlock every episode with KahaniTV Premium."}</p>
+    ${off ? `<a class="btn btn-glass" href="#/">More stories</a>` : `<a class="btn btn-play" href="${state.me ? "#/plans" : "#/login"}">${state.me ? "See Premium" : "Log in to continue"}</a>`}
+  </div>`;
+}
+
+/** Fetches the first part of the next video so it starts at once (it also warms the server cache). */
+function warmVideo(story) {
+  if (!story?.video_key) return;
+  fetch(mediaUrl(story.video_key), { headers: { range: "bytes=0-1048575" }, credentials: "same-origin" })
+    .then((r) => r.arrayBuffer()).catch(() => {});
 }
 
 function episodeGrid(eps, currentId, isOwner, locked = () => false) {
@@ -206,7 +402,9 @@ function nextEpisodeForm(last) {
 
 // ---------- The shell: gestures, buttons, end card, episodes sheet (same for video and scenes) ----------
 
-function playerShell(story, pl, ctl, { next, isOwner, eps }) {
+function playerShell(story, pl, ctl, { next, isOwner, eps, goNext: feedNext, onPick }) {
+  // Next episode: the feed scrolls to it on phones; elsewhere the page opens it.
+  const goNext = feedNext || (next ? () => { location.hash = `#/watch/${next.id}`; } : null);
   const $ = (sel) => pl.querySelector(sel);
   const flashEl = $("#pl-flash");
   const toastEl = $("#pl-toast");
@@ -353,11 +551,28 @@ function playerShell(story, pl, ctl, { next, isOwner, eps }) {
     sheet.hidden = false;
   });
   $("#sheet-close").addEventListener("click", () => { sheet.hidden = true; });
+  if (onPick) {
+    sheet.addEventListener("click", (e) => {
+      const a = e.target.closest("a.ep");
+      if (!a) return;
+      e.preventDefault();
+      sheet.hidden = true;
+      onPick(a.getAttribute("href").split("/")[2]);
+    });
+  }
+  if (feedNext) {
+    $("#next-ep")?.addEventListener("click", (e) => { e.preventDefault(); goNext(); });
+  }
 
   // End of the episode: the next one starts by itself, like short-drama apps.
   ctl.onEnd = () => {
     pl.classList.remove("idle");
     endEl.hidden = false;
+    if (next && feedNext && autoNextOn()) {
+      endEl.hidden = true;
+      goNext(); // like reels: the next episode slides up by itself
+      return;
+    }
     if (next) {
       endEl.innerHTML = `
         <p class="end-kicker">Up next</p>
@@ -369,6 +584,13 @@ function playerShell(story, pl, ctl, { next, isOwner, eps }) {
           <a class="btn btn-play" href="#/watch/${next.id}" id="end-go">${ico("play", 18)} Play${autoNextOn() ? ` in <b id="end-n">${NEXT_IN}</b>` : ""}</a>
           <button class="btn btn-glass" id="end-stay">${autoNextOn() ? "Cancel" : "Watch again"}</button>
         </div>`;
+      if (feedNext) {
+        endEl.querySelectorAll('a[href^="#/watch/"]').forEach((a) => a.addEventListener("click", (e) => {
+          e.preventDefault();
+          endEl.hidden = true;
+          goNext();
+        }));
+      }
       if (autoNextOn()) {
         let n = NEXT_IN;
         countdown = setInterval(() => {
@@ -377,7 +599,7 @@ function playerShell(story, pl, ctl, { next, isOwner, eps }) {
           if (el) el.textContent = String(n);
           if (n <= 0) {
             clearInterval(countdown);
-            location.hash = `#/watch/${next.id}`;
+            goNext();
           }
         }, 1000);
       }
@@ -422,7 +644,7 @@ function playerShell(story, pl, ctl, { next, isOwner, eps }) {
     else if (k === "l" || k === "ArrowRight") { e.preventDefault(); ctl.skip(1); }
     else if (k === "f") fsBtn.click();
     else if (k === "m") ($("#mute") || $("#music"))?.click();
-    else if (k === "n" && next) location.hash = `#/watch/${next.id}`;
+    else if (k === "n" && next) goNext();
     else if (k === ">" || k === "<") {
       const i = SPEEDS.indexOf(getSpeed()) + (k === ">" ? 1 : -1);
       const s = SPEEDS[Math.max(0, Math.min(SPEEDS.length - 1, i))];
@@ -447,7 +669,7 @@ function playerShell(story, pl, ctl, { next, isOwner, eps }) {
       navigator.mediaSession.setActionHandler("pause", () => ctl.pause());
       navigator.mediaSession.setActionHandler("seekbackward", () => ctl.skip(-1));
       navigator.mediaSession.setActionHandler("seekforward", () => ctl.skip(1));
-      navigator.mediaSession.setActionHandler("nexttrack", next ? () => { location.hash = `#/watch/${next.id}`; } : null);
+      navigator.mediaSession.setActionHandler("nexttrack", next ? () => goNext() : null);
     } catch { /* older browsers */ }
   }
 
@@ -545,7 +767,10 @@ function videoControls(story, pl) {
     paint();
     // Pick up where this viewer left off.
     const p = story.progress;
-    if (p && p.position > 5 && p.position < v.duration - 8) {
+    if (v.dataset.resumeAt) {
+      v.currentTime = Number(v.dataset.resumeAt);
+      delete v.dataset.resumeAt;
+    } else if (p && p.position > 5 && p.position < v.duration - 8) {
       v.currentTime = p.position;
       ctl.toast?.(`Resumed at ${fmtTime(p.position)} · <button class="link-btn" id="from-start">Start over</button>`, 6000);
       pl.querySelector("#from-start")?.addEventListener("click", () => { v.currentTime = 0; pl.querySelector("#pl-toast").hidden = true; });

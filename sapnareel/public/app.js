@@ -14,7 +14,9 @@ import { createView } from "/make.js";
 import { groupSeries, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
-import { ico } from "/icons.js";
+import { ico, LOGO_MARK } from "/icons.js";
+import { downloadsView } from "/downloads.js";
+import { cleanDownloads } from "/offline.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
 
@@ -40,6 +42,7 @@ async function init() {
     navigator.serviceWorker.register("/sw.js").catch(() => {});
   }
   setupInstallButton();
+  cleanDownloads().catch(() => {});
   renderAccountArea();
   await refreshMe();
   route();
@@ -98,6 +101,7 @@ function route() {
     reset: () => resetView(id),
     plans: plansView,
     account: accountView,
+    downloads: downloadsView,
     admin: () => adminView(id),
     setup: setupView,
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
@@ -355,9 +359,15 @@ async function reelsView(startId) {
   // so swiping up inside a drama plays the next episode, like short-drama apps.
   const series = groupSeries(list).sort((a, b) =>
     (b.episodes.some((e) => e.video_key) - a.episodes.some((e) => e.video_key)) || b.created_at - a.created_at);
-  const stories = series.flatMap((s) => s.episodes.map((e) => ({ ...e, series: s })));
+  const pass = !!(state.me?.has_access || state.me?.is_admin);
+  const freeN = state.config.free_episodes || 2;
+  const lockedR = (e) => !pass && (e.episode || 1) > freeN;
+  // Without a pass: the free episodes, then one Premium card per series (not a run of locked screens).
+  const stories = series.flatMap((s) => {
+    const firstLocked = s.episodes.find(lockedR);
+    return s.episodes.filter((e) => !lockedR(e) || e === firstLocked).map((e) => ({ ...e, series: s }));
+  });
   const start = Math.max(0, stories.findIndex((s) => s.id === startId));
-  const free = (s) => (s.episode || 1) <= 2; // the first 2 episodes are free for everyone
   const gate = state.config.payments === "off"
     ? `<a class="btn btn-play" href="#/plans">${ico("lock", 18)} Premium is coming soon</a>`
     : !state.me
@@ -370,7 +380,8 @@ async function reelsView(startId) {
       ${stories.map((s) => `
         <article class="reel ${s.format === "vertical" ? "tall" : ""}" data-id="${s.id}">
           <div class="reel-bg" data-bg="${mediaUrl(s.cover_key)}"></div>
-          ${s.video_key
+          ${LOGO_MARK}
+          ${s.video_key && !lockedR(s)
             ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
                <div class="reel-paused" hidden>${ico("play", 64)}</div>`
             : `<a class="reel-media reel-still" href="#/watch/${s.id}" data-bg="${mediaUrl(s.cover_key)}">
@@ -386,10 +397,10 @@ async function reelsView(startId) {
             <button class="reel-btn ${s.series.saved ? "on" : ""}" data-act="save" aria-label="My List"><b>${ico(s.series.saved ? "check" : "plus", 28)}</b><small>My List</small></button>
             <a class="reel-btn" href="#/watch/${s.id}" aria-label="Open full player"><b>${ico(s.series.count > 1 ? "episodes" : "expand", 26)}</b><small>${s.series.count > 1 ? "Episodes" : "Open"}</small></a>
             <button class="reel-btn" data-act="share" aria-label="Share"><b>${ico("share", 26)}</b><small>Share</small></button>
-            ${s.video_key ? `<button class="reel-btn" data-act="sound" aria-label="Sound"><b>${ico(soundOn ? "volume" : "mute", 26)}</b></button>` : ""}
+            ${s.video_key && !lockedR(s) ? `<button class="reel-btn" data-act="sound" aria-label="Sound"><b>${ico(soundOn ? "volume" : "mute", 26)}</b></button>` : ""}
           </div>
-          ${s.video_key ? `<div class="reel-progress"><i></i></div>` : ""}
-          ${state.me?.has_access || free(s) ? "" : `<div class="reel-gate" hidden><p>${state.config.payments === "off" ? `Episodes ${(state.config.free_episodes || 2) + 1}+ open with Premium` : "Enjoying it? Watch every episode in full."}</p>${gate}</div>`}
+          ${s.video_key && !lockedR(s) ? `<div class="reel-progress"><i></i></div>` : ""}
+          ${!lockedR(s) ? "" : `<div class="reel-gate"><span class="mark">${ico("lock", 26)}</span><p>${state.config.payments === "off" ? `Episode ${s.episode} onwards is Premium. It is coming soon.` : "Enjoying it? Watch every episode in full."}</p>${gate}</div>`}
         </article>`).join("")}
     </section>`;
 
