@@ -462,5 +462,14 @@
     }
    ]
   }
- ]
+ ],
+ "poster": {
+  "image_prompt": "a young man with headphones at a radio microphone in a dark studio, red ON AIR light glowing, his face half lit, on the rain-streaked window beside him the soft reflection of a beautiful woman's face and a big full moon over Lucknow city lights, romantic and mysterious",
+  "refs": [
+   "ishaan",
+   "naina"
+  ],
+  "tagline": "वो उसे याद नहीं... फिर भी हर रात उसी की आवाज़ पर सोता है",
+  "color": "&H008080FF"
+ }
 }

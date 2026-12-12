@@ -571,6 +571,7 @@ async function sceneVoice(sc, out) {
 }
 
 const gender = series.voice === "ai-male" ? "male" : "female";
+if (args.includes("--poster-only")) { await poster(); process.exit(0); }
 await depthModel();
 for (const [i, ep] of series.episodes.entries()) {
   const e = i + 1;
@@ -587,4 +588,42 @@ for (const [i, ep] of series.episodes.entries()) {
     }
   }
   if (!PREP) film(e, ep);
+  if (!PREP && series.poster && e === 1) await poster();
+}
+
+/**
+ * The series poster (series.poster: image_prompt, refs, tagline): key art painted like a scene, then the title
+ * and tagline set on it with libass (proper Devanagari shaping). app_import.py uses it as episode 1's cover.
+ */
+async function poster() {
+  const art = path.join(STATE, `${slug}-poster-art.jpg`);
+  const out = path.join(STATE, `${slug}-poster.jpg`);
+  await paint(0, 0, { ...series.poster, image_prompt: `${series.poster.image_prompt}, movie poster key art, the upper third left dark and empty for the title` }, art, "poster");
+  const accent = series.poster.color || "&H0040C0FF";
+  const ass = path.join(STATE, `${slug}-poster.ass`);
+  fs.writeFileSync(ass, `[Script Info]
+ScriptType: v4.00+
+PlayResX: 768
+PlayResY: 1344
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: T,Noto Serif Devanagari,124,&H00FFFFFF,&H00FFFFFF,${accent},&H99000000,1,0,0,0,100,100,0,0,1,4,6,8,40,40,150,1
+Style: L,Noto Sans Devanagari,40,&H00F0F0F0,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,2,3,2,60,60,120,1
+Style: B,Noto Sans Devanagari,30,${accent},&H00FFFFFF,&H00000000,&H99000000,1,0,0,0,100,100,6,0,1,1,2,2,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,T,,0,0,0,,{\\blur2}${assText(series.series)}
+Dialogue: 0,0:00:00.00,0:00:01.00,L,,0,0,0,,${assText(series.poster.tagline || "")}
+Dialogue: 0,0:00:00.00,0:00:01.00,B,,0,0,0,,KAHANITV ORIGINAL  •  ${series.episodes.length} EPISODES
+`);
+  const assPath = ass.replace(/\\/g, "/").replace(/:/g, "\\:").replace(/'/g, "\\'");
+  // Darken top and bottom so the words always read, a little grade, then the type.
+  ff("-i", art, "-vf", `scale=768:1344,${series.grade || "eq=contrast=1.05"},`
+    + "geq=lum='lum(X,Y)*(1-0.55*max(0,1-Y/(H*0.38)))*(1-0.6*max(0,(Y-H*0.8)/(H*0.2)))':cb='cb(X,Y)':cr='cr(X,Y)',"
+    + `ass='${assPath}'`, "-frames:v", "1", "-q:v", "2", out);
+  fs.mkdirSync(KEEP, { recursive: true });
+  fs.copyFileSync(out, path.join(KEEP, "poster.jpg"));
+  console.log(`  poster: ${out}`);
 }

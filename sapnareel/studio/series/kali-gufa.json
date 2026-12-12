@@ -481,5 +481,14 @@
     }
    ]
   }
- ]
+ ],
+ "poster": {
+  "image_prompt": "a brave young woman with a kerosene lantern standing at the mouth of a dark Himalayan cave in thick fog, behind her a pale ghostly mother with loose hair watching over her with sad loving eyes, tiny glowing child lights like fireflies drifting out of the cave, deodar forest, chilling and emotional",
+  "refs": [
+   "gauri",
+   "sharda"
+  ],
+  "tagline": "जिसे गाँव डायन कहता है... वही बच्चों को बचाती है",
+  "color": "&H004060FF"
+ }
 }

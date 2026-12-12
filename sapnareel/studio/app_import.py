@@ -109,16 +109,22 @@ def main():
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
             put_media(aud_key, f"{tmp}/a.ogg", "audio/ogg")
             scenes.append((i, sc["narration"], sc["image_prompt"], sc.get("camera", "zoom-in"), img_key, aud_key))
+        # Episode 1 of a series with a poster (film.mjs makes pictures/poster.jpg) shows the poster as its cover.
+        cover_src, cover_key = os.path.join(pics, f"e{e}-s1.jpg"), scenes[0][4]
+        if e == 1 and os.path.exists(os.path.join(pics, "poster.jpg")):
+            cover_src, cover_key = os.path.join(pics, "poster.jpg"), f"{sid}/poster-{tag}.webp"
+            ff("-i", cover_src, "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/c.webp")
+            put_media(cover_key, f"{tmp}/c.webp", "image/webp")
         # A small copy of the cover for posters and episode lists (the app asks for <cover>-s.webp).
-        ff("-i", os.path.join(pics, f"e{e}-s1.jpg"), "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
-        put_media(thumb_key(scenes[0][4]), f"{tmp}/t.webp", "image/webp")
+        ff("-i", cover_src, "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
+        put_media(thumb_key(cover_key), f"{tmp}/t.webp", "image/webp")
         q("DELETE FROM scenes WHERE story_id = ?", (sid,))
         q(
             """INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood, status, cover_key, series_id, episode, format, created_at)
                VALUES (?, ?, ?, ?, ?, ?, 'ai', ?, 'ready', ?, ?, ?, 'vertical', ?)
                ON CONFLICT (id) DO UPDATE SET title = excluded.title, cover_key = excluded.cover_key, mood = excluded.mood""",
             (sid, owner, ep["title"], series.get("description") or series["series"], series.get("style", ""), series.get("lang", "hi"),
-             ep.get("mood", "mystery"), scenes[0][4], series_id, e, now - e),
+             ep.get("mood", "mystery"), cover_key, series_id, e, now - e),
         )
         for row in scenes:
             q("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera, image_key, audio_key) VALUES (?, ?, ?, ?, ?, ?, ?)",
