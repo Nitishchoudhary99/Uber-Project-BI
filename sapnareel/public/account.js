@@ -2,6 +2,7 @@
 import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
 import { passkeySupported, signUpWithPasskey, logInWithPasskey, recoverWithCode, showRecoveryCode } from "/passkey.js";
 import { saveVideoToDrive } from "/player.js";
+import { ico } from "/icons.js";
 
 export async function refreshMe() {
   try {
@@ -78,22 +79,24 @@ function lockView(mode, message) {
   const signup = mode === "signup";
   app().innerHTML = `
     <section class="auth auth-lock">
-      <div class="lock-badge" aria-hidden="true">🔒</div>
-      <h1>${signup ? "Shuru kariye" : "Welcome back"}</h1>
-      <p class="hint">Na password, na OTP. Bas apna naam aur mobile number, aur phone ka lock (fingerprint, face ya PIN).</p>
+      <div class="auth-head">
+        <div class="mark">${ico("lock", 26)}</div>
+        <h1>${signup ? "Create your account" : "Welcome back"}</h1>
+        <p class="hint">Sign in with your phone's fingerprint, face or PIN. No password, no OTP.</p>
+      </div>
       ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
-      <button class="btn btn-primary btn-block btn-lg" id="pk-login">🔓 Log in with phone lock</button>
-      ${cfg.google_login || cfg.email_otp ? `<a class="btn btn-block" href="#/${mode}-more">✉️ Email / Google se login</a>` : ""}
-      <div class="or"><span>naya account</span></div>
+      <button class="btn btn-play btn-block btn-lg" id="pk-login">Sign in with phone lock</button>
+      ${cfg.google_login || cfg.email_otp ? `<a class="btn btn-ghost btn-block btn-lg" href="#/${mode}-more">${ico("mail", 20)} Continue with email or Google</a>` : ""}
+      <div class="or"><span>New to KahaniTV?</span></div>
       <form id="pk-form" novalidate>
-        <div class="field"><label for="pk-name">Aapka naam</label><input id="pk-name" autocomplete="name" placeholder="Naam" maxlength="80" required></div>
+        <div class="field"><label for="pk-name">Your name</label><input id="pk-name" autocomplete="name" placeholder="Name" maxlength="80" required></div>
         <div class="field"><label for="pk-phone">Mobile number</label>
           <div class="phone-input"><span>+91</span><input id="pk-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210" maxlength="14" required></div></div>
-        <button class="btn btn-block" type="submit" id="pk-signup">Create account with phone lock</button>
+        <button class="btn btn-block" type="submit" id="pk-signup">Create account</button>
       </form>
       <p class="form-error" id="pk-error" role="alert" hidden></p>
       <details class="recover">
-        <summary>Phone kho gaya / naya phone? Recovery code se login</summary>
+        <summary>Lost your phone? Sign in with a recovery code</summary>
         <form id="rc-form" novalidate>
           <div class="field"><label for="rc-phone">Mobile number</label><input id="rc-phone" type="tel" inputmode="numeric" placeholder="98765 43210" required></div>
           <div class="field"><label for="rc-code">Recovery code</label><input id="rc-code" autocapitalize="characters" placeholder="ABCD-EFGH-JKLM" required></div>
@@ -118,7 +121,7 @@ function lockView(mode, message) {
     } catch (err) {
       fail(err);
     } finally {
-      busy(document.getElementById("pk-login"), false, "🔓 Log in with phone lock");
+      busy(document.getElementById("pk-login"), false, "Sign in with phone lock");
     }
   };
   $("pk-form").onsubmit = async (e) => {
@@ -126,8 +129,8 @@ function lockView(mode, message) {
     $("pk-error").hidden = true;
     const name = $("pk-name").value.trim();
     const phone = $("pk-phone").value.replace(/\D/g, "");
-    if (!name) return fail(new Error("Apna naam likhiye."));
-    if (!/^[6-9]\d{9}$/.test(phone.slice(-10))) return fail(new Error("Sahi 10-digit mobile number likhiye."));
+    if (!name) return fail(new Error("Please enter your name."));
+    if (!/^[6-9]\d{9}$/.test(phone.slice(-10))) return fail(new Error("Enter a valid 10-digit mobile number."));
     busy($("pk-signup"), true, "Unlock your phone…");
     try {
       const out = await signUpWithPasskey(name, phone);
@@ -136,7 +139,7 @@ function lockView(mode, message) {
     } catch (err) {
       fail(err);
     } finally {
-      busy(document.getElementById("pk-signup"), false, "Create account with phone lock");
+      busy(document.getElementById("pk-signup"), false, "Create account");
     }
   };
   $("rc-form").onsubmit = async (e) => {
@@ -163,8 +166,11 @@ function quickView(mode, message) {
   ].filter(Boolean).join(" · ");
   app().innerHTML = `
     <section class="auth">
-      <h1>${signup ? "Start watching" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch the stories."}</p>
+      <div class="auth-head">
+        <div class="mark">${ico("mail", 26)}</div>
+        <h1>${signup ? "Start watching" : "Welcome back"}</h1>
+        <p class="hint">${signup && cfg.payments !== "off" ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Sign in with Google, or get a code by email."}</p>
+      </div>
       ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
       ${cfg.google_login ? `<a class="btn btn-google btn-block" href="/api/auth/google" id="google-btn">${GOOGLE_G}<span>Continue with Google</span></a>` : ""}
       ${cfg.google_login && cfg.email_otp ? `<div class="or"><span>or</span></div>` : ""}
@@ -172,7 +178,7 @@ function quickView(mode, message) {
       <form id="mail-form" novalidate>
         <div class="field"><label for="mail">Email</label><input id="mail" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required></div>
         <p class="form-error" id="mail-error" role="alert" hidden></p>
-        <button class="btn btn-primary btn-block" type="submit" id="send-code">Email me a login code</button>
+        <button class="btn btn-block" type="submit" id="send-code">Email me a sign-in code</button>
         ${test ? `<p class="hint small">Test mode: no email is sent; the code is 123456.</p>` : ""}
       </form>
       <form id="code-form" novalidate hidden>
@@ -182,7 +188,7 @@ function quickView(mode, message) {
           <div class="hint small">Not in your inbox? Check Spam / Promotions.</div>
         </div>
         <p class="form-error" id="code-error" role="alert" hidden></p>
-        <button class="btn btn-primary btn-block" type="submit" id="verify-code">Verify &amp; continue</button>
+        <button class="btn btn-play btn-block" type="submit" id="verify-code">Verify &amp; continue</button>
         <p class="auth-switch"><a href="#" id="change-mail">Change email</a> · <button type="button" class="link-btn" id="resend-code" disabled>Resend code</button></p>
       </form>
 ` : ""}
@@ -601,14 +607,19 @@ export async function plansView() {
           : "";
   app().innerHTML = `
     <section class="plans plans-single">
-      <h1>${auto.trial_eligible ? "Start for ₹1" : "KahaniTV autopay"}</h1>
-      <p class="hint">Watch every story and series, new episodes as they come, and download them as videos.</p>
+      <h1>${auto.mode === "off" ? "KahaniTV Premium" : auto.trial_eligible ? "Start for ₹1" : "KahaniTV autopay"}</h1>
+      <p class="hint">Every episode of every series, new episodes as they come, and downloads.</p>
       ${statusLine}
       <div class="plan-grid">
-        ${auto.mode === "off" ? `<article class="plan plan-locked"><h2>🔒 Premium</h2><p class="per"><strong>Under process</strong> — premium will open soon.</p><p class="hint">Until then, the first 2 episodes of every series are free. <a href="#/">Watch now ›</a></p></article>` : autopayCard(auto)}
+        ${auto.mode === "off" ? `<article class="plan plan-locked">
+          <div class="mark">${ico("lock", 26)}</div>
+          <h2>Coming soon</h2>
+          <p>Premium is being set up. Until then, the first ${state.config.free_episodes || 2} episodes of every series are free.</p>
+          <a class="btn btn-play btn-block" href="#/">${ico("play", 18)} Start watching</a>
+        </article>` : autopayCard(auto)}
       </div>
       <p class="pay-status" id="pay-status" role="status"></p>
-      <p class="hint small">Secure payment by Razorpay: UPI Autopay, cards or e-mandate. ${rupees(auto.price)} is debited automatically every ${auto.days} days until you cancel (one tap on your account page). Days you have paid for stay active after cancelling. <a href="#/terms">Terms</a> · <a href="#/refund">Refunds</a></p>
+      ${auto.mode === "off" ? "" : `<p class="hint small">Secure payment by Razorpay: UPI Autopay, cards or e-mandate. ${rupees(auto.price)} is debited automatically every ${auto.days} days until you cancel (one tap on your account page). Days you have paid for stay active after cancelling. <a href="#/terms">Terms</a> · <a href="#/refund">Refunds</a></p>`}
     </section>`;
   app().querySelector("[data-autopay]")?.addEventListener("click", (e) => startAutopay(e.currentTarget));
 }
@@ -619,7 +630,7 @@ function autopayCard(auto) {
   if (sub && sub.on) {
     return `
       <article class="plan best">
-        <span class="tag">Autopay is on ✓</span>
+        <span class="tag">Autopay is on</span>
         <h2>${rupees(auto.price)}</h2>
         <p class="per">every ${auto.days} days, automatically</p>
         <ul>
