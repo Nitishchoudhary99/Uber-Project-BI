@@ -1,18 +1,21 @@
 // Login / signup / password reset, plans + autopay checkout (Cashfree or Razorpay), account and admin pages.
 import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
 import { passkeySupported, signUpWithPasskey, logInWithPasskey, recoverWithCode, showRecoveryCode } from "/passkey.js";
-import { saveVideoToDrive } from "/player.js";
 import { ico } from "/icons.js";
 
-export async function refreshMe() {
+export async function refreshMe({ autopay = true } = {}) {
   try {
     state.me = (await api("/api/auth/me")).user;
-    state.autopay = state.me ? (await api("/api/billing/autopay")).subscription : null;
+    if (!state.me) state.autopay = null;
   } catch {
     /* offline: keep what we had */
   }
   renderAccountArea();
   updateBanner();
+  // The autopay status only feeds the banner, so the page is drawn without waiting for it.
+  if (autopay && state.me) {
+    api("/api/billing/autopay").then((a) => { state.autopay = a.subscription; updateBanner(); }).catch(() => {});
+  }
 }
 
 export function renderAccountArea() {
@@ -779,7 +782,7 @@ function loadScript(src, global) {
 export async function accountView() {
   if (!state.me) return goAfter("#/login");
   app().innerHTML = `<p class="hint">Loading…</p>`;
-  await refreshMe();
+  await refreshMe({ autopay: false }); // read below
   const me = state.me;
   if (!me) return goAfter("#/login");
   const [payments, autoInfo] = await Promise.all([
@@ -788,6 +791,7 @@ export async function accountView() {
   ]);
   const sub = autoInfo.subscription;
   state.autopay = sub;
+  updateBanner();
   const passText = me.is_admin
     ? "Admin: full access"
     : me.has_access
@@ -1038,6 +1042,7 @@ function bindDrive() {
         const label = `Video ${i + 1} of ${stories.length} — “${item.title}”`;
         try {
           const story = await api(`/api/stories/${item.id}`);
+          const { saveVideoToDrive } = await import("/player.js");
           await saveVideoToDrive(story, (msg) => { statusEl.textContent = `${label}: ${msg}`; }, document.getElementById("drive-preview"));
           done++;
         } catch (err) {

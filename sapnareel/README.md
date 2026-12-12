@@ -287,6 +287,8 @@ Export: Canvas pe same animation + narration + music → MediaRecorder → .mp4/
 ```
 
 Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit rehta hai, aur beech me fail ho jaaye to **Continue** se wahi se aage badhta hai.
+
+**Speed (pehli baar khulne par):** `index.html` code download hote hi `/api/config`, `/api/auth/me` aur `/api/stories` saath-saath maang leta hai (`window.__early`, `lib.js` ka `api()` inhe ek baar use karta hai). Home ke saare modules `<link rel="modulepreload">` se ek saath aate hain: **naya module `app.js` me seedha import karo to uska link bhi `index.html` me jodo.** Watch, Create aur Quality Check ka code tabhi aata hai jab woh page khule (aur watch.js page load ke baad chupchaap). Hindi ke liye phone ka apna Devanagari font use hota hai; Mukta sirf English letters ke liye. Bina login wale visitors ko `/api/stories` edge cache se milta hai (60 s). Dheemi 4G phone par home ki main picture ~4.6 s se ~2.3 s me aati hai.
 ## Files
 
 - `src/index.js` — router + stories API (script, image, voice, storage)

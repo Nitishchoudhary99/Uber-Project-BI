@@ -10,8 +10,6 @@
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
 import { state, api, app, esc, mediaUrl, view } from "/lib.js";
-import { watchView } from "/watch.js";
-import { createView } from "/make.js";
 import { groupSeries, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
@@ -40,21 +38,41 @@ async function init() {
       reloading = true;
       location.reload();
     });
-    navigator.serviceWorker.register("/sw.js").catch(() => {});
   }
   setupInstallButton();
-  cleanDownloads().catch(() => {});
   renderAccountArea();
   await refreshMe();
   route();
+  // Everything below waits until the first screen is up, so it never slows it down.
+  afterLoad(() => {
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+    cleanDownloads().catch(() => {});
+    import("/watch.js").catch(() => {}); // the player is ready before the first tap
+  }, 500);
   // Logged-out visitors: Google's one-tap "Continue as …" (fastest sign-up), not on the login pages.
-  if (!/^#\/(login|signup)/.test(location.hash)) {
+  afterLoad(() => {
+    if (/^#\/(login|signup)/.test(location.hash)) return;
     startOneTap((user, isNew) => {
       state.me = user;
       refreshMe();
       route(); // new users start on the free episodes
     });
-  }
+  }, 3000);
+}
+
+/** Runs fn once the page has loaded, `ms` later, when the phone is idle. */
+function afterLoad(fn, ms) {
+  const go = () => setTimeout(() => (window.requestIdleCallback || setTimeout)(() => fn()), ms);
+  if (document.readyState === "complete") go();
+  else window.addEventListener("load", go, { once: true });
+}
+
+/** A screen whose code loads on first use; skipped if the visitor has moved on meanwhile. */
+function lazy(path, draw) {
+  const nav = state.navs;
+  return import(path).then((m) => { if (state.navs === nav) return draw(m); }).catch((err) => {
+    if (state.navs === nav) app().innerHTML = `<div class="empty"><h1>Could not open this page</h1><p>${esc(err.message)}</p></div>`;
+  });
 }
 
 // "Install app" button, shown when the browser offers PWA installation.
@@ -86,9 +104,9 @@ function route() {
   const path = location.hash.slice(1) || "/";
   const [, section, id, extra] = path.split("/");
   const views = {
-    watch: () => watchView(id, extra),
+    watch: () => lazy("/watch.js", (m) => m.watchView(id, extra)),
     reels: () => reelsView(id),
-    create: createView,
+    create: () => lazy("/make.js", (m) => m.createView()),
     login: () => authView("login", id && decodeURIComponent(id)),
     signup: () => authView("signup"),
     "login-phone": () => authView("login-phone"),
@@ -103,7 +121,7 @@ function route() {
     plans: () => plansView(id),
     account: accountView,
     downloads: downloadsView,
-    admin: () => id === "quality" ? import("/quality.js").then((m) => m.qualityView(extra && decodeURIComponent(extra))) : adminView(id),
+    admin: () => id === "quality" ? lazy("/quality.js", (m) => m.qualityView(extra && decodeURIComponent(extra))) : adminView(id),
     setup: setupView,
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };
@@ -290,6 +308,7 @@ function heroCarousel(n) {
   const dots = [...hero.querySelectorAll(".dots button")];
   let i = 0;
   let timer = 0;
+  let started = false;
   const load = (k) => {
     const bg = slides[k % n].querySelector(".slide-bg[data-bg]");
     if (bg) { bg.style.backgroundImage = `url('${bg.dataset.bg}')`; bg.removeAttribute("data-bg"); }
@@ -297,7 +316,9 @@ function heroCarousel(n) {
   const show = (k) => {
     i = (k + n) % n;
     load(i);
-    load(i + 1); // the next picture is ready before it slides in
+    if (started) load(i + 1); // the next picture is ready before it slides in
+    else setTimeout(() => document.contains(hero) && load(i + 1), 2500); // first screen: the first picture gets the whole connection
+    started = true;
     slides.forEach((s, j) => { s.classList.toggle("on", j === i); s.setAttribute("aria-hidden", String(j !== i)); });
     dots.forEach((d, j) => d.classList.toggle("on", j === i));
     clearInterval(timer);
