@@ -74,6 +74,7 @@ const GOOGLE_G = `<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="t
 
 /** Name + mobile number, secured by the phone's own lock; recovery code for a lost / new phone. */
 function lockView(mode, message) {
+  const cfg = state.config;
   const signup = mode === "signup";
   app().innerHTML = `
     <section class="auth auth-lock">
@@ -82,6 +83,7 @@ function lockView(mode, message) {
       <p class="hint">Na password, na OTP. Bas apna naam aur mobile number, aur phone ka lock (fingerprint, face ya PIN).</p>
       ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
       <button class="btn btn-primary btn-block btn-lg" id="pk-login">🔓 Log in with phone lock</button>
+      ${cfg.google_login || cfg.email_otp ? `<a class="btn btn-block" href="#/${mode}-more">✉️ Email / Google se login</a>` : ""}
       <div class="or"><span>naya account</span></div>
       <form id="pk-form" novalidate>
         <div class="field"><label for="pk-name">Aapka naam</label><input id="pk-name" autocomplete="name" placeholder="Naam" maxlength="80" required></div>
@@ -98,7 +100,6 @@ function lockView(mode, message) {
           <button class="btn btn-block" type="submit">Log in with recovery code</button>
         </form>
       </details>
-      <p class="auth-switch">Other ways: <a href="#/${mode}-more">Google / Email</a></p>
     </section>`;
   const $ = (id) => document.getElementById(id);
   const fail = (err) => {
