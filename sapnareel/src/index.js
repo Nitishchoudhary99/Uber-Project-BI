@@ -64,7 +64,18 @@ export default {
       // Keys saved on #/setup fill in what Cloudflare's settings don't have (src/settings.js).
       const env = await withSettings(rawEnv);
       if (url.pathname.startsWith("/media/")) {
-        return await serveMedia(request, env, decodeURIComponent(url.pathname.slice("/media/".length)), ctx);
+        const key = decodeURIComponent(url.pathname.slice("/media/".length));
+        let req = request;
+        if (/\/video\.(mp4|webm|mov)$/.test(key)) {
+          // Episode videos past the free ones play only with a pass, like the story itself.
+          const user = await videoAccess(env, request, key.split("/")[0]);
+          // A saved video file (?download) is for the team only; viewers save episodes inside the app.
+          if (url.searchParams.has("download") && !isAdmin(env, user)) {
+            url.searchParams.delete("download");
+            req = new Request(url.toString(), request);
+          }
+        }
+        return await serveMedia(req, env, key, ctx);
       }
       if (url.pathname.startsWith("/api/auth/google") || url.pathname.startsWith("/api/auth/otp/")) {
         return await routeLogin(request, env, url.pathname);
@@ -260,6 +271,13 @@ async function freeOrAccess(env, request, id) {
   const s = await env.DB.prepare("SELECT episode FROM stories WHERE id = ?").bind(id).first();
   if (s && (s.episode || 1) <= FREE_EPISODES) return await currentUser(env, request).catch(() => null);
   return requireAccess(env, request);
+}
+
+/** Who is watching this story's video; throws for a locked episode without a pass. */
+async function videoAccess(env, request, storyId) {
+  const s = await env.DB.prepare("SELECT episode FROM stories WHERE id = ?").bind(storyId).first();
+  if (s && (s.episode || 1) > FREE_EPISODES) return requireAccess(env, request);
+  return currentUser(env, request).catch(() => null);
 }
 
 async function getStory(env, id, user = null) {

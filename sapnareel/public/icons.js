@@ -33,3 +33,6 @@ const P = {
 export function ico(name, size = 22, cls = "") {
   return `<svg class="i ${cls}" viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true">${P[name] || ""}</svg>`;
 }
+
+/** The small KahaniTV mark shown in a corner of every reel and player. */
+export const LOGO_MARK = `<span class="wm" aria-hidden="true"><img src="/icons/icon.svg" alt="" width="18" height="18"><span>Kahani<b>TV</b></span></span>`;

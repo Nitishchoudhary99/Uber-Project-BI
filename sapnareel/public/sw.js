@@ -1,9 +1,10 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v28";
+const SHELL_CACHE = "sapnareel-shell-v29";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
-const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/watch.js", "/make.js", "/series.js", "/voice.js", "/voice-worker.js", "/account.js", "/icons.js", "/passkey.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
+const OFFLINE_CACHE = "kahanitv-offline-v1"; // episodes saved for offline watching (public/offline.js)
+const SHELL = ["/", "/app.js", "/lib.js", "/player.js", "/watch.js", "/make.js", "/series.js", "/voice.js", "/voice-worker.js", "/account.js", "/icons.js", "/offline.js", "/downloads.js", "/passkey.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
 
 // The app moved to kahanitv.docbrisk.com. On the old address this worker clears its caches,
 // sends open tabs (and the installed app) to the new address and removes itself.
@@ -28,7 +29,7 @@ self.addEventListener("activate", (event) => {
     })());
     return;
   }
-  const keep = [SHELL_CACHE, MEDIA_CACHE, API_CACHE, "kahanitv-voice-v1"]; // the AI voice files (about 125 MB) are kept
+  const keep = [SHELL_CACHE, MEDIA_CACHE, API_CACHE, OFFLINE_CACHE, "kahanitv-voice-v1"]; // the AI voice files (about 125 MB) are kept
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => !keep.includes(k)).map((k) => caches.delete(k))))
@@ -45,7 +46,8 @@ self.addEventListener("fetch", (event) => {
   if (/^\/vendor\/(ort|piper)\//.test(url.pathname)) {
     return; // the voice engine's big files: voice-worker.js keeps them in its own cache
   } else if (/^\/media\/.+\/video\.(mp4|webm|mov)$/.test(url.pathname)) {
-    return; // story videos stream from Google Drive with byte ranges; too big to cache here
+    // Downloaded episodes play from the offline copy; the rest stream from the server in byte ranges.
+    event.respondWith(offlineVideo(req, url));
   } else if (url.pathname.startsWith("/media/")) {
     event.respondWith(mediaCacheFirst(url));
   } else if (/^\/api\/(auth|billing|admin)\//.test(url.pathname)) {
@@ -56,6 +58,24 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(staleWhileRevalidate(req));
   }
 });
+
+/** A saved episode, cut to the byte range the player asks for (seeking works offline). */
+async function offlineVideo(req, url) {
+  const hit = await caches.open(OFFLINE_CACHE).then((c) => c.match(url.pathname)).catch(() => null);
+  if (!hit) return fetch(req);
+  const blob = await hit.blob();
+  const size = blob.size;
+  const type = hit.headers.get("content-type") || "video/mp4";
+  const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get("range") || "");
+  if (!m) return new Response(blob, { headers: { "content-type": type, "content-length": String(size), "accept-ranges": "bytes" } });
+  let start = m[1] === "" ? Math.max(0, size - Number(m[2])) : Number(m[1]);
+  let end = m[1] !== "" && m[2] !== "" ? Math.min(Number(m[2]), size - 1) : size - 1;
+  if (start >= size) return new Response(null, { status: 416, headers: { "content-range": `bytes */${size}` } });
+  return new Response(blob.slice(start, end + 1), {
+    status: 206,
+    headers: { "content-type": type, "content-length": String(end - start + 1), "content-range": `bytes ${start}-${end}/${size}`, "accept-ranges": "bytes" },
+  });
+}
 
 // Media files never change (unique keys), so cache-first by URL. A full 200 is
 // returned even for Range requests, which browsers accept for these small files.
