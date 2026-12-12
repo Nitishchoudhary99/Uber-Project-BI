@@ -87,6 +87,8 @@ function route() {
     login: () => authView("login", id && decodeURIComponent(id)),
     signup: () => authView("signup"),
     "login-phone": () => authView("login-phone"),
+    "login-more": () => authView("login-more"),
+    "signup-more": () => authView("signup-more"),
     "signup-phone": () => authView("signup-phone"),
     "signed-in": () => signedInView(id),
     "login-email": () => authView("login-email"),
