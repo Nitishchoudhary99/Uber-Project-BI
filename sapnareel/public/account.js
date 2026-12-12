@@ -884,7 +884,8 @@ export async function adminView(message) {
   app().innerHTML = `
     <section class="account">
       <h1>Admin dashboard</h1>
-      <p><a href="#/setup">Setup checklist</a> — what is set up and what is still missing</p>
+      <p><a href="#/setup">Setup checklist</a> — what is set up and what is still missing ·
+        <a href="#/admin/quality"><b>Quality Check</b></a> — AI script editor, sound &amp; picture checks</p>
       <div class="tiles">
         ${tile("Users", s.users)}
         ${tile("Active passes", s.active_passes)}
@@ -1119,8 +1120,17 @@ const SETUP_STEPS = [
     how: () => "",
   },
   {
+    group: "ai",
+    title: "5. AI keys — Quality Check agent and studio voices",
+    how: () => `Paste any keys you have; each is saved encrypted and can be changed any time.
+      <b>Claude</b> (console.anthropic.com → API keys) runs the Quality Check script editor on
+      <a href="#/admin/quality">#/admin/quality</a>; without it, <b>Gemini</b> (aistudio.google.com → Get API key) does.
+      OpenAI and ElevenLabs are optional, for the studio. Press <b>Check</b> to try them.`,
+    check: "ai",
+  },
+  {
     group: "sms",
-    title: "5. Mobile number OTP — optional (SMS is paid)",
+    title: "6. Mobile number OTP — optional (SMS is paid)",
     how: () => `Firebase console → your project → Authentication → Phone → Enable; Authorized domains: add
       <code>${esc(location.hostname)}</code>; Project settings → Web app → copy apiKey and projectId.`,
   },
@@ -1164,7 +1174,9 @@ export async function setupView() {
     </div>`;
   const paused = cfg.fields.find((f) => f.name === "PAYMENTS_PAUSED");
   const payToggle = () => !paused ? "" : paused.source === "cloudflare"
-    ? `<p class="pay-status">Payments are paused in Cloudflare (PAYMENTS_PAUSED). Remove it there to switch them on.</p>`
+    ? `<p class="pay-status">Payments are paused by <code>PAYMENTS_PAUSED</code> in Cloudflare. When Cashfree is ready
+        (Check says OK): Cloudflare dashboard → Workers &amp; Pages → sapnareel → Settings → Variables and Secrets →
+        delete <code>PAYMENTS_PAUSED</code>, come back here and press <b>Switch payments on</b>.</p>`
     : `<p class="pay-switch">Payments: <strong class="${paused.set ? "" : "ok"}">${paused.set ? "paused (Premium shows “coming soon”)" : "ON"}</strong>
         <button type="button" class="btn btn-sm ${paused.set ? "btn-primary" : ""}" data-pay-toggle="${paused.set ? "" : "1"}">${paused.set ? "Switch payments on" : "Pause payments"}</button></p>`;
   const stepCard = (step) => {

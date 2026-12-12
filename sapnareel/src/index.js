@@ -19,6 +19,7 @@ import { routeLogin, googleLoginReady, emailOtpReady } from "./login.js";
 import { routeAuth, currentUser, requireUser, requireAccess, isAdmin, hasAccess } from "./auth.js";
 import { firebaseConfig } from "./phone.js";
 import { routeBilling, paymentsMode } from "./billing.js";
+import { routeQuality, routeStudioFixes } from "./quality.js";
 import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
 import { routeDrive, backup, moveMediaToDrive, driveReady } from "./drive.js";
 import { startVideo, videoChunk } from "./video.js";
@@ -82,6 +83,8 @@ export default {
       }
       if (url.pathname.startsWith("/api/auth/")) return await routeAuth(request, env, url.pathname);
       if (url.pathname.startsWith("/api/admin/settings")) return await routeSettings(request, env, rawEnv, url.pathname);
+      if (url.pathname.startsWith("/api/admin/quality")) return await routeQuality(request, env, url.pathname);
+      if (url.pathname.startsWith("/api/studio/qc-fixes")) return await routeStudioFixes(request, env, url.pathname);
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
       if (url.pathname === "/api/studio/gemini" && request.method === "POST") return await studioGemini(request, env);
       if (url.pathname === "/api/studio/import-step" && request.method === "POST") return await studioImportStep(request, env);

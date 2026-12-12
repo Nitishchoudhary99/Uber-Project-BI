@@ -295,6 +295,7 @@ function film(e, ep) {
   events.push(`Dialogue: 0,${assTime(t0 + 0.3)},${assTime(t0 + TITLE)},Small,,0,0,0,,{\\fad(400,400)}एपिसोड ${e}`);
   events.push(`Dialogue: 0,${assTime(t0 + 0.3)},${assTime(t0 + TITLE)},Title,,0,0,0,,{\\fad(600,400)}${assText(seriesName)}`);
   events.push(`Dialogue: 0,${assTime(t0 + 0.8)},${assTime(t0 + TITLE)},Sub2,,0,0,0,,{\\fad(500,400)}${assText(epName)}`);
+  scary.push([Math.max(0, t0 - 0.5), t0 + TITLE + 1]); // the series' theme under the title card
   at += TITLE;
 
   ep.scenes.forEach((sc, i) => {
@@ -329,6 +330,10 @@ function film(e, ep) {
   events.push(`Dialogue: 0,${assTime(at + 0.5)},${assTime(at + END - 0.2)},Title,,0,0,0,,{\\fad(500,500)}${endText}`);
   events.push(`Dialogue: 0,${assTime(at + 1)},${assTime(at + END - 0.2)},Small,,0,0,0,,{\\fad(500,500)}KahaniTV`);
   const total = at + END;
+  scary.push([at - 0.5, total + 2]); // and under the end card ("next episode…")
+  // A very quiet room tone under the whole episode, so the gaps between lines are never dead silence
+  // (the Quality Check flags 2.5 s or more of silence). It ducks under the voice like the music.
+  amb.push({ src: { input: "anoisesrc=c=brown:a=0.3:r=48000", filter: "lowpass=f=180,highpass=f=35,volume=0.06" }, start: 0, len: total });
 
   const ass = path.join(dir, "subs.ass");
   fs.writeFileSync(ass, `[Script Info]
@@ -387,11 +392,12 @@ ${events.join("\n")}
   chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0,`
     + "highpass=f=75,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=2.5,deesser=i=0.4,"
     + "acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,aexciter=amount=0.6:drive=6:freq=6500,"
-    + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key];";
+    + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key0];[key0]apad[key];";
   // Music and effects step back while someone speaks (side-chain ducking), then come up again in the gaps.
+  // The key is padded with silence so the music runs on under the end card after the last line.
   chain += "[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=30:release=600[duck];";
   // Phones: -14 LUFS like YouTube / Instagram, peaks kept under -1.5 dB.
-  chain += "[nar][duck]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]";
+  chain += `[nar][duck]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total.toFixed(2)},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]`;
 
   const out = path.join(STATE, `${slug}-episode-${e}.mp4`);
   ff(

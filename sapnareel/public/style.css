@@ -571,3 +571,28 @@ body:not(.is-admin) .admin-only { display: none !important; }
 }
 .pay-switch { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: .6rem 0; }
 .pay-switch strong.ok { color: var(--ok); }
+/* Quality Check (#/admin/quality) */
+.qc-list { display: grid; gap: .8rem; margin: 1rem 0; }
+.qc-card { display: grid; gap: .3rem; padding: 1rem; border-radius: 14px; background: var(--card, #17171c); color: inherit; text-decoration: none; border: 1px solid rgba(255,255,255,.08); }
+.qc-scores { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.qc-badge { display: inline-block; min-width: 2.4em; text-align: center; padding: .1em .45em; border-radius: 8px; font-weight: 800; background: rgba(255,255,255,.08); }
+.qc-badge.ok { background: rgba(46, 204, 113, .18); color: var(--ok); }
+.qc-badge.mid { background: rgba(241, 196, 15, .18); color: #f1c40f; }
+.qc-badge.bad { background: rgba(231, 76, 60, .2); color: var(--danger); }
+.qc-run { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; margin: 1rem 0 .4rem; }
+.qc-run select { padding: .5rem; border-radius: 10px; background: #111; color: inherit; border: 1px solid rgba(255,255,255,.15); }
+.qc-notes { padding: .8rem 1rem; border-radius: 12px; background: rgba(255,255,255,.04); margin: .8rem 0; }
+.qc-ep { border-bottom: 1px solid rgba(255,255,255,.08); }
+.qc-ep summary { display: flex; gap: .6rem; align-items: center; padding: .7rem .2rem; cursor: pointer; list-style: none; }
+.qc-ep summary::-webkit-details-marker { display: none; }
+.qc-ep-n { min-width: 1.8em; font-weight: 800; opacity: .7; }
+.qc-ep-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qc-ep-body { padding: 0 .2rem 1rem; }
+.qc-issues { padding-left: 1.2rem; display: grid; gap: .8rem; }
+.qc-issue p { margin: .3rem 0; }
+.qc-issue.sev-high > div b { color: var(--danger); }
+.qc-issue.sev-medium > div b { color: #f1c40f; }
+.qc-issue textarea { width: 100%; box-sizing: border-box; padding: .6rem; border-radius: 10px; background: #111; color: inherit; border: 1px solid rgba(255,255,255,.15); font: inherit; line-height: 1.5; }
+.qc-old { opacity: .75; }
+.qc-run label { display: inline-flex; align-items: center; gap: .4rem; }
+.qc-run input[type="checkbox"] { width: auto; height: auto; margin: 0; }

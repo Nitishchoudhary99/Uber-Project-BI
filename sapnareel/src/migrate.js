@@ -1,11 +1,13 @@
 // Brings an older database up to date, once per Worker instance, so a Git auto-deploy needs no
 // manual SQL step. Each step checks first and is safe to run again.
 
+import { ensureQualityTables } from "./quality.js";
+
 let ready = null;
 
 export function ensureSchema(env) {
   if (!ready) {
-    ready = Promise.all([phoneLogin(env), emailOtps(env), storyVideos(env).then(() => storySeries(env))]).catch((err) => {
+    ready = Promise.all([phoneLogin(env), emailOtps(env), storyVideos(env).then(() => storySeries(env)), ensureQualityTables(env)]).catch((err) => {
       ready = null; // try again on the next request
       throw err;
     });
