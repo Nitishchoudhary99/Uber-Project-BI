@@ -175,6 +175,19 @@ async function videoFromEdge(request, env, key, ctx) {
     const put = cache.put(blockKey, new Response(bytes, { headers: { "content-type": "application/octet-stream", "cache-control": "public, max-age=2592000" } })).catch(() => null);
     if (ctx?.waitUntil) ctx.waitUntil(put);
   }
+  // Read ahead: the next two blocks go into the cache in the background, so playing on and seeking stay smooth.
+  if (ctx?.waitUntil) {
+    for (const k of [n + 1, n + 2]) {
+      const s0 = k * BLOCK;
+      if (s0 >= size) break;
+      const kKey = new Request(`https://edge.kahanitv/vblock/${encodeURIComponent(key)}/${size}/${k}`);
+      ctx.waitUntil((async () => {
+        if (await cache.match(kKey)) return;
+        const r = await driveStream(env, key, `bytes=${s0}-${Math.min(size, s0 + BLOCK) - 1}`);
+        if (r?.status === 206) await cache.put(kKey, new Response(await r.arrayBuffer(), { headers: { "cache-control": "public, max-age=2592000" } }));
+      })().catch(() => null));
+    }
+  }
   return new Response(bytes.subarray(start - bStart, end - bStart + 1), {
     status: 206,
     headers: {
