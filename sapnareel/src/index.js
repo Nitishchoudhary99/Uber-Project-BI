@@ -68,12 +68,20 @@ export default {
         const key = decodeURIComponent(url.pathname.slice("/media/".length));
         let req = request;
         if (/\/video\.(mp4|webm|mov)$/.test(key)) {
-          // Episode videos past the free ones play only with a pass, like the story itself.
-          const user = await videoAccess(env, request, key.split("/")[0]);
-          // A saved video file (?download) is for the team only; viewers save episodes inside the app.
-          if (url.searchParams.has("download") && !isAdmin(env, user)) {
-            url.searchParams.delete("download");
-            req = new Request(url.toString(), request);
+          // Episode videos past the free ones play only with a pass, like the story itself. A player asks
+          // for many byte ranges in a row: a check that passed is remembered for 5 minutes in this isolate,
+          // so the later ranges skip the database.
+          const dl = url.searchParams.has("download");
+          const memo = `${key.split("/")[0]}|${request.headers.get("cookie") || ""}`;
+          if (dl || !(accessMemo.get(memo) > Date.now())) {
+            const user = await videoAccess(env, request, key.split("/")[0], dl);
+            // A saved video file (?download) is for the team only; viewers save episodes inside the app.
+            if (dl && !isAdmin(env, user)) {
+              url.searchParams.delete("download");
+              req = new Request(url.toString(), request);
+            }
+            if (accessMemo.size > 5000) accessMemo.clear();
+            accessMemo.set(memo, Date.now() + 5 * 60e3);
           }
         }
         return await serveMedia(req, env, key, ctx);
@@ -284,10 +292,11 @@ async function freeOrAccess(env, request, id) {
 }
 
 /** Who is watching this story's video; throws for a locked episode without a pass. */
-async function videoAccess(env, request, storyId) {
+const accessMemo = new Map(); // "<story>|<cookie>" -> until: video access already checked
+async function videoAccess(env, request, storyId, needUser = false) {
   const s = await env.DB.prepare("SELECT episode FROM stories WHERE id = ?").bind(storyId).first();
   if (s && (s.episode || 1) > FREE_EPISODES) return requireAccess(env, request);
-  return currentUser(env, request).catch(() => null);
+  return needUser ? currentUser(env, request).catch(() => null) : null; // free episode: no sign-in needed
 }
 
 async function getStory(env, id, user = null) {
