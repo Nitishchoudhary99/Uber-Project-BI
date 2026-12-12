@@ -242,12 +242,28 @@ function scoreFile(e, ep) {
   } catch (err) { console.error(`  score failed, using the pad: ${err.message.slice(0, 100)}`); return null; }
 }
 
+// Horror: the score plays only where the scene is frightening (or sc.music is "on"); calm scenes keep just
+// their room sound, so the fear lands when it comes. Other moods: music throughout unless sc.music is "off".
+const DREAD = /डर|डरा|चीख|अंधेर|अँधेर|साया|साए|परछाई|खून|ख़ून|लाश|भूत|आत्मा|चुड़ैल|श्राप|शाप|तांत्रिक|भैरव|कांप|काँप|सन्नाटा|सिहर|फुसफुस|अचानक|मौत|मर |मरी|कंकाल|हड्डी|चिल्ला|रोने की आवाज़|ठंडी हवा|109|एक सौ नौ|पीछे से|कोई है/;
+function musicOn(sc, ep) {
+  if (sc.music === "on") return true;
+  if (sc.music === "off") return false;
+  return ep.mood === "horror" ? DREAD.test(sc.narration) : true;
+}
+/** A volume curve that rises over 1.5 s into each music range and falls out of it. */
+function musicGate(ranges, total) {
+  if (!ranges.length) return "volume=0,";
+  const r = (a, b) => `min(1,max(0,(t-${a.toFixed(2)})/1.5))*min(1,max(0,(${b.toFixed(2)}-t)/1.5))`;
+  return `volume='min(1,${ranges.map(([a, b]) => r(a, b)).join("+")})':eval=frame,`;
+}
+
 function film(e, ep) {
   const dir = path.join(WORK, `e${e}`);
   fs.mkdirSync(dir, { recursive: true });
   const clips = [];
   const events = [];
   const voices = [];
+  const scary = []; // [from, to] of scenes where the score plays (horror: only the frightening ones)
   const amb = []; // scene sounds (rain, wind, room) at their places on the timeline
   let at = 0; // where the next clip starts on the timeline
 
@@ -297,6 +313,7 @@ function film(e, ep) {
     }
     const start = at + LEAD;
     voices.push({ file: wav(e, s), start });
+    if (musicOn(sc, ep)) scary.push([at, at + seconds]);
     for (const f of sc.fx || []) if (AMBIENCE[f]) amb.push({ src: AMBIENCE[f], start: at, len: seconds });
     for (const l of subtitleLines(sc.narration, start, voice)) {
       events.push(`Dialogue: 0,${assTime(l.from)},${assTime(l.to)},Sub,,0,0,0,,${assText(l.text)}`);
@@ -357,7 +374,7 @@ ${events.join("\n")}
   const score = scoreFile(e, ep);
   // A real score (MusicGen) loops softly under the episode; without one, the old synth pad.
   chain += score
-    ? `[${m}:a]aresample=48000,volume=0.8,afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
+    ? `[${m}:a]aresample=48000,volume=0.8,${musicGate(scary, total)}afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
     : `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus0];`;
   // Scene sounds: each fades in and out with its scene.
   amb.forEach((a, k) => {
