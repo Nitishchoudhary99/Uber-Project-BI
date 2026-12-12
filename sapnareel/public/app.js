@@ -9,12 +9,12 @@
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (Razorpay needs them)
 import { state, api, app, esc, mediaUrl, view } from "/lib.js";
-import { MOODS } from "/music.js";
 import { watchView } from "/watch.js";
 import { createView } from "/make.js";
-import { groupSeries, fmtCount, setMark } from "/series.js";
+import { groupSeries, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
+import { ico } from "/icons.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
 
@@ -78,6 +78,7 @@ function route() {
     view.active = null;
   }
   updateBanner();
+  state.navs = (state.navs || 0) + 1; // pages seen in this tab: Back on the player goes back only inside the app
   const path = location.hash.slice(1) || "/";
   const [, section, id, extra] = path.split("/");
   const views = {
@@ -102,6 +103,7 @@ function route() {
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };
   document.body.classList.toggle("is-home", !views[section]);
+  document.body.classList.toggle("watch-mode", section === "watch");
   (views[section] || homeView)();
   document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === (section || "home") ||
     (a.dataset.tab === "account" && ["login", "signup", "plans", "account"].includes(section))));
@@ -140,10 +142,10 @@ async function homeView() {
 function drawHome(stories) {
   const me = state.me;
   const cta = !me || !me.has_access
-    ? `<a class="btn btn-primary" href="#/reels">▶ Watch 2 episodes free</a>`
+    ? `<a class="btn btn-play" href="#/reels">${PLAY_ICON} Watch free episodes</a>`
       : me.is_admin
-        ? `<a class="btn btn-primary" href="#/create">+ Create a story</a>`
-        : `<a class="btn btn-primary" href="#/reels">▶ Watch reels</a>`;
+        ? `<a class="btn btn-primary" href="#/create">${ico("plus", 20)} Create a story</a>`
+        : `<a class="btn btn-play" href="#/reels">${PLAY_ICON} Watch reels</a>`;
 
   if (!stories.length) {
     app().innerHTML = `
@@ -170,18 +172,18 @@ function drawHome(stories) {
         <article class="slide ${i ? "" : "on"}" aria-hidden="${i ? "true" : "false"}">
           <div class="slide-bg" ${i ? `data-bg="${mediaUrl(h.cover_key)}"` : `style="background-image:url('${mediaUrl(h.cover_key)}')"`}></div>
           <div class="hero-body">
-            <span class="tag">${i === 0 ? "🔥 #1 Trending" : `#${i + 1} Trending`}</span>
+            <span class="kicker">${i === 0 ? "Most watched" : MOODS[h.mood] ? esc(MOODS[h.mood]) : "Featured"}</span>
             <h1>${esc(h.title)}</h1>
             <div class="hero-meta">
-              ${MOODS[h.mood] ? `<span>${esc(MOODS[h.mood])}</span>` : ""}
-              <span>${h.lang === "hi" ? "हिन्दी" : "English"}</span>
+              ${MOODS[h.mood] && i === 0 ? `<span>${esc(MOODS[h.mood])}</span>` : ""}
               <span>${h.count > 1 ? `${h.count} episodes` : "Full story"}</span>
-              ${h.views ? `<span>▶ ${fmtCount(h.views)}</span>` : ""}
+              <span>${h.lang === "hi" ? "हिन्दी" : "English"}</span>
+              ${h.views ? `<span>${fmtCount(h.views)} views</span>` : ""}
             </div>
             <p class="teaser">${esc(h.teaser || h.idea)}</p>
             <div class="actions">
-              <a class="btn btn-primary btn-lg" href="#/watch/${h.resume.id}">${PLAY_ICON} ${h.last ? `Continue EP ${h.resume.episode}` : "Watch now"}</a>
-              <a class="btn btn-glass" href="#/reels/${h.episodes[0].id}">Reels</a>
+              <a class="btn btn-play btn-lg" href="#/watch/${h.resume.id}">${PLAY_ICON} ${h.last ? `Continue EP ${h.resume.episode}` : h.count > 1 ? "Play EP 1" : "Play"}</a>
+              <button class="btn btn-glass btn-lg btn-icon ${h.saved ? "on" : ""}" data-save="${h.episodes[0].id}" aria-pressed="${!!h.saved}" aria-label="My List">${ico(h.saved ? "check" : "plus", 24)}</button>
             </div>
           </div>
         </article>`).join("")}
@@ -189,16 +191,15 @@ function drawHome(stories) {
       ${slides.length > 1 ? `<div class="dots">${slides.map((_, i) => `<button class="${i ? "" : "on"}" data-i="${i}" aria-label="Story ${i + 1}"></button>`).join("")}</div>` : ""}
     </section>
     ${me && me.has_access ? "" : `
-    <a class="promo" href="${me ? "#/plans" : "#/signup"}">
-      <span class="promo-icon">🎬</span>
-      <span><strong>First 2 episodes free</strong><small>Premium for every episode · 🔒 coming soon</small></span>
-      <span class="promo-go">›</span>
+    <a class="notice" href="#/plans">
+      ${ico("lock", 20)}
+      <span><strong>First ${state.config.free_episodes || 2} episodes of every series are free</strong>Premium for all episodes is coming soon</span>
     </a>`}
     <div class="filters">
       <input type="search" id="q" placeholder="Search stories…" value="${esc(homeFilter.q)}" aria-label="Search stories">
       <div class="chips" role="group" aria-label="Genre">
         <button class="chip ${homeFilter.mood ? "" : "on"}" data-mood="">All</button>
-        ${Object.entries(MOODS).map(([m, label]) => `<button class="chip ${homeFilter.mood === m ? "on" : ""}" data-mood="${m}">${esc(label)}</button>`).join("")}
+        ${Object.entries(MOODS).filter(([m]) => all.some((x) => x.mood === m)).map(([m, label]) => `<button class="chip ${homeFilter.mood === m ? "on" : ""}" data-mood="${m}">${esc(label)}</button>`).join("")}
       </div>
     </div>
     <div id="rows"></div>`;
@@ -226,6 +227,20 @@ function drawHome(stories) {
   };
   draw();
   heroCarousel(slides.length);
+  // My List from the banner
+  document.getElementById("hero").addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-save]");
+    if (!b) return;
+    if (!state.me) { location.hash = "#/login"; return; }
+    const s = all.find((x) => x.episodes[0].id === b.dataset.save);
+    const out = await setMark(b.dataset.save, "save", !s.saved).catch(() => null);
+    if (!out) return;
+    s.saved = out.saved;
+    b.classList.toggle("on", s.saved);
+    b.setAttribute("aria-pressed", String(s.saved));
+    b.innerHTML = ico(s.saved ? "check" : "plus", 24);
+    draw();
+  });
   let t = 0;
   document.getElementById("q").addEventListener("input", (e) => {
     clearTimeout(t);
@@ -244,7 +259,7 @@ function row(title, items, render, cls = "") {
   if (!items.length) return "";
   return `
     <section class="row ${cls}">
-      <h2>${esc(title)}${items.length > 3 ? ` <small>${items.length}</small>` : ""}</h2>
+      <h2>${esc(title)}</h2>
       <div class="rail">${items.map(render).join("")}</div>
     </section>`;
 }
@@ -254,7 +269,7 @@ const DAY = 86400000;
 
 /** Grey placeholders in the page's shape while the stories load. */
 function skeleton() {
-  const cards = Array.from({ length: 6 }, () => `<div class="card poster sk"><div class="thumb"></div></div>`).join("");
+  const cards = Array.from({ length: 6 }, () => `<div class="card poster sk-card"><div class="thumb sk"></div></div>`).join("");
   return `<div class="skeleton" aria-busy="true" aria-label="Loading">
     <div class="hero sk"></div>
     <div class="sk sk-line"></div>
@@ -300,19 +315,20 @@ function poster(s, opts = {}) {
   const target = s.resume || s.episodes[0];
   const p = opts.progress && s.last?.duration ? Math.min(1, s.last.position / s.last.duration) : 0;
   const fresh = Date.now() - s.created_at < 3 * DAY;
+  const meta = opts.progress
+    ? `EP ${target.episode} of ${s.count}`
+    : [MOODS[s.mood], s.count > 1 ? `${s.count} episodes` : ""].filter(Boolean).join(" · ");
   return `
     <a class="card poster" href="#/watch/${target.id}" aria-label="${esc(s.title)}">
-      ${opts.rank ? `<span class="rank" aria-hidden="true">${opts.rank}</span>` : ""}
-      <div class="thumb">
-        <img src="${mediaUrl(s.cover_key)}" alt="" loading="lazy" decoding="async">
-        ${fresh ? `<span class="badge badge-new">NEW</span>` : opts.rank && opts.rank <= 3 ? `<span class="badge badge-hot">HOT</span>` : ""}
-        ${s.count > 1 ? `<span class="eps">${s.count} EP</span>` : ""}
-        <div class="thumb-info">
-          <strong>${esc(s.title)}</strong>
-          <span>${opts.progress ? `EP ${target.episode} of ${s.count}` : esc(MOODS[s.mood] || "")}${s.views && !opts.progress ? ` · ▶ ${fmtCount(s.views)}` : ""}</span>
+      <div class="pwrap">
+        ${opts.rank ? `<span class="rank" aria-hidden="true">${opts.rank}</span>` : ""}
+        <div class="thumb">
+          <img src="${mediaUrl(s.cover_key)}" alt="" loading="lazy" decoding="async">
+          ${fresh ? `<span class="badge">New</span>` : ""}
+          ${opts.progress ? `<span class="cw-track"><i class="cw" style="width:${Math.max(4, Math.round(p * 100))}%"></i></span>` : ""}
         </div>
-        ${opts.progress ? `<i class="cw" style="width:${Math.max(4, Math.round(p * 100))}%"></i>` : ""}
       </div>
+      <div class="p-info"><strong>${esc(s.title)}</strong><span>${esc(meta)}</span></div>
     </a>`;
 }
 
@@ -342,9 +358,11 @@ async function reelsView(startId) {
   const stories = series.flatMap((s) => s.episodes.map((e) => ({ ...e, series: s })));
   const start = Math.max(0, stories.findIndex((s) => s.id === startId));
   const free = (s) => (s.episode || 1) <= 2; // the first 2 episodes are free for everyone
-  const gate = !state.me
-    ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
-    : `<a class="btn btn-primary" href="#/plans">${state.me.trial_used ? "Turn on autopay" : "Start your ₹1 trial"}</a>`;
+  const gate = state.config.payments === "off"
+    ? `<a class="btn btn-play" href="#/plans">${ico("lock", 18)} Premium is coming soon</a>`
+    : !state.me
+      ? `<a class="btn btn-primary" href="#/signup">Start for ₹1</a>`
+      : `<a class="btn btn-primary" href="#/plans">${state.me.trial_used ? "Turn on autopay" : "Start your ₹1 trial"}</a>`;
 
   document.body.classList.add("reels-mode");
   app().innerHTML = `
@@ -354,24 +372,24 @@ async function reelsView(startId) {
           <div class="reel-bg" data-bg="${mediaUrl(s.cover_key)}"></div>
           ${s.video_key
             ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
-               <div class="reel-paused" hidden>▶</div>`
+               <div class="reel-paused" hidden>${ico("play", 64)}</div>`
             : `<a class="reel-media reel-still" href="#/watch/${s.id}" data-bg="${mediaUrl(s.cover_key)}">
-                 <span class="reel-play">▶ Play ${s.series.count > 1 ? `EP ${s.episode}` : "story"}</span></a>`}
+                 <span class="reel-play">${ico("play", 18)} Play ${s.series.count > 1 ? `EP ${s.episode}` : "story"}</span></a>`}
           <div class="reel-info">
             ${s.series.count > 1 ? `<span class="reel-ep">EP ${s.episode} / ${s.series.count}</span>` : ""}
             <strong>${esc(s.series.title)}</strong>
             <p>${esc(s.episode > 1 ? s.title : s.teaser || s.idea)}</p>
-            <span>by ${esc(s.author)} · ${fmtCount(s.series.views)} views · ${esc(MOODS[s.mood] || "")}</span>
+            <span>${[MOODS[s.mood], `${fmtCount(s.series.views)} views`].filter(Boolean).map(esc).join(" · ")}</span>
           </div>
           <div class="reel-side">
-            <button class="reel-btn ${s.series.liked ? "on" : ""}" data-act="like" aria-label="Like"><b>${s.series.liked ? "❤" : "♡"}</b><small>${fmtCount(s.series.likes)}</small></button>
-            <button class="reel-btn ${s.series.saved ? "on" : ""}" data-act="save" aria-label="My List"><b>${s.series.saved ? "✓" : "＋"}</b><small>List</small></button>
-            ${s.video_key ? `<button class="reel-btn" data-act="sound" aria-label="Sound"><b>${soundOn ? "🔊" : "🔇"}</b></button>` : ""}
-            <a class="reel-btn" href="#/watch/${s.id}" aria-label="Open full player"><b>⤢</b><small>${s.series.count > 1 ? "EPs" : "Open"}</small></a>
-            <button class="reel-btn" data-act="share" aria-label="Share"><b>↗</b></button>
+            <button class="reel-btn ${s.series.liked ? "on" : ""}" data-act="like" aria-label="Like"><b>${ico(s.series.liked ? "heartOn" : "heart", 28)}</b><small>${fmtCount(s.series.likes)}</small></button>
+            <button class="reel-btn ${s.series.saved ? "on" : ""}" data-act="save" aria-label="My List"><b>${ico(s.series.saved ? "check" : "plus", 28)}</b><small>My List</small></button>
+            <a class="reel-btn" href="#/watch/${s.id}" aria-label="Open full player"><b>${ico(s.series.count > 1 ? "episodes" : "expand", 26)}</b><small>${s.series.count > 1 ? "Episodes" : "Open"}</small></a>
+            <button class="reel-btn" data-act="share" aria-label="Share"><b>${ico("share", 26)}</b><small>Share</small></button>
+            ${s.video_key ? `<button class="reel-btn" data-act="sound" aria-label="Sound"><b>${ico(soundOn ? "volume" : "mute", 26)}</b></button>` : ""}
           </div>
           ${s.video_key ? `<div class="reel-progress"><i></i></div>` : ""}
-          ${state.me?.has_access || free(s) ? "" : `<div class="reel-gate" hidden><p>Enjoying it? Watch every episode in full.</p>${gate}</div>`}
+          ${state.me?.has_access || free(s) ? "" : `<div class="reel-gate" hidden><p>${state.config.payments === "off" ? `Episodes ${(state.config.free_episodes || 2) + 1}+ open with Premium` : "Enjoying it? Watch every episode in full."}</p>${gate}</div>`}
         </article>`).join("")}
     </section>`;
 
@@ -457,7 +475,7 @@ async function reelsView(startId) {
     const act = btn.dataset.act;
     if (act === "sound") {
       soundOn = !soundOn;
-      feed.querySelectorAll('[data-act="sound"] b').forEach((b) => (b.textContent = soundOn ? "🔊" : "🔇"));
+      feed.querySelectorAll('[data-act="sound"] b').forEach((b) => (b.innerHTML = ico(soundOn ? "volume" : "mute", 26)));
       if (videoOf(active)) videoOf(active).muted = !soundOn;
       if (reel === active && videoOf(reel)?.paused) play(reel);
     } else if (act === "like" || act === "save") {
@@ -470,13 +488,13 @@ async function reelsView(startId) {
       reels.filter((r) => stories.find((x) => x.id === r.dataset.id).series === s).forEach((r) => {
         const b = r.querySelector(`[data-act="${act}"]`);
         b.classList.toggle("on", act === "like" ? s.liked : s.saved);
-        b.querySelector("b").textContent = act === "like" ? (s.liked ? "❤" : "♡") : (s.saved ? "✓" : "＋");
+        b.querySelector("b").innerHTML = act === "like" ? ico(s.liked ? "heartOn" : "heart", 28) : ico(s.saved ? "check" : "plus", 28);
         if (act === "like") b.querySelector("small").textContent = fmtCount(s.likes);
       });
     } else if (act === "share") {
       const url = `${location.origin}/#/reels/${story.id}`;
       if (navigator.share) navigator.share({ title: story.series.title, url }).catch(() => {});
-      else navigator.clipboard?.writeText(url).then(() => { btn.querySelector("b").textContent = "✓"; setTimeout(() => (btn.querySelector("b").textContent = "↗"), 1500); });
+      else navigator.clipboard?.writeText(url).then(() => { btn.querySelector("small").textContent = "Copied"; setTimeout(() => (btn.querySelector("small").textContent = "Share"), 1500); });
     }
   });
 

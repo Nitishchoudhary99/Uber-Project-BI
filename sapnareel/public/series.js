@@ -44,6 +44,12 @@ export function groupSeries(stories) {
   });
 }
 
+/** Genres as viewers see them (a story's mood is also its genre). */
+export const GENRES = {
+  horror: "Horror", thriller: "Thriller", mystery: "Mystery", drama: "Drama", romantic: "Romance",
+  sad: "Emotional", adventure: "Adventure", epic: "Epic", happy: "Feel-good", calm: "Calm",
+};
+
 export const fmtCount = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${(n / 1e3).toFixed(1)}K` : String(n || 0));
 
 export function fmtTime(sec) {
