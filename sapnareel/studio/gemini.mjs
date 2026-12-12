@@ -29,3 +29,27 @@ function wav(pcm, rate = 24000) {
   h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write("data", 36); h.writeUInt32LE(pcm.length, 40);
   return Buffer.concat([h, pcm]);
 }
+
+/**
+ * A picture from Gemini (used when Cloudflare's free daily image limit is used up). `refs` are JPEG files of the
+ * cast, so faces stay the same. Returns image bytes (PNG/JPEG), or null when Gemini says no.
+ */
+const IMAGE_MODEL = process.env.GEMINI_IMAGE_MODEL || "gemini-2.5-flash-image";
+let imgOff = false;
+export async function geminiPaint(prompt, refs = [], fsMod) {
+  if (imgOff || !process.env.STUDIO_KEY) return null;
+  const parts = [{ text: prompt }, ...refs.map((f) => ({ inlineData: { mimeType: "image/jpeg", data: fsMod.readFileSync(f).toString("base64") } }))];
+  const body = { contents: [{ parts }], generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: "9:16" } } };
+  for (let t = 0; t < 4; t++) {
+    const res = await fetch(`${BASE}/api/studio/gemini`, { method: "POST", headers: { "content-type": "application/json", "x-studio-key": process.env.STUDIO_KEY }, body: JSON.stringify({ path: `v1beta/models/${IMAGE_MODEL}:generateContent`, body }) });
+    const d = await res.json().catch(() => ({}));
+    const data = d.candidates?.[0]?.content?.parts?.find((p) => p.inlineData)?.inlineData?.data;
+    if (data) return Buffer.from(data, "base64");
+    const msg = d.error?.message || d.candidates?.[0]?.finishReason || `HTTP ${res.status}`;
+    if (res.status === 429 && /per day|PerDay/i.test(JSON.stringify(d))) { imgOff = true; console.error(`Gemini picture: daily limit reached. ${msg.slice(0, 120)}`); return null; }
+    if (res.status === 429 || res.status >= 500) { await new Promise((r) => setTimeout(r, 20000 * (t + 1))); continue; }
+    console.error(`Gemini picture failed: ${String(msg).slice(0, 160)}`);
+    if (t >= 1) return null;
+  }
+  return null;
+}

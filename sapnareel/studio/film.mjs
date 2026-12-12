@@ -13,7 +13,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { speak } from "./voice.mjs";
-import { geminiSpeak } from "./gemini.mjs";
+import { geminiSpeak, geminiPaint } from "./gemini.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -30,6 +30,7 @@ const WORK = path.join(STATE, args.includes("--flat") ? "film" : "film3d", slug)
 fs.mkdirSync(WORK, { recursive: true });
 
 const MODEL = "@cf/black-forest-labs/flux-2-klein-4b";
+let cfOff = process.env.PICTURES === "gemini"; // true once Cloudflare's free daily images run out
 const W = 1080, H = 1920, FPS = 30;
 const XF = 0.7; // cross-fade seconds
 const LEAD = 0.6; // picture before the voice starts
@@ -78,6 +79,24 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   form.append("height", "1344");
   refs.forEach((r, i) => form.append(`input_image_${i}`, new Blob([fs.readFileSync(r)], { type: "image/jpeg" }), path.basename(r)));
   for (let attempt = 1; ; attempt++) {
+    if (cfOff) { // Cloudflare's free images are used up today: our own Gemini key paints instead
+      const img = await geminiPaint(prompt, refs, fs);
+      const tmp = out + ".g.png";
+      let by = "Gemini";
+      if (img) fs.writeFileSync(tmp, img);
+      else if (process.env.LOCAL_PAINT) { // last resort, always free: a picture model on this machine
+        by = "local";
+        const short = `${body}.${who} ${series.style}, cinematic film still, dramatic natural lighting, highly detailed`;
+        const [bin, ...pre] = process.env.LOCAL_PAINT.split(" ");
+        execFileSync(bin, [...pre, short, tmp], { stdio: ["ignore", "ignore", "inherit"] });
+      } else throw new Error("Cloudflare's daily image limit is used up and Gemini could not paint either; set LOCAL_PAINT or run again after 05:30 IST.");
+      ff("-i", tmp, "-vf", "scale=768:1344:force_original_aspect_ratio=increase:flags=lanczos,crop=768:1344", "-q:v", "2", out);
+      fs.rmSync(tmp);
+      fs.mkdirSync(KEEP, { recursive: true });
+      ff("-i", out, "-q:v", "3", kept(out));
+      console.log(`  picture ${label} (${by})`);
+      return;
+    }
     const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/ai/run/${MODEL}`, {
       method: "POST",
       headers: { authorization: `Bearer ${process.env.CF_API_TOKEN}` },
@@ -92,7 +111,11 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
       return;
     }
     const msg = JSON.stringify(data.errors || data).slice(0, 300);
-    if (/4006|daily free allocation/i.test(msg)) throw new Error("Today's free Workers AI limit is used up; run again after 00:00 UTC (05:30 IST).");
+    if (/4006|daily free allocation/i.test(msg)) {
+      console.error("Cloudflare's free image limit is used up today: switching to Gemini.");
+      cfOff = true;
+      continue;
+    }
     if (attempt >= 3) throw new Error(`Picture ${label} failed (${res.status}): ${msg}`);
     await new Promise((r) => setTimeout(r, 3000 * attempt));
   }
