@@ -55,6 +55,34 @@ def thumb_key(cover_key):
     return cover_key[:-len(".webp")] + "-s.webp"
 
 
+def cover_scene(ep):
+    """The episode's cover: its most striking picture with people, from the first two thirds (no spoilers)."""
+    scenes = ep["scenes"][: max(1, (len(ep["scenes"]) * 2 + 2) // 3)]
+    def score(i_sc):
+        i, sc = i_sc
+        p = sc.get("image_prompt", "").lower()
+        return (bool(sc.get("refs")), any(w in p for w in ("close-up", "face", "eyes", "portrait")), -i)
+    return max(enumerate(scenes), key=score)[0] + 1
+
+
+# A cinematic finish for covers: a touch more contrast and colour, a soft vignette, a little sharpening.
+COVER_VF = "scale=720:-2,eq=contrast=1.08:saturation=1.12:brightness=-0.01,vignette=PI/4.5,unsharp=5:5:0.5:5:5:0"
+
+
+def make_cover(series, e, pics, tmp, sid):
+    """Uploads episode e's cover (the poster for episode 1 when there is one) and its thumbnail; returns the key."""
+    poster = os.path.join(pics, "poster.jpg")
+    if e == 1 and os.path.exists(poster):
+        src, vf, key = poster, "scale=720:-2", f"{sid}/poster-{uuid.uuid4().hex[:6]}.webp"
+    else:
+        src, vf, key = os.path.join(pics, f"e{e}-s{cover_scene(series['episodes'][e - 1])}.jpg"), COVER_VF, f"{sid}/cover-{uuid.uuid4().hex[:6]}.webp"
+    ff("-i", src, "-vf", vf, "-q:v", "85", f"{tmp}/c.webp")
+    put_media(key, f"{tmp}/c.webp", "image/webp")
+    ff("-i", f"{tmp}/c.webp", "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
+    put_media(thumb_key(key), f"{tmp}/t.webp", "image/webp")
+    return key
+
+
 def ff(*args):
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args], check=True)
 
@@ -96,15 +124,12 @@ def main():
     now = int(time.time())
     tmp = tempfile.mkdtemp()
     if cover_only:
-        # Just the poster as episode 1's cover, nothing else touched.
-        sid = ids["1"]
-        key = f"{sid}/poster-{uuid.uuid4().hex[:6]}.webp"
-        ff("-i", os.path.join(pics, "poster.jpg"), "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/c.webp")
-        ff("-i", os.path.join(pics, "poster.jpg"), "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
-        put_media(key, f"{tmp}/c.webp", "image/webp")
-        put_media(thumb_key(key), f"{tmp}/t.webp", "image/webp")
-        q("UPDATE stories SET cover_key = ? WHERE id = ?", (key, sid))
-        print(f"poster: {key}")
+        # Just the covers (poster for episode 1, a graded best picture for the rest), nothing else touched.
+        for e in eps or [int(k) for k in ids]:
+            sid = ids[str(e)]
+            key = make_cover(series, e, pics, tmp, sid)
+            q("UPDATE stories SET cover_key = ? WHERE id = ?", (key, sid))
+            print(f"episode {e}: cover {key}")
         return
     for e in eps:
         ep = series["episodes"][e - 1]
@@ -123,15 +148,7 @@ def main():
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
             put_media(aud_key, f"{tmp}/a.ogg", "audio/ogg")
             scenes.append((i, sc["narration"], sc["image_prompt"], sc.get("camera", "zoom-in"), img_key, aud_key))
-        # Episode 1 of a series with a poster (film.mjs makes pictures/poster.jpg) shows the poster as its cover.
-        cover_src, cover_key = os.path.join(pics, f"e{e}-s1.jpg"), scenes[0][4]
-        if e == 1 and os.path.exists(os.path.join(pics, "poster.jpg")):
-            cover_src, cover_key = os.path.join(pics, "poster.jpg"), f"{sid}/poster-{tag}.webp"
-            ff("-i", cover_src, "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/c.webp")
-            put_media(cover_key, f"{tmp}/c.webp", "image/webp")
-        # A small copy of the cover for posters and episode lists (the app asks for <cover>-s.webp).
-        ff("-i", cover_src, "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
-        put_media(thumb_key(cover_key), f"{tmp}/t.webp", "image/webp")
+        cover_key = make_cover(series, e, pics, tmp, sid)
         q("DELETE FROM scenes WHERE story_id = ?", (sid,))
         q(
             """INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood, status, cover_key, series_id, episode, format, created_at)
