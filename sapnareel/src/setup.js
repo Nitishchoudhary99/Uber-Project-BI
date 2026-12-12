@@ -5,6 +5,8 @@ import { json, httpError, isMock } from "./util.js";
 import { currentUser, isAdmin } from "./auth.js";
 import { googleLoginReady } from "./login.js";
 import { driveConfigured } from "./drive.js";
+import { cashfreeReady, cashfreeEnv } from "./cashfree.js";
+import { autopayMode } from "./autopay.js";
 
 export async function setupStatus(request, env) {
   const user = await currentUser(env, request);
@@ -31,12 +33,15 @@ export async function setupStatus(request, env) {
       { note: "resend.com: verify docbrisk.com, create an API key. MAIL_FROM e.g. KahaniTV <login@docbrisk.com>." }),
     item("Login", "Mobile number + OTP (optional, SMS is paid)", missing("FIREBASE_API_KEY", "FIREBASE_PROJECT_ID"), { optional: true }),
 
-    item("Payments", "Razorpay keys", missing("RAZORPAY_KEY_ID", "RAZORPAY_KEY_SECRET"),
-      { note: keyMode ? `Using ${keyMode} keys.` : "Razorpay Dashboard → Account & Settings → API Keys. Subscriptions must be enabled." }),
-    item("Payments", "Razorpay webhook", missing("RAZORPAY_WEBHOOK_SECRET"),
-      { note: `Webhook URL https://${host}/api/billing/webhook, events subscription.*` }),
+    item("Payments", "Cashfree keys (autopay)", missing("CASHFREE_APP_ID", "CASHFREE_SECRET_KEY"),
+      { note: cashfreeReady(env) ? `Using ${cashfreeEnv(env)} keys. Webhook URL https://${host}/api/billing/cashfree/webhook` : "Cashfree dashboard → Payment Gateway → Developers → API Keys. Subscriptions must be activated." }),
+    item("Payments", "Payments switched on", env.PAYMENTS_PAUSED === "1" ? ["Switch payments on (Cashfree step below)"] : autopayMode(env) === "off" ? ["Cashfree keys"] : []),
+    item("Payments", "Razorpay keys (not needed with Cashfree)", cashfreeReady(env) ? [] : missing("RAZORPAY_KEY_ID", "RAZORPAY_KEY_SECRET"),
+      { optional: true, note: keyMode ? `Using ${keyMode} keys.` : "Razorpay Dashboard → Account & Settings → API Keys. Subscriptions must be enabled." }),
+    item("Payments", "Razorpay webhook (not needed with Cashfree)", cashfreeReady(env) ? [] : missing("RAZORPAY_WEBHOOK_SECRET"),
+      { optional: true, note: `Webhook URL https://${host}/api/billing/webhook, events subscription.*` }),
     item("Payments", "Business details on Contact / Terms pages", missing("BUSINESS_NAME", "SUPPORT_EMAIL", "SUPPORT_PHONE", "BUSINESS_ADDRESS"),
-      { note: "Text variables. Razorpay checks these pages before going live." }),
+      { note: "Text variables. The payment gateway checks these pages before going live." }),
 
     item("Storage", "Google Drive client", driveConfigured(env) ? [] : missing("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET"),
       { note: `Same client; redirect URI https://${host}/api/admin/drive/callback`, always: true }),

@@ -569,3 +569,5 @@ body:not(.is-admin) .admin-only { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   .slide, .slide-bg, .sk, .sk .thumb, .layer { animation: none !important; transition: none !important; }
 }
+.pay-switch { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: .6rem 0; }
+.pay-switch strong.ok { color: var(--ok); }

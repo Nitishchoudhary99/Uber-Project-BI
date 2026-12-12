@@ -33,6 +33,12 @@ export async function hmacHex(secret, text) {
   return toHex(await crypto.subtle.sign("HMAC", key, enc.encode(String(text))));
 }
 
+export async function hmacBase64(secret, text) {
+  const key = await crypto.subtle.importKey("raw", enc.encode(String(secret)), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = new Uint8Array(await crypto.subtle.sign("HMAC", key, enc.encode(String(text))));
+  return btoa(String.fromCharCode(...sig));
+}
+
 export async function sha256Hex(text) {
   return toHex(await crypto.subtle.digest("SHA-256", enc.encode(String(text))));
 }
