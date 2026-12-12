@@ -84,7 +84,17 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
       const tmp = out + ".g.png";
       let by = "Gemini";
       if (img) fs.writeFileSync(tmp, img);
-      else if (process.env.LOCAL_PAINT) { // last resort, always free: a picture model on this machine
+      else if (refs.length || !scene.image_prompt) {
+        // Characters must keep their faces, and only Cloudflare / Gemini can follow the reference pictures.
+        // So a scene with people (or a cast portrait) waits for Cloudflare's free images to come back
+        // (00:00 UTC, 05:30 IST) instead of being painted by the local model with strangers' faces.
+        const now = new Date();
+        const wake = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1, 0, 5);
+        console.error(`  picture ${label} has characters: waiting for Cloudflare until ${new Date(wake).toISOString()}`);
+        await new Promise((r) => setTimeout(r, wake - Date.now()));
+        cfOff = false;
+        continue;
+      } else if (process.env.LOCAL_PAINT) { // scenery only, always free: a picture model on this machine
         by = "local";
         const short = `${body}.${who} ${series.style}, cinematic film still, dramatic natural lighting, highly detailed`;
         const [bin, ...pre] = process.env.LOCAL_PAINT.split(" ");
