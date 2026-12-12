@@ -1,6 +1,6 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v31";
+const SHELL_CACHE = "sapnareel-shell-v32";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const OFFLINE_CACHE = "kahanitv-offline-v1"; // episodes saved for offline watching (public/offline.js)
