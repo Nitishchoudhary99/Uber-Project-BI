@@ -4,10 +4,10 @@
 //   #/watch/:id    player + episodes (login + pass)  public/watch.js
 //   #/create       create a story / series        public/make.js
 //   #/login #/signup #/forgot #/reset/:token
-//   #/plans        autopay: Rs 1 trial, then Rs 299 every 15 days (Razorpay)
+//   #/plans        autopay: Rs 1 trial, then Rs 299 every 14 days (Cashfree or Razorpay)
 //   #/account      pass status, payments, logout
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
-//   #/contact #/terms #/privacy #/refund #/delivery   policy pages (Razorpay needs them)
+//   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
 import { state, api, app, esc, mediaUrl, view } from "/lib.js";
 import { watchView } from "/watch.js";
 import { createView } from "/make.js";
@@ -99,7 +99,7 @@ function route() {
     "signup-email": () => authView("signup-email"),
     forgot: forgotView,
     reset: () => resetView(id),
-    plans: plansView,
+    plans: () => plansView(id),
     account: accountView,
     downloads: downloadsView,
     admin: () => adminView(id),

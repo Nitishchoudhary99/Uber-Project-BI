@@ -5,16 +5,23 @@
 //
 //   GET  /api/admin/settings            fields, which are set and where (values of non-secrets only)
 //   POST /api/admin/settings            { NAME: "value" | "" }  save / clear (admins only)
-//   POST /api/admin/settings/check      { what: "razorpay" | "resend" }  try the keys
+//   POST /api/admin/settings/check      { what: "cashfree" | "razorpay" | "resend" }  try the keys
 //   POST /api/admin/settings/webhook-secret  makes a new random Razorpay webhook secret, shown once
 
 import { json, httpError, readJson, randomHex } from "./util.js";
 import { requireUser, isAdmin } from "./auth.js";
 import { encrypt, decrypt } from "./drive.js";
+import { checkCashfree } from "./cashfree.js";
+import { PLANS } from "./access.js";
 
 export const FIELDS = [
   { name: "GDRIVE_CLIENT_ID", group: "google", label: "Google OAuth Client ID" },
   { name: "GDRIVE_CLIENT_SECRET", group: "google", label: "Google OAuth Client secret", secret: true },
+  { name: "CASHFREE_APP_ID", group: "cashfree", label: "Cashfree App ID (x-client-id)" },
+  { name: "CASHFREE_SECRET_KEY", group: "cashfree", label: "Cashfree Secret key (x-client-secret)", secret: true },
+  { name: "CASHFREE_WEBHOOK_SECRET", group: "cashfree", label: "Cashfree webhook secret — only if Cashfree shows a separate one (optional)", secret: true },
+  { name: "CASHFREE_ENV", group: "cashfree", label: "Mode: leave empty (follows the keys), or sandbox / production" },
+  { name: "PAYMENTS_PAUSED", group: "payments", label: "Payments paused (1 = paused)", toggle: true },
   { name: "RAZORPAY_KEY_ID", group: "razorpay", label: "Razorpay Key ID (rzp_live_… or rzp_test_…)" },
   { name: "RAZORPAY_KEY_SECRET", group: "razorpay", label: "Razorpay Key secret", secret: true },
   { name: "RAZORPAY_WEBHOOK_SECRET", group: "razorpay", label: "Razorpay webhook secret", secret: true },
@@ -88,6 +95,7 @@ async function list(env, rawEnv) {
         group: f.group,
         label: f.label,
         secret: !!f.secret,
+        toggle: !!f.toggle,
         set: !!value,
         source: inCloudflare ? "cloudflare" : saved[f.name] ? "app" : null,
         // Secrets never leave the server; for them only the last 4 characters are shown.
@@ -106,12 +114,20 @@ function cleanValue(f, raw) {
   if (f.name === "GDRIVE_CLIENT_ID" && !/\.apps\.googleusercontent\.com$/.test(v)) throw httpError(400, "Google Client ID ends with .apps.googleusercontent.com.");
   if (f.name === "RESEND_API_KEY" && !/^re_\w+/.test(v)) throw httpError(400, "Resend API keys start with re_.");
   if (f.name === "SUPPORT_EMAIL" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) throw httpError(400, "Support email doesn't look right.");
+  if (f.name.startsWith("CASHFREE_") && /\s/.test(v)) throw httpError(400, `${f.label}: remove the spaces.`);
+  if (f.name === "CASHFREE_ENV" && !["sandbox", "production"].includes(v.toLowerCase())) throw httpError(400, "Mode is sandbox or production (or leave it empty).");
+  if (f.name === "PAYMENTS_PAUSED" && v !== "1") throw httpError(400, "Payments paused is 1, or empty for payments on.");
   return v;
 }
 
 async function save(request, env, rawEnv) {
   if (!rawEnv.SESSION_SECRET) throw httpError(500, "SESSION_SECRET is not set, so keys can't be stored safely.");
   const body = await readJson(request);
+  if (body && body.PAYMENTS_PAUSED === "") {
+    if (rawEnv.PAYMENTS_PAUSED) throw httpError(409, "Payments are paused in Cloudflare (PAYMENTS_PAUSED); remove it there.");
+    const ready = (env.CASHFREE_APP_ID && env.CASHFREE_SECRET_KEY) || (env.RAZORPAY_KEY_ID && env.RAZORPAY_KEY_SECRET);
+    if (!ready) throw httpError(400, "Save the Cashfree keys (and press Check) before switching payments on.");
+  }
   const stmts = [];
   for (const [name, raw] of Object.entries(body || {})) {
     const f = BY_NAME[name];
@@ -142,6 +158,7 @@ async function newWebhookSecret(env, rawEnv) {
 
 async function check(request, env) {
   const { what } = await readJson(request);
+  if (what === "cashfree") return json(await checkCashfree(env, PLANS.pass.paise, PLANS.pass.days));
   if (what === "razorpay") return json(await checkRazorpay(env));
   if (what === "resend") return json(await checkResend(env));
   throw httpError(400, "Unknown check.");

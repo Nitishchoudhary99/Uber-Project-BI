@@ -1,4 +1,4 @@
-// Login / signup / password reset, plans + Razorpay checkout, account and admin pages.
+// Login / signup / password reset, plans + autopay checkout (Cashfree or Razorpay), account and admin pages.
 import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
 import { passkeySupported, signUpWithPasskey, logInWithPasskey, recoverWithCode, showRecoveryCode } from "/passkey.js";
 import { saveVideoToDrive } from "/player.js";
@@ -38,13 +38,13 @@ export function updateBanner() {
   const me = state.me;
   const auto = state.autopay;
   if (me && auto && ["pending", "halted"].includes(auto.status)) {
-    parts.push(`Autopay could not debit ₹${auto.price}. Razorpay will retry it. Please keep enough balance in your UPI / bank account.`);
+    parts.push(`Autopay could not debit ₹${auto.price}. It will be tried again. Please keep enough balance in your UPI / bank account.`);
   } else if (me && !me.is_admin && !(auto && auto.on)) {
     const left = me.access_until - Date.now();
     if (left > 0 && left < 2 * 864e5) {
       parts.push(`Your pass ends in ${timeLeft(me.access_until)}. <a href="#/plans">Turn on autopay</a> to keep watching.`);
     } else if (left <= 0 && me.trial_used) {
-      parts.push(`Your pass has ended. <a href="#/plans">Turn on autopay (₹299 / 15 days)</a>`);
+      parts.push(`Your pass has ended. <a href="#/plans">Turn on autopay (₹299 / 14 days)</a>`);
     }
   }
   banner.hidden = parts.length === 0;
@@ -169,7 +169,7 @@ function quickView(mode, message) {
       <div class="auth-head">
         <div class="mark">${ico("mail", 26)}</div>
         <h1>${signup ? "Start watching" : "Welcome back"}</h1>
-        <p class="hint">${signup && cfg.payments !== "off" ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Sign in with Google, or get a code by email."}</p>
+        <p class="hint">${signup && cfg.payments !== "off" ? "₹1 for a 1-day trial, then ₹299 every 14 days by autopay. Cancel any time." : "Sign in with Google, or get a code by email."}</p>
       </div>
       ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
       ${cfg.google_login ? `<a class="btn btn-google btn-block" href="/api/auth/google" id="google-btn">${GOOGLE_G}<span>Continue with Google</span></a>` : ""}
@@ -299,7 +299,7 @@ function passwordView(mode) {
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Create your account" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in to watch the stories."}</p>
+      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 14 days by autopay. Cancel any time." : "Log in to watch the stories."}</p>
       <form id="auth-form" novalidate>
         ${signup ? `<div class="field"><label for="name">Name</label><input id="name" autocomplete="name" maxlength="80" required></div>` : ""}
         <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
@@ -385,7 +385,7 @@ function phoneView(mode) {
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Start watching" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 15 days by autopay. Cancel any time." : "Log in with your mobile number."}</p>
+      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 14 days by autopay. Cancel any time." : "Log in with your mobile number."}</p>
       <form id="phone-form" novalidate>
         <div class="field">
           <label for="phone">Mobile number</label>
@@ -590,7 +590,9 @@ export async function logout() {
 
 // ---------- Plans + payment ----------
 
-export async function plansView() {
+const GATEWAY = { cashfree: "Cashfree", razorpay: "Razorpay", mock: "test mode" };
+
+export async function plansView(note) {
   app().innerHTML = `<p class="hint">Loading…</p>`;
   const auto = await api("/api/billing/autopay");
   if (auto.user) state.me = auto.user;
@@ -619,9 +621,23 @@ export async function plansView() {
         </article>` : autopayCard(auto)}
       </div>
       <p class="pay-status" id="pay-status" role="status"></p>
-      ${auto.mode === "off" ? "" : `<p class="hint small">Secure payment by Razorpay: UPI Autopay, cards or e-mandate. ${rupees(auto.price)} is debited automatically every ${auto.days} days until you cancel (one tap on your account page). Days you have paid for stay active after cancelling. <a href="#/terms">Terms</a> · <a href="#/refund">Refunds</a></p>`}
+      ${auto.mode === "off" ? "" : `<p class="hint small">Secure payment by ${GATEWAY[auto.mode] || "our payment partner"}: UPI Autopay${auto.mode === "cashfree" ? " or cards" : ", cards or e-mandate"}. ${rupees(auto.price)} is debited automatically every ${auto.days} days until you cancel (one tap on your account page). Days you have paid for stay active after cancelling. <a href="#/terms">Terms</a> · <a href="#/refund">Refunds</a></p>`}
     </section>`;
   app().querySelector("[data-autopay]")?.addEventListener("click", (e) => startAutopay(e.currentTarget));
+  // Back from Cashfree's checkout page (it returns through /api/billing/cashfree/return).
+  const statusEl = document.getElementById("pay-status");
+  if (note === "done") {
+    statusEl.className = "pay-status ok";
+    statusEl.textContent = me && me.has_access
+      ? `Autopay is on! Your pass is active until ${formatDate(me.access_until)}.`
+      : "Autopay is on! Your pass will switch on within a few minutes.";
+    history.replaceState(null, "", "#/plans");
+    if (me && me.has_access) setTimeout(returnToNext, 2500);
+  } else if (note === "back" && !(auto.subscription && auto.subscription.on)) {
+    statusEl.className = "pay-status error";
+    statusEl.textContent = "Autopay was not set up. If money was deducted, it will show here within a few minutes; otherwise please try again.";
+    history.replaceState(null, "", "#/plans");
+  }
 }
 
 function autopayCard(auto) {
@@ -653,9 +669,13 @@ function autopayCard(auto) {
             ? `<li>First ${rupees(auto.price)} when your current pass ends</li>`
             : `<li>First ${rupees(auto.price)} today, full access right away</li>`}
         <li>Unlimited watching, new stories every day</li>
-        <li>UPI Autopay, cards or e-mandate</li>
+        <li>${auto.mode === "cashfree" ? "UPI Autopay (GPay, PhonePe, Paytm…) or cards" : "UPI Autopay, cards or e-mandate"}</li>
         <li>Cancel any time in one tap</li>
       </ul>
+      ${auto.needs && auto.needs.phone ? `<div class="field"><label for="pay-phone">Mobile number (for UPI Autopay)</label>
+        <input id="pay-phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" pattern="[+0-9 ]{10,14}" placeholder="10-digit mobile" value="${esc(localStorage.getItem("pay-phone") || "")}"></div>` : ""}
+      ${auto.needs && auto.needs.email ? `<div class="field"><label for="pay-email">Email (for receipts)</label>
+        <input id="pay-email" type="email" autocomplete="email" value="${esc(localStorage.getItem("pay-email") || "")}"></div>` : ""}
       <button class="btn btn-primary btn-block" data-autopay>${trial ? `Start ₹1 trial` : `Turn on autopay · ${rupees(auto.price)}/${auto.days} days`}</button>
     </article>`;
 }
@@ -663,12 +683,34 @@ function autopayCard(auto) {
 async function startAutopay(button) {
   const statusEl = document.getElementById("pay-status");
   if (!state.me) return goAfter("#/signup");
+  const body = {};
+  for (const k of ["phone", "email"]) {
+    const input = document.getElementById(`pay-${k}`);
+    if (!input) continue;
+    body[k] = input.value.trim();
+    if (!body[k] || !input.checkValidity()) {
+      statusEl.className = "pay-status error";
+      statusEl.textContent = k === "phone" ? "Enter your 10-digit mobile number." : "Enter your email.";
+      input.focus();
+      return;
+    }
+    localStorage.setItem(`pay-${k}`, body[k]);
+  }
   button.disabled = true;
   statusEl.className = "pay-status";
   statusEl.textContent = "Setting up autopay…";
   try {
-    const sub = await api("/api/billing/autopay/start", { method: "POST", body: {} });
+    const sub = await api("/api/billing/autopay/start", { method: "POST", body });
     let result;
+    if (sub.mode === "cashfree") {
+      // Cashfree's page takes over; it comes back to /api/billing/cashfree/return, then #/plans/done.
+      statusEl.textContent = "Opening Cashfree…";
+      await loadScript("https://sdk.cashfree.com/js/v3/cashfree.js", "Cashfree");
+      const cashfree = window.Cashfree({ mode: sub.cf_env === "sandbox" ? "sandbox" : "production" });
+      const r = await cashfree.subscriptionsCheckout({ subsSessionId: sub.session_id, redirectTarget: "_self" });
+      if (r && r.error) throw new Error(r.error.message || "Cashfree could not open. Please try again.");
+      return;
+    }
     if (sub.mode === "mock") {
       if (!confirm(`Test mode: pretend to approve autopay (${sub.description})?`)) {
         statusEl.textContent = "Autopay cancelled.";
@@ -676,7 +718,7 @@ async function startAutopay(button) {
       }
       result = await api("/api/billing/autopay/mock-auth", { method: "POST", body: { ref: sub.ref } });
     } else {
-      await loadRazorpay();
+      await loadScript("https://checkout.razorpay.com/v1/checkout.js", "Razorpay");
       const resp = await new Promise((resolve) => {
         const rz = new window.Razorpay({
           key: sub.key_id,
@@ -721,13 +763,13 @@ async function startAutopay(button) {
   }
 }
 
-function loadRazorpay() {
-  if (window.Razorpay) return Promise.resolve();
+function loadScript(src, global) {
+  if (window[global]) return Promise.resolve();
   return new Promise((resolve, reject) => {
     const s = document.createElement("script");
-    s.src = "https://checkout.razorpay.com/v1/checkout.js";
+    s.src = src;
     s.onload = resolve;
-    s.onerror = () => reject(new Error("Could not load Razorpay. Check your internet connection."));
+    s.onerror = () => reject(new Error(`Could not load ${global}. Check your internet connection.`));
     document.head.appendChild(s);
   });
 }
@@ -818,7 +860,7 @@ function autopayText(sub) {
   const map = {
     authenticated: sub.trial ? "On · trial running" : "On · starts soon",
     active: "On",
-    pending: "Debit failed, Razorpay is retrying",
+    pending: "Debit failed, trying again",
     halted: "Stopped: debits kept failing",
     paused: "Paused",
     cancelled: "Cancelled",
@@ -1045,8 +1087,19 @@ const SETUP_STEPS = [
       On the <b>OAuth consent screen</b> (Audience) the status must be <b>In production</b>.`,
   },
   {
+    group: "cashfree",
+    title: "2. Cashfree — ₹1 trial + ₹299 autopay (UPI Autopay)",
+    how: (o) => `Cashfree dashboard → <b>Payment Gateway → Developers → API Keys</b>: copy the <b>App ID</b> and
+      <b>Secret key</b> below (test keys = sandbox, live keys = real money). Subscriptions must be activated on your
+      account (raise it from Cashfree's Support form if the Check says so). Under <b>Developers → Whitelisting</b> add
+      the domain ${copyRow(location.hostname)} Then <b>Developers → Webhooks → Add</b> (Subscriptions):
+      ${copyRow(`${o}/api/billing/cashfree/webhook`)} events: <b>all subscription events</b>.
+      Press <b>Check</b>; when it says OK, press <b>Switch payments on</b>.`,
+    check: "cashfree",
+  },
+  {
     group: "razorpay",
-    title: "2. Razorpay — ₹1 trial + ₹299 autopay",
+    title: "Razorpay (not needed when Cashfree is used)",
     how: (o) => `Razorpay Dashboard → <b>Account &amp; Settings → API Keys → Generate</b>; paste both keys below.
       Subscriptions must be enabled on your account (the check below tells you).
       Then <b>Webhooks → Add new webhook</b>: URL ${copyRow(`${o}/api/billing/webhook`)}
@@ -1062,7 +1115,7 @@ const SETUP_STEPS = [
   },
   {
     group: "business",
-    title: "4. Business details (Contact / Terms pages; Razorpay checks them)",
+    title: "4. Business details (Contact / Terms pages; the payment gateway checks them)",
     how: () => "",
   },
   {
@@ -1109,6 +1162,11 @@ export async function setupView() {
         : `<input id="cfg-${f.name}" name="${f.name}" ${f.secret ? `type="password" autocomplete="off" placeholder="${f.set ? `saved ${esc(f.hint || "")} — type to replace` : ""}"` : `value="${esc(f.value)}"`}
              spellcheck="false" autocapitalize="off">`}
     </div>`;
+  const paused = cfg.fields.find((f) => f.name === "PAYMENTS_PAUSED");
+  const payToggle = () => !paused ? "" : paused.source === "cloudflare"
+    ? `<p class="pay-status">Payments are paused in Cloudflare (PAYMENTS_PAUSED). Remove it there to switch them on.</p>`
+    : `<p class="pay-switch">Payments: <strong class="${paused.set ? "" : "ok"}">${paused.set ? "paused (Premium shows “coming soon”)" : "ON"}</strong>
+        <button type="button" class="btn btn-sm ${paused.set ? "btn-primary" : ""}" data-pay-toggle="${paused.set ? "" : "1"}">${paused.set ? "Switch payments on" : "Pause payments"}</button></p>`;
   const stepCard = (step) => {
     const fields = cfg.fields.filter((f) => f.group === step.group);
     const how = step.how(origin);
@@ -1117,6 +1175,7 @@ export async function setupView() {
         <h3>${step.title} ${fields.every((f) => f.set) ? `<span class="pill ok">done</span>` : ""}</h3>
         ${how ? `<p class="hint small">${how}</p>` : ""}
         ${fields.map(field).join("")}
+        ${step.group === "cashfree" ? payToggle() : ""}
         ${step.group === "razorpay" && !fields.find((f) => f.name === "RAZORPAY_WEBHOOK_SECRET").source?.startsWith("cloud")
           ? `<p><button type="button" class="btn btn-sm" data-webhook>Make a webhook secret</button> <span class="hint small" data-webhook-out></span></p>` : ""}
         <p class="pay-status" role="status" data-out></p>
@@ -1166,6 +1225,18 @@ export async function setupView() {
       say("Saving…");
       try {
         await api("/api/admin/settings", { method: "POST", body });
+        await refreshConfig();
+        setupView();
+      } catch (err) {
+        say(err.message, false);
+      }
+    });
+    form.querySelector("[data-pay-toggle]")?.addEventListener("click", async (e) => {
+      const on = e.currentTarget.dataset.payToggle === "";
+      if (on && !confirm("Switch payments on? Viewers will see the ₹1 trial and autopay. Do this only after Check says OK.")) return;
+      say("Saving…");
+      try {
+        await api("/api/admin/settings", { method: "POST", body: { PAYMENTS_PAUSED: on ? "" : "1" } });
         await refreshConfig();
         setupView();
       } catch (err) {

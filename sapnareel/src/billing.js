@@ -1,9 +1,10 @@
-// Payments, through Razorpay. KahaniTV sells one thing: Autopay (Razorpay Subscriptions).
+// Payments. KahaniTV sells one thing: Autopay (Cashfree or Razorpay Subscriptions).
 //
 //   Rs 1 today for a 1-day trial (once per account), then Rs 299 is debited automatically every
-//   15 days until the user cancels. The autopay itself lives in autopay.js.
+//   14 days until the user cancels. The autopay itself lives in autopay.js (Cashfree calls in cashfree.js).
 //
-//   This file: the Razorpay webhook, payment history and the admin dashboard.
+//   This file: the webhooks, payment history and the admin dashboard.
+//   Cashfree webhook: https://<your-app>/api/billing/cashfree/webhook (see autopay.js).
 //   Webhook: secret RAZORPAY_WEBHOOK_SECRET, and in the Razorpay dashboard: Settings -> Webhooks ->
 //     Add -> https://<your-app>/api/billing/webhook, events subscription.* (see README), secret =
 //     the same text. Subscriptions carry notes.product = "sapnareel", so if the Razorpay account is
@@ -12,16 +13,17 @@
 import { json, httpError, hmacHex, sameText } from "./util.js";
 import { requireUser, isAdmin } from "./auth.js";
 import { PRODUCT, PLANS, DAY_MS } from "./access.js";
-import { routeAutopay, handleSubscriptionEvent, autopayMode } from "./autopay.js";
+import { routeAutopay, routeCashfree, handleSubscriptionEvent, autopayMode } from "./autopay.js";
 
 export { PRODUCT, PLANS };
 
-/** "razorpay" | "mock" | "off" — shown to the page as config.payments. */
+/** "cashfree" | "razorpay" | "mock" | "off" — shown to the page as config.payments. */
 export const paymentsMode = autopayMode;
 
-export async function routeBilling(request, env, path) {
+export async function routeBilling(request, env, path, url) {
   const { method } = request;
   if (path === "/api/billing/autopay" || path.startsWith("/api/billing/autopay/")) return routeAutopay(request, env, path);
+  if (path.startsWith("/api/billing/cashfree/")) return routeCashfree(request, env, path, url);
   if (method === "POST" && path === "/api/billing/webhook") return webhook(request, env);
   if (method === "GET" && path === "/api/billing/history") return history(request, env);
   if (method === "GET" && path === "/api/admin/stats") return adminStats(request, env);

@@ -2,7 +2,7 @@
 
 *Har idea ki kahaani, film ki tarah.* Ek line ka idea likho → AI script likhta hai → har scene ki cinematic image banata hai → narrator bolta hai → **background music** bajta hai → app use **movie ki tarah** chalata hai (slow zoom/pan, crossfade, subtitles). Video file bhi browser me hi ban jaati hai (MP4/WebM download, music ke saath).
 
-**Features:** login/signup (email + password, password reset) · **Sirf Autopay (Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 15 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana sirf admin (English/Hindi, 7 visual styles, 3–10 scenes; users sirf dekhte hain) · **free AI narrator, Hindi + English (aurat/aadmi), video me bhi** ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
+**Features:** login/signup (email + password, password reset) · **Sirf Autopay (Cashfree, ya Razorpay): ₹1 = 1 din trial, trial khatam hote hi ₹299 apne aap katega, phir har 14 din ₹299 — cancel kabhi bhi** · account page (pass status, payment history) · admin dashboard (users, revenue) · Contact/Terms/Privacy/Refund/Delivery pages · TV-style home (My stories + Latest + mood-wise rows) · story banana sirf admin (English/Hindi, 7 visual styles, 3–10 scenes; users sirf dekhte hain) · **free AI narrator, Hindi + English (aurat/aadmi), video me bhi** ya device narrator · har story ke liye apna background music (7 moods, AI khud chunta hai) · player (play/pause, scene skip, fullscreen, music on/off, keyboard: Space ← → F M) · video download · share link · delete · "Install app" button · offline playback.
 
 Sab kuch **Cloudflare free plan** pe chalta hai:
 
@@ -139,12 +139,31 @@ Purana database (Dec 2026 se pehle bana) deploy ke baad pehli request pe apne aa
 (`src/migrate.js`: email optional + phone column). Haath se karna ho to:
 `npx wrangler d1 execute sapnareel --remote --file=migrations/0001_phone_login.sql`
 
-### Razorpay setup (SmartTrader jaisa)
+### Cashfree Autopay setup (abhi yahi use hota hai)
+
+Cashfree ki keys hon to app **Cashfree** se autopay chalata hai (Razorpay ki zaroorat nahi). Sab kuch **https://kahanitv.docbrisk.com/#/setup → "2. Cashfree"** se hota hai, Cloudflare dashboard ki zaroorat nahi:
+
+1. Cashfree dashboard (merchant.cashfree.com) me KYC poora karo, aur **Subscriptions** product activate karwao (Support form se).
+2. **Developers → Whitelisting** me domain `kahanitv.docbrisk.com` add karo.
+3. **Payment Gateway → Developers → API Keys**: App ID aur Secret key #/setup pe paste karke Save. Test keys = sandbox (nakli paisa), live keys = asli paisa; app khud pehchaan leta hai (`CASHFREE_ENV` se badal sakte ho).
+4. **Developers → Webhooks → Add** (Subscriptions): `https://kahanitv.docbrisk.com/api/billing/cashfree/webhook`, saare subscription events. Signature Cashfree ki Secret key se check hota hai (alag webhook secret mile to `CASHFREE_WEBHOOK_SECRET` me daalo).
+5. #/setup pe **Check** dabao: keys sahi hon aur Subscriptions chalu ho to "Keys work … plan ready" aayega (₹299 / 2 hafte ka plan app khud bana leta hai).
+6. **Switch payments on** dabao. Tab tak Premium "coming soon" dikhta hai (`PAYMENTS_PAUSED`).
+
+Kaise chalta hai (`src/cashfree.js`, `src/autopay.js`):
+- UPI Autopay me 15 din ki frequency nahi hoti, isliye pass **14 din** ka hai (UPI ka "fortnightly").
+- Naya user: mandate ke saath ₹1 (1 din trial), phir ₹299 har 14 din. Trial le chuka + pass chal raha: ₹1 check (wapas), pass khatam hote hi ₹299. Trial le chuka + koi pass nahi: aaj ₹299, phir har 14 din.
+- Mobile number aur email Cashfree ko chahiye; jo login me nahi hai wo Plans page pe poocha jaata hai.
+- Checkout Cashfree ke page pe hota hai, phir `/api/billing/cashfree/return` se user `#/plans/done` pe wapas aata hai.
+- Har payment uske Cashfree `payment_id` se sirf ek baar credit hota hai: webhook, return page, aur Plans/Account page khulne pe Cashfree se jaanch (minute me ek baar) — webhook chhoot jaaye to bhi din jud jaate hain.
+- Cancel: account page → Cancel autopay (Cashfree pe bhi cancel hota hai). User UPI app se cancel kare to webhook se status update hota hai.
+
+### Razorpay setup (SmartTrader jaisa; Cashfree ho to zaroori nahi)
 
 App sirf **Autopay** bechta hai, isliye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET` dono zaroori hain aur Razorpay account pe **Subscriptions** chalu hona chahiye (neeche "Autopay" section).
 
 1. **Pehle test mode:** Razorpay Dashboard ko Test Mode pe karo, `rzp_test_` key id/secret daalo, deploy karo, aur Plans page pe "Start ₹1 trial" karo. Account page pe pass "Active" aur Autopay "On · trial running" dikhna chahiye.
-2. **Webhook (zaroori — har 15 din wale debit isi se aate hain):** Dashboard → Settings → Webhooks → Add New Webhook
+2. **Webhook (zaroori — har 14 din wale debit isi se aate hain):** Dashboard → Settings → Webhooks → Add New Webhook
    - URL: `https://kahanitv.docbrisk.com/api/billing/webhook`
    - Secret: koi lamba random text (wahi `RAZORPAY_WEBHOOK_SECRET` me)
    - Events: `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed`
@@ -160,24 +179,24 @@ App sirf **Autopay** bechta hai, isliye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET
 `src/access.js` me `PLANS`:
 
 ```js
-trial:  { label: "1-day trial", paise: 100,   days: 1 },   // ₹1, autopay ke saath, ek account pe ek baar
-pass15: { label: "15 days",     paise: 29900, days: 15 },  // ₹299, har 15 din apne aap
+trial: { label: "1-day trial", paise: 100,   days: 1 },   // ₹1, autopay ke saath, ek account pe ek baar
+pass:  { label: "14 days",     paise: 29900, days: 14 },  // ₹299, har 14 din apne aap (UPI fortnightly)
 ```
 
 - Price **final** hai (GST alag nahi joda jaata). GST registered ho to apne CA se pooch lo ki price GST-inclusive rakhna hai ya upar se jodna hai.
-- Ek baar wala (bina autopay) pass ab nahi bikta — sirf Autopay. Agar koi autopay cancel kar de to paid din khatam hone pe banner "Turn on autopay (₹299 / 15 days)" dikhata hai.
+- Ek baar wala (bina autopay) pass ab nahi bikta — sirf Autopay. Agar koi autopay cancel kar de to paid din khatam hone pe banner "Turn on autopay (₹299 / 14 days)" dikhata hai.
 
-### Autopay (har 15 din apne aap ₹299)
+### Autopay (har 14 din apne aap ₹299) — Razorpay wala tareeka
 
 Plans page pe sirf ek card hai — **"Start ₹1 trial"**:
 
 | User | Aaj | Phir |
 |---|---|---|
-| Naya (trial nahi liya) | ₹1 (1 din trial) + autopay mandate | 24 ghante baad ₹299, phir har 15 din ₹299 |
-| Trial le chuka, pass chal raha hai | sirf mandate (Razorpay ka chhota refundable check ho sakta hai) | pass khatam hote hi ₹299, phir har 15 din |
-| Trial le chuka, koi pass nahi | ₹299 | har 15 din ₹299 |
+| Naya (trial nahi liya) | ₹1 (1 din trial) + autopay mandate | 24 ghante baad ₹299, phir har 14 din ₹299 |
+| Trial le chuka, pass chal raha hai | sirf mandate (Razorpay ka chhota refundable check ho sakta hai) | pass khatam hote hi ₹299, phir har 14 din |
+| Trial le chuka, koi pass nahi | ₹299 | har 14 din ₹299 |
 
-- Har successful debit = +15 din. User account page se ek tap me **Cancel autopay** kar sakta hai; jitne din ka paisa diya hai wo chalte rehte hain.
+- Har successful debit = +14 din. User account page se ek tap me **Cancel autopay** kar sakta hai; jitne din ka paisa diya hai wo chalte rehte hain.
 - Debit fail ho to Razorpay retry karta hai; app banner dikhata hai "Autopay could not debit…". Baar-baar fail ho to autopay band ho jaata hai aur user dobara "Turn on autopay" kar sakta hai.
 - Account page pe autopay status + agla debit date, admin dashboard pe "Autopay on" count.
 
@@ -185,7 +204,7 @@ Plans page pe sirf ek card hai — **"Start ₹1 trial"**:
 1. Razorpay Dashboard me **Subscriptions** product chalu karwao (Dashboard → Subscriptions; zaroorat ho to Razorpay support se activate karwana padta hai). UPI Autopay / e-mandate ke liye bhi account pe activation chahiye.
 2. Autopay ke liye `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET` dono chahiye (sirf webhook-secret se nahi chalega).
 3. Webhook me ye events bhi tick karo: `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed` (same URL `/api/billing/webhook`).
-4. Razorpay **plan** (daily, interval 15, ₹299) app pehli baar khud bana leta hai aur D1 me yaad rakhta hai. Dashboard me khud banaya ho to uski id `RAZORPAY_PLAN_ID` var me daal do. Price badaloge to naya plan apne aap banega (purane subscribers purane plan pe rahenge).
+4. Razorpay **plan** (daily, interval 14, ₹299) app pehli baar khud bana leta hai aur D1 me yaad rakhta hai. Dashboard me khud banaya ho to uski id `RAZORPAY_PLAN_ID` var me daal do. Price badaloge to naya plan apne aap banega (purane subscribers purane plan pe rahenge).
 
 **Test mode me zaroor check karo** (main yahan asli Razorpay se test nahi kar paya):
 - ₹1 trial "addon" mandate ke saath kat raha hai, aur pehla ₹299 24 ghante baad aa raha hai.
@@ -348,7 +367,9 @@ Alag client chahiye ho to naya OAuth client (Web) bana lo aur yahi do secrets us
 | POST | `/api/auth/logout` | login | |
 | GET | `/api/auth/me` | sab | logged-in user (ya `null`) |
 | POST | `/api/auth/forgot` / `reset` | sab | password reset email / naya password |
-| POST | `/api/billing/webhook` | Razorpay | signed `subscription.*` webhook → har debit pe +15 din |
+| POST | `/api/billing/webhook` | Razorpay | signed `subscription.*` webhook → har debit pe +14 din |
+| POST | `/api/billing/cashfree/webhook` | Cashfree | signed subscription events → status + har debit pe +14 din |
+| GET | `/api/billing/cashfree/return?ref=` | — | Cashfree checkout ke baad: Cashfree se status padhta hai, `#/plans/done` pe bhejta hai |
 | GET | `/api/billing/history` | login | payment history |
 | GET | `/api/billing/autopay` | sab | autopay status (trial available, agla debit) |
 | POST | `/api/billing/autopay/start` | login | Razorpay subscription banao → Checkout |
