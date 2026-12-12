@@ -1,6 +1,6 @@
 {
   "series": "ऊपर वाला कमरा",
-  "about": "An original KahaniTV Studio emotional mystery with a twist: a widower and his daughter move into a hill house where the dead wife seems to return — but the ones who died were the father and the daughter. 6 episodes of about 2 minutes.",
+  "about": "An original KahaniTV Studio emotional mystery with a twist: a man and his daughter come to his wife's family home in Shimla, where a lullaby only she knew comes from the locked attic. He believes she died in the crash. She is the one who lived. Every scene is true from his side and true again once you know. 6 episodes of about 2 minutes.",
   "lang": "hi",
   "voice": "ai-male",
   "voice_speed": 0.92,
@@ -59,7 +59,7 @@
       "mood": "mystery",
       "scenes": [
         {
-          "narration": "शिमला की धुंध में लिपटा एक पुराना पहाड़ी घर। विक्रम अपनी आठ साल की बेटी पीहू के साथ यहाँ नई ज़िंदगी शुरू करने आया था।",
+          "narration": "शिमला की धुंध में लिपटा एक पुराना पहाड़ी घर। मीरा का मायका। एक साल पहले उस हादसे के बाद, विक्रम अपनी आठ साल की बेटी पीहू को लेकर यहीं लौट आया था।",
           "image_prompt": "old wooden Himachali house on a misty hillside in Shimla, pine trees, a man and a little girl with suitcases walking up stone steps, dusk",
           "camera": "push-in",
           "refs": [
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "narration": "मकान-मालकिन कमला देवी ने चाबी देते हुए कहा, 'सब कमरे तुम्हारे हैं बेटा... बस ऊपर वाला कमरा बंद रहता है।'",
+          "narration": "दरवाज़े पर मीरा की माँ, कमला देवी, चाबियों का गुच्छा लिए खड़ी थीं। उन्होंने विक्रम से नज़र तक नहीं मिलाई। बस धीरे से बोलीं, 'सब कमरे खुले हैं... बस ऊपर वाले कमरे में कोई नहीं जाएगा।'",
           "image_prompt": "Kamla Devi handing an old brass key to Vikram at a wooden door, warm lantern light, Pihu peeking behind him",
           "camera": "pan-right",
           "refs": [
@@ -82,7 +82,7 @@
           "who": "kamla"
         },
         {
-          "narration": "विक्रम ने पूछा नहीं क्यों। पिछले एक साल से उसने सवाल पूछना छोड़ दिया था। बस जीना सीख रहा था।",
+          "narration": "विक्रम समझता था। उस रात गाड़ी वही चला रहा था। और उस रात के बाद से, कमला देवी ने उससे सीधे एक शब्द नहीं कहा था।",
           "image_prompt": "Vikram alone at a rain-streaked window, looking out at fog, a framed family photo face-down on the sill",
           "camera": "push-in",
           "refs": [
@@ -93,7 +93,7 @@
           ]
         },
         {
-          "narration": "रात को खाना खाते हुए पीहू अचानक मुस्कुराई। 'पापा, ऊपर कोई गाना गा रहा है।'",
+          "narration": "रात को खाना खाते हुए पीहू अचानक छत की ओर देखकर मुस्कुराई। 'पापा, ऊपर मम्मा गा रही हैं।'",
           "image_prompt": "Pihu at a small dining table looking up at the ceiling with a smile, Vikram holding a spoon frozen mid-air, single bulb",
           "camera": "push-in",
           "refs": [
@@ -103,7 +103,7 @@
           "who": "pihu"
         },
         {
-          "narration": "विक्रम ने कान लगाए। सिर्फ़ हवा थी, और लकड़ी की छत की चरमराहट। 'कोई नहीं है बच्चे, सो जाओ।'",
+          "narration": "विक्रम ने कान लगाए। सिर्फ़ हवा थी, और लकड़ी की छत की चरमराहट। 'मम्मा अब नहीं हैं, बेटा। चलो, सो जाओ।'",
           "image_prompt": "Vikram listening intently near a wooden staircase leading up into darkness, shadows, cold blue moonlight",
           "camera": "tilt-up",
           "refs": [
@@ -115,7 +115,7 @@
           ]
         },
         {
-          "narration": "पर आधी रात को, ऊपर वाले कमरे के दरवाज़े के नीचे से, एक पीली रोशनी झाँक रही थी।",
+          "narration": "पर आधी रात को, ऊपर वाले कमरे के दरवाज़े के नीचे से एक पीली रोशनी झाँक रही थी। और कोई बहुत धीरे से, वही पुरानी लोरी गुनगुना रहा था।",
           "image_prompt": "a closed old wooden door at the top of narrow stairs, warm yellow light glowing through the gap under it, darkness around",
           "camera": "push-in",
           "fx": [
@@ -130,16 +130,17 @@
       "mood": "mystery",
       "scenes": [
         {
-          "narration": "अगली सुबह पीहू ने नाश्ते पर बताया कि रात को कोई उसके बालों में हाथ फेर रहा था, और वही लोरी गा रहा था जो माँ गाती थी।",
+          "narration": "सुबह नाश्ते पर पीहू ने बताया, 'रात को मम्मा मेरे पास बैठी थीं। मेरे बालों में हाथ फेर रही थीं, और वही लोरी गा रही थीं।'",
           "image_prompt": "Pihu at breakfast table drawing with crayons, sunlight through fog, Vikram looking at her worried",
           "camera": "pan-left",
           "refs": [
             "pihu",
             "vikram"
-          ]
+          ],
+          "who": "pihu"
         },
         {
-          "narration": "विक्रम का गला सूख गया। मीरा को गए एक साल हो गया था। वो लोरी किसी और को आती ही नहीं थी।",
+          "narration": "विक्रम के हाथ में कॉफ़ी ठंडी हो गई। वो लोरी मीरा ने ख़ुद बनाई थी, पीहू के लिए। दुनिया में उसे कोई और नहीं जानता था।",
           "image_prompt": "close-up of Vikram's face, eyes wet, holding a coffee mug, soft window light",
           "camera": "push-in",
           "refs": [
@@ -147,12 +148,13 @@
           ]
         },
         {
-          "narration": "पीहू की ड्रॉइंग में तीन लोग थे — पापा, पीहू, और ऊपर की खिड़की में एक औरत, जिसकी लंबी चोटी थी।",
+          "narration": "पीहू की ड्रॉइंग में घर था, पापा थे, पीहू थी। और ऊपर की खिड़की में मम्मा, लंबी चोटी वाली। 'मम्मा वहीं रहती हैं, पापा। बस हर रात रोती हैं।'",
           "image_prompt": "a child's crayon drawing on paper: a house, a father, a little girl, and a woman with a long braid in the upstairs window",
-          "camera": "still"
+          "camera": "still",
+          "who": "pihu"
         },
         {
-          "narration": "उस रात विक्रम ने चाबियों का गुच्छा उठाया और ऊपर वाले कमरे का ताला खोला।",
+          "narration": "उस रात विक्रम मोमबत्ती लेकर ऊपर गया। दरवाज़े पर पुराना ताला लटका था। उसने चाबी घुमाई, और ताला ऐसे खुल गया, जैसे कभी बंद ही न था।",
           "image_prompt": "Vikram's hand turning an old brass key in a rusty padlock, candle in other hand, night",
           "camera": "push-in",
           "refs": [
@@ -163,7 +165,7 @@
           ]
         },
         {
-          "narration": "कमरा ख़ाली था। धूल, एक पुराना झूला, और खिड़की पर रखा एक मैरून शॉल। बिलकुल वैसा, जैसा मीरा ओढ़ती थी।",
+          "narration": "अंदर धूल थी, एक पुराना झूला, और खिड़की पर तह किया हुआ एक मैरून शॉल। वही शॉल, जो मीरा उस रात ओढ़े हुए थी।",
           "image_prompt": "dusty empty attic room, an old wooden cradle, a maroon shawl folded on the window sill in moonlight",
           "camera": "pan-right",
           "fx": [
@@ -171,7 +173,7 @@
           ]
         },
         {
-          "narration": "पीछे से किसी ने धीरे से कहा, 'विक्रम...'",
+          "narration": "पीछे सीढ़ियों पर आहट हुई। मोमबत्ती की लौ एक तरफ़ झुक गई। और दरवाज़े से एक जानी-पहचानी आवाज़ आई, 'विक्रम...?'",
           "image_prompt": "Vikram turning around sharply in the dark attic, candle flame bending, a soft silhouette of a woman in the doorway out of focus",
           "camera": "push-in",
           "refs": [
@@ -179,7 +181,8 @@
           ],
           "fx": [
             "fog"
-          ]
+          ],
+          "who": "meera"
         }
       ],
       "music": "tender Indian lullaby melody on soft flute and piano, slightly eerie, music box feel, slow, nostalgic, no drums"
@@ -189,7 +192,7 @@
       "mood": "mystery",
       "scenes": [
         {
-          "narration": "दरवाज़े पर मीरा खड़ी थी। वही मुस्कान, वही चोटी। 'डरो मत। मैं पीहू को अकेला कैसे छोड़ सकती थी?'",
+          "narration": "दरवाज़े पर मीरा खड़ी थी। वही मुस्कान, वही चोटी। उसकी आँखें भर आईं। 'तुम आ गए? मैं रोज़ बुलाती थी... रोज़।'",
           "image_prompt": "Meera standing in the attic doorway in soft glowing light, gentle smile, maroon shawl, Vikram stunned",
           "camera": "push-in",
           "refs": [
@@ -202,7 +205,7 @@
           ]
         },
         {
-          "narration": "विक्रम रो पड़ा। एक साल का सारा दर्द एक साथ बह निकला। 'उस रात गाड़ी मैं चला रहा था मीरा... मेरी ग़लती थी।'",
+          "narration": "विक्रम घुटनों पर गिर पड़ा। एक साल का सारा दर्द एक साथ बह निकला। 'उस रात गाड़ी मैं चला रहा था, मीरा... मेरी ग़लती थी।'",
           "image_prompt": "Vikram on his knees crying, Meera's hand on his shoulder, candlelight, tears",
           "camera": "still",
           "refs": [
@@ -212,7 +215,7 @@
           "who": "vikram"
         },
         {
-          "narration": "मीरा ने कुछ नहीं कहा। बस उसकी आँखों में एक अजीब सा दुख था — जैसे कोई बात वो कह नहीं पा रही हो।",
+          "narration": "मीरा ने कुछ नहीं कहा। बस उसकी आँखों में एक अजीब सा दुख था — जैसे कोई बात हो, जो वो चाहकर भी कह नहीं पा रही थी।",
           "image_prompt": "close-up of Meera's sad eyes, candle glow, she looks away",
           "camera": "push-in",
           "refs": [
@@ -220,7 +223,7 @@
           ]
         },
         {
-          "narration": "सुबह कमला देवी चाय लेकर आईं। विक्रम ने पूछा, 'ऊपर वाला कमरा किसका है?'",
+          "narration": "सुबह कमला देवी चाय की ट्रे लेकर बरामदे में आईं। विक्रम ने हिम्मत करके पूछा, 'माँ जी... ऊपर वाले कमरे में मीरा है ना?'",
           "image_prompt": "Kamla Devi bringing tea on a brass tray to Vikram in the morning sunlight, misty valley behind",
           "camera": "pan-left",
           "refs": [
@@ -230,7 +233,7 @@
           "who": "vikram"
         },
         {
-          "narration": "कमला देवी का हाथ काँपा। 'वो कमरा... पिछले साल से बंद है बेटा। जब से वो हादसा हुआ।'",
+          "narration": "कमला देवी के हाथ से चाय छलक गई। पर उन्होंने जवाब विक्रम को नहीं, ऊपर की खिड़की की ओर देखकर दिया। 'बस कर, बेटी। एक साल हो गया। अब उन्हें जाने दे।'",
           "image_prompt": "Kamla Devi's trembling hands spilling tea, her face worried, prayer beads",
           "camera": "push-in",
           "refs": [
@@ -239,14 +242,13 @@
           "who": "kamla"
         },
         {
-          "narration": "'कौन सा हादसा?' पर कमला देवी जवाब दिए बिना चली गईं, मंदिर की घंटी बजाती हुई।",
+          "narration": "फिर वो बिना कुछ कहे मंदिर की ओर चली गईं। घंटी की आवाज़ धुंध में देर तक गूँजती रही। विक्रम को लगा, आज भी उन्होंने उसकी तरफ़ देखा तक नहीं।",
           "image_prompt": "Kamla Devi walking away down a foggy path toward a small hill temple, ringing its bell, Vikram watching from the porch",
           "camera": "pull-out",
           "refs": [
             "kamla",
             "vikram"
           ],
-          "who": "vikram",
           "fx": [
             "fog"
           ]
@@ -259,7 +261,7 @@
       "mood": "drama",
       "scenes": [
         {
-          "narration": "शहर से डॉक्टर अनिल सेन आए। विक्रम ने ही उन्हें बुलाया था, पीहू के लिए।",
+          "narration": "दोपहर को शहर से डॉक्टर अनिल सेन आए। विक्रम ने आगे बढ़कर हाथ जोड़े। डॉक्टर बस हल्का सा मुस्कुराए, और सीधे अंदर चले गए।",
           "image_prompt": "Dr. Anil Sen arriving at the hill house with a leather bag, misty afternoon, Vikram greeting him",
           "camera": "pan-right",
           "refs": [
@@ -268,7 +270,7 @@
           ]
         },
         {
-          "narration": "'पीहू अपनी माँ से बातें करती है डॉक्टर साहब। और अब... मैं भी।'",
+          "narration": "अंगीठी के पास विक्रम ने सब कह डाला। 'मैं उसे रोज़ देखता हूँ, डॉक्टर साहब। ऊपर वाले कमरे में। वो लोरी गाती है, और पीहू उसके पास सोती है।'",
           "image_prompt": "Vikram and Dr Sen sitting by a fireplace, Vikram speaking with hands clasped, firelight",
           "camera": "push-in",
           "refs": [
@@ -278,7 +280,7 @@
           "who": "vikram"
         },
         {
-          "narration": "डॉक्टर सेन ने चश्मा उतारा और बहुत नरमी से पूछा, 'विक्रम... आख़िरी बार तुमने पीहू को कब गले लगाया था?'",
+          "narration": "डॉक्टर सेन ने चश्मा उतारा, और बहुत नरमी से बोले, 'जो चले गए, वो लौटते नहीं। जब तक आप उन्हें पकड़े रहेंगे, वो भी जा नहीं पाएँगे।'",
           "image_prompt": "Dr Sen taking off his glasses, looking at Vikram with deep compassion, firelight",
           "camera": "push-in",
           "refs": [
@@ -287,7 +289,7 @@
           "who": "dr_sen"
         },
         {
-          "narration": "विक्रम हँसा। 'आज सुबह ही। वो वहाँ बैठी है, देखिए।' उसने कोने की ओर इशारा किया।",
+          "narration": "विक्रम को ग़ुस्सा आ गया। 'मैं पागल नहीं हूँ! पीहू से पूछ लीजिए, वो वहीं बैठी है।' उसने कोने की कुर्सी की ओर इशारा किया।",
           "image_prompt": "Vikram pointing toward an armchair in the corner, Dr Sen slowly turning to look",
           "camera": "pan-left",
           "refs": [
@@ -297,7 +299,7 @@
           "who": "vikram"
         },
         {
-          "narration": "डॉक्टर ने देखा। कोने में कुर्सी ख़ाली थी। उस पर बस एक पीला ऊनी स्वेटर रखा था।",
+          "narration": "डॉक्टर ने उधर देखा। कुर्सी ख़ाली थी। उस पर बस एक छोटा सा पीला स्वेटर रखा था। पीहू का स्वेटर, जो एक साल से किसी ने नहीं पहना था।",
           "image_prompt": "an empty armchair in the corner with a small yellow woollen cardigan lying on it, dim light",
           "camera": "push-in",
           "fx": [
@@ -305,7 +307,7 @@
           ]
         },
         {
-          "narration": "पीहू दरवाज़े पर खड़ी थी, पापा को देख रही थी। पर डॉक्टर सेन की नज़र उस पर पड़ी ही नहीं।",
+          "narration": "पीहू दरवाज़े पर खड़ी थी, पापा को देख रही थी। पर डॉक्टर सेन की नज़र उसके आर-पार निकल गई। जैसे वहाँ कोई था ही नहीं।",
           "image_prompt": "Pihu standing in the doorway watching, Dr Sen looking right past her, eerie cold light",
           "camera": "still",
           "refs": [
@@ -324,7 +326,7 @@
       "mood": "drama",
       "scenes": [
         {
-          "narration": "उस रात मीरा फिर आई। इस बार वो रो रही थी। 'विक्रम, अब तुम्हें सच सुनना होगा।'",
+          "narration": "उस रात मीरा फिर आई। इस बार वो रो रही थी। 'विक्रम, अब तुम्हें सच सुनना होगा। मेरे लिए... और पीहू के लिए।'",
           "image_prompt": "Meera in the attic in soft moonlight, tears on her face, holding the maroon shawl",
           "camera": "push-in",
           "refs": [
@@ -336,7 +338,7 @@
           ]
         },
         {
-          "narration": "'उस रात गाड़ी में हम तीनों थे। मैं बच गई थी, विक्रम। तुम और पीहू... नहीं बचे।'",
+          "narration": "'उस रात गाड़ी में हम तीनों थे। लोगों ने मुझे तो बाहर निकाल लिया, विक्रम... पर तुम्हें और पीहू को नहीं।'",
           "image_prompt": "flashback: a car crashed against a pine tree on a foggy mountain road at night, headlights broken, rain",
           "camera": "pull-out",
           "who": "meera",
@@ -345,7 +347,7 @@
           ]
         },
         {
-          "narration": "विक्रम के पैरों तले ज़मीन खिसक गई। आईने में देखा — वहाँ कोई नहीं था। न वो, न पीहू।",
+          "narration": "विक्रम आईने की ओर मुड़ा। आईने में कमरा था, झूला था, मोमबत्ती थी। बस वो नहीं था। न वो, न पीहू।",
           "image_prompt": "Vikram staring into an old mirror in the dark room, the mirror shows an empty room, no reflection",
           "camera": "push-in",
           "refs": [
@@ -356,7 +358,7 @@
           ]
         },
         {
-          "narration": "ये घर मीरा का मायका था। एक साल से वो यहीं थी, ऊपर वाले कमरे में, हर रात लोरी गाती — अपने खोए परिवार के लिए।",
+          "narration": "उस पहले दिन, मीरा अस्पताल से सीधी यहीं लौटी थी। तब से हर रात वो पीहू के पुराने झूले के पास बैठकर वही लोरी गाती थी। उसी लोरी ने उन दोनों को यहाँ रोक रखा था।",
           "image_prompt": "Meera alone sitting on the attic floor beside the cradle, singing softly, a single candle, empty room",
           "camera": "pan-right",
           "refs": [
@@ -364,7 +366,7 @@
           ]
         },
         {
-          "narration": "कमला देवी उसकी माँ थीं। डॉक्टर सेन मीरा के लिए आए थे, विक्रम के लिए नहीं। विक्रम ने सिर्फ़ वही देखा, जो वो देखना चाहता था।",
+          "narration": "चाबियाँ कमला देवी ने मीरा को दी थीं। चाय मीरा के लिए आती थी। डॉक्टर सेन मीरा को देखने आए थे। और विक्रम हर बार वहीं खड़ा रहा... बस वही सुनता रहा, जो वो सुनना चाहता था।",
           "image_prompt": "Kamla Devi and Dr Sen standing together at the bottom of the stairs looking up at the attic door with sorrow",
           "camera": "tilt-up",
           "refs": [
@@ -373,7 +375,7 @@
           ]
         },
         {
-          "narration": "पीहू ने पापा का हाथ थामा। 'पापा, मम्मी को अब रोने मत दो। चलो ना।'",
+          "narration": "पीहू ने पापा का हाथ थाम लिया। 'पापा, मम्मा हमारी वजह से रोज़ रोती हैं। चलो ना... अब चलते हैं।'",
           "image_prompt": "Pihu holding Vikram's hand, looking up at him, soft golden light starting to glow behind them",
           "camera": "push-in",
           "refs": [
@@ -390,7 +392,7 @@
       "mood": "drama",
       "scenes": [
         {
-          "narration": "विक्रम ऊपर गया। मीरा खिड़की पर बैठी थी। उसने पहली बार उसे सचमुच देखा — थकी हुई, अकेली, पर ज़िंदा।",
+          "narration": "भोर से ठीक पहले विक्रम ऊपर गया। मीरा खिड़की पर बैठी थी। थकी हुई, अकेली... पर ज़िंदा। उसने उसे पहली बार सचमुच देखा।",
           "image_prompt": "Vikram's translucent figure entering the attic at dawn, Meera at the window, first sunlight on her face",
           "camera": "push-in",
           "refs": [
@@ -399,7 +401,7 @@
           ]
         },
         {
-          "narration": "'माफ़ करना मीरा... मैं तुम्हें रोज़ रुला रहा था। अब जी लो। हमारे लिए।'",
+          "narration": "'माफ़ करना, मीरा। उस रात के लिए भी, और इस पूरे साल के लिए भी। अब जी लो... हम दोनों के हिस्से का भी।'",
           "image_prompt": "Vikram's soft glowing figure touching Meera's cheek, she closes her eyes, dawn light",
           "camera": "still",
           "refs": [
@@ -409,7 +411,7 @@
           "who": "vikram"
         },
         {
-          "narration": "मीरा ने आख़िरी बार वो लोरी गाई। पीहू मुस्कुराते हुए पापा की गोद में सो गई।",
+          "narration": "मीरा ने आख़िरी बार वो लोरी गाई। पीहू पापा की गोद में मुस्कुराते हुए सो गई।",
           "image_prompt": "Meera singing, Pihu asleep in Vikram's arms, all three bathed in warm golden dawn light",
           "camera": "push-in",
           "refs": [
@@ -422,7 +424,7 @@
           ]
         },
         {
-          "narration": "सुबह की पहली धूप में दो परछाइयाँ धुंध में घुल गईं।",
+          "narration": "सुबह की पहली धूप में, धुंध के बीच, दो परछाइयाँ धीरे-धीरे घुल गईं। एक बड़ी... और एक छोटी।",
           "image_prompt": "two faint silhouettes, a man and a little girl, fading into morning mist on the hillside, pine trees, sunrise",
           "camera": "pull-out",
           "fx": [
@@ -430,7 +432,7 @@
           ]
         },
         {
-          "narration": "कमला देवी ने ऊपर वाले कमरे की खिड़की खोल दी। एक साल बाद, उस कमरे में धूप आई।",
+          "narration": "कमला देवी ने ऊपर वाले कमरे की खिड़की पूरी खोल दी। एक साल बाद उस कमरे में धूप आई। और उस दिन, उस पर ताला नहीं लगा।",
           "image_prompt": "Kamla Devi opening the attic window wide, bright sunlight flooding into the dusty room",
           "camera": "pan-right",
           "refs": [
@@ -438,7 +440,7 @@
           ]
         },
         {
-          "narration": "और मीरा... पहली बार बिना रोए मुस्कुराई। कुछ रिश्ते जाते नहीं। बस ऊपर वाले कमरे में रहना सीख लेते हैं।",
+          "narration": "मीरा बरामदे में बैठी थी, पीहू का पीला स्वेटर गोद में लिए। आज वो रोई नहीं। कुछ लोग जाते नहीं... बस ऊपर वाले कमरे से उतरकर, दिल में रहने लगते हैं।",
           "image_prompt": "Meera smiling peacefully on the sunny porch holding the yellow cardigan, valley of mist behind",
           "camera": "pull-out",
           "refs": [

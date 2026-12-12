@@ -116,7 +116,7 @@
       "mood": "horror",
       "scenes": [
         {
-          "narration": "दिल्ली की एक तंग सी छत पर, आरव अपने चैनल 'भूत हंटर' के गिरते व्यूज़ देख रहा था। तीन महीने से एक भी वीडियो नहीं चला था, और किराया सिर पर था।",
+          "narration": "उस बावड़ी ने सवा सौ साल तक एक ख़ास इंसान का इंतज़ार किया था। और दिल्ली की एक तंग छत पर, वो इंसान अपने चैनल 'भूत हंटर' के गिरते व्यूज़ देख रहा था। आरव।",
           "image_prompt": "Night, a small cluttered Delhi rooftop room full of cameras and lights, Aarav sitting before a glowing laptop showing a falling views graph, tired face lit blue by the screen",
           "camera": "zoom-in",
           "refs": [
@@ -133,7 +133,7 @@
           ]
         },
         {
-          "narration": "तभी कबीर एक पुरानी अख़बार की कतरन लेकर आया। उन्नीस सौ इकतीस की ख़बर — राजस्थान के कालीसर गाँव की बावड़ी, जिसकी दिन में एक सौ आठ सीढ़ियाँ हैं, पर रात को एक सौ नौ।",
+          "narration": "तभी कबीर एक पीली पड़ चुकी अख़बार की कतरन लेकर आया। उन्नीस सौ इकतीस की ख़बर — राजस्थान के कालीसर गाँव की एक बावड़ी। दिन में उसकी एक सौ आठ सीढ़ियाँ हैं। रात को... एक सौ नौ।",
           "image_prompt": "Kabir holding a yellowed old newspaper clipping with a faded photo of a deep stone stepwell, Aarav leaning in to look, desk lamp light, night",
           "camera": "pan-right",
           "refs": [
@@ -151,7 +151,7 @@
           ]
         },
         {
-          "narration": "ख़बर के नीचे लिखा था, 'जो भी एक सौ नौवीं सीढ़ी पर पैर रखता है, वो कभी लौटकर नहीं आता।' आरव की आँखें चमक उठीं। ये वीडियो उसका चैनल बचा सकता था।",
+          "narration": "ख़बर की आख़िरी लाइन थी, 'जो भी एक सौ नौवीं सीढ़ी पर पैर रखता है, वो कभी लौटकर नहीं आता।' आरव की आँखें चमक उठीं। उसे अपना अगला वीडियो मिल गया था।",
           "image_prompt": "Extreme close-up of Aarav's face half in shadow, eyes shining with excitement, the glow of a screen in his eyes",
           "camera": "zoom-in",
           "refs": [
@@ -276,7 +276,7 @@
           "who": "kabir"
         },
         {
-          "narration": "दिन में रिया ने सीढ़ियाँ गिनी थीं — पूरी एक सौ आठ। अब वो फिर गिनती करती हुई नीचे उतर रही थी। एक, दो, तीन... और ठंड हर क़दम पर बढ़ती जा रही थी।",
+          "narration": "शाम की आख़िरी रोशनी में रिया ने सीढ़ियाँ गिनी थीं — पूरी एक सौ आठ। अब वो फिर गिनती करती हुई नीचे उतर रही थी। एक, दो, तीन... और ठंड हर क़दम पर बढ़ती जा रही थी।",
           "image_prompt": "Riya descending narrow stone stairs of the stepwell at night with a headlamp, her breath visible in the cold air, carved stone walls, deep darkness below",
           "camera": "zoom-in",
           "refs": [
@@ -588,7 +588,7 @@
           "who": "kesar"
         },
         {
-          "narration": "रिया की नज़र दीवार पर टँगी एक फटी हुई फ़ोटो पर पड़ी। उसमें बावड़ी के पास एक जवान लड़का खड़ा था, सिर पर केसरिया साफ़ा।",
+          "narration": "रिया की नज़र दीवार पर टँगी एक फटी हुई, पीली पड़ चुकी फ़ोटो पर पड़ी। उसमें बावड़ी के पास एक जवान लड़का खड़ा था, सिर पर केसरिया साफ़ा। दादी ने फ़ौरन नज़र फेर ली।",
           "image_prompt": "An old torn sepia photograph pinned to a mud wall showing Mohan standing beside a stepwell, a woman's hand reaching towards it",
           "camera": "zoom-in",
           "refs": [
@@ -786,7 +786,7 @@
           ]
         },
         {
-          "narration": "उसके नीचे एक पत्थर का दरवाज़ा था, चूने से बंद। और उस पर, अंदर की तरफ़ से, हाथों के निशान थे। छोटे हाथ। बहुत सारे।",
+          "narration": "उसके नीचे एक पत्थर का दरवाज़ा था, चूने से बंद। और उस पर हाथों के निशान थे। छोटे, नाज़ुक हाथ। सैकड़ों बार। जैसे किसी ने तीन दिन तक वो दरवाज़ा पीटा हो।",
           "image_prompt": "Underwater view of a sealed ancient stone door with many small handprints pressed into the plaster, eerie green murk",
           "camera": "zoom-in",
           "fx": [
@@ -922,7 +922,7 @@
       "mood": "horror",
       "scenes": [
         {
-          "narration": "काँपते हाथों से आरव ने दिल्ली अपनी नानी को वीडियो कॉल किया। 'नानी, हमारा परिवार... असल में कहाँ से आया था?'",
+          "narration": "काँपते हाथों से आरव ने दिल्ली अपनी दादी माँ को वीडियो कॉल किया। 'दादी माँ, हमारा परिवार... असल में कहाँ से आया था?'",
           "image_prompt": "Aarav in a dark ruined haveli holding a phone for a video call, the screen lighting his worried face",
           "camera": "zoom-in",
           "refs": [
@@ -934,7 +934,7 @@
           "who": "aarav"
         },
         {
-          "narration": "नानी बहुत देर चुप रहीं। फिर बोलीं, 'तेरे परदादा राजस्थान से आए थे, बेटा। कालीसर से। उन्होंने नाम बदल लिया था, ताकि वो श्राप पीछे न आए।'",
+          "narration": "दादी माँ बहुत देर चुप रहीं। फिर बोलीं, 'हमारे पुरखे राजस्थान से आए थे, बेटा। कालीसर से। उन्होंने नाम तक बदल लिया था, ताकि वो श्राप पीछे न आए।'",
           "image_prompt": "A phone screen showing an old Indian grandmother in a white saree in a Delhi flat, crying softly, low warm light",
           "camera": "zoom-in",
           "fx": [
@@ -943,7 +943,7 @@
           "who": "nani"
         },
         {
-          "narration": "'हमारे ख़ानदान में कोई बेटा पचास पार नहीं करता, आरव। तेरे पापा भी नहीं। वो डूबे थे... एक बावड़ी में।'",
+          "narration": "'इस ख़ानदान में कोई बेटा पचास पार नहीं करता, आरव। न तेरे दादा, न तेरे पापा। वो डूबे थे... एक बावड़ी में।'",
           "image_prompt": "An old family photograph of a smiling young Indian father holding a small boy, the corner of the photo water-stained, lying on dusty wood",
           "camera": "zoom-in",
           "fx": [
@@ -1070,7 +1070,7 @@
           "who": "mohan"
         },
         {
-          "narration": "एक शाम दोनों सबसे नीचे की सीढ़ी पर बैठे थे। मोहन ने उसकी कलाई पर लाल धागे का कंगन बाँधा। 'ये मेरा वादा है।'",
+          "narration": "एक शाम दोनों सबसे नीचे की सीढ़ी पर बैठे थे। मोहन ने उसकी कलाई पर लाल धागे का कंगन बाँधा, और रुक्मणी ने वैसा ही एक धागा मोहन की कलाई पर। 'ये हमारा वादा है।'",
           "image_prompt": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light",
           "camera": "zoom-in",
           "refs": [
@@ -1930,7 +1930,7 @@
           ]
         },
         {
-          "narration": "दादी लौटी तो रिया ने पायल आगे कर दी। दादी बहुत देर चुप रही। फिर बोली, 'मोहन की बहन मेरी परदादी थी।'",
+          "narration": "दादी लौटी तो रिया ने पायल आगे कर दी। दादी ने दीवार की उस फटी फ़ोटो की ओर देखा। 'वो मोहन है। और मोहन की बहन मेरी परदादी थी।'",
           "image_prompt": "Dadi Kesar in the doorway of her hut with sunlight behind her, looking at the anklet in Riya's hand, tears in her cloudy eye",
           "camera": "zoom-in",
           "refs": [
@@ -2394,7 +2394,7 @@
           "motion": "The paint bubbles and melts as flames lick the frame"
         },
         {
-          "narration": "और पिघलते चेहरे के नीचे से एक नया चेहरा झाँक रहा था। आरव का चेहरा। जो उसे ही घूर रहा था।",
+          "narration": "रंग पिघले, और नीचे से एक और परत झाँकी। किसी ने सवा सौ साल पहले उसके नीचे एक और चेहरा बनाया था। आज का आरव। जैसे बावड़ी हमेशा से जानती थी कि वो आएगा।",
           "image_prompt": "A burning portrait with melted paint revealing a different face underneath, the face of Aarav, staring out, flames",
           "camera": "zoom-in",
           "refs": [
@@ -2476,7 +2476,7 @@
           ]
         },
         {
-          "narration": "केसर दादी एक पुराना संदूक़ लेकर आई। उसमें एक लाल जोड़ा था। 'ये मेरी परदादी ने सँभाला था। रुक्मणी के फेरों के लिए।'",
+          "narration": "केसर दादी एक पुराना संदूक़ लेकर आई। उसमें एक लाल जोड़ा था। 'ये मेरी परदादी ने सँभाला था, रुक्मणी के फेरों के लिए।' फिर उसने रिया की कलाई पर एक नई काली डोरी बाँधी। 'आज रात इसकी ज़रूरत पड़ेगी।'",
           "image_prompt": "Dadi Kesar opening an old wooden box revealing a folded red bridal lehenga with old gold embroidery, Aarav and Riya watching",
           "camera": "zoom-in",
           "refs": [
@@ -2808,7 +2808,7 @@
           ]
         },
         {
-          "narration": "रिया ने बिना सोचे, दादी की काली डोरी कबीर की कलाई पर लपेट दी, और उसका हाथ दोनों हाथों से जकड़ लिया।",
+          "narration": "रिया ने बिना सोचे अपनी कलाई से दादी की काली डोरी खोली, उसे कबीर की कलाई पर लपेटा, और उसका हाथ दोनों हाथों से जकड़ लिया।",
           "image_prompt": "Riya grabbing Kabir's wrist and wrapping a black thread around it, both struggling over a knife, firelight, intense",
           "camera": "zoom-in",
           "refs": [
@@ -2835,7 +2835,7 @@
           "who": "riya"
         },
         {
-          "narration": "नीचे, रुक्मणी ने कंगन को छुआ। वही धागा, जो मोहन ने बाँधा था। और पूरी बावड़ी का पानी घूमने लगा।",
+          "narration": "नीचे, रुक्मणी ने कंगन को छुआ। वही धागा, जो उसने ख़ुद, सवा सौ साल पहले, मोहन की कलाई पर बाँधा था। और पूरी बावड़ी का पानी घूमने लगा।",
           "image_prompt": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them",
           "camera": "zoom-in",
           "refs": [
@@ -2938,7 +2938,7 @@
           "motion": "The glowing couple walks slowly around the fire"
         },
         {
-          "narration": "सातवाँ फेरा पूरा हुआ। रुक्मणी आरव की ओर मुड़ी। उसकी कलाई की लाल चुनरी अपने आप खुलकर हवा में उड़ गई।",
+          "narration": "सातवाँ फेरा पूरा हुआ। रुक्मणी आरव की ओर मुड़ी, और आरव की कलाई से लाल चुनरी अपने आप खुलकर हवा में उड़ गई।",
           "image_prompt": "A red bridal cloth untying itself from Aarav's wrist and floating away into the night towards the glowing bride, Aarav looking up",
           "camera": "zoom-in",
           "refs": [
@@ -2995,7 +2995,7 @@
           "motion": "Children run through the lanes, colourful fabrics flutter"
         },
         {
-          "narration": "मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
+          "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
           "image_prompt": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water",
           "camera": "zoom-out",
           "refs": [
@@ -3055,7 +3055,7 @@
           "motion": "Water drips steadily from the tap in the dark bathroom"
         },
         {
-          "narration": "फ़र्श पर गीले पैरों के निशान थे, बाथरूम से उसके बिस्तर तक। पर ये रुक्मणी के नहीं थे। क्योंकि हर बावड़ी की अपनी एक कहानी होती है।",
+          "narration": "फ़र्श पर गीले पैरों के निशान थे, बाथरूम से उसके बिस्तर तक। दरवाज़े पर सफ़ेद साड़ी में कोई खड़ी थी। ये रुक्मणी नहीं थी। ठाकुर जसवंत की डायरी में एक नाम और था... वो पन्ना किसी ने पलटा ही नहीं था।",
           "image_prompt": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, a faint figure in a white saree in the bathroom doorway",
           "camera": "zoom-in",
           "fx": [
