@@ -548,7 +548,9 @@ async function sceneVoice(sc, out) {
     if (!text.trim() || !/[\p{L}\p{N}]/u.test(text)) continue;
     const c = k % 2 ? series.cast?.[whos[Math.min((k - 1) / 2, whos.length - 1)]] : null;
     // Gemini's voice first (each character's gemini_voice, the narrator's series.gemini_voice), else the free voice.
-    const g = await geminiSpeak(text, { voice: c ? c.gemini_voice || "Puck" : series.gemini_voice || "Charon", style: c?.gemini_style || series.gemini_style || "" });
+    // One voice engine for every scene: Gemini's free voice runs out partway through a day, and an episode
+    // half in Gemini's voice and half in the free one sounds like two narrators. So Gemini only on request.
+    const g = process.env.GEMINI_VOICE === "1" && await geminiSpeak(text, { voice: c ? c.gemini_voice || "Puck" : series.gemini_voice || "Charon", style: c?.gemini_style || series.gemini_style || "" });
     const bytes = g || (await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) })).wav;
     const f = `${out}.${k}.wav`;
     fs.writeFileSync(f, bytes);
