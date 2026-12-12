@@ -24,6 +24,7 @@ if (!file) {
 }
 const series = JSON.parse(fs.readFileSync(file, "utf8"));
 const slug = path.basename(file, ".json");
+const PREP = args.includes("--prep");
 const pick = args.includes("--episodes") ? args[args.indexOf("--episodes") + 1].split(",").map(Number) : null;
 const STATE = path.join(HERE, ".state");
 const WORK = path.join(STATE, args.includes("--flat") ? "film" : "film3d", slug);
@@ -578,10 +579,12 @@ for (const [i, ep] of series.episodes.entries()) {
   const need = ep.scenes.map((sc, j) => [e, j + 1, sc]);
   if (series.recap && e > 1) need.unshift([e - 1, series.episodes[e - 2].scenes.length, series.episodes[e - 2].scenes.at(-1)]);
   for (const [n, s, sc] of need) {
+    // --prep: get ahead while Cloudflare is out for the day: voices and scenery now, people later.
+    if (PREP && (sc.refs || []).length) { if (!fs.existsSync(wav(n, s))) await sceneVoice(sc, wav(n, s)); continue; }
     await paint(n, s, sc);
     if (!fs.existsSync(wav(n, s))) {
       await sceneVoice(sc, wav(n, s));
     }
   }
-  film(e, ep);
+  if (!PREP) film(e, ep);
 }

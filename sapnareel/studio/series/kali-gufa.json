@@ -1,0 +1,485 @@
+{
+ "series": "काली गुफा",
+ "about": "An original KahaniTV Studio horror with a heart: a young teacher returns to the Uttarakhand hill village where her little brother vanished into the forest cave twenty years ago. The village calls the woman in the cave a witch. She is the only one who has been saving the children. 6 episodes of about 2 minutes.",
+ "lang": "hi",
+ "voice": "ai-male",
+ "voice_speed": 0.92,
+ "pause": 1.8,
+ "recap": true,
+ "format": "vertical",
+ "style": "cinematic photoreal Indian horror film, 35mm, Uttarakhand Himalayan village in a dense deodar and pine forest, thick night fog, slate-roof stone houses, a dark cave mouth in the hillside, kerosene lantern light, cold blue moonlight, shallow depth of field, film grain",
+ "grade": "eq=contrast=1.1:saturation=0.82,colorbalance=rs=-0.03:bs=0.06",
+ "gemini_voice": "Charon",
+ "gemini_style": "Narrate in Hindi slowly and darkly, like a storyteller by a fire at midnight, with pauses",
+ "cast": {
+  "gauri": {
+   "look": "Gauri, 27, Indian woman, sharp brave eyes, long black hair in a plait, small nose stud, plain maroon woollen kurta with a grey Pahadi shawl",
+   "voice": "hf_alpha",
+   "voice_speed": 0.96,
+   "pitch": 1,
+   "gemini_voice": "Kore",
+   "gemini_style": "Speak in Hindi as a brave but frightened young woman"
+  },
+  "munni": {
+   "look": "Munni, 7, Indian Pahadi village girl, rosy cheeks, messy hair with a red woollen ribbon, big dark eyes, oversized green sweater",
+   "voice": "hf_alpha",
+   "voice_speed": 1.05,
+   "pitch": 1.14,
+   "gemini_voice": "Leda",
+   "gemini_style": "Speak in Hindi as a small innocent village girl, a little scared"
+  },
+  "gajendra": {
+   "look": "Pradhan Gajendra Negi, 60, Indian Pahadi village head, black Pahadi cap, thick grey moustache, red tilak, brown waistcoat over a white kurta, cold eyes behind a kind smile",
+   "voice": "hm_omega",
+   "voice_speed": 0.9,
+   "pitch": 0.9,
+   "gemini_voice": "Algenib",
+   "gemini_style": "Speak in Hindi as a calm village elder whose kindness hides menace"
+  },
+  "rehmat": {
+   "look": "Hari kaka, 70, Indian old Pahadi forest guard, white stubble, woollen cap, patched khaki coat, kerosene lantern and a wooden staff",
+   "voice": "hm_psi",
+   "voice_speed": 0.88,
+   "pitch": 0.92,
+   "gemini_voice": "Iapetus",
+   "gemini_style": "Speak in Hindi as a kind old forest guard carrying guilt"
+  },
+  "sharda": {
+   "look": "Sharda, 35, Indian woman ghost, long loose black hair, pale face with sad loving eyes, faded blue Pahadi ghagra and a old woollen shawl, soft silver glow, bare feet",
+   "voice": "hf_beta",
+   "voice_speed": 0.85,
+   "pitch": 0.96,
+   "gemini_voice": "Sulafat",
+   "gemini_style": "Speak in Hindi as a sad, loving mother's ghost, whispering"
+  },
+  "chhotu": {
+   "look": "Chhotu, 6, Indian boy ghost, short hair, oversized red sweater, gentle smile, faint glowing light around him",
+   "voice": "hf_alpha",
+   "voice_speed": 1.02,
+   "pitch": 1.18,
+   "gemini_voice": "Puck",
+   "gemini_style": "Speak in Hindi as a sweet little boy, softly"
+  }
+ },
+ "episodes": [
+  {
+   "title": "काली गुफा — वापसी",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
+   "scenes": [
+    {
+     "narration": "उत्तराखंड का धुंगा गाँव। देवदार के जंगलों में खोया हुआ। बीस साल बाद गौरी यहाँ लौटी थी, गाँव के स्कूल की नई टीचर बनकर। किसी को नहीं पता था कि वो इसी गाँव की बेटी है।",
+     "image_prompt": "a young Indian woman with a suitcase walking up a foggy mountain path toward a stone village in a deodar forest, slate roofs, dusk",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "गाँव के ऊपर, जंगल के बीच, पहाड़ में एक काली गुफा थी। प्रधान गजेंद्र नेगी ने मुस्कुराकर कहा, 'अँधेरा होने के बाद जंगल की तरफ़ मत जाना, मास्टरनी जी। ये गाँव का नियम है।'",
+     "image_prompt": "a dark cave mouth in a misty forested hillside above a village, a Pahadi village head in a black cap smiling beside a young woman, dusk",
+     "camera": "push-in",
+     "refs": [
+      "gajendra",
+      "gauri"
+     ],
+     "who": "gajendra",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "गौरी ने कुछ नहीं कहा। उसे याद था, इसी जंगल में उसका छोटा भाई छोटू आख़िरी बार दिखा था। और उसी रात माँ भी कभी नहीं लौटी।",
+     "image_prompt": "close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "स्कूल के पहले दिन, सबसे पीछे बैठी सात साल की मुन्नी ने उसका शॉल खींचा। 'दीदी, रात को जंगल से कोई लोरी गाता है। अम्मा कहती हैं, वो डायन है।'",
+     "image_prompt": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
+     "camera": "pan-right",
+     "refs": [
+      "munni",
+      "gauri"
+     ],
+     "who": "munni"
+    },
+    {
+     "narration": "उस रात गौरी की नींद एक आवाज़ से टूटी। बाहर, बहुत दूर, कोई औरत वही लोरी गा रही थी, जो माँ उसे सुलाते हुए गाती थी।",
+     "image_prompt": "a dark wooden room lit by moonlight through a small window, a woman sitting up in bed in fear, fog pressing on the glass",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "खिड़की के शीशे पर बाहर की तरफ़ से छोटे-छोटे हाथों के मिट्टी भरे निशान थे। और अंधेरे में किसी बच्चे ने धीरे से पुकारा, 'दीदी...' वो आवाज़ छोटू की थी।",
+     "image_prompt": "small muddy child handprints on the outside of a foggy window glass at night, a faint glow beyond, terrified woman inside",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "who": "chhotu",
+     "fx": [
+      "fog"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "काली गुफा — हर सात साल",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, slow heartbeat drum, eerie strings, whispering wind, a temple bell far away, no melody",
+   "scenes": [
+    {
+     "narration": "सुबह गौरी ने खुद को समझाया, ये सपना था। पर खिड़की के नीचे गीली मिट्टी में छोटे पैरों के निशान थे, जो सीधे जंगल की ओर जाते थे।",
+     "image_prompt": "morning in a misty mountain village, the woman kneeling under her window looking at small footprints in wet earth leading toward the forest",
+     "camera": "tilt-up",
+     "refs": [
+      "gauri"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
+     "image_prompt": "old dusty school register open on a wooden table, faded ink names, a woman's trembling finger stopping on one name, dust in a beam of light",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "fx": [
+      "dust"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "बूढ़े वन-रक्षक हरि काका ने रजिस्टर देखा तो उनका चेहरा पीला पड़ गया। 'ये पन्ने बंद ही रहने दो, बेटी। इस गाँव में जो सवाल पूछता है, वो जंगल में मिलता है।'",
+     "image_prompt": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor",
+     "camera": "pan-left",
+     "refs": [
+      "rehmat",
+      "gauri"
+     ],
+     "who": "rehmat"
+    },
+    {
+     "narration": "गौरी ने गिनती की। आज से ठीक नौ दिन बाद अमावस थी। और सात साल पूरे हो रहे थे।",
+     "image_prompt": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ]
+    },
+    {
+     "narration": "उस दोपहर मुन्नी बहुत चुप थी। उसने धीरे से बताया, 'जंगल वाली अम्मा सपने में आती हैं। कहती हैं, मुन्नी, अमावस से पहले गाँव छोड़ दे।'",
+     "image_prompt": "the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling to listen, foggy pine trees behind",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "gauri"
+     ],
+     "who": "munni"
+    },
+    {
+     "narration": "अगली सुबह गौरी ने क्लास का दरवाज़ा खोला, और उसकी साँस रुक गई। ब्लैकबोर्ड पर गीली मिट्टी से लिखा था, 'मुन्नी'। और उसके नीचे देवदार की एक सूखी टहनी रखी थी।",
+     "image_prompt": "a village classroom blackboard with a child's name written in wet dark mud, a dry deodar twig below it, the teacher frozen at the door",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "काली गुफा — अंधेरे में चेहरा",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, cave water drips, distorted flute, rising strings, no drums",
+   "scenes": [
+    {
+     "narration": "उस रात गौरी लालटेन लेकर गुफा की ओर चल पड़ी। पीछे-पीछे हरि काका, डरे हुए, पर उसे अकेला छोड़ नहीं पाए।",
+     "image_prompt": "a woman with a lantern climbing a foggy forest path at night toward a black cave mouth, an old forest guard following, tall dark pines",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "rehmat"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "गुफा के अंदर एक छोटा सा तालाब था, बिल्कुल शांत। गौरी झुकी। पानी में उसका अपना चेहरा था... और फिर धीरे-धीरे, वो चेहरा बदल गया। खुले बाल, उदास आँखें। माँ का चेहरा।",
+     "image_prompt": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "sharda"
+     ]
+    },
+    {
+     "narration": "अचानक अंधेरे से दो ठंडे हाथ निकले और गौरी की कलाई जकड़ ली। वो चीखी। कोई उसे गुफा के और अंदर खींच रहा था।",
+     "image_prompt": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ]
+    },
+    {
+     "narration": "हरि काका ने पूरी ताक़त से उसे पीछे खींचा। बाहर पहुँचकर वो हाँफते हुए बोले, 'वो तुम्हारी माँ शारदा थी। जिस रात छोटू गया, उसी रात वो भी इसी गुफा में गई थी, और कभी नहीं लौटी।'",
+     "image_prompt": "the old forest guard pulling the woman out of the cave mouth, both gasping, lantern light on fog, fear on their faces",
+     "camera": "pan-left",
+     "refs": [
+      "rehmat",
+      "gauri"
+     ],
+     "who": "rehmat"
+    },
+    {
+     "narration": "गौरी काँप रही थी। 'तो गाँव वाले सही कहते हैं? मेरी माँ... डायन बन गईं? वो बच्चों को ले जाती हैं?' हरि काका ने नज़रें झुका लीं। कुछ नहीं बोले।",
+     "image_prompt": "the woman shivering on a rock outside the cave, asking with tears, the old man looking down in guilt, dark foggy night",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "rehmat"
+     ],
+     "who": "gauri",
+     "mood": "dukh"
+    },
+    {
+     "narration": "तभी गाँव से एक औरत की चीख गूँजी। 'मेरी मुन्नी! मुन्नी अपने बिस्तर में नहीं है!'",
+     "image_prompt": "village women with lanterns running through a foggy stone lane at night, a mother screaming, dogs barking",
+     "camera": "push-in",
+     "fx": [
+      "fog"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "काली गुफा — अम्मा ने बचाया",
+   "mood": "horror",
+   "music": "Himalayan horror score turning tender, soft flute over low drones, a sad lullaby hum, slow",
+   "scenes": [
+    {
+     "narration": "पूरा गाँव लालटेनें लिए ढूँढ रहा था। पर गौरी का दिल कह रहा था, मुन्नी वहीं है, जहाँ कोई जाने की हिम्मत नहीं करता।",
+     "image_prompt": "a line of villagers with lanterns searching a foggy mountain village, the teacher running the other way up toward the forest cave",
+     "camera": "pan-right",
+     "refs": [
+      "gauri"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "गुफा के मुहाने पर, एक बड़े पत्थर के पास, मुन्नी सो रही थी। सुरक्षित। और उसके ऊपर एक पुराना ऊनी शॉल था, ओस से भीगा हुआ।",
+     "image_prompt": "the little girl asleep beside a large rock at a cave mouth, covered with an old woollen shawl wet with dew, gentle moonlight, peaceful",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "गौरी ने उसे गोद में उठाया तो मुन्नी ने आँखें खोलीं। 'दीदी, कोई मुझे गुफा के अंदर ले जा रहा था। जंगल वाली अम्मा ने मुझे बचा लिया।'",
+     "image_prompt": "the teacher lifting the sleepy girl in her arms, the girl whispering, a faint glowing woman fading into the cave behind them",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "who": "munni",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "गौरी ने शॉल को छुआ। किनारे पर टूटे धागों से एक नाम कढ़ा था, शारदा। माँ ये शॉल हर सर्दी ओढ़ती थीं।",
+     "image_prompt": "close-up of trembling hands holding an old woollen shawl with a faded embroidered name, a tear falling on it",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "पर सुबह प्रधान के आदमी आए और मुन्नी को ले गए। 'बच्ची को हमारे घर रखेंगे, सुरक्षित।' जाते हुए मुन्नी ने पीछे मुड़कर गौरी को देखा। उसकी आँखों में डर था।",
+     "image_prompt": "men in Pahadi caps taking the little girl away by the hand toward a big old stone house, she looks back with fear at the teacher",
+     "camera": "pan-left",
+     "refs": [
+      "munni",
+      "gauri",
+      "gajendra"
+     ],
+     "who": "gajendra"
+    },
+    {
+     "narration": "उस शाम हरि काका रोते हुए आए। 'बेटी, सच सुनो। बच्चों को गुफा नहीं ले जाती। हर अमावस, प्रधान उन्हें गुफा में बलि चढ़ाता है, ताकि उसकी खदान का सोना कभी ख़त्म न हो। और आज अमावस है।'",
+     "image_prompt": "the old forest guard crying, confessing to the teacher in a dim wooden room, a black moonless sky through the window",
+     "camera": "push-in",
+     "refs": [
+      "rehmat",
+      "gauri"
+     ],
+     "who": "rehmat",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "काली गुफा — अमावस की रात",
+   "mood": "horror",
+   "music": "intense Himalayan horror ritual score, heavy dhol and damau drums, chanting, low drones, rising terror",
+   "scenes": [
+    {
+     "narration": "आधी रात। गुफा के बाहर मशालें जल रही थीं। लाल कपड़ों में सजी मुन्नी को प्रधान गुफा के अंदर ले जा रहा था।",
+     "image_prompt": "midnight ritual at a cave mouth in a foggy forest, burning torches, chanting men, the little girl in red led into the cave by the village head",
+     "camera": "push-in",
+     "refs": [
+      "gajendra",
+      "munni"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "गौरी भीड़ को चीरती हुई पहुँची। 'रुक जाइए! ये बच्ची है, बलि नहीं!' प्रधान हँसा। 'बीस साल पहले तेरी माँ ने भी यही कहा था।'",
+     "image_prompt": "the teacher pushing through a crowd with torches, shouting at the village head, his cruel smile in firelight",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "gajendra"
+     ],
+     "who": [
+      "gauri",
+      "gajendra"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "'उसने छोटू को बचाने की कोशिश की थी। तो हमने उसे भी गुफा में बंद कर दिया। तब से वो जंगल में भटकती है, और गाँव वालों को डराती है। डायन।'",
+     "image_prompt": "the village head confessing coldly by torchlight, a flashback image of a woman in blue being pushed into a dark cave",
+     "camera": "push-in",
+     "refs": [
+      "gajendra"
+     ],
+     "who": "gajendra",
+     "mood": "gussa"
+    },
+    {
+     "narration": "गौरी की आँखें जल उठीं। उसकी माँ डायन नहीं थी। वो बीस साल से इस आदमी से बच्चों को बचा रही थी।",
+     "image_prompt": "the teacher's face lit by fire, tears turning to fury, the dark cave behind her breathing out cold fog",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "इससे पहले कि कोई रोकता, प्रधान ने मुन्नी को गुफा के गहरे गड्ढे की ओर धकेल दिया। गौरी ने एक पल नहीं सोचा। वो भी उसके पीछे कूद गई।",
+     "image_prompt": "inside a cave, the little girl falling toward a deep dark pit, the teacher leaping after her, torchlight above, horror",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "gauri",
+      "gajendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "नीचे घुप अंधेरा था। फिर दूर, छोटी-छोटी रोशनियाँ दिखीं, जुगनुओं जैसी। एक के बाद एक। और उनमें से एक रोशनी मुड़ी... वो छोटू था।",
+     "image_prompt": "deep underground cave darkness, many small glowing lights like fireflies floating, one turning into the soft glowing face of a small boy",
+     "camera": "push-in",
+     "refs": [
+      "chhotu"
+     ],
+     "mood": "dukh"
+    }
+   ]
+  },
+  {
+   "title": "काली गुफा — आज़ादी",
+   "mood": "horror",
+   "music": "emotional Indian score after horror, soft bansuri and sarangi, gentle strings, hopeful and heartbreaking, slow",
+   "scenes": [
+    {
+     "narration": "ठंडे हाथों ने गौरी और मुन्नी को गिरने से पहले थाम लिया। पर इस बार वो हाथ डराने वाले नहीं थे। वो माँ के हाथ थे।",
+     "image_prompt": "inside a dark cave, a glowing ghostly mother catching a woman and a little girl in mid-air, gentle and loving silver light",
+     "camera": "tilt-up",
+     "refs": [
+      "sharda",
+      "gauri",
+      "munni"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "गुफा से ठंडी हवा का एक तूफ़ान उठा। मशालें बुझ गईं। और भीड़ ने देखा, गुफा के मुहाने पर रोशनी के छोटे-छोटे बच्चे खड़े थे। प्रधान घुटनों पर गिर पड़ा।",
+     "image_prompt": "many small ghostly glowing children standing at a cave mouth, torches blown out, the village head fallen on his knees in terror, fog",
+     "camera": "pan-right",
+     "refs": [
+      "gajendra"
+     ],
+     "fx": [
+      "fog"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "काँपते हुए उसने सबके सामने सब कबूल कर लिया। हरि काका ने भी बीस साल बाद गवाही दी। सुबह होने से पहले, पुलिस गजेंद्र नेगी को ले जा चुकी थी।",
+     "image_prompt": "dawn in the mountain village, a police jeep, the village head led away in handcuffs, the old forest guard and villagers watching",
+     "camera": "pan-left",
+     "refs": [
+      "gajendra"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "गुफा के बाहर बैठी गौरी के पास छोटू आया। 'दीदी, मैं डरा नहीं था। अम्मा हमेशा साथ थीं।' गौरी ने उसे छूना चाहा। उसका हाथ रोशनी के पार निकल गया।",
+     "image_prompt": "a glowing small boy ghost sitting beside his weeping elder sister outside a cave, her hand passing through his light, first light of dawn over mountains",
+     "camera": "push-in",
+     "refs": [
+      "chhotu",
+      "gauri"
+     ],
+     "who": "chhotu",
+     "mood": "dukh"
+    },
+    {
+     "narration": "माँ उसके सामने थी, पहली बार बिना डर के। 'उस रात मैं तुझे बस दिखाना चाहती थी कि बच्चे कहाँ हैं। तूने मेरा नाम साफ़ कर दिया, मेरी गौरी। अब हम सब आज़ाद हैं।' और सारी रोशनियाँ आसमान की ओर उठ गईं।",
+     "image_prompt": "the ghostly mother smiling with love at her daughter, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful",
+     "camera": "tilt-up",
+     "refs": [
+      "sharda",
+      "gauri"
+     ],
+     "who": "sharda",
+     "mood": "dukh"
+    },
+    {
+     "narration": "उस दिन के बाद जंगल से कभी डर नहीं आया। गौरी गाँव में ही रुक गई। और अब शाम को देवदार के जंगल से लोरी नहीं, बच्चों के हँसने की आवाज़ आती है।",
+     "image_prompt": "children laughing and playing in a sunny deodar forest meadow in golden evening light, the teacher smiling with the little girl holding her hand, snow peaks behind",
+     "camera": "pan-right",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "khushi"
+    }
+   ]
+  }
+ ]
+}

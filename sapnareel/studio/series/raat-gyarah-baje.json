@@ -12,8 +12,8 @@
  "gemini_voice": "Aoede",
  "gemini_style": "Narrate in Hindi softly and warmly, like a late-night love story told close to the listener",
  "cast": {
-  "aarav": {
-   "look": "Aarav, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket, headphones around his neck",
+  "ishaan": {
+   "look": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket, headphones around his neck",
    "voice": "hm_psi",
    "voice_speed": 0.96,
    "pitch": 1,
@@ -52,11 +52,11 @@
    "music": "romantic Indian night music, soft piano and sitar, gentle rain, slow and longing, a hint of mystery",
    "scenes": [
     {
-     "narration": "लखनऊ, रात के ग्यारह बजे। रेडियो पर आरव की आवाज़ गूँजती थी, 'रात की बातें'। आधा शहर उसे सुनकर सोता था। पर आरव खुद, दो साल से ठीक से सो नहीं पाया था।",
+     "narration": "लखनऊ, रात के ग्यारह बजे। रेडियो पर ईशान की आवाज़ गूँजती थी, 'रात की बातें'। आधा शहर उसे सुनकर सोता था। पर ईशान खुद, दो साल से ठीक से सो नहीं पाया था।",
      "image_prompt": "a young man with headphones speaking into a microphone in a dim radio studio, red ON AIR light glowing, rain on the window, Lucknow city lights",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "fx": [
       "rain"
@@ -67,29 +67,29 @@
      "image_prompt": "the man touching a thin scar above his eyebrow, looking at his reflection in the dark studio glass, melancholy",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "mood": "dukh"
     },
     {
-     "narration": "उस रात एक कॉल आया। एक लड़की की धीमी आवाज़। 'आरव, आज गोमती पुल से चाँद कैसा दिख रहा है? तुमने वादा किया था, हर रात मुझे बताओगे।'",
+     "narration": "उस रात एक कॉल आया। एक लड़की की धीमी आवाज़। 'ईशान, आज गोमती पुल से चाँद कैसा दिख रहा है? तुमने वादा किया था, हर रात मुझे बताओगे।'",
      "image_prompt": "close-up of a glowing phone line light on a radio console, the host freezing with headphones on, a soft silhouette of a woman by a window far away",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "who": "naina",
      "mood": "pyaar"
     },
     {
-     "narration": "आरव ठिठक गया। 'माफ़ कीजिए, आपका नाम?' कुछ पल ख़ामोशी रही। फिर वो बोली, 'चाँदनी... तुम मुझे यही बुलाते थे।' और लाइन कट गई।",
+     "narration": "ईशान ठिठक गया। 'माफ़ कीजिए, आपका नाम?' कुछ पल ख़ामोशी रही। फिर वो बोली, 'चाँदनी... तुम मुझे यही बुलाते थे।' और लाइन कट गई।",
      "image_prompt": "the host leaning into the microphone, confused and moved, the phone light going dark, rain streaks",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "who": [
-      "aarav",
+      "ishaan",
       "naina"
      ]
     },
@@ -99,16 +99,16 @@
      "camera": "pan-right",
      "refs": [
       "kunal",
-      "aarav"
+      "ishaan"
      ],
      "who": "kunal"
     },
     {
-     "narration": "अगली रात, ठीक ग्यारह बजे, फिर कॉल आया। इस बार चाँदनी ने कुछ नहीं कहा। बस एक धुन गुनगुनाई। वही धुन, जो आरव हर रात नींद में गुनगुनाता था, बिना जाने कि वो कहाँ से आई।",
+     "narration": "अगली रात, ठीक ग्यारह बजे, फिर कॉल आया। इस बार चाँदनी ने कुछ नहीं कहा। बस एक धुन गुनगुनाई। वही धुन, जो ईशान हर रात नींद में गुनगुनाता था, बिना जाने कि वो कहाँ से आई।",
      "image_prompt": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window",
      "camera": "push-in",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ],
      "mood": "pyaar"
@@ -121,52 +121,52 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "आरव उस बंद मकान तक पहुँचा। जंग लगा ताला, धूल भरी सीढ़ियाँ। पर ऊपर की एक खिड़की पर किसी ने बड़ा सा चाँद पेंट किया था।",
+     "narration": "ईशान उस बंद मकान तक पहुँचा। जंग लगा ताला, धूल भरी सीढ़ियाँ। पर ऊपर की एक खिड़की पर किसी ने बड़ा सा चाँद पेंट किया था।",
      "image_prompt": "an old shut Lucknow house in a narrow lane at dusk, a man looking up at an upstairs window with a big painted moon, warm street lamp",
      "camera": "tilt-up",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "fx": [
       "dust"
      ]
     },
     {
-     "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' आरव का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
+     "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' ईशान का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
      "image_prompt": "close-up of handwriting on an old wall under a painted moon window, a man's fingers tracing the letters, shock on his face",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "mood": "pyaar"
     },
     {
      "narration": "घर लौटा तो माँ के सामने उसने वो पंक्ति दोहराई। माँ के हाथ से चाय का कप छूट गया। 'कहाँ सुना तुमने ये?' और फिर बिना जवाब सुने, वो कमरे में चली गईं।",
      "image_prompt": "an elderly mother dropping a tea cup in a warm home kitchen, her son staring, broken cup on the floor",
-     "camera": "shake",
+     "camera": "push-in",
      "refs": [
       "maa",
-      "aarav"
+      "ishaan"
      ],
      "who": "maa"
     },
     {
-     "narration": "उसी रात कुणाल घर आया। 'आरव, ये कोई तुम्हारे साथ खेल रहा है। तुम्हारी हालत ठीक नहीं है। उन कॉल्स को भूल जाओ।' उसकी आवाज़ में फ़िक्र थी, पर आँखों में कुछ और।",
+     "narration": "उसी रात कुणाल घर आया। 'ईशान, ये कोई तुम्हारे साथ खेल रहा है। तुम्हारी हालत ठीक नहीं है। उन कॉल्स को भूल जाओ।' उसकी आवाज़ में फ़िक्र थी, पर आँखों में कुछ और।",
      "image_prompt": "the friend in a blazer gripping the host's shoulder in a living room, concerned voice, cold calculating eyes in lamp light",
      "camera": "push-in",
      "refs": [
       "kunal",
-      "aarav"
+      "ishaan"
      ],
      "who": "kunal"
     },
     {
-     "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। आरव सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
+     "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। ईशान सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
      "image_prompt": "a woman in a mustard yellow dupatta watching from a cafe window across a busy Lucknow street, the man crossing toward her, she vanishes",
      "camera": "pan-right",
      "refs": [
       "naina",
-      "aarav"
+      "ishaan"
      ]
     },
     {
@@ -174,7 +174,7 @@
      "image_prompt": "an old cinema ticket with two seats on a cafe table, handwriting on the back, a cup of tea still steaming",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "mood": "pyaar"
     }
@@ -190,17 +190,17 @@
      "image_prompt": "the host listening on air with a hopeful smile, the red ON AIR light, a woman's silhouette on a phone in rain",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "who": "naina",
      "mood": "pyaar"
     },
     {
-     "narration": "आरव घंटों गोमती किनारे बैठा रहा। सूरज डूब गया, बारिश शुरू हो गई। चाँदनी नहीं आई।",
+     "narration": "ईशान घंटों गोमती किनारे बैठा रहा। सूरज डूब गया, बारिश शुरू हो गई। चाँदनी नहीं आई।",
      "image_prompt": "a lonely man on the Gomti riverside steps at sunset turning to rain, waiting, city lights reflecting on water",
      "camera": "zoom-out",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "fx": [
       "rain"
@@ -212,7 +212,7 @@
      "image_prompt": "a wet folded note stuck on a motorbike handle under a street lamp in rain, the man reading it in shock",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "fx": [
       "rain"
@@ -221,9 +221,9 @@
     {
      "narration": "घर लौटते हुए ढलान पर उसने ब्रेक दबाया। कुछ नहीं हुआ। बाइक तेज़ होती गई, और सामने से एक ट्रक आ रहा था।",
      "image_prompt": "a motorbike speeding down a wet slope at night, headlights of a truck ahead, the rider's terrified face, rain",
-     "camera": "shake",
+     "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "fx": [
       "rain"
@@ -235,7 +235,7 @@
      "image_prompt": "a man lying injured on a wet roadside, blurred vision, a woman in a yellow dupatta running toward him under street lights",
      "camera": "push-in",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ],
      "fx": [
@@ -247,7 +247,7 @@
      "image_prompt": "a hospital room, the bandaged man waking up, a police officer holding a cut brake wire, cold blue light",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ]
     }
    ]
@@ -258,22 +258,22 @@
    "music": "emotional romantic Indian music, soft sitar and bansuri, tender strings, heartbreaking and warm",
    "scenes": [
     {
-     "narration": "अस्पताल में एक नई नाइट नर्स आई थी, बहुत ख़ामोश। पर वो जानती थी कि आरव को अस्पताल की चाय पसंद नहीं। वो जानती थी कि वो दाईं करवट नहीं सो पाता।",
+     "narration": "अस्पताल में एक नई नाइट नर्स आई थी, बहुत ख़ामोश। पर वो जानती थी कि ईशान को अस्पताल की चाय पसंद नहीं। वो जानती थी कि वो दाईं करवट नहीं सो पाता।",
      "image_prompt": "a gentle nurse in a hospital at night adjusting the patient's pillow, soft lamp light, he watches her curiously",
      "camera": "push-in",
      "refs": [
       "naina",
-      "aarav"
+      "ishaan"
      ],
      "mood": "pyaar"
     },
     {
-     "narration": "आधी रात को उसने धीरे से कहा, 'सो जाओ, आरव। चाँद आज बहुत सुंदर है।' आरव की आँखें खुल गईं। वो आवाज़ चाँदनी की थी।",
+     "narration": "आधी रात को उसने धीरे से कहा, 'सो जाओ, ईशान। चाँद आज बहुत सुंदर है।' ईशान की आँखें खुल गईं। वो आवाज़ चाँदनी की थी।",
      "image_prompt": "the nurse whispering by the bed, moonlight through hospital window, the man's eyes opening wide in recognition",
      "camera": "push-in",
      "refs": [
       "naina",
-      "aarav"
+      "ishaan"
      ],
      "who": "naina",
      "mood": "pyaar"
@@ -284,9 +284,9 @@
      "camera": "pan-left",
      "refs": [
       "naina",
-      "aarav"
+      "ishaan"
      ],
-     "who": "aarav",
+     "who": "ishaan",
      "mood": "dukh"
     },
     {
@@ -295,28 +295,28 @@
      "camera": "push-in",
      "refs": [
       "maa",
-      "aarav"
+      "ishaan"
      ],
      "who": "maa",
      "mood": "dukh"
     },
     {
-     "narration": "आरव ने तस्वीर देखी। शादी का जोड़ा, और वो हँसती हुई लड़की। उसे कुछ याद नहीं आया। पर दिल ने उसे पहचान लिया।",
+     "narration": "ईशान ने तस्वीर देखी। शादी का जोड़ा, और वो हँसती हुई लड़की। उसे कुछ याद नहीं आया। पर दिल ने उसे पहचान लिया।",
      "image_prompt": "close-up of a wedding photo, a laughing bride and groom, the man's tear falling on it, warm light",
      "camera": "push-in",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ],
      "mood": "pyaar"
     },
     {
-     "narration": "उसी रात, आरव ने कुणाल के फ़ोन पर एक मैसेज चमकते देखा। 'पिछली बार बच गया। इस बार काम पूरा करना।'",
+     "narration": "उसी रात, ईशान ने कुणाल के फ़ोन पर एक मैसेज चमकते देखा। 'पिछली बार बच गया। इस बार काम पूरा करना।'",
      "image_prompt": "a phone screen glowing in the dark with a threatening message, the friend's hand reaching for it, the host watching from the bed",
      "camera": "push-in",
      "refs": [
       "kunal",
-      "aarav"
+      "ishaan"
      ],
      "mood": "dar"
     }
@@ -333,7 +333,7 @@
      "camera": "push-in",
      "refs": [
       "naina",
-      "aarav"
+      "ishaan"
      ],
      "mood": "pyaar"
     },
@@ -360,14 +360,14 @@
      "mood": "dukh"
     },
     {
-     "narration": "आरव ने उसका हाथ थामा। 'मुझे हमारी कहानी याद नहीं, नैना। पर दो साल में पहली बार, तुम्हारी आवाज़ सुनकर मुझे नींद आई। अब मेरी बारी है, तुम्हें बचाने की।'",
+     "narration": "ईशान ने उसका हाथ थामा। 'मुझे हमारी कहानी याद नहीं, नैना। पर दो साल में पहली बार, तुम्हारी आवाज़ सुनकर मुझे नींद आई। अब मेरी बारी है, तुम्हें बचाने की।'",
      "image_prompt": "the man holding the woman's hands by candlelight under the painted moon, determined and tender",
      "camera": "push-in",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ],
-     "who": "aarav",
+     "who": "ishaan",
      "mood": "pyaar"
     },
     {
@@ -375,16 +375,16 @@
      "image_prompt": "the couple planning by a table with a small radio, a map of the station, the moon window glowing",
      "camera": "pan-right",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ]
     },
     {
-     "narration": "पर शो से एक घंटा पहले, नैना का फ़ोन बंद हो गया। और आरव के फ़ोन पर एक तस्वीर आई। रस्सियों से बँधी नैना। नीचे लिखा था, 'शो कैंसिल करो।'",
+     "narration": "पर शो से एक घंटा पहले, नैना का फ़ोन बंद हो गया। और ईशान के फ़ोन पर एक तस्वीर आई। रस्सियों से बँधी नैना। नीचे लिखा था, 'शो कैंसिल करो।'",
      "image_prompt": "a phone screen showing a photo of the tied-up woman in a dark room, the man's horrified face in the radio station corridor",
-     "camera": "shake",
+     "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
      "mood": "dar"
     }
@@ -396,13 +396,13 @@
    "music": "romantic Indian finale music, soft sitar, bansuri and warm strings rising, hopeful, heart-touching, gentle",
    "scenes": [
     {
-     "narration": "रात ग्यारह बजे। लाल बत्ती जली, 'ऑन एयर'। आरव ने गहरी साँस ली और माइक से कहा, 'आज की रात, एक दोस्त की कहानी।'",
+     "narration": "रात ग्यारह बजे। लाल बत्ती जली, 'ऑन एयर'। ईशान ने गहरी साँस ली और माइक से कहा, 'आज की रात, एक दोस्त की कहानी।'",
      "image_prompt": "the host at the microphone, red ON AIR light glowing, determined face, rain on the studio glass",
      "camera": "push-in",
      "refs": [
-      "aarav"
+      "ishaan"
      ],
-     "who": "aarav",
+     "who": "ishaan",
      "fx": [
       "rain"
      ]
@@ -415,7 +415,7 @@
       "kunal"
      ],
      "who": [
-      "aarav",
+      "ishaan",
       "kunal"
      ],
      "mood": "gussa"
@@ -429,35 +429,35 @@
      ]
     },
     {
-     "narration": "कॉल ट्रेस हुआ। पुलिस और आरव चाँद वाली खिड़की वाले घर पहुँचे। कुणाल पकड़ा गया। और अंधेरे कमरे में, नैना ज़िंदा थी।",
+     "narration": "कॉल ट्रेस हुआ। पुलिस और ईशान चाँद वाली खिड़की वाले घर पहुँचे। कुणाल पकड़ा गया। और अंधेरे कमरे में, नैना ज़िंदा थी।",
      "image_prompt": "police arresting the villain in the old house, the man rushing to untie the woman in a dark room lit by the painted moon window",
-     "camera": "shake",
+     "camera": "push-in",
      "refs": [
       "kunal",
       "naina",
-      "aarav"
+      "ishaan"
      ],
      "mood": "dar"
     },
     {
-     "narration": "आरव ने उसे गले लगाया। नैना ने काँपती आवाज़ में वही धुन गुनगुनाई। और अचानक आरव ने अगली पंक्ति पूरी कर दी। एक-एक करके, सारी यादें लौट आईं।",
+     "narration": "ईशान ने उसे गले लगाया। नैना ने काँपती आवाज़ में वही धुन गुनगुनाई। और अचानक ईशान ने अगली पंक्ति पूरी कर दी। एक-एक करके, सारी यादें लौट आईं।",
      "image_prompt": "the couple embracing in moonlight, the woman humming, the man's eyes filling with memories, soft glowing light",
      "camera": "push-in",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ],
      "mood": "pyaar"
     },
     {
-     "narration": "उस रात गोमती पुल पर, आरव ने उसका हाथ थामकर कहा, 'चाँदनी, आज चाँद बहुत सुंदर दिख रहा है।' नैना हँस पड़ी। वादा पूरा हो गया था।",
+     "narration": "उस रात गोमती पुल पर, ईशान ने उसका हाथ थामकर कहा, 'चाँदनी, आज चाँद बहुत सुंदर दिख रहा है।' नैना हँस पड़ी। वादा पूरा हो गया था।",
      "image_prompt": "a couple holding hands on the Gomti bridge at night under a big full moon, city lights reflecting on the river, happy tears",
      "camera": "zoom-out",
      "refs": [
-      "aarav",
+      "ishaan",
       "naina"
      ],
-     "who": "aarav",
+     "who": "ishaan",
      "mood": "pyaar"
     }
    ]
