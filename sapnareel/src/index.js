@@ -112,7 +112,7 @@ export default {
       await ensureSchema(rawEnv);
       const env = await withSettings(rawEnv);
       console.log("drive backup:", JSON.stringify(await backup(env)));
-      console.log("move to drive:", JSON.stringify(await moveMediaToDrive(env, 40).catch((e) => ({ error: e.message }))));
+      console.log("move to drive:", JSON.stringify(await moveMediaToDrive(env, 8).catch((e) => ({ error: e.message })))); // the studio's flush moves the rest
     })());
   },
 };
@@ -587,7 +587,12 @@ async function studioImportStep(request, env) {
   if (!env.STUDIO_KEY || !sameText(given, env.STUDIO_KEY)) throw httpError(403, "Not allowed.");
   let { story_id: id } = await readJson(request).catch(() => ({}));
   if (!id) id = (await env.DB.prepare("SELECT story_id FROM video_imports ORDER BY rowid LIMIT 1").first())?.story_id;
-  if (!id) return json({ done: true, left: 0 });
+  if (!id) {
+    // No video waiting: the pictures and narration still in the database go to Drive, a few per call
+    // (each file is several database queries, and one call may make only so many).
+    const m = await moveMediaToDrive(env, 6);
+    return json({ done: !m.left, left: m.left || 0, media_moved: m.moved });
+  }
   const { importVideoStep } = await import("./video.js");
   const r = await importVideoStep(env, id);
   const left = (await env.DB.prepare("SELECT COUNT(*) AS n FROM video_imports").first())?.n || 0;

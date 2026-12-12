@@ -9,7 +9,7 @@
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
-import { state, api, app, esc, mediaUrl, view } from "/lib.js";
+import { state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
 import { groupSeries, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
@@ -349,7 +349,7 @@ function poster(s, opts = {}) {
       <div class="pwrap">
         ${opts.rank ? `<span class="rank" aria-hidden="true">${opts.rank}</span>` : ""}
         <div class="thumb">
-          <img src="${mediaUrl(s.cover_key)}" alt="" loading="lazy" decoding="async">
+          <img src="${thumbUrl(s.cover_key)}" alt="" loading="lazy" decoding="async">
           ${fresh ? `<span class="badge">New</span>` : ""}
           ${opts.progress ? `<span class="cw-track"><i class="cw" style="width:${Math.max(4, Math.round(p * 100))}%"></i></span>` : ""}
         </div>

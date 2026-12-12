@@ -9,6 +9,8 @@ export const state = {
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const mediaUrl = (key) => `/media/${key.split("/").map(encodeURIComponent).join("/")}`;
+/** A small copy of a cover for posters and lists (about 25 KB instead of 120 KB); the server falls back to the full one. */
+export const thumbUrl = (key) => mediaUrl(/\.webp$/.test(key) ? key.replace(/\.webp$/, "-s.webp") : key);
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export const app = () => document.getElementById("app");

@@ -5,7 +5,7 @@
       --owner 2 --video
 
 For each episode: a story row (series_id = episode 1's id), its scenes with a light WebP picture and
-Opus narration saved in the app's media table, and, with --video, the episode film (.state/<slug>-episode-N.mp4,
+Opus narration saved in the app's media table (plus a small cover copy, <cover>-s.webp, for posters), and, with --video, the episode film (.state/<slug>-episode-N.mp4,
 made smaller) in 512 KiB pieces in video_parts, so the admin page's "Import studio videos" button moves it into Google Drive.
 Running it again for an episode updates that episode (same story id), so a re-made video can be imported again.
 """
@@ -35,6 +35,13 @@ def q(sql, params=()):
     if not out.get("success"):
         raise SystemExit(f"D1: {out.get('errors')}")
     return out["result"][0]["results"]
+
+
+THUMB_W = 360
+
+
+def thumb_key(cover_key):
+    return cover_key[:-len(".webp")] + "-s.webp"
 
 
 def ff(*args):
@@ -88,6 +95,9 @@ def main():
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
             put_media(aud_key, f"{tmp}/a.ogg", "audio/ogg")
             scenes.append((i, sc["narration"], sc["image_prompt"], sc.get("camera", "zoom-in"), img_key, aud_key))
+        # A small copy of the cover for posters and episode lists (the app asks for <cover>-s.webp).
+        ff("-i", os.path.join(pics, f"e{e}-s1.jpg"), "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
+        put_media(thumb_key(scenes[0][4]), f"{tmp}/t.webp", "image/webp")
         q("DELETE FROM scenes WHERE story_id = ?", (sid,))
         q(
             """INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood, status, cover_key, series_id, episode, format, created_at)
@@ -112,4 +122,5 @@ def main():
         print(f"episode {e}: story {sid}")
 
 
-main()
+if __name__ == "__main__":
+    main()

@@ -4,7 +4,7 @@
 //   - speed 0.75x-2x · seek bar you can drag · picture-in-picture · full screen · lock-screen controls
 //   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
-import { state, api, app, esc, mediaUrl, view } from "/lib.js";
+import { state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
@@ -274,7 +274,7 @@ function feedView(first, c0, extra) {
     <section class="ep-feed" id="ep-feed" aria-label="${esc(first.series_title)}. Swipe up for the next episode.">
       ${eps.map((e) => `
         <article class="ep-slide ${c0.vertical ? "" : "wide"}" data-id="${e.id}">
-          <div class="ep-cover" data-bg="${e.cover_key ? mediaUrl(e.cover_key) : ""}"></div>
+          <div class="ep-cover" data-bg="${e.cover_key ? thumbUrl(e.cover_key) : ""}"></div>
           ${LOGO_MARK}
           <a class="pl-icon ep-back" href="#/" aria-label="Back">${ico("back", 22)}</a>
           <div class="ep-cap"><strong>${esc(first.series_title)}</strong><span>Episode ${e.episode}${epName(e.title, first.series_title) ? ` · ${esc(epName(e.title, first.series_title))}` : ""}</span></div>
@@ -577,7 +577,7 @@ function playerShell(story, pl, ctl, { next, isOwner, eps, goNext: feedNext, onP
       endEl.innerHTML = `
         <p class="end-kicker">Up next</p>
         <a class="end-next" href="#/watch/${next.id}">
-          <span class="end-thumb" style="background-image:url('${next.cover_key ? mediaUrl(next.cover_key) : ""}')"></span>
+          <span class="end-thumb" style="background-image:url('${next.cover_key ? thumbUrl(next.cover_key) : ""}')"></span>
           <span><strong>EP ${next.episode}</strong><br>${esc(next.title)}</span>
         </a>
         <div class="end-actions">
