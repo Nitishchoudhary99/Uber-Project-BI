@@ -83,6 +83,9 @@ def main():
     video = "--video" in args
     if video:
         args.remove("--video")
+    cover_only = "--cover-only" in args
+    if cover_only:
+        args.remove("--cover-only")
     eps = [int(a) for a in args]
     series = json.load(open(file))
     slug = os.path.splitext(os.path.basename(file))[0]
@@ -92,6 +95,17 @@ def main():
     ids = json.load(open(ids_file)) if os.path.exists(ids_file) else {}
     now = int(time.time())
     tmp = tempfile.mkdtemp()
+    if cover_only:
+        # Just the poster as episode 1's cover, nothing else touched.
+        sid = ids["1"]
+        key = f"{sid}/poster-{uuid.uuid4().hex[:6]}.webp"
+        ff("-i", os.path.join(pics, "poster.jpg"), "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/c.webp")
+        ff("-i", os.path.join(pics, "poster.jpg"), "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
+        put_media(key, f"{tmp}/c.webp", "image/webp")
+        put_media(thumb_key(key), f"{tmp}/t.webp", "image/webp")
+        q("UPDATE stories SET cover_key = ? WHERE id = ?", (key, sid))
+        print(f"poster: {key}")
+        return
     for e in eps:
         ep = series["episodes"][e - 1]
         sid = ids.setdefault(str(e), str(uuid.uuid4()))
