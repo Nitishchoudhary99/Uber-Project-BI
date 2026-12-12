@@ -242,7 +242,58 @@ const AMBIENCE = {
   rain: { input: "anoisesrc=c=pink:a=0.5:r=48000", filter: "highpass=f=500,lowpass=f=9000,volume=0.22,aecho=0.6:0.4:60:0.2" },
   fog: { input: "anoisesrc=c=brown:a=0.9:r=48000", filter: "bandpass=f=420:w=380,tremolo=f=0.12:d=0.7,volume=0.35" },
   dust: { input: "anoisesrc=c=brown:a=0.5:r=48000", filter: "lowpass=f=260,volume=0.12" },
+  // Heard from the narration as well as fx: night insects, wind, a crowd.
+  night: { input: "aevalsrc='0.5*sin(2*PI*4300*t)*gt(sin(2*PI*28*t),0.2)*gt(sin(2*PI*0.6*t+sin(2*PI*0.13*t)),0.1)|0.5*sin(2*PI*4100*t)*gt(sin(2*PI*31*t+1),0.2)*gt(sin(2*PI*0.5*t+2),0.1)':s=48000", filter: "highpass=f=2500,volume=0.05" },
+  wind: { input: "anoisesrc=c=pink:a=0.6:r=48000", filter: "bandpass=f=700:w=600,tremolo=f=0.18:d=0.8,volume=0.18" },
+  crowd: { input: "anoisesrc=c=pink:a=0.6:r=48000", filter: "bandpass=f=900:w=900,tremolo=f=3:d=0.35,tremolo=f=0.4:d=0.4,volume=0.10" },
 };
+const AMB_WORDS = {
+  rain: /बारिश|बरसात|बूँद|बूंद/,
+  night: /रात|जंगल|झींगुर|अंधेरी रात/,
+  wind: /हवा|आंधी|आँधी|तूफ़ान|तूफान/,
+  crowd: /भीड़|बाज़ार|बाजार|मेला|लोगों की आवाज़/,
+};
+/** The scene's sounds: its fx plus what the narration describes (at most two, so it never gets busy). */
+function sceneSounds(sc) {
+  const set = new Set((sc.fx || []).filter((f) => AMBIENCE[f]));
+  for (const [k, re] of Object.entries(AMB_WORDS)) if (re.test(sc.narration || "")) set.add(k);
+  return [...set].slice(0, 2);
+}
+
+// Each scene's feeling picks its own music: fear, sorrow, love, anger, joy. sc.mood wins over the words.
+const SCENE_MOODS = {
+  dar: /डर|डरा|चीख|साया|परछाई|भूत|आत्मा|चुड़ैल|लाश|ख़ून|खून|सिहर|काँप|कांप|सन्नाटा|फुसफुस/,
+  gussa: /गुस्स|ग़ुस्स|क्रोध|चिल्ला|थप्पड़|नफ़रत|नफरत|बदला|धमकी/,
+  dukh: /आँसू|आंसू|रो |रोने|रोई|रोया|दुख|दुःख|मौत|बिछड़|अकेल|टूट गय|टूट गई|याद आ/,
+  pyaar: /प्यार|प्रेम|मोहब्बत|इश्क|दिल|मुस्कुरा|हाथ थाम|गले लगा/,
+  khushi: /खुश|ख़ुश|हँस|हंस|जश्न|शादी|त्योहार|दिवाली|होली/,
+};
+const MOOD_PROMPTS = {
+  dar: "dark Indian horror score, low drones, eerie strings, distant temple bells, tension, no drums",
+  gussa: "intense Indian cinematic tension music, heavy tabla, low strings, rising, dramatic",
+  dukh: "sad Indian film music, slow bansuri flute and sarangi, soft strings, heartbreaking",
+  pyaar: "romantic Indian film music, gentle sitar and bansuri, soft piano, warm strings, tender",
+  khushi: "joyful Indian folk music, light tabla, sitar and shehnai, warm and bright",
+};
+function sceneMood(sc) {
+  if (sc.mood && MOOD_PROMPTS[sc.mood]) return sc.mood;
+  for (const [k, re] of Object.entries(SCENE_MOODS)) if (re.test(sc.narration || "")) return k;
+  return null;
+}
+/** A mood's score, made once per series with MusicGen and shared by all its episodes. */
+function moodScore(mood) {
+  const f = path.join(STATE, `${slug}-mood-${mood}.wav`);
+  if (fs.existsSync(f)) return f;
+  if (!process.env.MUSICGEN) return null;
+  try {
+    const [py, script] = process.env.MUSICGEN.split(" ");
+    execFileSync(py, ["-I", script, MOOD_PROMPTS[mood], `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
+    fs.renameSync(`${f}.part.wav`, f);
+    return f;
+  } catch (err) { console.error(`  ${mood} score failed: ${err.message.slice(0, 100)}`); return null; }
+}
+// The cliffhanger hit: a deep falling boom with a breath of noise, as the last scene cuts to the end card.
+const STINGER = { input: "aevalsrc='0.9*sin(2*PI*(62-30*t)*t)*exp(-2.2*t)+0.25*sin(2*PI*(124-50*t)*t)*exp(-4*t)':s=48000:d=3", filter: "lowpass=f=900,volume=1.4", hit: true };
 
 const MUSIC_PROMPTS = {
   horror: "dark cinematic horror film score, low drones, eerie strings, distant temple bells, slow tension, no drums",
@@ -273,11 +324,11 @@ function musicOn(sc, ep) {
   if (sc.music === "off") return false;
   return ep.mood === "horror" ? DREAD.test(sc.narration) : true;
 }
-/** A volume curve that rises over 1.5 s into each music range and falls out of it. */
+/** A volume curve that rises into each music range and falls out of it (1.5 s, or a range's own [a, b, in, out]). */
 function musicGate(ranges, total) {
   if (!ranges.length) return "volume=0,";
-  const r = (a, b) => `min(1,max(0,(t-${a.toFixed(2)})/1.5))*min(1,max(0,(${b.toFixed(2)}-t)/1.5))`;
-  return `volume='min(1,${ranges.map(([a, b]) => r(a, b)).join("+")})':eval=frame,`;
+  const r = (a, b, i = 1.5, o = 1.5) => `min(1,max(0,(t-${a.toFixed(2)})/${i}))*min(1,max(0,(${b.toFixed(2)}-t)/${o}))`;
+  return `volume='min(1,${ranges.map(([a, b, i, o]) => r(a, b, i, o)).join("+")})':eval=frame,`;
 }
 
 function film(e, ep) {
@@ -287,6 +338,7 @@ function film(e, ep) {
   const events = [];
   const voices = [];
   const scary = []; // [from, to] of scenes where the score plays (horror: only the frightening ones)
+  const moods = {}; // mood -> [from, to] of scenes whose feeling has its own music
   const amb = []; // scene sounds (rain, wind, room) at their places on the timeline
   let at = 0; // where the next clip starts on the timeline
 
@@ -337,8 +389,13 @@ function film(e, ep) {
     }
     const start = at + LEAD;
     voices.push({ file: wav(e, s), start });
-    if (musicOn(sc, ep)) scary.push([at, at + seconds]);
-    for (const f of sc.fx || []) if (AMBIENCE[f]) amb.push({ src: AMBIENCE[f], start: at, len: seconds });
+    const md = musicOn(sc, ep) && sceneMood(sc);
+    const last1 = s === ep.scenes.length;
+    // The last scene's music stops dead just before the end card: the silence, then the hit.
+    const range = last1 ? [at, at + seconds - XF - 0.35, 1.5, 0.08] : [at, at + seconds];
+    if (md && !(md === "dar" && ep.mood === "horror") && moodScore(md)) (moods[md] ||= []).push(range);
+    else if (musicOn(sc, ep)) scary.push(range);
+    for (const f of sceneSounds(sc)) amb.push({ src: AMBIENCE[f], start: at, len: seconds });
     for (const l of subtitleLines(sc.narration, start, voice)) {
       events.push(`Dialogue: 0,${assTime(l.from)},${assTime(l.to)},Sub,,0,0,0,,${assText(l.text)}`);
     }
@@ -353,7 +410,8 @@ function film(e, ep) {
   events.push(`Dialogue: 0,${assTime(at + 0.5)},${assTime(at + END - 0.2)},Title,,0,0,0,,{\\fad(500,500)}${endText}`);
   events.push(`Dialogue: 0,${assTime(at + 1)},${assTime(at + END - 0.2)},Small,,0,0,0,,{\\fad(500,500)}KahaniTV`);
   const total = at + END;
-  scary.push([at - 0.5, total + 2]); // and under the end card ("next episode…")
+  scary.push([at + 0.9, total + 2, 1.2, 1.5]); // and under the end card ("next episode…"), after the hit
+  if (!last) amb.push({ src: STINGER, start: at - 0.05, len: 3 });
   // A very quiet room tone under the whole episode, so the gaps between lines are never dead silence
   // (the Quality Check flags 2.5 s or more of silence). It ducks under the voice like the music.
   amb.push({ src: { input: "anoisesrc=c=brown:a=0.3:r=48000", filter: "lowpass=f=180,highpass=f=35,volume=0.06" }, start: 0, len: total });
@@ -401,15 +459,27 @@ ${events.join("\n")}
   const m = n0 + voices.length;
   const score = scoreFile(e, ep);
   // A real score (MusicGen) loops softly under the episode; without one, the old synth pad.
+  // Each mood's score crossfades in over its scenes while the main score fades out (the gates overlap by 1.5 s).
+  const moodTracks = score ? Object.entries(moods).map(([md, r]) => ({ file: moodScore(md), ranges: r })) : [];
+  if (!score) for (const r of Object.values(moods)) scary.push(...r);
+  // Phone speakers: the music keeps out of the deep bass (it would rattle) and leaves room around the voice.
+  const PHONE = "highpass=f=85,equalizer=f=2800:t=q:w=1.4:g=-3.5";
   chain += score
-    ? `[${m}:a]aresample=48000,volume=0.8,${musicGate(scary, total)}afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
+    ? `[${m}:a]aresample=48000,volume=0.8,${musicGate(scary, total)}afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4,${PHONE}[mus0];`
     : `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus0];`;
-  // Scene sounds: each fades in and out with its scene.
+  const mm = m + 1;
+  moodTracks.forEach((t, k) => {
+    chain += `[${mm + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.75,${musicGate(t.ranges, total)}${PHONE}[mt${k}];`;
+  });
+  // Scene sounds: each fades in and out with its scene (the hit starts at full strength).
+  const ma = mm + moodTracks.length;
   amb.forEach((a, k) => {
     const ms = Math.round(a.start * 1000);
-    chain += `[${m + 1 + k}:a]${a.src.filter},afade=t=in:d=1.2,afade=t=out:st=${(a.len - 1.5).toFixed(2)}:d=1.5,aresample=48000,adelay=${ms}|${ms}[am${k}];`;
+    const fade = a.src.hit ? "" : `afade=t=in:d=1.2,afade=t=out:st=${(a.len - 1.5).toFixed(2)}:d=1.5,`;
+    chain += `[${ma + k}:a]${a.src.filter},${fade}aresample=48000,aformat=channel_layouts=stereo,adelay=${ms}|${ms}[am${k}];`;
   });
-  chain += amb.length ? `[mus0]${amb.map((_, k) => `[am${k}]`).join("")}amix=inputs=${amb.length + 1}:normalize=0[mus];` : "[mus0]anull[mus];";
+  const beds = ["[mus0]", ...moodTracks.map((_, k) => `[mt${k}]`), ...amb.map((_, k) => `[am${k}]`)];
+  chain += beds.length > 1 ? `${beds.join("")}amix=inputs=${beds.length}:normalize=0[mus];` : "[mus0]anull[mus];";
   // Voice: clean low rumble, a little warmth and presence, soft de-essing and compression, a touch of air
   // (the AI voice is made at 24 kHz, so it has no top end of its own) and a small room so it doesn't sound dry.
   chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0,`
@@ -418,7 +488,7 @@ ${events.join("\n")}
     + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key0];[key0]apad[key];";
   // Music and effects step back while someone speaks (side-chain ducking), then come up again in the gaps.
   // The key is padded with silence so the music runs on under the end card after the last line.
-  chain += "[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=30:release=600[duck];";
+  chain += "[mus][key]sidechaincompress=threshold=0.02:ratio=8:attack=25:release=700[duck];";
   // Phones: -14 LUFS like YouTube / Instagram, peaks kept under -1.5 dB.
   chain += `[nar][duck]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total.toFixed(2)},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]`;
 
@@ -426,6 +496,7 @@ ${events.join("\n")}
   ff(
     ...inputs, ...vin,
     ...(score ? ["-stream_loop", "-1", "-t", total.toFixed(2), "-i", score] : ["-f", "lavfi", "-t", total.toFixed(2), "-i", `aevalsrc='${musicExpr(ep.mood)}':s=48000:c=stereo`]),
+    ...moodTracks.flatMap((t) => ["-stream_loop", "-1", "-t", total.toFixed(2), "-i", t.file]),
     ...amb.flatMap((a) => ["-f", "lavfi", "-t", a.len.toFixed(2), "-i", a.src.input]),
     "-filter_complex", chain,
     "-map", "[v]", "-map", "[a]", "-t", total.toFixed(2),
