@@ -13,6 +13,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { speak } from "./voice.mjs";
+import { geminiSpeak } from "./gemini.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -213,12 +214,57 @@ function musicExpr(mood) {
   return `${pad}+${beat}`;
 }
 
+// Scene sounds made from filtered noise (original, free): keyed by the scene's fx.
+const AMBIENCE = {
+  rain: { input: "anoisesrc=c=pink:a=0.5:r=48000", filter: "highpass=f=500,lowpass=f=9000,volume=0.22,aecho=0.6:0.4:60:0.2" },
+  fog: { input: "anoisesrc=c=brown:a=0.9:r=48000", filter: "bandpass=f=420:w=380,tremolo=f=0.12:d=0.7,volume=0.35" },
+  dust: { input: "anoisesrc=c=brown:a=0.5:r=48000", filter: "lowpass=f=260,volume=0.12" },
+};
+
+const MUSIC_PROMPTS = {
+  horror: "dark cinematic horror film score, low drones, eerie strings, distant temple bells, slow tension, no drums",
+  mystery: "cinematic mystery film score, soft piano, sustained strings, sarangi, slow and haunting, misty mood",
+  drama: "emotional cinematic Indian film score, gentle piano and sarangi, warm strings, slow and tender, melancholic",
+  calm: "soft ambient cinematic piano and strings, peaceful, slow",
+};
+
+/** The episode's score: made once with MusicGen (env MUSICGEN = "python script.py") from ep.music, series.music or the mood. */
+function scoreFile(e, ep) {
+  const f = path.join(STATE, `${slug}-e${e}-score.wav`);
+  if (fs.existsSync(f)) return f;
+  if (!process.env.MUSICGEN) return null;
+  const prompt = ep.music || series.music || MUSIC_PROMPTS[ep.mood] || MUSIC_PROMPTS.calm;
+  try {
+    const [py, script] = process.env.MUSICGEN.split(" ");
+    execFileSync(py, ["-I", script, prompt, `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
+    fs.renameSync(`${f}.part.wav`, f); // gen.py makes it a seamless loop
+    return f;
+  } catch (err) { console.error(`  score failed, using the pad: ${err.message.slice(0, 100)}`); return null; }
+}
+
+// Horror: the score plays only where the scene is frightening (or sc.music is "on"); calm scenes keep just
+// their room sound, so the fear lands when it comes. Other moods: music throughout unless sc.music is "off".
+const DREAD = /डर|डरा|चीख|अंधेर|अँधेर|साया|साए|परछाई|खून|ख़ून|लाश|भूत|आत्मा|चुड़ैल|श्राप|शाप|तांत्रिक|भैरव|कांप|काँप|सन्नाटा|सिहर|फुसफुस|अचानक|मौत|मर |मरी|कंकाल|हड्डी|चिल्ला|रोने की आवाज़|ठंडी हवा|109|एक सौ नौ|पीछे से|कोई है/;
+function musicOn(sc, ep) {
+  if (sc.music === "on") return true;
+  if (sc.music === "off") return false;
+  return ep.mood === "horror" ? DREAD.test(sc.narration) : true;
+}
+/** A volume curve that rises over 1.5 s into each music range and falls out of it. */
+function musicGate(ranges, total) {
+  if (!ranges.length) return "volume=0,";
+  const r = (a, b) => `min(1,max(0,(t-${a.toFixed(2)})/1.5))*min(1,max(0,(${b.toFixed(2)}-t)/1.5))`;
+  return `volume='min(1,${ranges.map(([a, b]) => r(a, b)).join("+")})':eval=frame,`;
+}
+
 function film(e, ep) {
   const dir = path.join(WORK, `e${e}`);
   fs.mkdirSync(dir, { recursive: true });
   const clips = [];
   const events = [];
   const voices = [];
+  const scary = []; // [from, to] of scenes where the score plays (horror: only the frightening ones)
+  const amb = []; // scene sounds (rain, wind, room) at their places on the timeline
   let at = 0; // where the next clip starts on the timeline
 
   const [seriesName, epName] = ep.title.includes(" — ") ? ep.title.split(" — ") : [series.series, ep.title];
@@ -249,6 +295,7 @@ function film(e, ep) {
   events.push(`Dialogue: 0,${assTime(t0 + 0.3)},${assTime(t0 + TITLE)},Small,,0,0,0,,{\\fad(400,400)}एपिसोड ${e}`);
   events.push(`Dialogue: 0,${assTime(t0 + 0.3)},${assTime(t0 + TITLE)},Title,,0,0,0,,{\\fad(600,400)}${assText(seriesName)}`);
   events.push(`Dialogue: 0,${assTime(t0 + 0.8)},${assTime(t0 + TITLE)},Sub2,,0,0,0,,{\\fad(500,400)}${assText(epName)}`);
+  scary.push([Math.max(0, t0 - 0.5), t0 + TITLE + 1]); // the series' theme under the title card
   at += TITLE;
 
   ep.scenes.forEach((sc, i) => {
@@ -267,6 +314,8 @@ function film(e, ep) {
     }
     const start = at + LEAD;
     voices.push({ file: wav(e, s), start });
+    if (musicOn(sc, ep)) scary.push([at, at + seconds]);
+    for (const f of sc.fx || []) if (AMBIENCE[f]) amb.push({ src: AMBIENCE[f], start: at, len: seconds });
     for (const l of subtitleLines(sc.narration, start, voice)) {
       events.push(`Dialogue: 0,${assTime(l.from)},${assTime(l.to)},Sub,,0,0,0,,${assText(l.text)}`);
     }
@@ -281,6 +330,10 @@ function film(e, ep) {
   events.push(`Dialogue: 0,${assTime(at + 0.5)},${assTime(at + END - 0.2)},Title,,0,0,0,,{\\fad(500,500)}${endText}`);
   events.push(`Dialogue: 0,${assTime(at + 1)},${assTime(at + END - 0.2)},Small,,0,0,0,,{\\fad(500,500)}KahaniTV`);
   const total = at + END;
+  scary.push([at - 0.5, total + 2]); // and under the end card ("next episode…")
+  // A very quiet room tone under the whole episode, so the gaps between lines are never dead silence
+  // (the Quality Check flags 2.5 s or more of silence). It ducks under the voice like the music.
+  amb.push({ src: { input: "anoisesrc=c=brown:a=0.3:r=48000", filter: "lowpass=f=180,highpass=f=35,volume=0.06" }, start: 0, len: total });
 
   const ass = path.join(dir, "subs.ass");
   fs.writeFileSync(ass, `[Script Info]
@@ -323,14 +376,34 @@ ${events.join("\n")}
     chain += `[${n0 + k}:a]aresample=48000,adelay=${ms}|${ms}[a${k}];`;
   });
   const m = n0 + voices.length;
-  chain += `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus];`;
-  chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0[nar];`;
-  chain += `[nar][mus]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=48000[a]`;
+  const score = scoreFile(e, ep);
+  // A real score (MusicGen) loops softly under the episode; without one, the old synth pad.
+  chain += score
+    ? `[${m}:a]aresample=48000,volume=0.8,${musicGate(scary, total)}afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4[mus0];`
+    : `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus0];`;
+  // Scene sounds: each fades in and out with its scene.
+  amb.forEach((a, k) => {
+    const ms = Math.round(a.start * 1000);
+    chain += `[${m + 1 + k}:a]${a.src.filter},afade=t=in:d=1.2,afade=t=out:st=${(a.len - 1.5).toFixed(2)}:d=1.5,aresample=48000,adelay=${ms}|${ms}[am${k}];`;
+  });
+  chain += amb.length ? `[mus0]${amb.map((_, k) => `[am${k}]`).join("")}amix=inputs=${amb.length + 1}:normalize=0[mus];` : "[mus0]anull[mus];";
+  // Voice: clean low rumble, a little warmth and presence, soft de-essing and compression, a touch of air
+  // (the AI voice is made at 24 kHz, so it has no top end of its own) and a small room so it doesn't sound dry.
+  chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0,`
+    + "highpass=f=75,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=2.5,deesser=i=0.4,"
+    + "acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,aexciter=amount=0.6:drive=6:freq=6500,"
+    + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key0];[key0]apad[key];";
+  // Music and effects step back while someone speaks (side-chain ducking), then come up again in the gaps.
+  // The key is padded with silence so the music runs on under the end card after the last line.
+  chain += "[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=30:release=600[duck];";
+  // Phones: -14 LUFS like YouTube / Instagram, peaks kept under -1.5 dB.
+  chain += `[nar][duck]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total.toFixed(2)},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]`;
 
   const out = path.join(STATE, `${slug}-episode-${e}.mp4`);
   ff(
     ...inputs, ...vin,
-    "-f", "lavfi", "-t", total.toFixed(2), "-i", `aevalsrc='${musicExpr(ep.mood)}':s=48000:c=stereo`,
+    ...(score ? ["-stream_loop", "-1", "-t", total.toFixed(2), "-i", score] : ["-f", "lavfi", "-t", total.toFixed(2), "-i", `aevalsrc='${musicExpr(ep.mood)}':s=48000:c=stereo`]),
+    ...amb.flatMap((a) => ["-f", "lavfi", "-t", a.len.toFixed(2), "-i", a.src.input]),
     "-filter_complex", chain,
     "-map", "[v]", "-map", "[a]", "-t", total.toFixed(2),
     "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-profile:v", "high", "-pix_fmt", "yuv420p",
@@ -347,6 +420,40 @@ if (needPictures && (!process.env.CF_ACCOUNT_ID || !process.env.CF_API_TOKEN)) {
   console.error("Set CF_ACCOUNT_ID and CF_API_TOKEN (a token with Workers AI access) to make the pictures.");
   process.exit(2);
 }
+/**
+ * A scene's voice: the narrator reads it, and when the scene names who speaks (sc.who: a cast key, or one per quote),
+ * each 'quoted' line is spoken in that character's own voice (cast.voice, voice_speed, pitch).
+ */
+async function sceneVoice(sc, out) {
+  const whos = [].concat(sc.who || []);
+  const parts = whos.length ? sc.narration.split(/'([^']+)'/) : [sc.narration];
+  const files = [];
+  for (const [k, text] of parts.entries()) {
+    if (!text.trim() || !/[\p{L}\p{N}]/u.test(text)) continue;
+    const c = k % 2 ? series.cast?.[whos[Math.min((k - 1) / 2, whos.length - 1)]] : null;
+    // Gemini's voice first (each character's gemini_voice, the narrator's series.gemini_voice), else the free voice.
+    const g = await geminiSpeak(text, { voice: c ? c.gemini_voice || "Puck" : series.gemini_voice || "Charon", style: c?.gemini_style || series.gemini_style || "" });
+    const bytes = g || (await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) })).wav;
+    const f = `${out}.${k}.wav`;
+    fs.writeFileSync(f, bytes);
+    if (!g && c?.pitch && c.pitch !== 1) {
+      // A lower or higher voice, same speed: resample, then stretch back.
+      ff("-i", f, "-af", `asetrate=24000*${c.pitch},aresample=24000,atempo=${(1 / c.pitch).toFixed(4)}`, `${f}.p.wav`);
+      fs.renameSync(`${f}.p.wav`, f);
+    }
+    files.push(f);
+  }
+  if (files.length === 1) fs.renameSync(files[0], out);
+  else {
+    // A short breath between the narrator and the speaker.
+    const inputs = files.flatMap((f) => ["-i", f]);
+    const chain = files.map((_, i) => `[${i}:a]apad=pad_dur=0.25[p${i}]`).join(";")
+      + ";" + files.map((_, i) => `[p${i}]`).join("") + `concat=n=${files.length}:v=0:a=1[a]`;
+    ff(...inputs, "-filter_complex", chain, "-map", "[a]", out);
+    for (const f of files) fs.unlinkSync(f);
+  }
+}
+
 const gender = series.voice === "ai-male" ? "male" : "female";
 await depthModel();
 for (const [i, ep] of series.episodes.entries()) {
@@ -358,8 +465,7 @@ for (const [i, ep] of series.episodes.entries()) {
   for (const [n, s, sc] of need) {
     await paint(n, s, sc);
     if (!fs.existsSync(wav(n, s))) {
-      const { wav: bytes } = await speak(sc.narration, { lang: series.lang, voice: gender, speed: SPEED });
-      fs.writeFileSync(wav(n, s), bytes);
+      await sceneVoice(sc, wav(n, s));
     }
   }
   film(e, ep);

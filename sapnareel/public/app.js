@@ -7,6 +7,7 @@
 //   #/plans        autopay: Rs 1 trial, then Rs 299 every 14 days (Cashfree or Razorpay)
 //   #/account      pass status, payments, logout
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
+//   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
 import { state, api, app, esc, mediaUrl, view } from "/lib.js";
 import { watchView } from "/watch.js";
@@ -102,7 +103,7 @@ function route() {
     plans: () => plansView(id),
     account: accountView,
     downloads: downloadsView,
-    admin: () => adminView(id),
+    admin: () => id === "quality" ? import("/quality.js").then((m) => m.qualityView(extra && decodeURIComponent(extra))) : adminView(id),
     setup: setupView,
     ...Object.fromEntries(POLICY_LINKS.map(([name]) => [name, () => policyView(name)])),
   };

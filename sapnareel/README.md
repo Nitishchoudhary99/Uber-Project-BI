@@ -441,6 +441,16 @@ server par nahi. Isliye na API key chahiye, na credits, na Workers AI ke neurons
   aur KahaniTV paid app hai. Inworld/ElevenLabs jaisi Hindi awaazein paid hain.
 - Licenses aur source: `public/vendor/NOTICE.md` (eSpeak NG GPL-3.0 hai; uska license text `public/vendor/piper/` me hai).
 
+## Quality Check agent (#/admin/quality) aur AI keys
+
+**AI keys:** #/setup → "5. AI keys" me Claude (console.anthropic.com), Gemini, OpenAI, ElevenLabs ki keys daal sakte ho — encrypted save hoti hain, kabhi bhi badal sakte ho, **Check** se test hoti hain.
+
+**Quality Check** (Admin dashboard → Quality Check), har series ke liye:
+- **AI script review:** Claude (key na ho to Gemini) poori series padhta hai aur 3-3 episode ka review karta hai — plot hole, continuity, logic, Hindi, hook, cliffhanger. Har episode ko 0–10 score, har problem ke saath us scene ki **nayi narration** (edit kar sakte ho). Poori series har baar saath jaati hai (prompt cache se sasta).
+- **Sound & picture check:** aapke browser me hi har episode ki file naapi jaati hai — loudness (phone ke liye ~-14/-16), clipping, 2.5 s se lambi khamoshi, kaala screen, 10 s tak ruki picture, resolution, file ka size. Server ka kharcha zero.
+- **Approve fix / Queue re-make:** fix studio ke liye queue hota hai. Studio me `STUDIO_KEY=… node studio/qc.mjs` approved fixes uthata hai, series JSON me lagata hai, sirf badle scene ki awaaz/clips dobara banata hai, film banata hai, app me daalta hai, video turant Google Drive bhejta hai (database nahi bharta) aur fix "done" karta hai. `--dry` se pehle dekh lo.
+- Code: `src/quality.js` (API + tables `qc_reports`, `qc_fixes`), `src/claude.js` (Anthropic SDK, model `claude-opus-5-5`, refusal pe server-side fallback), `src/gemini.js`, `public/quality.js`, `studio/qc.mjs`.
+
 ## Studio: team ki likhi series upload karna
 
 `studio/` folder se KahaniTV team apni likhi hui series (jaise `studio/series/aakhri-chitthi.json`) seedha app par daal sakti hai,

@@ -5,13 +5,15 @@
 //
 //   GET  /api/admin/settings            fields, which are set and where (values of non-secrets only)
 //   POST /api/admin/settings            { NAME: "value" | "" }  save / clear (admins only)
-//   POST /api/admin/settings/check      { what: "cashfree" | "razorpay" | "resend" }  try the keys
+//   POST /api/admin/settings/check      { what: "cashfree" | "razorpay" | "resend" | "ai" }  try the keys
 //   POST /api/admin/settings/webhook-secret  makes a new random Razorpay webhook secret, shown once
 
 import { json, httpError, readJson, randomHex } from "./util.js";
 import { requireUser, isAdmin } from "./auth.js";
 import { encrypt, decrypt } from "./drive.js";
 import { checkCashfree } from "./cashfree.js";
+import { checkClaude } from "./claude.js";
+import { checkGemini } from "./gemini.js";
 import { PLANS } from "./access.js";
 
 export const FIELDS = [
@@ -32,6 +34,10 @@ export const FIELDS = [
   { name: "SUPPORT_PHONE", group: "business", label: "Support phone" },
   { name: "BUSINESS_ADDRESS", group: "business", label: "Business address" },
   { name: "FIREBASE_API_KEY", group: "sms", label: "Firebase Web API key" },
+  { name: "ANTHROPIC_API_KEY", group: "ai", label: "Claude API key (sk-ant-…) — Quality Check script editor", secret: true },
+  { name: "GEMINI_API_KEY", group: "ai", label: "Gemini API key (AIza…) — voices in the studio, and Quality Check if there is no Claude key", secret: true },
+  { name: "OPENAI_API_KEY", group: "ai", label: "OpenAI API key (sk-…) — optional", secret: true },
+  { name: "ELEVENLABS_API_KEY", group: "ai", label: "ElevenLabs API key — optional, premium Hindi voices", secret: true },
   { name: "FIREBASE_PROJECT_ID", group: "sms", label: "Firebase project ID" },
 ];
 const BY_NAME = Object.fromEntries(FIELDS.map((f) => [f.name, f]));
@@ -113,6 +119,8 @@ function cleanValue(f, raw) {
   if (f.name === "RAZORPAY_KEY_ID" && !/^rzp_(live|test)_\w+$/.test(v)) throw httpError(400, "Razorpay Key ID starts with rzp_live_ or rzp_test_.");
   if (f.name === "GDRIVE_CLIENT_ID" && !/\.apps\.googleusercontent\.com$/.test(v)) throw httpError(400, "Google Client ID ends with .apps.googleusercontent.com.");
   if (f.name === "RESEND_API_KEY" && !/^re_\w+/.test(v)) throw httpError(400, "Resend API keys start with re_.");
+  if (f.group === "ai" && /\s/.test(v)) throw httpError(400, `${f.label.split(" — ")[0]}: remove the spaces.`);
+  if (f.name === "ANTHROPIC_API_KEY" && !/^sk-ant-/.test(v)) throw httpError(400, "Claude API keys start with sk-ant-.");
   if (f.name === "SUPPORT_EMAIL" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) throw httpError(400, "Support email doesn't look right.");
   if (f.name.startsWith("CASHFREE_") && /\s/.test(v)) throw httpError(400, `${f.label}: remove the spaces.`);
   if (f.name === "CASHFREE_ENV" && !["sandbox", "production"].includes(v.toLowerCase())) throw httpError(400, "Mode is sandbox or production (or leave it empty).");
@@ -160,6 +168,7 @@ async function check(request, env) {
   const { what } = await readJson(request);
   if (what === "cashfree") return json(await checkCashfree(env, PLANS.pass.paise, PLANS.pass.days));
   if (what === "razorpay") return json(await checkRazorpay(env));
+  if (what === "ai") return json(await checkAi(env));
   if (what === "resend") return json(await checkResend(env));
   throw httpError(400, "Unknown check.");
 }
@@ -182,6 +191,31 @@ async function checkRazorpay(env) {
   } catch {
     return { ok: false, message: "Could not reach Razorpay. Try again." };
   }
+}
+
+async function checkAi(env) {
+  const parts = [];
+  let ok = true;
+  const add = (r) => {
+    parts.push(r.message);
+    ok = ok && r.ok;
+  };
+  if (env.ANTHROPIC_API_KEY) add(await checkClaude(env));
+  if (env.GEMINI_API_KEY) add(await checkGemini(env));
+  for (const [name, label, url, header] of [
+    ["OPENAI_API_KEY", "OpenAI", "https://api.openai.com/v1/models", (k) => ({ authorization: `Bearer ${k}` })],
+    ["ELEVENLABS_API_KEY", "ElevenLabs", "https://api.elevenlabs.io/v1/user", (k) => ({ "xi-api-key": k })],
+  ]) {
+    if (!env[name]) continue;
+    try {
+      const res = await fetch(url, { headers: header(env[name]) });
+      add(res.ok ? { ok: true, message: `${label} key works.` } : { ok: false, message: `${label} rejected the key (${res.status}).` });
+    } catch {
+      add({ ok: false, message: `Could not reach ${label}.` });
+    }
+  }
+  if (!parts.length) return { ok: false, message: "Add at least the Claude or Gemini key." };
+  return { ok, message: parts.join(" ") };
 }
 
 async function checkResend(env) {
