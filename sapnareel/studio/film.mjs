@@ -73,11 +73,20 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   const who = looks.length && scene.image_prompt ? ` Characters: ${looks.join("; ")}.` : "";
   const prompt = `${keep}${body}.${who} Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
     + "main subject well inside the frame, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
+  // Cloudflare charges by 512 px tile, in and out. So: paint at 512x896 (2 tiles instead of 6) and send each
+  // cast portrait as one 512x512 face crop (1 tile instead of 6), then upscale here. About a third of the neurons
+  // per picture, so three times the pictures from the same free daily allowance, faces kept.
   const form = new FormData();
   form.append("prompt", prompt);
-  form.append("width", "768");
-  form.append("height", "1344");
-  refs.forEach((r, i) => form.append(`input_image_${i}`, new Blob([fs.readFileSync(r)], { type: "image/jpeg" }), path.basename(r)));
+  form.append("width", "512");
+  form.append("height", "896");
+  refs.forEach((r, i) => {
+    const small = `${out}.ref${i}.jpg`;
+    const face = path.basename(r).includes("-cast-");
+    ff("-i", r, "-vf", face ? "scale=512:-2,crop=512:512:0:0" : "scale=512:896:force_original_aspect_ratio=decrease", "-q:v", "3", small);
+    form.append(`input_image_${i}`, new Blob([fs.readFileSync(small)], { type: "image/jpeg" }), path.basename(r));
+    fs.rmSync(small);
+  });
   for (let attempt = 1; ; attempt++) {
     if (cfOff) { // Cloudflare's free images are used up today: our own Gemini key paints instead
       const img = await geminiPaint(prompt, refs, fs);
@@ -114,7 +123,9 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
     });
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.result?.image) {
-      fs.writeFileSync(out, Buffer.from(data.result.image, "base64"));
+      fs.writeFileSync(out + ".s.jpg", Buffer.from(data.result.image, "base64"));
+      ff("-i", out + ".s.jpg", "-vf", "scale=768:1344:flags=lanczos,unsharp=5:5:0.6:5:5:0", "-q:v", "2", out);
+      fs.rmSync(out + ".s.jpg");
       fs.mkdirSync(KEEP, { recursive: true });
       ff("-i", out, "-q:v", "3", kept(out));
       console.log(`  picture ${label}`);
