@@ -1,5 +1,5 @@
 {
- "series": "काली गुफा",
+ "series": "अमावस की लोरी",
  "about": "An original KahaniTV Studio horror with a heart: a young teacher returns to the Uttarakhand hill village where her little brother vanished into the forest cave twenty years ago. The village calls the woman in the cave a witch. She is the only one who has been saving the children. 6 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-male",
@@ -63,7 +63,7 @@
  },
  "episodes": [
   {
-   "title": "काली गुफा — वापसी",
+   "title": "अमावस की लोरी — वापसी",
    "mood": "horror",
    "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
    "scenes": [
@@ -136,7 +136,7 @@
    ]
   },
   {
-   "title": "काली गुफा — हर सात साल",
+   "title": "अमावस की लोरी — हर सात साल",
    "mood": "horror",
    "music": "dark Himalayan horror score, slow heartbeat drum, eerie strings, whispering wind, a temple bell far away, no melody",
    "scenes": [
@@ -202,7 +202,7 @@
    ]
   },
   {
-   "title": "काली गुफा — अंधेरे में चेहरा",
+   "title": "अमावस की लोरी — अंधेरे में चेहरा",
    "mood": "horror",
    "music": "terrifying Himalayan horror score, deep drones, cave water drips, distorted flute, rising strings, no drums",
    "scenes": [
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "title": "काली गुफा — अम्मा ने बचाया",
+   "title": "अमावस की लोरी — अम्मा ने बचाया",
    "mood": "horror",
    "music": "Himalayan horror score turning tender, soft flute over low drones, a sad lullaby hum, slow",
    "scenes": [
@@ -337,7 +337,7 @@
    ]
   },
   {
-   "title": "काली गुफा — अमावस की रात",
+   "title": "अमावस की लोरी — अमावस की रात",
    "mood": "horror",
    "music": "intense Himalayan horror ritual score, heavy dhol and damau drums, chanting, low drones, rising terror",
    "scenes": [
@@ -409,7 +409,7 @@
    ]
   },
   {
-   "title": "काली गुफा — आज़ादी",
+   "title": "अमावस की लोरी — आज़ादी",
    "mood": "horror",
    "music": "emotional Indian score after horror, soft bansuri and sarangi, gentle strings, hopeful and heartbreaking, slow",
    "scenes": [

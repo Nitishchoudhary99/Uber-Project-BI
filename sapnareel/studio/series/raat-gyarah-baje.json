@@ -1,5 +1,5 @@
 {
- "series": "रात ग्यारह बजे वाली आवाज़",
+ "series": "हैलो चाँदनी",
  "about": "An original KahaniTV Studio romantic suspense: a Lucknow night-radio host who lost a year of his memory starts getting calls from a woman who knows every promise he ever made. She is the wife he can't remember, and the man who made him forget is still beside him. 6 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-female",
@@ -47,7 +47,7 @@
  },
  "episodes": [
   {
-   "title": "रात ग्यारह बजे वाली आवाज़ — अनजान कॉल",
+   "title": "हैलो चाँदनी — अनजान कॉल",
    "mood": "romantic",
    "music": "romantic Indian night music, soft piano and sitar, gentle rain, slow and longing, a hint of mystery",
    "scenes": [
@@ -116,7 +116,7 @@
    ]
   },
   {
-   "title": "रात ग्यारह बजे वाली आवाज़ — चाँद वाली खिड़की",
+   "title": "हैलो चाँदनी — चाँद वाली खिड़की",
    "mood": "mystery",
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
@@ -181,7 +181,7 @@
    ]
   },
   {
-   "title": "रात ग्यारह बजे वाली आवाज़ — ख़तरा",
+   "title": "हैलो चाँदनी — ख़तरा",
    "mood": "mystery",
    "music": "tense romantic thriller score, pulsing strings, soft piano, low tabla, night rain, suspense",
    "scenes": [
@@ -253,7 +253,7 @@
    ]
   },
   {
-   "title": "रात ग्यारह बजे वाली आवाज़ — वो आवाज़",
+   "title": "हैलो चाँदनी — वो आवाज़",
    "mood": "romantic",
    "music": "emotional romantic Indian music, soft sitar and bansuri, tender strings, heartbreaking and warm",
    "scenes": [
@@ -323,7 +323,7 @@
    ]
   },
   {
-   "title": "रात ग्यारह बजे वाली आवाज़ — सच",
+   "title": "हैलो चाँदनी — सच",
    "mood": "mystery",
    "music": "tense emotional Indian score, low strings, soft heartbeat drum, sad piano, building courage",
    "scenes": [
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "title": "रात ग्यारह बजे वाली आवाज़ — चाँद का वादा",
+   "title": "हैलो चाँदनी — चाँद का वादा",
    "mood": "romantic",
    "music": "romantic Indian finale music, soft sitar, bansuri and warm strings rising, hopeful, heart-touching, gentle",
    "scenes": [
