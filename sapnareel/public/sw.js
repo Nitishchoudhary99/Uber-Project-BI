@@ -1,6 +1,6 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v32";
+const SHELL_CACHE = "sapnareel-shell-v33";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const OFFLINE_CACHE = "kahanitv-offline-v1"; // episodes saved for offline watching (public/offline.js)
@@ -84,7 +84,7 @@ async function mediaCacheFirst(url) {
   const hit = await cache.match(url.href);
   if (hit) return hit;
   const res = await fetch(url.href);
-  if (res.status === 200) cache.put(url.href, res.clone());
+  if (res.status === 200 && !res.redirected) cache.put(url.href, res.clone()); // a redirect is a stand-in (media.js)
   return res;
 }
 

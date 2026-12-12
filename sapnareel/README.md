@@ -288,7 +288,7 @@ Export: Canvas pe same animation + narration + music → MediaRecorder → .mp4/
 
 Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit rehta hai, aur beech me fail ho jaaye to **Continue** se wahi se aage badhta hai.
 
-**Speed (pehli baar khulne par):** `index.html` code download hote hi `/api/config`, `/api/auth/me` aur `/api/stories` saath-saath maang leta hai (`window.__early`, `lib.js` ka `api()` inhe ek baar use karta hai). Home ke saare modules `<link rel="modulepreload">` se ek saath aate hain: **naya module `app.js` me seedha import karo to uska link bhi `index.html` me jodo.** Watch, Create aur Quality Check ka code tabhi aata hai jab woh page khule (aur watch.js page load ke baad chupchaap). Hindi ke liye phone ka apna Devanagari font use hota hai; Mukta sirf English letters ke liye. Bina login wale visitors ko `/api/stories` edge cache se milta hai (60 s). Dheemi 4G phone par home ki main picture ~4.6 s se ~2.3 s me aati hai.
+**Speed (pehli baar khulne par):** `index.html` code download hote hi `/api/config`, `/api/auth/me` aur `/api/stories` saath-saath maang leta hai (`window.__early`, `lib.js` ka `api()` inhe ek baar use karta hai). Home ke saare modules `<link rel="modulepreload">` se ek saath aate hain: **naya module `app.js` me seedha import karo to uska link bhi `index.html` me jodo.** Watch, Create aur Quality Check ka code tabhi aata hai jab woh page khule (aur watch.js page load ke baad chupchaap). Hindi ke liye phone ka apna Devanagari font use hota hai; Mukta sirf English letters ke liye. Bina login wale visitors ko `/api/stories` edge cache se milta hai (60 s). Posters aur episode list cover ki chhoti copy (`<cover>-s.webp`, 360 px, ~20 KB) dikhate hain: `app_import.py` ise khud banata hai, purane covers ke liye `python3 studio/thumbs.py`; chhoti copy na ho to server poori picture par bhej deta hai. Dheemi 4G phone par home ki main picture ~4.6 s se ~2.3 s me aati hai.
 ## Files
 
 - `src/index.js` — router + stories API (script, image, voice, storage)
@@ -328,7 +328,7 @@ Drive connect karne par:
 - **Nayi stories ki pictures + awaaz** aapke Drive me `KahaniTV/media` folder me save hoti hain. App unhe Worker ke through dikhata hai, aur Cloudflare ka edge cache copy rakhta hai, isliye Drive se har file ek region me lagbhag ek hi baar padhi jaati hai.
 - **Roz database ka backup** (users, payments, autopay, stories) JSON file ban kar `KahaniTV/backups` me jaata hai (roz 07:47 IST, last 30 rakhe jaate hain). Admin page pe **Back up now** button bhi hai.
 - Drive connect nahi hai ya upload fail ho jaaye, to picture/awaaz D1 me save hoti hai, app rukta nahi. Aisi purani
-  files admin page ke **Move … older files to Drive** button se (aur roz cron se 40-40 karke) Drive me chali jaati hain.
+  files admin page ke **Move … older files to Drive** button se, studio ke har import ke baad wale Drive flush (`POST /api/studio/import-step`: videos ke baad 6-6 files) se, aur roz cron se (8 files) Drive me chali jaati hain. Ek request me database queries ki limit hai, isliye chhote hisse.
   R2 bind karoge to R2 sabse pehle use hoga. Video sirf Drive me save hoti hai.
 - Users ka login/payment data hamesha D1 me hi rehta hai. Drive database nahi hai, sirf files rakhta hai.
 - Permission sirf `drive.file` hai: app sirf apni banayi files dekh sakta hai, aapki baaki Drive nahi.

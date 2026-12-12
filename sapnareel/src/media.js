@@ -77,6 +77,13 @@ export async function serveMedia(request, env, key, ctx) {
     });
     if (!full) {
       const row = await env.DB.prepare("SELECT type, data FROM media WHERE key = ?").bind(key).first();
+      // A small poster picture (<name>-s.webp) that was never made: send the full picture instead.
+      // Not cached anywhere, so the small one is used as soon as it exists.
+      if (!row && /-s\.webp$/.test(key)) {
+        const full = new URL(request.url);
+        full.pathname = full.pathname.replace(/-s\.webp$/, ".webp");
+        return new Response(null, { status: 302, headers: { location: full.pathname, "cache-control": "no-store" } });
+      }
       if (!row) throw httpError(404, "Media not found");
       full = new Response(new Uint8Array(row.data), { // D1 returns a BLOB as an array of numbers
         headers: { "content-type": row.type, "cache-control": "public, max-age=31536000, immutable" },
