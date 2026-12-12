@@ -672,6 +672,7 @@ async function startAutopay(button) {
           name: sub.name,
           description: sub.description,
           prefill: sub.prefill,
+          readonly: { contact: !!sub.prefill?.contact, name: !!sub.prefill?.name },
           notes: sub.notes,
           theme: { color: "#e0237f" },
           handler: (r) => resolve(r),

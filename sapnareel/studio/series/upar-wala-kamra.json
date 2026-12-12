@@ -122,7 +122,8 @@
             "fog"
           ]
         }
-      ]
+      ],
+      "music": "slow mysterious film score, soft felt piano, gentle cello, light wind chimes, misty hill station night, curious and calm, no drums"
     },
     {
       "title": "ऊपर वाला कमरा — लोरी",
@@ -180,7 +181,8 @@
             "fog"
           ]
         }
-      ]
+      ],
+      "music": "tender Indian lullaby melody on soft flute and piano, slightly eerie, music box feel, slow, nostalgic, no drums"
     },
     {
       "title": "ऊपर वाला कमरा — मीरा",
@@ -249,7 +251,8 @@
             "fog"
           ]
         }
-      ]
+      ],
+      "music": "emotional reunion film score, warm strings and sarangi, slow, bittersweet longing, gentle piano, no drums"
     },
     {
       "title": "ऊपर वाला कमरा — डॉक्टर",
@@ -313,7 +316,8 @@
             "fog"
           ]
         }
-      ]
+      ],
+      "music": "quiet tense film score, low sustained strings, soft heartbeat pulse, uneasy piano notes, slow suspense, no melody hooks"
     },
     {
       "title": "ऊपर वाला कमरा — सच",
@@ -378,7 +382,8 @@
           ],
           "who": "pihu"
         }
-      ]
+      ],
+      "music": "heartbreaking revelation film score, slow rising strings, solo sarangi lament, deep cello, very emotional, no drums"
     },
     {
       "title": "ऊपर वाला कमरा — विदा",
@@ -440,7 +445,8 @@
             "meera"
           ]
         }
-      ]
+      ],
+      "music": "peaceful farewell film score, soft piano and strings, hopeful and sad, sunrise, gentle flute, slow, no drums"
     }
   ]
 }

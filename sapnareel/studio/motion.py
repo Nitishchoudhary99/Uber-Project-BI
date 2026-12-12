@@ -108,6 +108,7 @@ def main():
         img = cv2.GaussianBlur(img, (0, 0), 5)
     src = img.astype(np.float32)
     h, w = src.shape[:2]
+    depth = cv2.GaussianBlur(depth.astype(np.float32), (0, 0), max(2.0, depth.shape[1] / 90))  # soft depth edges: no tearing
     d0 = float(np.median(depth))  # the focus plane stays put; nearer and farther move apart
 
     fx = {f.strip() for f in a.fx.split(",") if f.strip()}
@@ -135,7 +136,7 @@ def main():
         if cam in ("zoom-in", "zoom-out"):
             q = p if cam == "zoom-in" else 1 - p
             zoom = 1.06 + 0.10 * q
-            push = 0.16 * q  # dolly: near things grow faster than far ones
+            push = 0.06 * q  # dolly (gentle: strong parallax tears edges): near things grow faster than far ones
             cx, cy = sway_x, sway_y
             shift = 0.0
         else:
@@ -143,7 +144,7 @@ def main():
             zoom = 1.12 + 0.03 * p
             push = 0.0
             cx, cy = (q - 0.5) * 0.06 + sway_x, sway_y
-            shift = (q - 0.5) * 0.09  # truck: near things slide more than far ones
+            shift = (q - 0.5) * 0.035  # truck: near things slide more than far ones
         # First pass: where each output pixel lands without parallax, to read its depth there.
         bx = (0.5 + cx + gx / zoom) * w
         by = (0.5 + cy + gy / zoom) * h
