@@ -254,11 +254,6 @@ async function requireOwner(env, id, user) {
 async function listStories(env, request) {
   const user = await currentUser(env, request);
   const uid = user ? user.id : -1;
-  // Visitors who are not logged in all see the same list, so it is kept at the edge for a minute.
-  const edge = !user && !isMock(env) && typeof caches !== "undefined" ? caches.default : null;
-  const key = new Request(new URL("/api/stories?guest=1", request.url).toString());
-  const hit = edge && await edge.match(key).catch(() => null);
-  if (hit) return json(await hit.json());
   // Every ready episode; the app groups them into series. Likes / My List / progress are this user's.
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
@@ -279,7 +274,6 @@ async function listStories(env, request) {
   const list = results.map((r) => ({
     ...r, mine: !!r.mine, liked: !!r.liked, saved: !!r.saved, author: String(r.author || "KahaniTV").split(" ")[0],
   }));
-  if (edge) await edge.put(key, json(list, 200, { "cache-control": "public, max-age=60" })).catch(() => {});
   return json(list);
 }
 
