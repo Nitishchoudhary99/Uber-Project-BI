@@ -1,0 +1,469 @@
+{
+ "series": "मालकिन",
+ "about": "An original KahaniTV Studio family drama: in an Udaipur haveli a cruel stepmother marries Ananya off to the driver as punishment. The driver Raghu is secretly Raghav Singhania, a billionaire who came looking for his father's killer. Love, betrayal and twists across 6 episodes of about 2 minutes.",
+ "lang": "hi",
+ "voice": "ai-female",
+ "voice_speed": 0.92,
+ "pause": 1.7,
+ "recap": true,
+ "format": "vertical",
+ "style": "cinematic photoreal Indian family drama, 35mm, royal Udaipur haveli, marble, jharokha windows, warm golden lamps, lake reflections, monsoon rain, rich reds and golds, film grain",
+ "grade": "eq=contrast=1.06:saturation=1.05,colorbalance=rs=0.05:bs=-0.01",
+ "gemini_voice": "Aoede",
+ "gemini_style": "Narrate in Hindi slowly and dramatically, like an emotional family drama told close to the listener, with natural pauses",
+ "cast": {
+  "raghu": {
+   "look": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, plain white shirt with sleeves rolled up",
+   "voice": "hm_omega",
+   "voice_speed": 0.95,
+   "pitch": 0.97,
+   "gemini_voice": "Orus",
+   "gemini_style": "Speak in Hindi in a calm, deep, quietly powerful voice"
+  },
+  "ananya": {
+   "look": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, small red bindi, soft pink anarkali or red saree",
+   "voice": "hf_beta",
+   "voice_speed": 0.95,
+   "pitch": 1.02,
+   "gemini_voice": "Kore",
+   "gemini_style": "Speak in Hindi as a proud, hurt young woman with a soft heart"
+  },
+  "kamini": {
+   "look": "Kamini, 45, glamorous cruel Indian woman, sharp eyebrows, dark red lipstick, hair in a tight bun, red silk saree with heavy diamond jewellery",
+   "voice": "hf_alpha",
+   "voice_speed": 0.95,
+   "pitch": 0.95,
+   "gemini_voice": "Gacrux",
+   "gemini_style": "Speak in Hindi as a sweet-sounding but cruel, scheming woman"
+  },
+  "samar": {
+   "look": "Samar, 30, arrogant rich Indian man, slicked-back hair, designer stubble, white designer suit, gold chain",
+   "voice": "hm_psi",
+   "voice_speed": 1.0,
+   "pitch": 1.0,
+   "gemini_voice": "Algenib",
+   "gemini_style": "Speak in Hindi as an arrogant, mocking rich man"
+  },
+  "tara": {
+   "look": "Tara, 28, elegant Indian woman, short stylish hair, pearl earrings, pastel designer saree, warm smile",
+   "voice": "hf_alpha",
+   "voice_speed": 0.97,
+   "pitch": 1.03,
+   "gemini_voice": "Aoede",
+   "gemini_style": "Speak in Hindi warmly and kindly"
+  },
+  "vikram": {
+   "look": "Vikram Malhotra, 60, dignified Indian man, silver hair and moustache, cream silk kurta",
+   "voice": "hm_omega",
+   "voice_speed": 0.92,
+   "pitch": 0.92,
+   "gemini_voice": "Charon",
+   "gemini_style": "Speak in Hindi as a dignified old father"
+  }
+ },
+ "episodes": [
+  {
+   "title": "मालकिन — सज़ा की शादी",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "उदयपुर की मल्होत्रा हवेली। यहाँ हर चीज़ महँगी थी, सिवाय अनन्या के आँसुओं के। सौतेली माँ कामिनी के लिए वो बस एक बोझ थी।",
+     "image_prompt": "a grand white lakeside haveli in Udaipur at dusk, a young woman in a simple pink anarkali standing alone on a marble balcony, palace lights reflecting on the lake",
+     "camera": "drone-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उस रात अनन्या ने अमीर समर से शादी के लिए मना कर दिया। कामिनी मुस्कुराई। बोली, ठीक है, तो तेरी शादी इस घर के ड्राइवर से होगी।",
+     "image_prompt": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "ananya"
+     ],
+     "mood": "gussa",
+     "motion": "The elegant woman in the red saree leans closer with a cold smile while the young woman steps back in shock, chandelier light flickering"
+    },
+    {
+     "narration": "रघु। चुपचाप रहने वाला ड्राइवर, जिसकी आँखों में कुछ ऐसा था जो नौकरों की आँखों में नहीं होता। उसने सिर झुकाया, और हाँ कह दी।",
+     "image_prompt": "a tall handsome man in a plain white shirt and driver's cap standing beside a vintage car in the haveli courtyard, calm intense eyes, lowering his head",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ]
+    },
+    {
+     "narration": "मंडप में न बाजे थे, न बाराती। सात फेरों में हर फेरा अनन्या के लिए एक सज़ा था। और रघु, हर फेरे पर उसका आँचल सँभाले चलता रहा।",
+     "image_prompt": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "dukh",
+     "motion": "The bride walks slowly around the sacred fire with tears in her eyes while the groom gently holds her dupatta, fire sparks rising in the night"
+    },
+    {
+     "narration": "सर्वेंट क्वार्टर की पहली रात। अनन्या ने दरवाज़ा बंद कर लिया। बोली, मुझे छूना भी मत। रघु ने बस एक तकिया उठाया, और ज़मीन पर सो गया।",
+     "image_prompt": "a small servant quarter room lit by a single bulb, a bride sitting angrily on a bed, the man lying on a mat on the floor with his back to her",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ]
+    },
+    {
+     "narration": "आधी रात, रघु चुपके से बाहर गया। फ़ोन पर किसी से बोला, बोर्ड मीटिंग कल सुबह होगी। और हाँ, मेरे पिता के कातिल का पता लग गया है। वो इसी हवेली में है।",
+     "image_prompt": "the man in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dar",
+     "motion": "The man turns his face from the shadow into the moonlight while speaking on the phone, his eyes sharp and powerful, wind moving the trees behind him"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — बारिश की वो रात",
+   "mood": "romantic",
+   "music": "sensual romantic Indian monsoon music, soft sarangi and santoor, rain, slow and tender",
+   "scenes": [
+    {
+     "narration": "रघु कोई आम ड्राइवर नहीं था। वो था राघव सिंघानिया, पाँच हज़ार करोड़ की सिंघानिया ग्रुप का मालिक। जो पिता की मौत का सच ढूँढने, नौकर बनकर यहाँ आया था।",
+     "image_prompt": "a powerful man in a black suit in a glass skyscraper boardroom in Mumbai, executives standing as he enters, contrasted with his driver's cap lying on the table",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ]
+    },
+    {
+     "narration": "पर अनन्या को कुछ पता नहीं था। वो हर सुबह उसके लिए चाय रखती, बिना कुछ बोले। और रघु हर सुबह मुस्कुराता, जैसे उसे दुनिया का सबसे बड़ा तोहफ़ा मिला हो।",
+     "image_prompt": "morning light in a tiny servant quarter kitchen, the young woman placing a cup of chai on a shelf without looking, the man smiling softly behind her",
+     "camera": "pan-right",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "उस शाम ज़ोर की बारिश हुई। अनन्या छत पर कपड़े उतारने गई, और फिसल गई। रघु ने उसे थाम लिया। बारिश में भीगी दो साँसें, बस एक पल को रुक गईं।",
+     "image_prompt": "heavy monsoon rain on a haveli rooftop at dusk, the man catching the young woman in his arms as she slips, both drenched, faces very close, intense eye contact",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "pyaar",
+     "motion": "Heavy rain pours as the man holds the woman close after catching her, both breathing slowly, their faces inches apart, rain drops running down their faces",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "अनन्या ने नज़रें फेर लीं। पर उस रात, पहली बार, उसने दरवाज़ा बंद नहीं किया।",
+     "image_prompt": "the young woman in a wet saree standing by the open door of the small room at night, looking back over her shoulder, warm lamp light",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "अगले दिन समर आया। सबके सामने रघु के मुँह पर पानी फेंका। बोला, नौकर की औक़ात नौकर जैसी। रघु ने बस चेहरा पोंछा, और हल्का सा मुस्कुरा दिया।",
+     "image_prompt": "a rich arrogant young man in a white designer suit throwing a glass of water on the calm man's face in a luxurious garden party, guests laughing",
+     "camera": "push-in",
+     "refs": [
+      "samar",
+      "raghu"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "रात को अनन्या ने रघु की कमीज़ धोने को उठाई। जेब से एक काला कार्ड गिरा। उस पर सुनहरे अक्षरों में लिखा था, सिंघानिया ग्रुप, चेयरमैन।",
+     "image_prompt": "close-up of a woman's hand holding a matte black metal card with gold lettering that fell from a white shirt pocket, dim lamp light, shocked eyes reflected",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar",
+     "motion": "The woman's trembling hand slowly turns the black card with gold letters, the lamp light glinting on it, her shocked eyes in the background"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — शक",
+   "mood": "drama",
+   "music": "tense emotional Indian drama score, pizzicato strings, heartbeat drums, suspicion and heartbreak",
+   "scenes": [
+    {
+     "narration": "अनन्या ने सोचा, ये कार्ड चोरी का है। उसका पति चोर है? वो रात भर जागती रही, और सुबह चुपके से रघु के पीछे निकल पड़ी।",
+     "image_prompt": "the young woman in a dupatta hiding behind a pillar in a busy Udaipur street at morning, watching the man walk ahead",
+     "camera": "pan-right",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
+     "image_prompt": "a luxurious five-star palace hotel lobby, uniformed staff bowing deeply to the man in plain clothes, the young woman watching confused from the entrance",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ]
+    },
+    {
+     "narration": "फिर एक ख़ूबसूरत औरत आई, तारा। उसने रघु को गले लगाया, और गाल चूम लिया। अनन्या के हाथ से फूलों का गुलदस्ता छूट गया।",
+     "image_prompt": "an elegant beautiful woman in a pastel designer saree hugging the man warmly in a hotel lounge, in the foreground a bouquet of flowers falling from another woman's hand",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "raghu",
+      "ananya"
+     ],
+     "mood": "dukh",
+     "motion": "The bouquet of flowers slowly falls from the woman's hand to the marble floor while in the background the elegant woman hugs the man"
+    },
+    {
+     "narration": "घर लौटकर अनन्या ने कुछ नहीं कहा। पर उस रात उसकी सिसकियाँ, रघु ने दीवार के उस पार सुनीं।",
+     "image_prompt": "the young woman crying silently against a wall in a dark room, on the other side of the wall the man sitting with his head lowered, split composition",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उधर हवेली में कामिनी और समर की फुसफुसाहट। कामिनी बोली, मल्होत्रा मरेगा, जायदाद हमारी होगी। और इल्ज़ाम आएगा, उस ड्राइवर पर।",
+     "image_prompt": "the cruel woman in a red saree and the arrogant young man whispering in a dark corridor lit by a single oil lamp, conspiratorial faces",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "samar"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "और अगली सुबह, विक्रम मल्होत्रा अपने कमरे में बेहोश मिले। उनके दूध के गिलास के पास, रघु की घड़ी पड़ी थी।",
+     "image_prompt": "an older Indian man in a silk kurta unconscious on a carved bed in the morning light, a spilled glass of milk and a man's wristwatch on the side table",
+     "camera": "push-in",
+     "refs": [
+      "vikram"
+     ],
+     "mood": "dar",
+     "motion": "Morning light slowly moves across the unconscious old man on the bed as the camera closes in on the spilled milk glass and the wristwatch beside it"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — बदले की शादी?",
+   "mood": "drama",
+   "music": "dark dramatic Indian score, low cello, sarangi wail, shocking revelation",
+   "scenes": [
+    {
+     "narration": "पुलिस आई। रघु को हथकड़ी लगी। कामिनी ने रोने का नाटक किया। और अनन्या? वो बस चुप खड़ी रही।",
+     "image_prompt": "police officers handcuffing the calm man in the haveli courtyard, the woman in red fake crying, the young woman standing frozen in the background",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "kamini",
+      "ananya"
+     ],
+     "mood": "dukh",
+     "motion": "Police slowly lock handcuffs on the calm man's wrists as he looks back at his wife standing frozen, the woman in red wiping fake tears"
+    },
+    {
+     "narration": "रघु ने जाते-जाते बस इतना कहा, मैंने कुछ नहीं किया अनन्या। तुम पर भरोसा करना मेरी आदत है, तुम भी कोशिश करना।",
+     "image_prompt": "close-up of the handcuffed man looking back with honest pained eyes as he is led to a police jeep, the haveli gate behind",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उसी रात तारा हवेली आई। अनन्या ने गुस्से से कहा, तुम्हारी हिम्मत कैसे हुई? तारा ने धीरे से कहा, भाभी, मैं राघव भैया की बहन हूँ।",
+     "image_prompt": "the elegant woman in a pastel saree standing at the haveli door at night, the young woman shocked, warm lantern light between them",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "ananya"
+     ]
+    },
+    {
+     "narration": "राघव? कौन राघव? तारा ने सब बताया। सिंघानिया ग्रुप, करोड़ों का साम्राज्य। और वो आदमी, जो उसके सामने ज़मीन पर सोता था, उसका मालिक था।",
+     "image_prompt": "the young woman sitting stunned on a bed holding a magazine with the man in a black suit on the cover titled business tycoon, tears in her eyes",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ]
+    },
+    {
+     "narration": "पर फिर तारा ने वो कहा, जिसने अनन्या को तोड़ दिया। बोली, भैया यहाँ आए थे अपने पिता के कातिल को ढूँढने। और सबको लगता था, वो कातिल है, विक्रम मल्होत्रा। तुम्हारे पापा।",
+     "image_prompt": "the young woman's face in extreme close-up, shock and heartbreak, a single tear falling, a candle flame trembling beside her",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तो क्या ये शादी प्यार नहीं, बदला थी? क्या रघु ने उसे बस मोहरा बनाया था?",
+     "image_prompt": "the young woman alone in the rain at night in the haveli courtyard, mangalsutra in her fist, looking up at the sky in anguish",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh",
+     "motion": "Rain falls on the young woman alone in the dark courtyard as she clenches the mangalsutra in her fist and slowly looks up at the sky",
+     "fx": [
+      "rain"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — असली कातिल",
+   "mood": "drama",
+   "music": "intense thriller Indian score, ticking clock, fast tabla, rising strings, danger",
+   "scenes": [
+    {
+     "narration": "अनन्या जेल पहुँची। सलाखों के पार रघु। उसने पूछा, सच बताओ, मुझसे शादी बदले के लिए की थी?",
+     "image_prompt": "a dim prison visiting room, the young woman facing the man through iron bars, both lit by a harsh single light, emotional confrontation",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "dukh",
+     "motion": "Through the iron bars the man slowly reaches his hand toward the woman's hand, both with tears in their eyes, harsh light flickering"
+    },
+    {
+     "narration": "रघु की आँखें भर आईं। बोला, हवेली में आया था बदले के लिए। पर उस मंडप में, तुम्हारे आँसू देखकर, मैं बदला भूल गया। हर फेरा सच था अनन्या।",
+     "image_prompt": "close-up of the man behind the bars with tears in his eyes speaking honestly, soft light on his face",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "अनन्या ने आँसू पोंछे। अब वो रोने वाली लड़की नहीं थी। वो अपने पति को बचाएगी, और अपने पापा का सच भी ढूँढेगी।",
+     "image_prompt": "the young woman walking out of the prison gate with determined eyes, wind in her hair, sunset behind",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ]
+    },
+    {
+     "narration": "आधी रात, उसने कामिनी की अलमारी खोली। एक पुरानी डायरी मिली। पंद्रह साल पहले की तारीख़। और एक नाम, सिंघानिया। ज़हर की मात्रा तक लिखी थी।",
+     "image_prompt": "the young woman with a phone torch opening a secret drawer in a dark luxurious bedroom, finding an old leather diary with handwritten pages",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सच साफ़ था। राघव के पिता को कामिनी ने मारा था। और अब वो विक्रम को भी मार रही थी। अनन्या के पापा बेगुनाह थे।",
+     "image_prompt": "close-up of the old diary pages with a dried rose and an old photograph of two business partners shaking hands, torch light trembling",
+     "camera": "push-in",
+     "mood": "dar"
+    },
+    {
+     "narration": "तभी पीछे से आवाज़ आई। बहुत होशियार हो गई है तू। अनन्या पलटी। कामिनी के हाथ में बंदूक थी।",
+     "image_prompt": "the cruel woman in a red saree pointing a pistol in a dark bedroom doorway, the young woman turning around in terror holding the diary",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "ananya"
+     ],
+     "mood": "dar",
+     "motion": "The woman in the red saree steps out of the dark doorway raising a pistol while the young woman slowly turns around in terror clutching the diary"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — मेरी ज़िंदगी की मालकिन",
+   "mood": "romantic",
+   "music": "triumphant emotional Indian finale, big strings, shehnai, choir, tears of joy",
+   "scenes": [
+    {
+     "narration": "कामिनी अनन्या को छत पर ले आई। बोली, यहाँ से गिरेगी, तो सब कहेंगे, पति के ग़म में जान दे दी।",
+     "image_prompt": "the cruel woman forcing the young woman to the edge of a haveli rooftop at night at gunpoint, the lake and palace lights far below, wind",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "ananya"
+     ],
+     "mood": "dar",
+     "motion": "Strong wind whips the young woman's dupatta as the woman with the pistol pushes her toward the rooftop edge, palace lights glowing far below"
+    },
+    {
+     "narration": "तभी हवेली के बाहर गाड़ियों का काफ़िला रुका। पुलिस, वकील, और काले सूट में एक आदमी। राघव सिंघानिया। ज़मानत पर, पूरे शान से।",
+     "image_prompt": "a convoy of black luxury cars arriving at the haveli gate at night with headlights, police jeeps, the man in a black suit stepping out powerfully",
+     "camera": "drone-in",
+     "refs": [
+      "raghu"
+     ]
+    },
+    {
+     "narration": "राघव छत पर पहुँचा। बोला, कामिनी जी, जिस जायदाद के लिए आपने दो ख़ून किए, उसका हर क़र्ज़ा मैंने कल ख़रीद लिया। अब मल्होत्रा हवेली मेरी है।",
+     "image_prompt": "the man in the black suit on the rooftop facing the woman in red with the pistol, calm and commanding, police behind him",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "kamini"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "कामिनी काँपी। बंदूक गिरी। पुलिस ने उसे और समर को पकड़ लिया। उधर अस्पताल में, विक्रम मल्होत्रा ने आँखें खोलीं।",
+     "image_prompt": "police arresting the woman in red and the arrogant young man on the rooftop at night, the pistol on the floor, red and blue lights",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "samar"
+     ]
+    },
+    {
+     "narration": "अनन्या राघव के सामने खड़ी थी। बोली, अब मैं कौन हूँ तुम्हारी? मालकिन, या नौकर की बीवी?",
+     "image_prompt": "the young woman facing the man in the black suit on the moonlit rooftop, tears and a small smile, wind in her hair, palace lights behind",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "राघव घुटनों पर बैठा। उसके हाथ में वही सादा मंगलसूत्र था। बोला, तुम मेरी ज़िंदगी की मालकिन हो। नौकर तो मैं हूँ, सिर्फ़ तुम्हारा।",
+     "image_prompt": "the man kneeling on the moonlit rooftop holding a simple mangalsutra up to the crying smiling young woman, fireworks over the Udaipur lake behind",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "pyaar",
+     "motion": "The man kneels and lifts the mangalsutra toward the woman, she covers her mouth with tears of joy and smiles, fireworks bloom over the lake behind them"
+    }
+   ]
+  }
+ ],
+ "poster": {
+  "image_prompt": "a royal Udaipur haveli at night with the lake behind, a tall handsome man in a plain white driver's shirt standing protectively behind a beautiful bride in a red saree, his shadow on the wall is a man in a black suit with a crown-like silhouette of skyscrapers, dramatic and romantic",
+  "refs": [
+   "raghu",
+   "ananya"
+  ],
+  "tagline": "उसने नौकर से शादी की... पर वो नौकर, पूरे शहर का मालिक था",
+  "color": "&H0030A0FF"
+ }
+}

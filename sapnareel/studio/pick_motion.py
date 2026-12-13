@@ -20,7 +20,7 @@ def score(i, sc, n):
     text = " ".join(str(sc.get(k) or "") for k in ("motion", "image_prompt", "narration", "mood"))
     s = 3 * min(len(sc.get("refs") or []), 2)
     s += 2 * len(set(m.lower() for m in FEEL.findall(text)))
-    s += 2 if sc.get("motion") else 0
+    s += 6 if sc.get("motion") else 0
     s += 3 if sc.get("mood") in ("dar", "dukh", "pyaar", "gussa") else 0
     s -= 4 if WIDE.search(sc.get("image_prompt") or "") else 0
     s -= 5 if i == 0 else 0
