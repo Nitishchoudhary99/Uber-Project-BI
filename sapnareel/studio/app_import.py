@@ -114,7 +114,17 @@ def main():
     cover_only = "--cover-only" in args
     if cover_only:
         args.remove("--cover-only")
+    no_qc = "--no-qc" in args
+    if no_qc:
+        args.remove("--no-qc")
     eps = [int(a) for a in args]
+    if video and not no_qc:
+        # Nothing reaches the app without passing the free auto check (qc.py: film, voices, motion clips).
+        for e in eps:
+            r = subprocess.run([sys.executable, os.path.join(HERE, "qc.py"), file, str(e)], capture_output=True, text=True)
+            if r.returncode:
+                print(f"QC held back episode {e}: {r.stdout.strip()}")
+                sys.exit(3)
     series = json.load(open(file))
     slug = os.path.splitext(os.path.basename(file))[0]
     state = os.path.join(HERE, ".state")

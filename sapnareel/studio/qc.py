@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""KahaniTV Studio auto quality check: free, local, no AI calls. Run before an episode goes to the app.
+
+  python3 qc.py series/kali-gufa.json 3            -> exit 0 if it passes, 1 if not; report in .state/qc/
+  python3 qc.py series/kali-gufa.json 1-6 --voices  -> only the scene voices (after kaggle.mjs voice)
+
+Checks
+  film:   opens, has video + audio, 1080x1920, length 60-240 s, no black stretch > 1.5 s, no frozen picture > 6 s
+          (a still picture with a camera move is not frozen), loudness -18..-11 LUFS, no clipping
+  voices: every scene has one, 1-40 s, not silent, no long dead air inside, and all scenes sound like the same
+          voice engine (sample-rate, exact-zero samples and high-frequency share within the series' range;
+          this caught episodes that were half one voice and half another)
+  motion: each real-motion clip opens, is not black and does not flicker to black
+Writes .state/qc/<series>-eN.json and appends one line to .state/qc/report.txt (PASS / FAIL + reasons).
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import wave
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE = os.path.join(HERE, ".state")
+QC = os.path.join(STATE, "qc")
+
+
+
+def probe(f):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration",
+                          "-of", "json", f], capture_output=True, text=True).stdout
+    return json.loads(out or "{}")
+
+
+def film_checks(f):
+    bad = []
+    if not os.path.exists(f):
+        return ["film missing"]
+    p = probe(f)
+    kinds = [s.get("codec_type") for s in p.get("streams", [])]
+    if "video" not in kinds or "audio" not in kinds:
+        return [f"film streams {kinds}"]
+    v = next(s for s in p["streams"] if s["codec_type"] == "video")
+    dur = float(p.get("format", {}).get("duration", 0))
+    if (v.get("width"), v.get("height")) != (1080, 1920):
+        bad.append(f"size {v.get('width')}x{v.get('height')}")
+    if not 60 <= dur <= 240:
+        bad.append(f"length {dur:.0f}s")
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-vf", "fps=4,scale=270:-2,blackdetect=d=1.5:pix_th=0.06,"
+                          "freezedetect=n=0.0008:d=6", "-af", "ebur128=peak=true", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    blacks = re.findall(r"black_duration:([\d.]+)", log)
+    # the end card fades to black on purpose: ignore a black stretch in the last 6 s
+    starts = [float(x) for x in re.findall(r"black_start:([\d.]+)", log)]
+    for s, d in zip(starts, blacks):
+        if s < dur - 6:
+            bad.append(f"black {float(d):.1f}s at {s:.0f}s")
+    for s in re.findall(r"freeze_start: ([\d.]+)", log):
+        if float(s) < dur - 8:
+            bad.append(f"frozen picture at {float(s):.0f}s")
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", log)
+    if m:
+        lufs = float(m[-1])
+        if not -18 <= lufs <= -11:
+            bad.append(f"loudness {lufs} LUFS")
+    pk = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", log)
+    if pk and float(pk[-1]) > 0.5:
+        bad.append(f"clipping peak {pk[-1]} dBFS")
+    return bad
+
+
+def voice_stats(f):
+    with wave.open(f) as w:
+        sr, n, ch = w.getframerate(), w.getnframes(), w.getnchannels()
+        a = np.frombuffer(w.readframes(n), dtype=np.int16).astype(np.float32)
+    if ch > 1:
+        a = a.reshape(-1, ch).mean(1)
+    a /= 32768.0
+    dur = len(a) / sr
+    rms = float(np.sqrt(np.mean(a ** 2))) if len(a) else 0.0
+    spec = np.abs(np.fft.rfft(a[: sr * 20])) if len(a) else np.zeros(2)
+    freqs = np.fft.rfftfreq(min(len(a), sr * 20), 1 / sr) if len(a) else np.zeros(2)
+    hf = float(spec[freqs > 4000].sum() / max(1e-9, spec.sum()))
+    # longest run of near-silence inside the voice (dead air)
+    win = max(1, sr // 20)
+    env = np.array([np.abs(a[i:i + win]).max() for i in range(0, len(a) - win, win)]) if len(a) > win else np.zeros(1)
+    quiet = env < 0.01
+    longest, cur = 0, 0
+    for q in quiet:
+        cur = cur + 1 if q else 0
+        longest = max(longest, cur)
+    # exact-zero samples while someone is speaking: an engine signature (silence padding is left out)
+    loud = np.repeat(env >= 0.01, win)[: len(a)] if len(a) > win else np.zeros(len(a), bool)
+    zero = float(np.mean(a[: len(loud)][loud] == 0)) if loud.any() else 1.0
+    return {"sr": sr, "dur": dur, "rms": rms, "zero": zero, "hf": hf, "gap": longest * win / sr}
+
+
+def voice_checks(slug, e, nscenes):
+    bad, stats = [], {}
+    for s in range(1, nscenes + 1):
+        f = os.path.join(STATE, f"{slug}-e{e}-s{s}.wav")
+        if not os.path.exists(f):
+            bad.append(f"s{s} voice missing")
+            continue
+        st = voice_stats(f)
+        stats[s] = st
+        if not 1 <= st["dur"] <= 40:
+            bad.append(f"s{s} voice length {st['dur']:.1f}s")
+        if st["rms"] < 0.01:
+            bad.append(f"s{s} voice silent")
+        if st["gap"] > 2.2:
+            bad.append(f"s{s} dead air {st['gap']:.1f}s")
+    if len(stats) > 1:
+        srs = {v["sr"] for v in stats.values()}
+        if len(srs) > 1:
+            bad.append(f"mixed sample rates {sorted(srs)}")
+        hf = np.array([v["hf"] for v in stats.values()])
+        zero = np.array([v["zero"] for v in stats.values()])
+        med_hf, med_zero = float(np.median(hf)), float(np.median(zero))
+        for s, v in stats.items():
+            if abs(v["hf"] - med_hf) > max(0.12, med_hf * 0.6) or abs(v["zero"] - med_zero) > 0.01:
+                bad.append(f"s{s} sounds like a different voice (hf {v['hf']:.2f} vs {med_hf:.2f}, zero {v['zero']:.3f} vs {med_zero:.3f})")
+    return bad, {k: {kk: round(vv, 4) for kk, vv in v.items()} for k, v in stats.items()}
+
+
+def motion_checks(slug, e, nscenes):
+    bad = []
+    for s in range(1, nscenes + 1):
+        f = os.path.join(STATE, f"{slug}-e{e}-s{s}.motion.mp4")
+        if not os.path.exists(f):
+            continue
+        log = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-vf", "blackdetect=d=0.2:pix_th=0.06", "-f", "null", "-"],
+                             capture_output=True, text=True).stderr
+        if "Invalid data" in log or "moov atom not found" in log:
+            bad.append(f"s{s} motion clip broken")
+        elif "black_start" in log:
+            bad.append(f"s{s} motion clip goes black")
+    return bad
+
+
+def main():
+    series_file, rng = sys.argv[1], sys.argv[2]
+    slug = os.path.basename(series_file).replace(".json", "")
+    series = json.load(open(series_file))
+    a, _, b = rng.partition("-")
+    os.makedirs(QC, exist_ok=True)
+    ok_all = True
+    for e in range(int(a), int(b or a) + 1):
+        n = len(series["episodes"][e - 1]["scenes"])
+        bad, vstats = voice_checks(slug, e, n)
+        if "--voices" not in sys.argv:
+            bad += motion_checks(slug, e, n)
+            bad += film_checks(os.path.join(STATE, f"{slug}-episode-{e}.mp4"))
+        ok = not bad
+        ok_all &= ok
+        json.dump({"series": slug, "episode": e, "pass": ok, "problems": bad, "voices": vstats},
+                  open(os.path.join(QC, f"{slug}-e{e}.json"), "w"), ensure_ascii=False, indent=1)
+        line = f"{slug} e{e} {'PASS' if ok else 'FAIL'}" + ("" if ok else ": " + "; ".join(bad))
+        with open(os.path.join(QC, "report.txt"), "a") as r:
+            r.write(line + "\n")
+        print(line)
+    sys.exit(0 if ok_all else 1)
+
+
+if __name__ == "__main__":
+    main()
