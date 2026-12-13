@@ -9,7 +9,7 @@ Opus narration saved in the app's media table (plus a small cover copy, <cover>-
 made smaller) in 512 KiB pieces in video_parts, so the admin page's "Import studio videos" button moves it into Google Drive.
 Running it again for an episode updates that episode (same story id), so a re-made video can be imported again.
 """
-import json
+import atexit, json, random
 import os
 import subprocess
 import sys
@@ -87,14 +87,23 @@ def ff(*args):
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args], check=True)
 
 
+STAGE_ID = random.randint(1, 2**31)
+atexit.register(lambda: q("DELETE FROM import_stage WHERE id = ?", (STAGE_ID,)))
+
+
 def staged(data):
     """Sends bytes to D1 as hex text in pieces (a statement is at most 100 KB; joining BLOBs with || turns them
-    into text and loses everything after a zero byte), and returns the SQL that turns them back into a BLOB."""
-    q("CREATE TABLE IF NOT EXISTS import_staging (id INTEGER PRIMARY KEY CHECK (id = 1), hex TEXT NOT NULL)")
-    q("INSERT OR REPLACE INTO import_staging (id, hex) VALUES (1, '')")
-    for i in range(0, len(data), 40000):
-        q("UPDATE import_staging SET hex = hex || ? WHERE id = 1", (data[i:i + 40000].hex(),))
-    return "(SELECT unhex(hex) FROM import_staging WHERE id = 1)"
+    into text and loses everything after a zero byte), and returns the SQL that turns them back into a BLOB.
+    Each run has its own staging row, so two imports at once cannot mix their bytes; the length is checked."""
+    q("CREATE TABLE IF NOT EXISTS import_stage (id INTEGER PRIMARY KEY, hex TEXT NOT NULL)")
+    for attempt in range(3):
+        q("INSERT OR REPLACE INTO import_stage (id, hex) VALUES (?, '')", (STAGE_ID,))
+        for i in range(0, len(data), 40000):
+            q("UPDATE import_stage SET hex = hex || ? WHERE id = ?", (data[i:i + 40000].hex(), STAGE_ID))
+        got = q("SELECT length(hex) AS n FROM import_stage WHERE id = ?", (STAGE_ID,))
+        if got and got[0]["n"] == 2 * len(data):
+            return f"(SELECT unhex(hex) FROM import_stage WHERE id = {STAGE_ID})"
+    raise SystemExit("D1: staged bytes came out the wrong size three times")
 
 
 def put_media(key, path, type_):
