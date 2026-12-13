@@ -119,11 +119,13 @@ def main():
         args.remove("--no-qc")
     eps = [int(a) for a in args]
     if video and not no_qc:
-        # Nothing reaches the app without passing the free auto check (qc.py: film, voices, motion clips).
+        # Nothing reaches the app without passing the auto check, which also fixes what it finds (autofix.py:
+        # pictures judged by Cloudflare's vision AI and re-painted with its better prompt; film, voices and
+        # motion clips checked by qc.py and rebuilt).
         for e in eps:
-            r = subprocess.run([sys.executable, os.path.join(HERE, "qc.py"), file, str(e)], capture_output=True, text=True)
+            r = subprocess.run([sys.executable, os.path.join(HERE, "autofix.py"), file, str(e)], text=True)
             if r.returncode:
-                print(f"QC held back episode {e}: {r.stdout.strip()}")
+                print(f"QC held back episode {e} (see .state/qc/report.txt)")
                 sys.exit(3)
     series = json.load(open(file))
     slug = os.path.splitext(os.path.basename(file))[0]

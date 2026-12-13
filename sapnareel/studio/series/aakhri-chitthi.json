@@ -215,7 +215,8 @@
       "fog",
       "embers"
      ],
-     "motion": "The old jeep drives through the foggy night road towards the camera, headlights glaring, the fire glowing on the hill behind"
+     "motion": "The old jeep drives through the foggy night road towards the camera, headlights glaring, the fire glowing on the hill behind",
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने सुबह की पहली बस पकड़ी। हाथ में वही नीला लिफ़ाफ़ा था। उनतालीस साल की देर से ही सही, ये चिट्ठी आज अपने पते पर पहुँचेगी।",
@@ -228,7 +229,8 @@
       "glow",
       "dust"
      ],
-     "motion": "The young woman looks out of the bus window at the passing green valley, the envelope held to her chest, sunlight flickering through the window"
+     "motion": "The young woman looks out of the bus window at the passing green valley, the envelope held to her chest, sunlight flickering through the window",
+     "qc_ok": true
     },
     {
      "narration": "अल्मोड़ा के एक पुराने स्कूल में, लोगों ने बताया, शांति दीदी यहाँ तीस साल तक बच्चों को पढ़ाती रहीं। अब वो स्कूल के पीछे वाले छोटे से घर में रहती हैं, अकेली।",
@@ -240,7 +242,8 @@
      "fx": [
       "glow"
      ],
-     "motion": "School children run and play around the courtyard under the big tree, the young woman in the red scarf talks with the old man at the gate"
+     "motion": "School children run and play around the courtyard under the big tree, the young woman in the red scarf talks with the old man at the gate",
+     "qc_ok": true
     },
     {
      "narration": "आँगन में धूप सेंकती एक बुज़ुर्ग महिला ने चश्मा ठीक किया। मीरा ने काँपते हाथों से लिफ़ाफ़ा आगे बढ़ाया, और कहा, आपकी चिट्ठी है, शांति जी। थोड़ी देर से आई है।",
@@ -254,7 +257,8 @@
       "glow",
       "dust"
      ],
-     "motion": "The young woman holds out the blue envelope and the old woman in the yellow saree slowly reaches out and takes it with trembling hands"
+     "motion": "The young woman holds out the blue envelope and the old woman in the yellow saree slowly reaches out and takes it with trembling hands",
+     "qc_ok": true
     },
     {
      "narration": "शांति जी ने चिट्ठी पढ़ी। एक बार, फिर दोबारा। आँखों से आँसू बहते रहे, पर होंठों पर एक मुस्कान आ गई। बोलीं, मैं सोचती रही, वो मुझे भूल गया।",
@@ -267,7 +271,8 @@
       "glow",
       "dust"
      ],
-     "motion": "The old woman reads the letter, tears rolling down her cheeks as a gentle smile slowly spreads across her face, golden light"
+     "motion": "The old woman reads the letter, tears rolling down her cheeks as a gentle smile slowly spreads across her face, golden light",
+     "qc_ok": true
     },
     {
      "narration": "उसी शाम, मीरा शांति जी को लेकर उसी पुराने पुल पर पहुँची। पुल के दूसरे छोर पर, छड़ी के सहारे, हरीश बिष्ट खड़े थे।",
@@ -281,7 +286,8 @@
      "fx": [
       "glow"
      ],
-     "motion": "Two women walk slowly onto the iron bridge at sunset while the old man waits at the far end leaning on his stick, the river flowing below"
+     "motion": "Two women walk slowly onto the iron bridge at sunset while the old man waits at the far end leaning on his stick, the river flowing below",
+     "qc_ok": true
     },
     {
      "narration": "उनतालीस साल बाद, दोनों धीरे धीरे एक दूसरे की ओर बढ़े। किसी ने कुछ नहीं कहा। हरीश ने बस अपना शॉल उतारकर, शांति के कंधों पर डाल दिया।",
@@ -294,7 +300,8 @@
      "fx": [
       "glow"
      ],
-     "motion": "The old man gently lays his brown shawl over the old woman's shoulders and they smile at each other with tears, warm sunset light flaring"
+     "motion": "The old man gently lays his brown shawl over the old woman's shoulders and they smile at each other with tears, warm sunset light flaring",
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने अपनी साइकिल उठाई और मुस्कुराते हुए घर की ओर चल दी। कुछ चिट्ठियाँ देर से पहुँचती हैं, पर जब पहुँचती हैं, तो पूरी ज़िंदगी बदल देती हैं।",
@@ -307,7 +314,8 @@
       "glow",
       "fog"
      ],
-     "motion": "The young woman rides her bicycle along the mountain road at dusk, smiling, the snowy peaks glowing pink behind her"
+     "motion": "The young woman rides her bicycle along the mountain road at dusk, smiling, the snowy peaks glowing pink behind her",
+     "qc_ok": true
     }
    ]
   }

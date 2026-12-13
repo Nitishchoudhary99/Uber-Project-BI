@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""KahaniTV Studio auto-fix: checks an episode, says what is wrong, and gets it fixed by itself.
+
+  python3 autofix.py series/kali-gufa.json 3        -> exit 0 when the episode is good (fixed if needed)
+
+1. Pictures: Cloudflare's vision AI (Mistral Small 3.1, Apache-2.0) looks at every scene picture next to the
+   character's reference photo: same person? faces and hands normal? matches the scene? no text or watermark?
+   When a picture is bad, the same AI writes a better picture prompt that avoids the problem; the scene is painted
+   again with it (film.mjs, Cloudflare picture model).
+2. Film, voices, motion clips: qc.py. Each problem has its own fix: a voice that sounds different or has dead air
+   is spoken again, a black or frozen stretch has its scene clip rebuilt, wrong loudness is mixed again, a broken
+   motion clip is dropped (the scene falls back to its picture with a camera move).
+3. The episode is made again and checked again, at most 2 rounds. Every step goes to .state/qc/report.txt in
+   plain words, so a person (or Claude) only reads one line per episode.
+"""
+import base64
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.request
+
+import qc
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE = qc.STATE
+ACCOUNT = os.environ.get("CF_ACCOUNT_ID", "")
+TOKEN = os.environ.get("CF_API_TOKEN", "")
+VISION = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+
+
+def say(line):
+    os.makedirs(qc.QC, exist_ok=True)
+    stamp = time.strftime("%H:%M", time.gmtime())
+    with open(os.path.join(qc.QC, "report.txt"), "a") as r:
+        r.write(f"[{stamp}] {line}\n")
+    print(line, flush=True)
+
+
+def ask(content, max_tokens=400):
+    body = json.dumps({"messages": [{"role": "user", "content": content}], "max_tokens": max_tokens, "temperature": 0.2}).encode()
+    req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT}/ai/run/{VISION}", data=body,
+                                 headers={"authorization": f"Bearer {TOKEN}", "content-type": "application/json"})
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                out = json.load(r)["result"]
+            return out["choices"][0]["message"]["content"] if "choices" in out else out.get("response", "")
+        except Exception as err:  # noqa: BLE001
+            if i == 2:
+                raise
+            time.sleep(10)
+
+
+def img(path, w=448):
+    small = path + ".qc.jpg"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-vf", f"scale={w}:-2", "-q:v", "4", small], check=True)
+    b = base64.b64encode(open(small, "rb").read()).decode()
+    os.remove(small)
+    return {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b}"}}
+
+
+def as_json(text):
+    m = re.search(r"\{.*\}", text or "", re.S)
+    try:
+        return json.loads(m.group(0)) if m else None
+    except json.JSONDecodeError:
+        return None
+
+
+def judge_picture(series, slug, e, s, sc):
+    pic = os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg")
+    if not os.path.exists(pic):
+        return None
+    refs = [r for r in sc.get("refs") or [] if r in (series.get("cast") or {})][:2]
+    content = []
+    for r in refs:
+        ref = os.path.join(STATE, f"{slug}-cast-{r}.jpg")
+        if not os.path.exists(ref):
+            ref = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), f"{slug}-pictures", f"cast-{r}.jpg")
+        if os.path.exists(ref):
+            content += [{"type": "text", "text": f"Reference photo of the character {r}: {series['cast'][r].get('look') or series['cast'][r].get('prompt') or series['cast'][r].get('description') or ''}"}, img(ref, 320)]
+    content += [{"type": "text", "text": "The scene picture to check:"}, img(pic), {"type": "text", "text": (
+        f"This picture is for a vertical Indian film scene. The scene should show: {sc['image_prompt']}\n"
+        "Check strictly and answer only with JSON: {\"ok\": true/false, \"problem\": \"short reason or empty\", "
+        "\"better_prompt\": \"a rewritten picture prompt that fixes the problem, or empty\"}.\n"
+        "Mark ok=false only for real problems a viewer would notice: a character clearly not the same person as the "
+        "reference photo (different age, gender or face), deformed or extra faces, hands or limbs, wrong number of "
+        "people, visible text, letters or watermarks, or a picture that does not show the scene at all. Small style "
+        "differences are fine. The better_prompt must keep the scene's meaning and say plainly what to avoid.")}]
+    return as_json(ask(content))
+
+
+def scene_at(slug, e, t, n):
+    """The scene playing at second t of the film (scene clips play one after another, 0.5 s crossfades)."""
+    d = os.path.join(STATE, "film", slug, f"e{e}")
+    d = d if os.path.isdir(d) else None
+    at = 0.0
+    for s in range(1, n + 1):
+        f = None
+        if d:
+            for name in (f"c{s:02d}m.mp4", f"c{s:02d}.mp4"):
+                if os.path.exists(os.path.join(d, name)):
+                    f = os.path.join(d, name)
+                    break
+        dur = float(qc.probe(f).get("format", {}).get("duration", 0)) if f else 12.0
+        if t < at + dur:
+            return s
+        at += max(1.0, dur - 0.5)
+    return n
+
+
+def clip_files(slug, e, s):
+    d = os.path.join(STATE, "film", slug, f"e{e}")
+    return [os.path.join(d, f"c{s:02d}{m}.mp4") for m in ("", "m") if os.path.exists(os.path.join(d, f"c{s:02d}{m}.mp4"))]
+
+
+def drop(*paths):
+    for p in paths:
+        if p and os.path.exists(p):
+            os.remove(p)
+
+
+def main():
+    file, e = sys.argv[1], int(sys.argv[2])
+    slug = os.path.basename(file).replace(".json", "")
+    episode_mp4 = os.path.join(STATE, f"{slug}-episode-{e}.mp4")
+    pics_dir = os.path.join(os.path.dirname(os.path.abspath(file)), f"{slug}-pictures")
+    for rnd in (1, 2, 3):
+        series = json.load(open(file))
+        scenes = series["episodes"][e - 1]["scenes"]
+        n = len(scenes)
+        fixes = []
+        # 1. pictures (Cloudflare vision AI), only in the first two rounds
+        if rnd < 3 and ACCOUNT and TOKEN:
+            changed = False
+            for s, sc in enumerate(scenes, 1):
+                if sc.get("qc_ok"):
+                    continue
+                try:
+                    v = judge_picture(series, slug, e, s, sc)
+                except Exception as err:  # noqa: BLE001
+                    say(f"{slug} e{e} s{s}: picture check skipped ({str(err)[:80]})")
+                    continue
+                if v is None:
+                    continue
+                if v.get("ok") is False and v.get("better_prompt"):
+                    fixes.append(f"s{s} tasveer: {v.get('problem')}")
+                    sc.setdefault("image_prompt_first", sc["image_prompt"])
+                    sc["image_prompt"] = v["better_prompt"]
+                    drop(os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg"), os.path.join(pics_dir, f"e{e}-s{s}.jpg"),
+                         os.path.join(STATE, f"{slug}-e{e}-s{s}.motion.mp4"), *clip_files(slug, e, s), episode_mp4)
+                    changed = True
+                else:
+                    sc["qc_ok"] = True
+                    changed = True
+            if changed:
+                json.dump(series, open(file, "w"), ensure_ascii=False, indent=1)
+        # 2. film, voices, motion (qc.py)
+        bad, _ = qc.voice_checks(slug, e, n)
+        bad += qc.motion_checks(slug, e, n)
+        if os.path.exists(episode_mp4) and not fixes:
+            bad += qc.film_checks(episode_mp4)
+        for p in bad:
+            m = re.match(r"s(\d+) ", p)
+            s = int(m.group(1)) if m else None
+            if "voice" in p or "dead air" in p:
+                fixes.append(f"{p} -> awaaz dobara")
+                drop(os.path.join(STATE, f"{slug}-e{e}-s{s}.wav") if s else None, *(clip_files(slug, e, s) if s else []), episode_mp4)
+            elif "motion clip" in p:
+                fixes.append(f"{p} -> motion clip hataya, tasveer + camera")
+                drop(os.path.join(STATE, f"{slug}-e{e}-s{s}.motion.mp4"), *clip_files(slug, e, s), episode_mp4)
+            elif p.startswith("black") or p.startswith("frozen"):
+                t = float(re.search(r"at (\d+)", p).group(1))
+                s = scene_at(slug, e, t, n)
+                fixes.append(f"{p} (scene {s}) -> scene clip dobara")
+                drop(*clip_files(slug, e, s), episode_mp4)
+            elif "loudness" in p or "clipping" in p:
+                fixes.append(f"{p} -> mix dobara")
+                drop(episode_mp4)
+            elif "film missing" in p:
+                pass
+            else:
+                fixes.append(f"{p} -> film dobara")
+                drop(episode_mp4)
+        if not fixes and os.path.exists(episode_mp4):
+            say(f"{slug} e{e} PASS (round {rnd})")
+            return 0
+        if fixes:
+            say(f"{slug} e{e} round {rnd} theek kar raha: " + "; ".join(fixes))
+        if rnd == 3:
+            break
+        # voices of Parler series come from the Kaggle GPU, the rest from film.mjs
+        if series.get("parler_desc") and any(not os.path.exists(os.path.join(STATE, f"{slug}-e{e}-s{s}.wav")) for s in range(1, n + 1)):
+            env = dict(os.environ, KAGGLE_SLUG="kahanitv-voice")
+            subprocess.run(["node", "kaggle.mjs", "voice", file, f"{e}-{e}"], cwd=HERE, env=env)
+            time.sleep(90)
+            while '"running"' in subprocess.run(["curl", "-s", "https://www.kaggle.com/api/v1/kernels/status?userName="
+                                                 f"{os.environ.get('KAGGLE_USER', 'nitishchoudhary99')}&kernelSlug=kahanitv-voice"],
+                                                capture_output=True, text=True).stdout:
+                time.sleep(30)
+            subprocess.run(["node", "kaggle.mjs", "fetch", file], cwd=HERE, env=env)
+        subprocess.run(["node", "film.mjs", file, "--episodes", str(e)], cwd=HERE)
+    say(f"{slug} e{e} FAIL after fixes: needs a person to look")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
