@@ -1407,7 +1407,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कमरे के हर आईने पर भाप जम गई। और उस भाप पर, किसी अनदेखी उँगली ने लिखना शुरू किया — दूल्हा... दूल्हा... दूल्हा।",
@@ -1416,7 +1417,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Marks appear one by one in the fog on the mirror"
+     "motion": "Marks appear one by one in the fog on the mirror",
+     "qc_ok": true
     },
     {
      "narration": "फ़र्श से पानी रिसने लगा। ठंडा, हरा, बावड़ी का पानी। वो उनके टख़नों तक चढ़ आया।",
@@ -1429,7 +1431,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Water bubbles up through the cracks and rises"
+     "motion": "Water bubbles up through the cracks and rises",
+     "qc_ok": true
     },
     {
      "narration": "अचानक रिया की चीख़ गूँजी। आरव पलटा। रिया वहाँ नहीं थी। सिर्फ़ उसका फ़ोन पानी में चमक रहा था।",
@@ -1440,7 +1443,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव रिया को पुकारता हुआ गलियारों में भागा। हर मोड़ पर एक नया दरवाज़ा, और हर दरवाज़े के पीछे और अँधेरा।",
@@ -1453,17 +1457,20 @@
       "flicker",
       "dust"
      ],
-     "motion": "He runs down the corridor, the torchlight swinging"
+     "motion": "He runs down the corridor, the torchlight swinging",
+     "qc_ok": true
     },
     {
      "narration": "एक कमरे से रोशनी आ रही थी। अंदर दीये जल रहे थे। सुहाग की सेज सजी थी, गुलाब की पंखुड़ियाँ, और ताज़ी मेंहदी की ख़ुशबू।",
-     "image_prompt": "A haveli bridal chamber lit by dozens of oil lamps, a bed decorated with red roses and marigolds, a fresh henna bowl, everything new amid the ruin, eerie",
+     "image_prompt": "A haveli bridal chamber lit by dozens of oil lamps, a bed decorated with red roses and marigolds, a fresh henna bowl, everything new amid the ruin, eerie. Ensure the room is lit by many oil lamps.",
      "camera": "zoom-in",
      "fx": [
       "glow",
       "flicker"
      ],
-     "motion": "The lamp flames sway together as if in a breeze"
+     "motion": "The lamp flames sway together as if in a breeze",
+     "image_prompt_first": "A haveli bridal chamber lit by dozens of oil lamps, a bed decorated with red roses and marigolds, a fresh henna bowl, everything new amid the ruin, eerie",
+     "qc_ok": true
     },
     {
      "narration": "सवा सौ साल से बंद हवेली में किसी ने ये सब आज ही सजाया था। बिस्तर पर एक दूल्हे का साफ़ा रखा था।",
@@ -1471,7 +1478,8 @@
      "camera": "zoom-in",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "पीछे से आवाज़ आई, 'भाई!' दरवाज़े पर कबीर खड़ा था, सिर से पाँव तक भीगा, मुस्कुराता हुआ। 'चल, बारात तैयार है।'",
@@ -1485,7 +1493,8 @@
       "flicker"
      ],
      "motion": "Water drips steadily from Kabir as his smile grows",
-     "who": "kabir"
+     "who": "kabir",
+     "qc_ok": true
     }
    ]
   },
@@ -1698,7 +1707,7 @@
    "scenes": [
     {
      "narration": "सुबह आरव ने चुनरी खोलनी चाही। गाँठ नहीं खुली। कैंची से काटनी चाही। कैंची टूट गई।",
-     "image_prompt": "Aarav desperately trying to cut a red cloth knot on his wrist with scissors, the scissors breaking, morning light, Riya watching",
+     "image_prompt": "Aarav, 28, Indian man, short messy black hair, light stubble, black hooded sweatshirt, desperately trying to cut a red cloth knot on his wrist with scissors, the scissors breaking, morning light, Riya, 25, Indian woman, shoulder-length wavy dark hair, small gold hoop earrings, olive-green field jacket over a white T-shirt, watching. Ensure Aarav has short messy black hair.",
      "camera": "zoom-in",
      "refs": [
       "aarav",
@@ -1706,16 +1715,18 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Aarav desperately trying to cut a red cloth knot on his wrist with scissors, the scissors breaking, morning light, Riya watching"
     },
     {
      "narration": "हर घंटे चुनरी थोड़ी और कसती जा रही थी। उसकी कलाई नीली पड़ने लगी थी, और उँगलियाँ ठंडी।",
      "image_prompt": "Close-up of a wrist turning blue under a tight red bridal cloth, veins visible, trembling fingers",
-     "camera": "zoom-in"
+     "camera": "zoom-in",
+     "qc_ok": true
     },
     {
      "narration": "केसर दादी बोली, 'अब सिर्फ़ एक आदमी तुम्हारी मदद कर सकता है। बाबा भैरवनाथ। श्मशान वाले।'",
-     "image_prompt": "Dadi Kesar speaking urgently to Aarav and Riya in her hut doorway, pointing towards the distant desert",
+     "image_prompt": "Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, silver nose ring, faded white odhni over her head, thick silver bangles, cloudy white left eye, speaking urgently to Aarav, 28, Indian man, short messy black hair, light stubble, black hooded sweatshirt, and Riya in her hut doorway, pointing towards the distant desert. Make sure Aarav's face matches the reference photo.",
      "camera": "pan-right",
      "refs": [
       "kesar",
@@ -1725,7 +1736,8 @@
      "fx": [
       "dust"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Dadi Kesar speaking urgently to Aarav and Riya in her hut doorway, pointing towards the distant desert"
     },
     {
      "narration": "श्मशान गाँव से दूर, रेत के टीलों के बीच था। चिताओं की राख उड़ रही थी, और कौवे चुपचाप देख रहे थे।",
@@ -1735,7 +1747,8 @@
       "dust",
       "embers"
      ],
-     "motion": "Ash and dust blow across the ground, crows shift on the branches"
+     "motion": "Ash and dust blow across the ground, crows shift on the branches",
+     "qc_ok": true
     },
     {
      "narration": "धूनी के पास बाबा भैरवनाथ बैठे थे। राख से लिपटा शरीर, जटाओं में धूल, और आँखें अंगारों जैसी।",
@@ -1747,7 +1760,8 @@
      "fx": [
       "embers"
      ],
-     "motion": "Smoke rises from the fire pit, embers drift past his face"
+     "motion": "Smoke rises from the fire pit, embers drift past his face",
+     "qc_ok": true
     },
     {
      "narration": "बाबा ने आरव की कलाई देखी और हँस पड़े। 'गठबंधन? सवा सौ साल पुराना ब्याह, बेटा। और दूल्हा तू है।'",
@@ -1761,7 +1775,8 @@
       "embers",
       "flicker"
      ],
-     "who": "bhairav"
+     "who": "bhairav",
+     "qc_ok": true
     },
     {
      "narration": "'वो बदला नहीं चाहती। वो अपने फेरे पूरे करना चाहती है। और जिस ख़ून ने उन्हें तोड़ा, वही ख़ून उन्हें पूरा करेगा।'",
@@ -1773,11 +1788,12 @@
      "fx": [
       "embers"
      ],
-     "who": "bhairav"
+     "who": "bhairav",
+     "qc_ok": true
     },
     {
      "narration": "बाबा ने कबीर की ओर देखा। 'ये बंधन टूटा, तो ये लड़का मरेगा। और न टूटा... तो तू।'",
-     "image_prompt": "Baba Bhairavnath pointing at Kabir, who stands smiling at the edge of the firelight, Aarav and Riya between them, dark desert night",
+     "image_prompt": "Baba Bhairavnath, 65, ash-smeared tantric holy man, long matted grey hair, rudraksha beads, black cloth, red tilak on the forehead, pointing at Kabir, who stands smiling at the edge of the firelight. Kabir, 27, Indian man, full black beard, thick black-framed glasses, maroon flannel shirt. Aarav and Riya between them, dark desert night.",
      "camera": "zoom-out",
      "refs": [
       "bhairav",
@@ -1789,7 +1805,8 @@
       "embers",
       "flicker"
      ],
-     "who": "bhairav"
+     "who": "bhairav",
+     "image_prompt_first": "Baba Bhairavnath pointing at Kabir, who stands smiling at the edge of the firelight, Aarav and Riya between them, dark desert night"
     }
    ]
   },
@@ -2579,7 +2596,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "लाल पानी अब शीशे की तरह शांत था। उसने आख़िरी बार ऊपर देखा। रिया, कबीर, दादी, बाबा। फिर डुबकी लगा दी।",
@@ -2591,7 +2609,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "He dives in and red ripples spread across the still surface"
+     "motion": "He dives in and red ripples spread across the still surface",
+     "qc_ok": true
     },
     {
      "narration": "इस बार नीचे अँधेरा नहीं था। एक हल्की लाल रोशनी गहराई से आ रही थी, जैसे कोई उसे रास्ता दिखा रहा हो।",
@@ -2603,7 +2622,8 @@
      "fx": [
       "glow",
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वो पत्थर अब भी वहीं था। आरव ने पूरी ताक़त लगाई। इस बार पत्थर हिला, जैसे किसी ने दूसरी तरफ़ से धकेला हो।",
@@ -2615,15 +2635,18 @@
      "fx": [
       "dust"
      ],
-     "motion": "The slab slides and a cloud of silt bursts out"
+     "motion": "The slab slides and a cloud of silt bursts out",
+     "qc_ok": true
     },
     {
      "narration": "पत्थर के नीचे मोहन की हड्डियाँ थीं, सीधी लेटी हुईं। जैसे सवा सौ साल से बस किसी का इंतज़ार कर रही हों।",
-     "image_prompt": "Underwater, an old skeleton lying peacefully on stone under a lifted slab, remains of white cloth and an orange turban, red glow",
+     "image_prompt": "Underwater, an old skeleton lying peacefully on stone under a lifted slab, remains of white cloth and an orange turban, red glow. Ensure the skeleton is underwater and positioned on stone under a lifted slab.",
      "camera": "zoom-in",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Underwater, an old skeleton lying peacefully on stone under a lifted slab, remains of white cloth and an orange turban, red glow",
+     "qc_ok": true
     },
     {
      "narration": "आरव ने उन्हें एक कपड़े में लपेटा। तभी पीछे से पत्थर रगड़ने की आवाज़ आई। एक सौ नौवीं सीढ़ी का दरवाज़ा खुल रहा था।",
@@ -2636,7 +2659,8 @@
       "dust",
       "glow"
      ],
-     "motion": "The stone door grinds open and red light pours out"
+     "motion": "The stone door grinds open and red light pours out",
+     "qc_ok": true
     },
     {
      "narration": "कोठरी के अंदर, एक पत्थर पर, लाल जोड़े के चीथड़ों में लिपटा एक कंकाल बैठा था। गहनों से लदा। एक दुल्हन।",
@@ -2644,16 +2668,18 @@
      "camera": "zoom-in",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव साँस रोके देख रहा था। तभी दुल्हन की खोपड़ी, बहुत धीरे-धीरे, उसकी ओर मुड़ी।",
-     "image_prompt": "Underwater, close-up of a bridal skeleton's skull with a gold nose ring slowly turning towards the camera, red glow, terrifying",
+     "image_prompt": "Underwater, close-up of a bridal skeleton's skull with a gold nose ring slowly turning towards the camera, with a red glow, terrifying. Make sure to include the underwater environment and the red glow. Ensure the skull has a gold nose ring.",
      "camera": "zoom-in",
      "fx": [
       "glow"
      ],
-     "motion": "The skull slowly turns towards the camera"
+     "motion": "The skull slowly turns towards the camera",
+     "image_prompt_first": "Underwater, close-up of a bridal skeleton's skull with a gold nose ring slowly turning towards the camera, red glow, terrifying"
     }
    ]
   },
