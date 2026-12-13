@@ -4,7 +4,7 @@
 # character's line) are joined with a short pause, like film.mjs does.
 import json, os, re, subprocess, sys, time
 JOB = json.loads(os.environ.get("KAHANITV_JOB") or "__JOB__")
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git"], check=True)
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git", "protobuf>=5.26"], check=True)
 import numpy as np, soundfile as sf, torch
 from parler_tts import ParlerTTSForConditionalGeneration
 from transformers import AutoTokenizer
