@@ -102,6 +102,7 @@ function playerHtml(story, c, { feed = false } = {}) {
           <button class="pl-act ${story.saved ? "on" : ""}" id="save" aria-pressed="${story.saved}" aria-label="My List"><b>${ico(story.saved ? "check" : "plus", 28)}</b><span>My List</span></button>
           ${eps.length > 1 || isOwner ? `<button class="pl-act" id="eps-btn" aria-label="Episodes"><b>${ico("episodes", 26)}</b><span>Episodes</span></button>` : ""}
           <button class="pl-act" id="share" aria-label="Share"><b>${ico("share", 26)}</b><span>Share</span></button>
+          ${video && offlineOk() ? `<button class="pl-act ${isDownloaded(story.id) ? "on" : ""}" id="dl-side" aria-label="Download"><b>${ico(isDownloaded(story.id) ? "check" : "download", 26)}</b><span>${isDownloaded(story.id) ? "Saved" : "Download"}</span></button>` : ""}
         </div>
         <div class="pl-bottom">
           <div class="pl-seek" id="seek" role="slider" aria-label="Seek" tabindex="0" aria-valuemin="0">
@@ -226,12 +227,21 @@ function mountEpisode(story, c, pl, extra, opts = {}) {
   }));
 
   // Download: the episode is kept inside the app (Downloads tab) and plays without internet.
-  const dl = $("dl-btn");
+  // Two buttons start it: the one on the player's side rail (always in sight) and the one under the player.
+  const dl = $("dl-btn") || $("dl-side");
+  const side = $("dl-side");
   if (dl) {
     const label = dl.querySelector("span");
     const progress = (p) => {
       label.textContent = p >= 1 ? "Downloaded" : `${Math.round(p * 100)}%`;
-      if (p >= 1) { dl.classList.add("on"); dl.querySelector("svg").outerHTML = ico("check", 24); }
+      if (side && side !== dl) side.querySelector("span").textContent = p >= 1 ? "Saved" : `${Math.round(p * 100)}%`;
+      if (p >= 1) {
+        for (const b of [dl, side]) {
+          if (!b) continue;
+          b.classList.add("on");
+          b.querySelector("svg").outerHTML = ico("check", b === side ? 26 : 24);
+        }
+      }
     };
     const start = async () => {
       dl.disabled = true;
@@ -251,7 +261,9 @@ function mountEpisode(story, c, pl, extra, opts = {}) {
       }
     };
     if (downloading(story.id)) start();
-    dl.addEventListener("click", () => (isDownloaded(story.id) ? (location.hash = "#/downloads") : start()));
+    const tap = () => (isDownloaded(story.id) ? (location.hash = "#/downloads") : dl.disabled ? null : start());
+    dl.addEventListener("click", tap);
+    if (side && side !== dl) side.addEventListener("click", tap);
   }
   return { ctl, destroy() { shell.destroy(); ctl.destroy(); } };
 }
