@@ -67,6 +67,30 @@ if (cmd === "push") {
     isPrivate: true, enableGpu: true, enableInternet: true, ...(MACHINE ? { machineShape: MACHINE } : {}) });
   if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
   console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} clips)`);
+} else if (cmd === "voice") {
+  // voice <series.json> <first-last>: every scene's voice on the Kaggle GPU (kaggle_voice.py), same parts as film.mjs.
+  const series = JSON.parse(fs.readFileSync(file, "utf8"));
+  const [a, b] = list.split("-").map(Number);
+  const gender = series.voice === "ai-male" ? "male" : "female";
+  const NARR = series.parler_desc || "Divya speaks very slowly and softly, like an emotional storyteller, with natural pauses, very clear audio with no background noise.";
+  const scenes = [];
+  for (let e = a; e <= (b || a); e++) series.episodes[e - 1].scenes.forEach((sc, i) => {
+    const whos = [].concat(sc.who || []);
+    const bits = whos.length ? sc.narration.split(/'([^']+)'/) : [sc.narration];
+    const parts = [];
+    bits.forEach((text, k) => {
+      if (!text.trim() || !/[\p{L}\p{N}]/u.test(text)) return;
+      const c = k % 2 ? series.cast?.[whos[Math.min((k - 1) / 2, whos.length - 1)]] : null;
+      const desc = c ? c.parler_desc || `${String(c.voice || "").startsWith("hm") ? "Rohit" : "Rani"} speaks slowly and naturally with real emotion, very clear audio with no background noise.` : NARR;
+      parts.push({ text: text.trim(), desc });
+    });
+    scenes.push({ name: `e${e}-s${i + 1}`, parts });
+  });
+  const text = fs.readFileSync(path.join(HERE, "kaggle_voice.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ scenes, gender })));
+  const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
+    isPrivate: true, enableGpu: true, enableInternet: true });
+  if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
+  console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} voices)`);
 } else if (cmd === "status") {
   const r = await call("GetKernelSessionStatus", { userName: USER, kernelSlug: SLUG });
   console.log(typeof r.status === "number" ? STATUS[r.status] : r.status || "queued", r.failureMessage || "");
@@ -76,10 +100,10 @@ if (cmd === "push") {
   if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
-    if (!/^e\d+-s\d+\.mp4$/.test(name)) continue;
+    if (!/^e\d+-s\d+\.(mp4|wav)$/.test(name)) continue;
     const res = await fetch(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
-    const out = path.join(HERE, ".state", `${slug}-${name.replace(".mp4", ".motion.mp4")}`);
+    const out = path.join(HERE, ".state", `${slug}-${name.replace(".mp4", ".motion.mp4")}`); // voices: <slug>-eN-sM.wav
     fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
     console.log("  got", out);
   }
