@@ -320,7 +320,7 @@ async function uploadFile(env, meta, bytes, type) {
     body,
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}).`);
+  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}): ${String(data.error?.message || "").slice(0, 160)}`);
   return data;
 }
 
@@ -403,7 +403,7 @@ export async function driveUploadChunk(env, sessionUrl, bytes, start, total) {
     return { done: false, next: got ? Number(got[1]) + 1 : 0 };
   }
   const data = await res.json().catch(() => ({}));
-  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}).`);
+  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}): ${String(data.error?.message || "").slice(0, 160)}`);
   return { done: true, file: data };
 }
 
