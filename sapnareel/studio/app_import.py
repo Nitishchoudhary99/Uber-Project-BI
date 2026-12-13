@@ -176,6 +176,9 @@ def main():
             ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "medium",
                "-crf", "21", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
             data = open(f"{tmp}/v.mp4", "rb").read()
+            # No upload may start while the parts are being replaced.
+            q("DELETE FROM video_imports WHERE story_id = ?", (sid,))
+            q("DELETE FROM video_uploads WHERE story_id = ?", (sid,))
             q("DELETE FROM video_parts WHERE story_id = ?", (sid,))
             for n in range(0, (len(data) + PART - 1) // PART):
                 piece = data[n * PART:(n + 1) * PART]
