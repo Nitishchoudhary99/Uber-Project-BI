@@ -402,8 +402,9 @@ export async function driveUploadChunk(env, sessionUrl, bytes, start, total) {
     const got = /bytes=0-(\d+)/.exec(res.headers.get("range") || "");
     return { done: false, next: got ? Number(got[1]) + 1 : 0 };
   }
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}): ${String(data.error?.message || "").slice(0, 160)}`);
+  const text = await res.text().catch(() => "");
+  let data = {}; try { data = JSON.parse(text); } catch {}
+  if (!res.ok || !data.id) throw httpError(502, `Upload to Google Drive failed (${res.status}): ${String(data.error?.message || text).slice(0, 160)}`);
   return { done: true, file: data };
 }
 

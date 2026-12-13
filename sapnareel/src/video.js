@@ -121,7 +121,15 @@ export async function importVideoStep(env, storyId) {
   const step = row.url === "d1:" ? 4 * PART : CHUNK_SIZE;
   const end = Math.min(up.size, up.next + step) - 1;
   const bytes = await importBytes(env, storyId, row.url, up.next, end);
-  const out = await driveUploadChunk(env, up.session_url, bytes, up.next, up.size);
+  // The parts changed under us (a re-import, a missing part): start a fresh Drive session with the real size.
+  const restart = () => env.DB.prepare("DELETE FROM video_uploads WHERE story_id = ?").bind(storyId).run();
+  if (bytes.byteLength !== end - up.next + 1 || (row.url === "d1:" && await importSize(env, storyId, row.url) !== up.size)) {
+    await restart();
+    throw httpError(409, "The video parts changed; the upload starts again on the next step.");
+  }
+  let out;
+  try { out = await driveUploadChunk(env, up.session_url, bytes, up.next, up.size); }
+  catch (e) { await restart(); throw e; }
   if (!out.done) {
     await env.DB.prepare("UPDATE video_uploads SET next = ? WHERE story_id = ?").bind(out.next, storyId).run();
     return { done: false, percent: Math.round((out.next / up.size) * 100) };
