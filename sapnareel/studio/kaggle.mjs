@@ -86,7 +86,10 @@ if (cmd === "push") {
     });
     scenes.push({ name: `e${e}-s${i + 1}`, parts });
   });
-  const text = fs.readFileSync(path.join(HERE, "kaggle_voice.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ scenes, gender })));
+  // --only 4.2,5.4: just these scenes (a voice the auto check did not like); --seed N: another take of the voice.
+  const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1].split(",").map((r) => `e${r.replace(".", "-s")}`) : null;
+  if (only) scenes.splice(0, scenes.length, ...scenes.filter((x) => only.includes(x.name)));
+  const text = fs.readFileSync(path.join(HERE, "kaggle_voice.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ scenes, gender, seed: opt("seed", 7) })));
   const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
     isPrivate: true, enableGpu: true, enableInternet: true });
   if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);

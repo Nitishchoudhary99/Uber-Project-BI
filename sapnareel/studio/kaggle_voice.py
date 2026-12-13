@@ -20,7 +20,7 @@ def say(text, desc):
     parts = [p.strip() for p in re.split(r"(?<=[।!?.])\s+|(?<=,)\s+", text) if re.search(r"\w", p)]
     d = dtok(desc, return_tensors="pt").to(dev); out = []
     for p in parts:
-        torch.manual_seed(7); q = tok(p, return_tensors="pt").to(dev)
+        torch.manual_seed(JOB.get("seed", 7)); q = tok(p, return_tensors="pt").to(dev)
         with torch.no_grad():
             a = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask, prompt_input_ids=q.input_ids, prompt_attention_mask=q.attention_mask)
         a = a.cpu().float().numpy().squeeze(); a = a / max(1e-3, np.abs(a).max()) * 0.9
