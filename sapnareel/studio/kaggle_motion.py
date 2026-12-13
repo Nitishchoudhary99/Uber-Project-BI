@@ -28,6 +28,8 @@ from PIL import Image  # noqa: E402
 
 log("GPUs:", [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())])
 MODEL = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+# "fast": FastWan 2.2 (FastVideo, Apache-2.0), the same model distilled to ~3 steps without guidance, ~10x faster.
+VIDEO_MODEL = JOB.get("model") or MODEL
 # float16: on a T4 (no native bfloat16) only float16 gets the memory-efficient attention kernel;
 # bfloat16 falls back to plain attention and runs out of memory (seen Dec 2026).
 dtype = getattr(torch, JOB.get("dtype") or "float16")
@@ -56,7 +58,7 @@ log("prompts encoded")
 
 # 2. The video model and the VAE on the first GPU, taking turns (CPU offload), VAE in tiles.
 vae = AutoencoderKLWan.from_pretrained(MODEL, subfolder="vae", torch_dtype=torch.float32)
-pipe = WanImageToVideoPipeline.from_pretrained(MODEL, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dtype)
+pipe = WanImageToVideoPipeline.from_pretrained(VIDEO_MODEL, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dtype)
 pipe.enable_model_cpu_offload(gpu_id=0)
 try:
     pipe.vae.enable_tiling()

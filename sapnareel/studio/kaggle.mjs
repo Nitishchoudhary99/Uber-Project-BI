@@ -60,6 +60,8 @@ if (cmd === "push") {
   });
   const job = { scenes, steps: opt("steps", 30), frames: opt("frames", 81), width: opt("width", 480), height: opt("height", 832),
     budget_s: opt("budget", 10.5 * 3600) };
+  if (process.argv.includes("--fast")) Object.assign(job, { model: "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+    steps: opt("steps", 3), guidance: 1.0 });
   const text = fs.readFileSync(path.join(HERE, "kaggle_motion.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify(job)));
   const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
     isPrivate: true, enableGpu: true, enableInternet: true, ...(MACHINE ? { machineShape: MACHINE } : {}) });
