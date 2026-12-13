@@ -540,6 +540,18 @@ if (needPictures && (!process.env.CF_ACCOUNT_ID || !process.env.CF_API_TOKEN)) {
  * A scene's voice: the narrator reads it, and when the scene names who speaks (sc.who: a cast key, or one per quote),
  * each 'quoted' line is spoken in that character's own voice (cast.voice, voice_speed, pitch).
  */
+async function parlerSpeak(text, desc) {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(process.env.PARLER_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text, desc }) });
+      if (res.ok) return Buffer.from(await res.arrayBuffer());
+      console.error("parler:", res.status, (await res.text()).slice(0, 200));
+    } catch (err) { console.error("parler:", err.message); }
+    await new Promise((r) => setTimeout(r, 5000));
+  }
+  throw new Error("Parler voice server not answering; not mixing voices in one episode");
+}
+
 async function sceneVoice(sc, out) {
   const whos = [].concat(sc.who || []);
   const parts = whos.length ? sc.narration.split(/'([^']+)'/) : [sc.narration];
@@ -551,10 +563,15 @@ async function sceneVoice(sc, out) {
     // One voice engine for every scene: Gemini's free voice runs out partway through a day, and an episode
     // half in Gemini's voice and half in the free one sounds like two narrators. So Gemini only on request.
     const g = process.env.GEMINI_VOICE === "1" && await geminiSpeak(text, { voice: c ? c.gemini_voice || "Puck" : series.gemini_voice || "Charon", style: c?.gemini_style || series.gemini_style || "" });
-    const bytes = g || (await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) })).wav;
+    // PARLER_URL: the Indic Parler-TTS voice server (parler_voice.py), a slow warm storyteller; c.parler_desc /
+    // series.parler_desc describe each voice in words.
+    const pv = !g && process.env.PARLER_URL && await parlerSpeak(text, c
+      ? c.parler_desc || `${String(c.voice || "").startsWith("hm") ? "Rohit" : "Rani"} speaks slowly and naturally with real emotion, very clear audio with no background noise.`
+      : series.parler_desc);
+    const bytes = g || pv || (await speak(text, { lang: series.lang, voice: c?.voice || gender, speed: SPEED * (c?.voice_speed ?? 1) })).wav;
     const f = `${out}.${k}.wav`;
     fs.writeFileSync(f, bytes);
-    if (!g && c?.pitch && c.pitch !== 1) {
+    if (!g && !pv && c?.pitch && c.pitch !== 1) {
       // A lower or higher voice, same speed: resample, then stretch back.
       ff("-i", f, "-af", `asetrate=24000*${c.pitch},aresample=24000,atempo=${(1 / c.pitch).toFixed(4)}`, `${f}.p.wav`);
       fs.renameSync(`${f}.p.wav`, f);
