@@ -77,7 +77,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "a young Indian woman with a suitcase walking up a foggy mountain path toward a stone village in a deodar forest, slate roofs, dusk"
+     "image_prompt_first": "a young Indian woman with a suitcase walking up a foggy mountain path toward a stone village in a deodar forest, slate roofs, dusk",
+     "qc_ok": true
     },
     {
      "narration": "गाँव के ऊपर, जंगल के बीच, पहाड़ में एक काली गुफा थी। प्रधान गजेंद्र नेगी ने मुस्कुराकर कहा, 'अँधेरा होने के बाद जंगल की तरफ़ मत जाना, मास्टरनी जी। ये गाँव का नियम है।'",
@@ -91,11 +92,12 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "a dark cave mouth in a misty forested hillside above a village, a Pahadi village head in a black cap smiling beside a young woman, dusk"
+     "image_prompt_first": "a dark cave mouth in a misty forested hillside above a village, a Pahadi village head in a black cap smiling beside a young woman, dusk",
+     "qc_ok": true
     },
     {
      "narration": "गौरी ने कुछ नहीं कहा। उसे याद था, इसी जंगल में उसका छोटा भाई छोटू आख़िरी बार दिखा था। और उसी रात माँ भी कभी नहीं लौटी।",
-     "image_prompt": "Close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest. The woman should have no black marks on her face.",
+     "image_prompt": "Close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest. The woman should have no black marks on her face and should look like the reference photo of Gauri.",
      "camera": "push-in",
      "refs": [
       "gauri"
@@ -112,7 +114,8 @@
       "gauri"
      ],
      "who": "munni",
-     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light"
+     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
+     "qc_ok": true
     },
     {
      "narration": "उस रात गौरी की नींद एक आवाज़ से टूटी। बाहर, बहुत दूर, कोई औरत वही लोरी गा रही थी, जो माँ उसे सुलाते हुए गाती थी।",
