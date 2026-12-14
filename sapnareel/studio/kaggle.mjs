@@ -2,6 +2,7 @@
 // KahaniTV Studio: makes real moving clips on a free Kaggle GPU (kaggle_motion.py), then fetches them.
 //
 //   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs push series/aakhri-chitthi.json 1.1,1.2 [--steps 30 --frames 81]
+//   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs paint series/kali-gufa.json 3-6   (pictures, kaggle_paint.py)
 //   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs status
 //   KAGGLE_USER=name KAGGLE_API_TOKEN=... node kaggle.mjs fetch series/aakhri-chitthi.json
 //
@@ -10,6 +11,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { picturePrompt } from "./picprompt.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const API = "https://www.kaggle.com/api/v1/kernels.KernelsApiService";
@@ -94,6 +96,31 @@ if (cmd === "push") {
     isPrivate: true, enableGpu: true, enableInternet: true });
   if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
   console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} voices)`);
+} else if (cmd === "paint") {
+  // paint <series.json> <first-last>: every picture these episodes still miss (cast portraits first), on the Kaggle
+  // GPU with the same model and prompts as film.mjs. fetch puts them in series/<series>-pictures/, where film.mjs
+  // picks them up instead of asking Cloudflare.
+  const series = JSON.parse(fs.readFileSync(file, "utf8"));
+  const slug = path.basename(file, ".json");
+  const keep = path.join(path.dirname(path.resolve(file)), `${slug}-pictures`);
+  const [a, b] = list.split("-").map(Number);
+  const have = (name) => fs.existsSync(path.join(keep, `${name}.jpg`));
+  const refName = (r) => (/^\d+\.\d+$/.test(r) ? `e${r.replace(".", "-s")}` : `cast-${r}`);
+  const jobs = [], seen = new Set();
+  const add = (name, scene) => {
+    if (have(name) || seen.has(name)) return;
+    for (const r of scene.refs || []) if (!/^\d+\.\d+$/.test(r) && series.cast?.[r]) add(`cast-${r}`, series.cast[r]);
+    seen.add(name);
+    jobs.push({ name, prompt: picturePrompt(series, scene).prompt, refs: (scene.refs || []).map(refName) });
+  };
+  for (let e = a; e <= (b || a); e++) series.episodes[e - 1].scenes.forEach((sc, i) => add(`e${e}-s${i + 1}`, sc));
+  if (!jobs.length) { console.log("Nothing to paint."); process.exit(0); }
+  const base = process.env.PICTURES_BASE || `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.PICTURES_BRANCH || "main"}/sapnareel/studio/series/${slug}-pictures`;
+  const text = fs.readFileSync(path.join(HERE, "kaggle_paint.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ base, jobs })));
+  const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
+    isPrivate: true, enableGpu: true, enableInternet: true, ...(MACHINE ? { machineShape: MACHINE } : {}) });
+  if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
+  console.log("pushed:", r.url, "version", r.versionNumber, `(${jobs.length} pictures)`);
 } else if (cmd === "status") {
   const r = await call("GetKernelSessionStatus", { userName: USER, kernelSlug: SLUG });
   console.log(typeof r.status === "number" ? STATUS[r.status] : r.status || "queued", r.failureMessage || "");
@@ -103,9 +130,17 @@ if (cmd === "push") {
   if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
-    if (!/^e\d+-s\d+\.(mp4|wav)$/.test(name)) continue;
+    if (!/^(e\d+-s\d+|cast-[\w-]+)\.(mp4|wav|jpg)$/.test(name)) continue;
     const res = await fetch(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
+    if (name.endsWith(".jpg")) { // pictures go where film.mjs keeps them; one already there is not replaced
+      const keep = path.join(path.dirname(path.resolve(file)), `${slug}-pictures`, name);
+      if (fs.existsSync(keep)) continue;
+      fs.mkdirSync(path.dirname(keep), { recursive: true });
+      fs.writeFileSync(keep, Buffer.from(await res.arrayBuffer()));
+      console.log("  got", keep);
+      continue;
+    }
     const out = path.join(HERE, ".state", `${slug}-${name.replace(".mp4", ".motion.mp4")}`); // voices: <slug>-eN-sM.wav
     fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
     console.log("  got", out);

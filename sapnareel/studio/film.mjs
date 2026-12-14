@@ -14,6 +14,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { speak } from "./voice.mjs";
 import { geminiSpeak, geminiPaint } from "./gemini.mjs";
+import { picturePrompt } from "./picprompt.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -62,18 +63,7 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   }
   for (const r of scene.refs || []) if (!/^\d+\.\d+$/.test(r) && series.cast?.[r]) await paint(0, 0, series.cast[r], castPic(r), `cast ${r}`);
   const refs = (scene.refs || []).map(refFile);
-  // Cast keys bring their written look too, so a scene prompt only has to name the people.
-  const looks = (scene.refs || []).map((r) => series.cast?.[r]?.look).filter(Boolean);
-  for (const r of refs) if (!fs.existsSync(r)) throw new Error(`Scene ${label} needs picture ${r} first.`);
-  const keep = refs.length
-    ? `The reference image${refs.length > 1 ? "s show" : " shows"} only how the characters look: keep their faces, age, hair and clothes, `
-      + "but ignore the backgrounds, objects and poses there. Show only the people this scene describes, each one once. "
-    : "";
-  const body = scene.image_prompt
-    || `Character portrait of ${scene.look}, upper body, looking at the camera, plain softly lit dark grey background`;
-  const who = looks.length && scene.image_prompt ? ` Characters: ${looks.join("; ")}.` : "";
-  const prompt = `${keep}${body}.${who} Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
-    + "main subject well inside the frame, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
+  const { prompt, body, who } = picturePrompt(series, scene);
   // Cloudflare charges by 512 px tile, in and out. So: paint at 512x896 (2 tiles instead of 6) and send each
   // cast portrait as one 512x512 face crop (1 tile instead of 6), then upscale here. About a third of the neurons
   // per picture, so three times the pictures from the same free daily allowance, faces kept.
