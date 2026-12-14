@@ -158,7 +158,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
@@ -170,35 +171,41 @@
      "fx": [
       "dust"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "बूढ़े वन-रक्षक हरि काका ने रजिस्टर देखा तो उनका चेहरा पीला पड़ गया। 'ये पन्ने बंद ही रहने दो, बेटी। इस गाँव में जो सवाल पूछता है, वो जंगल में मिलता है।'",
-     "image_prompt": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor",
+     "image_prompt": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the woman beside him in a plain maroon woollen kurta with a grey Pahadi shawl and long black hair in a plait, dim school corridor",
      "camera": "pan-left",
      "refs": [
       "rehmat",
       "gauri"
      ],
-     "who": "rehmat"
+     "who": "rehmat",
+     "image_prompt_first": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor",
+     "qc_ok": true
     },
     {
      "narration": "गौरी ने गिनती की। आज से ठीक नौ दिन बाद अमावस थी। और सात साल पूरे हो रहे थे।",
-     "image_prompt": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker",
+     "image_prompt": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker, Gauri, 27, Indian woman, sharp brave eyes, long black hair in a plait, small nose stud, plain maroon woollen kurta with a grey Pahadi shawl",
      "camera": "push-in",
      "refs": [
       "gauri"
-     ]
+     ],
+     "image_prompt_first": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker",
+     "qc_ok": true
     },
     {
      "narration": "उस दोपहर मुन्नी बहुत चुप थी। उसने धीरे से बताया, 'जंगल वाली अम्मा सपने में आती हैं। कहती हैं, मुन्नी, अमावस से पहले गाँव छोड़ दे।'",
-     "image_prompt": "the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling to listen, foggy pine trees behind",
+     "image_prompt": "The scene should show: the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling beside her to listen, foggy pine trees behind. Make sure the little girl is alone on the steps and the teacher is kneeling beside her, not sitting next to her.",
      "camera": "push-in",
      "refs": [
       "munni",
       "gauri"
      ],
-     "who": "munni"
+     "who": "munni",
+     "image_prompt_first": "the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling to listen, foggy pine trees behind"
     },
     {
      "narration": "अगली सुबह गौरी ने क्लास का दरवाज़ा खोला, और उसकी साँस रुक गई। ब्लैकबोर्ड पर गीली मिट्टी से लिखा था, 'मुन्नी'। और उसके नीचे देवदार की एक सूखी टहनी रखी थी।",
@@ -206,7 +213,8 @@
      "camera": "push-in",
      "refs": [
       "gauri"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
