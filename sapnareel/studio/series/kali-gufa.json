@@ -69,18 +69,19 @@
    "scenes": [
     {
      "narration": "उत्तराखंड का धुंगा गाँव। देवदार के जंगलों में खोया हुआ। बीस साल बाद गौरी यहाँ लौटी थी, गाँव के स्कूल की नई टीचर बनकर। किसी को नहीं पता था कि वो इसी गाँव की बेटी है।",
-     "image_prompt": "a young Indian woman with a suitcase walking up a foggy mountain path toward a stone village in a deodar forest, slate roofs, dusk",
+     "image_prompt": "a young Indian woman with a suitcase walking up a foggy mountain path toward a stone village in a deodar forest, slate roofs, dusk. She should have sharp brave eyes, long black hair in a plait, a small nose stud, and be wearing a plain maroon woollen kurta with a grey Pahadi shawl.",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "a young Indian woman with a suitcase walking up a foggy mountain path toward a stone village in a deodar forest, slate roofs, dusk"
     },
     {
      "narration": "गाँव के ऊपर, जंगल के बीच, पहाड़ में एक काली गुफा थी। प्रधान गजेंद्र नेगी ने मुस्कुराकर कहा, 'अँधेरा होने के बाद जंगल की तरफ़ मत जाना, मास्टरनी जी। ये गाँव का नियम है।'",
-     "image_prompt": "a dark cave mouth in a misty forested hillside above a village, a Pahadi village head in a black cap smiling beside a young woman, dusk",
+     "image_prompt": "a dark cave mouth in a misty forested hillside above a village, a Pahadi village head in a black cap smiling beside a young woman with long black hair in a plait, small nose stud, wearing a plain maroon woollen kurta with a grey Pahadi shawl, dusk",
      "camera": "push-in",
      "refs": [
       "gajendra",
@@ -89,26 +90,29 @@
      "who": "gajendra",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "a dark cave mouth in a misty forested hillside above a village, a Pahadi village head in a black cap smiling beside a young woman, dusk"
     },
     {
      "narration": "गौरी ने कुछ नहीं कहा। उसे याद था, इसी जंगल में उसका छोटा भाई छोटू आख़िरी बार दिखा था। और उसी रात माँ भी कभी नहीं लौटी।",
-     "image_prompt": "close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest",
+     "image_prompt": "Close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest. The woman should have no black marks on her face.",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest"
     },
     {
      "narration": "स्कूल के पहले दिन, सबसे पीछे बैठी सात साल की मुन्नी ने उसका शॉल खींचा। 'दीदी, रात को जंगल से कोई लोरी गाता है। अम्मा कहती हैं, वो डायन है।'",
-     "image_prompt": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
+     "image_prompt": "a tiny Pahadi girl with rosy cheeks, messy hair with a red woollen ribbon, and big dark eyes in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
      "camera": "pan-right",
      "refs": [
       "munni",
       "gauri"
      ],
-     "who": "munni"
+     "who": "munni",
+     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light"
     },
     {
      "narration": "उस रात गौरी की नींद एक आवाज़ से टूटी। बाहर, बहुत दूर, कोई औरत वही लोरी गा रही थी, जो माँ उसे सुलाते हुए गाती थी।",
@@ -119,7 +123,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "खिड़की के शीशे पर बाहर की तरफ़ से छोटे-छोटे हाथों के मिट्टी भरे निशान थे। और अंधेरे में किसी बच्चे ने धीरे से पुकारा, 'दीदी...' वो आवाज़ छोटू की थी।",
@@ -131,7 +136,8 @@
      "who": "chhotu",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
