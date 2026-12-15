@@ -20,10 +20,17 @@ def say(text, desc):
     parts = [p.strip() for p in re.split(r"(?<=[।!?.])\s+|(?<=,)\s+", text) if re.search(r"\w", p)]
     d = dtok(desc, return_tensors="pt").to(dev); out = []
     for p in parts:
-        torch.manual_seed(JOB.get("seed", 7)); q = tok(p, return_tensors="pt").to(dev)
-        with torch.no_grad():
-            a = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask, prompt_input_ids=q.input_ids, prompt_attention_mask=q.attention_mask)
-        a = a.cpu().float().numpy().squeeze(); a = a / max(1e-3, np.abs(a).max()) * 0.9
+        q = tok(p, return_tensors="pt").to(dev)
+        # The model now and then returns (almost) no audio for a short sentence: try other seeds, then skip it.
+        for t in range(4):
+            torch.manual_seed(JOB.get("seed", 7) + 101 * t)
+            with torch.no_grad():
+                a = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask, prompt_input_ids=q.input_ids, prompt_attention_mask=q.attention_mask)
+            a = np.atleast_1d(a.cpu().float().numpy().squeeze())
+            if len(a) > SR * 0.3: break
+        if len(a) <= SR * 0.3:
+            print(f"  no audio for: {p}", flush=True); continue
+        a = a / max(1e-3, np.abs(a).max()) * 0.9
         out += [a, np.zeros(int(SR * (0.25 if p.endswith(",") else 0.5)), np.float32)]
     return np.concatenate(out[:-1]) if out else np.zeros(SR // 2, np.float32)
 for sc in JOB["scenes"]:
