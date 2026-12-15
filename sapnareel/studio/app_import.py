@@ -9,12 +9,13 @@ Opus narration saved in the app's media table (plus a small cover copy, <cover>-
 made smaller) in 512 KiB pieces in video_parts, so the admin page's "Import studio videos" button moves it into Google Drive.
 Running it again for an episode updates that episode (same story id), so a re-made video can be imported again.
 """
-import json
+import atexit, json, random
 import os
 import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 import uuid
 
@@ -31,7 +32,17 @@ def q(sql, params=()):
         data=json.dumps({"sql": sql, "params": list(params)}).encode(),
         headers={"authorization": f"Bearer {TOKEN}", "content-type": "application/json"},
     )
-    out = json.load(urllib.request.urlopen(req))
+    for wait in (0, 20, 60, 120, 300, 300):
+        time.sleep(wait)
+        try:
+            out = json.load(urllib.request.urlopen(req))
+            break
+        except urllib.error.HTTPError as err:  # 429: the Cloudflare API allows about 1200 calls per 5 minutes
+            if err.code != 429:
+                raise
+    else:
+        raise SystemExit("D1: too many requests; try again later")
+    time.sleep(0.25)
     if not out.get("success"):
         raise SystemExit(f"D1: {out.get('errors')}")
     return out["result"][0]["results"]
@@ -44,18 +55,55 @@ def thumb_key(cover_key):
     return cover_key[:-len(".webp")] + "-s.webp"
 
 
+def cover_scene(ep):
+    """The episode's cover: its most striking picture with people, from the first two thirds (no spoilers)."""
+    scenes = ep["scenes"][: max(1, (len(ep["scenes"]) * 2 + 2) // 3)]
+    def score(i_sc):
+        i, sc = i_sc
+        p = sc.get("image_prompt", "").lower()
+        return (bool(sc.get("refs")), any(w in p for w in ("close-up", "face", "eyes", "portrait")), -i)
+    return max(enumerate(scenes), key=score)[0] + 1
+
+
+# A cinematic finish for covers: a touch more contrast and colour, a soft vignette, a little sharpening.
+COVER_VF = "scale=720:-2,eq=contrast=1.08:saturation=1.12:brightness=-0.01,vignette=PI/4.5,unsharp=5:5:0.5:5:5:0"
+
+
+def make_cover(series, e, pics, tmp, sid):
+    """Uploads episode e's cover (the poster for episode 1 when there is one) and its thumbnail; returns the key."""
+    poster = os.path.join(pics, "poster.jpg")
+    if e == 1 and os.path.exists(poster):
+        src, vf, key = poster, "scale=720:-2", f"{sid}/poster-{uuid.uuid4().hex[:6]}.webp"
+    else:
+        src, vf, key = os.path.join(pics, f"e{e}-s{cover_scene(series['episodes'][e - 1])}.jpg"), COVER_VF, f"{sid}/cover-{uuid.uuid4().hex[:6]}.webp"
+    ff("-i", src, "-vf", vf, "-q:v", "85", f"{tmp}/c.webp")
+    put_media(key, f"{tmp}/c.webp", "image/webp")
+    ff("-i", f"{tmp}/c.webp", "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
+    put_media(thumb_key(key), f"{tmp}/t.webp", "image/webp")
+    return key
+
+
 def ff(*args):
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args], check=True)
 
 
+STAGE_ID = random.randint(1, 2**31)
+atexit.register(lambda: q("DELETE FROM import_stage WHERE id = ?", (STAGE_ID,)))
+
+
 def staged(data):
     """Sends bytes to D1 as hex text in pieces (a statement is at most 100 KB; joining BLOBs with || turns them
-    into text and loses everything after a zero byte), and returns the SQL that turns them back into a BLOB."""
-    q("CREATE TABLE IF NOT EXISTS import_staging (id INTEGER PRIMARY KEY CHECK (id = 1), hex TEXT NOT NULL)")
-    q("INSERT OR REPLACE INTO import_staging (id, hex) VALUES (1, '')")
-    for i in range(0, len(data), 40000):
-        q("UPDATE import_staging SET hex = hex || ? WHERE id = 1", (data[i:i + 40000].hex(),))
-    return "(SELECT unhex(hex) FROM import_staging WHERE id = 1)"
+    into text and loses everything after a zero byte), and returns the SQL that turns them back into a BLOB.
+    Each run has its own staging row, so two imports at once cannot mix their bytes; the length is checked."""
+    q("CREATE TABLE IF NOT EXISTS import_stage (id INTEGER PRIMARY KEY, hex TEXT NOT NULL)")
+    for attempt in range(3):
+        q("INSERT OR REPLACE INTO import_stage (id, hex) VALUES (?, '')", (STAGE_ID,))
+        for i in range(0, len(data), 40000):
+            q("UPDATE import_stage SET hex = hex || ? WHERE id = ?", (data[i:i + 40000].hex(), STAGE_ID))
+        got = q("SELECT length(hex) AS n FROM import_stage WHERE id = ?", (STAGE_ID,))
+        if got and got[0]["n"] == 2 * len(data):
+            return f"(SELECT unhex(hex) FROM import_stage WHERE id = {STAGE_ID})"
+    raise SystemExit("D1: staged bytes came out the wrong size three times")
 
 
 def put_media(key, path, type_):
@@ -72,7 +120,22 @@ def main():
     video = "--video" in args
     if video:
         args.remove("--video")
+    cover_only = "--cover-only" in args
+    if cover_only:
+        args.remove("--cover-only")
+    no_qc = "--no-qc" in args
+    if no_qc:
+        args.remove("--no-qc")
     eps = [int(a) for a in args]
+    if video and not no_qc:
+        # Nothing reaches the app without passing the auto check, which also fixes what it finds (autofix.py:
+        # pictures judged by Cloudflare's vision AI and re-painted with its better prompt; film, voices and
+        # motion clips checked by qc.py and rebuilt).
+        for e in eps:
+            r = subprocess.run([sys.executable, os.path.join(HERE, "autofix.py"), file, str(e)], text=True)
+            if r.returncode:
+                print(f"QC held back episode {e} (see .state/qc/report.txt)")
+                sys.exit(3)
     series = json.load(open(file))
     slug = os.path.splitext(os.path.basename(file))[0]
     state = os.path.join(HERE, ".state")
@@ -81,38 +144,55 @@ def main():
     ids = json.load(open(ids_file)) if os.path.exists(ids_file) else {}
     now = int(time.time())
     tmp = tempfile.mkdtemp()
+    if cover_only:
+        # Just the covers (poster for episode 1, a graded best picture for the rest), nothing else touched.
+        for e in eps or [int(k) for k in ids]:
+            sid = ids[str(e)]
+            key = make_cover(series, e, pics, tmp, sid)
+            q("UPDATE stories SET cover_key = ? WHERE id = ?", (key, sid))
+            print(f"episode {e}: cover {key}")
+        return
     for e in eps:
         ep = series["episodes"][e - 1]
         sid = ids.setdefault(str(e), str(uuid.uuid4()))
         series_id = ids.setdefault("1", str(uuid.uuid4()))
         scenes = []
+        # New names on every import: media URLs are cached for good.
+        tag = uuid.uuid4().hex[:6]
+        q("DELETE FROM media WHERE key LIKE ?", (f"{sid}/%",))
         for i, sc in enumerate(ep["scenes"]):
             s = i + 1
-            img_key = f"{sid}/{i}-studio.webp"
-            aud_key = f"{sid}/{i}-studio.ogg"
-            ff("-i", os.path.join(pics, f"e{e}-s{s}.jpg"), "-vf", "scale=540:-2", "-q:v", "62", f"{tmp}/p.webp")
-            ff("-i", os.path.join(state, f"{slug}-e{e}-s{s}.wav"), "-ac", "1", "-c:a", "libopus", "-b:a", "20k", f"{tmp}/a.ogg")
+            img_key = f"{sid}/{i}-{tag}.webp"
+            aud_key = f"{sid}/{i}-{tag}.ogg"
+            ff("-i", os.path.join(pics, f"e{e}-s{s}.jpg"), "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/p.webp")
+            ff("-i", os.path.join(state, f"{slug}-e{e}-s{s}.wav"), "-ac", "1", "-c:a", "libopus", "-b:a", "48k", f"{tmp}/a.ogg")
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
             put_media(aud_key, f"{tmp}/a.ogg", "audio/ogg")
             scenes.append((i, sc["narration"], sc["image_prompt"], sc.get("camera", "zoom-in"), img_key, aud_key))
-        # A small copy of the cover for posters and episode lists (the app asks for <cover>-s.webp).
-        ff("-i", os.path.join(pics, f"e{e}-s1.jpg"), "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
-        put_media(thumb_key(scenes[0][4]), f"{tmp}/t.webp", "image/webp")
+        cover_key = make_cover(series, e, pics, tmp, sid)
         q("DELETE FROM scenes WHERE story_id = ?", (sid,))
         q(
             """INSERT INTO stories (id, user_id, title, idea, style, lang, voice, mood, status, cover_key, series_id, episode, format, created_at)
                VALUES (?, ?, ?, ?, ?, ?, 'ai', ?, 'ready', ?, ?, ?, 'vertical', ?)
                ON CONFLICT (id) DO UPDATE SET title = excluded.title, cover_key = excluded.cover_key, mood = excluded.mood""",
             (sid, owner, ep["title"], series.get("description") or series["series"], series.get("style", ""), series.get("lang", "hi"),
-             ep.get("mood", "mystery"), scenes[0][4], series_id, e, now - e),
+             ep.get("mood", "mystery"), cover_key, series_id, e, now - e),
         )
         for row in scenes:
             q("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera, image_key, audio_key) VALUES (?, ?, ?, ?, ?, ?, ?)",
               (sid, *row))
         if video:
             ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "medium",
-               "-crf", "26", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "96k", f"{tmp}/v.mp4")
+               "-crf", "21", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
             data = open(f"{tmp}/v.mp4", "rb").read()
+            if os.environ.get("STUDIO_KEY"):  # straight to Drive: no video byte through the Worker or the database
+                direct_upload(sid, data)
+                json.dump(ids, open(ids_file, "w"), indent=1)
+                print(f"episode {e}: story {sid}")
+                continue
+            # No upload may start while the parts are being replaced.
+            q("DELETE FROM video_imports WHERE story_id = ?", (sid,))
+            q("DELETE FROM video_uploads WHERE story_id = ?", (sid,))
             q("DELETE FROM video_parts WHERE story_id = ?", (sid,))
             for n in range(0, (len(data) + PART - 1) // PART):
                 piece = data[n * PART:(n + 1) * PART]
@@ -120,6 +200,43 @@ def main():
             q("INSERT OR REPLACE INTO video_imports (story_id, url) VALUES (?, 'd1:')", (sid,))
         json.dump(ids, open(ids_file, "w"), indent=1)
         print(f"episode {e}: story {sid}")
+
+
+APP = os.environ.get("APP_URL", "https://kahanitv.docbrisk.com")
+
+
+def direct_upload(sid, data):
+    """Uploads the episode film to Google Drive itself, through a session the app opens; the app then links it."""
+    import urllib.request
+
+    def app(body):
+        req = urllib.request.Request(f"{APP}/api/studio/direct-upload", data=json.dumps(body).encode(), method="POST",
+                                     headers={"content-type": "application/json", "x-studio-key": os.environ["STUDIO_KEY"]})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read())
+
+    for attempt in range(3):
+        url = app({"story_id": sid, "size": len(data)})["session_url"]
+        step, at, file = 8 * 1024 * 1024, 0, None
+        try:
+            while at < len(data):
+                piece = data[at:at + step]
+                req = urllib.request.Request(url, data=piece, method="PUT",
+                                             headers={"content-range": f"bytes {at}-{at + len(piece) - 1}/{len(data)}"})
+                try:
+                    with urllib.request.urlopen(req, timeout=300) as r:
+                        file = json.loads(r.read())
+                    at = len(data)
+                except urllib.error.HTTPError as err:
+                    if err.code != 308:
+                        raise
+                    got = (err.headers.get("range") or "").rpartition("-")[2]
+                    at = int(got) + 1 if got else 0
+            print(f"  video in Drive ({len(data)} bytes)", app({"story_id": sid, "size": len(data), "file_id": file["id"]}))
+            return
+        except Exception as err:
+            print(f"  Drive upload try {attempt + 1} failed: {err}")
+    raise SystemExit("Drive upload failed three times")
 
 
 if __name__ == "__main__":

@@ -96,6 +96,7 @@ export default {
       if (url.pathname.startsWith("/api/admin/drive")) return await routeDrive(request, env, url.pathname, ctx);
       if (url.pathname === "/api/studio/gemini" && request.method === "POST") return await studioGemini(request, env);
       if (url.pathname === "/api/studio/import-step" && request.method === "POST") return await studioImportStep(request, env);
+      if (url.pathname === "/api/studio/direct-upload" && request.method === "POST") return await studioDirectUpload(request, env);
       if (url.pathname === "/api/admin/heavy-images" && request.method === "GET") {
         await requireCreator(env, request);
         // Scene pictures still in the AI's big format; the admin's browser makes light WebP copies (lightImage).
@@ -606,6 +607,18 @@ async function studioImportStep(request, env) {
   const r = await importVideoStep(env, id);
   const left = (await env.DB.prepare("SELECT COUNT(*) AS n FROM video_imports").first())?.n || 0;
   return json({ story_id: id, ...r, left });
+}
+
+/**
+ * POST /api/studio/direct-upload { story_id, size } -> { session_url }: a Drive upload session the studio fills itself;
+ * then { story_id, size, file_id } -> { done }: the uploaded file becomes the story's video. No video byte comes here.
+ */
+async function studioDirectUpload(request, env) {
+  const given = request.headers.get("x-studio-key") || "";
+  if (!env.STUDIO_KEY || !sameText(given, env.STUDIO_KEY)) throw httpError(403, "Not allowed.");
+  const { story_id: id, size, file_id: fileId } = await readJson(request);
+  const { directUploadStart, directUploadDone } = await import("./video.js");
+  return json(fileId ? await directUploadDone(env, id, fileId, Number(size)) : await directUploadStart(env, id, Number(size)));
 }
 
 async function studioGemini(request, env) {
