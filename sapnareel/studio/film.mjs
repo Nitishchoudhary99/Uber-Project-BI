@@ -9,6 +9,7 @@
 // Needs ffmpeg (with libass) and a Devanagari font such as Noto Sans Devanagari (apt install fonts-noto-core).
 // Everything is kept in studio/.state/, so a re-run only makes what is missing.
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -317,14 +318,26 @@ function sceneMood(sc) {
   return null;
 }
 /** A mood's score, made once per series with MusicGen and shared by all its episodes. */
+/**
+ * Music made once per prompt and shared: an episode or series asking for the same music gets the same loop
+ * (STATE/music-<hash>.wav) instead of half an hour of MusicGen on the CPU again.
+ */
+function makeMusic(prompt, f) {
+  const shared = path.join(STATE, `music-${crypto.createHash("sha1").update(prompt).digest("hex").slice(0, 12)}.wav`);
+  if (!fs.existsSync(shared)) {
+    const [py, script] = process.env.MUSICGEN.split(" ");
+    execFileSync(py, ["-I", script, prompt, `${shared}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
+    fs.renameSync(`${shared}.part.wav`, shared); // gen.py makes it a seamless loop
+  }
+  fs.copyFileSync(shared, f);
+}
+
 function moodScore(mood) {
   const f = path.join(STATE, `${slug}-mood-${mood}.wav`);
   if (fs.existsSync(f)) return f;
   if (!process.env.MUSICGEN) return null;
   try {
-    const [py, script] = process.env.MUSICGEN.split(" ");
-    execFileSync(py, ["-I", script, MOOD_PROMPTS[mood], `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
-    fs.renameSync(`${f}.part.wav`, f);
+    makeMusic(MOOD_PROMPTS[mood], f);
     return f;
   } catch (err) { console.error(`  ${mood} score failed: ${err.message.slice(0, 100)}`); return null; }
 }
@@ -345,9 +358,7 @@ function scoreFile(e, ep) {
   if (!process.env.MUSICGEN) return null;
   const prompt = ep.music || series.music || MUSIC_PROMPTS[ep.mood] || MUSIC_PROMPTS.calm;
   try {
-    const [py, script] = process.env.MUSICGEN.split(" ");
-    execFileSync(py, ["-I", script, prompt, `${f}.part.wav`, "30"], { stdio: ["ignore", "ignore", "inherit"] });
-    fs.renameSync(`${f}.part.wav`, f); // gen.py makes it a seamless loop
+    makeMusic(prompt, f);
     return f;
   } catch (err) { console.error(`  score failed, using the pad: ${err.message.slice(0, 100)}`); return null; }
 }
