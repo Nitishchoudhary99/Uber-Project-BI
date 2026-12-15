@@ -244,11 +244,12 @@
       "gauri",
       "sharda"
      ],
-     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow"
+     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow",
+     "qc_ok": true
     },
     {
      "narration": "अचानक अंधेरे से दो ठंडे हाथ निकले और गौरी की कलाई जकड़ ली। वो चीखी। कोई उसे गुफा के और अंदर खींच रहा था।",
-     "image_prompt": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror. Show only one woman in the scene.",
+     "image_prompt": "Pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror. Show only one woman in the scene with no additional hands visible.",
      "camera": "push-in",
      "refs": [
       "gauri"
@@ -286,7 +287,8 @@
       "fog"
      ],
      "mood": "dar",
-     "image_prompt_first": "village women with lanterns running through a foggy stone lane at night, a mother screaming, dogs barking"
+     "image_prompt_first": "village women with lanterns running through a foggy stone lane at night, a mother screaming, dogs barking",
+     "qc_ok": true
     }
    ]
   },
@@ -304,7 +306,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "गुफा के मुहाने पर, एक बड़े पत्थर के पास, मुन्नी सो रही थी। सुरक्षित। और उसके ऊपर एक पुराना ऊनी शॉल था, ओस से भीगा हुआ।",
@@ -313,7 +316,8 @@
      "refs": [
       "munni"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "गौरी ने उसे गोद में उठाया तो मुन्नी ने आँखें खोलीं। 'दीदी, कोई मुझे गुफा के अंदर ले जा रहा था। जंगल वाली अम्मा ने मुझे बचा लिया।'",
@@ -324,7 +328,8 @@
       "munni"
      ],
      "who": "munni",
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "गौरी ने शॉल को छुआ। किनारे पर टूटे धागों से एक नाम कढ़ा था, शारदा। माँ ये शॉल हर सर्दी ओढ़ती थीं।",
@@ -333,29 +338,32 @@
      "refs": [
       "gauri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "पर सुबह प्रधान के आदमी आए और मुन्नी को ले गए। 'बच्ची को हमारे घर रखेंगे, सुरक्षित।' जाते हुए मुन्नी ने पीछे मुड़कर गौरी को देखा। उसकी आँखों में डर था।",
-     "image_prompt": "men in Pahadi caps taking the little girl away by the hand toward a big old stone house, she looks back with fear at the teacher",
+     "image_prompt": "men in Pahadi caps taking the little girl away by the hand toward a big old stone house, she looks back with fear at the teacher. Make sure the men are wearing Pahadi caps.",
      "camera": "pan-left",
      "refs": [
       "munni",
       "gauri",
       "gajendra"
      ],
-     "who": "gajendra"
+     "who": "gajendra",
+     "image_prompt_first": "men in Pahadi caps taking the little girl away by the hand toward a big old stone house, she looks back with fear at the teacher"
     },
     {
      "narration": "उस शाम हरि काका रोते हुए आए। 'बेटी, सच सुनो। बच्चों को गुफा नहीं ले जाती। हर अमावस, प्रधान उन्हें गुफा में बलि चढ़ाता है, ताकि उसकी खदान का सोना कभी ख़त्म न हो। और आज अमावस है।'",
-     "image_prompt": "the old forest guard crying, confessing to the teacher in a dim wooden room, a black moonless sky through the window",
+     "image_prompt": "The scene should show: the old forest guard Hari kaka, 70, Indian old Pahadi forest guard, white stubble, woollen cap, patched khaki coat, kerosene lantern and a wooden staff, crying, confessing to the teacher Gauri, 27, Indian woman, sharp brave eyes, long black hair in a plait, small nose stud, plain maroon woollen kurta with a grey Pahadi shawl in a dim wooden room, a black moonless sky through the window. Make sure the woman matches the reference photo of Gauri.",
      "camera": "push-in",
      "refs": [
       "rehmat",
       "gauri"
      ],
      "who": "rehmat",
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the old forest guard crying, confessing to the teacher in a dim wooden room, a black moonless sky through the window"
     }
    ]
   },
