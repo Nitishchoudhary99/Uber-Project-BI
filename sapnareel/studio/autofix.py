@@ -194,13 +194,14 @@ def main():
             break
         # voices of Parler series come from the Kaggle GPU, the rest from film.mjs
         if series.get("parler_desc") and any(not os.path.exists(os.path.join(STATE, f"{slug}-e{e}-s{s}.wav")) for s in range(1, n + 1)):
-            env = dict(os.environ, KAGGLE_SLUG="kahanitv-voice")
+            kslug = f"kahanitv-voice-{slug}"[:50]  # one Kaggle notebook per series: two lines never overwrite each other
+            env = dict(os.environ, KAGGLE_SLUG=kslug)
             # only the missing scenes, in another take; then wait while Kaggle has it queued or running
             missing = ",".join(f"{e}.{s}" for s in range(1, n + 1) if not os.path.exists(os.path.join(STATE, f"{slug}-e{e}-s{s}.wav")))
             subprocess.run(["node", "kaggle.mjs", "voice", file, f"{e}-{e}", "--only", missing, "--seed", str(7 + rnd)], cwd=HERE, env=env)
             time.sleep(90)
             while re.search(r'"(running|queued)"', subprocess.run(["curl", "-s", "https://www.kaggle.com/api/v1/kernels/status?userName="
-                                                 f"{os.environ.get('KAGGLE_USER', 'nitishchoudhary99')}&kernelSlug=kahanitv-voice"],
+                                                 f"{os.environ.get('KAGGLE_USER', 'nitishchoudhary99')}&kernelSlug={kslug}", "-H", "Authorization: Bearer x"],
                                                 capture_output=True, text=True).stdout):
                 time.sleep(30)
             subprocess.run(["node", "kaggle.mjs", "fetch", file], cwd=HERE, env=env)
