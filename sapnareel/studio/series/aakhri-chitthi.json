@@ -443,7 +443,7 @@
     },
     {
      "narration": "मीरा के हाथ से चिट्ठी छूटते छूटते बची। तो आग हादसा नहीं थी। आग जानबूझकर लगाई गई थी। और लगाने वाला था, शांति जी का अपना भाई।",
-     "image_prompt": "An old yellowed letter trembling in a young woman's hand, the word 'kerosene' visible in old Hindi handwriting but no other text is legible. Use a shallow depth of field. Avoid showing any other visible text or letters clearly.",
+     "image_prompt": "An old yellowed letter trembling in a young woman's hand, the word 'kerosene' visible in old Hindi handwriting but no other text is legible. Use a shallow depth of field. Avoid showing any other visible text or letters clearly. Ensure the letter is the only text visible. Make sure no other text is legible.",
      "camera": "zoom-in",
      "mood": "dar",
      "motion": "The old letter trembles in the woman's hand as the wind lifts its corner, the handwriting coming into focus",
@@ -454,7 +454,8 @@
      "image_prompt": "An old blind woman holding an old letter to her chest with closed eyes and tears, with soft morning light on her face. Make sure the letter is held to her chest and not in front of her face.",
      "camera": "push-in",
      "mood": "dukh",
-     "image_prompt_first": "the old blind woman holding an old letter to her chest with closed eyes, tears, soft morning light on her face"
+     "image_prompt_first": "the old blind woman holding an old letter to her chest with closed eyes, tears, soft morning light on her face",
+     "qc_ok": true
     },
     {
      "narration": "उधर शहर में, एक बड़े होटल के सामने गाड़ियों का काफ़िला रुका। सफ़ेद कुर्ते में एक रौबदार आदमी उतरा। लोग झुक झुक कर सलाम कर रहे थे। विधायक महेंद्र रावत।",

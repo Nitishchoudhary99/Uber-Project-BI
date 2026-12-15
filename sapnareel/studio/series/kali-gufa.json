@@ -498,7 +498,7 @@
     },
     {
      "narration": "माँ उसके सामने थी, पहली बार बिना डर के। 'उस रात मैं तुझे बस दिखाना चाहती थी कि बच्चे कहाँ हैं। तूने मेरा नाम साफ़ कर दिया, मेरी गौरी। अब हम सब आज़ाद हैं।' और सारी रोशनियाँ आसमान की ओर उठ गईं।",
-     "image_prompt": "The scene should show: the ghostly mother Sharda with sad loving eyes and a soft silver glow looking at her daughter Gauri with a soft loving expression, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful.",
+     "image_prompt": "The scene should show: the ghostly mother Sharda with sad loving eyes and a soft silver glow looking at her daughter Gauri with a soft loving expression, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful. Make sure Sharda has a soft silver glow.",
      "camera": "tilt-up",
      "refs": [
       "sharda",
@@ -506,7 +506,8 @@
      ],
      "who": "sharda",
      "mood": "dukh",
-     "image_prompt_first": "the ghostly mother smiling with love at her daughter, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful"
+     "image_prompt_first": "the ghostly mother smiling with love at her daughter, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful",
+     "qc_ok": true
     },
     {
      "narration": "उस दिन के बाद जंगल से कभी डर नहीं आया। गौरी गाँव में ही रुक गई। और अब शाम को देवदार के जंगल से लोरी नहीं, बच्चों के हँसने की आवाज़ आती है।",
