@@ -343,7 +343,7 @@
     },
     {
      "narration": "पर सुबह प्रधान के आदमी आए और मुन्नी को ले गए। 'बच्ची को हमारे घर रखेंगे, सुरक्षित।' जाते हुए मुन्नी ने पीछे मुड़कर गौरी को देखा। उसकी आँखों में डर था।",
-     "image_prompt": "men in Pahadi caps taking the little girl away by the hand toward a big old stone house, she looks back with fear at the teacher. Make sure the men are wearing Pahadi caps.",
+     "image_prompt": "Men in Pahadi caps taking the little girl with messy hair and a red woollen ribbon by the hand toward a big old stone house, she looks back with fear at the teacher.",
      "camera": "pan-left",
      "refs": [
       "munni",
@@ -363,7 +363,8 @@
      ],
      "who": "rehmat",
      "mood": "dar",
-     "image_prompt_first": "the old forest guard crying, confessing to the teacher in a dim wooden room, a black moonless sky through the window"
+     "image_prompt_first": "the old forest guard crying, confessing to the teacher in a dim wooden room, a black moonless sky through the window",
+     "qc_ok": true
     }
    ]
   },
