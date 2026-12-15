@@ -452,3 +452,12 @@ export async function moveMediaToDrive(env, limit = 25) {
   const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM media").first();
   return { moved, left: n };
 }
+
+/** A file the studio uploaded itself: its Drive info when it is in our media folder with this size, else null. */
+export async function driveCheckUpload(env, fileId, size) {
+  const res = await driveFetch(env, "GET", `${g(env).api}/files/${encodeURIComponent(fileId)}?fields=id,size,parents`);
+  if (!res.ok) return null;
+  const info = await res.json();
+  const folder = await getSetting(env, "drive_media");
+  return Number(info.size) === size && (info.parents || []).includes(folder) ? info : null;
+}

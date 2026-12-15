@@ -185,6 +185,11 @@ def main():
             ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "medium",
                "-crf", "21", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
             data = open(f"{tmp}/v.mp4", "rb").read()
+            if os.environ.get("STUDIO_KEY"):  # straight to Drive: no video byte through the Worker or the database
+                direct_upload(sid, data)
+                json.dump(ids, open(ids_file, "w"), indent=1)
+                print(f"episode {e}: story {sid}")
+                continue
             # No upload may start while the parts are being replaced.
             q("DELETE FROM video_imports WHERE story_id = ?", (sid,))
             q("DELETE FROM video_uploads WHERE story_id = ?", (sid,))
@@ -195,6 +200,43 @@ def main():
             q("INSERT OR REPLACE INTO video_imports (story_id, url) VALUES (?, 'd1:')", (sid,))
         json.dump(ids, open(ids_file, "w"), indent=1)
         print(f"episode {e}: story {sid}")
+
+
+APP = os.environ.get("APP_URL", "https://kahanitv.docbrisk.com")
+
+
+def direct_upload(sid, data):
+    """Uploads the episode film to Google Drive itself, through a session the app opens; the app then links it."""
+    import urllib.request
+
+    def app(body):
+        req = urllib.request.Request(f"{APP}/api/studio/direct-upload", data=json.dumps(body).encode(), method="POST",
+                                     headers={"content-type": "application/json", "x-studio-key": os.environ["STUDIO_KEY"]})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read())
+
+    for attempt in range(3):
+        url = app({"story_id": sid, "size": len(data)})["session_url"]
+        step, at, file = 8 * 1024 * 1024, 0, None
+        try:
+            while at < len(data):
+                piece = data[at:at + step]
+                req = urllib.request.Request(url, data=piece, method="PUT",
+                                             headers={"content-range": f"bytes {at}-{at + len(piece) - 1}/{len(data)}"})
+                try:
+                    with urllib.request.urlopen(req, timeout=300) as r:
+                        file = json.loads(r.read())
+                    at = len(data)
+                except urllib.error.HTTPError as err:
+                    if err.code != 308:
+                        raise
+                    got = (err.headers.get("range") or "").rpartition("-")[2]
+                    at = int(got) + 1 if got else 0
+            print(f"  video in Drive ({len(data)} bytes)", app({"story_id": sid, "size": len(data), "file_id": file["id"]}))
+            return
+        except Exception as err:
+            print(f"  Drive upload try {attempt + 1} failed: {err}")
+    raise SystemExit("Drive upload failed three times")
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@
 //   PUT  /api/stories/:id/video/chunk?start=N  raw bytes      -> { done, next } or { done, video_key }
 
 import { json, httpError, readJson } from "./util.js";
-import { driveReady, driveStartUpload, driveUploadChunk, driveRemember, driveDeletePrefix, VIDEO_MAX_BYTES } from "./drive.js";
+import { driveReady, driveStartUpload, driveUploadChunk, driveRemember, driveDeletePrefix, driveCheckUpload, VIDEO_MAX_BYTES } from "./drive.js";
 
 export const CHUNK_SIZE = 8 * 1024 * 1024; // a multiple of 256 KiB, as Drive asks
 export const VIDEO_TYPES = { "video/mp4": "mp4", "video/webm": "webm", "video/quicktime": "mov" };
@@ -142,4 +142,33 @@ export async function importVideoStep(env, storyId) {
     env.DB.prepare("UPDATE stories SET video_key = ?, video_type = ?, video_size = ? WHERE id = ?").bind(up.video_key, up.type, up.size, storyId),
   ]);
   return { done: true, percent: 100 };
+}
+
+// ---------- Studio videos straight to Drive ----------
+// The studio (app_import.py) asks for a Drive upload session, sends the file to Google itself, then reports
+// the new file here. No video byte passes through the Worker (no CPU limit hits) or the database.
+
+export async function directUploadStart(env, storyId, size) {
+  const story = await env.DB.prepare("SELECT id FROM stories WHERE id = ?").bind(String(storyId || "")).first();
+  if (!story) throw httpError(404, "No such story.");
+  if (!Number.isInteger(size) || size < 1 || size > VIDEO_MAX_BYTES) throw httpError(400, "Wrong video size.");
+  if (!(await driveReady(env))) throw httpError(503, "Google Drive is not connected yet.");
+  return { session_url: await driveStartUpload(env, `${story.id}/video.mp4`, "video/mp4", size) };
+}
+
+export async function directUploadDone(env, storyId, fileId, size) {
+  const story = await env.DB.prepare("SELECT id, video_key FROM stories WHERE id = ?").bind(String(storyId || "")).first();
+  if (!story) throw httpError(404, "No such story.");
+  const info = await driveCheckUpload(env, String(fileId || ""), size);
+  if (!info) throw httpError(400, "That Drive file does not match.");
+  const key = `${story.id}/video.mp4`;
+  if (story.video_key && story.video_key !== key) await driveDeletePrefix(env, story.video_key);
+  await driveRemember(env, key, info.id, "video/mp4", size);
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM video_uploads WHERE story_id = ?").bind(story.id),
+    env.DB.prepare("DELETE FROM video_imports WHERE story_id = ?").bind(story.id),
+    env.DB.prepare("DELETE FROM video_parts WHERE story_id = ?").bind(story.id),
+    env.DB.prepare("UPDATE stories SET video_key = ?, video_type = ?, video_size = ? WHERE id = ?").bind(key, "video/mp4", size, story.id),
+  ]);
+  return { done: true, video_key: key };
 }
