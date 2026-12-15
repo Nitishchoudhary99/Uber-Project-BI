@@ -55,6 +55,26 @@ const secondsOf = (f) => Number(sh("ffprobe", ["-v", "error", "-show_entries", "
 const KEEP = path.join(path.dirname(path.resolve(file)), `${slug}-pictures`);
 const kept = (out) => path.join(KEEP, path.basename(out).slice(slug.length + 1));
 
+/**
+ * Cloudflare is out for the day: paint what episode `e` is missing on the free Kaggle GPU (kaggle.mjs paint),
+ * one Kaggle notebook per series. True once the pictures are back in series/<series>-pictures/.
+ */
+async function kagglePaint(e) {
+  const env = { ...process.env, KAGGLE_SLUG: `kahanitv-paint-${slug}`.slice(0, 50),
+    PICTURES_BRANCH: process.env.PICTURES_BRANCH || "ccr-74969fd4-ff9ez3" };
+  const run = (...a) => execFileSync("node", [path.join(HERE, "kaggle.mjs"), ...a], { env, encoding: "utf8" });
+  try {
+    if (!/pushed/.test(run("paint", file, `${e}-${e}`))) return false;
+    for (let t = 0; t < 120; t++) { // up to 2 hours in the queue and painting
+      await new Promise((r) => setTimeout(r, 60000));
+      const st = run("status");
+      if (/complete/.test(st)) { run("fetch", file); return true; }
+      if (/error|cancel/.test(st)) return false;
+    }
+  } catch (err) { console.error(`  Kaggle painting failed: ${String(err.message).slice(0, 200)}`); }
+  return false;
+}
+
 async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
   if (fs.existsSync(out)) return;
   if (fs.existsSync(kept(out))) {
@@ -84,7 +104,11 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
       const tmp = out + ".g.png";
       let by = "Gemini";
       if (img) fs.writeFileSync(tmp, img);
-      else if (refs.length || !scene.image_prompt) {
+      else if (e > 0 && process.env.KAGGLE_USER && await kagglePaint(e)) {
+        fs.copyFileSync(kept(out), out); // painted on the Kaggle GPU with the same model, prompt and references
+        console.log(`  picture ${label} (Kaggle)`);
+        return;
+      } else if (refs.length || !scene.image_prompt) {
         // Characters must keep their faces, and only Cloudflare / Gemini can follow the reference pictures.
         // So a scene with people (or a cast portrait) waits for Cloudflare's free images to come back
         // (00:00 UTC, 05:30 IST) instead of being painted by the local model with strangers' faces.
