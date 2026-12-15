@@ -187,7 +187,7 @@ function infoHtml(story, c) {
   return `
         <h1>${esc(story.series_title)}</h1>
         ${c.epLabel ? `<p class="wi-ep">Episode ${story.episode}${epName(story.title, story.series_title) ? ` · ${esc(epName(story.title, story.series_title))}` : ""}</p>` : ""}
-        <p class="wi-meta">${[MOODS[story.mood], eps.length > 1 ? `${eps.length} episodes` : "", story.lang === "hi" ? "हिन्दी" : "English", story.views ? `${fmtCount(story.views)} views` : ""]
+        <p class="wi-meta">${[MOODS[story.mood], eps.length > 1 ? `${eps.length} episodes` : "", story.lang === "hi" ? "हिन्दी" : "English", (eps.length > 1 ? eps.reduce((n, e) => n + (e.views || 0), 0) : story.views) ? `${fmtCount(eps.length > 1 ? eps.reduce((n, e) => n + (e.views || 0), 0) : story.views)} views` : ""] /* the series total, as on home and reels */
           .filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("")}</p>
         <p class="wi-idea">${esc(synopsis(story))}</p>
         ${next ? `<div class="wi-actions"><a class="btn btn-play" href="#/watch/${next.id}">${ico(locked(next) ? "lock" : "play", 20)} Next · Episode ${next.episode}</a></div>` : ""}
