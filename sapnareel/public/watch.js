@@ -95,7 +95,7 @@ function playerHtml(story, c, { feed = false } = {}) {
         <div class="pl-toast" id="pl-toast" hidden></div>
         <div class="pl-top">
           <a class="pl-icon" href="#/" id="pl-back" aria-label="Back">${ico("back", 22)}</a>
-          <div class="pl-title"><strong>${esc(story.series_title)}</strong>${epLabel ? `<span>Episode ${story.episode}${eps.length > 1 ? ` of ${eps.length}` : ""}</span>` : ""}</div>
+          <div class="pl-title"><strong>${esc(story.series_title)}</strong>${epLabel ? `<span>Episode ${story.episode}${eps.length > 1 ? ` of ${Math.max(eps.length, ...eps.map(x => +x.episode || 0))}` : ""}</span>` : ""}</div>
         </div>
         <div class="pl-side">
           <button class="pl-act ${story.liked ? "on" : ""}" id="like" aria-pressed="${story.liked}" aria-label="Like"><b>${ico(story.liked ? "heartOn" : "heart", 28)}</b><span>${fmtCount(story.likes)}</span></button>
