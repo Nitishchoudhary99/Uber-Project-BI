@@ -454,11 +454,12 @@
       "gauri",
       "munni"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "गुफा से ठंडी हवा का एक तूफ़ान उठा। मशालें बुझ गईं। और भीड़ ने देखा, गुफा के मुहाने पर रोशनी के छोटे-छोटे बच्चे खड़े थे। प्रधान घुटनों पर गिर पड़ा।",
-     "image_prompt": "many small ghostly glowing children standing at a cave mouth, torches blown out, the village head fallen on his knees in terror, fog",
+     "image_prompt": "Many small ghostly glowing children standing at a cave mouth, torches blown out, the village head Pradhan Gajendra Negi fallen on his knees in terror, fog. Ensure the village head matches the reference photo, is clearly on his knees, and the children appear ghostly and glowing.",
      "camera": "pan-right",
      "refs": [
       "gajendra"
@@ -466,7 +467,9 @@
      "fx": [
       "fog"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "many small ghostly glowing children standing at a cave mouth, torches blown out, the village head fallen on his knees in terror, fog",
+     "qc_ok": true
     },
     {
      "narration": "काँपते हुए उसने सबके सामने सब कबूल कर लिया। हरि काका ने भी बीस साल बाद गवाही दी। सुबह होने से पहले, पुलिस गजेंद्र नेगी को ले जा चुकी थी।",
@@ -477,39 +480,45 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "गुफा के बाहर बैठी गौरी के पास छोटू आया। 'दीदी, मैं डरा नहीं था। अम्मा हमेशा साथ थीं।' गौरी ने उसे छूना चाहा। उसका हाथ रोशनी के पार निकल गया।",
-     "image_prompt": "a glowing small boy ghost sitting beside his weeping elder sister outside a cave, her hand passing through his light, first light of dawn over mountains",
+     "image_prompt": "a glowing small boy ghost sitting beside his weeping elder sister outside a cave, her hand passing through his light, first light of dawn over mountains. Ensure the boy has a faint glowing light around him and appears as a ghost.",
      "camera": "push-in",
      "refs": [
       "chhotu",
       "gauri"
      ],
      "who": "chhotu",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a glowing small boy ghost sitting beside his weeping elder sister outside a cave, her hand passing through his light, first light of dawn over mountains",
+     "qc_ok": true
     },
     {
      "narration": "माँ उसके सामने थी, पहली बार बिना डर के। 'उस रात मैं तुझे बस दिखाना चाहती थी कि बच्चे कहाँ हैं। तूने मेरा नाम साफ़ कर दिया, मेरी गौरी। अब हम सब आज़ाद हैं।' और सारी रोशनियाँ आसमान की ओर उठ गईं।",
-     "image_prompt": "the ghostly mother smiling with love at her daughter, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful",
+     "image_prompt": "the ghostly mother Sharda with sad loving eyes looking at her daughter Gauri with a soft loving expression, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful",
      "camera": "tilt-up",
      "refs": [
       "sharda",
       "gauri"
      ],
      "who": "sharda",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the ghostly mother smiling with love at her daughter, many small lights rising from the cave into the Himalayan dawn sky, tears, beautiful"
     },
     {
      "narration": "उस दिन के बाद जंगल से कभी डर नहीं आया। गौरी गाँव में ही रुक गई। और अब शाम को देवदार के जंगल से लोरी नहीं, बच्चों के हँसने की आवाज़ आती है।",
-     "image_prompt": "children laughing and playing in a sunny deodar forest meadow in golden evening light, the teacher smiling with the little girl holding her hand, snow peaks behind",
+     "image_prompt": "children laughing and playing in a sunny deodar forest meadow in golden evening light, the teacher smiling with the little girl holding her hand, snow peaks behind, ensure the scene is bright and sunny, avoid foggy or misty settings",
      "camera": "pan-right",
      "refs": [
       "gauri",
       "munni"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "image_prompt_first": "children laughing and playing in a sunny deodar forest meadow in golden evening light, the teacher smiling with the little girl holding her hand, snow peaks behind",
+     "qc_ok": true
     }
    ]
   }

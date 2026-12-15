@@ -407,7 +407,8 @@
     {
      "narration": "अगली सुबह मीरा पहली चिट्ठी देने निकली। पता था, कमला देवी, नीचे वाला गाँव। गाँव वालों ने बताया, कमला देवी अब देख नहीं सकतीं।",
      "image_prompt": "a tiny stone village house on a terraced Himalayan slope in morning light, an old blind Indian woman in a dark shawl sitting on the doorstep",
-     "camera": "drone-in"
+     "camera": "drone-in",
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने बताया, चिट्ठी उनतालीस साल पुरानी है, आपके बेटे भोला की। बूढ़ी माँ के हाथ काँपने लगे। बोलीं, भोला तो उसी आग में चला गया था, देवदार कोठी वाली।",
@@ -417,7 +418,8 @@
       "meera"
      ],
      "mood": "dukh",
-     "motion": "The old blind woman's trembling hands slowly clutch the young woman's hands as tears run down her wrinkled cheeks"
+     "motion": "The old blind woman's trembling hands slowly clutch the young woman's hands as tears run down her wrinkled cheeks",
+     "qc_ok": true
     },
     {
      "narration": "भोला देवदार कोठी में रसोइया था। आग वाली रात वो भी अंदर ही था। कोई उसे बचा नहीं पाया।",
@@ -426,7 +428,8 @@
      "mood": "dukh",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने चिट्ठी पढ़कर सुनाई। माँ, मालिक के बेटे महेंद्र भैया ने आज बहुत सारा मिट्टी का तेल मँगवाया है। कहते हैं, शांति दीदी की शादी उस हरीश से नहीं होने देंगे। मुझे डर लग रहा है माँ।",
@@ -435,20 +438,23 @@
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "मीरा के हाथ से चिट्ठी छूटते छूटते बची। तो आग हादसा नहीं थी। आग जानबूझकर लगाई गई थी। और लगाने वाला था, शांति जी का अपना भाई।",
-     "image_prompt": "an old yellowed letter trembling in a young woman's hand, the words kerosene visible in old Hindi handwriting, shallow depth of field",
+     "image_prompt": "an old yellowed letter trembling in a young woman's hand, the words kerosene visible in old Hindi handwriting, shallow depth of field. Avoid showing any visible text or letters clearly.",
      "camera": "zoom-in",
      "mood": "dar",
-     "motion": "The old letter trembles in the woman's hand as the wind lifts its corner, the handwriting coming into focus"
+     "motion": "The old letter trembles in the woman's hand as the wind lifts its corner, the handwriting coming into focus",
+     "image_prompt_first": "an old yellowed letter trembling in a young woman's hand, the words kerosene visible in old Hindi handwriting, shallow depth of field"
     },
     {
      "narration": "बूढ़ी माँ ने चिट्ठी सीने से लगा ली। बोलीं, मेरा भोला डर रहा था, और मैं समझ भी नहीं पाई। बिटिया, उसे इंसाफ़ दिला देना।",
-     "image_prompt": "the old blind woman holding an old letter to her chest with closed eyes, tears, soft morning light on her face",
+     "image_prompt": "The scene should show: an old blind woman holding an old letter to her chest with closed eyes, tears, soft morning light on her face. Make sure the letter is held to her chest.",
      "camera": "push-in",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the old blind woman holding an old letter to her chest with closed eyes, tears, soft morning light on her face"
     },
     {
      "narration": "उधर शहर में, एक बड़े होटल के सामने गाड़ियों का काफ़िला रुका। सफ़ेद कुर्ते में एक रौबदार आदमी उतरा। लोग झुक झुक कर सलाम कर रहे थे। विधायक महेंद्र रावत।",
@@ -456,7 +462,8 @@
      "camera": "push-in",
      "refs": [
       "mahendra"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "महेंद्र रावत सीधा डाकघर पहुँचा। पोस्टमास्टर काका के कंधे पर हाथ रखा, और मुस्कुराकर पूछा, सुना है, कोई पुराना थैला मिला है?",
@@ -467,7 +474,8 @@
       "kaka"
      ],
      "mood": "dar",
-     "motion": "The heavy man slowly tightens his hand on the frightened postmaster's shoulder and leans closer with a cold smile"
+     "motion": "The heavy man slowly tightens his hand on the frightened postmaster's shoulder and leans closer with a cold smile",
+     "qc_ok": true
     }
    ]
   },
