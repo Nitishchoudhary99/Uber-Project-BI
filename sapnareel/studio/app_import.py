@@ -211,7 +211,8 @@ def direct_upload(sid, data):
 
     def app(body):
         req = urllib.request.Request(f"{APP}/api/studio/direct-upload", data=json.dumps(body).encode(), method="POST",
-                                     headers={"content-type": "application/json", "x-studio-key": os.environ["STUDIO_KEY"]})
+                                     headers={"content-type": "application/json", "user-agent": "KahaniTV-Studio/1.0",
+                                              "x-studio-key": os.environ["STUDIO_KEY"]})
         with urllib.request.urlopen(req, timeout=120) as r:
             return json.loads(r.read())
 
