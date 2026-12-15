@@ -155,6 +155,7 @@ def main():
     for e in eps:
         ep = series["episodes"][e - 1]
         sid = ids.setdefault(str(e), str(uuid.uuid4()))
+        json.dump(ids, open(ids_file, "w"), indent=1)  # saved at once: a failed upload must not make a second copy next run
         series_id = ids.setdefault("1", str(uuid.uuid4()))
         scenes = []
         # New names on every import: media URLs are cached for good.
