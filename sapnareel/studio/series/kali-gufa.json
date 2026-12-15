@@ -233,24 +233,27 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "गुफा के अंदर एक छोटा सा तालाब था, बिल्कुल शांत। गौरी झुकी। पानी में उसका अपना चेहरा था... और फिर धीरे-धीरे, वो चेहरा बदल गया। खुले बाल, उदास आँखें। माँ का चेहरा।",
-     "image_prompt": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow",
+     "image_prompt": "Inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose black hair and sad loving eyes, with a soft silver glow, faded blue Pahadi ghagra and an old woollen shawl, bare feet.",
      "camera": "push-in",
      "refs": [
       "gauri",
       "sharda"
-     ]
+     ],
+     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow"
     },
     {
      "narration": "अचानक अंधेरे से दो ठंडे हाथ निकले और गौरी की कलाई जकड़ ली। वो चीखी। कोई उसे गुफा के और अंदर खींच रहा था।",
-     "image_prompt": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror",
+     "image_prompt": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror. Show only one woman in the scene.",
      "camera": "push-in",
      "refs": [
       "gauri"
-     ]
+     ],
+     "image_prompt_first": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror"
     },
     {
      "narration": "हरि काका ने पूरी ताक़त से उसे पीछे खींचा। बाहर पहुँचकर वो हाँफते हुए बोले, 'वो तुम्हारी माँ शारदा थी। जिस रात छोटू गया, उसी रात वो भी इसी गुफा में गई थी, और कभी नहीं लौटी।'",
@@ -260,7 +263,8 @@
       "rehmat",
       "gauri"
      ],
-     "who": "rehmat"
+     "who": "rehmat",
+     "qc_ok": true
     },
     {
      "narration": "गौरी काँप रही थी। 'तो गाँव वाले सही कहते हैं? मेरी माँ... डायन बन गईं? वो बच्चों को ले जाती हैं?' हरि काका ने नज़रें झुका लीं। कुछ नहीं बोले।",
@@ -271,16 +275,18 @@
       "rehmat"
      ],
      "who": "gauri",
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "तभी गाँव से एक औरत की चीख गूँजी। 'मेरी मुन्नी! मुन्नी अपने बिस्तर में नहीं है!'",
-     "image_prompt": "village women with lanterns running through a foggy stone lane at night, a mother screaming, dogs barking",
+     "image_prompt": "Village women with lanterns running through a foggy stone lane at night, with a mother screaming and dogs barking. Ensure the women are running, include a visibly screaming mother, and show dogs barking.",
      "camera": "push-in",
      "fx": [
       "fog"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "village women with lanterns running through a foggy stone lane at night, a mother screaming, dogs barking"
     }
    ]
   },
