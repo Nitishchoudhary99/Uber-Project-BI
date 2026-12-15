@@ -577,7 +577,25 @@ async function parlerSpeak(text, desc) {
   throw new Error("Parler voice server not answering; not mixing voices in one episode");
 }
 
+/** Divya's voice (series.parler_desc) for one missing scene, made on the free Kaggle GPU; true once it is here. */
+async function kaggleVoice(out) {
+  const m = /-e(\d+)-s(\d+)\.wav$/.exec(out);
+  if (!m) return false;
+  const env = { ...process.env, KAGGLE_SLUG: `kahanitv-voice-${slug}`.slice(0, 50) };
+  const run = (...a) => execFileSync("node", [path.join(HERE, "kaggle.mjs"), ...a], { env, encoding: "utf8" });
+  try {
+    for (let t = 0; t < 120 && /running|queued/.test(run("status")); t++) await new Promise((r) => setTimeout(r, 60000));
+    run("voice", file, `${m[1]}-${m[1]}`, "--only", `${m[1]}.${m[2]}`, "--seed", String(7 + Math.floor(Math.random() * 90)));
+    await new Promise((r) => setTimeout(r, 90000));
+    for (let t = 0; t < 120 && /running|queued/.test(run("status")); t++) await new Promise((r) => setTimeout(r, 30000));
+    run("fetch", file);
+  } catch (err) { console.error(`  Kaggle voice failed: ${String(err.message).slice(0, 200)}`); }
+  return fs.existsSync(out);
+}
+
 async function sceneVoice(sc, out) {
+  // Divya's voice comes from the Kaggle GPU; this machine's voice server is not always running.
+  if (series.parler_desc && process.env.KAGGLE_USER && await kaggleVoice(out)) return;
   const whos = [].concat(sc.who || []);
   const parts = whos.length ? sc.narration.split(/'([^']+)'/) : [sc.narration];
   const files = [];
