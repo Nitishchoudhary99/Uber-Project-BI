@@ -105,7 +105,7 @@ async function paint(e, s, scene, out = pic(e, s), label = `${e}.${s}`) {
       const tmp = out + ".g.png";
       let by = "Gemini";
       if (img) fs.writeFileSync(tmp, img);
-      else if (e > 0 && process.env.KAGGLE_USER && await kagglePaint(e)) {
+      else if (process.env.KAGGLE_USER && (e > 0 || label === "poster" || label.startsWith("cast ")) && await kagglePaint(e || 1) && fs.existsSync(kept(out))) {
         fs.copyFileSync(kept(out), out); // painted on the Kaggle GPU with the same model, prompt and references
         console.log(`  picture ${label} (Kaggle)`);
         return;

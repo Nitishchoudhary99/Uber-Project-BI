@@ -114,6 +114,9 @@ if (cmd === "push") {
     jobs.push({ name, prompt: picturePrompt(series, scene).prompt, refs: (scene.refs || []).map(refName) });
   };
   for (let e = a; e <= (b || a); e++) series.episodes[e - 1].scenes.forEach((sc, i) => add(`e${e}-s${i + 1}`, sc));
+  // The series poster's art (film.mjs paints it with episode 1), same prompt as film.mjs.
+  if (a === 1 && series.poster) add("poster-art", { ...series.poster,
+    image_prompt: `${series.poster.image_prompt}, movie poster key art, the upper third left dark and empty for the title` });
   if (!jobs.length) { console.log("Nothing to paint."); process.exit(0); }
   const base = process.env.PICTURES_BASE || `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.PICTURES_BRANCH || "main"}/sapnareel/studio/series/${slug}-pictures`;
   const text = fs.readFileSync(path.join(HERE, "kaggle_paint.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ base, jobs })));
@@ -130,7 +133,7 @@ if (cmd === "push") {
   if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
-    if (!/^(e\d+-s\d+|cast-[\w-]+)\.(mp4|wav|jpg)$/.test(name)) continue;
+    if (!/^(e\d+-s\d+|cast-[\w-]+|poster-art)\.(mp4|wav|jpg)$/.test(name)) continue;
     const res = await fetch(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
     if (name.endsWith(".jpg")) { // pictures go where film.mjs keeps them; one already there is not replaced
