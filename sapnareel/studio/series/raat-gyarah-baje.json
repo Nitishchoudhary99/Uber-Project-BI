@@ -814,7 +814,8 @@
       "ishaan"
      ],
      "mood": "gussa",
-     "image_prompt_first": "a powerful man pouring whisky calmly while the hero stands tense"
+     "image_prompt_first": "a powerful man pouring whisky calmly while the hero stands tense",
+     "qc_ok": true
     },
     {
      "narration": "ईशान पलटकर जाने लगा। तभी राय बोले, 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
