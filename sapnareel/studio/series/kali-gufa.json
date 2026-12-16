@@ -544,7 +544,8 @@
       "gauri",
       "munni"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "qc_ok": true
     },
     {
      "narration": "फिर एक सुबह गाँव में काली गाड़ियों का काफ़िला आया। उतरा एक आदमी, सफ़ेद कुर्ता, गले में सोने की चेन। देवेंद्र नेगी। प्रधान गजेंद्र का बेटा।",
@@ -553,7 +554,8 @@
      "refs": [
       "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "देवेंद्र ने सबके सामने हाथ जोड़े। 'मेरे पिता ने पाप किया। मैं प्रायश्चित करूँगा। खदान फिर खुलेगी, और कमाई का आधा हिस्सा गाँव का होगा।'",
@@ -561,7 +563,8 @@
      "camera": "push-in",
      "refs": [
       "devendra"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "गाँव वालों ने तालियाँ बजाईं। सिर्फ़ गौरी चुप रही। और बूढ़े हरि काका, जिनकी लाठी काँप रही थी।",
@@ -570,7 +573,8 @@
      "refs": [
       "gauri",
       "rehmat"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उस रात मुन्नी ने स्कूल की कॉपी में एक चित्र बनाया। एक काला आदमी, पत्थर का, जिसकी आँखें सोने की थीं।",
@@ -579,26 +583,29 @@
      "refs": [
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "गौरी ने पूछा, 'ये कौन है मुन्नी?' मुन्नी ने उसकी तरफ़ देखा। उसकी आँखें ख़ाली थीं।",
-     "image_prompt": "a little girl with a red ribbon staring blankly at her teacher in a dim classroom, lantern light",
+     "image_prompt": "a little girl with a red ribbon staring blankly at her teacher in a dim classroom, lantern light, ensure the setting is indoors in a classroom",
      "camera": "push-in",
      "refs": [
       "munni",
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a little girl with a red ribbon staring blankly at her teacher in a dim classroom, lantern light"
     },
     {
      "narration": "और उसके मुँह से एक बूढ़े आदमी की भारी आवाज़ निकली। 'सोना भूखा है, मास्टरनी। बहुत भूखा।'",
-     "image_prompt": "close-up of a possessed little girl's face, a faint golden glint in her pupils, dark classroom",
+     "image_prompt": "Close-up of Munni, a 7-year-old Indian Pahadi village girl's face, rosy cheeks, messy hair with a red woollen ribbon, big dark eyes, oversized green sweater, in a dark classroom. Avoid adding a faint golden glint in her pupils.",
      "camera": "push-in",
      "refs": [
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of a possessed little girl's face, a faint golden glint in her pupils, dark classroom"
     }
    ]
   },
