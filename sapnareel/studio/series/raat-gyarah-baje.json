@@ -1,6 +1,6 @@
 {
  "series": "हैलो चाँदनी",
- "about": "An original KahaniTV Studio romantic suspense: a Lucknow night-radio host who lost a year of his memory starts getting calls from a woman who knows every promise he ever made. She is the wife he can't remember, and the man who made him forget is still beside him. 6 episodes of about 2 minutes.",
+ "about": "An original KahaniTV Studio romantic suspense: a Lucknow night-radio host who lost a year of his memory starts getting calls from a woman who knows every promise he ever made. She is the wife he can't remember, and the man who made him forget is still beside him. 20 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-female",
  "voice_speed": 0.94,
@@ -43,6 +43,22 @@
    "pitch": 0.94,
    "gemini_voice": "Sulafat",
    "gemini_style": "Speak in Hindi as a worried, loving mother"
+  },
+  "rai": {
+   "look": "Rajeev Rai, 58, powerful Indian media baron, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala with a gold brooch, cold warm smile",
+   "voice": "hm_omega",
+   "voice_speed": 0.92,
+   "pitch": 0.9,
+   "gemini_voice": "Algenib",
+   "gemini_style": "Speak in Hindi as a soft-spoken powerful old man whose kindness hides menace"
+  },
+  "meera": {
+   "look": "Meera, 29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, black leather jacket over a maroon top",
+   "voice": "hf_alpha",
+   "voice_speed": 0.98,
+   "pitch": 1.0,
+   "gemini_voice": "Kore",
+   "gemini_style": "Speak in Hindi as a bitter, sharp young woman with a hidden hurt"
   }
  },
  "episodes": [
@@ -458,6 +474,986 @@
       "naina"
      ],
      "who": "ishaan",
+     "mood": "pyaar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — नई आवाज़",
+   "mood": "mystery",
+   "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
+   "scenes": [
+    {
+     "narration": "एक साल बीत गया। ईशान की यादें लौट आई थीं, और नैना उसकी ज़िंदगी में। रात ग्यारह बजे का शो अब दोनों साथ करते थे, 'चाँदनी की रात'।",
+     "image_prompt": "a cosy Lucknow radio studio at night, a man and a woman sharing one microphone, an ON AIR sign glowing red",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "naina"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "शहर उनकी प्रेम कहानी सुनकर सोता था। माँ हर रात रेडियो के पास बैठकर मुस्कुराती थीं।",
+     "image_prompt": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea",
+     "camera": "push-in",
+     "refs": [
+      "maa"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "उस रात शो के आख़िर में एक कॉल आया। एक भारी, बूढ़ी आवाज़। 'ईशान, उस रात गाड़ी में कुणाल अकेला नहीं था।'",
+     "image_prompt": "close-up of a studio phone line blinking, the man in headphones frozen, red light on his face",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'जिसने उसे भेजा था, वो आज भी तुम्हारे बहुत क़रीब है। और अगला नंबर नैना का है।' लाइन कट गई।",
+     "image_prompt": "a woman in a radio studio slowly removing her headphones, fear in her eyes",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान ने नैना का हाथ पकड़ा। बोला, 'कोई मज़ाक कर रहा है।' पर उसकी आवाज़ खुद काँप रही थी।",
+     "image_prompt": "a man holding a woman's hand across a studio desk, rain on the window behind",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "naina"
+     ]
+    },
+    {
+     "narration": "घर पहुँचे तो दरवाज़े पर एक लिफ़ाफ़ा था। अंदर एक शादी की तस्वीर। दुल्हन, नैना। पर दूल्हा, ईशान नहीं था।",
+     "image_prompt": "a man and woman at a door at night opening an envelope, an old wedding photograph inside",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तस्वीर पर तारीख़ थी, तीन साल पहले की। ईशान और नैना की शादी से भी पहले की।",
+     "image_prompt": "close-up of a wedding photograph of a bride who looks like the heroine beside an unknown groom, a date stamp",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — पहली शादी?",
+   "mood": "mystery",
+   "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
+   "scenes": [
+    {
+     "narration": "ईशान ने तस्वीर मेज़ पर रखी। कुछ नहीं पूछा। बस नैना की तरफ़ देखता रहा।",
+     "image_prompt": "a man silently staring at his wife across a small kitchen table, a photograph between them",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "naina"
+     ]
+    },
+    {
+     "narration": "नैना की आँखें भर आईं। बोली, 'ये मैं नहीं हूँ, ईशान। ये मीरा है। मेरी जुड़वाँ बहन।'",
+     "image_prompt": "a woman crying as she speaks, holding the photograph, warm lamp light",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'मीरा ने घरवालों के ख़िलाफ़ जाकर शादी की थी। फिर एक दिन वो अचानक गायब हो गई। उसका पति भी। पुलिस ने कहा, शायद विदेश भाग गई।'",
+     "image_prompt": "a flashback of a young woman in a leather jacket leaving home angrily with a bag, rain",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'तुमने मुझे कभी बताया क्यों नहीं?' नैना बोली, 'बताया था। उस साल, जो तुम भूल गए।'",
+     "image_prompt": "a husband and wife sitting apart on a sofa at night, a gap between them",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "naina"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "अगली रात शो पर फिर कॉल आया। इस बार एक औरत की आवाज़, बिल्कुल नैना जैसी।",
+     "image_prompt": "the studio at night, a woman at the microphone turning pale as a call connects",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' और फिर एक चीख़।",
+     "image_prompt": "a dark room with a woman's silhouette holding a phone, a door bursting open behind her",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "लाइन कट गई। पर बैकग्राउंड में एक आवाज़ थी, जो ईशान पहचानता था। लखनऊ के इमामबाड़े का घंटा।",
+     "image_prompt": "the great Bara Imambara of Lucknow at night, a giant old clock, mist",
+     "camera": "tilt-up",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — जेल की चिट्ठी",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "इमामबाड़े की भूलभुलैया। ईशान और नैना रात भर गलियारों में भटके। मीरा कहीं नहीं थी।",
+     "image_prompt": "the dark labyrinth corridors of Bhool Bhulaiya in Lucknow, a couple with torches",
+     "camera": "pan-right",
+     "refs": [
+      "ishaan",
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पर एक दीवार पर किसी ने खरोंचकर लिखा था, 'आर'। और नीचे एक टूटी चूड़ी पड़ी थी।",
+     "image_prompt": "a scratched letter on an old stone wall and a broken glass bangle on the floor in torchlight",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान जेल गया, कुणाल से मिलने। कुणाल अब पहले जैसा नहीं था। दुबला, डरा हुआ।",
+     "image_prompt": "a thin frightened man in a prison visiting room behind glass, the hero across from him",
+     "camera": "push-in",
+     "refs": [
+      "kunal",
+      "ishaan"
+     ]
+    },
+    {
+     "narration": "कुणाल ने फुसफुसाकर कहा, 'मुझे पैसे किसी ने दिए थे। स्टेशन मेरा होना था, पर असली मालिक कोई और बनता। मैं बस मोहरा था।'",
+     "image_prompt": "a prisoner whispering urgently into a phone behind glass, looking over his shoulder",
+     "camera": "push-in",
+     "refs": [
+      "kunal"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'नाम बताओ, कुणाल।' कुणाल ने काँपते हाथ से शीशे पर भाप में एक अक्षर लिखा। 'आर'।",
+     "image_prompt": "a finger writing a letter on misted prison glass",
+     "camera": "push-in",
+     "refs": [
+      "kunal"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उस रात ईशान को जेलर का फ़ोन आया। कुणाल अपनी कोठरी में मृत मिला था। पुलिस कह रही थी, ख़ुदकुशी।",
+     "image_prompt": "a man receiving a phone call at night on a balcony, his face draining of color, city lights",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पर कुणाल के तकिए के नीचे एक चिट्ठी मिली। उसमें बस इतना लिखा था, 'अपनी माँ से पूछो, राजीव राय कौन है।'",
+     "image_prompt": "a crumpled handwritten note under a prison pillow, a guard's torch on it",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — राय साहब",
+   "mood": "mystery",
+   "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
+   "scenes": [
+    {
+     "narration": "अगली सुबह अख़बार में बड़ी ख़बर थी। मीडिया किंग राजीव राय ने ईशान का रेडियो स्टेशन ख़रीद लिया।",
+     "image_prompt": "a newspaper front page with a powerful silver-haired man in a black bandhgala, headline about a takeover",
+     "camera": "push-in",
+     "refs": [
+      "rai"
+     ]
+    },
+    {
+     "narration": "राजीव राय स्टेशन आए। बड़े प्यार से ईशान से हाथ मिलाया। बोले, 'तुम्हारी आवाज़ में जादू है बेटा। मैं तुम्हें पूरे देश की आवाज़ बनाऊँगा।'",
+     "image_prompt": "a silver-haired man warmly shaking the hero's hand in a radio station lobby, cameras flashing",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "ishaan"
+     ]
+    },
+    {
+     "narration": "उसी वक़्त माँ टिफ़िन लेकर आईं। राजीव राय को देखा, और टिफ़िन उनके हाथ से गिर पड़ा।",
+     "image_prompt": "an old mother dropping a steel tiffin box in a lobby, staring at a silver-haired man",
+     "camera": "push-in",
+     "refs": [
+      "maa",
+      "rai"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "राय साहब मुस्कुराए। 'सुधा जी, तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ बिना कुछ बोले बाहर चली गईं।",
+     "image_prompt": "an old mother walking away fast, a silver-haired man smiling behind her",
+     "camera": "push-in",
+     "refs": [
+      "maa",
+      "rai"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "घर पर ईशान ने माँ को पकड़ लिया। 'माँ, कुणाल की चिट्ठी में इन्हीं का नाम था। कौन हैं ये?'",
+     "image_prompt": "a son holding his mother's shoulders in a dim living room, pleading",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "maa"
+     ]
+    },
+    {
+     "narration": "माँ बहुत देर चुप रहीं। फिर उन्होंने अलमारी से एक पुरानी तस्वीर निकाली। जवान सुधा, और उनके साथ जवान राजीव।",
+     "image_prompt": "an old photograph of a young couple from the 1990s in Lucknow, held by trembling old hands",
+     "camera": "push-in",
+     "refs": [
+      "maa"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "माँ बोलीं, 'ये तेरे पिता हैं, ईशान। जिन्होंने तुझे पैदा होने से पहले छोड़ दिया था।'",
+     "image_prompt": "the hero frozen in shock, his mother crying, the photograph between them",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "maa"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — पिता",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "ईशान सीधे राय टावर पहुँचा। बीसवीं मंज़िल का शीशे वाला दफ़्तर। राजीव राय खिड़की के पास खड़े थे।",
+     "image_prompt": "a glass penthouse office at night over Lucknow, a silver-haired man at the window, the hero entering",
+     "camera": "drone-in",
+     "refs": [
+      "rai",
+      "ishaan"
+     ]
+    },
+    {
+     "narration": "'आपको पता था कि मैं आपका बेटा हूँ?' राय ने मुड़कर कहा, 'हमेशा से। इसीलिए तो तुम्हारा स्टेशन ख़रीदा। अब सब तुम्हारा होगा।'",
+     "image_prompt": "a silver-haired man spreading his arms toward the city lights, smiling at his son",
+     "camera": "push-in",
+     "refs": [
+      "rai"
+     ]
+    },
+    {
+     "narration": "'और कुणाल? उसे पैसे आपने दिए थे?' राय हँसे। 'कुणाल लालची था। मैंने बस उसकी लालच की क़ीमत लगाई।'",
+     "image_prompt": "a powerful man pouring whisky calmly while the hero stands tense",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "ishaan"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "ईशान पलटकर जाने लगा। तभी राय बोले, 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
+     "image_prompt": "the hero stopping at the office door, looking back at his father",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "rai"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "लिफ़्ट में उतरते हुए ईशान के सिर में तेज़ दर्द उठा। एक याद कौंधी। उस रात की टक्कर। गाड़ी की खिड़की।",
+     "image_prompt": "a man holding his head in pain inside a mirrored elevator, flickering light",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "गाड़ी में दो लोग थे। ड्राइवर कुणाल। और बगल की सीट पर, गोल्ड रिम का चश्मा।",
+     "image_prompt": "a blurry flashback of a car at night with headlights, two men inside, gold-rimmed glasses glinting",
+     "camera": "push-in",
+     "refs": [
+      "kunal",
+      "rai"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान ने आँखें खोलीं। उसके अपने पिता ने उसे मारने की कोशिश की थी।",
+     "image_prompt": "the hero alone in the elevator, tears of rage, doors opening onto darkness",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — मीरा",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "नैना ने अकेले मीरा को ढूँढने का फ़ैसला किया। इमामबाड़े की दीवार पर लिखे 'आर' का मतलब अब साफ़ था। राय।",
+     "image_prompt": "a determined woman in a yellow dupatta riding a scooter through old Lucknow streets at dusk",
+     "camera": "pan-right",
+     "refs": [
+      "naina"
+     ]
+    },
+    {
+     "narration": "शहर के बाहर राय का एक पुराना फ़ार्महाउस था। नैना दीवार फाँदकर अंदर घुसी।",
+     "image_prompt": "a woman climbing over a high wall into a dark farmhouse compound at night, dogs in the distance",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अंदर एक कमरे से संगीत आ रहा था। नैना ने दरवाज़ा खोला। मीरा सोफ़े पर बैठी थी, आज़ाद, हाथ में वाइन का गिलास।",
+     "image_prompt": "a woman in a leather jacket lounging on a sofa with wine, a shocked lookalike woman in the doorway",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'मीरा? तू ठीक है? वो फ़ोन, वो चीख़?' मीरा मुस्कुराई। 'नाटक था, दीदी। तुझे यहाँ लाने के लिए।'",
+     "image_prompt": "the woman in the leather jacket smiling coldly at her twin, candle light",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'बचपन से सब तुझे प्यार करते थे। अच्छी नैना, समझदार नैना। और मैं? घर की ग़लती।'",
+     "image_prompt": "a bitter woman standing face to face with her identical twin, mirror behind them reflecting both",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "naina"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "पीछे से किसी ने नैना के मुँह पर रुमाल रख दिया। सब धुंधला होने लगा।",
+     "image_prompt": "a hand pressing a cloth over a struggling woman's mouth, everything blurring",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "आख़िरी चीज़ जो नैना ने देखी, वो थी मीरा, उसका पीला दुपट्टा अपने गले में डालते हुए। बोली, 'आज से नैना मैं हूँ।'",
+     "image_prompt": "a woman wrapping a yellow dupatta around her neck in front of a mirror, smiling, her twin unconscious behind",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — दूसरी नैना",
+   "mood": "mystery",
+   "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
+   "scenes": [
+    {
+     "narration": "उस रात 'नैना' घर लौटी। थकी हुई, चुप। ईशान ने उसे गले लगाया। 'कहाँ थी तुम? मैं डर गया था।'",
+     "image_prompt": "a man hugging a woman in a yellow dupatta at the door of a home at night",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "meera"
+     ]
+    },
+    {
+     "narration": "माँ ने चाय दी। 'नैना' ने चीनी डाली, दो चम्मच। माँ ने ग़ौर किया। नैना चाय में कभी चीनी नहीं लेती थी।",
+     "image_prompt": "an old mother noticing a woman adding sugar to tea, a subtle frown",
+     "camera": "push-in",
+     "refs": [
+      "maa",
+      "meera"
+     ]
+    },
+    {
+     "narration": "रात को ईशान ने शो के लिए वही धुन गुनगुनाई, जो उनकी कहानी थी। और इंतज़ार किया कि नैना अगली पंक्ति पूरी करेगी।",
+     "image_prompt": "the hero humming softly at a window at night, a woman in a yellow dupatta behind him",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "meera"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "पर 'नैना' चुप रही। फिर बोली, 'आज थक गई हूँ, कल।' ईशान ने कुछ नहीं कहा। बस मुस्कुरा दिया।",
+     "image_prompt": "a woman turning away to bed, the man watching her back with dawning suspicion",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "आधी रात ईशान उठा। 'नैना' बालकनी में फ़ोन पर थी। धीरे से बोल रही थी, 'उसे शक नहीं हुआ। कल वो दस्तख़त कर देगा।'",
+     "image_prompt": "a woman whispering on a phone on a dark balcony, the man listening behind a curtain",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान वापस बिस्तर पर लेट गया, जैसे कुछ सुना ही न हो। पर उसकी आँखें खुली थीं।",
+     "image_prompt": "a man lying awake in the dark, eyes open, moonlight on his face",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसी वक़्त, फ़ार्महाउस के तहख़ाने में असली नैना ने आँखें खोलीं। हाथ बँधे थे। और कोने में कोई और भी बैठा था। मीरा का पति, जो तीन साल से गायब था।",
+     "image_prompt": "a basement with a tied-up woman waking, a gaunt bearded man in chains in the corner",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — धुन",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "सुबह ईशान ने 'नैना' को नाश्ते पर बुलाया। हँसा, बातें कीं। जैसे कुछ बदला ही न हो।",
+     "image_prompt": "a man smiling at breakfast across from a woman in a yellow dupatta, sunlight",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "meera"
+     ]
+    },
+    {
+     "narration": "फिर माँ को अकेले में सब बताया। माँ बोलीं, 'मुझे कल ही शक हो गया था। चाय की चीनी।'",
+     "image_prompt": "a son and mother whispering in a small kitchen, worried faces",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "maa"
+     ]
+    },
+    {
+     "narration": "ईशान ने तय किया, वो खेल खेलेगा। राय को लगेगा, उसका प्लान काम कर रहा है।",
+     "image_prompt": "the hero looking at himself in a mirror, determination, dim light",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ]
+    },
+    {
+     "narration": "उधर तहख़ाने में मीरा के पति ने नैना को बताया। 'राय को गोमती किनारे की पूरी ज़मीन चाहिए। तुम्हारा स्टेशन, पुराना पुल, सब।'",
+     "image_prompt": "a gaunt chained man whispering to a tied woman in a basement, a single bulb",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'मैंने मना किया था, तो मुझे यहाँ डाल दिया। और मीरा? उसे लगता है राय उसे रानी बनाएगा।'",
+     "image_prompt": "close-up of the gaunt man's haunted eyes in the basement",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh"
+    },
+    {
+     "narration": "नैना ने अपनी टूटी चूड़ी से रस्सी काटनी शुरू की। धीरे, बहुत धीरे।",
+     "image_prompt": "a woman's hands cutting a rope with a broken glass bangle, blood on her fingers",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसी शाम 'नैना' ने ईशान के सामने कागज़ रखे। 'स्टेशन राय साहब को दे दो। हम कहीं दूर चलें।' ईशान ने पेन उठाया।",
+     "image_prompt": "a woman sliding documents across a table, the hero lifting a pen, tense",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "ishaan"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — माँ गायब",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "ईशान ने दस्तख़त किए। पर नाम की जगह लिखा, 'चाँदनी'। मीरा ने देखा नहीं। कागज़ लेकर चली गई।",
+     "image_prompt": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ]
+    },
+    {
+     "narration": "राय के दफ़्तर में कागज़ खुले। राय ने दस्तख़त देखा, और ग़ुस्से में गिलास दीवार पर दे मारा।",
+     "image_prompt": "a powerful man hurling a glass at a wall in a penthouse office, a frightened woman nearby",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "meera"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "'उसे पता है।' राय ने मीरा की तरफ़ देखा। 'तू किसी काम की नहीं।' मीरा पहली बार डरी।",
+     "image_prompt": "a silver-haired man glaring at a frightened woman in a leather jacket",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "meera"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उस रात ईशान शो से लौटा तो घर का दरवाज़ा खुला था। चाय का कप ज़मीन पर टूटा पड़ा था।",
+     "image_prompt": "an open front door at night, a broken teacup on the floor, a man rushing in",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "माँ गायब थीं। दीवार पर रेडियो का पुराना सेट बज रहा था। उसमें से राय की आवाज़ आई।",
+     "image_prompt": "an old radio set playing in an empty living room, the hero staring at it",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'बेटा, तुमने बाप से चालाकी की। अब माँ की क़ीमत चुकाओ। कल रात ग्यारह बजे, शो पर सबके सामने कहोगे, स्टेशन मेरा है।'",
+     "image_prompt": "a silver-haired man speaking into a vintage microphone in a dark room, an old woman tied behind him",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "maa"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान ज़मीन पर बैठ गया। माँ, और नैना, दोनों उसके पिता के पास थीं।",
+     "image_prompt": "the hero sitting on the floor of an empty house, head in hands, radio glowing",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dukh"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — चाँद वाली खिड़की",
+   "mood": "mystery",
+   "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
+   "scenes": [
+    {
+     "narration": "फ़ार्महाउस के तहख़ाने में नैना की रस्सी आख़िरकार कट गई। उसने मीरा के पति को भी खोला।",
+     "image_prompt": "a woman freeing a chained bearded man in a dark basement, rope falling",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "दोनों अँधेरे में भागे। पीछे कुत्ते भौंके, टॉर्चें जलीं। नैना ने गन्ने के खेत में छलांग लगा दी।",
+     "image_prompt": "a woman and a man running through a sugarcane field at night, torches and dogs behind",
+     "camera": "pan-left",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सुबह होते-होते नैना उसी घर पहुँची, जहाँ सब शुरू हुआ था। चाँद वाली खिड़की वाला घर।",
+     "image_prompt": "an old house at dawn with a big moon painted on an upstairs window, a tired woman reaching it",
+     "camera": "drone-in",
+     "refs": [
+      "naina"
+     ]
+    },
+    {
+     "narration": "वहाँ उसने अपना पुराना लैपटॉप निकाला। शादी से पहले वो एक पत्रकार थी, और राय पर एक स्टोरी कर रही थी।",
+     "image_prompt": "a woman opening an old laptop in a dusty room under a moon-painted window",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ]
+    },
+    {
+     "narration": "फ़ाइल का नाम था, 'गोमती पुल'। अंदर नक्शे थे, बैंक के कागज़, और एक ठेकेदार का बयान।",
+     "image_prompt": "a laptop screen showing bridge blueprints and documents, a woman's shocked reflection",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "राय पुराने गोमती पुल को गिराना चाहता था, ताकि वहाँ उसका मॉल बने। पर सरकार ने इजाज़त नहीं दी थी।",
+     "image_prompt": "the old Gomti river bridge in Lucknow at dusk, crowds walking, a construction company sign",
+     "camera": "pan-right",
+     "refs": []
+    },
+    {
+     "narration": "तो उसने तय किया था, पुल हादसे में गिरेगा। और तारीख़ थी, कल रात। शरद पूर्णिमा का मेला। ठीक ग्यारह बजे।",
+     "image_prompt": "a calendar circled on a date, a hand-drawn bomb sketch on the bridge plan, a woman horrified",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — पूर्णिमा का पुल",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "नैना ने ईशान को फ़ोन किया। उसकी आवाज़ सुनते ही ईशान की आँखें भर आईं। 'तुम ठीक हो?' 'मैं ठीक हूँ। पर शहर नहीं।'",
+     "image_prompt": "a man answering a phone with tears of relief in a radio station corridor",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "नैना ने सब बताया। पुल, मेला, बम। ईशान बोला, 'राय चाहता है, मैं ग्यारह बजे शो पर बोलूँ। उसी वक़्त पुल पर लोग होंगे।'",
+     "image_prompt": "a woman on the phone in a dusty room, the old bridge plan spread before her",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "शरद पूर्णिमा की रात। गोमती पुल पर हज़ारों लोग, दीये, झूले, बच्चों की हँसी।",
+     "image_prompt": "the Gomti bridge crowded with thousands of people at a full moon festival, oil lamps on the river",
+     "camera": "drone-in",
+     "refs": [],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "राय ने स्टेशन पर ईशान के लिए माइक सजाया। माँ को पास की कुर्सी पर बिठाया, मुँह पर टेप।",
+     "image_prompt": "a radio studio with a silver-haired man standing beside a gagged old woman, the hero at the mic",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "maa",
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मीरा कोने में खड़ी थी। उसने पहली बार राय की आँखों में वो देखा, जो उसके पति ने देखा था। मौत।",
+     "image_prompt": "a woman in a leather jacket in the corner of a studio, realization and fear on her face",
+     "camera": "push-in",
+     "refs": [
+      "meera"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "घड़ी ने दस बजकर पचपन मिनट बजाए। लाल बत्ती जली, 'ऑन एयर'।",
+     "image_prompt": "a studio clock at 10:55 and an ON AIR sign turning red",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान ने माइक के पास मुँह किया। और बोला, 'लखनऊ, आज रात मैं तुमसे एक झूठ नहीं बोलूँगा।'",
+     "image_prompt": "the hero leaning into the microphone, defiant, his father's face hardening",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "rai"
+     ],
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — ऑन एयर",
+   "mood": "mystery",
+   "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
+   "scenes": [
+    {
+     "narration": "'गोमती पुल पर जो भी है, अभी वहाँ से हट जाओ। पुल के नीचे बम है।' पूरा शहर रुक गया।",
+     "image_prompt": "people on a festival bridge hearing a radio announcement from loudspeakers, turning in panic",
+     "camera": "pan-right",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "राय ने बंदूक निकाली। ईशान के सिर पर तानी। 'बंद करो शो!' ईशान नहीं रुका। 'सब पुल से हटो। बच्चों को पहले।'",
+     "image_prompt": "a silver-haired man pointing a gun at the hero who keeps speaking into the microphone",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पुल पर भगदड़ नहीं मची। लोग एक-दूसरे का हाथ पकड़कर उतरने लगे। जैसे ईशान की आवाज़ उन्हें थामे हुए थी।",
+     "image_prompt": "families calmly helping each other off a lamp-lit bridge at night, holding hands",
+     "camera": "drone-in",
+     "refs": []
+    },
+    {
+     "narration": "उधर पुल के नीचे नैना और मीरा का पति बम ढूँढ रहे थे। लाल तार, टाइमर, ग्यारह बजने में चार मिनट।",
+     "image_prompt": "a woman and a man under a bridge with torches finding a bomb with a red timer",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "स्टेशन पर मीरा आगे बढ़ी। उसने राय का हाथ पकड़ा। 'बस! वो तुम्हारा बेटा है!'",
+     "image_prompt": "a woman grabbing a man's gun arm in a studio, a struggle",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "rai"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "गोली चली। माइक के पास की खिड़की चूर हुई। और मीरा धीरे से ज़मीन पर गिरी।",
+     "image_prompt": "a studio window shattering, a woman falling to the floor, the hero turning in shock",
+     "camera": "push-in",
+     "refs": [
+      "meera",
+      "ishaan"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, टाइमर ने एक मिनट दिखाया।",
+     "image_prompt": "a bomb timer showing one minute under a bridge, a woman's trembling hands over the wires",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — बहन",
+   "mood": "mystery",
+   "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
+   "scenes": [
+    {
+     "narration": "नैना ने फ़ोन पर ईशान से कहा, 'कौन सा तार?' ईशान को अचानक कुणाल की बात याद आई। 'राय हमेशा कहता था, असली खेल नीले में छुपा होता है।'",
+     "image_prompt": "a woman under a bridge holding a phone to her ear, wires in her other hand",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "नैना ने नीला तार काटा। दस सेकंड। पाँच। टाइमर रुक गया।",
+     "image_prompt": "close-up of pliers cutting a blue wire, a timer frozen at a few seconds",
+     "camera": "push-in",
+     "refs": [
+      "naina"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पुल के ऊपर लोगों ने तालियाँ बजाईं। किसी को नहीं पता था कि नीचे एक औरत रो रही थी।",
+     "image_prompt": "a cheering crowd on the riverbank and a woman crying alone under the bridge",
+     "camera": "zoom-out",
+     "refs": [
+      "naina"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "स्टेशन पर ईशान ने मीरा का सिर अपनी गोद में रखा। मीरा मुस्कुराई। 'दीदी से कहना, मैं हमेशा उसके जैसी बनना चाहती थी।'",
+     "image_prompt": "the hero holding a wounded woman's head in his lap on a studio floor, her faint smile",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "meera"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "एम्बुलेंस आई। पर राय भाग चुका था। और जाते-जाते वो किसी को अपने साथ ले गया था।",
+     "image_prompt": "an ambulance outside a radio station at night, an empty chair with cut tape",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "माँ। राय ने माँ को अपनी गाड़ी में डाला, और शहर के सबसे ऊँचे रेडियो टावर की तरफ़ निकल गया।",
+     "image_prompt": "a black car speeding toward a tall red-lit radio tower at night",
+     "camera": "drone-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान के फ़ोन पर आख़िरी मैसेज आया। 'आख़िरी शो, बेटा। टावर पर। अकेले।'",
+     "image_prompt": "a phone screen with a message, the hero's face lit by it, rain beginning",
+     "camera": "push-in",
+     "refs": [
+      "ishaan"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "हैलो चाँदनी — चाँद का वादा — फ़िनाले",
+   "mood": "romantic",
+   "music": "romantic Indian finale music, soft sitar, bansuri and warm strings rising, hopeful, heart-touching, gentle",
+   "scenes": [
+    {
+     "narration": "रेडियो टावर, दो सौ फ़ुट ऊपर। बारिश, तेज़ हवा। राय किनारे पर खड़ा था, माँ का हाथ पकड़े।",
+     "image_prompt": "the top of a tall radio tower in rain at night, a silver-haired man holding an old woman near the edge",
+     "camera": "tilt-up",
+     "refs": [
+      "rai",
+      "maa"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ईशान ऊपर पहुँचा। राय बोला, 'मैंने सब तेरे लिए किया। ये शहर, ये ताक़त, सब तेरी होती।'",
+     "image_prompt": "the hero reaching the top of the tower in the rain, facing his father",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "rai"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "ईशान ने कहा, 'मुझे ताक़त नहीं चाहिए थी, पापा। मुझे बस एक बाप चाहिए था। आज भी एक मौक़ा है। माँ को छोड़ दीजिए।'",
+     "image_prompt": "the hero reaching out his hand to his father in the rain, pleading",
+     "camera": "push-in",
+     "refs": [
+      "ishaan",
+      "rai"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "राय के हाथ काँपे। पहली बार किसी ने उसे पापा कहा था। उसने माँ का हाथ छोड़ा। और पुलिस की बत्तियों के बीच, घुटनों पर बैठ गया।",
+     "image_prompt": "a silver-haired man sinking to his knees on a tower platform, police lights below, the old mother running to her son",
+     "camera": "push-in",
+     "refs": [
+      "rai",
+      "maa",
+      "ishaan"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कुछ हफ़्ते बाद मीरा अस्पताल से घर आई। नैना ने उसे गले लगाया। दोनों बहनें बरसों बाद एक साथ रोईं, और हँसीं।",
+     "image_prompt": "two identical twin sisters hugging and crying in a sunlit hospital room",
+     "camera": "push-in",
+     "refs": [
+      "naina",
+      "meera"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "शरद पूर्णिमा के अगले साल, गोमती पुल पर नया मेला लगा। और रेडियो पर एक नया शो शुरू हुआ, 'चाँदनी की रात, लखनऊ के साथ'।",
+     "image_prompt": "the Gomti bridge glowing with lamps and a festival crowd, an old radio playing on a tea stall",
+     "camera": "drone-in",
+     "refs": [],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "उस रात पुल पर ईशान ने नैना का हाथ थामा। बोला, 'चाँदनी, आज चाँद बहुत सुंदर है।' नैना बोली, 'तुमने ये सौवीं बार कहा है।' ईशान मुस्कुराया, 'और हज़ारवीं बार भी कहूँगा।'",
+     "image_prompt": "a romantic couple on a lamp-lit bridge under a giant full moon over the Gomti river",
+     "camera": "zoom-out",
+     "refs": [
+      "ishaan",
+      "naina"
+     ],
      "mood": "pyaar"
     }
    ]
