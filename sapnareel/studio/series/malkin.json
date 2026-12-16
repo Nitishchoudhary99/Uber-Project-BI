@@ -1,6 +1,6 @@
 {
  "series": "मालकिन",
- "about": "An original KahaniTV Studio family drama: in an Udaipur haveli a cruel stepmother marries Ananya off to the driver as punishment. The driver Raghu is secretly Raghav Singhania, a billionaire who came looking for his father's killer. Love, betrayal and twists across 6 episodes of about 2 minutes.",
+ "about": "An original KahaniTV Studio family drama: in an Udaipur haveli a cruel stepmother marries Ananya off to the driver as punishment. The driver Raghu is secretly Raghav Singhania, a billionaire who came looking for his father's killer. Love, betrayal and twists across 20 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-female",
  "voice_speed": 0.92,
@@ -453,6 +453,1001 @@
      ],
      "mood": "pyaar",
      "motion": "The man kneels and lifts the mangalsutra toward the woman, she covers her mouth with tears of joy and smiles, fireworks bloom over the lake behind them"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — जेल से फ़रार",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "छह महीने बीत गए। मल्होत्रा हवेली में फिर से रौनक़ लौट आई थी। राघव और अनन्या की दोबारा शादी की तैयारियाँ चल रही थीं, इस बार पूरे शान से।",
+     "image_prompt": "a grand Rajasthani haveli in Udaipur decorated with marigold garlands and fairy lights for a royal wedding, a happy couple on the balcony",
+     "camera": "drone-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "विक्रम मल्होत्रा ने खुद अपनी बेटी के हाथों में मेहँदी लगाई। बोले, जो सुख मैं तुझे नहीं दे पाया, वो अब राघव देगा।",
+     "image_prompt": "an old dignified man in a cream kurta gently applying henna on the palm of a smiling young bride, warm courtyard light",
+     "camera": "push-in",
+     "refs": [
+      "vikram",
+      "ananya"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "पर उसी रात, जयपुर सेंट्रल जेल में बिजली चली गई। दस मिनट का अँधेरा। और जब बत्तियाँ लौटीं, तो कोठरी नंबर सत्रह ख़ाली थी।",
+     "image_prompt": "a dark Indian prison corridor during a power cut, an open empty cell door, a single emergency light flashing red",
+     "camera": "pan-right",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "कामिनी फ़रार हो चुकी थी। दीवार पर उसकी लिपस्टिक से लिखा था, मेहँदी का रंग इस बार ख़ून से गहरा होगा।",
+     "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "राघव को ख़बर मिली तो उसने अनन्या से कुछ नहीं कहा। चुपचाप हवेली के हर दरवाज़े पर पहरा बढ़ा दिया।",
+     "image_prompt": "a tall man in a black kurta on the phone in a dark haveli corridor, guards taking positions behind him",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सुबह अनन्या के कमरे में शादी का एक तोहफ़ा रखा मिला। लाल मख़मल का डिब्बा। अंदर एक पुराना मंगलसूत्र था, और एक तस्वीर।",
+     "image_prompt": "a red velvet gift box opened on a bed, inside an old gold mangalsutra and a faded photograph, a shocked young woman looking at it",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तस्वीर में एक जवान औरत थी, बिल्कुल अनन्या जैसी। पीछे लिखा था, तेरी माँ मरी नहीं थी अनन्या। उसे मारा गया था, और तेरे पापा जानते हैं किसने।",
+     "image_prompt": "close-up of an old faded photograph of a young woman who looks exactly like the heroine, handwritten words on the back",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — माँ का राज़",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "अनन्या तस्वीर लेकर पापा के कमरे में पहुँची। विक्रम ने तस्वीर देखी, और उनके हाथ काँपने लगे।",
+     "image_prompt": "an old man in a cream kurta trembling as he holds an old photograph, his daughter standing before him with tears",
+     "camera": "push-in",
+     "refs": [
+      "vikram",
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "बोले, तेरी माँ सावित्री बीमारी से मरी थी, बेटा। पर उनकी आवाज़ में वो सच्चाई नहीं थी, जो अनन्या बचपन से सुनती आई थी।",
+     "image_prompt": "a dignified old man looking away from his daughter in a dim royal bedroom, guilt on his face",
+     "camera": "push-in",
+     "refs": [
+      "vikram"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "राघव ने चुपके से पुराने अस्पताल का रिकॉर्ड निकलवाया। सावित्री मल्होत्रा, मौत की वजह, लिखी ही नहीं गई थी। डॉक्टर का नाम था, डॉक्टर शेखावत।",
+     "image_prompt": "a man reading old hospital files in a dusty records room, a single lamp, yellowed papers",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ]
+    },
+    {
+     "narration": "डॉक्टर शेखावत अब बूढ़े थे, पुष्कर के एक आश्रम में रहते थे। राघव और अनन्या वहाँ पहुँचे।",
+     "image_prompt": "a quiet ashram by the Pushkar lake at sunset, a couple walking toward an old man in white clothes",
+     "camera": "pan-right",
+     "refs": [
+      "raghu",
+      "ananya"
+     ]
+    },
+    {
+     "narration": "बूढ़े डॉक्टर ने अनन्या को देखा और रो पड़े। बोले, बेटी, तेरी माँ उस रात मरी नहीं थी। उन्हें ज़िंदा ले जाया गया था।",
+     "image_prompt": "a very old Indian doctor in white with tears in his eyes speaking to a stunned young woman, ashram lamps",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "किसने? डॉक्टर ने काँपते होंठों से कहा, जिसके कहने पर मैंने झूठा सर्टिफ़िकेट बनाया था। विक्रम मल्होत्रा।",
+     "image_prompt": "a shocked young woman stepping back, her husband holding her shoulder, dusk light through ashram pillars",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसी पल आश्रम के बाहर एक गोली चली। डॉक्टर शेखावत ज़मीन पर गिर पड़े। और भागती हुई गाड़ी में, लाल साड़ी का एक पल्लू लहराया।",
+     "image_prompt": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps",
+     "camera": "pan-left",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — पापा पर शक",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "हवेली लौटकर अनन्या ने पहली बार पापा से ऊँची आवाज़ में बात की। सच बताइए, माँ कहाँ हैं?",
+     "image_prompt": "a young woman confronting her old father in a grand hall, servants watching from the shadows",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "vikram"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "विक्रम चुप रहे। बस इतना कहा, कुछ सच ऐसे होते हैं बेटा, जो जान लो तो ज़िंदगी भर चैन नहीं मिलता।",
+     "image_prompt": "an old man sitting alone on a carved chair, head bowed, a portrait of a woman on the wall behind",
+     "camera": "push-in",
+     "refs": [
+      "vikram"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "रात को राघव ने अनन्या को समझाया। तुम्हारे पापा कुछ छुपा रहे हैं, पर शायद किसी को बचाने के लिए।",
+     "image_prompt": "a husband comforting his wife on a moonlit terrace of a haveli, lake in the background",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "तभी तारा का फ़ोन आया। भैया, सिंघानिया ग्रुप के शेयर अचानक गिर रहे हैं। कोई चुपके से हमारी कंपनी ख़रीद रहा है।",
+     "image_prompt": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens",
+     "camera": "push-in",
+     "refs": [
+      "tara"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ख़रीदार का नाम एक नई कंपनी थी, एस एम होल्डिंग्स। और उसका मालिक था, समर।",
+     "image_prompt": "a business news screen showing a smug rich man in a white suit, a takeover headline",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ]
+    },
+    {
+     "narration": "पर समर तो जेल में था। राघव जेल पहुँचा। जेलर ने कहा, समर को दो हफ़्ते पहले ज़मानत मिल गई थी। ज़मानत भरने वाला, विक्रम मल्होत्रा।",
+     "image_prompt": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "राघव हवेली लौटा, तो विक्रम के कमरे से समर बाहर निकल रहा था। मुस्कुराते हुए बोला, ससुर जी अब मेरे साथ हैं, ड्राइवर साहब।",
+     "image_prompt": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor",
+     "camera": "push-in",
+     "refs": [
+      "samar",
+      "raghu"
+     ],
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — समर का सच",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "राघव ने विक्रम से सीधे पूछा। आपने उस आदमी को क्यों छुड़ाया, जिसने आपको ज़हर दिया था?",
+     "image_prompt": "the hero confronting an old man in a dark study, a single desk lamp between them",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "vikram"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "विक्रम की आँखें भर आईं। बोले, क्योंकि समर मेरा बेटा है राघव। कामिनी से पहले की मेरी एक ग़लती।",
+     "image_prompt": "an old man breaking down in tears in a dark study, the hero stunned",
+     "camera": "push-in",
+     "refs": [
+      "vikram",
+      "raghu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "अनन्या दरवाज़े पर खड़ी सब सुन रही थी। जो आदमी उसे बर्बाद करना चाहता था, वो उसका सौतेला भाई था।",
+     "image_prompt": "a young woman frozen in a doorway, hand over her mouth, shadow falling across her",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पर कहानी यहीं ख़त्म नहीं हुई। विक्रम बोले, समर को सब पता है। और अगर उसने मुँह खोला, तो तेरी माँ की मौत का इल्ज़ाम मुझ पर आएगा।",
+     "image_prompt": "an old man whispering a secret, close on his frightened eyes",
+     "camera": "push-in",
+     "refs": [
+      "vikram"
+     ]
+    },
+    {
+     "narration": "उधर एक पुराने फ़ार्महाउस में समर और कामिनी आमने-सामने बैठे थे। कामिनी बोली, विक्रम को डराते रहो। जायदाद हमारी होगी, और कंपनी भी।",
+     "image_prompt": "a cruel glamorous woman and an arrogant man plotting at a candle-lit table in an old farmhouse",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "samar"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "समर ने गिलास उठाया। पर उसकी नज़र दीवार पर टँगी एक तस्वीर पर थी। सावित्री की तस्वीर। उसकी आँखों में अजीब सा दर्द था।",
+     "image_prompt": "an arrogant man looking at an old portrait of a woman on a farmhouse wall, a strange pain in his eyes",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ]
+    },
+    {
+     "narration": "रात को अनन्या के फ़ोन पर एक अनजान नंबर से मैसेज आया। मुझे पता है तेरी माँ कहाँ है। अकेली आना। कुंभलगढ़ क़िला, आधी रात।",
+     "image_prompt": "a phone screen glowing in the dark with an unknown message, a young woman's face lit by it",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — कुंभलगढ़ की रात",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "अनन्या ने राघव से कुछ नहीं कहा। माँ के लिए वो अकेली निकल पड़ी। कुंभलगढ़ की लंबी दीवार, चाँद के नीचे साँप जैसी फैली थी।",
+     "image_prompt": "the great wall of Kumbhalgarh fort under moonlight, a lone woman with a lantern walking on it",
+     "camera": "drone-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "क़िले के एक बंद कमरे में एक बूढ़ी औरत बैठी थी, सफ़ेद बाल, ख़ाली आँखें। अनन्या ने धीरे से पुकारा, माँ?",
+     "image_prompt": "an old frail woman with white hair sitting in a dark stone room of a fort, a young woman in the doorway with a lantern",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "औरत ने सिर उठाया। फिर एक लोरी गुनगुनाई, वही जो अनन्या को बचपन में सपनों में सुनाई देती थी।",
+     "image_prompt": "close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "अनन्या उनसे लिपट गई। पर तभी पीछे दरवाज़ा बंद हुआ। बाहर से समर की आवाज़ आई। माँ-बेटी का मिलन मुबारक हो।",
+     "image_prompt": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "samar"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "कमरे में धुआँ भरने लगा। समर ने आग लगा दी थी। अनन्या ने माँ को अपने आँचल में छुपा लिया।",
+     "image_prompt": "smoke and orange fire filling a stone room, a young woman shielding an old woman with her saree",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तभी पत्थर की खिड़की टूटी। राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था।",
+     "image_prompt": "a man crashing through a stone window into a smoke-filled room, fire around him",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तीनों बाहर निकले, पर क़िले की दीवार पर समर खड़ा था, हाथ में बंदूक। और उसका निशाना था, बूढ़ी सावित्री।",
+     "image_prompt": "on a fort wall at night with fire behind, an arrogant man aiming a gun at an old woman, the couple shielding her",
+     "camera": "push-in",
+     "refs": [
+      "samar",
+      "raghu",
+      "ananya"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — गोली किसे लगी",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "गोली चली। पर सावित्री को नहीं लगी। राघव सामने आ गया था। गोली उसके कंधे में धँस गई।",
+     "image_prompt": "the hero shot in the shoulder falling on a fort wall at night, his wife screaming",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सावित्री ने समर की तरफ़ देखा। और पहली बार बोलीं, समर, बेटा, बंदूक नीचे कर।",
+     "image_prompt": "an old white-haired woman raising her hand toward an armed man on a fort wall, moonlight",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "समर जम गया। बेटा? सावित्री रोते हुए बोलीं, तू विक्रम का नहीं, मेरा बेटा है। कामिनी ने तुझे बचपन में मुझसे छीन लिया था।",
+     "image_prompt": "an armed man frozen in shock, gun shaking in his hand, fire glow on his face",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "समर के हाथ से बंदूक छूट गई। जिस बहन को वो बर्बाद करना चाहता था, वो उसकी सगी बहन थी।",
+     "image_prompt": "a gun falling from a man's hand onto stone, the man sinking to his knees",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "अस्पताल में राघव की सर्जरी चली। अनन्या बाहर बैठी रही, हाथ में वही सादा मंगलसूत्र दबाए।",
+     "image_prompt": "a young woman praying outside an operation theatre, holding a simple mangalsutra, red light above the door",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "डॉक्टर बाहर आए। ऑपरेशन ठीक रहा। पर गोली के साथ जो ख़ून मिला, उसकी जाँच में कुछ अजीब निकला। उसमें ज़हर था, धीमा ज़हर।",
+     "image_prompt": "a doctor in green scrubs speaking gravely to a worried woman in a hospital corridor",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मतलब कोई महीनों से राघव को धीरे-धीरे ज़हर दे रहा था। और राघव का खाना सिर्फ़ एक इंसान बनाता था, तारा।",
+     "image_prompt": "a hospital corridor at night, a woman with short hair and pearl earrings watching from far away, unreadable face",
+     "camera": "push-in",
+     "refs": [
+      "tara"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — तारा",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "अनन्या को यक़ीन नहीं हुआ। तारा तो उसकी ननद थी, जिसने हर मुश्किल में साथ दिया था।",
+     "image_prompt": "a young woman staring at a woman with short hair across a hospital room, tension between them",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "tara"
+     ]
+    },
+    {
+     "narration": "उसने तारा के कमरे की तलाशी ली। बैग की तह में एक छोटी शीशी मिली, और एक कागज़। सिंघानिया ग्रुप की वसीयत। सब कुछ तारा के नाम।",
+     "image_prompt": "a small glass vial and legal papers hidden in the lining of a designer bag, a woman's hand pulling them out",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तभी तारा अंदर आई। मुस्कुराई। बोली, भाभी, अच्छा हुआ तुमने ढूँढ लिया। अब मुझे नाटक नहीं करना पड़ेगा।",
+     "image_prompt": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैं राघव की सगी बहन नहीं हूँ। पापा ने मुझे गोद लिया था। और वसीयत में मुझे एक रुपया भी नहीं मिला।",
+     "image_prompt": "the woman with short hair speaking bitterly by a window, city lights behind her",
+     "camera": "push-in",
+     "refs": [
+      "tara"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "और राघव के पापा को किसने मारा था? कामिनी ने ज़हर दिया था, पर ज़हर कामिनी तक पहुँचाया किसने? मैंने।",
+     "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close",
+     "camera": "push-in",
+     "refs": [
+      "tara"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अनन्या पीछे हटी। पर दरवाज़ा बंद हो चुका था। तारा ने शीशी अपने हाथ में ली। बोली, अब तुम भी धीमे-धीमे सो जाओगी।",
+     "image_prompt": "a woman with a vial advancing on a frightened young woman in a locked bedroom",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तभी दरवाज़े के बाहर किसी ने ताली बजाई। धीरे, एक-एक करके। और कामिनी अंदर आई। बोली, शाबाश तारा। अब असली खेल शुरू होगा।",
+     "image_prompt": "a glamorous cruel woman in a red saree entering slowly and clapping, two other women frozen",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "tara",
+      "ananya"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — दुश्मन का दुश्मन",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "कामिनी और तारा, दोनों एक साथ। अनन्या को लगा, अब सब ख़त्म है। पर कामिनी ने तारा की कलाई पकड़ ली।",
+     "image_prompt": "a woman in a red saree gripping the wrist of a woman with short hair, a vial falling",
+     "camera": "push-in",
+     "refs": [
+      "kamini",
+      "tara"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "बोली, तूने मुझे पंद्रह साल पहले फँसाया, ज़हर तेरा था, जेल मैं गई। आज हिसाब बराबर होगा।",
+     "image_prompt": "a furious woman in a red saree accusing another woman, harsh light from a window",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "दोनों आपस में भिड़ गईं। अनन्या उस पल का फ़ायदा उठाकर भागी, और सीधे अस्पताल पहुँची।",
+     "image_prompt": "a young woman running down a haveli staircase at night, saree flying",
+     "camera": "pan-right",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव बहुत देर चुप रहा। फिर बोला, तारा को मैंने बचपन से पाला है। उसे सज़ा मैं खुद दिलाऊँगा।",
+     "image_prompt": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उधर समर अपनी असली माँ सावित्री के पैरों के पास बैठा था। बोला, माँ, मैंने बहुत पाप किए। अब एक काम सही करूँगा।",
+     "image_prompt": "a repentant man sitting at the feet of an old white-haired woman in a quiet room",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "समर ने राघव को फ़ोन किया। तारा और कामिनी कल रात बोर्ड मीटिंग में तुम्हारी कंपनी छीनने वाली हैं। मेरे पास सबूत है।",
+     "image_prompt": "a man making a secret phone call in a dark garage",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ]
+    },
+    {
+     "narration": "राघव ने हामी भरी। पर फ़ोन कटते ही समर के पीछे एक साया आया। और अगली सुबह समर की गाड़ी झील में डूबी मिली।",
+     "image_prompt": "a car sinking into a dark lake at dawn, ripples spreading, police lights on the shore",
+     "camera": "drone-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — बोर्ड मीटिंग",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "सिंघानिया टावर, मुंबई। बोर्ड रूम में बारह लोग। सिर पर तारा, बगल में कामिनी, और एक ख़ाली कुर्सी, चेयरमैन की।",
+     "image_prompt": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table",
+     "camera": "drone-in",
+     "refs": [
+      "tara",
+      "kamini"
+     ]
+    },
+    {
+     "narration": "तारा बोली, राघव ज़ख़्मी है, और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी?",
+     "image_prompt": "a woman with short hair addressing a boardroom confidently, men in suits nodding",
+     "camera": "push-in",
+     "refs": [
+      "tara"
+     ]
+    },
+    {
+     "narration": "तभी दरवाज़ा खुला। राघव अंदर आया, कंधे पर पट्टी, पर चाल वही। साथ में अनन्या।",
+     "image_prompt": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "अनन्या ने स्क्रीन पर एक वीडियो चलाया। समर ने मरने से पहले रिकॉर्ड किया था। तारा और कामिनी की पूरी साज़िश।",
+     "image_prompt": "a large boardroom screen playing a video confession, shocked faces of board members",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा ने राघव की तरफ़ देखा। बोली, भैया, बचपन की सौगंध, मुझे माफ़ कर दो।",
+     "image_prompt": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "raghu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "राघव की आँखें नम थीं। बोला, सौगंध तूने तोड़ी थी तारा, जिस दिन पापा के गिलास तक ज़हर पहुँचाया।",
+     "image_prompt": "the hero turning away from his sister, tears in his eyes, police leading her away",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "पर जब पुलिस कामिनी की तरफ़ मुड़ी, तो उसकी कुर्सी ख़ाली थी। खिड़की खुली थी। और नीचे सड़क पर, कोई नहीं था।",
+     "image_prompt": "an empty chair beside an open boardroom window high above Mumbai, curtains blowing",
+     "camera": "tilt-up",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — समर ज़िंदा है?",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "समर का अंतिम संस्कार उदयपुर में हुआ। सावित्री ने पहली बार अपने बेटे को छुआ, और वो भी चिता पर।",
+     "image_prompt": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "vikram"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "विक्रम ने सबके सामने सावित्री से माफ़ी माँगी। मैंने तुम्हें कामिनी के डर से छुपाया था। तुम्हें मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।",
+     "image_prompt": "an old man kneeling before an old white-haired woman, both crying, white cremation clothes",
+     "camera": "push-in",
+     "refs": [
+      "vikram"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "सावित्री ने उन्हें उठाया। बोलीं, तुमने मुझे बचाया, पर मेरे बेटे को खो दिया। ये ज़ख़्म अब कभी नहीं भरेगा।",
+     "image_prompt": "an old woman lifting a kneeling old man by the shoulders, lake and smoke behind them",
+     "camera": "push-in",
+     "refs": [
+      "vikram"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के कमरे गई। मेज़ पर एक अधूरी चिट्ठी थी, बहन के नाम।",
+     "image_prompt": "a young woman reading an unfinished handwritten letter by a lamp in an empty room",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "लिखा था, अनन्या, अगर कभी मुझे कुछ हो, तो याद रखना, झील वाली गाड़ी में मैं नहीं रहूँगा।",
+     "image_prompt": "close-up of handwriting on a letter, a tear drop smudging the ink",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अनन्या ने राघव को जगाया। पुलिस ने गाड़ी से जो लाश निकाली थी, उसका चेहरा पहचान में नहीं था।",
+     "image_prompt": "a woman waking her husband in the night, holding the letter, alarm in her eyes",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "और उसी वक़्त, हवेली के बाहर अँधेरे में, किसी ने सिगरेट जलाई। लाइटर पर लिखा था, एस एम।",
+     "image_prompt": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — कामिनी की चाल",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "कामिनी अब जोधपुर के एक पुराने महल में छुपी थी। उसके पास न पैसा था, न लोग। बस नफ़रत थी।",
+     "image_prompt": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
+     "camera": "drone-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसने एक पुराना नंबर मिलाया। बोली, विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी मैं हूँ।",
+     "image_prompt": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उधर उदयपुर में ख़ुशख़बरी आई थी। अनन्या माँ बनने वाली थी।",
+     "image_prompt": "a young woman smiling with happy tears holding a pregnancy report, her husband lifting her joyfully",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "राघव ने पूरी हवेली को दीयों से सजा दिया। विक्रम और सावित्री ने पहली बार साथ में आरती की।",
+     "image_prompt": "a haveli glowing with hundreds of oil lamps, an old couple doing aarti together",
+     "camera": "drone-in",
+     "refs": [
+      "vikram"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "पर उसी रात हवेली में एक नई नौकरानी आई। सिर पर घूँघट, धीमी चाल। उसने अनन्या के लिए दूध गरम किया।",
+     "image_prompt": "a veiled maid warming milk in a haveli kitchen at night, her face hidden",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "सावित्री ने उस नौकरानी के हाथ देखे। उँगली पर एक पुराना ज़ख़्म, बिल्कुल वैसा, जैसा कामिनी के हाथ पर था।",
+     "image_prompt": "close-up of a maid's hand with an old scar holding a glass of milk, an old woman noticing",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "सावित्री दौड़ीं। पर अनन्या गिलास होंठों तक ले जा चुकी थी।",
+     "image_prompt": "a young woman raising a glass of milk to her lips, an old woman rushing toward her down a corridor",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — दूध का गिलास",
+   "mood": "drama",
+   "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
+   "scenes": [
+    {
+     "narration": "सावित्री ने गिलास अनन्या के हाथ से छीनकर ज़मीन पर फेंक दिया। दूध फ़र्श पर फैल गया, और वहाँ बैठी बिल्ली ने एक घूँट लिया।",
+     "image_prompt": "a glass shattering on a marble floor, spilled milk, a cat nearby, two women in shock",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "कुछ ही पल में बिल्ली तड़पने लगी। अनन्या ने पेट पर हाथ रखा और काँप गई।",
+     "image_prompt": "a frightened pregnant young woman holding her belly, staring at the floor in horror",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "नौकरानी भागी, पर राघव ने उसका घूँघट खींच दिया। वो कामिनी नहीं थी। वो तारा थी। ज़मानत पर छूटी हुई।",
+     "image_prompt": "the hero pulling a veil off a maid, revealing a woman with short hair, shock",
+     "camera": "push-in",
+     "refs": [
+      "raghu",
+      "tara"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तारा हँसी। बोली, कामिनी ने मुझे भेजा है। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।",
+     "image_prompt": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "राघव ने चारों ओर देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसे समझ आया। सावित्री कहाँ हैं?",
+     "image_prompt": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सावित्री का कमरा ख़ाली था। खिड़की पर एक नोट था। माँ चाहिए तो वसीयत चाहिए। अकेले आना, जोधपुर।",
+     "image_prompt": "an empty bedroom with an open window, a note pinned to the curtain fluttering in the wind",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "राघव ने गाड़ी की चाबी उठाई। पर अनन्या ने उसका हाथ पकड़ लिया। बोली, इस बार अकेले नहीं। वो मेरी माँ हैं।",
+     "image_prompt": "a pregnant woman holding her husband's wrist firmly at a haveli door at night, car keys in his hand",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "raghu"
+     ],
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — जोधपुर का महल",
+   "mood": "drama",
+   "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
+   "scenes": [
+    {
+     "narration": "नीला शहर जोधपुर, रात के ग्यारह बजे। पुराने महल के बाहर राघव और अनन्या की गाड़ी रुकी।",
+     "image_prompt": "the blue city of Jodhpur at night, a car stopping before a dark ruined palace",
+     "camera": "drone-in",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अंदर दरबार हॉल में सावित्री एक खंभे से बँधी थीं। सामने सिंहासन पर कामिनी बैठी थी, जैसे रानी हो।",
+     "image_prompt": "a ruined durbar hall lit by torches, an old woman tied to a pillar, a cruel woman seated on a throne",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "कामिनी बोली, वसीयत पर दस्तख़त करो, सब कुछ मेरे नाम। वरना ये बुढ़िया दूसरी बार मरेगी, और इस बार सच में।",
+     "image_prompt": "a woman on a throne holding out papers and a pen, torchlight flickering on her face",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "राघव आगे बढ़ा, कागज़ लिए। पर अनन्या ने उसे रोका। और कामिनी की आँखों में देखकर बोली, आपको सच में पैसा चाहिए, या माफ़ी?",
+     "image_prompt": "a pregnant young woman stepping forward to face a cruel woman on a throne, unafraid",
+     "camera": "push-in",
+     "refs": [
+      "ananya",
+      "kamini"
+     ]
+    },
+    {
+     "narration": "कामिनी हँसी। पर अनन्या ने एक पुरानी तस्वीर निकाली। एक छोटी बच्ची, कामिनी की गोद में। बोली, ये आपकी बेटी है ना? जो बचपन में मर गई थी।",
+     "image_prompt": "a young woman holding up an old photograph of a little girl in a woman's lap, torchlight",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कामिनी का चेहरा बदल गया। आँखों से पहली बार आँसू गिरे। बोली, विक्रम ने उसे इलाज के पैसे नहीं दिए थे। उस दिन से मैंने इस ख़ानदान को बर्बाद करने की क़सम खाई।",
+     "image_prompt": "a cruel woman breaking into tears on a throne, clutching her chest, torchlight",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "तभी हॉल के पीछे से एक आवाज़ आई। ये झूठ है माँ। और अँधेरे से समर निकला। ज़िंदा।",
+     "image_prompt": "a man stepping out of darkness behind pillars in a torch-lit hall, everyone turning in shock",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "मालकिन — मेरी ज़िंदगी की मालकिन — फ़िनाले",
+   "mood": "romantic",
+   "music": "triumphant emotional Indian finale, big strings, shehnai, choir, tears of joy",
+   "scenes": [
+    {
+     "narration": "समर ज़िंदा था। झील में डूबी गाड़ी में तारा का एक आदमी था, जो समर को मारने आया था। समर ने तब से छुपकर सबूत जुटाए थे।",
+     "image_prompt": "a man walking forward in a ruined palace hall, a file of evidence in his hand, torches",
+     "camera": "push-in",
+     "refs": [
+      "samar"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसने कामिनी को एक कागज़ दिखाया। बच्ची के इलाज के पैसे विक्रम ने भेजे थे। पर वो पैसा बीच में तारा के पिता ने खा लिया था।",
+     "image_prompt": "a man showing an old bank paper to a shocked woman on a throne",
+     "camera": "push-in",
+     "refs": [
+      "samar",
+      "kamini"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कामिनी की सारी नफ़रत, एक झूठ पर टिकी थी। वो सिंहासन से उतरी, और सावित्री के बंधन खोल दिए।",
+     "image_prompt": "a broken woman untying an old woman from a pillar, torchlight, tears",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कामिनी ने खुद पुलिस को फ़ोन किया। बोली, अब मैं जेल से भागूँगी नहीं। अपनी बेटी से माफ़ी माँगने का यही एक रास्ता है।",
+     "image_prompt": "a woman in a red saree surrendering calmly to police at a palace gate at dawn",
+     "camera": "push-in",
+     "refs": [
+      "kamini"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कुछ महीने बाद मल्होत्रा हवेली में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
+     "image_prompt": "a happy couple holding a newborn baby girl in a sunlit haveli courtyard, family around them",
+     "camera": "drone-in",
+     "refs": [
+      "raghu",
+      "ananya",
+      "vikram",
+      "samar"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "समर ने अपनी भांजी को गोद में लिया। विक्रम और सावित्री साथ बैठे थे। बरसों बाद, ये घर सच में घर लगा।",
+     "image_prompt": "an uncle holding a baby with an old couple smiling beside him, marigold decorations",
+     "camera": "push-in",
+     "refs": [
+      "samar",
+      "vikram"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "रात को छत पर राघव ने अनन्या का हाथ थामा। बोला, नौकर बनकर आया था, बदला लेने। पर तुमने मुझे परिवार दे दिया, मालकिन। अनन्या मुस्कुराई। बोली, और तुमने मुझे मेरी माँ लौटा दी, मेरे ड्राइवर साहब।",
+     "image_prompt": "a romantic couple on a moonlit haveli terrace over the Udaipur lake, fireworks in the sky",
+     "camera": "zoom-out",
+     "refs": [
+      "raghu",
+      "ananya"
+     ],
+     "mood": "pyaar"
     }
    ]
   }
