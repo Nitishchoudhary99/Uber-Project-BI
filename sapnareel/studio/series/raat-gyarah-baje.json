@@ -491,25 +491,28 @@
       "ishaan",
       "naina"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "शहर उनकी प्रेम कहानी सुनकर सोता था। माँ हर रात रेडियो के पास बैठकर मुस्कुराती थीं।",
-     "image_prompt": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea",
+     "image_prompt": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea. Only one person should be in the scene.",
      "camera": "push-in",
      "refs": [
       "maa"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea"
     },
     {
      "narration": "उस रात शो के आख़िर में एक कॉल आया। एक भारी, बूढ़ी आवाज़। 'ईशान, उस रात गाड़ी में कुणाल अकेला नहीं था।'",
-     "image_prompt": "close-up of a studio phone line blinking, the man in headphones frozen, red light on his face",
+     "image_prompt": "A vertical Indian film scene showing a close-up of a studio phone line blinking, the man in headphones frozen, red light on his face. Ensure the man's face is clear and the headphones are visible around his neck.",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of a studio phone line blinking, the man in headphones frozen, red light on his face"
     },
     {
      "narration": "'जिसने उसे भेजा था, वो आज भी तुम्हारे बहुत क़रीब है। और अगला नंबर नैना का है।' लाइन कट गई।",
@@ -518,7 +521,8 @@
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "ईशान ने नैना का हाथ पकड़ा। बोला, 'कोई मज़ाक कर रहा है।' पर उसकी आवाज़ खुद काँप रही थी।",
@@ -527,7 +531,8 @@
      "refs": [
       "ishaan",
       "naina"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "घर पहुँचे तो दरवाज़े पर एक लिफ़ाफ़ा था। अंदर एक शादी की तस्वीर। दुल्हन, नैना। पर दूल्हा, ईशान नहीं था।",
@@ -537,16 +542,18 @@
       "ishaan",
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "तस्वीर पर तारीख़ थी, तीन साल पहले की। ईशान और नैना की शादी से भी पहले की।",
-     "image_prompt": "close-up of a wedding photograph of a bride who looks like the heroine beside an unknown groom, a date stamp",
+     "image_prompt": "A vertical Indian film scene showing a close-up of a wedding photograph of a bride who looks exactly like Meera (29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick) beside an unknown groom, with a date stamp. Ensure the bride in the wedding photo matches Meera's appearance exactly.",
      "camera": "push-in",
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of a wedding photograph of a bride who looks like the heroine beside an unknown groom, a date stamp"
     }
    ]
   },
