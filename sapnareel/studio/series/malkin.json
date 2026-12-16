@@ -626,7 +626,8 @@
       "ananya",
       "vikram"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम कुर्सी पर बैठ गए। पीछे दीवार पर सावित्री की पुरानी तस्वीर टँगी थी। धीरे से बोले, 'कुछ सच ऐसे होते हैं बेटा, जो जान लो, तो फिर कभी नींद नहीं आती।'",
@@ -635,7 +636,8 @@
      "refs": [
       "vikram"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "छत पर चाँदनी थी, और अनन्या की आँखों में आँसू। राघव ने उसका हाथ थामा। 'तुम्हारे पापा झूठ बोल रहे हैं, पर डर से। और डरने वाला आदमी, अक्सर किसी को बचा रहा होता है।'",
@@ -645,43 +647,48 @@
       "raghu",
       "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "तभी तारा का फ़ोन आया। आवाज़ घबराई हुई। 'भैया, हमारे शेयर गिर रहे हैं। तीन घंटे में चार सौ करोड़। कोई चुपके से कंपनी ख़रीद रहा है।'",
-     "image_prompt": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens",
+     "image_prompt": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens. Ensure the woman has short hair.",
      "camera": "push-in",
      "refs": [
       "tara"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens"
     },
     {
      "narration": "न्यूज़ चैनल पर ब्रेकिंग चल रही थी। ख़रीदार, एस एम होल्डिंग्स। और स्क्रीन पर मुस्कुराता हुआ एक चेहरा। सफ़ेद सूट। समर।",
-     "image_prompt": "a business news screen showing a smug rich man in a white suit, a takeover headline",
+     "image_prompt": "a business news screen showing a smug rich man in a white suit, a takeover headline, no visible text",
      "camera": "push-in",
      "refs": [
       "samar"
-     ]
+     ],
+     "image_prompt_first": "a business news screen showing a smug rich man in a white suit, a takeover headline"
     },
     {
      "narration": "पर समर तो जेल में था। राघव सीधे जेल पहुँचा। जेलर ने एक कागज़ आगे किया। 'दो हफ़्ते पहले ज़मानत हो गई, साहब।' ज़मानत भरने वाले का नाम पढ़कर राघव जम गया। विक्रम मल्होत्रा।",
-     "image_prompt": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
+     "image_prompt": "A vertical Indian film scene showing: a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper. The jailer should be Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, plain white shirt with sleeves rolled up.",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper"
     },
     {
      "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
-     "image_prompt": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor",
+     "image_prompt": "an arrogant man in a white suit walking out of a royal bedroom smirking, not smiling, at the hero in a corridor",
      "camera": "push-in",
      "refs": [
       "samar",
       "raghu"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor"
     }
    ]
   },

@@ -621,7 +621,8 @@
      "refs": [
       "gauri",
       "rehmat"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "चित्र देखते ही हरि काका की लाठी हाथ से छूट गई। 'ये काला भैरो है, बेटी। खदान का देवता। सौ साल पहले अंग्रेज़ों ने इसे खदान की सबसे गहरी सुरंग में पाया था।'",
@@ -630,14 +631,16 @@
      "refs": [
       "rehmat"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'जिस दिन मूर्ति बाहर निकली, उसी रात गाँव का पहला बच्चा गायब हुआ। फिर हर सात साल, अमावस को। प्रधान ने बलि शुरू नहीं की थी, बेटी। उसके दादा ने की थी।'",
-     "image_prompt": "a sepia flashback of British miners lifting a black stone idol out of a mine with lanterns",
+     "image_prompt": "A sepia flashback of British miners lifting a black stone idol out of a mine with lanterns. Ensure the scene is in sepia tone and clearly set inside a mine.",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a sepia flashback of British miners lifting a black stone idol out of a mine with lanterns"
     },
     {
      "narration": "गौरी की आवाज़ धीमी थी। 'तो प्रधान बस उसका नौकर था?' दीये की लौ काँपी। हरि काका ने सिर हिलाया। 'हाँ। और अब, उसका बेटा है।'",
@@ -647,7 +650,8 @@
       "gauri",
       "rehmat"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "उस रात हरि काका ने अपनी पुरानी लालटेन उठाई। 'मैं खदान में जाकर देखूँगा, मूर्ति अब भी है या नहीं।' गौरी ने हाथ पकड़ा। 'काका, मत जाइए।' वो मुस्कुराए। 'बीस साल चुप रहा। अब और नहीं।'",
@@ -656,23 +660,26 @@
      "refs": [
       "rehmat"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "सुबह गाँव वालों ने उन्हें गुफा के मुहाने पर पाया। पत्थर पर बैठे हुए। बिल्कुल जमे हुए। भौंहों पर बर्फ़, जबकि रात भर बर्फ़ गिरी ही नहीं थी।",
-     "image_prompt": "an old man frozen sitting at a cave mouth at dawn, frost on his eyebrows, villagers gathering",
+     "image_prompt": "an old man frozen sitting at a cave mouth at dawn, frost on his eyebrows, villagers gathering. The man must have white stubble and a face matching the reference photo of Hari kaka.",
      "camera": "push-in",
      "refs": [
       "rehmat"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an old man frozen sitting at a cave mouth at dawn, frost on his eyebrows, villagers gathering"
     },
     {
      "narration": "उनकी आँखें दूध जैसी सफ़ेद थीं। और जमी हुई मुट्ठी में, सोने का एक टुकड़ा था। उस पर छोटे-छोटे दाँतों के निशान थे। किसी बच्चे के दाँत।",
      "image_prompt": "close-up of a frozen old hand clutching a gold nugget with tiny bite marks",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },

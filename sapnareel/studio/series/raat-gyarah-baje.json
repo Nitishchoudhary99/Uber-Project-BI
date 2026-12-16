@@ -616,7 +616,7 @@
     },
     {
      "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' पीछे दरवाज़ा टूटने की आवाज़। एक चीख़। और फिर, सन्नाटा।",
-     "image_prompt": "A dark room with Meera, 29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, black leather jacket over a maroon top, holding a phone, with a door bursting open behind her. Avoid including text or unrelated elements. Make sure the door is visibly bursting open.",
+     "image_prompt": "A dark room with Meera, 29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, black leather jacket over a maroon top, holding a phone, with a door visibly bursting open behind her. Avoid including text or unrelated elements. Make sure the door is visibly bursting open and appears to be in motion.",
      "camera": "push-in",
      "refs": [
       "meera"
