@@ -793,7 +793,8 @@
      "refs": [
       "rai",
       "ishaan"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'आपको पता था कि मैं आपका बेटा हूँ?' राय ने मुड़कर कहा, 'हमेशा से। इसीलिए तो तुम्हारा स्टेशन ख़रीदा। अब सब तुम्हारा होगा।'",
@@ -801,17 +802,19 @@
      "camera": "push-in",
      "refs": [
       "rai"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'और कुणाल? उसे पैसे आपने दिए थे?' राय हँसे। 'कुणाल लालची था। मैंने बस उसकी लालच की क़ीमत लगाई।'",
-     "image_prompt": "a powerful man pouring whisky calmly while the hero stands tense",
+     "image_prompt": "A vertical Indian film scene showing a powerful man pouring whisky calmly while the hero stands tense. Ensure the older man is actively pouring whisky.",
      "camera": "push-in",
      "refs": [
       "rai",
       "ishaan"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a powerful man pouring whisky calmly while the hero stands tense"
     },
     {
      "narration": "ईशान पलटकर जाने लगा। तभी राय बोले, 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
@@ -821,7 +824,8 @@
       "ishaan",
       "rai"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "लिफ़्ट में उतरते हुए ईशान के सिर में तेज़ दर्द उठा। एक याद कौंधी। उस रात की टक्कर। गाड़ी की खिड़की।",
@@ -830,7 +834,8 @@
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "गाड़ी में दो लोग थे। ड्राइवर कुणाल। और बगल की सीट पर, गोल्ड रिम का चश्मा।",
@@ -840,7 +845,8 @@
       "kunal",
       "rai"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "ईशान ने आँखें खोलीं। उसके अपने पिता ने उसे मारने की कोशिश की थी।",
@@ -849,7 +855,8 @@
      "refs": [
       "ishaan"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     }
    ]
   },
