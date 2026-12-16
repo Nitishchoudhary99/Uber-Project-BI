@@ -608,7 +608,8 @@
       "kamini"
      ],
      "mood": "dar",
-     "image_prompt_first": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps"
+     "image_prompt_first": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps",
+     "qc_ok": true
     }
    ]
   },
