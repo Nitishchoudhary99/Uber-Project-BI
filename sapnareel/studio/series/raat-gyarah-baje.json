@@ -564,7 +564,7 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "ईशान ने तस्वीर मेज़ पर रखी। कुछ नहीं पूछा। बस नैना की तरफ़ देखता रहा।",
+     "narration": "तस्वीर मेज़ पर पड़ी थी, और दोनों के बीच की चुप्पी उससे भी भारी। ईशान ने कुछ नहीं पूछा। बस नैना को देखता रहा, जैसे पहली बार देख रहा हो।",
      "image_prompt": "a man silently staring at his wife across a small kitchen table, a photograph between them",
      "camera": "push-in",
      "refs": [
@@ -574,7 +574,7 @@
      "qc_ok": true
     },
     {
-     "narration": "नैना की आँखें भर आईं। बोली, 'ये मैं नहीं हूँ, ईशान। ये मीरा है। मेरी जुड़वाँ बहन।'",
+     "narration": "नैना की आवाज़ काँपी। 'ये मैं नहीं हूँ, ईशान। ये मीरा है। मेरी जुड़वाँ बहन। हम एक ही दिन पैदा हुए थे, पर कभी एक जैसे नहीं थे।'",
      "image_prompt": "a woman crying as she speaks, holding the photograph, warm lamp light",
      "camera": "push-in",
      "refs": [
@@ -584,7 +584,7 @@
      "qc_ok": true
     },
     {
-     "narration": "'मीरा ने घरवालों के ख़िलाफ़ जाकर शादी की थी। फिर एक दिन वो अचानक गायब हो गई। उसका पति भी। पुलिस ने कहा, शायद विदेश भाग गई।'",
+     "narration": "'मीरा ने घर के ख़िलाफ़ जाकर शादी की। एक रात बैग उठाया, और बारिश में चली गई। फिर कभी फ़ोन नहीं किया। पुलिस ने कहा, शायद विदेश भाग गई।'",
      "image_prompt": "a flashback of a young woman in a leather jacket leaving home angrily with a bag, rain",
      "camera": "push-in",
      "refs": [
@@ -594,7 +594,7 @@
      "qc_ok": true
     },
     {
-     "narration": "'तुमने मुझे कभी बताया क्यों नहीं?' नैना बोली, 'बताया था। उस साल, जो तुम भूल गए।'",
+     "narration": "'तुमने मुझे कभी बताया क्यों नहीं?' नैना ने आँखें पोंछीं। 'बताया था, ईशान। उसी साल। जो तुम भूल गए।' और कमरे में फिर से वही चुप्पी लौट आई।",
      "image_prompt": "a husband and wife sitting apart on a sofa at night, a gap between them",
      "camera": "push-in",
      "refs": [
@@ -605,7 +605,7 @@
      "qc_ok": true
     },
     {
-     "narration": "अगली रात शो पर फिर कॉल आया। इस बार एक औरत की आवाज़, बिल्कुल नैना जैसी।",
+     "narration": "अगली रात, ठीक ग्यारह बजे। लाइन पर एक कॉल। नैना ने हेडफ़ोन लगाया, और उसका रंग उड़ गया। दूसरी तरफ़ की आवाज़, बिल्कुल उसकी अपनी आवाज़ थी।",
      "image_prompt": "the studio at night, a woman at the microphone turning pale as a call connects",
      "camera": "push-in",
      "refs": [
@@ -615,7 +615,7 @@
      "qc_ok": true
     },
     {
-     "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' और फिर एक चीख़।",
+     "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' पीछे दरवाज़ा टूटने की आवाज़। एक चीख़। और फिर, सन्नाटा।",
      "image_prompt": "A dark room with Meera, 29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, black leather jacket over a maroon top, holding a phone, a door bursting open behind her. Avoid including text or unrelated elements.",
      "camera": "push-in",
      "refs": [
@@ -625,7 +625,7 @@
      "image_prompt_first": "a dark room with a woman's silhouette holding a phone, a door bursting open behind her"
     },
     {
-     "narration": "लाइन कट गई। पर बैकग्राउंड में एक आवाज़ थी, जो ईशान पहचानता था। लखनऊ के इमामबाड़े का घंटा।",
+     "narration": "लाइन कट गई। पर ईशान ने रिकॉर्डिंग फिर से चलाई। चीख़ के ठीक बाद, एक भारी, पुराने घंटे की आवाज़। उसने ये आवाज़ हज़ार बार सुनी थी। बड़ा इमामबाड़ा।",
      "image_prompt": "The scene should show: the great Bara Imambara of Lucknow at night, a giant old clock, mist. Make sure to include the distinctive architecture of the Bara Imambara. Do not include any visible text.",
      "camera": "tilt-up",
      "refs": [],
@@ -715,7 +715,7 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "अगली सुबह अख़बार में बड़ी ख़बर थी। मीडिया किंग राजीव राय ने ईशान का रेडियो स्टेशन ख़रीद लिया।",
+     "narration": "अगली सुबह हर अख़बार के पहले पन्ने पर एक ही चेहरा था। चाँदी जैसे बाल, सुनहरा चश्मा, काला बंदगला। मीडिया किंग राजीव राय। हेडलाइन, 'राय ग्रुप ने ख़रीदा रेडियो चाँदनी'।",
      "image_prompt": "a newspaper front page with a powerful silver-haired man in a black bandhgala, headline about a takeover",
      "camera": "push-in",
      "refs": [
@@ -723,7 +723,7 @@
      ]
     },
     {
-     "narration": "राजीव राय स्टेशन आए। बड़े प्यार से ईशान से हाथ मिलाया। बोले, 'तुम्हारी आवाज़ में जादू है बेटा। मैं तुम्हें पूरे देश की आवाज़ बनाऊँगा।'",
+     "narration": "राजीव राय स्टेशन आए, फूलों और कैमरों के साथ। ईशान से बड़े प्यार से हाथ मिलाया। 'तुम्हारी आवाज़ में जादू है, बेटा। मैं तुम्हें पूरे देश की आवाज़ बनाऊँगा।'",
      "image_prompt": "a silver-haired man warmly shaking the hero's hand in a radio station lobby, cameras flashing",
      "camera": "push-in",
      "refs": [
@@ -732,7 +732,7 @@
      ]
     },
     {
-     "narration": "उसी वक़्त माँ टिफ़िन लेकर आईं। राजीव राय को देखा, और टिफ़िन उनके हाथ से गिर पड़ा।",
+     "narration": "उसी वक़्त माँ टिफ़िन लेकर अंदर आईं। राय पर नज़र पड़ी, और स्टील का डिब्बा उनके हाथ से छूटकर फ़र्श पर लुढ़क गया। दाल पूरे फ़र्श पर फैल गई।",
      "image_prompt": "an old mother dropping a steel tiffin box in a lobby, staring at a silver-haired man",
      "camera": "push-in",
      "refs": [
@@ -742,7 +742,7 @@
      "mood": "dar"
     },
     {
-     "narration": "राय साहब मुस्कुराए। 'सुधा जी, तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ बिना कुछ बोले बाहर चली गईं।",
+     "narration": "राय मुस्कुराए, बहुत धीरे। 'सुधा जी। तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ ने कोई जवाब नहीं दिया। बस मुड़ीं, और लगभग भागती हुई बाहर चली गईं।",
      "image_prompt": "an old mother walking away fast, a silver-haired man smiling behind her",
      "camera": "push-in",
      "refs": [
@@ -752,7 +752,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "घर पर ईशान ने माँ को पकड़ लिया। 'माँ, कुणाल की चिट्ठी में इन्हीं का नाम था। कौन हैं ये?'",
+     "narration": "घर पर ईशान ने माँ के कंधे पकड़ लिए। 'माँ, कुणाल की आख़िरी चिट्ठी में इन्हीं का नाम था। कौन हैं ये? सच बताओ।'",
      "image_prompt": "a son holding his mother's shoulders in a dim living room, pleading",
      "camera": "push-in",
      "refs": [
@@ -761,7 +761,7 @@
      ]
     },
     {
-     "narration": "माँ बहुत देर चुप रहीं। फिर उन्होंने अलमारी से एक पुरानी तस्वीर निकाली। जवान सुधा, और उनके साथ जवान राजीव।",
+     "narration": "माँ बहुत देर चुप रहीं। फिर अलमारी से एक पुराना एल्बम निकाला। एक पीली तस्वीर। जवान सुधा, और उनके कंधे पर हाथ रखे, जवान राजीव।",
      "image_prompt": "an old photograph of a young couple from the 1990s in Lucknow, held by trembling old hands",
      "camera": "push-in",
      "refs": [
@@ -770,7 +770,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "माँ बोलीं, 'ये तेरे पिता हैं, ईशान। जिन्होंने तुझे पैदा होने से पहले छोड़ दिया था।'",
+     "narration": "माँ की आवाज़ बस एक फुसफुसाहट थी। 'ये तेरे पिता हैं, ईशान। जिन्होंने तुझे पैदा होने से पहले छोड़ दिया था। और जिनसे मैं तीस साल से छुपती रही।'",
      "image_prompt": "the hero frozen in shock, his mother crying, the photograph between them",
      "camera": "push-in",
      "refs": [
@@ -867,7 +867,7 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "नैना ने अकेले मीरा को ढूँढने का फ़ैसला किया। इमामबाड़े की दीवार पर लिखे 'आर' का मतलब अब साफ़ था। राय।",
+     "narration": "नैना अब इंतज़ार नहीं कर सकती थी। इमामबाड़े की दीवार पर खरोंचा गया 'आर', कुणाल की चिट्ठी, और राय की मुस्कान। सब एक ही तरफ़ इशारा कर रहे थे। उसने स्कूटर उठाया, और पुराने लखनऊ की गलियों में निकल पड़ी।",
      "image_prompt": "a determined woman in a yellow dupatta riding a scooter through old Lucknow streets at dusk",
      "camera": "pan-right",
      "refs": [
@@ -875,7 +875,7 @@
      ]
     },
     {
-     "narration": "शहर के बाहर राय का एक पुराना फ़ार्महाउस था। नैना दीवार फाँदकर अंदर घुसी।",
+     "narration": "शहर के बाहर राय का पुराना फ़ार्महाउस। ऊँची दीवारें, दूर भौंकते कुत्ते। नैना ने दुपट्टा कमर में बाँधा, और दीवार फाँद गई।",
      "image_prompt": "a woman climbing over a high wall into a dark farmhouse compound at night, dogs in the distance",
      "camera": "push-in",
      "refs": [
@@ -884,7 +884,7 @@
      "mood": "dar"
     },
     {
-     "narration": "अंदर एक कमरे से संगीत आ रहा था। नैना ने दरवाज़ा खोला। मीरा सोफ़े पर बैठी थी, आज़ाद, हाथ में वाइन का गिलास।",
+     "narration": "अंदर एक कमरे से धीमा संगीत आ रहा था। नैना ने धीरे से दरवाज़ा धकेला। सोफ़े पर, लेदर जैकेट में, हाथ में वाइन का गिलास लिए, आराम से बैठी थी, मीरा।",
      "image_prompt": "a woman in a leather jacket lounging on a sofa with wine, a shocked lookalike woman in the doorway",
      "camera": "push-in",
      "refs": [
@@ -894,7 +894,7 @@
      "mood": "dar"
     },
     {
-     "narration": "'मीरा? तू ठीक है? वो फ़ोन, वो चीख़?' मीरा मुस्कुराई। 'नाटक था, दीदी। तुझे यहाँ लाने के लिए।'",
+     "narration": "'मीरा? तू ठीक है? वो फ़ोन, वो चीख़?' मीरा ने गिलास घुमाया। 'नाटक था, दीदी। तुझे यहाँ तक लाने के लिए। और तू आ गई। हमेशा की तरह, अच्छी बहन।'",
      "image_prompt": "the woman in the leather jacket smiling coldly at her twin, candle light",
      "camera": "push-in",
      "refs": [
@@ -903,7 +903,7 @@
      "mood": "dar"
     },
     {
-     "narration": "'बचपन से सब तुझे प्यार करते थे। अच्छी नैना, समझदार नैना। और मैं? घर की ग़लती।'",
+     "narration": "'बचपन से सब तुझे प्यार करते थे। अच्छी नैना, समझदार नैना, सुंदर नैना। और मैं? घर की ग़लती। आज वो ग़लती, अपना हिसाब लेगी।'",
      "image_prompt": "a bitter woman standing face to face with her identical twin, mirror behind them reflecting both",
      "camera": "push-in",
      "refs": [
@@ -913,7 +913,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "पीछे से किसी ने नैना के मुँह पर रुमाल रख दिया। सब धुंधला होने लगा।",
+     "narration": "पीछे से किसी ने नैना के मुँह पर गीला रुमाल दबा दिया। मीठी, तीखी गंध। कमरा घूमने लगा। मीरा का चेहरा दो हुआ, फिर चार, फिर धुँधला।",
      "image_prompt": "a hand pressing a cloth over a struggling woman's mouth, everything blurring",
      "camera": "push-in",
      "refs": [
@@ -922,7 +922,7 @@
      "mood": "dar"
     },
     {
-     "narration": "आख़िरी चीज़ जो नैना ने देखी, वो थी मीरा, उसका पीला दुपट्टा अपने गले में डालते हुए। बोली, 'आज से नैना मैं हूँ।'",
+     "narration": "आख़िरी चीज़ जो नैना ने देखी, वो थी मीरा, शीशे के सामने, नैना का पीला दुपट्टा अपने गले में लपेटते हुए। 'आज से नैना मैं हूँ, दीदी। और तेरा ईशान भी।'",
      "image_prompt": "a woman wrapping a yellow dupatta around her neck in front of a mirror, smiling, her twin unconscious behind",
      "camera": "push-in",
      "refs": [
@@ -938,7 +938,7 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "उस रात 'नैना' घर लौटी। थकी हुई, चुप। ईशान ने उसे गले लगाया। 'कहाँ थी तुम? मैं डर गया था।'",
+     "narration": "आधी रात 'नैना' घर लौटी। पीला दुपट्टा, थकी आँखें। ईशान ने दौड़कर उसे सीने से लगा लिया। 'कहाँ थी तुम? फ़ोन क्यों बंद था? मैं मर रहा था डर से।'",
      "image_prompt": "a man hugging a woman in a yellow dupatta at the door of a home at night",
      "camera": "push-in",
      "refs": [
@@ -947,7 +947,7 @@
      ]
     },
     {
-     "narration": "माँ ने चाय दी। 'नैना' ने चीनी डाली, दो चम्मच। माँ ने ग़ौर किया। नैना चाय में कभी चीनी नहीं लेती थी।",
+     "narration": "माँ ने चाय बनाई। 'नैना' ने कप उठाया, और दो चम्मच चीनी डाल दी। माँ का हाथ रुक गया। नैना बारह साल से बिना चीनी की चाय पीती थी।",
      "image_prompt": "an old mother noticing a woman adding sugar to tea, a subtle frown",
      "camera": "push-in",
      "refs": [
@@ -956,7 +956,7 @@
      ]
     },
     {
-     "narration": "रात को ईशान ने शो के लिए वही धुन गुनगुनाई, जो उनकी कहानी थी। और इंतज़ार किया कि नैना अगली पंक्ति पूरी करेगी।",
+     "narration": "रात को खिड़की के पास ईशान ने वो धुन गुनगुनाई। उनकी धुन। जिसकी अगली पंक्ति हमेशा नैना पूरी करती थी। उसने गुनगुनाकर इंतज़ार किया।",
      "image_prompt": "the hero humming softly at a window at night, a woman in a yellow dupatta behind him",
      "camera": "push-in",
      "refs": [
@@ -966,7 +966,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "पर 'नैना' चुप रही। फिर बोली, 'आज थक गई हूँ, कल।' ईशान ने कुछ नहीं कहा। बस मुस्कुरा दिया।",
+     "narration": "पर पीछे से कोई आवाज़ नहीं आई। 'नैना' ने करवट ले ली। 'आज बहुत थक गई हूँ, कल।' ईशान मुस्कुराया। पर वो मुस्कान, उसकी आँखों तक नहीं पहुँची।",
      "image_prompt": "a woman turning away to bed, the man watching her back with dawning suspicion",
      "camera": "push-in",
      "refs": [
@@ -976,7 +976,7 @@
      "mood": "dar"
     },
     {
-     "narration": "आधी रात ईशान उठा। 'नैना' बालकनी में फ़ोन पर थी। धीरे से बोल रही थी, 'उसे शक नहीं हुआ। कल वो दस्तख़त कर देगा।'",
+     "narration": "रात के तीन बजे ईशान की नींद खुली। बालकनी का दरवाज़ा आधा खुला था। 'नैना' फ़ोन पर फुसफुसा रही थी। 'उसे कोई शक नहीं है। कल वो स्टेशन के कागज़ों पर दस्तख़त कर देगा।'",
      "image_prompt": "a woman whispering on a phone on a dark balcony, the man listening behind a curtain",
      "camera": "push-in",
      "refs": [
@@ -986,7 +986,7 @@
      "mood": "dar"
     },
     {
-     "narration": "ईशान वापस बिस्तर पर लेट गया, जैसे कुछ सुना ही न हो। पर उसकी आँखें खुली थीं।",
+     "narration": "ईशान चुपचाप बिस्तर पर लौट आया। आँखें बंद कीं, जैसे सो रहा हो। पर चाँद की रोशनी में, उसकी खुली आँखें छत को घूरती रहीं।",
      "image_prompt": "a man lying awake in the dark, eyes open, moonlight on his face",
      "camera": "push-in",
      "refs": [
@@ -995,7 +995,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसी वक़्त, फ़ार्महाउस के तहख़ाने में असली नैना ने आँखें खोलीं। हाथ बँधे थे। और कोने में कोई और भी बैठा था। मीरा का पति, जो तीन साल से गायब था।",
+     "narration": "उसी वक़्त, शहर के बाहर, एक तहख़ाने में असली नैना ने आँखें खोलीं। हाथ-पैर बँधे। सिर में दर्द। और कोने के अँधेरे में, ज़ंजीरों में जकड़ा, एक दाढ़ी वाला आदमी। मीरा का पति, जो तीन साल से 'विदेश' में था।",
      "image_prompt": "a basement with a tied-up woman waking, a gaunt bearded man in chains in the corner",
      "camera": "push-in",
      "refs": [
@@ -1011,7 +1011,7 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "सुबह ईशान ने 'नैना' को नाश्ते पर बुलाया। हँसा, बातें कीं। जैसे कुछ बदला ही न हो।",
+     "narration": "सुबह ईशान ने 'नैना' को नाश्ते पर बुलाया। पराठे, हँसी, पुरानी बातें। जैसे कल रात कुछ हुआ ही न हो। अच्छा रेडियो होस्ट, अच्छा एक्टर भी होता है।",
      "image_prompt": "a man smiling at breakfast across from a woman in a yellow dupatta, sunlight",
      "camera": "push-in",
      "refs": [
@@ -1020,7 +1020,7 @@
      ]
     },
     {
-     "narration": "फिर माँ को अकेले में सब बताया। माँ बोलीं, 'मुझे कल ही शक हो गया था। चाय की चीनी।'",
+     "narration": "फिर रसोई में, माँ के कान में, उसने सब बताया। माँ ने उसका हाथ दबाया। 'मुझे कल रात ही शक हो गया था, बेटा। चाय की चीनी।'",
      "image_prompt": "a son and mother whispering in a small kitchen, worried faces",
      "camera": "push-in",
      "refs": [
@@ -1029,7 +1029,7 @@
      ]
     },
     {
-     "narration": "ईशान ने तय किया, वो खेल खेलेगा। राय को लगेगा, उसका प्लान काम कर रहा है।",
+     "narration": "ईशान ने शीशे में खुद को देखा। 'अगर राय को लगता है कि मैं उसके जाल में फँस गया हूँ, तो फँसने दो उसे। इस बार खेल मैं खेलूँगा।'",
      "image_prompt": "the hero looking at himself in a mirror, determination, dim light",
      "camera": "push-in",
      "refs": [
@@ -1037,7 +1037,7 @@
      ]
     },
     {
-     "narration": "उधर तहख़ाने में मीरा के पति ने नैना को बताया। 'राय को गोमती किनारे की पूरी ज़मीन चाहिए। तुम्हारा स्टेशन, पुराना पुल, सब।'",
+     "narration": "तहख़ाने में, ज़ंजीरों वाले आदमी ने नैना को फुसफुसाकर बताया। 'राय को गोमती किनारे की सारी ज़मीन चाहिए। तुम्हारा स्टेशन, पुराना पुल, पूरा किनारा। वहाँ सबसे बड़ा मॉल बनेगा।'",
      "image_prompt": "a gaunt chained man whispering to a tied woman in a basement, a single bulb",
      "camera": "push-in",
      "refs": [
@@ -1046,14 +1046,14 @@
      "mood": "dar"
     },
     {
-     "narration": "'मैंने मना किया था, तो मुझे यहाँ डाल दिया। और मीरा? उसे लगता है राय उसे रानी बनाएगा।'",
+     "narration": "'मैंने मना किया था, तो मुझे यहाँ डाल दिया। तीन साल। और मीरा? उसे लगता है, राय उसे रानी बनाएगा। वो नहीं जानती, राय किसी को रानी नहीं बनाता। सिर्फ़ मोहरा।'",
      "image_prompt": "close-up of the gaunt man's haunted eyes in the basement",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh"
     },
     {
-     "narration": "नैना ने अपनी टूटी चूड़ी से रस्सी काटनी शुरू की। धीरे, बहुत धीरे।",
+     "narration": "नैना ने ज़मीन पर पड़ी अपनी टूटी चूड़ी उठाई। काँच का एक तीखा किनारा। और अँधेरे में, रस्सी पर रगड़ना शुरू किया। धीरे। बहुत धीरे। उँगलियों से ख़ून बहता रहा।",
      "image_prompt": "a woman's hands cutting a rope with a broken glass bangle, blood on her fingers",
      "camera": "push-in",
      "refs": [
@@ -1062,7 +1062,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसी शाम 'नैना' ने ईशान के सामने कागज़ रखे। 'स्टेशन राय साहब को दे दो। हम कहीं दूर चलें।' ईशान ने पेन उठाया।",
+     "narration": "उसी शाम 'नैना' ने मेज़ पर कागज़ रखे। आवाज़ में शहद। 'स्टेशन राय साहब को दे दो, ईशान। हम कहीं दूर चलें। सिर्फ़ हम दोनों।' ईशान ने उसकी आँखों में देखा, और पेन उठा लिया।",
      "image_prompt": "a woman sliding documents across a table, the hero lifting a pen, tense",
      "camera": "push-in",
      "refs": [
@@ -1079,7 +1079,7 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "ईशान ने दस्तख़त किए। पर नाम की जगह लिखा, 'चाँदनी'। मीरा ने देखा नहीं। कागज़ लेकर चली गई।",
+     "narration": "ईशान ने दस्तख़त किए। लंबा, घुमावदार। 'नैना' ने कागज़ उठाया, मुस्कुराई, और निकल गई। उसने दस्तख़त ग़ौर से नहीं देखे। वहाँ ईशान का नाम नहीं था। लिखा था, 'चाँदनी'।",
      "image_prompt": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them",
      "camera": "push-in",
      "refs": [
@@ -1087,7 +1087,7 @@
      ]
     },
     {
-     "narration": "राय के दफ़्तर में कागज़ खुले। राय ने दस्तख़त देखा, और ग़ुस्से में गिलास दीवार पर दे मारा।",
+     "narration": "राय टावर। राय ने कागज़ खोले, दस्तख़त देखा, और व्हिस्की का गिलास दीवार पर दे मारा। काँच के टुकड़े मीरा के पैरों के पास आकर गिरे।",
      "image_prompt": "a powerful man hurling a glass at a wall in a penthouse office, a frightened woman nearby",
      "camera": "push-in",
      "refs": [
@@ -1097,7 +1097,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "'उसे पता है।' राय ने मीरा की तरफ़ देखा। 'तू किसी काम की नहीं।' मीरा पहली बार डरी।",
+     "narration": "राय ने धीरे से मीरा की तरफ़ देखा। 'उसे पता है।' फिर उसकी आवाज़ और धीमी हुई, और और ख़तरनाक। 'और तू, किसी काम की नहीं निकली।' मीरा पहली बार डरी।",
      "image_prompt": "a silver-haired man glaring at a frightened woman in a leather jacket",
      "camera": "push-in",
      "refs": [
@@ -1107,7 +1107,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उस रात ईशान शो से लौटा तो घर का दरवाज़ा खुला था। चाय का कप ज़मीन पर टूटा पड़ा था।",
+     "narration": "उस रात ईशान शो से लौटा। घर का दरवाज़ा खुला था। बत्ती बुझी। और फ़र्श पर माँ का चाय का कप, टूटा पड़ा था।",
      "image_prompt": "an open front door at night, a broken teacup on the floor, a man rushing in",
      "camera": "push-in",
      "refs": [
@@ -1116,7 +1116,7 @@
      "mood": "dar"
     },
     {
-     "narration": "माँ गायब थीं। दीवार पर रेडियो का पुराना सेट बज रहा था। उसमें से राय की आवाज़ आई।",
+     "narration": "माँ कहीं नहीं थीं। सिर्फ़ ड्रॉइंग रूम में पुराना रेडियो बज रहा था, जिसे कोई चालू करके गया था। उसमें से एक जानी-पहचानी, ठंडी आवाज़ आई।",
      "image_prompt": "an old radio set playing in an empty living room, the hero staring at it",
      "camera": "push-in",
      "refs": [
@@ -1125,7 +1125,7 @@
      "mood": "dar"
     },
     {
-     "narration": "'बेटा, तुमने बाप से चालाकी की। अब माँ की क़ीमत चुकाओ। कल रात ग्यारह बजे, शो पर सबके सामने कहोगे, स्टेशन मेरा है।'",
+     "narration": "'बेटा, तुमने बाप से चालाकी की। अब माँ की क़ीमत चुकाओ। कल रात ग्यारह बजे, अपने शो पर, पूरे शहर के सामने कहोगे, स्टेशन राजीव राय का है।'",
      "image_prompt": "a silver-haired man speaking into a vintage microphone in a dark room, an old woman tied behind him",
      "camera": "push-in",
      "refs": [
@@ -1135,7 +1135,7 @@
      "mood": "dar"
     },
     {
-     "narration": "ईशान ज़मीन पर बैठ गया। माँ, और नैना, दोनों उसके पिता के पास थीं।",
+     "narration": "ईशान ख़ाली घर के फ़र्श पर बैठ गया। माँ, और नैना। उसकी ज़िंदगी की दोनों औरतें, उसके अपने पिता के क़ब्ज़े में थीं।",
      "image_prompt": "the hero sitting on the floor of an empty house, head in hands, radio glowing",
      "camera": "push-in",
      "refs": [
@@ -1151,7 +1151,7 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "फ़ार्महाउस के तहख़ाने में नैना की रस्सी आख़िरकार कट गई। उसने मीरा के पति को भी खोला।",
+     "narration": "तहख़ाने में आख़िरी रेशा कटा। रस्सी गिरी। नैना के हाथ लहूलुहान थे, पर आज़ाद। उसने ज़ंजीरों वाले आदमी का ताला एक पुरानी कील से खोला। 'चलो। अभी नहीं, तो कभी नहीं।'",
      "image_prompt": "a woman freeing a chained bearded man in a dark basement, rope falling",
      "camera": "push-in",
      "refs": [
@@ -1160,7 +1160,7 @@
      "mood": "dar"
     },
     {
-     "narration": "दोनों अँधेरे में भागे। पीछे कुत्ते भौंके, टॉर्चें जलीं। नैना ने गन्ने के खेत में छलांग लगा दी।",
+     "narration": "दोनों अँधेरे में भागे। पीछे कुत्ते, टॉर्चें, चिल्लाते आदमी। सामने गन्ने का खेत। नैना ने एक पल नहीं सोचा, और लंबे पत्तों के बीच कूद गई।",
      "image_prompt": "a woman and a man running through a sugarcane field at night, torches and dogs behind",
      "camera": "pan-left",
      "refs": [
@@ -1169,7 +1169,7 @@
      "mood": "dar"
     },
     {
-     "narration": "सुबह होते-होते नैना उसी घर पहुँची, जहाँ सब शुरू हुआ था। चाँद वाली खिड़की वाला घर।",
+     "narration": "पौ फटने तक वो एक ही जगह पहुँची, जहाँ उसे कोई नहीं ढूँढेगा। जहाँ सब शुरू हुआ था। चाँद वाली खिड़की वाला घर।",
      "image_prompt": "an old house at dawn with a big moon painted on an upstairs window, a tired woman reaching it",
      "camera": "drone-in",
      "refs": [
@@ -1177,7 +1177,7 @@
      ]
     },
     {
-     "narration": "वहाँ उसने अपना पुराना लैपटॉप निकाला। शादी से पहले वो एक पत्रकार थी, और राय पर एक स्टोरी कर रही थी।",
+     "narration": "धूल भरी अलमारी में उसका पुराना लैपटॉप था। शादी से पहले वो एक पत्रकार थी। और उसकी आख़िरी, अधूरी स्टोरी थी, राजीव राय पर।",
      "image_prompt": "a woman opening an old laptop in a dusty room under a moon-painted window",
      "camera": "push-in",
      "refs": [
@@ -1185,7 +1185,7 @@
      ]
     },
     {
-     "narration": "फ़ाइल का नाम था, 'गोमती पुल'। अंदर नक्शे थे, बैंक के कागज़, और एक ठेकेदार का बयान।",
+     "narration": "फ़ाइल का नाम था, 'गोमती पुल'। अंदर नक्शे, बैंक के कागज़, और एक ठेकेदार का वीडियो बयान। ठेकेदार डरा हुआ था। 'राय साहब कहते हैं, पुल ख़ुद गिरेगा।'",
      "image_prompt": "a laptop screen showing bridge blueprints and documents, a woman's shocked reflection",
      "camera": "push-in",
      "refs": [
@@ -1194,13 +1194,13 @@
      "mood": "dar"
     },
     {
-     "narration": "राय पुराने गोमती पुल को गिराना चाहता था, ताकि वहाँ उसका मॉल बने। पर सरकार ने इजाज़त नहीं दी थी।",
+     "narration": "राय पुराने गोमती पुल को गिराकर वहाँ अपना मॉल बनाना चाहता था। पर सरकार ने इजाज़त नहीं दी। पुल शहर की विरासत था।",
      "image_prompt": "the old Gomti river bridge in Lucknow at dusk, crowds walking, a construction company sign",
      "camera": "pan-right",
      "refs": []
     },
     {
-     "narration": "तो उसने तय किया था, पुल हादसे में गिरेगा। और तारीख़ थी, कल रात। शरद पूर्णिमा का मेला। ठीक ग्यारह बजे।",
+     "narration": "तो उसने तय किया था, पुल हादसे में गिरेगा। नक्शे पर लाल गोला। तारीख़, कल। शरद पूर्णिमा का मेला। समय, ठीक रात के ग्यारह बजे। जिस वक़्त ईशान का शो लाइव होता है।",
      "image_prompt": "a calendar circled on a date, a hand-drawn bomb sketch on the bridge plan, a woman horrified",
      "camera": "push-in",
      "refs": [
@@ -1216,7 +1216,7 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "नैना ने ईशान को फ़ोन किया। उसकी आवाज़ सुनते ही ईशान की आँखें भर आईं। 'तुम ठीक हो?' 'मैं ठीक हूँ। पर शहर नहीं।'",
+     "narration": "नैना ने काँपते हाथों से ईशान को फ़ोन किया। पहली घंटी पर उसने उठाया। 'नैना?' उसकी आवाज़ में इतनी राहत थी कि वो रो पड़ा। 'तुम ठीक हो?' 'मैं ठीक हूँ। पर शहर नहीं, ईशान।'",
      "image_prompt": "a man answering a phone with tears of relief in a radio station corridor",
      "camera": "push-in",
      "refs": [
@@ -1225,7 +1225,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "नैना ने सब बताया। पुल, मेला, बम। ईशान बोला, 'राय चाहता है, मैं ग्यारह बजे शो पर बोलूँ। उसी वक़्त पुल पर लोग होंगे।'",
+     "narration": "नैना ने सब बताया। पुल, मेला, बम, ग्यारह बजे। ईशान का चेहरा सफ़ेद पड़ गया। 'राय चाहता है, मैं ठीक ग्यारह बजे शो पर बोलूँ। ताकि पूरा शहर रेडियो से चिपका रहे, और पुल पर ही रहे।'",
      "image_prompt": "a woman on the phone in a dusty room, the old bridge plan spread before her",
      "camera": "push-in",
      "refs": [
@@ -1234,14 +1234,14 @@
      "mood": "dar"
     },
     {
-     "narration": "शरद पूर्णिमा की रात। गोमती पुल पर हज़ारों लोग, दीये, झूले, बच्चों की हँसी।",
+     "narration": "शरद पूर्णिमा की रात। गोमती पुल पर हज़ारों लोग। नदी में तैरते दीये, झूले, कुल्फ़ी वाले, बच्चों की खिलखिलाहट। और ऊपर, आसमान का सबसे बड़ा, सबसे सुंदर चाँद।",
      "image_prompt": "the Gomti bridge crowded with thousands of people at a full moon festival, oil lamps on the river",
      "camera": "drone-in",
      "refs": [],
      "mood": "pyaar"
     },
     {
-     "narration": "राय ने स्टेशन पर ईशान के लिए माइक सजाया। माँ को पास की कुर्सी पर बिठाया, मुँह पर टेप।",
+     "narration": "स्टेशन में राय ने ख़ुद ईशान के लिए माइक ठीक किया। और बगल की कुर्सी पर माँ को बिठाया, मुँह पर टेप। 'बेटा, बस वही बोलना, जो कहा है।'",
      "image_prompt": "a radio studio with a silver-haired man standing beside a gagged old woman, the hero at the mic",
      "camera": "push-in",
      "refs": [
@@ -1252,7 +1252,7 @@
      "mood": "dar"
     },
     {
-     "narration": "मीरा कोने में खड़ी थी। उसने पहली बार राय की आँखों में वो देखा, जो उसके पति ने देखा था। मौत।",
+     "narration": "कोने में मीरा खड़ी थी। उसने राय की आँखों में देखा, और पहली बार वो चीज़ दिखी, जो उसके पति ने तीन साल पहले देखी थी। मौत।",
      "image_prompt": "a woman in a leather jacket in the corner of a studio, realization and fear on her face",
      "camera": "push-in",
      "refs": [
@@ -1261,14 +1261,14 @@
      "mood": "dar"
     },
     {
-     "narration": "घड़ी ने दस बजकर पचपन मिनट बजाए। लाल बत्ती जली, 'ऑन एयर'।",
+     "narration": "दीवार पर घड़ी। दस बजकर पचपन मिनट। और फिर, लाल बत्ती जली। 'ऑन एयर'।",
      "image_prompt": "a studio clock at 10:55 and an ON AIR sign turning red",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "ईशान ने माइक के पास मुँह किया। और बोला, 'लखनऊ, आज रात मैं तुमसे एक झूठ नहीं बोलूँगा।'",
+     "narration": "ईशान माइक के पास झुका। उसकी आवाज़ पूरे लखनऊ में गूँजी। 'लखनऊ, आज रात मैं तुमसे एक भी झूठ नहीं बोलूँगा।' राय का चेहरा पत्थर हो गया।",
      "image_prompt": "the hero leaning into the microphone, defiant, his father's face hardening",
      "camera": "push-in",
      "refs": [
@@ -1285,14 +1285,14 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "'गोमती पुल पर जो भी है, अभी वहाँ से हट जाओ। पुल के नीचे बम है।' पूरा शहर रुक गया।",
+     "narration": "'गोमती पुल पर जो भी है, अभी वहाँ से हट जाओ। पुल के नीचे बम है। मैं दोहराता हूँ, पुल के नीचे बम है।' मेले के लाउडस्पीकरों से आवाज़ गूँजी, और हज़ारों चेहरे एक साथ मुड़े।",
      "image_prompt": "people on a festival bridge hearing a radio announcement from loudspeakers, turning in panic",
      "camera": "pan-right",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "राय ने बंदूक निकाली। ईशान के सिर पर तानी। 'बंद करो शो!' ईशान नहीं रुका। 'सब पुल से हटो। बच्चों को पहले।'",
+     "narration": "राय ने बंदूक निकाली, और ईशान की कनपटी पर रख दी। 'बंद करो शो!' ईशान की आवाज़ नहीं काँपी। 'सब पुल से उतरो। बच्चों को पहले। घबराओ मत। एक-दूसरे का हाथ पकड़ो।'",
      "image_prompt": "a silver-haired man pointing a gun at the hero who keeps speaking into the microphone",
      "camera": "push-in",
      "refs": [
@@ -1302,13 +1302,13 @@
      "mood": "dar"
     },
     {
-     "narration": "पुल पर भगदड़ नहीं मची। लोग एक-दूसरे का हाथ पकड़कर उतरने लगे। जैसे ईशान की आवाज़ उन्हें थामे हुए थी।",
+     "narration": "और लखनऊ ने उसकी बात मानी। कोई भगदड़ नहीं। लोग एक-दूसरे का हाथ पकड़कर उतरने लगे। जैसे ईशान की आवाज़, उन्हें थामे हुए थी।",
      "image_prompt": "families calmly helping each other off a lamp-lit bridge at night, holding hands",
      "camera": "drone-in",
      "refs": []
     },
     {
-     "narration": "उधर पुल के नीचे नैना और मीरा का पति बम ढूँढ रहे थे। लाल तार, टाइमर, ग्यारह बजने में चार मिनट।",
+     "narration": "पुल के नीचे, कीचड़ में, नैना और मीरा का पति टॉर्च लिए खड़े थे। खंभे से बँधा एक बक्सा। लाल-नीले तार। और एक टाइमर। चार मिनट।",
      "image_prompt": "a woman and a man under a bridge with torches finding a bomb with a red timer",
      "camera": "push-in",
      "refs": [
@@ -1317,7 +1317,7 @@
      "mood": "dar"
     },
     {
-     "narration": "स्टेशन पर मीरा आगे बढ़ी। उसने राय का हाथ पकड़ा। 'बस! वो तुम्हारा बेटा है!'",
+     "narration": "स्टेशन में मीरा आगे बढ़ी, और राय का हाथ पकड़ लिया। 'बस करो! वो तुम्हारा बेटा है!' बरसों में पहली बार, उसने किसी और के लिए आवाज़ उठाई थी।",
      "image_prompt": "a woman grabbing a man's gun arm in a studio, a struggle",
      "camera": "push-in",
      "refs": [
@@ -1327,7 +1327,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "गोली चली। माइक के पास की खिड़की चूर हुई। और मीरा धीरे से ज़मीन पर गिरी।",
+     "narration": "गोली चली। माइक के पीछे का शीशा चूर-चूर हो गया। और मीरा, बहुत धीरे, ज़मीन पर गिरी।",
      "image_prompt": "a studio window shattering, a woman falling to the floor, the hero turning in shock",
      "camera": "push-in",
      "refs": [
@@ -1337,7 +1337,7 @@
      "mood": "dar"
     },
     {
-     "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, टाइमर ने एक मिनट दिखाया।",
+     "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, नैना की टॉर्च की रोशनी में, टाइमर पर लाल अंक चमके। एक मिनट।",
      "image_prompt": "a bomb timer showing one minute under a bridge, a woman's trembling hands over the wires",
      "camera": "push-in",
      "refs": [
@@ -1353,7 +1353,7 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "नैना ने फ़ोन पर ईशान से कहा, 'कौन सा तार?' ईशान को अचानक कुणाल की बात याद आई। 'राय हमेशा कहता था, असली खेल नीले में छुपा होता है।'",
+     "narration": "नैना ने फ़ोन कान से लगाया। 'ईशान, कौन सा तार?' ईशान ने आँखें बंद कीं। कुणाल की एक पुरानी बात याद आई। 'राय हमेशा कहता था, असली खेल नीले में छुपा होता है।'",
      "image_prompt": "a woman under a bridge holding a phone to her ear, wires in her other hand",
      "camera": "push-in",
      "refs": [
@@ -1362,7 +1362,7 @@
      "mood": "dar"
     },
     {
-     "narration": "नैना ने नीला तार काटा। दस सेकंड। पाँच। टाइमर रुक गया।",
+     "narration": "नैना ने पिलास नीले तार पर रखा। दस सेकंड। हाथ काँपे। पाँच। उसने साँस रोकी। काटा। टाइमर रुक गया। तीन पर।",
      "image_prompt": "close-up of pliers cutting a blue wire, a timer frozen at a few seconds",
      "camera": "push-in",
      "refs": [
@@ -1371,7 +1371,7 @@
      "mood": "dar"
     },
     {
-     "narration": "पुल के ऊपर लोगों ने तालियाँ बजाईं। किसी को नहीं पता था कि नीचे एक औरत रो रही थी।",
+     "narration": "ऊपर किनारे पर लोग तालियाँ बजा रहे थे, गले मिल रहे थे। किसी को नहीं पता था कि पुल के नीचे, कीचड़ में बैठी एक औरत, बच्चों की तरह रो रही थी।",
      "image_prompt": "a cheering crowd on the riverbank and a woman crying alone under the bridge",
      "camera": "zoom-out",
      "refs": [
@@ -1380,7 +1380,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "स्टेशन पर ईशान ने मीरा का सिर अपनी गोद में रखा। मीरा मुस्कुराई। 'दीदी से कहना, मैं हमेशा उसके जैसी बनना चाहती थी।'",
+     "narration": "स्टेशन के फ़र्श पर ईशान ने मीरा का सिर अपनी गोद में रखा। मीरा मुस्कुराई, होंठों पर ख़ून। 'दीदी से कहना, मैं हमेशा उसके जैसी बनना चाहती थी। बस, कभी कह नहीं पाई।'",
      "image_prompt": "the hero holding a wounded woman's head in his lap on a studio floor, her faint smile",
      "camera": "push-in",
      "refs": [
@@ -1390,21 +1390,21 @@
      "mood": "dukh"
     },
     {
-     "narration": "एम्बुलेंस आई। पर राय भाग चुका था। और जाते-जाते वो किसी को अपने साथ ले गया था।",
+     "narration": "एम्बुलेंस आई, पुलिस आई। पर राय की कुर्सी ख़ाली थी। और बगल की कुर्सी पर, कटी हुई टेप पड़ी थी।",
      "image_prompt": "an ambulance outside a radio station at night, an empty chair with cut tape",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "माँ। राय ने माँ को अपनी गाड़ी में डाला, और शहर के सबसे ऊँचे रेडियो टावर की तरफ़ निकल गया।",
+     "narration": "माँ। राय भागते हुए माँ को भी ले गया था। उसकी काली गाड़ी शहर के सबसे ऊँचे रेडियो टावर की तरफ़ जा रही थी, जिसकी लाल बत्ती पूरे लखनऊ से दिखती थी।",
      "image_prompt": "a black car speeding toward a tall red-lit radio tower at night",
      "camera": "drone-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "ईशान के फ़ोन पर आख़िरी मैसेज आया। 'आख़िरी शो, बेटा। टावर पर। अकेले।'",
+     "narration": "ईशान के फ़ोन पर एक आख़िरी मैसेज आया। 'आख़िरी शो, बेटा। टावर पर। अकेले। और इस बार, ऑन एयर कोई नहीं होगा।'",
      "image_prompt": "a phone screen with a message, the hero's face lit by it, rain beginning",
      "camera": "push-in",
      "refs": [
@@ -1420,7 +1420,7 @@
    "music": "romantic Indian finale music, soft sitar, bansuri and warm strings rising, hopeful, heart-touching, gentle",
    "scenes": [
     {
-     "narration": "रेडियो टावर, दो सौ फ़ुट ऊपर। बारिश, तेज़ हवा। राय किनारे पर खड़ा था, माँ का हाथ पकड़े।",
+     "narration": "रेडियो टावर। ज़मीन से दो सौ फ़ुट ऊपर। बारिश, और ऐसी हवा जो इंसान को उड़ा ले जाए। राय सबसे ऊपर, किनारे पर खड़ा था, माँ की कलाई पकड़े।",
      "image_prompt": "the top of a tall radio tower in rain at night, a silver-haired man holding an old woman near the edge",
      "camera": "tilt-up",
      "refs": [
@@ -1430,7 +1430,7 @@
      "mood": "dar"
     },
     {
-     "narration": "ईशान ऊपर पहुँचा। राय बोला, 'मैंने सब तेरे लिए किया। ये शहर, ये ताक़त, सब तेरी होती।'",
+     "narration": "ईशान भीगी सीढ़ियाँ चढ़कर ऊपर पहुँचा। राय चिल्लाया, 'मैंने सब तेरे लिए किया! ये शहर, ये ताक़त, सब तेरा होता!'",
      "image_prompt": "the hero reaching the top of the tower in the rain, facing his father",
      "camera": "push-in",
      "refs": [
@@ -1440,7 +1440,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "ईशान ने कहा, 'मुझे ताक़त नहीं चाहिए थी, पापा। मुझे बस एक बाप चाहिए था। आज भी एक मौक़ा है। माँ को छोड़ दीजिए।'",
+     "narration": "ईशान ने हाथ आगे बढ़ाया। 'मुझे ताक़त नहीं चाहिए थी, पापा। मुझे बस एक बाप चाहिए था। आज भी देर नहीं हुई। माँ को छोड़ दीजिए।'",
      "image_prompt": "the hero reaching out his hand to his father in the rain, pleading",
      "camera": "push-in",
      "refs": [
@@ -1450,7 +1450,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "राय के हाथ काँपे। पहली बार किसी ने उसे पापा कहा था। उसने माँ का हाथ छोड़ा। और पुलिस की बत्तियों के बीच, घुटनों पर बैठ गया।",
+     "narration": "पापा। तीस साल में पहली बार किसी ने उसे पापा कहा था। राय के हाथ काँपे। उसने माँ की कलाई छोड़ दी। माँ बेटे की तरफ़ दौड़ीं। और नीचे पुलिस की बत्तियों के बीच, राजीव राय घुटनों पर बैठ गया।",
      "image_prompt": "a silver-haired man sinking to his knees on a tower platform, police lights below, the old mother running to her son",
      "camera": "push-in",
      "refs": [
@@ -1461,7 +1461,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "कुछ हफ़्ते बाद मीरा अस्पताल से घर आई। नैना ने उसे गले लगाया। दोनों बहनें बरसों बाद एक साथ रोईं, और हँसीं।",
+     "narration": "कुछ हफ़्ते बाद मीरा अस्पताल से घर आई। दरवाज़े पर नैना खड़ी थी। दोनों बहनें कुछ नहीं बोलीं। बस लिपट गईं। बरसों बाद, एक साथ रोईं, और फिर एक साथ हँसीं।",
      "image_prompt": "two identical twin sisters hugging and crying in a sunlit hospital room",
      "camera": "push-in",
      "refs": [
@@ -1471,14 +1471,14 @@
      "mood": "pyaar"
     },
     {
-     "narration": "शरद पूर्णिमा के अगले साल, गोमती पुल पर नया मेला लगा। और रेडियो पर एक नया शो शुरू हुआ, 'चाँदनी की रात, लखनऊ के साथ'।",
+     "narration": "अगले साल शरद पूर्णिमा पर गोमती पुल फिर दीयों से सजा। और चाय की हर टपरी के रेडियो पर एक नया शो बज रहा था। 'चाँदनी की रात, लखनऊ के साथ'।",
      "image_prompt": "the Gomti bridge glowing with lamps and a festival crowd, an old radio playing on a tea stall",
      "camera": "drone-in",
      "refs": [],
      "mood": "pyaar"
     },
     {
-     "narration": "उस रात पुल पर ईशान ने नैना का हाथ थामा। बोला, 'चाँदनी, आज चाँद बहुत सुंदर है।' नैना बोली, 'तुमने ये सौवीं बार कहा है।' ईशान मुस्कुराया, 'और हज़ारवीं बार भी कहूँगा।'",
+     "narration": "उस रात पुल पर ईशान ने नैना का हाथ थामा। 'चाँदनी, आज चाँद बहुत सुंदर है।' नैना हँसी। 'ये तुमने सौवीं बार कहा है।' ईशान मुस्कुराया। 'तो हज़ारवीं बार भी कहूँगा। हर रात। वादा।'",
      "image_prompt": "a romantic couple on a lamp-lit bridge under a giant full moon over the Gomti river",
      "camera": "zoom-out",
      "refs": [

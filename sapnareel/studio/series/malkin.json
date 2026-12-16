@@ -462,7 +462,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "छह महीने बीत गए। मल्होत्रा हवेली में फिर से रौनक़ लौट आई थी। राघव और अनन्या की दोबारा शादी की तैयारियाँ चल रही थीं, इस बार पूरे शान से।",
+     "narration": "मेहँदी की ख़ुशबू पूरी हवेली में थी, और हर खंभे पर गेंदे की माला। इस बार अनन्या दुल्हन बनेगी, सज़ा बनकर नहीं, रानी बनकर। राघव ने बालकनी से झील की तरफ़ देखा, और धीरे से कहा, 'अब कोई डर नहीं।'",
      "image_prompt": "a grand Rajasthani haveli in Udaipur decorated with marigold garlands and fairy lights for a royal wedding, a happy couple on the balcony",
      "camera": "drone-in",
      "refs": [
@@ -472,7 +472,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "विक्रम मल्होत्रा ने खुद अपनी बेटी के हाथों में मेहँदी लगाई। बोले, जो सुख मैं तुझे नहीं दे पाया, वो अब राघव देगा।",
+     "narration": "विक्रम ने काँपते हाथों से बेटी की हथेली पर मेहँदी लगाई। 'जो सुख तेरी माँ को नहीं दे पाया, वो तुझे दूँगा।' अनन्या मुस्कुराई। पर पापा की आँखों में एक ऐसा डर था, जो उसने पहले कभी नहीं देखा था।",
      "image_prompt": "an old dignified man in a cream kurta gently applying henna on the palm of a smiling young bride, warm courtyard light",
      "camera": "push-in",
      "refs": [
@@ -482,14 +482,14 @@
      "mood": "pyaar"
     },
     {
-     "narration": "पर उसी रात, जयपुर सेंट्रल जेल में बिजली चली गई। दस मिनट का अँधेरा। और जब बत्तियाँ लौटीं, तो कोठरी नंबर सत्रह ख़ाली थी।",
+     "narration": "उसी रात, जयपुर जेल। बिजली गई। दस मिनट का अँधेरा। सायरन। और जब बत्तियाँ लौटीं, कोठरी नंबर सत्रह का दरवाज़ा खुला था।",
      "image_prompt": "a dark Indian prison corridor during a power cut, an open empty cell door, a single emergency light flashing red",
      "camera": "pan-right",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "कामिनी फ़रार हो चुकी थी। दीवार पर उसकी लिपस्टिक से लिखा था, मेहँदी का रंग इस बार ख़ून से गहरा होगा।",
+     "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
      "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor",
      "camera": "push-in",
      "refs": [
@@ -498,7 +498,7 @@
      "mood": "dar"
     },
     {
-     "narration": "राघव को ख़बर मिली तो उसने अनन्या से कुछ नहीं कहा। चुपचाप हवेली के हर दरवाज़े पर पहरा बढ़ा दिया।",
+     "narration": "राघव का फ़ोन बजा। ख़बर सुनते ही उसका चेहरा सख़्त हो गया। उसने अनन्या को कुछ नहीं बताया। बस गार्ड से कहा, 'आज रात हवेली में परिंदा भी बिना पूछे नहीं आएगा।'",
      "image_prompt": "a tall man in a black kurta on the phone in a dark haveli corridor, guards taking positions behind him",
      "camera": "push-in",
      "refs": [
@@ -507,7 +507,7 @@
      "mood": "dar"
     },
     {
-     "narration": "सुबह अनन्या के कमरे में शादी का एक तोहफ़ा रखा मिला। लाल मख़मल का डिब्बा। अंदर एक पुराना मंगलसूत्र था, और एक तस्वीर।",
+     "narration": "सुबह अनन्या के बिस्तर पर एक लाल मख़मल का डिब्बा रखा था। कोई नहीं जानता था कि ये अंदर कैसे आया। अंदर था एक पुराना मंगलसूत्र, और एक पीली पड़ चुकी तस्वीर।",
      "image_prompt": "a red velvet gift box opened on a bed, inside an old gold mangalsutra and a faded photograph, a shocked young woman looking at it",
      "camera": "push-in",
      "refs": [
@@ -516,7 +516,7 @@
      "mood": "dar"
     },
     {
-     "narration": "तस्वीर में एक जवान औरत थी, बिल्कुल अनन्या जैसी। पीछे लिखा था, तेरी माँ मरी नहीं थी अनन्या। उसे मारा गया था, और तेरे पापा जानते हैं किसने।",
+     "narration": "तस्वीर में एक औरत थी। बिल्कुल अनन्या जैसी। पीछे काँपती लिखावट में लिखा था, 'तेरी माँ बीमारी से नहीं मरी, अनन्या। और तेरे पापा जानते हैं, किसने मारा।'",
      "image_prompt": "close-up of an old faded photograph of a young woman who looks exactly like the heroine, handwritten words on the back",
      "camera": "push-in",
      "refs": [
@@ -532,7 +532,7 @@
    "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
    "scenes": [
     {
-     "narration": "अनन्या तस्वीर लेकर पापा के कमरे में पहुँची। विक्रम ने तस्वीर देखी, और उनके हाथ काँपने लगे।",
+     "narration": "'ये कौन है, पापा?' अनन्या ने तस्वीर आगे की। विक्रम ने उसे छुआ भी नहीं। बस देखते रहे। और उनके हाथ ऐसे काँपे, जैसे तस्वीर में आग हो।",
      "image_prompt": "an old man in a cream kurta trembling as he holds an old photograph, his daughter standing before him with tears",
      "camera": "push-in",
      "refs": [
@@ -542,7 +542,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "बोले, तेरी माँ सावित्री बीमारी से मरी थी, बेटा। पर उनकी आवाज़ में वो सच्चाई नहीं थी, जो अनन्या बचपन से सुनती आई थी।",
+     "narration": "'तेरी माँ सावित्री बीमारी से गई थी, बेटा।' पर ये वो आवाज़ नहीं थी, जिसे अनन्या बचपन से सुनती आई थी। ये किसी डरे हुए आदमी की आवाज़ थी।",
      "image_prompt": "a dignified old man looking away from his daughter in a dim royal bedroom, guilt on his face",
      "camera": "push-in",
      "refs": [
@@ -551,7 +551,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "राघव ने चुपके से पुराने अस्पताल का रिकॉर्ड निकलवाया। सावित्री मल्होत्रा, मौत की वजह, लिखी ही नहीं गई थी। डॉक्टर का नाम था, डॉक्टर शेखावत।",
+     "narration": "रात को राघव पुराने अस्पताल के रिकॉर्ड रूम में था। धूल, पीले कागज़, एक जलता बल्ब। सावित्री मल्होत्रा की फ़ाइल में मौत की वजह का ख़ाना ख़ाली था। बस एक दस्तख़त था। डॉक्टर शेखावत।",
      "image_prompt": "a man reading old hospital files in a dusty records room, a single lamp, yellowed papers",
      "camera": "push-in",
      "refs": [
@@ -559,7 +559,7 @@
      ]
     },
     {
-     "narration": "डॉक्टर शेखावत अब बूढ़े थे, पुष्कर के एक आश्रम में रहते थे। राघव और अनन्या वहाँ पहुँचे।",
+     "narration": "पुष्कर की झील पर सूरज डूब रहा था। आश्रम की घंटियाँ बज रही थीं। सफ़ेद कपड़ों में एक बूढ़ा आदमी उन दोनों को आते देख, धीरे से खड़ा हो गया। जैसे बरसों से इसी दिन का इंतज़ार कर रहा हो।",
      "image_prompt": "a quiet ashram by the Pushkar lake at sunset, a couple walking toward an old man in white clothes",
      "camera": "pan-right",
      "refs": [
@@ -568,7 +568,7 @@
      ]
     },
     {
-     "narration": "बूढ़े डॉक्टर ने अनन्या को देखा और रो पड़े। बोले, बेटी, तेरी माँ उस रात मरी नहीं थी। उन्हें ज़िंदा ले जाया गया था।",
+     "narration": "डॉक्टर ने अनन्या का चेहरा देखा, और फूट-फूटकर रो पड़े। 'बेटी, उस रात तेरी माँ मरी नहीं थी। उन्हें ज़िंदा ले जाया गया था। मैंने झूठा सर्टिफ़िकेट लिखा।'",
      "image_prompt": "a very old Indian doctor in white with tears in his eyes speaking to a stunned young woman, ashram lamps",
      "camera": "push-in",
      "refs": [
@@ -577,7 +577,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "किसने? डॉक्टर ने काँपते होंठों से कहा, जिसके कहने पर मैंने झूठा सर्टिफ़िकेट बनाया था। विक्रम मल्होत्रा।",
+     "narration": "'किसके कहने पर?' डॉक्टर के होंठ काँपे। एक नाम निकला, जिसने अनन्या के पैरों तले ज़मीन खींच ली। 'विक्रम मल्होत्रा।'",
      "image_prompt": "a shocked young woman stepping back, her husband holding her shoulder, dusk light through ashram pillars",
      "camera": "push-in",
      "refs": [
@@ -587,7 +587,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसी पल आश्रम के बाहर एक गोली चली। डॉक्टर शेखावत ज़मीन पर गिर पड़े। और भागती हुई गाड़ी में, लाल साड़ी का एक पल्लू लहराया।",
+     "narration": "तभी एक धमाका। डॉक्टर सीढ़ियों पर गिर पड़े। सफ़ेद कुर्ता लाल होने लगा। और अँधेरे में भागती गाड़ी की खिड़की से, लाल साड़ी का एक पल्लू लहराया।",
      "image_prompt": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps",
      "camera": "pan-left",
      "refs": [
@@ -603,7 +603,7 @@
    "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
    "scenes": [
     {
-     "narration": "हवेली लौटकर अनन्या ने पहली बार पापा से ऊँची आवाज़ में बात की। सच बताइए, माँ कहाँ हैं?",
+     "narration": "हवेली का बड़ा हॉल। नौकर दीवारों से चिपके खड़े थे। और पहली बार, अनन्या की आवाज़ पूरे घर में गूँजी। 'मेरी माँ कहाँ हैं, पापा? सच बताइए!'",
      "image_prompt": "a young woman confronting her old father in a grand hall, servants watching from the shadows",
      "camera": "push-in",
      "refs": [
@@ -613,7 +613,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "विक्रम चुप रहे। बस इतना कहा, कुछ सच ऐसे होते हैं बेटा, जो जान लो तो ज़िंदगी भर चैन नहीं मिलता।",
+     "narration": "विक्रम कुर्सी पर बैठ गए। पीछे दीवार पर सावित्री की पुरानी तस्वीर टँगी थी। धीरे से बोले, 'कुछ सच ऐसे होते हैं बेटा, जो जान लो, तो फिर कभी नींद नहीं आती।'",
      "image_prompt": "an old man sitting alone on a carved chair, head bowed, a portrait of a woman on the wall behind",
      "camera": "push-in",
      "refs": [
@@ -622,7 +622,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "रात को राघव ने अनन्या को समझाया। तुम्हारे पापा कुछ छुपा रहे हैं, पर शायद किसी को बचाने के लिए।",
+     "narration": "छत पर चाँदनी थी, और अनन्या की आँखों में आँसू। राघव ने उसका हाथ थामा। 'तुम्हारे पापा झूठ बोल रहे हैं, पर डर से। और डरने वाला आदमी, अक्सर किसी को बचा रहा होता है।'",
      "image_prompt": "a husband comforting his wife on a moonlit terrace of a haveli, lake in the background",
      "camera": "push-in",
      "refs": [
@@ -632,7 +632,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "तभी तारा का फ़ोन आया। भैया, सिंघानिया ग्रुप के शेयर अचानक गिर रहे हैं। कोई चुपके से हमारी कंपनी ख़रीद रहा है।",
+     "narration": "तभी तारा का फ़ोन आया। आवाज़ घबराई हुई। 'भैया, हमारे शेयर गिर रहे हैं। तीन घंटे में चार सौ करोड़। कोई चुपके से कंपनी ख़रीद रहा है।'",
      "image_prompt": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens",
      "camera": "push-in",
      "refs": [
@@ -641,7 +641,7 @@
      "mood": "dar"
     },
     {
-     "narration": "ख़रीदार का नाम एक नई कंपनी थी, एस एम होल्डिंग्स। और उसका मालिक था, समर।",
+     "narration": "न्यूज़ चैनल पर ब्रेकिंग चल रही थी। ख़रीदार, एस एम होल्डिंग्स। और स्क्रीन पर मुस्कुराता हुआ एक चेहरा। सफ़ेद सूट। समर।",
      "image_prompt": "a business news screen showing a smug rich man in a white suit, a takeover headline",
      "camera": "push-in",
      "refs": [
@@ -649,7 +649,7 @@
      ]
     },
     {
-     "narration": "पर समर तो जेल में था। राघव जेल पहुँचा। जेलर ने कहा, समर को दो हफ़्ते पहले ज़मानत मिल गई थी। ज़मानत भरने वाला, विक्रम मल्होत्रा।",
+     "narration": "पर समर तो जेल में था। राघव सीधे जेल पहुँचा। जेलर ने एक कागज़ आगे किया। 'दो हफ़्ते पहले ज़मानत हो गई, साहब।' ज़मानत भरने वाले का नाम पढ़कर राघव जम गया। विक्रम मल्होत्रा।",
      "image_prompt": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
      "camera": "push-in",
      "refs": [
@@ -658,7 +658,7 @@
      "mood": "dar"
     },
     {
-     "narration": "राघव हवेली लौटा, तो विक्रम के कमरे से समर बाहर निकल रहा था। मुस्कुराते हुए बोला, ससुर जी अब मेरे साथ हैं, ड्राइवर साहब।",
+     "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
      "image_prompt": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor",
      "camera": "push-in",
      "refs": [
@@ -675,7 +675,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "राघव ने विक्रम से सीधे पूछा। आपने उस आदमी को क्यों छुड़ाया, जिसने आपको ज़हर दिया था?",
+     "narration": "आधी रात, विक्रम का स्टडी रूम। एक अकेला लैंप। राघव ने दरवाज़ा बंद किया। 'जिस आदमी ने आपको ज़हर दिया, उसी को आपने छुड़ाया। क्यों?'",
      "image_prompt": "the hero confronting an old man in a dark study, a single desk lamp between them",
      "camera": "push-in",
      "refs": [
@@ -685,7 +685,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "विक्रम की आँखें भर आईं। बोले, क्योंकि समर मेरा बेटा है राघव। कामिनी से पहले की मेरी एक ग़लती।",
+     "narration": "विक्रम बहुत देर चुप रहे। फिर उनकी आवाज़ टूट गई। 'क्योंकि समर मेरा बेटा है, राघव। मेरी जवानी की एक ग़लती।'",
      "image_prompt": "an old man breaking down in tears in a dark study, the hero stunned",
      "camera": "push-in",
      "refs": [
@@ -695,7 +695,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "अनन्या दरवाज़े पर खड़ी सब सुन रही थी। जो आदमी उसे बर्बाद करना चाहता था, वो उसका सौतेला भाई था।",
+     "narration": "दरवाज़े के बाहर अनन्या का हाथ मुँह पर था। जो आदमी उसकी ज़िंदगी बर्बाद करना चाहता था, वो उसका भाई निकला।",
      "image_prompt": "a young woman frozen in a doorway, hand over her mouth, shadow falling across her",
      "camera": "push-in",
      "refs": [
@@ -704,7 +704,7 @@
      "mood": "dar"
     },
     {
-     "narration": "पर कहानी यहीं ख़त्म नहीं हुई। विक्रम बोले, समर को सब पता है। और अगर उसने मुँह खोला, तो तेरी माँ की मौत का इल्ज़ाम मुझ पर आएगा।",
+     "narration": "विक्रम ने फुसफुसाकर बात पूरी की। 'और समर को वो सच पता है, जो किसी को नहीं पता। अगर उसने मुँह खोला, तो सावित्री की मौत का इल्ज़ाम मुझ पर आएगा।'",
      "image_prompt": "an old man whispering a secret, close on his frightened eyes",
      "camera": "push-in",
      "refs": [
@@ -712,7 +712,7 @@
      ]
     },
     {
-     "narration": "उधर एक पुराने फ़ार्महाउस में समर और कामिनी आमने-सामने बैठे थे। कामिनी बोली, विक्रम को डराते रहो। जायदाद हमारी होगी, और कंपनी भी।",
+     "narration": "उधर एक वीरान फ़ार्महाउस। मोमबत्ती की लौ। आमने-सामने कामिनी और समर। कामिनी ने गिलास उठाया। 'विक्रम को डराते रहो। हवेली हमारी, कंपनी हमारी।'",
      "image_prompt": "a cruel glamorous woman and an arrogant man plotting at a candle-lit table in an old farmhouse",
      "camera": "push-in",
      "refs": [
@@ -722,7 +722,7 @@
      "mood": "dar"
     },
     {
-     "narration": "समर ने गिलास उठाया। पर उसकी नज़र दीवार पर टँगी एक तस्वीर पर थी। सावित्री की तस्वीर। उसकी आँखों में अजीब सा दर्द था।",
+     "narration": "समर ने गिलास उठाया, पर पिया नहीं। उसकी नज़र दीवार पर टँगी एक तस्वीर पर अटक गई। सावित्री। और उस घमंडी आदमी की आँखों में, एक अजीब सा दर्द तैर गया।",
      "image_prompt": "an arrogant man looking at an old portrait of a woman on a farmhouse wall, a strange pain in his eyes",
      "camera": "push-in",
      "refs": [
@@ -730,7 +730,7 @@
      ]
     },
     {
-     "narration": "रात को अनन्या के फ़ोन पर एक अनजान नंबर से मैसेज आया। मुझे पता है तेरी माँ कहाँ है। अकेली आना। कुंभलगढ़ क़िला, आधी रात।",
+     "narration": "रात के ढाई बजे अनन्या का फ़ोन चमका। अनजान नंबर। 'मुझे पता है तेरी माँ कहाँ है। अकेली आना। कुंभलगढ़ क़िला। आधी रात। किसी को बताया, तो वो सच में मर जाएगी।'",
      "image_prompt": "a phone screen glowing in the dark with an unknown message, a young woman's face lit by it",
      "camera": "push-in",
      "refs": [
@@ -746,7 +746,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "अनन्या ने राघव से कुछ नहीं कहा। माँ के लिए वो अकेली निकल पड़ी। कुंभलगढ़ की लंबी दीवार, चाँद के नीचे साँप जैसी फैली थी।",
+     "narration": "अनन्या ने राघव को कुछ नहीं बताया। माँ की बात थी। वो अकेली निकल पड़ी। कुंभलगढ़ की लंबी दीवार चाँद के नीचे किसी सोते हुए साँप जैसी फैली थी। और हवा में सिर्फ़ उसकी लालटेन की आवाज़ थी।",
      "image_prompt": "the great wall of Kumbhalgarh fort under moonlight, a lone woman with a lantern walking on it",
      "camera": "drone-in",
      "refs": [
@@ -755,7 +755,7 @@
      "mood": "dar"
     },
     {
-     "narration": "क़िले के एक बंद कमरे में एक बूढ़ी औरत बैठी थी, सफ़ेद बाल, ख़ाली आँखें। अनन्या ने धीरे से पुकारा, माँ?",
+     "narration": "क़िले का एक बंद कमरा। पत्थर की ठंडी दीवारें। कोने में एक बूढ़ी औरत। सफ़ेद बाल, ख़ाली आँखें। अनन्या ने साँस रोकी, और धीरे से पुकारा, 'माँ?'",
      "image_prompt": "an old frail woman with white hair sitting in a dark stone room of a fort, a young woman in the doorway with a lantern",
      "camera": "push-in",
      "refs": [
@@ -764,7 +764,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "औरत ने सिर उठाया। फिर एक लोरी गुनगुनाई, वही जो अनन्या को बचपन में सपनों में सुनाई देती थी।",
+     "narration": "औरत ने सिर उठाया। कुछ नहीं बोली। फिर उसके होंठ हिले, और एक लोरी निकली। वही लोरी, जो अनन्या को बचपन में सपनों में सुनाई देती थी, और जिसे वो कभी समझ नहीं पाई।",
      "image_prompt": "close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light",
      "camera": "push-in",
      "refs": [
@@ -773,7 +773,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "अनन्या उनसे लिपट गई। पर तभी पीछे दरवाज़ा बंद हुआ। बाहर से समर की आवाज़ आई। माँ-बेटी का मिलन मुबारक हो।",
+     "narration": "अनन्या माँ से लिपट गई। बीस साल। बीस साल का इंतज़ार। तभी पीछे भारी दरवाज़ा धड़ाम से बंद हुआ। बाहर से समर की आवाज़ आई। 'माँ-बेटी का मिलन मुबारक हो।'",
      "image_prompt": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside",
      "camera": "push-in",
      "refs": [
@@ -783,7 +783,7 @@
      "mood": "dar"
     },
     {
-     "narration": "कमरे में धुआँ भरने लगा। समर ने आग लगा दी थी। अनन्या ने माँ को अपने आँचल में छुपा लिया।",
+     "narration": "दरवाज़े के नीचे से धुआँ आने लगा। फिर आग की लपटें। अनन्या ने माँ को अपने आँचल में छुपा लिया। 'कुछ नहीं होगा माँ। इस बार मैं हूँ।'",
      "image_prompt": "smoke and orange fire filling a stone room, a young woman shielding an old woman with her saree",
      "camera": "push-in",
      "refs": [
@@ -792,7 +792,7 @@
      "mood": "dar"
     },
     {
-     "narration": "तभी पत्थर की खिड़की टूटी। राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था।",
+     "narration": "पत्थर की खिड़की चूर-चूर हुई। धुएँ को चीरता हुआ राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था। 'मुझसे छुपकर आई थी? बाद में बात करेंगे। पहले चलो।'",
      "image_prompt": "a man crashing through a stone window into a smoke-filled room, fire around him",
      "camera": "push-in",
      "refs": [
@@ -801,7 +801,7 @@
      "mood": "dar"
     },
     {
-     "narration": "तीनों बाहर निकले, पर क़िले की दीवार पर समर खड़ा था, हाथ में बंदूक। और उसका निशाना था, बूढ़ी सावित्री।",
+     "narration": "तीनों बाहर निकले। पर क़िले की दीवार पर, आग की रोशनी में, समर खड़ा था। हाथ में बंदूक। और उसका निशाना अनन्या नहीं, राघव नहीं। बूढ़ी सावित्री थी।",
      "image_prompt": "on a fort wall at night with fire behind, an arrogant man aiming a gun at an old woman, the couple shielding her",
      "camera": "push-in",
      "refs": [
@@ -819,7 +819,7 @@
    "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
    "scenes": [
     {
-     "narration": "गोली चली। पर सावित्री को नहीं लगी। राघव सामने आ गया था। गोली उसके कंधे में धँस गई।",
+     "narration": "गोली चली। सावित्री नहीं गिरीं। राघव गिरा। वो बीच में आ गया था। कंधे से ख़ून बह रहा था, और अनन्या की चीख़ पूरे क़िले में गूँज गई।",
      "image_prompt": "the hero shot in the shoulder falling on a fort wall at night, his wife screaming",
      "camera": "push-in",
      "refs": [
@@ -829,7 +829,7 @@
      "mood": "dar"
     },
     {
-     "narration": "सावित्री ने समर की तरफ़ देखा। और पहली बार बोलीं, समर, बेटा, बंदूक नीचे कर।",
+     "narration": "सावित्री ने समर की तरफ़ हाथ उठाया। बीस साल में पहली बार, उनकी आवाज़ साफ़ थी। 'समर। बेटा। बंदूक नीचे कर।'",
      "image_prompt": "an old white-haired woman raising her hand toward an armed man on a fort wall, moonlight",
      "camera": "push-in",
      "refs": [
@@ -838,7 +838,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "समर जम गया। बेटा? सावित्री रोते हुए बोलीं, तू विक्रम का नहीं, मेरा बेटा है। कामिनी ने तुझे बचपन में मुझसे छीन लिया था।",
+     "narration": "समर जम गया। 'बेटा?' सावित्री रो पड़ीं। 'तू विक्रम का नहीं, मेरा बेटा है। कामिनी ने तुझे मेरी गोद से छीन लिया था, जब तू दो साल का था।'",
      "image_prompt": "an armed man frozen in shock, gun shaking in his hand, fire glow on his face",
      "camera": "push-in",
      "refs": [
@@ -847,7 +847,7 @@
      "mood": "dar"
     },
     {
-     "narration": "समर के हाथ से बंदूक छूट गई। जिस बहन को वो बर्बाद करना चाहता था, वो उसकी सगी बहन थी।",
+     "narration": "बंदूक पत्थर पर गिरी। आवाज़ बहुत छोटी थी, पर समर के अंदर कुछ बहुत बड़ा टूटा। वो घुटनों पर बैठ गया। जिस बहन को वो बर्बाद करना चाहता था, वो उसकी सगी बहन थी।",
      "image_prompt": "a gun falling from a man's hand onto stone, the man sinking to his knees",
      "camera": "push-in",
      "refs": [
@@ -856,7 +856,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "अस्पताल में राघव की सर्जरी चली। अनन्या बाहर बैठी रही, हाथ में वही सादा मंगलसूत्र दबाए।",
+     "narration": "अस्पताल। ऑपरेशन थिएटर के बाहर लाल बत्ती। अनन्या बेंच पर बैठी रही, मुट्ठी में वही सादा मंगलसूत्र दबाए। 'तुमने कहा था, नौकर तो मैं हूँ, सिर्फ़ तुम्हारा। तो मुझे छोड़कर मत जाना।'",
      "image_prompt": "a young woman praying outside an operation theatre, holding a simple mangalsutra, red light above the door",
      "camera": "push-in",
      "refs": [
@@ -865,7 +865,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "डॉक्टर बाहर आए। ऑपरेशन ठीक रहा। पर गोली के साथ जो ख़ून मिला, उसकी जाँच में कुछ अजीब निकला। उसमें ज़हर था, धीमा ज़हर।",
+     "narration": "डॉक्टर बाहर आए। 'गोली निकल गई। वो ठीक हो जाएँगे।' अनन्या ने साँस ली। पर डॉक्टर रुके। 'एक बात और। उनके ख़ून में ज़हर मिला है। धीमा ज़हर। महीनों से।'",
      "image_prompt": "a doctor in green scrubs speaking gravely to a worried woman in a hospital corridor",
      "camera": "push-in",
      "refs": [
@@ -874,7 +874,7 @@
      "mood": "dar"
     },
     {
-     "narration": "मतलब कोई महीनों से राघव को धीरे-धीरे ज़हर दे रहा था। और राघव का खाना सिर्फ़ एक इंसान बनाता था, तारा।",
+     "narration": "महीनों से कोई राघव को धीरे-धीरे मार रहा था। और राघव का खाना, बचपन से, सिर्फ़ एक इंसान बनाता था। गलियारे के उस पार, मोतियों वाले कानों में एक औरत चुपचाप खड़ी थी। तारा।",
      "image_prompt": "a hospital corridor at night, a woman with short hair and pearl earrings watching from far away, unreadable face",
      "camera": "push-in",
      "refs": [
@@ -890,7 +890,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "अनन्या को यक़ीन नहीं हुआ। तारा तो उसकी ननद थी, जिसने हर मुश्किल में साथ दिया था।",
+     "narration": "अनन्या ने तारा की तरफ़ देखा। वही तारा, जिसने जेल के दिनों में उसका हाथ थामा था। जिसने उसे भाभी कहा था। क्या ये चेहरा सच में झूठ था?",
      "image_prompt": "a young woman staring at a woman with short hair across a hospital room, tension between them",
      "camera": "push-in",
      "refs": [
@@ -899,7 +899,7 @@
      ]
     },
     {
-     "narration": "उसने तारा के कमरे की तलाशी ली। बैग की तह में एक छोटी शीशी मिली, और एक कागज़। सिंघानिया ग्रुप की वसीयत। सब कुछ तारा के नाम।",
+     "narration": "रात को अनन्या चुपके से तारा के कमरे में घुसी। डिज़ाइनर बैग की परत फाड़ी। अंदर एक छोटी शीशी थी, और एक कागज़। सिंघानिया ग्रुप की नई वसीयत। सब कुछ, तारा के नाम।",
      "image_prompt": "a small glass vial and legal papers hidden in the lining of a designer bag, a woman's hand pulling them out",
      "camera": "push-in",
      "refs": [
@@ -908,7 +908,7 @@
      "mood": "dar"
     },
     {
-     "narration": "तभी तारा अंदर आई। मुस्कुराई। बोली, भाभी, अच्छा हुआ तुमने ढूँढ लिया। अब मुझे नाटक नहीं करना पड़ेगा।",
+     "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
      "image_prompt": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial",
      "camera": "push-in",
      "refs": [
@@ -918,7 +918,7 @@
      "mood": "dar"
     },
     {
-     "narration": "मैं राघव की सगी बहन नहीं हूँ। पापा ने मुझे गोद लिया था। और वसीयत में मुझे एक रुपया भी नहीं मिला।",
+     "narration": "'मैं राघव की सगी बहन नहीं हूँ। पापा ने मुझे गोद लिया था। तीस साल उनकी सेवा की। और वसीयत में मुझे मिला, एक रुपया।' उसकी आवाज़ में बरसों का ज़हर था।",
      "image_prompt": "the woman with short hair speaking bitterly by a window, city lights behind her",
      "camera": "push-in",
      "refs": [
@@ -927,7 +927,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "और राघव के पापा को किसने मारा था? कामिनी ने ज़हर दिया था, पर ज़हर कामिनी तक पहुँचाया किसने? मैंने।",
+     "narration": "तारा ने क़रीब आकर फुसफुसाया। 'और पता है, पापा के गिलास में ज़हर किसने डाला था? कामिनी ने। पर कामिनी तक ज़हर पहुँचाया किसने? मैंने।'",
      "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close",
      "camera": "push-in",
      "refs": [
@@ -936,7 +936,7 @@
      "mood": "dar"
     },
     {
-     "narration": "अनन्या पीछे हटी। पर दरवाज़ा बंद हो चुका था। तारा ने शीशी अपने हाथ में ली। बोली, अब तुम भी धीमे-धीमे सो जाओगी।",
+     "narration": "अनन्या पीछे हटी। दरवाज़े का हैंडल घुमाया। बंद। तारा ने शीशी खोली। 'घबराओ मत। ये दर्द नहीं देता। बस नींद आती है, धीरे-धीरे। जैसे भैया को आ रही थी।'",
      "image_prompt": "a woman with a vial advancing on a frightened young woman in a locked bedroom",
      "camera": "push-in",
      "refs": [
@@ -946,7 +946,7 @@
      "mood": "dar"
     },
     {
-     "narration": "तभी दरवाज़े के बाहर किसी ने ताली बजाई। धीरे, एक-एक करके। और कामिनी अंदर आई। बोली, शाबाश तारा। अब असली खेल शुरू होगा।",
+     "narration": "तभी दरवाज़े के बाहर, ताली की आवाज़। एक। दो। तीन। धीमी, सधी हुई। दरवाज़ा खुला। लाल साड़ी। कामिनी। 'शाबाश, तारा। अब असली खेल शुरू होगा।'",
      "image_prompt": "a glamorous cruel woman in a red saree entering slowly and clapping, two other women frozen",
      "camera": "push-in",
      "refs": [
@@ -964,7 +964,7 @@
    "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
    "scenes": [
     {
-     "narration": "कामिनी और तारा, दोनों एक साथ। अनन्या को लगा, अब सब ख़त्म है। पर कामिनी ने तारा की कलाई पकड़ ली।",
+     "narration": "दो दुश्मन, एक कमरे में। अनन्या को लगा, अब कोई रास्ता नहीं बचा। पर कामिनी ने अनन्या को नहीं, तारा की कलाई पकड़ी। शीशी फ़र्श पर गिरी।",
      "image_prompt": "a woman in a red saree gripping the wrist of a woman with short hair, a vial falling",
      "camera": "push-in",
      "refs": [
@@ -974,7 +974,7 @@
      "mood": "dar"
     },
     {
-     "narration": "बोली, तूने मुझे पंद्रह साल पहले फँसाया, ज़हर तेरा था, जेल मैं गई। आज हिसाब बराबर होगा।",
+     "narration": "'पंद्रह साल,' कामिनी ग़ुर्राई। 'ज़हर तेरा था, जेल मैं गई। तेरे बाप ने मुझे मोहरा बनाया, और तूने मेरी ज़िंदगी। आज हिसाब होगा।'",
      "image_prompt": "a furious woman in a red saree accusing another woman, harsh light from a window",
      "camera": "push-in",
      "refs": [
@@ -983,7 +983,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "दोनों आपस में भिड़ गईं। अनन्या उस पल का फ़ायदा उठाकर भागी, और सीधे अस्पताल पहुँची।",
+     "narration": "दोनों औरतें एक-दूसरे पर टूट पड़ीं। अनन्या ने एक पल नहीं गँवाया। सीढ़ियाँ, आँगन, गेट। साड़ी हवा में उड़ती रही, और वो भागती रही, सीधे अस्पताल।",
      "image_prompt": "a young woman running down a haveli staircase at night, saree flying",
      "camera": "pan-right",
      "refs": [
@@ -992,7 +992,7 @@
      "mood": "dar"
     },
     {
-     "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव बहुत देर चुप रहा। फिर बोला, तारा को मैंने बचपन से पाला है। उसे सज़ा मैं खुद दिलाऊँगा।",
+     "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव ने आँखें बंद कर लीं। 'तारा को मैंने अपनी उँगली पकड़कर चलना सिखाया था। उसे सज़ा भी मैं ही दिलवाऊँगा।'",
      "image_prompt": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face",
      "camera": "push-in",
      "refs": [
@@ -1002,7 +1002,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "उधर समर अपनी असली माँ सावित्री के पैरों के पास बैठा था। बोला, माँ, मैंने बहुत पाप किए। अब एक काम सही करूँगा।",
+     "narration": "उधर एक छोटे कमरे में, समर अपनी असली माँ के पैरों के पास बैठा था। सिर उनकी गोद में। 'माँ, मैंने बहुत पाप किए। पर अब एक काम सही करूँगा।'",
      "image_prompt": "a repentant man sitting at the feet of an old white-haired woman in a quiet room",
      "camera": "push-in",
      "refs": [
@@ -1011,7 +1011,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "समर ने राघव को फ़ोन किया। तारा और कामिनी कल रात बोर्ड मीटिंग में तुम्हारी कंपनी छीनने वाली हैं। मेरे पास सबूत है।",
+     "narration": "अँधेरे गैराज में समर ने राघव को फ़ोन किया। 'कल रात की बोर्ड मीटिंग में तारा और कामिनी तुम्हारी कंपनी छीनने वाली हैं। मेरे पास वीडियो है। सबूत।'",
      "image_prompt": "a man making a secret phone call in a dark garage",
      "camera": "push-in",
      "refs": [
@@ -1019,7 +1019,7 @@
      ]
     },
     {
-     "narration": "राघव ने हामी भरी। पर फ़ोन कटते ही समर के पीछे एक साया आया। और अगली सुबह समर की गाड़ी झील में डूबी मिली।",
+     "narration": "फ़ोन कटा। समर मुड़ा। पीछे कोई साया था। अगली सुबह, पिछोला झील में पुलिस की बत्तियाँ जल रही थीं। समर की गाड़ी पानी में डूबी हुई थी।",
      "image_prompt": "a car sinking into a dark lake at dawn, ripples spreading, police lights on the shore",
      "camera": "drone-in",
      "refs": [],
@@ -1033,7 +1033,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "सिंघानिया टावर, मुंबई। बोर्ड रूम में बारह लोग। सिर पर तारा, बगल में कामिनी, और एक ख़ाली कुर्सी, चेयरमैन की।",
+     "narration": "मुंबई, सिंघानिया टावर, पचपनवीं मंज़िल। शीशे का बोर्ड रूम। बारह लोग। सबसे ऊपर तारा। बगल में कामिनी। और एक कुर्सी ख़ाली। चेयरमैन की।",
      "image_prompt": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table",
      "camera": "drone-in",
      "refs": [
@@ -1042,7 +1042,7 @@
      ]
     },
     {
-     "narration": "तारा बोली, राघव ज़ख़्मी है, और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी?",
+     "narration": "तारा खड़ी हुई। 'राघव ज़ख़्मी है। और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी? वोट कीजिए।'",
      "image_prompt": "a woman with short hair addressing a boardroom confidently, men in suits nodding",
      "camera": "push-in",
      "refs": [
@@ -1050,7 +1050,7 @@
      ]
     },
     {
-     "narration": "तभी दरवाज़ा खुला। राघव अंदर आया, कंधे पर पट्टी, पर चाल वही। साथ में अनन्या।",
+     "narration": "तभी दरवाज़ा खुला। काला सूट, कंधे पर पट्टी, पर चाल वही। राघव सिंघानिया। और उसके साथ, राजसी साड़ी में, अनन्या। पूरे कमरे में सन्नाटा छा गया।",
      "image_prompt": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree",
      "camera": "push-in",
      "refs": [
@@ -1060,7 +1060,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "अनन्या ने स्क्रीन पर एक वीडियो चलाया। समर ने मरने से पहले रिकॉर्ड किया था। तारा और कामिनी की पूरी साज़िश।",
+     "narration": "अनन्या ने एक पेन-ड्राइव लगाई। स्क्रीन पर समर का चेहरा आया। मरने से एक रात पहले रिकॉर्ड किया हुआ। और उसकी ज़ुबानी, तारा और कामिनी की पूरी साज़िश।",
      "image_prompt": "a large boardroom screen playing a video confession, shocked faces of board members",
      "camera": "push-in",
      "refs": [
@@ -1069,7 +1069,7 @@
      "mood": "dar"
     },
     {
-     "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा ने राघव की तरफ़ देखा। बोली, भैया, बचपन की सौगंध, मुझे माफ़ कर दो।",
+     "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
      "image_prompt": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
      "camera": "push-in",
      "refs": [
@@ -1079,7 +1079,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "राघव की आँखें नम थीं। बोला, सौगंध तूने तोड़ी थी तारा, जिस दिन पापा के गिलास तक ज़हर पहुँचाया।",
+     "narration": "राघव ने नज़रें फेर लीं। आँखें गीली थीं, पर आवाज़ पत्थर। 'सौगंध तूने तोड़ी थी, तारा। उस दिन, जब पापा के गिलास तक ज़हर पहुँचाया।'",
      "image_prompt": "the hero turning away from his sister, tears in his eyes, police leading her away",
      "camera": "push-in",
      "refs": [
@@ -1088,7 +1088,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "पर जब पुलिस कामिनी की तरफ़ मुड़ी, तो उसकी कुर्सी ख़ाली थी। खिड़की खुली थी। और नीचे सड़क पर, कोई नहीं था।",
+     "narration": "पुलिस कामिनी की तरफ़ मुड़ी। कुर्सी ख़ाली थी। पचपनवीं मंज़िल की खिड़की खुली थी, और पर्दे हवा में फड़फड़ा रहे थे। नीचे सड़क पर, कोई नहीं था।",
      "image_prompt": "an empty chair beside an open boardroom window high above Mumbai, curtains blowing",
      "camera": "tilt-up",
      "refs": [],
@@ -1102,7 +1102,7 @@
    "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
    "scenes": [
     {
-     "narration": "समर का अंतिम संस्कार उदयपुर में हुआ। सावित्री ने पहली बार अपने बेटे को छुआ, और वो भी चिता पर।",
+     "narration": "पिछोला के घाट पर समर की चिता जली। सफ़ेद कपड़ों में पूरा परिवार। और सावित्री ने बीस साल में पहली बार अपने बेटे को छुआ, वो भी लकड़ियों के बीच।",
      "image_prompt": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
      "camera": "push-in",
      "refs": [
@@ -1112,7 +1112,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "विक्रम ने सबके सामने सावित्री से माफ़ी माँगी। मैंने तुम्हें कामिनी के डर से छुपाया था। तुम्हें मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।",
+     "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
      "image_prompt": "an old man kneeling before an old white-haired woman, both crying, white cremation clothes",
      "camera": "push-in",
      "refs": [
@@ -1121,7 +1121,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "सावित्री ने उन्हें उठाया। बोलीं, तुमने मुझे बचाया, पर मेरे बेटे को खो दिया। ये ज़ख़्म अब कभी नहीं भरेगा।",
+     "narration": "सावित्री ने उन्हें उठाया। धुआँ दोनों के बीच था। 'तुमने मुझे बचा लिया, विक्रम। पर मेरा बेटा खो दिया। ये ज़ख़्म अब कभी नहीं भरेगा।'",
      "image_prompt": "an old woman lifting a kneeling old man by the shoulders, lake and smoke behind them",
      "camera": "push-in",
      "refs": [
@@ -1130,7 +1130,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के कमरे गई। मेज़ पर एक अधूरी चिट्ठी थी, बहन के नाम।",
+     "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के ख़ाली कमरे में गई। मेज़ पर एक अधूरी चिट्ठी थी। बहन के नाम।",
      "image_prompt": "a young woman reading an unfinished handwritten letter by a lamp in an empty room",
      "camera": "push-in",
      "refs": [
@@ -1139,7 +1139,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "लिखा था, अनन्या, अगर कभी मुझे कुछ हो, तो याद रखना, झील वाली गाड़ी में मैं नहीं रहूँगा।",
+     "narration": "'अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।' स्याही पर एक आँसू गिरा, और शब्द धुँधले हो गए।",
      "image_prompt": "close-up of handwriting on a letter, a tear drop smudging the ink",
      "camera": "push-in",
      "refs": [
@@ -1148,7 +1148,7 @@
      "mood": "dar"
     },
     {
-     "narration": "अनन्या ने राघव को जगाया। पुलिस ने गाड़ी से जो लाश निकाली थी, उसका चेहरा पहचान में नहीं था।",
+     "narration": "अनन्या दौड़ी। राघव को झकझोरा। 'राघव! पुलिस ने जो लाश निकाली थी, उसका चेहरा पहचान में आया था?' राघव उठ बैठा। 'नहीं।'",
      "image_prompt": "a woman waking her husband in the night, holding the letter, alarm in her eyes",
      "camera": "push-in",
      "refs": [
@@ -1158,7 +1158,7 @@
      "mood": "dar"
     },
     {
-     "narration": "और उसी वक़्त, हवेली के बाहर अँधेरे में, किसी ने सिगरेट जलाई। लाइटर पर लिखा था, एस एम।",
+     "narration": "उसी पल, हवेली के गेट के बाहर, अँधेरे में, किसी ने सिगरेट सुलगाई। लाइटर की लौ में दो अक्षर चमके। एस। एम।",
      "image_prompt": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting",
      "camera": "push-in",
      "refs": [],
@@ -1172,7 +1172,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "कामिनी अब जोधपुर के एक पुराने महल में छुपी थी। उसके पास न पैसा था, न लोग। बस नफ़रत थी।",
+     "narration": "जोधपुर का एक टूटा-फूटा महल। चमगादड़, जाले, और एक टूटी खिड़की पर खड़ी कामिनी। न पैसा, न लोग, न नाम। बस एक चीज़ बची थी। नफ़रत।",
      "image_prompt": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
      "camera": "drone-in",
      "refs": [
@@ -1181,7 +1181,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसने एक पुराना नंबर मिलाया। बोली, विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी मैं हूँ।",
+     "narration": "उसने पुराना फ़ोन घुमाया। 'विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी, मैं हूँ।'",
      "image_prompt": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
      "camera": "push-in",
      "refs": [
@@ -1190,7 +1190,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उधर उदयपुर में ख़ुशख़बरी आई थी। अनन्या माँ बनने वाली थी।",
+     "narration": "उधर उदयपुर में अनन्या रिपोर्ट हाथ में लिए खड़ी थी। आँखों से आँसू, होंठों पर हँसी। 'राघव, तुम पापा बनने वाले हो।' राघव ने उसे गोद में उठा लिया।",
      "image_prompt": "a young woman smiling with happy tears holding a pregnancy report, her husband lifting her joyfully",
      "camera": "push-in",
      "refs": [
@@ -1200,7 +1200,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "राघव ने पूरी हवेली को दीयों से सजा दिया। विक्रम और सावित्री ने पहली बार साथ में आरती की।",
+     "narration": "उस रात हवेली में हज़ार दीये जले। और बरसों बाद, विक्रम और सावित्री ने एक साथ आरती की। घंटी बजी, और पहली बार ये घर सच में मंदिर जैसा लगा।",
      "image_prompt": "a haveli glowing with hundreds of oil lamps, an old couple doing aarti together",
      "camera": "drone-in",
      "refs": [
@@ -1209,21 +1209,21 @@
      "mood": "pyaar"
     },
     {
-     "narration": "पर उसी रात हवेली में एक नई नौकरानी आई। सिर पर घूँघट, धीमी चाल। उसने अनन्या के लिए दूध गरम किया।",
+     "narration": "आधी रात। रसोई में एक नई नौकरानी। घूँघट नीचे तक। धीमी चाल। उसने अनन्या के लिए दूध गरम किया, और उसमें कुछ मिलाया। चुपचाप।",
      "image_prompt": "a veiled maid warming milk in a haveli kitchen at night, her face hidden",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "सावित्री ने उस नौकरानी के हाथ देखे। उँगली पर एक पुराना ज़ख़्म, बिल्कुल वैसा, जैसा कामिनी के हाथ पर था।",
+     "narration": "सावित्री पानी पीने आई थीं। उनकी नज़र नौकरानी के हाथ पर पड़ी। उँगली पर एक पुराना जला हुआ निशान। बिल्कुल वैसा, जैसा बीस साल पहले कामिनी के हाथ पर था।",
      "image_prompt": "close-up of a maid's hand with an old scar holding a glass of milk, an old woman noticing",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "सावित्री दौड़ीं। पर अनन्या गिलास होंठों तक ले जा चुकी थी।",
+     "narration": "सावित्री गलियारे में दौड़ीं। अनन्या के कमरे का दरवाज़ा खुला था। और अनन्या, गिलास होंठों तक ले जा चुकी थी।",
      "image_prompt": "a young woman raising a glass of milk to her lips, an old woman rushing toward her down a corridor",
      "camera": "push-in",
      "refs": [
@@ -1239,7 +1239,7 @@
    "music": "grand emotional Indian drama score, shehnai and strings, tense tabla, royal and painful",
    "scenes": [
     {
-     "narration": "सावित्री ने गिलास अनन्या के हाथ से छीनकर ज़मीन पर फेंक दिया। दूध फ़र्श पर फैल गया, और वहाँ बैठी बिल्ली ने एक घूँट लिया।",
+     "narration": "'नहीं!' सावित्री ने गिलास छीनकर फेंक दिया। संगमरमर पर दूध फैल गया। कोने में बैठी बिल्ली ने एक घूँट लिया।",
      "image_prompt": "a glass shattering on a marble floor, spilled milk, a cat nearby, two women in shock",
      "camera": "push-in",
      "refs": [
@@ -1248,7 +1248,7 @@
      "mood": "dar"
     },
     {
-     "narration": "कुछ ही पल में बिल्ली तड़पने लगी। अनन्या ने पेट पर हाथ रखा और काँप गई।",
+     "narration": "बिल्ली तड़पने लगी। दो पल। बस दो पल। अनन्या ने पेट पर हाथ रखा और काँप गई। ज़हर उसके बच्चे से बस एक घूँट दूर था।",
      "image_prompt": "a frightened pregnant young woman holding her belly, staring at the floor in horror",
      "camera": "push-in",
      "refs": [
@@ -1257,7 +1257,7 @@
      "mood": "dar"
     },
     {
-     "narration": "नौकरानी भागी, पर राघव ने उसका घूँघट खींच दिया। वो कामिनी नहीं थी। वो तारा थी। ज़मानत पर छूटी हुई।",
+     "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
      "image_prompt": "the hero pulling a veil off a maid, revealing a woman with short hair, shock",
      "camera": "push-in",
      "refs": [
@@ -1267,7 +1267,7 @@
      "mood": "dar"
     },
     {
-     "narration": "तारा हँसी। बोली, कामिनी ने मुझे भेजा है। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।",
+     "narration": "तारा पागलों की तरह हँसी। 'कामिनी ने भेजा है मुझे। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।'",
      "image_prompt": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
      "camera": "push-in",
      "refs": [
@@ -1277,7 +1277,7 @@
      "mood": "dar"
     },
     {
-     "narration": "राघव ने चारों ओर देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसे समझ आया। सावित्री कहाँ हैं?",
+     "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
      "image_prompt": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying",
      "camera": "push-in",
      "refs": [
@@ -1286,14 +1286,14 @@
      "mood": "dar"
     },
     {
-     "narration": "सावित्री का कमरा ख़ाली था। खिड़की पर एक नोट था। माँ चाहिए तो वसीयत चाहिए। अकेले आना, जोधपुर।",
+     "narration": "सावित्री का कमरा ख़ाली था। खिड़की खुली थी। पर्दे पर एक नोट टँगा था, हवा में फड़फड़ाता। 'माँ चाहिए, तो वसीयत चाहिए। अकेले आना। जोधपुर।'",
      "image_prompt": "an empty bedroom with an open window, a note pinned to the curtain fluttering in the wind",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "राघव ने गाड़ी की चाबी उठाई। पर अनन्या ने उसका हाथ पकड़ लिया। बोली, इस बार अकेले नहीं। वो मेरी माँ हैं।",
+     "narration": "राघव ने गाड़ी की चाबी उठाई। अनन्या ने उसकी कलाई पकड़ ली। आवाज़ धीमी थी, पर इरादा पत्थर। 'इस बार अकेले नहीं। वो मेरी माँ हैं। और ये मेरी लड़ाई है।'",
      "image_prompt": "a pregnant woman holding her husband's wrist firmly at a haveli door at night, car keys in his hand",
      "camera": "push-in",
      "refs": [
@@ -1310,7 +1310,7 @@
    "music": "dark suspense Indian thriller score, low strings, heartbeat tabla, sudden silences",
    "scenes": [
     {
-     "narration": "नीला शहर जोधपुर, रात के ग्यारह बजे। पुराने महल के बाहर राघव और अनन्या की गाड़ी रुकी।",
+     "narration": "नीला शहर, रात के ग्यारह बजे। पूरा जोधपुर सो रहा था। सिर्फ़ एक पुराने महल में मशालें जल रही थीं। गाड़ी रुकी। राघव ने अनन्या का हाथ दबाया। दोनों उतरे।",
      "image_prompt": "the blue city of Jodhpur at night, a car stopping before a dark ruined palace",
      "camera": "drone-in",
      "refs": [
@@ -1320,7 +1320,7 @@
      "mood": "dar"
     },
     {
-     "narration": "अंदर दरबार हॉल में सावित्री एक खंभे से बँधी थीं। सामने सिंहासन पर कामिनी बैठी थी, जैसे रानी हो।",
+     "narration": "दरबार हॉल। सावित्री एक खंभे से बँधी थीं। और सामने टूटे सिंहासन पर कामिनी बैठी थी, जैसे किसी उजड़ी रियासत की रानी हो।",
      "image_prompt": "a ruined durbar hall lit by torches, an old woman tied to a pillar, a cruel woman seated on a throne",
      "camera": "push-in",
      "refs": [
@@ -1329,7 +1329,7 @@
      "mood": "dar"
     },
     {
-     "narration": "कामिनी बोली, वसीयत पर दस्तख़त करो, सब कुछ मेरे नाम। वरना ये बुढ़िया दूसरी बार मरेगी, और इस बार सच में।",
+     "narration": "कामिनी ने कागज़ आगे किए। 'दस्तख़त करो। सब कुछ मेरे नाम। वरना ये बुढ़िया दूसरी बार मरेगी। और इस बार, सच में।'",
      "image_prompt": "a woman on a throne holding out papers and a pen, torchlight flickering on her face",
      "camera": "push-in",
      "refs": [
@@ -1338,7 +1338,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "राघव आगे बढ़ा, कागज़ लिए। पर अनन्या ने उसे रोका। और कामिनी की आँखों में देखकर बोली, आपको सच में पैसा चाहिए, या माफ़ी?",
+     "narration": "राघव आगे बढ़ा। पर अनन्या ने उसे रोक दिया। वो सिंहासन के सामने गई, और कामिनी की आँखों में देखा। 'आपको सच में पैसा चाहिए? या कोई माफ़ी माँगे?'",
      "image_prompt": "a pregnant young woman stepping forward to face a cruel woman on a throne, unafraid",
      "camera": "push-in",
      "refs": [
@@ -1347,7 +1347,7 @@
      ]
     },
     {
-     "narration": "कामिनी हँसी। पर अनन्या ने एक पुरानी तस्वीर निकाली। एक छोटी बच्ची, कामिनी की गोद में। बोली, ये आपकी बेटी है ना? जो बचपन में मर गई थी।",
+     "narration": "कामिनी हँसी। पर अनन्या ने एक पुरानी तस्वीर निकाली। एक छोटी बच्ची, कामिनी की गोद में। 'ये आपकी बेटी है ना? मीनू? जो पाँच साल की उम्र में चली गई?'",
      "image_prompt": "a young woman holding up an old photograph of a little girl in a woman's lap, torchlight",
      "camera": "push-in",
      "refs": [
@@ -1356,7 +1356,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "कामिनी का चेहरा बदल गया। आँखों से पहली बार आँसू गिरे। बोली, विक्रम ने उसे इलाज के पैसे नहीं दिए थे। उस दिन से मैंने इस ख़ानदान को बर्बाद करने की क़सम खाई।",
+     "narration": "कामिनी के चेहरे से हँसी ऐसे उतरी, जैसे किसी ने नक़ाब खींच लिया हो। आँखें भर आईं। 'विक्रम ने उसके इलाज के पैसे नहीं भेजे। मेरी बच्ची तड़प-तड़पकर गई। उसी दिन मैंने क़सम खाई थी।'",
      "image_prompt": "a cruel woman breaking into tears on a throne, clutching her chest, torchlight",
      "camera": "push-in",
      "refs": [
@@ -1365,7 +1365,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "तभी हॉल के पीछे से एक आवाज़ आई। ये झूठ है माँ। और अँधेरे से समर निकला। ज़िंदा।",
+     "narration": "तभी खंभों के पीछे से एक आवाज़ आई। 'ये झूठ है, माँ।' और मशाल की रोशनी में, एक आदमी आगे आया। समर। ज़िंदा।",
      "image_prompt": "a man stepping out of darkness behind pillars in a torch-lit hall, everyone turning in shock",
      "camera": "push-in",
      "refs": [
@@ -1381,7 +1381,7 @@
    "music": "triumphant emotional Indian finale, big strings, shehnai, choir, tears of joy",
    "scenes": [
     {
-     "narration": "समर ज़िंदा था। झील में डूबी गाड़ी में तारा का एक आदमी था, जो समर को मारने आया था। समर ने तब से छुपकर सबूत जुटाए थे।",
+     "narration": "समर ज़िंदा था। झील वाली गाड़ी में तारा का भेजा हुआ आदमी था, जो उसे मारने आया था। उस रात समर बच निकला, और तब से छुपकर, एक-एक सबूत जोड़ता रहा।",
      "image_prompt": "a man walking forward in a ruined palace hall, a file of evidence in his hand, torches",
      "camera": "push-in",
      "refs": [
@@ -1390,7 +1390,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसने कामिनी को एक कागज़ दिखाया। बच्ची के इलाज के पैसे विक्रम ने भेजे थे। पर वो पैसा बीच में तारा के पिता ने खा लिया था।",
+     "narration": "उसने कामिनी के सामने एक पुराना बैंक का कागज़ रखा। 'पापा ने पैसे भेजे थे, माँ। हर महीने। पर बीच में तारा के बाप ने सब खा लिया।'",
      "image_prompt": "a man showing an old bank paper to a shocked woman on a throne",
      "camera": "push-in",
      "refs": [
@@ -1400,7 +1400,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "कामिनी की सारी नफ़रत, एक झूठ पर टिकी थी। वो सिंहासन से उतरी, और सावित्री के बंधन खोल दिए।",
+     "narration": "कामिनी काँपने लगी। बीस साल की नफ़रत, एक झूठ पर खड़ी थी। वो सिंहासन से उतरी, और अपने हाथों से सावित्री की रस्सियाँ खोल दीं।",
      "image_prompt": "a broken woman untying an old woman from a pillar, torchlight, tears",
      "camera": "push-in",
      "refs": [
@@ -1409,7 +1409,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "कामिनी ने खुद पुलिस को फ़ोन किया। बोली, अब मैं जेल से भागूँगी नहीं। अपनी बेटी से माफ़ी माँगने का यही एक रास्ता है।",
+     "narration": "सुबह की पहली रोशनी में कामिनी ने खुद पुलिस को बुलाया। 'इस बार भागूँगी नहीं। मेरी मीनू से माफ़ी माँगने का, यही एक रास्ता है।'",
      "image_prompt": "a woman in a red saree surrendering calmly to police at a palace gate at dawn",
      "camera": "push-in",
      "refs": [
@@ -1418,7 +1418,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "कुछ महीने बाद मल्होत्रा हवेली में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
+     "narration": "कुछ महीने बाद, मल्होत्रा हवेली के आँगन में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
      "image_prompt": "a happy couple holding a newborn baby girl in a sunlit haveli courtyard, family around them",
      "camera": "drone-in",
      "refs": [
@@ -1428,7 +1428,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "समर ने अपनी भांजी को गोद में लिया। विक्रम और सावित्री साथ बैठे थे। बरसों बाद, ये घर सच में घर लगा।",
+     "narration": "समर ने अपनी भांजी को गोद में लिया। बगल में विक्रम और सावित्री, एक साथ। बरसों बाद, ये हवेली सिर्फ़ महल नहीं, घर लगी।",
      "image_prompt": "an uncle holding a baby with an old couple smiling beside him, marigold decorations",
      "camera": "push-in",
      "refs": [
@@ -1438,7 +1438,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "रात को छत पर राघव ने अनन्या का हाथ थामा। बोला, नौकर बनकर आया था, बदला लेने। पर तुमने मुझे परिवार दे दिया, मालकिन। अनन्या मुस्कुराई। बोली, और तुमने मुझे मेरी माँ लौटा दी, मेरे ड्राइवर साहब।",
+     "narration": "रात को छत पर राघव ने अनन्या का हाथ थामा। 'नौकर बनकर आया था, बदला लेने। तुमने मुझे परिवार दे दिया, मालकिन।' अनन्या मुस्कुराई। 'और तुमने मुझे मेरी माँ लौटा दी, मेरे ड्राइवर साहब।' आसमान में आतिशबाज़ी फूटी।",
      "image_prompt": "a romantic couple on a moonlit haveli terrace over the Udaipur lake, fireworks in the sky",
      "camera": "zoom-out",
      "refs": [

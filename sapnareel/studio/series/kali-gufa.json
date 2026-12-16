@@ -615,7 +615,7 @@
    "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
    "scenes": [
     {
-     "narration": "सुबह मुन्नी को कुछ याद नहीं था। पर गौरी उसी दिन हरि काका के पास पहुँची, मुन्नी का चित्र लेकर।",
+     "narration": "सुबह मुन्नी को कुछ याद नहीं था। उसने हँसकर दूध पिया, और स्कूल चली गई। पर गौरी के हाथ में अब भी वो चित्र था। काला पत्थर, सोने की आँखें। वो सीधे हरि काका की झोपड़ी पहुँची।",
      "image_prompt": "a young woman showing a child's drawing to an old forest guard outside his wooden hut",
      "camera": "push-in",
      "refs": [
@@ -624,7 +624,7 @@
      ]
     },
     {
-     "narration": "चित्र देखते ही हरि काका बैठ गए। 'ये काला भैरो है, बेटी। खदान का देवता। सौ साल पहले अंग्रेज़ों ने उसे खदान की गहराई में पाया था।'",
+     "narration": "चित्र देखते ही हरि काका की लाठी हाथ से छूट गई। 'ये काला भैरो है, बेटी। खदान का देवता। सौ साल पहले अंग्रेज़ों ने इसे खदान की सबसे गहरी सुरंग में पाया था।'",
      "image_prompt": "an old guard sitting down in shock, a faded colonial-era photograph of a mine on his wall",
      "camera": "push-in",
      "refs": [
@@ -633,14 +633,14 @@
      "mood": "dar"
     },
     {
-     "narration": "'जिस दिन उसकी मूर्ति निकली, उसी रात पहला बच्चा गायब हुआ। फिर हर सात साल। प्रधान ने बलि शुरू नहीं की थी, उसके दादा ने की थी।'",
+     "narration": "'जिस दिन मूर्ति बाहर निकली, उसी रात गाँव का पहला बच्चा गायब हुआ। फिर हर सात साल, अमावस को। प्रधान ने बलि शुरू नहीं की थी, बेटी। उसके दादा ने की थी।'",
      "image_prompt": "a sepia flashback of British miners lifting a black stone idol out of a mine with lanterns",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "'तो प्रधान बस... उसका नौकर था?' हरि काका ने सिर हिलाया। 'और अब उसका बेटा है।'",
+     "narration": "गौरी की आवाज़ धीमी थी। 'तो प्रधान बस उसका नौकर था?' दीये की लौ काँपी। हरि काका ने सिर हिलाया। 'हाँ। और अब, उसका बेटा है।'",
      "image_prompt": "the young woman and the old guard in a dark hut, a single oil lamp between them",
      "camera": "push-in",
      "refs": [
@@ -650,7 +650,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उस रात हरि काका ने कहा, 'मैं खदान में जाकर देखूँगा, मूर्ति अब भी है या नहीं।' गौरी ने रोका, पर वो नहीं माने।",
+     "narration": "उस रात हरि काका ने अपनी पुरानी लालटेन उठाई। 'मैं खदान में जाकर देखूँगा, मूर्ति अब भी है या नहीं।' गौरी ने हाथ पकड़ा। 'काका, मत जाइए।' वो मुस्कुराए। 'बीस साल चुप रहा। अब और नहीं।'",
      "image_prompt": "an old guard with a lantern walking toward a dark mine entrance in pine forest at night",
      "camera": "push-in",
      "refs": [
@@ -659,7 +659,7 @@
      "mood": "dar"
     },
     {
-     "narration": "सुबह गाँव वालों ने उन्हें गुफा के मुहाने पर पाया। बैठे हुए, बिल्कुल जमे हुए। जैसे बर्फ़ बन गए हों।",
+     "narration": "सुबह गाँव वालों ने उन्हें गुफा के मुहाने पर पाया। पत्थर पर बैठे हुए। बिल्कुल जमे हुए। भौंहों पर बर्फ़, जबकि रात भर बर्फ़ गिरी ही नहीं थी।",
      "image_prompt": "an old man frozen sitting at a cave mouth at dawn, frost on his eyebrows, villagers gathering",
      "camera": "push-in",
      "refs": [
@@ -668,7 +668,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उनकी आँखें सफ़ेद थीं। और मुट्ठी में एक सोने का टुकड़ा था, जिस पर किसी बच्चे के दाँतों के निशान थे।",
+     "narration": "उनकी आँखें दूध जैसी सफ़ेद थीं। और जमी हुई मुट्ठी में, सोने का एक टुकड़ा था। उस पर छोटे-छोटे दाँतों के निशान थे। किसी बच्चे के दाँत।",
      "image_prompt": "close-up of a frozen old hand clutching a gold nugget with tiny bite marks",
      "camera": "push-in",
      "refs": [],
@@ -682,7 +682,7 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "हरि काका की चिता जली। गौरी रोई नहीं। उसके अंदर सिर्फ़ ग़ुस्सा था।",
+     "narration": "हरि काका की चिता जली। पूरा गाँव रोया। सिर्फ़ गौरी नहीं रोई। उसकी आँखों में आँसू नहीं, आग थी।",
      "image_prompt": "a cremation pyre on a hillside at dusk, a young woman standing still with burning eyes",
      "camera": "push-in",
      "refs": [
@@ -691,7 +691,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "उस रात जंगल के किनारे एक छोटी रोशनी दिखी। जुगनू जैसी। गौरी उसके पीछे गई। वो छोटू था।",
+     "narration": "उस रात जंगल के किनारे, देवदार के बीच, एक छोटी सी रोशनी टिमटिमाई। जुगनू जैसी। फिर वो मुड़ी, और गौरी ने लाल स्वेटर देखा। 'छोटू?'",
      "image_prompt": "a small glowing child spirit in a red sweater at the edge of a pine forest at night, a woman following",
      "camera": "push-in",
      "refs": [
@@ -701,7 +701,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "छोटू डरा हुआ था। 'दीदी, अम्मा नहीं आ सकतीं। काला भैरो जाग गया है। उसने अम्मा को बाँध लिया है।'",
+     "narration": "छोटू की रोशनी काँप रही थी। 'दीदी, अम्मा नहीं आ सकतीं। काला भैरो जाग गया है। उसने अम्मा को ज़ंजीरों में बाँध दिया है।'",
      "image_prompt": "a frightened glowing boy spirit whispering to a kneeling woman in dark woods",
      "camera": "push-in",
      "refs": [
@@ -711,7 +711,7 @@
      "mood": "dar"
     },
     {
-     "narration": "'अमावस से पहले मुन्नी को गाँव से दूर ले जाओ। वो उसे चाहता है, क्योंकि मुन्नी को उसने बचाते देखा था।' और रोशनी बुझ गई।",
+     "narration": "'अमावस से पहले मुन्नी को गाँव से दूर ले जाओ। वो उसे चाहता है, क्योंकि मुन्नी ने उसे अम्मा के साथ देखा था।' और गौरी के हाथ बढ़ाते ही, रोशनी बुझ गई।",
      "image_prompt": "a glowing child fading into darkness among pine trees, a woman reaching out",
      "camera": "push-in",
      "refs": [
@@ -720,7 +720,7 @@
      "mood": "dar"
     },
     {
-     "narration": "घर लौटकर गौरी ने हाथ-मुँह धोया। शीशे में देखा। उसका चेहरा थका हुआ था।",
+     "narration": "घर लौटकर गौरी ने ठंडे पानी से मुँह धोया। लालटेन की पीली रोशनी में शीशे में देखा। थका हुआ चेहरा। लाल आँखें।",
      "image_prompt": "a young woman washing her face at a small mirror in a wooden house, lantern light",
      "camera": "push-in",
      "refs": [
@@ -728,7 +728,7 @@
      ]
     },
     {
-     "narration": "फिर शीशे वाली गौरी मुस्कुराई। असली गौरी नहीं मुस्कुरा रही थी।",
+     "narration": "फिर शीशे वाली गौरी मुस्कुराई। असली गौरी के होंठ बंद थे। उसकी साँस गले में अटक गई।",
      "image_prompt": "a mirror reflection of the woman smiling eerily while the real woman stares in horror",
      "camera": "push-in",
      "refs": [
@@ -737,7 +737,7 @@
      "mood": "dar"
     },
     {
-     "narration": "शीशे वाली गौरी ने होंठ हिलाए। 'तेरी माँ ने मुझसे बच्चे छीने। अब मैं तेरी गोद से छीनूँगा।' और शीशा बीच से चटक गया।",
+     "narration": "शीशे वाली गौरी के होंठ हिले। एक बूढ़े आदमी की आवाज़। 'तेरी माँ ने मुझसे बच्चे छीने। अब मैं तेरी गोद से छीनूँगा।' और शीशा बीच से चटक गया।",
      "image_prompt": "a mirror cracking down the middle, a woman stumbling back, lantern swinging",
      "camera": "push-in",
      "refs": [
@@ -753,7 +753,7 @@
    "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
    "scenes": [
     {
-     "narration": "गौरी देहरादून जेल पहुँची। गजेंद्र नेगी अब बूढ़ा और बीमार था। पर उसकी आँखें अब भी ठंडी थीं।",
+     "narration": "देहरादून जेल का मुलाक़ात कमरा। शीशे के उस पार गजेंद्र नेगी। बूढ़ा, बीमार, खाँसता हुआ। पर काली टोपी के नीचे आँखें वैसी ही ठंडी।",
      "image_prompt": "an old sick man in a prison visiting room with a black Pahadi cap, cold eyes, the heroine across",
      "camera": "push-in",
      "refs": [
@@ -762,7 +762,7 @@
      ]
     },
     {
-     "narration": "'मैंने कोई ख़ुशी से बलि नहीं दी, मास्टरनी। जिस साल बलि नहीं होती थी, खदान में मज़दूर मरते थे। बीस, तीस, पचास।'",
+     "narration": "'मैंने कोई ख़ुशी से बलि नहीं दी, मास्टरनी।' उसकी आवाज़ खोखली थी। 'जिस साल बलि नहीं होती, उस साल खदान में मज़दूर मरते थे। बीस, तीस, पचास। मैं चुनता था। एक बच्चा, या पचास बाप।'",
      "image_prompt": "the old prisoner leaning forward, haunted, prison bars casting shadows on his face",
      "camera": "push-in",
      "refs": [
@@ -771,14 +771,14 @@
      "mood": "dar"
     },
     {
-     "narration": "'वो चुनता है। पहले मेरे दादा को चुना, फिर पिता को, फिर मुझे। अब उसने देवेंद्र को चुन लिया है।'",
+     "narration": "'वो ख़ुद चुनता है। पहले मेरे दादा को चुना। फिर मेरे बाप को। फिर मुझे। और अब,' उसने गौरी की आँखों में देखा, 'उसने देवेंद्र को चुन लिया है।'",
      "image_prompt": "a sepia flashback of three generations of village heads bowing before a black idol in a mine",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "'उसे कैसे रोकें?' गजेंद्र ने धीरे से कहा, 'सोना। उसका सोना उसे लौटा दो। पर कोई लौटाता नहीं।'",
+     "narration": "'उसे रोकें कैसे?' गजेंद्र शीशे के पास झुका। 'सोना। उसका सोना उसे लौटा दो। सारा। पर आज तक किसी ने नहीं लौटाया। लालच, भैरो से भी बड़ा देवता है।'",
      "image_prompt": "the old man whispering through the prison glass, the heroine leaning close",
      "camera": "push-in",
      "refs": [
@@ -787,7 +787,7 @@
      ]
     },
     {
-     "narration": "गौरी बाहर निकली तो पीछे से चीख़ें आईं। गजेंद्र ज़मीन पर गिरा पड़ा था, साँस टूटती हुई।",
+     "narration": "गौरी उठकर बाहर चली। तभी पीछे से कुर्सी गिरने की आवाज़। पहरेदारों की चीख़। गजेंद्र फ़र्श पर तड़प रहा था। साँस टूट रही थी।",
      "image_prompt": "guards rushing to an old man collapsed on a prison floor, the heroine turning back",
      "camera": "push-in",
      "refs": [
@@ -796,7 +796,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसकी आख़िरी साँस के साथ उसके मुँह से सिर्फ़ एक शब्द निकला। 'मुन्नी।'",
+     "narration": "उसकी आँखें सफ़ेद हो चुकी थीं। होंठ काँपे, और एक आख़िरी शब्द निकला। 'मुन्नी।'",
      "image_prompt": "close-up of a dying old man's lips, his eyes white",
      "camera": "push-in",
      "refs": [
@@ -805,7 +805,7 @@
      "mood": "dar"
     },
     {
-     "narration": "ठीक उसी पल, धुंगा गाँव में, सोती हुई मुन्नी ने आँखें खोलीं। पूरी तरह काली।",
+     "narration": "ठीक उसी पल, पहाड़ों में धुंगा गाँव। अँधेरे कमरे में सोती हुई मुन्नी ने आँखें खोलीं। पूरी तरह काली। बिना सफ़ेदी के।",
      "image_prompt": "a little girl in a dark village bedroom opening completely black eyes, moonlight",
      "camera": "push-in",
      "refs": [
@@ -821,7 +821,7 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "गौरी रात भर गाड़ी चलाकर लौटी। मुन्नी अपने बिस्तर पर थी, सोती हुई, सामान्य। माँ ने कहा, कुछ नहीं हुआ।",
+     "narration": "गौरी रात भर पहाड़ी सड़क पर गाड़ी दौड़ाती रही। सुबह मुन्नी के घर का दरवाज़ा धकेला। मुन्नी बिस्तर पर सो रही थी। शांत। सामान्य। माँ ने कहा, 'कुछ नहीं हुआ, मास्टरनी जी।'",
      "image_prompt": "a woman rushing into a village home at dawn, a little girl peacefully asleep",
      "camera": "push-in",
      "refs": [
@@ -830,14 +830,14 @@
      ]
     },
     {
-     "narration": "पर उस रात गाँव के तीन बच्चे गायब हो गए। बिना आहट, बिना निशान। बस हर बिस्तर पर गीली मिट्टी थी।",
+     "narration": "पर उसी रात गाँव के तीन बच्चे गायब हो गए। कोई आहट नहीं। कोई चीख़ नहीं। बस तीनों बिस्तरों पर गीली, ठंडी मिट्टी।",
      "image_prompt": "three empty children's beds with wet earth on the sheets, a weeping mother, lanterns",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "गाँव वालों ने देवेंद्र को घेर लिया। देवेंद्र ने गौरी की तरफ़ उँगली उठाई। 'ये मास्टरनी गुफा में जाती है। इसकी माँ डायन थी। बच्चे इसने ले लिए।'",
+     "narration": "चौक पर गाँव इकट्ठा हुआ। मशालें, ग़ुस्सा, आँसू। देवेंद्र ने भीड़ के बीच से उँगली उठाई। 'ये मास्टरनी रात को गुफा में जाती है। इसकी माँ डायन थी। बच्चे, इसने लिए हैं!'",
      "image_prompt": "an angry village crowd with torches, the slick man pointing at the young teacher",
      "camera": "push-in",
      "refs": [
@@ -847,7 +847,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "भीड़ गौरी की तरफ़ बढ़ी। तभी मुन्नी उनके बीच आ खड़ी हुई। 'दीदी ने नहीं लिए। मैंने देखा, वो लोग खदान की तरफ़ गए।'",
+     "narration": "भीड़ गौरी की तरफ़ बढ़ी। तभी एक छोटी सी लड़की बीच में आकर खड़ी हो गई। लाल रिबन, फैले हुए हाथ। 'दीदी ने नहीं लिए! मैंने देखा था, वो लोग खदान की तरफ़ गए।'",
      "image_prompt": "a small girl with a red ribbon standing between an angry crowd and her teacher, arms spread",
      "camera": "push-in",
      "refs": [
@@ -857,7 +857,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "'कौन लोग?' मुन्नी ने देवेंद्र की तरफ़ देखा। और मुस्कुराई। वो मुस्कान बच्चे की नहीं थी।",
+     "narration": "'कौन लोग, मुन्नी?' मुन्नी धीरे से देवेंद्र की तरफ़ मुड़ी। और मुस्कुराई। वो मुस्कान, किसी सात साल की बच्ची की नहीं थी।",
      "image_prompt": "the little girl smiling eerily at the slick man, torchlight, villagers stepping back",
      "camera": "push-in",
      "refs": [
@@ -867,7 +867,7 @@
      "mood": "dar"
     },
     {
-     "narration": "देवेंद्र का चेहरा पीला पड़ गया। वो पीछे हटा, और अपनी गाड़ी में बैठकर खदान की तरफ़ चला गया।",
+     "narration": "देवेंद्र का चेहरा पीला पड़ गया। वो दो क़दम पीछे हटा, अपनी काली गाड़ी में बैठा, और धुंध को चीरता हुआ खदान की तरफ़ निकल गया।",
      "image_prompt": "the slick man retreating to a black SUV, headlights cutting through fog toward the mine",
      "camera": "push-in",
      "refs": [
@@ -876,7 +876,7 @@
      "mood": "dar"
     },
     {
-     "narration": "गौरी ने मुन्नी का हाथ पकड़ा। मुन्नी का हाथ बर्फ़ जैसा ठंडा था। और वो धीरे से गुनगुना रही थी, वही लोरी, पर उल्टी।",
+     "narration": "गौरी ने मुन्नी का हाथ पकड़ा। हाथ बर्फ़ जैसा ठंडा था। उसकी अपनी उँगलियों पर पाला जमने लगा। और मुन्नी धीरे-धीरे गुनगुना रही थी। वही लोरी। पर उल्टी।",
      "image_prompt": "a woman holding an ice-cold little hand, frost forming on her fingers, dark village lane",
      "camera": "push-in",
      "refs": [
@@ -893,7 +893,7 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "आधी रात, गौरी खदान में घुसी। पुरानी पटरियाँ, टूटे लालटेन, और दीवारों से टपकता पानी।",
+     "narration": "आधी रात। गौरी टॉर्च लेकर खदान में घुसी। जंग लगी पटरियाँ, टूटी लालटेनें, और छत से टपकता पानी। टप। टप। टप। जैसे कोई गिनती गिन रहा हो।",
      "image_prompt": "an old abandoned mine tunnel with rusted rails and broken lanterns, a woman with a torch entering",
      "camera": "push-in",
      "refs": [
@@ -902,7 +902,7 @@
      "mood": "dar"
     },
     {
-     "narration": "खदान के अंत में एक दीवार थी। पर उस पर पंजों के निशान थे, अंदर की तरफ़ से। गौरी ने धक्का दिया। दीवार एक दरवाज़ा थी।",
+     "narration": "खदान के आख़िरी छोर पर एक दीवार। उस पर पंजों के गहरे निशान। अंदर की तरफ़ से। गौरी ने हाथ रखा। ठंडा पत्थर। उसने धक्का दिया, और दीवार, दरवाज़े की तरह, चरमराकर खुल गई।",
      "image_prompt": "a stone wall in a mine with claw marks, a hidden door creaking open into darkness",
      "camera": "push-in",
      "refs": [
@@ -911,21 +911,21 @@
      "mood": "dar"
     },
     {
-     "narration": "अंदर एक विशाल गुफा थी, सोने की नसों से चमकती। और वहाँ, तीनों बच्चे, पत्थर पर नंगे हाथों से खुदाई कर रहे थे। आँखें बंद, जैसे सपने में हों।",
+     "narration": "अंदर एक विशाल गुफा थी। दीवारों में सोने की नसें, जैसे कोई ज़िंदा चीज़ साँस ले रही हो। और बीच में, तीनों बच्चे। आँखें बंद, नंगे हाथों से पत्थर खोदते हुए। उँगलियों से ख़ून बह रहा था। पर वो रुक नहीं रहे थे।",
      "image_prompt": "a vast cavern glowing with veins of gold, three entranced children digging with bare bleeding hands",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "बीच में एक काली पत्थर की मूर्ति थी। सोने की आँखें। वही, जो मुन्नी ने बनाई थी।",
+     "narration": "गुफा के बीच, छत तक ऊँची, एक काली मूर्ति। और उसकी आँखें। सोने की। धधकती हुई। बिल्कुल वैसी, जैसी मुन्नी ने बनाई थी।",
      "image_prompt": "a towering black stone idol with glowing golden eyes in the centre of a gold cavern",
      "camera": "tilt-up",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "और मूर्ति के पैरों में, काली ज़ंजीरों से बँधी, एक धुंधली औरत थी। खुले बाल, उदास आँखें। माँ।",
+     "narration": "और मूर्ति के पैरों में, काली ज़ंजीरों में जकड़ी, एक धुँधली औरत। खुले बाल। उदास आँखें। गौरी के होंठों से बस एक शब्द निकला। 'माँ।'",
      "image_prompt": "a faint glowing woman ghost chained with black chains at the feet of the idol, long loose hair",
      "camera": "push-in",
      "refs": [
@@ -934,7 +934,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "शारदा ने आँखें उठाईं। 'गौरी, भाग जा! ये तेरे लिए जाल है!'",
+     "narration": "शारदा ने सिर उठाया। उसकी आवाज़ गुफा में गूँजी। 'गौरी! भाग जा! ये तेरे लिए बिछाया गया जाल है!'",
      "image_prompt": "the chained ghost mother crying out in warning, her daughter frozen at the cavern edge",
      "camera": "push-in",
      "refs": [
@@ -944,7 +944,7 @@
      "mood": "dar"
     },
     {
-     "narration": "पीछे दरवाज़ा बंद हो गया। और अँधेरे से देवेंद्र की आवाज़ आई। 'स्वागत है, मास्टरनी। भैरो को आख़िरकार शारदा का ख़ून मिलेगा।'",
+     "narration": "पीछे पत्थर का दरवाज़ा धड़ाम से बंद हुआ। अँधेरे से एक लालटेन की रोशनी आगे आई, और उसके पीछे एक मुस्कुराता चेहरा। 'स्वागत है, मास्टरनी। आज भैरो को आख़िरकार, शारदा का ख़ून मिलेगा।'",
      "image_prompt": "a hidden door slamming shut, the slick man stepping out of darkness with a lantern, smiling",
      "camera": "push-in",
      "refs": [
@@ -961,7 +961,7 @@
    "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
    "scenes": [
     {
-     "narration": "देवेंद्र के आदमियों ने गौरी को पकड़ लिया। देवेंद्र बोला, 'बीस साल तेरी माँ ने भैरो को भूखा रखा। हर बच्चे को बचाया। इसीलिए उसे बाँधा गया।'",
+     "narration": "देवेंद्र के आदमियों ने गौरी की बाँहें जकड़ लीं। देवेंद्र आराम से टहलता हुआ आया। 'बीस साल तेरी माँ ने भैरो को भूखा रखा। हर बच्चे को बचाया। इसीलिए उसे बाँधा गया।'",
      "image_prompt": "men in black jackets holding the heroine, the slick man explaining in the golden cavern",
      "camera": "push-in",
      "refs": [
@@ -971,7 +971,7 @@
      "mood": "dar"
     },
     {
-     "narration": "'पर बँधी आत्मा उसे ताक़त नहीं देती। उसे चाहिए शारदा का ज़िंदा ख़ून। तू।'",
+     "narration": "उसने एक पुराना, घुमावदार चाकू निकाला। सोने की रोशनी उसकी धार पर चमकी। 'पर बँधी आत्मा उसे ताक़त नहीं देती। उसे चाहिए शारदा का ज़िंदा ख़ून। यानी, तू।'",
      "image_prompt": "the slick man raising an old ritual knife, golden light on his face",
      "camera": "push-in",
      "refs": [
@@ -980,7 +980,7 @@
      "mood": "dar"
     },
     {
-     "narration": "शारदा ज़ंजीरों में तड़पी। 'मेरी बच्ची को छोड़ दो! मुझे ले लो!' भैरो की सोने की आँखें और तेज़ चमकीं।",
+     "narration": "ज़ंजीरों में शारदा तड़पीं। 'मेरी बच्ची को छोड़ दो! मुझे ले लो!' और जवाब में, भैरो की सोने की आँखें और तेज़ धधक उठीं। जैसे वो हँस रहा हो।",
      "image_prompt": "the chained ghost mother struggling, the idol's golden eyes blazing brighter",
      "camera": "push-in",
      "refs": [
@@ -989,7 +989,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "गौरी ने माँ की तरफ़ देखा। बोली, 'माँ, बीस साल तुम अकेली लड़ीं। अब मैं हूँ।'",
+     "narration": "गौरी ने माँ की तरफ़ देखा। बाँहें जकड़ी थीं, पर आवाज़ आज़ाद। 'माँ, बीस साल तुम अकेली लड़ीं। अब मैं हूँ।'",
      "image_prompt": "the heroine held by men, looking with fierce love at her chained ghost mother",
      "camera": "push-in",
      "refs": [
@@ -999,7 +999,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "शारदा ने फुसफुसाया, 'सुन, उसे सिर्फ़ एक चीज़ रोक सकती है। जो सोना उससे लिया गया, वो सब लौटाना होगा। पूरे गाँव का।'",
+     "narration": "शारदा ने फुसफुसाया, इतने धीरे कि सिर्फ़ गौरी सुन पाई। 'सुन, उसे सिर्फ़ एक चीज़ रोक सकती है। जो सोना उससे लिया गया, वो सब लौटाना होगा। पूरे गाँव का।'",
      "image_prompt": "the ghost mother whispering urgently, her chains glowing",
      "camera": "push-in",
      "refs": [
@@ -1007,7 +1007,7 @@
      ]
     },
     {
-     "narration": "देवेंद्र हँसा। 'पूरा गाँव इसी सोने पर पला है। कोई नहीं लौटाएगा।' उसने गौरी को घसीटकर गुफा से बाहर ले जाने का इशारा किया।",
+     "narration": "देवेंद्र ठहाका मारकर हँसा। 'पूरा गाँव इसी सोने पर पला है। कोई अपनी चूड़ी तक नहीं लौटाएगा।' उसने इशारा किया। आदमी गौरी को घसीटकर ले जाने लगे।",
      "image_prompt": "the slick man laughing, men dragging the heroine away from the idol",
      "camera": "push-in",
      "refs": [
@@ -1017,7 +1017,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "'अमावस में तीन दिन हैं। तब तक इसे बंद रखो। और बच्चों को खोदने दो।'",
+     "narration": "'अमावस में तीन दिन हैं। तब तक इसे बंद रखो।' लकड़ी की कोठरी का दरवाज़ा गौरी के मुँह पर बंद हुआ। और दरारों से, सोने की रोशनी में, बच्चों के खोदने की आवाज़ आती रही। ठक। ठक। ठक।",
      "image_prompt": "a wooden cell door in the mine closing on the heroine, children digging in the golden glow beyond",
      "camera": "push-in",
      "refs": [
@@ -1033,7 +1033,7 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "गाँव में मुन्नी अब दिन में भी अजीब हो गई थी। वो किसी से बात नहीं करती। बस रात को खदान की तरफ़ देखती रहती।",
+     "narration": "गाँव में मुन्नी अब दिन में भी चुप रहने लगी थी। किसी से बात नहीं करती। बस शाम को बरामदे में बैठकर, दूर खदान की तरफ़ घूरती रहती। औरतें फुसफुसातीं, 'डायन की छाया पड़ गई है।'",
      "image_prompt": "a little girl sitting on a wooden porch at dusk staring at a distant mine, villagers whispering",
      "camera": "push-in",
      "refs": [
@@ -1042,7 +1042,7 @@
      "mood": "dar"
     },
     {
-     "narration": "पर उसके अंदर, कहीं बहुत गहरे, असली मुन्नी अब भी थी। और वो दीदी की लोरी याद कर रही थी।",
+     "narration": "पर मुन्नी के अंदर, बहुत गहरे, एक अँधेरे में, असली मुन्नी अब भी थी। सिकुड़ी हुई, डरी हुई। पर उसकी मुट्ठी में रोशनी का एक धागा था। दीदी की लोरी।",
      "image_prompt": "a dreamlike dark void with a tiny little girl curled up, holding a glowing thread of light",
      "camera": "push-in",
      "refs": [
@@ -1051,7 +1051,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "उसी रात छोटू की रोशनी मुन्नी की खिड़की पर आई। 'मुन्नी, लड़ो। दीदी को तुम्हारी ज़रूरत है।'",
+     "narration": "उस रात खिड़की पर एक छोटी रोशनी आई। लाल स्वेटर। 'मुन्नी, लड़ो। दीदी को तुम्हारी ज़रूरत है। सिर्फ़ तुम जानती हो, वो कहाँ हैं।'",
      "image_prompt": "a glowing boy spirit at a village window at night, a little girl inside",
      "camera": "push-in",
      "refs": [
@@ -1061,7 +1061,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "मुन्नी ने सिर पकड़ लिया। उसके मुँह से दो आवाज़ें निकलीं, एक बूढ़े आदमी की, एक बच्ची की।",
+     "narration": "मुन्नी ने सिर पकड़ लिया। उसके मुँह से दो आवाज़ें निकलीं। एक बूढ़े आदमी की, भारी। एक छोटी बच्ची की, रोती हुई। खिड़की के शीशे पर पाला जमने लगा।",
      "image_prompt": "a little girl clutching her head, half her face shadowed, frost spreading on the window",
      "camera": "push-in",
      "refs": [
@@ -1070,7 +1070,7 @@
      "mood": "dar"
     },
     {
-     "narration": "फिर बच्ची की आवाज़ जीत गई। मुन्नी ने आँखें खोलीं, साफ़, भूरी। और फुसफुसाई, 'मुझे पता है दीदी कहाँ है।'",
+     "narration": "और फिर बच्ची की आवाज़ जीत गई। मुन्नी ने आँखें खोलीं। साफ़, भूरी, अपनी। उसने काँपते होंठों से कहा, 'मुझे पता है दीदी कहाँ हैं।'",
      "image_prompt": "a little girl opening clear brown eyes, determined, the glowing boy beside her",
      "camera": "push-in",
      "refs": [
@@ -1080,7 +1080,7 @@
      "mood": "khushi"
     },
     {
-     "narration": "वो चुपके से घर से निकली। हाथ में एक लालटेन, और गले में दीदी का दिया शॉल।",
+     "narration": "वो चुपके से घर से निकली। एक हाथ में लालटेन। गले में वो पुराना शॉल, जिस पर किनारे पर कढ़ा था, शारदा। धुंध में उसके छोटे क़दम गुम होते गए।",
      "image_prompt": "a little girl with a lantern and an old shawl slipping out into a misty village night",
      "camera": "pan-right",
      "refs": [
@@ -1089,7 +1089,7 @@
      "mood": "dar"
     },
     {
-     "narration": "पर गाँव के मोड़ पर देवेंद्र की गाड़ी खड़ी थी। हेडलाइट जलीं। 'कहाँ जा रही है, बिटिया?'",
+     "narration": "पर गाँव के आख़िरी मोड़ पर एक काली गाड़ी खड़ी थी। अचानक हेडलाइटें जलीं। अँधेरे से एक नरम, ठंडी आवाज़ आई। 'इतनी रात को कहाँ जा रही है, बिटिया?'",
      "image_prompt": "headlights blazing on a little girl with a lantern on a foggy mountain road, a man's silhouette",
      "camera": "push-in",
      "refs": [
@@ -1106,7 +1106,7 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "मुन्नी भागी, देवदार के बीच। देवेंद्र के आदमी पीछे। उसे एक पुराना रास्ता याद था, जो हरि काका ने दिखाया था।",
+     "narration": "मुन्नी भागी। देवदार के विशाल पेड़ों के बीच, पत्थरों पर, झाड़ियों में। पीछे टॉर्चें, गालियाँ। पर उसे एक पुराना रास्ता याद था। हरि काका ने एक बार दिखाया था। बकरियों वाला रास्ता।",
      "image_prompt": "a little girl running between giant deodar trees at night, torches chasing behind",
      "camera": "pan-left",
      "refs": [
@@ -1115,7 +1115,7 @@
      "mood": "dar"
     },
     {
-     "narration": "वो खदान के पिछले रास्ते से अंदर पहुँची। लकड़ी की कोठरी में गौरी बैठी थी, थकी, पर ज़िंदा।",
+     "narration": "रास्ता सीधा खदान के पिछले हिस्से में निकला। अँधेरी सुरंग। और उसके अंत में, लकड़ी की कोठरी। दरारों से झाँकती दो थकी आँखें। 'मुन्नी?'",
      "image_prompt": "a little girl reaching a wooden cell in a mine tunnel, the heroine inside looking up",
      "camera": "push-in",
      "refs": [
@@ -1125,7 +1125,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "मुन्नी ने हरि काका की पुरानी चाबी से ताला खोला। गौरी ने उसे गले लगा लिया।",
+     "narration": "मुन्नी ने शॉल की गाँठ से एक जंग लगी चाबी निकाली। हरि काका की। ताला खुला। गौरी बाहर आई, और मुन्नी को ऐसे सीने से लगाया, जैसे दुनिया की सबसे क़ीमती चीज़ हो।",
      "image_prompt": "a woman hugging a little girl tightly in a dark mine tunnel, an old key in the lock",
      "camera": "push-in",
      "refs": [
@@ -1135,7 +1135,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "पर गले लगते ही मुन्नी के अंदर से एक काली हवा निकली। और गौरी के अंदर समा गई।",
+     "narration": "पर जैसे ही दोनों ने एक-दूसरे को थामा, मुन्नी के मुँह से काली हवा निकली। धुएँ जैसी। और वो गौरी की साँसों में समा गई। गौरी हाँफी।",
      "image_prompt": "a black smoke-like shadow pouring from a child into a woman during a hug, both gasping",
      "camera": "push-in",
      "refs": [
@@ -1145,7 +1145,7 @@
      "mood": "dar"
     },
     {
-     "narration": "भैरो ने मुन्नी को छोड़ दिया था। क्योंकि उसे इससे बेहतर बर्तन मिल गया था। शारदा का ख़ून।",
+     "narration": "भैरो ने मुन्नी को छोड़ दिया था। क्योंकि उसे इससे बेहतर बर्तन मिल गया था। शारदा का ख़ून। गौरी ने आँखें झपकाईं। एक पल के लिए, उनमें सोना चमका।",
      "image_prompt": "the heroine's eyes turning gold for a moment, the little girl falling back in fear",
      "camera": "push-in",
      "refs": [
@@ -1154,7 +1154,7 @@
      "mood": "dar"
     },
     {
-     "narration": "गौरी उठी। उसकी चाल बदल गई थी। उसने मुन्नी का हाथ पकड़ा। बोली, 'चल मुन्नी, घर चलते हैं।' पर आवाज़ उसकी नहीं थी।",
+     "narration": "गौरी उठी। उसकी चाल बदल गई थी। धीमी, भारी। उसने मुन्नी का हाथ पकड़ा। 'चल मुन्नी, घर चलते हैं।' मुन्नी जम गई। ये आवाज़, दीदी की नहीं थी।",
      "image_prompt": "the possessed heroine walking with a frightened little girl down a mine tunnel, lantern light, golden eyes",
      "camera": "push-in",
      "refs": [
@@ -1164,7 +1164,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उस रात गाँव वालों ने देखा, मास्टरनी जंगल की तरफ़ जा रही थी, हाथ में लालटेन। और उसके पीछे, एक कतार में, गाँव के सारे बच्चे।",
+     "narration": "उसी रात गाँव की खिड़कियों से लोगों ने देखा। मास्टरनी लालटेन लिए जंगल की तरफ़ जा रही थी। और उसके पीछे, एक लंबी, चुप कतार में, गाँव के सारे बच्चे।",
      "image_prompt": "a woman with a lantern walking into a misty forest at night followed by a silent line of village children",
      "camera": "drone-in",
      "refs": [
@@ -1180,14 +1180,14 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "गाँव में हाहाकार मच गया। माएँ चीख़ रही थीं। 'डायन की बेटी भी डायन निकली!'",
+     "narration": "सुबह से पहले गाँव में हाहाकार मच गया। ख़ाली बिस्तर, चीख़ती माएँ। 'डायन की बेटी भी डायन निकली!' मर्दों ने कुल्हाड़ियाँ उठा लीं।",
      "image_prompt": "village mothers screaming in a torch-lit square, men grabbing axes and sticks",
      "camera": "push-in",
      "refs": [],
      "mood": "gussa"
     },
     {
-     "narration": "पर जंगल में, गौरी के अंदर, एक लड़ाई चल रही थी। भैरो बच्चों को खदान की तरफ़ खींच रहा था। और गौरी, पूरी ताक़त से, उन्हें मंदिर की तरफ़ मोड़ रही थी।",
+     "narration": "पर जंगल में, गौरी के अंदर, एक लड़ाई चल रही थी। भैरो बच्चों को खदान की तरफ़ खींच रहा था। और गौरी, अपनी आख़िरी ताक़त से, हर क़दम पर, उन्हें दूसरी तरफ़ मोड़ रही थी। पहाड़ी के पुराने देवी मंदिर की तरफ़।",
      "image_prompt": "a split image of a woman's face, one eye gold one eye brown, a forest fork with a mine and a temple",
      "camera": "push-in",
      "refs": [
@@ -1196,7 +1196,7 @@
      "mood": "dar"
     },
     {
-     "narration": "हर क़दम पर उसका शरीर काँपता। नाक से ख़ून बहता। पर उसने लालटेन नीचे नहीं की।",
+     "narration": "हर क़दम पर उसका शरीर काँपता। नाक से ख़ून बहता। घुटने लड़खड़ाते। पर उसने लालटेन नीचे नहीं की। बच्चों को रोशनी चाहिए थी।",
      "image_prompt": "the heroine trembling with blood from her nose, still holding a lantern high, children behind her",
      "camera": "push-in",
      "refs": [
@@ -1205,7 +1205,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "सुबह से पहले बच्चे पहाड़ी के पुराने देवी मंदिर में पहुँच गए। गौरी ने आख़िरी बच्चे को अंदर किया, और मंदिर की देहरी पर गिर पड़ी।",
+     "narration": "पौ फटने से ठीक पहले, आख़िरी बच्चा मंदिर की देहरी के अंदर गया। और गौरी, देहरी पर, बेहोश होकर गिर पड़ी।",
      "image_prompt": "children safe inside an old hill temple at dawn, the heroine collapsed on the threshold",
      "camera": "push-in",
      "refs": [
@@ -1214,14 +1214,14 @@
      "mood": "dukh"
     },
     {
-     "narration": "भैरो देहरी पार नहीं कर सकता था। गौरी के अंदर वो चीख़ा, ग़ुस्से से, दर्द से।",
+     "narration": "उसके अंदर भैरो चीख़ा। ग़ुस्से से, दर्द से। वो देहरी पार नहीं कर सकता था। मंदिर के फ़र्श पर रोशनी की एक लकीर थी, जो उसे जला रही थी।",
      "image_prompt": "a dark shadow screaming as it is stopped at a temple threshold by a glowing line of light",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
-     "narration": "पर तभी मंदिर के बाहर मशालें आईं। देवेंद्र के साथ पूरा गाँव। हाथों में कुल्हाड़ियाँ।",
+     "narration": "तभी नीचे से मशालें दिखीं। पूरा गाँव, कुल्हाड़ियों और लाठियों के साथ। और सबसे आगे, सफ़ेद कुर्ते में, देवेंद्र।",
      "image_prompt": "a mob with torches and axes surrounding a hill temple at dawn, the slick man leading",
      "camera": "push-in",
      "refs": [
@@ -1230,7 +1230,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "देवेंद्र बोला, 'देख लो! ये बच्चों को मंदिर में बलि देने लाई है! बीस साल पहले इसकी माँ के साथ जो हुआ, वही आज होगा!'",
+     "narration": "देवेंद्र चिल्लाया, 'देख लो! ये बच्चों को मंदिर में बलि देने लाई है! बीस साल पहले इसकी माँ के साथ जो हुआ था, आज वही होगा!' भीड़ ने कुल्हाड़ियाँ उठा लीं।",
      "image_prompt": "the slick man shouting and pointing at the collapsed heroine, the mob raising axes",
      "camera": "push-in",
      "refs": [
@@ -1247,7 +1247,7 @@
    "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
    "scenes": [
     {
-     "narration": "भीड़ आगे बढ़ी। तभी मंदिर के अंदर से मुन्नी निकली, और गौरी के सामने खड़ी हो गई। फिर उसके पीछे सारे बच्चे।",
+     "narration": "भीड़ आगे बढ़ी। तभी मंदिर के अंदर से मुन्नी निकली, और बेहोश गौरी के सामने खड़ी हो गई। फिर एक और बच्चा। फिर एक और। देखते-देखते सारे बच्चे, एक दीवार बनकर खड़े थे।",
      "image_prompt": "a little girl standing before the fallen heroine, then all the village children lining up behind her",
      "camera": "push-in",
      "refs": [
@@ -1257,7 +1257,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "'दीदी हमें बचाने लाई हैं! खदान में वो काला भैरो है, और उसका पुजारी ये है!' मुन्नी ने देवेंद्र की तरफ़ उँगली उठाई।",
+     "narration": "मुन्नी की छोटी आवाज़ पूरी पहाड़ी पर गूँजी। 'दीदी हमें बचाने लाई हैं! खदान में काला भैरो है! और उसका पुजारी,' उसने उँगली उठाई, 'ये है!'",
      "image_prompt": "the little girl pointing at the slick man, the crowd hesitating, torches flickering",
      "camera": "push-in",
      "refs": [
@@ -1267,7 +1267,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "भीड़ रुक गई। और तभी हवा ठंडी हो गई। मंदिर के ऊपर रोशनी उठी। शारदा। उसकी ज़ंजीरें टूटी हुई थीं।",
+     "narration": "भीड़ रुक गई। कुल्हाड़ियाँ हवा में ठिठक गईं। और अचानक, हवा ठंडी हो गई। मंदिर के ऊपर, सुबह के आसमान में, एक रोशनी उठी। शारदा। टूटी ज़ंजीरें उसके हाथों से गिर रही थीं।",
      "image_prompt": "a radiant ghost woman rising above a hill temple at dawn, broken chains falling, the crowd gasping",
      "camera": "tilt-up",
      "refs": [
@@ -1276,7 +1276,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसके साथ छोटू और वो सारे बच्चे, जो बरसों पहले गायब हुए थे। रोशनी के बच्चे। गाँव वालों ने अपने खोए बच्चों को पहचाना।",
+     "narration": "उसके साथ छोटू था। और उनके पीछे, रोशनी के दर्जनों बच्चे। वो सारे बच्चे, जो बरसों में गायब हुए थे। एक बूढ़ी औरत ने कुल्हाड़ी गिरा दी। 'मेरा... मेरा रमेश।'",
      "image_prompt": "glowing child spirits standing beside the ghost mother, villagers dropping their axes and weeping",
      "camera": "push-in",
      "refs": [
@@ -1286,7 +1286,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "शारदा बोलीं, 'डायन मैं नहीं थी। डायन वो सोना था, जिसके लालच में तुमने अपने बच्चे गँवाए।'",
+     "narration": "शारदा की आवाज़ हर दिल तक पहुँची। 'डायन मैं नहीं थी। डायन वो सोना था, जिसके लालच में तुमने अपने बच्चे गँवाए, और आँखें बंद रखीं।'",
      "image_prompt": "the ghost mother speaking to the kneeling crowd, golden dawn light behind her",
      "camera": "push-in",
      "refs": [
@@ -1295,7 +1295,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "गौरी ने आँखें खोलीं। आधी भूरी, आधी सोने की। बोली, 'माँ, उसे रोकने के लिए मुझे अंदर जाना होगा। सोने के कमरे में। अकेले।'",
+     "narration": "गौरी ने आँखें खोलीं। एक आँख भूरी। एक सोने की। वो लड़खड़ाकर उठी। 'माँ, उसे रोकने के लिए मुझे अंदर जाना होगा। सोने के कमरे में। अकेले।'",
      "image_prompt": "the heroine rising weakly, one brown eye one golden eye, looking at her ghost mother",
      "camera": "push-in",
      "refs": [
@@ -1305,7 +1305,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसके अंदर भैरो हँसा। 'जा, अंदर आ। तू भी अपनी माँ की तरह वहीं मरेगी।'",
+     "narration": "और गौरी के अंदर, भैरो धीरे से हँसा। 'हाँ, आ जा। अंदर आ जा। तू भी अपनी माँ की तरह, वहीं मरेगी।'",
      "image_prompt": "a dark distorted reflection of the heroine's face in a temple bell, laughing",
      "camera": "push-in",
      "refs": [
@@ -1321,7 +1321,7 @@
    "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
    "scenes": [
     {
-     "narration": "अमावस की रात। गौरी के पीछे पूरा गाँव था। हर घर से एक पोटली। सोने के गहने, सिक्के, ईंटें। सौ साल का सोना।",
+     "narration": "अमावस की रात। गौरी के पीछे पूरा गाँव था, मशालें लिए। और हर हाथ में एक पोटली। गहने, सिक्के, सोने की ईंटें, दहेज़ की चूड़ियाँ। सौ साल का सोना।",
      "image_prompt": "villagers carrying bundles of gold jewellery and coins in a torchlit line toward a mine at night",
      "camera": "drone-in",
      "refs": [
@@ -1329,7 +1329,7 @@
      ]
     },
     {
-     "narration": "सबने अपना सोना खदान के मुहाने पर रख दिया। देवेंद्र अकेला पीछे खड़ा था, अपनी सोने की चेन कसकर पकड़े।",
+     "narration": "एक-एक करके सबने अपनी पोटली खदान के मुहाने पर रख दी। ढेर ऊँचा होता गया। सिर्फ़ एक आदमी पीछे खड़ा था। अकेला। अपने गले की मोटी सोने की चेन, मुट्ठी में भींचे। देवेंद्र।",
      "image_prompt": "a pile of gold at a mine entrance, the slick man alone in the background clutching his gold chain",
      "camera": "push-in",
      "refs": [
@@ -1338,7 +1338,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "गौरी सोना लेकर अंदर गई। भैरो की मूर्ति की आँखें धधक रही थीं। गुफा हिल रही थी।",
+     "narration": "गौरी सोने से भरी गाड़ी धकेलती हुई अंदर गई। गुफा हिल रही थी। छत से पत्थर गिर रहे थे। और भैरो की आँखें, सूरज की तरह धधक रही थीं।",
      "image_prompt": "the heroine dragging a cart of gold into a glowing cavern, the idol's eyes blazing, rocks falling",
      "camera": "push-in",
      "refs": [
@@ -1347,7 +1347,7 @@
      "mood": "dar"
     },
     {
-     "narration": "उसने सोना मूर्ति के सामने के गड्ढे में डालना शुरू किया। हर मुट्ठी के साथ भैरो चीख़ता, और गौरी के अंदर से काली हवा निकलती।",
+     "narration": "मूर्ति के सामने एक गहरा, काला गड्ढा। गौरी ने पहली मुट्ठी सोना उसमें डाला। भैरो चीख़ा। और गौरी के मुँह से काली हवा का एक झोंका निकला। दूसरी मुट्ठी। तीसरी। हर मुट्ठी के साथ, वो थोड़ी और आज़ाद होती गई।",
      "image_prompt": "gold coins pouring into a dark pit before the idol, black smoke leaving the heroine's body",
      "camera": "push-in",
      "refs": [
@@ -1356,7 +1356,7 @@
      "mood": "dar"
     },
     {
-     "narration": "आख़िरी पोटली बची थी। तभी पीछे से किसी ने गौरी को धक्का दिया। देवेंद्र। 'ये सोना मेरा है!'",
+     "narration": "आख़िरी पोटली बची थी। तभी किसी ने पीछे से गौरी को धक्का दिया। वो पत्थरों पर गिरी। देवेंद्र, पोटली छाती से चिपकाए खड़ा था। 'ये सोना मेरा है! मेरे बाप-दादा का!'",
      "image_prompt": "the slick man shoving the heroine, grabbing the last bundle of gold in the shaking cavern",
      "camera": "push-in",
      "refs": [
@@ -1366,7 +1366,7 @@
      "mood": "gussa"
     },
     {
-     "narration": "भैरो की आँखें देवेंद्र की तरफ़ मुड़ीं। और ज़मीन से काली जड़ें निकलकर उसके पैरों से लिपट गईं।",
+     "narration": "भैरो की सोने की आँखें धीरे से देवेंद्र की तरफ़ मुड़ीं। और ज़मीन फटी। काली, मोटी जड़ें निकलीं, और साँपों की तरह देवेंद्र के पैरों से लिपट गईं। वो चीख़ा।",
      "image_prompt": "black roots erupting from the ground wrapping around the slick man's legs, his terrified face",
      "camera": "push-in",
      "refs": [
@@ -1375,7 +1375,7 @@
      "mood": "dar"
     },
     {
-     "narration": "गुफा की छत टूटने लगी। रास्ता बंद हो गया। और गौरी, अँधेरे में, अकेली रह गई।",
+     "narration": "तभी गुफा की छत टूटी। एक भयानक गड़गड़ाहट। बाहर का रास्ता पत्थरों से बंद हो गया। लालटेन टिमटिमाई, और बुझ गई। गौरी, अँधेरे में, अकेली रह गई।",
      "image_prompt": "a cavern ceiling collapsing, the exit sealed by rock, a woman alone in the dark with a dying lantern",
      "camera": "push-in",
      "refs": [
@@ -1391,7 +1391,7 @@
    "music": "emotional Indian score after horror, soft bansuri and sarangi, gentle strings, hopeful and heartbreaking, slow",
    "scenes": [
     {
-     "narration": "अँधेरा। धूल। गौरी की साँस टूट रही थी। तभी उसने एक धुन सुनी। वही लोरी। माँ की।",
+     "narration": "अँधेरा। धूल। सीने पर पत्थर का बोझ। गौरी की साँस टूट रही थी। तभी, बहुत दूर से, एक धुन आई। धीमी, मीठी। वही लोरी। माँ की।",
      "image_prompt": "a dusty dark collapsed cave, a faint warm glow appearing, a woman on the ground looking up",
      "camera": "push-in",
      "refs": [
@@ -1400,7 +1400,7 @@
      "mood": "dukh"
     },
     {
-     "narration": "शारदा रोशनी बनकर आई। उसके पीछे छोटू, और सारे रोशनी के बच्चे। उन्होंने मिलकर गिरती चट्टानों को थाम लिया।",
+     "narration": "अँधेरे में एक रोशनी खिली। शारदा। उसके पीछे छोटू। और फिर एक के बाद एक, रोशनी के सारे बच्चे। उन्होंने अपने छोटे-छोटे हाथ ऊपर उठाए, और गिरती चट्टानें, हवा में रुक गईं।",
      "image_prompt": "a radiant ghost mother and glowing children holding up falling rocks with their light",
      "camera": "tilt-up",
      "refs": [
@@ -1410,7 +1410,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "देवेंद्र ने आख़िरी पोटली गड्ढे में फेंक दी, रोते हुए। 'मुझे माफ़ करो!' भैरो की मूर्ति चटकी, और धूल बनकर बिखर गई।",
+     "narration": "जड़ों में जकड़े देवेंद्र ने रोते हुए आख़िरी पोटली गड्ढे में फेंक दी। अपनी चेन भी। 'मुझे माफ़ कर दो! मुझे माफ़ कर दो!' भैरो की मूर्ति पर दरार पड़ी। फिर एक और। और वो धूल बनकर बिखर गई।",
      "image_prompt": "the slick man throwing gold into a pit in tears, the black idol cracking and crumbling to dust",
      "camera": "push-in",
      "refs": [
@@ -1419,7 +1419,7 @@
      "mood": "dar"
     },
     {
-     "narration": "बच्चों ने एक रास्ता बनाया, रोशनी का। गौरी और देवेंद्र रेंगते हुए बाहर निकले, जहाँ पूरा गाँव इंतज़ार कर रहा था।",
+     "narration": "बच्चों ने पत्थरों के बीच रोशनी की एक सुरंग बनाई। गौरी और देवेंद्र रेंगते हुए बाहर निकले। सामने सुबह थी। और पूरा गाँव, बाँहें फैलाए।",
      "image_prompt": "a glowing tunnel of light in the rocks, two people crawling out of a mine into dawn, villagers rushing forward",
      "camera": "zoom-out",
      "refs": [
@@ -1429,7 +1429,7 @@
      "mood": "pyaar"
     },
     {
-     "narration": "शारदा ने गौरी के माथे को छुआ। 'अब मैं जा सकती हूँ, मेरी गौरी।' और छोटू ने आख़िरी बार कहा, 'दीदी, लोरी गाती रहना।'",
+     "narration": "शारदा ने गौरी के माथे को चूमा। ठंडा नहीं, गर्म। 'अब मैं जा सकती हूँ, मेरी गौरी।' और छोटू ने हाथ हिलाया। 'दीदी, लोरी गाती रहना। हम सुनेंगे।'",
      "image_prompt": "a glowing ghost mother kissing her daughter's forehead at sunrise, a glowing boy waving",
      "camera": "push-in",
      "refs": [
@@ -1440,14 +1440,14 @@
      "mood": "dukh"
     },
     {
-     "narration": "सारी रोशनियाँ सूरज की पहली किरण के साथ आसमान में घुल गईं। देवेंद्र ने खुद पुलिस को सब बता दिया। खदान हमेशा के लिए बंद कर दी गई।",
+     "narration": "सूरज की पहली किरण के साथ सारी रोशनियाँ आसमान में घुल गईं। देवेंद्र ने ख़ुद पुलिस को सब बताया। और उसी दिन, खदान का मुँह पत्थरों से हमेशा के लिए बंद कर दिया गया।",
      "image_prompt": "lights rising into a golden Himalayan sunrise, police and villagers sealing a mine entrance with stones",
      "camera": "drone-in",
      "refs": [],
      "mood": "khushi"
     },
     {
-     "narration": "अगले बसंत, खदान के ऊपर गाँव वालों ने देवदार के सौ पौधे लगाए, हर खोए बच्चे के नाम एक। और हर शाम, गौरी और मुन्नी उनके बीच बैठकर, वही लोरी गाते हैं।",
+     "narration": "अगले बसंत, खदान के ऊपर गाँव ने देवदार के सौ पौधे लगाए। हर खोए बच्चे के नाम एक। और हर शाम, जब सूरज डूबता है, गौरी और मुन्नी उनके बीच बैठकर वही लोरी गाते हैं। और कहते हैं, हवा जवाब में, हँसती है।",
      "image_prompt": "a teacher and a little girl with a red ribbon singing among young deodar saplings at sunset, mountains glowing",
      "camera": "zoom-out",
      "refs": [
