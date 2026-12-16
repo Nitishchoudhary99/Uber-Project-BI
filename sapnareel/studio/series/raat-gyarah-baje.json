@@ -647,41 +647,46 @@
       "ishaan",
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "पर एक दीवार पर किसी ने खरोंचकर लिखा था, 'आर'। और नीचे एक टूटी चूड़ी पड़ी थी।",
      "image_prompt": "a scratched letter on an old stone wall and a broken glass bangle on the floor in torchlight",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "ईशान जेल गया, कुणाल से मिलने। कुणाल अब पहले जैसा नहीं था। दुबला, डरा हुआ।",
-     "image_prompt": "a thin frightened man in a prison visiting room behind glass, the hero across from him",
+     "image_prompt": "A thin frightened man in a prison visiting room behind glass, wearing a grey blazer and black t-shirt, with a worried or scared expression on his face. The hero across from him in a dark blue kurta with a denim jacket and headphones around his neck.",
      "camera": "push-in",
      "refs": [
       "kunal",
       "ishaan"
-     ]
+     ],
+     "image_prompt_first": "a thin frightened man in a prison visiting room behind glass, the hero across from him"
     },
     {
      "narration": "कुणाल ने फुसफुसाकर कहा, 'मुझे पैसे किसी ने दिए थे। स्टेशन मेरा होना था, पर असली मालिक कोई और बनता। मैं बस मोहरा था।'",
-     "image_prompt": "a prisoner whispering urgently into a phone behind glass, looking over his shoulder",
+     "image_prompt": "A prisoner whispering urgently into a phone behind glass, looking over his shoulder. The person must be a 33-year-old Indian man with neatly gelled hair, clean-shaven, wearing a grey blazer over a black t-shirt, and an expensive watch. Ensure the person matches the reference photo of Kunal.",
      "camera": "push-in",
      "refs": [
       "kunal"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a prisoner whispering urgently into a phone behind glass, looking over his shoulder"
     },
     {
      "narration": "'नाम बताओ, कुणाल।' कुणाल ने काँपते हाथ से शीशे पर भाप में एक अक्षर लिखा। 'आर'।",
-     "image_prompt": "a finger writing a letter on misted prison glass",
+     "image_prompt": "A finger writing a letter on misted prison glass. The person should be writing directly on the glass, not holding a pen and paper. Make sure the person is the same as the reference photo.",
      "camera": "push-in",
      "refs": [
       "kunal"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a finger writing a letter on misted prison glass"
     },
     {
      "narration": "उस रात ईशान को जेलर का फ़ोन आया। कुणाल अपनी कोठरी में मृत मिला था। पुलिस कह रही थी, ख़ुदकुशी।",
@@ -690,14 +695,17 @@
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "पर कुणाल के तकिए के नीचे एक चिट्ठी मिली। उसमें बस इतना लिखा था, 'अपनी माँ से पूछो, राजीव राय कौन है।'",
-     "image_prompt": "a crumpled handwritten note under a prison pillow, a guard's torch on it",
+     "image_prompt": "A crumpled handwritten note under a prison pillow, with a guard's torch shining on it. Make sure the scene is inside a prison and the torch is visible.",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a crumpled handwritten note under a prison pillow, a guard's torch on it",
+     "qc_ok": true
     }
    ]
   },
