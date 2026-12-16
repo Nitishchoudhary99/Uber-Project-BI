@@ -502,11 +502,12 @@
       "maa"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea"
+     "image_prompt_first": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea",
+     "qc_ok": true
     },
     {
      "narration": "उस रात शो के आख़िर में एक कॉल आया। एक भारी, बूढ़ी आवाज़। 'ईशान, उस रात गाड़ी में कुणाल अकेला नहीं था।'",
-     "image_prompt": "A vertical Indian film scene showing a close-up of a studio phone line blinking, the man in headphones frozen, red light on his face. Ensure the man's face is clear and the headphones are visible around his neck.",
+     "image_prompt": "A vertical Indian film scene showing a close-up of a studio phone line blinking, the man in headphones frozen, red light on his face. Ensure the man's face is clear, the headphones are visible around his neck, and include a blinking studio phone line in the scene.",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -547,7 +548,7 @@
     },
     {
      "narration": "तस्वीर पर तारीख़ थी, तीन साल पहले की। ईशान और नैना की शादी से भी पहले की।",
-     "image_prompt": "A vertical Indian film scene showing a close-up of a wedding photograph of a bride who looks exactly like Meera (29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick) beside an unknown groom, with a date stamp. Ensure the bride in the wedding photo matches Meera's appearance exactly.",
+     "image_prompt": "A vertical Indian film scene showing a close-up of a wedding photograph of a bride who looks exactly like Meera (29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, wearing a black leather jacket over a maroon top) beside an unknown groom, with a date stamp. Ensure the bride in the wedding photo matches Meera's appearance exactly and avoid any visible watermarks.",
      "camera": "push-in",
      "refs": [
       "meera"
