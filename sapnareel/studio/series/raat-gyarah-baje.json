@@ -570,7 +570,8 @@
      "refs": [
       "ishaan",
       "naina"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "नैना की आँखें भर आईं। बोली, 'ये मैं नहीं हूँ, ईशान। ये मीरा है। मेरी जुड़वाँ बहन।'",
@@ -579,7 +580,8 @@
      "refs": [
       "naina"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'मीरा ने घरवालों के ख़िलाफ़ जाकर शादी की थी। फिर एक दिन वो अचानक गायब हो गई। उसका पति भी। पुलिस ने कहा, शायद विदेश भाग गई।'",
@@ -588,7 +590,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'तुमने मुझे कभी बताया क्यों नहीं?' नैना बोली, 'बताया था। उस साल, जो तुम भूल गए।'",
@@ -598,7 +601,8 @@
       "ishaan",
       "naina"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "अगली रात शो पर फिर कॉल आया। इस बार एक औरत की आवाज़, बिल्कुल नैना जैसी।",
@@ -607,23 +611,26 @@
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' और फिर एक चीख़।",
-     "image_prompt": "a dark room with a woman's silhouette holding a phone, a door bursting open behind her",
+     "image_prompt": "A dark room with Meera, 29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, black leather jacket over a maroon top, holding a phone, a door bursting open behind her. Avoid including text or unrelated elements.",
      "camera": "push-in",
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a dark room with a woman's silhouette holding a phone, a door bursting open behind her"
     },
     {
      "narration": "लाइन कट गई। पर बैकग्राउंड में एक आवाज़ थी, जो ईशान पहचानता था। लखनऊ के इमामबाड़े का घंटा।",
-     "image_prompt": "the great Bara Imambara of Lucknow at night, a giant old clock, mist",
+     "image_prompt": "The scene should show: the great Bara Imambara of Lucknow at night, a giant old clock, mist. Make sure to include the distinctive architecture of the Bara Imambara. Do not include any visible text.",
      "camera": "tilt-up",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the great Bara Imambara of Lucknow at night, a giant old clock, mist"
     }
    ]
   },
