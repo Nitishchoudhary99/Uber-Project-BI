@@ -484,7 +484,7 @@
    "music": "mysterious romantic Indian score, soft piano, sarangi, slow strings, old city night, longing",
    "scenes": [
     {
-     "narration": "एक साल बीत गया। ईशान की यादें लौट आई थीं, और नैना उसकी ज़िंदगी में। रात ग्यारह बजे का शो अब दोनों साथ करते थे, 'चाँदनी की रात'।",
+     "narration": "रात के ग्यारह बजे थे। स्टूडियो की लाल बत्ती जली, और दो आवाज़ें एक माइक में घुल गईं। ईशान और नैना। एक साल पहले जो आदमी अपनी पत्नी का नाम तक भूल गया था, आज हर रात उसी के साथ शहर को लोरी सुनाता था। 'चाँदनी की रात' शुरू हो चुकी थी।",
      "image_prompt": "a cosy Lucknow radio studio at night, a man and a woman sharing one microphone, an ON AIR sign glowing red",
      "camera": "push-in",
      "refs": [
@@ -495,7 +495,7 @@
      "qc_ok": true
     },
     {
-     "narration": "शहर उनकी प्रेम कहानी सुनकर सोता था। माँ हर रात रेडियो के पास बैठकर मुस्कुराती थीं।",
+     "narration": "घर पर माँ पुराने रेडियो के पास बैठी थीं, चाय ठंडी होती जा रही थी। बेटे की हँसी सुनकर उनकी आँखें भर आईं। दो साल उन्होंने इसी आवाज़ को टूटते सुना था। आज वो फिर से ज़िंदा थी।",
      "image_prompt": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea. Only one person should be in the scene.",
      "camera": "push-in",
      "refs": [
@@ -506,7 +506,7 @@
      "qc_ok": true
     },
     {
-     "narration": "उस रात शो के आख़िर में एक कॉल आया। एक भारी, बूढ़ी आवाज़। 'ईशान, उस रात गाड़ी में कुणाल अकेला नहीं था।'",
+     "narration": "शो के आख़िरी पाँच मिनट। एक कॉल। एक बूढ़ी, भारी आवाज़, जैसे हर शब्द तौलकर बोल रही हो। 'ईशान, उस रात गाड़ी में कुणाल अकेला नहीं था।'",
      "image_prompt": "A vertical Indian film scene showing a close-up of a studio phone line blinking, the man in headphones frozen, red light on his face. Ensure the man's face is clear, the headphones are visible around his neck, and include a blinking studio phone line in the scene.",
      "camera": "push-in",
      "refs": [
@@ -516,7 +516,7 @@
      "image_prompt_first": "close-up of a studio phone line blinking, the man in headphones frozen, red light on his face"
     },
     {
-     "narration": "'जिसने उसे भेजा था, वो आज भी तुम्हारे बहुत क़रीब है। और अगला नंबर नैना का है।' लाइन कट गई।",
+     "narration": "'जिसने उसे भेजा था, वो आज भी तुम्हारे बहुत क़रीब है। और इस बार उसका अगला निशाना नैना है।' क्लिक। लाइन कट गई। नैना ने धीरे से हेडफ़ोन उतारे। उसकी उँगलियाँ काँप रही थीं।",
      "image_prompt": "a woman in a radio studio slowly removing her headphones, fear in her eyes",
      "camera": "push-in",
      "refs": [
@@ -526,7 +526,7 @@
      "qc_ok": true
     },
     {
-     "narration": "ईशान ने नैना का हाथ पकड़ा। बोला, 'कोई मज़ाक कर रहा है।' पर उसकी आवाज़ खुद काँप रही थी।",
+     "narration": "ईशान ने मेज़ के पार उसका हाथ थामा। 'कोई मज़ाक कर रहा है।' पर उसकी अपनी आवाज़ भी काँप रही थी। एक बार उसने नैना को खोया था। दोबारा खोने की हिम्मत उसमें नहीं थी।",
      "image_prompt": "a man holding a woman's hand across a studio desk, rain on the window behind",
      "camera": "push-in",
      "refs": [
@@ -536,7 +536,7 @@
      "qc_ok": true
     },
     {
-     "narration": "घर पहुँचे तो दरवाज़े पर एक लिफ़ाफ़ा था। अंदर एक शादी की तस्वीर। दुल्हन, नैना। पर दूल्हा, ईशान नहीं था।",
+     "narration": "घर पहुँचे, तो दरवाज़े पर एक लिफ़ाफ़ा पड़ा था। कोई नाम नहीं, कोई पता नहीं। अंदर एक शादी की तस्वीर। लाल जोड़े में दुल्हन, नैना। पर बगल में खड़ा दूल्हा, ईशान नहीं था।",
      "image_prompt": "a man and woman at a door at night opening an envelope, an old wedding photograph inside",
      "camera": "push-in",
      "refs": [
@@ -547,7 +547,7 @@
      "qc_ok": true
     },
     {
-     "narration": "तस्वीर पर तारीख़ थी, तीन साल पहले की। ईशान और नैना की शादी से भी पहले की।",
+     "narration": "तस्वीर के कोने पर तारीख़ छपी थी। तीन साल पहले की। उनकी अपनी शादी से भी एक साल पहले की। ईशान ने नैना की तरफ़ देखा। और नैना की आँखों में, जवाब से पहले, आँसू आ गए।",
      "image_prompt": "A vertical Indian film scene showing a close-up of a wedding photograph of a bride who looks exactly like Meera (29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, wearing a black leather jacket over a maroon top) beside an unknown groom, with a date stamp. Ensure the bride in the wedding photo matches Meera's appearance exactly and avoid any visible watermarks.",
      "camera": "push-in",
      "refs": [
@@ -640,7 +640,7 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "इमामबाड़े की भूलभुलैया। ईशान और नैना रात भर गलियारों में भटके। मीरा कहीं नहीं थी।",
+     "narration": "इमामबाड़े की भूलभुलैया। एक हज़ार रास्ते, और हर रास्ता किसी दीवार पर ख़त्म। ईशान और नैना रात भर टॉर्च लिए भटकते रहे। हर मोड़ पर नैना धीमे से पुकारती, 'मीरा?' और पत्थर, उसकी ही आवाज़ लौटा देते।",
      "image_prompt": "the dark labyrinth corridors of Bhool Bhulaiya in Lucknow, a couple with torches",
      "camera": "pan-right",
      "refs": [
@@ -651,7 +651,7 @@
      "qc_ok": true
     },
     {
-     "narration": "पर एक दीवार पर किसी ने खरोंचकर लिखा था, 'आर'। और नीचे एक टूटी चूड़ी पड़ी थी।",
+     "narration": "फिर एक दीवार पर टॉर्च रुकी। पत्थर पर किसी ने नाख़ून से खरोंचकर एक अक्षर लिखा था। 'आर'। और नीचे, धूल में, एक टूटी हुई लाल चूड़ी। नैना ने उसे उठाया, और सीने से लगा लिया। 'ये माँ ने हम दोनों को एक जैसी दी थीं।'",
      "image_prompt": "a scratched letter on an old stone wall and a broken glass bangle on the floor in torchlight",
      "camera": "push-in",
      "refs": [],
@@ -659,7 +659,7 @@
      "qc_ok": true
     },
     {
-     "narration": "ईशान जेल गया, कुणाल से मिलने। कुणाल अब पहले जैसा नहीं था। दुबला, डरा हुआ।",
+     "narration": "अगले दिन ईशान जेल पहुँचा। शीशे के उस पार कुणाल। वही कुणाल, जो कभी उसका सबसे अच्छा दोस्त था। अब दुबला, डरा हुआ, आँखों के नीचे काले घेरे।",
      "image_prompt": "A thin frightened man in a prison visiting room behind glass, wearing a grey blazer and black t-shirt, with a worried or scared expression on his face. The hero across from him in a dark blue kurta with a denim jacket and headphones around his neck.",
      "camera": "push-in",
      "refs": [
@@ -669,7 +669,7 @@
      "image_prompt_first": "a thin frightened man in a prison visiting room behind glass, the hero across from him"
     },
     {
-     "narration": "कुणाल ने फुसफुसाकर कहा, 'मुझे पैसे किसी ने दिए थे। स्टेशन मेरा होना था, पर असली मालिक कोई और बनता। मैं बस मोहरा था।'",
+     "narration": "कुणाल ने फ़ोन उठाया, और चारों तरफ़ देखकर फुसफुसाया। 'मुझे पैसे किसी ने दिए थे, ईशान। स्टेशन मेरा होना था, पर असली मालिक कोई और बनता। मैं बस मोहरा था। और अब, मोहरे का काम ख़त्म हो चुका है।'",
      "image_prompt": "A prisoner whispering urgently into a phone behind glass, looking over his shoulder. The person must be a 33-year-old Indian man with neatly gelled hair, clean-shaven, wearing a grey blazer over a black t-shirt, and an expensive watch. Ensure the person matches the reference photo of Kunal.",
      "camera": "push-in",
      "refs": [
@@ -679,7 +679,7 @@
      "image_prompt_first": "a prisoner whispering urgently into a phone behind glass, looking over his shoulder"
     },
     {
-     "narration": "'नाम बताओ, कुणाल।' कुणाल ने काँपते हाथ से शीशे पर भाप में एक अक्षर लिखा। 'आर'।",
+     "narration": "'नाम बताओ, कुणाल।' कुणाल के होंठ काँपे, पर कुछ नहीं निकला। उसने बस काँच पर साँस छोड़ी, और भाप में, उँगली से, एक अक्षर लिखा। 'आर'। फिर उसकी आँखें भर आईं। 'मुझे माफ़ कर देना, यार।'",
      "image_prompt": "A finger writing a letter on misted prison glass. The person should be writing directly on the glass, not holding a pen and paper. Make sure the person is the same as the reference photo.",
      "camera": "push-in",
      "refs": [
@@ -689,7 +689,7 @@
      "image_prompt_first": "a finger writing a letter on misted prison glass"
     },
     {
-     "narration": "उस रात ईशान को जेलर का फ़ोन आया। कुणाल अपनी कोठरी में मृत मिला था। पुलिस कह रही थी, ख़ुदकुशी।",
+     "narration": "उसी रात ईशान बालकनी में खड़ा था, जब फ़ोन बजा। जेलर। 'कुणाल अपनी कोठरी में मरा मिला है। पुलिस कह रही है, ख़ुदकुशी।' ईशान ने कुछ नहीं कहा। बस फ़ोन हाथ में लिए खड़ा रहा, जब तक शहर की बत्तियाँ धुँधली नहीं हो गईं।",
      "image_prompt": "a man receiving a phone call at night on a balcony, his face draining of color, city lights",
      "camera": "push-in",
      "refs": [
@@ -699,7 +699,7 @@
      "qc_ok": true
     },
     {
-     "narration": "पर कुणाल के तकिए के नीचे एक चिट्ठी मिली। उसमें बस इतना लिखा था, 'अपनी माँ से पूछो, राजीव राय कौन है।'",
+     "narration": "पर कुणाल के तकिए के नीचे से एक मुड़ा हुआ कागज़ मिला। उसकी आख़िरी लिखावट। 'ईशान, अपनी माँ से पूछना, राजीव राय कौन है।'",
      "image_prompt": "A crumpled handwritten note under a prison pillow, with a guard's torch shining on it. Make sure the scene is inside a prison and the torch is visible.",
      "camera": "push-in",
      "refs": [],
@@ -787,7 +787,7 @@
    "music": "dark suspense Indian thriller score, low strings, ticking clock, heartbeat drum, old Lucknow night",
    "scenes": [
     {
-     "narration": "ईशान सीधे राय टावर पहुँचा। बीसवीं मंज़िल का शीशे वाला दफ़्तर। राजीव राय खिड़की के पास खड़े थे।",
+     "narration": "राय टावर, बीसवीं मंज़िल। पूरा लखनऊ शीशे के पार चमक रहा था। और खिड़की के पास, पीठ किए, एक आदमी खड़ा था, जिसका ख़ून ईशान की रगों में दौड़ रहा था।",
      "image_prompt": "a glass penthouse office at night over Lucknow, a silver-haired man at the window, the hero entering",
      "camera": "drone-in",
      "refs": [
@@ -797,7 +797,7 @@
      "qc_ok": true
     },
     {
-     "narration": "'आपको पता था कि मैं आपका बेटा हूँ?' राय ने मुड़कर कहा, 'हमेशा से। इसीलिए तो तुम्हारा स्टेशन ख़रीदा। अब सब तुम्हारा होगा।'",
+     "narration": "'आपको पता था कि मैं आपका बेटा हूँ?' राय मुड़े। मुस्कुराए। 'हमेशा से, बेटा। हर रात तुम्हारा शो सुनता था। इसीलिए तो स्टेशन ख़रीदा। अब ये शहर, सब तुम्हारा होगा।'",
      "image_prompt": "a silver-haired man spreading his arms toward the city lights, smiling at his son",
      "camera": "push-in",
      "refs": [
@@ -806,7 +806,7 @@
      "qc_ok": true
     },
     {
-     "narration": "'और कुणाल? उसे पैसे आपने दिए थे?' राय हँसे। 'कुणाल लालची था। मैंने बस उसकी लालच की क़ीमत लगाई।'",
+     "narration": "'और कुणाल? उसे पैसे आपने दिए थे?' राय ने आराम से व्हिस्की डाली। बर्फ़ के टुकड़े खनके। 'कुणाल लालची था। मैंने बस उसकी लालच की क़ीमत लगाई।'",
      "image_prompt": "A vertical Indian film scene showing a powerful man pouring whisky calmly while the hero stands tense. Ensure the older man is actively pouring whisky.",
      "camera": "push-in",
      "refs": [
@@ -818,7 +818,7 @@
      "qc_ok": true
     },
     {
-     "narration": "ईशान पलटकर जाने लगा। तभी राय बोले, 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
+     "narration": "ईशान बिना कुछ बोले दरवाज़े की तरफ़ मुड़ा। तभी पीछे से राय की आवाज़ आई, नरम, पर ज़हर में डूबी। 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
      "image_prompt": "the hero stopping at the office door, looking back at his father",
      "camera": "push-in",
      "refs": [
@@ -829,7 +829,7 @@
      "qc_ok": true
     },
     {
-     "narration": "लिफ़्ट में उतरते हुए ईशान के सिर में तेज़ दर्द उठा। एक याद कौंधी। उस रात की टक्कर। गाड़ी की खिड़की।",
+     "narration": "लिफ़्ट नीचे उतर रही थी, जब ईशान के सिर में बिजली कौंधी। दर्द। और एक याद। उस रात की। हेडलाइटें। टूटता हुआ शीशा। नैना की चीख़।",
      "image_prompt": "a man holding his head in pain inside a mirrored elevator, flickering light",
      "camera": "push-in",
      "refs": [
@@ -839,7 +839,7 @@
      "qc_ok": true
     },
     {
-     "narration": "गाड़ी में दो लोग थे। ड्राइवर कुणाल। और बगल की सीट पर, गोल्ड रिम का चश्मा।",
+     "narration": "याद साफ़ होती गई। सामने वाली गाड़ी में दो लोग थे। स्टीयरिंग पर कुणाल। और बगल की सीट पर, अँधेरे में चमकता, सुनहरा चश्मा।",
      "image_prompt": "a blurry flashback of a car at night with headlights, two men inside, gold-rimmed glasses glinting",
      "camera": "push-in",
      "refs": [
@@ -850,7 +850,7 @@
      "qc_ok": true
     },
     {
-     "narration": "ईशान ने आँखें खोलीं। उसके अपने पिता ने उसे मारने की कोशिश की थी।",
+     "narration": "लिफ़्ट का दरवाज़ा खुला। ईशान वहीं खड़ा रहा, आँखों में आँसू, मुट्ठियाँ भिंची हुई। जिस पिता का इंतज़ार उसने तीस साल किया था, उसी ने उसे मारने की कोशिश की थी।",
      "image_prompt": "the hero alone in the elevator, tears of rage, doors opening onto darkness",
      "camera": "push-in",
      "refs": [

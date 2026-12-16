@@ -25,7 +25,28 @@ An episode is about 2 minutes: 7 scenes, each 2 to 4 short spoken sentences.
 10. **Hindi that sounds spoken.** Everyday Hindustani, the way people really talk.
     Avoid heavy Sanskrit words and English unless the character would use them.
 
+## The heart (what makes people stay)
+
+Twists keep people watching. Feeling makes them come back. Every episode needs both.
+
+11. **One wound per hero.** Every main character carries a loss or a longing we can name
+    (a mother who vanished, a father who left, a year of memory gone). Return to it often.
+12. **One quiet moment per episode.** Between the shocks, give one still scene: a mother's
+    cold tea, a hand held across a table, a lullaby. This is where the viewer cries.
+13. **Small, true objects.** Love is shown in tiny things that come back later: the same
+    bangle, the same tune, the same line ("आज चाँद बहुत सुंदर है"). Pay them off.
+14. **Let villains be human.** Give the villain a reason that hurts (a dead child, a lost
+    inheritance). We should understand them even as we fear them.
+15. **Love costs something.** The big moments need a sacrifice: a bullet taken, a gold
+    chain given up, a pride swallowed.
+16. **Say it plainly at the peak.** At the most emotional moment use the simplest words
+    ("पापा।", "माँ, अब मैं हूँ।"). No speeches.
+
 ## Checklist (QC reads this before production)
+
+- [ ] The hero's wound is touched at least once
+- [ ] One quiet, tender scene
+- [ ] A small object or line that returns
 
 - [ ] First line is a hook
 - [ ] 3 or more scenes with a quoted line

@@ -537,7 +537,7 @@
    "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
    "scenes": [
     {
-     "narration": "एक साल बीत गया। धुंगा गाँव में अब डर नहीं था। गौरी के स्कूल में बच्चे हँसते थे, और शाम को देवदार के जंगल से ठंडी, मीठी हवा आती थी।",
+     "narration": "एक साल बीत गया था। धुंगा गाँव के स्कूल में अब डर नहीं, खिलखिलाहट गूँजती थी। गौरी बच्चों को पहाड़ा रटाती, और खिड़की से देवदार की ठंडी हवा आती, जो अब सिर्फ़ ख़ुशबू लाती थी, लोरी नहीं।",
      "image_prompt": "a happy village school in Dhunga village in the Uttarakhand hills, children laughing in the sun, a young teacher with a plait",
      "camera": "drone-in",
      "refs": [
@@ -548,7 +548,7 @@
      "qc_ok": true
     },
     {
-     "narration": "फिर एक सुबह गाँव में काली गाड़ियों का काफ़िला आया। उतरा एक आदमी, सफ़ेद कुर्ता, गले में सोने की चेन। देवेंद्र नेगी। प्रधान गजेंद्र का बेटा।",
+     "narration": "फिर एक सुबह, पहाड़ी सड़क पर धूल उड़ी। काली गाड़ियों का काफ़िला। सबसे आगे वाली से उतरा एक आदमी। सफ़ेद कुर्ता, गले में मोटी सोने की चेन, होंठों पर मुस्कान। देवेंद्र नेगी। प्रधान गजेंद्र का बेटा।",
      "image_prompt": "black SUVs on a mountain village road, a slick man in a white kurta and black puffer jacket stepping out",
      "camera": "push-in",
      "refs": [
@@ -558,7 +558,7 @@
      "qc_ok": true
     },
     {
-     "narration": "देवेंद्र ने सबके सामने हाथ जोड़े। 'मेरे पिता ने पाप किया। मैं प्रायश्चित करूँगा। खदान फिर खुलेगी, और कमाई का आधा हिस्सा गाँव का होगा।'",
+     "narration": "देवेंद्र ने चौक पर सबके सामने हाथ जोड़े। आँखें झुकी हुईं। 'मेरे पिता ने पाप किया। मैं उसका प्रायश्चित करने आया हूँ। खदान फिर खुलेगी, और उसकी कमाई का आधा हिस्सा, इस गाँव का होगा।'",
      "image_prompt": "the slick man with folded hands addressing villagers in a square, smiling, a temple behind",
      "camera": "push-in",
      "refs": [
@@ -567,7 +567,7 @@
      "qc_ok": true
     },
     {
-     "narration": "गाँव वालों ने तालियाँ बजाईं। सिर्फ़ गौरी चुप रही। और बूढ़े हरि काका, जिनकी लाठी काँप रही थी।",
+     "narration": "तालियाँ बजीं। ग़रीब गाँव को बरसों बाद उम्मीद दिखी थी। सिर्फ़ दो लोग चुप थे। गौरी। और बूढ़े हरि काका, जिनकी लाठी उनके हाथ में धीरे-धीरे काँप रही थी।",
      "image_prompt": "a young woman and an old forest guard standing apart from a clapping crowd, uneasy",
      "camera": "push-in",
      "refs": [
@@ -577,7 +577,7 @@
      "qc_ok": true
     },
     {
-     "narration": "उस रात मुन्नी ने स्कूल की कॉपी में एक चित्र बनाया। एक काला आदमी, पत्थर का, जिसकी आँखें सोने की थीं।",
+     "narration": "उस शाम, ख़ाली क्लास में, मुन्नी अपनी कॉपी पर कुछ बना रही थी। गौरी ने झाँका। एक काला आदमी, पत्थर का। और उसकी आँखों में, मुन्नी ने पीला रंग भरा था। सोने जैसा।",
      "image_prompt": "a child's crayon drawing of a black stone figure with golden eyes, a little girl's hands",
      "camera": "push-in",
      "refs": [
@@ -587,7 +587,7 @@
      "qc_ok": true
     },
     {
-     "narration": "गौरी ने पूछा, 'ये कौन है मुन्नी?' मुन्नी ने उसकी तरफ़ देखा। उसकी आँखें ख़ाली थीं।",
+     "narration": "'ये कौन है, मुन्नी?' मुन्नी ने धीरे से सिर उठाया। उसकी आँखें ख़ाली थीं। जैसे उनमें कोई रहता ही न हो।",
      "image_prompt": "a little girl with a red ribbon staring blankly at her teacher in a dim classroom, lantern light, ensure the setting is indoors in a classroom",
      "camera": "push-in",
      "refs": [
@@ -598,7 +598,7 @@
      "image_prompt_first": "a little girl with a red ribbon staring blankly at her teacher in a dim classroom, lantern light"
     },
     {
-     "narration": "और उसके मुँह से एक बूढ़े आदमी की भारी आवाज़ निकली। 'सोना भूखा है, मास्टरनी। बहुत भूखा।'",
+     "narration": "और उस छोटे से मुँह से, एक बूढ़े आदमी की भारी, भूखी आवाज़ निकली। 'सोना भूखा है, मास्टरनी। बहुत भूखा। और इस बार, उसे बच्चे नहीं, तू चाहिए।'",
      "image_prompt": "Close-up of Munni, a 7-year-old Indian Pahadi village girl's face, rosy cheeks, messy hair with a red woollen ribbon, big dark eyes, oversized green sweater, in a dark classroom. Avoid adding a faint golden glint in her pupils.",
      "camera": "push-in",
      "refs": [
