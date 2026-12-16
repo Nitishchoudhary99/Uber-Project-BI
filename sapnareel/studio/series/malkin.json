@@ -469,7 +469,8 @@
       "raghu",
       "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम ने काँपते हाथों से बेटी की हथेली पर मेहँदी लगाई। 'जो सुख तेरी माँ को नहीं दे पाया, वो तुझे दूँगा।' अनन्या मुस्कुराई। पर पापा की आँखों में एक ऐसा डर था, जो उसने पहले कभी नहीं देखा था।",
@@ -479,23 +480,26 @@
       "vikram",
       "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "उसी रात, जयपुर जेल। बिजली गई। दस मिनट का अँधेरा। सायरन। और जब बत्तियाँ लौटीं, कोठरी नंबर सत्रह का दरवाज़ा खुला था।",
-     "image_prompt": "a dark Indian prison corridor during a power cut, an open empty cell door, a single emergency light flashing red",
+     "image_prompt": "A dark Indian prison corridor during a power cut, with an open empty cell door and a single emergency light that is visibly flashing red. Ensure the corridor is dark and the light is visibly flashing red.",
      "camera": "pan-right",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a dark Indian prison corridor during a power cut, an open empty cell door, a single emergency light flashing red"
     },
     {
      "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
-     "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor",
+     "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor, no visible text, letters or graffiti",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor"
     },
     {
      "narration": "राघव का फ़ोन बजा। ख़बर सुनते ही उसका चेहरा सख़्त हो गया। उसने अनन्या को कुछ नहीं बताया। बस गार्ड से कहा, 'आज रात हवेली में परिंदा भी बिना पूछे नहीं आएगा।'",
@@ -504,7 +508,8 @@
      "refs": [
       "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "सुबह अनन्या के बिस्तर पर एक लाल मख़मल का डिब्बा रखा था। कोई नहीं जानता था कि ये अंदर कैसे आया। अंदर था एक पुराना मंगलसूत्र, और एक पीली पड़ चुकी तस्वीर।",
@@ -513,16 +518,19 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "तस्वीर में एक औरत थी। बिल्कुल अनन्या जैसी। पीछे काँपती लिखावट में लिखा था, 'तेरी माँ बीमारी से नहीं मरी, अनन्या। और तेरे पापा जानते हैं, किसने मारा।'",
-     "image_prompt": "close-up of an old faded photograph of a young woman who looks exactly like the heroine, handwritten words on the back",
+     "image_prompt": "A vertical Indian film scene showing a close-up of an old faded photograph of a young woman who looks exactly like the heroine. The back of the photograph should be blank with no visible text or writing.",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of an old faded photograph of a young woman who looks exactly like the heroine, handwritten words on the back",
+     "qc_ok": true
     }
    ]
   },
