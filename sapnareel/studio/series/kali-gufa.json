@@ -1,6 +1,6 @@
 {
  "series": "अमावस की लोरी",
- "about": "An original KahaniTV Studio horror with a heart: a young teacher returns to the Uttarakhand hill village where her little brother vanished into the forest cave twenty years ago. The village calls the woman in the cave a witch. She is the only one who has been saving the children. 6 episodes of about 2 minutes.",
+ "about": "An original KahaniTV Studio horror with a heart: a young teacher returns to the Uttarakhand hill village where her little brother vanished into the forest cave twenty years ago. The village calls the woman in the cave a witch. She is the only one who has been saving the children. 19 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-male",
  "voice_speed": 0.92,
@@ -59,6 +59,14 @@
    "pitch": 1.18,
    "gemini_voice": "Puck",
    "gemini_style": "Speak in Hindi as a sweet little boy, softly"
+  },
+  "devendra": {
+   "look": "Devendra Negi, 35, Indian Pahadi businessman, slick side-parted hair, thin moustache, red tilak, black puffer jacket over a white kurta, gold chain, smiling cold eyes",
+   "voice": "hm_omega",
+   "voice_speed": 0.95,
+   "pitch": 0.93,
+   "gemini_voice": "Algenib",
+   "gemini_style": "Speak in Hindi as a smooth, polite man with a hungry menace underneath"
   }
  },
  "episodes": [
@@ -520,6 +528,926 @@
      "mood": "khushi",
      "image_prompt_first": "children laughing and playing in a sunny deodar forest meadow in golden evening light, the teacher smiling with the little girl holding her hand, snow peaks behind",
      "qc_ok": true
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — खदान फिर खुली",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
+   "scenes": [
+    {
+     "narration": "एक साल बीत गया। धुंगा गाँव में अब डर नहीं था। गौरी के स्कूल में बच्चे हँसते थे, और शाम को देवदार के जंगल से ठंडी, मीठी हवा आती थी।",
+     "image_prompt": "a happy village school in Dhunga village in the Uttarakhand hills, children laughing in the sun, a young teacher with a plait",
+     "camera": "drone-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "khushi"
+    },
+    {
+     "narration": "फिर एक सुबह गाँव में काली गाड़ियों का काफ़िला आया। उतरा एक आदमी, सफ़ेद कुर्ता, गले में सोने की चेन। देवेंद्र नेगी। प्रधान गजेंद्र का बेटा।",
+     "image_prompt": "black SUVs on a mountain village road, a slick man in a white kurta and black puffer jacket stepping out",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "देवेंद्र ने सबके सामने हाथ जोड़े। 'मेरे पिता ने पाप किया। मैं प्रायश्चित करूँगा। खदान फिर खुलेगी, और कमाई का आधा हिस्सा गाँव का होगा।'",
+     "image_prompt": "the slick man with folded hands addressing villagers in a square, smiling, a temple behind",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ]
+    },
+    {
+     "narration": "गाँव वालों ने तालियाँ बजाईं। सिर्फ़ गौरी चुप रही। और बूढ़े हरि काका, जिनकी लाठी काँप रही थी।",
+     "image_prompt": "a young woman and an old forest guard standing apart from a clapping crowd, uneasy",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "rehmat"
+     ]
+    },
+    {
+     "narration": "उस रात मुन्नी ने स्कूल की कॉपी में एक चित्र बनाया। एक काला आदमी, पत्थर का, जिसकी आँखें सोने की थीं।",
+     "image_prompt": "a child's crayon drawing of a black stone figure with golden eyes, a little girl's hands",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "गौरी ने पूछा, 'ये कौन है मुन्नी?' मुन्नी ने उसकी तरफ़ देखा। उसकी आँखें ख़ाली थीं।",
+     "image_prompt": "a little girl with a red ribbon staring blankly at her teacher in a dim classroom, lantern light",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "और उसके मुँह से एक बूढ़े आदमी की भारी आवाज़ निकली। 'सोना भूखा है, मास्टरनी। बहुत भूखा।'",
+     "image_prompt": "close-up of a possessed little girl's face, a faint golden glint in her pupils, dark classroom",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — काला भैरो",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
+   "scenes": [
+    {
+     "narration": "सुबह मुन्नी को कुछ याद नहीं था। पर गौरी उसी दिन हरि काका के पास पहुँची, मुन्नी का चित्र लेकर।",
+     "image_prompt": "a young woman showing a child's drawing to an old forest guard outside his wooden hut",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "rehmat"
+     ]
+    },
+    {
+     "narration": "चित्र देखते ही हरि काका बैठ गए। 'ये काला भैरो है, बेटी। खदान का देवता। सौ साल पहले अंग्रेज़ों ने उसे खदान की गहराई में पाया था।'",
+     "image_prompt": "an old guard sitting down in shock, a faded colonial-era photograph of a mine on his wall",
+     "camera": "push-in",
+     "refs": [
+      "rehmat"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'जिस दिन उसकी मूर्ति निकली, उसी रात पहला बच्चा गायब हुआ। फिर हर सात साल। प्रधान ने बलि शुरू नहीं की थी, उसके दादा ने की थी।'",
+     "image_prompt": "a sepia flashback of British miners lifting a black stone idol out of a mine with lanterns",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "'तो प्रधान बस... उसका नौकर था?' हरि काका ने सिर हिलाया। 'और अब उसका बेटा है।'",
+     "image_prompt": "the young woman and the old guard in a dark hut, a single oil lamp between them",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "rehmat"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उस रात हरि काका ने कहा, 'मैं खदान में जाकर देखूँगा, मूर्ति अब भी है या नहीं।' गौरी ने रोका, पर वो नहीं माने।",
+     "image_prompt": "an old guard with a lantern walking toward a dark mine entrance in pine forest at night",
+     "camera": "push-in",
+     "refs": [
+      "rehmat"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सुबह गाँव वालों ने उन्हें गुफा के मुहाने पर पाया। बैठे हुए, बिल्कुल जमे हुए। जैसे बर्फ़ बन गए हों।",
+     "image_prompt": "an old man frozen sitting at a cave mouth at dawn, frost on his eyebrows, villagers gathering",
+     "camera": "push-in",
+     "refs": [
+      "rehmat"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उनकी आँखें सफ़ेद थीं। और मुट्ठी में एक सोने का टुकड़ा था, जिस पर किसी बच्चे के दाँतों के निशान थे।",
+     "image_prompt": "close-up of a frozen old hand clutching a gold nugget with tiny bite marks",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — शीशे में मुस्कान",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "हरि काका की चिता जली। गौरी रोई नहीं। उसके अंदर सिर्फ़ ग़ुस्सा था।",
+     "image_prompt": "a cremation pyre on a hillside at dusk, a young woman standing still with burning eyes",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उस रात जंगल के किनारे एक छोटी रोशनी दिखी। जुगनू जैसी। गौरी उसके पीछे गई। वो छोटू था।",
+     "image_prompt": "a small glowing child spirit in a red sweater at the edge of a pine forest at night, a woman following",
+     "camera": "push-in",
+     "refs": [
+      "chhotu",
+      "gauri"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "छोटू डरा हुआ था। 'दीदी, अम्मा नहीं आ सकतीं। काला भैरो जाग गया है। उसने अम्मा को बाँध लिया है।'",
+     "image_prompt": "a frightened glowing boy spirit whispering to a kneeling woman in dark woods",
+     "camera": "push-in",
+     "refs": [
+      "chhotu",
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'अमावस से पहले मुन्नी को गाँव से दूर ले जाओ। वो उसे चाहता है, क्योंकि मुन्नी को उसने बचाते देखा था।' और रोशनी बुझ गई।",
+     "image_prompt": "a glowing child fading into darkness among pine trees, a woman reaching out",
+     "camera": "push-in",
+     "refs": [
+      "chhotu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "घर लौटकर गौरी ने हाथ-मुँह धोया। शीशे में देखा। उसका चेहरा थका हुआ था।",
+     "image_prompt": "a young woman washing her face at a small mirror in a wooden house, lantern light",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ]
+    },
+    {
+     "narration": "फिर शीशे वाली गौरी मुस्कुराई। असली गौरी नहीं मुस्कुरा रही थी।",
+     "image_prompt": "a mirror reflection of the woman smiling eerily while the real woman stares in horror",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "शीशे वाली गौरी ने होंठ हिलाए। 'तेरी माँ ने मुझसे बच्चे छीने। अब मैं तेरी गोद से छीनूँगा।' और शीशा बीच से चटक गया।",
+     "image_prompt": "a mirror cracking down the middle, a woman stumbling back, lantern swinging",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — प्रधान का आख़िरी सच",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
+   "scenes": [
+    {
+     "narration": "गौरी देहरादून जेल पहुँची। गजेंद्र नेगी अब बूढ़ा और बीमार था। पर उसकी आँखें अब भी ठंडी थीं।",
+     "image_prompt": "an old sick man in a prison visiting room with a black Pahadi cap, cold eyes, the heroine across",
+     "camera": "push-in",
+     "refs": [
+      "gajendra",
+      "gauri"
+     ]
+    },
+    {
+     "narration": "'मैंने कोई ख़ुशी से बलि नहीं दी, मास्टरनी। जिस साल बलि नहीं होती थी, खदान में मज़दूर मरते थे। बीस, तीस, पचास।'",
+     "image_prompt": "the old prisoner leaning forward, haunted, prison bars casting shadows on his face",
+     "camera": "push-in",
+     "refs": [
+      "gajendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'वो चुनता है। पहले मेरे दादा को चुना, फिर पिता को, फिर मुझे। अब उसने देवेंद्र को चुन लिया है।'",
+     "image_prompt": "a sepia flashback of three generations of village heads bowing before a black idol in a mine",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "'उसे कैसे रोकें?' गजेंद्र ने धीरे से कहा, 'सोना। उसका सोना उसे लौटा दो। पर कोई लौटाता नहीं।'",
+     "image_prompt": "the old man whispering through the prison glass, the heroine leaning close",
+     "camera": "push-in",
+     "refs": [
+      "gajendra",
+      "gauri"
+     ]
+    },
+    {
+     "narration": "गौरी बाहर निकली तो पीछे से चीख़ें आईं। गजेंद्र ज़मीन पर गिरा पड़ा था, साँस टूटती हुई।",
+     "image_prompt": "guards rushing to an old man collapsed on a prison floor, the heroine turning back",
+     "camera": "push-in",
+     "refs": [
+      "gajendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसकी आख़िरी साँस के साथ उसके मुँह से सिर्फ़ एक शब्द निकला। 'मुन्नी।'",
+     "image_prompt": "close-up of a dying old man's lips, his eyes white",
+     "camera": "push-in",
+     "refs": [
+      "gajendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ठीक उसी पल, धुंगा गाँव में, सोती हुई मुन्नी ने आँखें खोलीं। पूरी तरह काली।",
+     "image_prompt": "a little girl in a dark village bedroom opening completely black eyes, moonlight",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — तीन बच्चे",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "गौरी रात भर गाड़ी चलाकर लौटी। मुन्नी अपने बिस्तर पर थी, सोती हुई, सामान्य। माँ ने कहा, कुछ नहीं हुआ।",
+     "image_prompt": "a woman rushing into a village home at dawn, a little girl peacefully asleep",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ]
+    },
+    {
+     "narration": "पर उस रात गाँव के तीन बच्चे गायब हो गए। बिना आहट, बिना निशान। बस हर बिस्तर पर गीली मिट्टी थी।",
+     "image_prompt": "three empty children's beds with wet earth on the sheets, a weeping mother, lanterns",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "गाँव वालों ने देवेंद्र को घेर लिया। देवेंद्र ने गौरी की तरफ़ उँगली उठाई। 'ये मास्टरनी गुफा में जाती है। इसकी माँ डायन थी। बच्चे इसने ले लिए।'",
+     "image_prompt": "an angry village crowd with torches, the slick man pointing at the young teacher",
+     "camera": "push-in",
+     "refs": [
+      "devendra",
+      "gauri"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "भीड़ गौरी की तरफ़ बढ़ी। तभी मुन्नी उनके बीच आ खड़ी हुई। 'दीदी ने नहीं लिए। मैंने देखा, वो लोग खदान की तरफ़ गए।'",
+     "image_prompt": "a small girl with a red ribbon standing between an angry crowd and her teacher, arms spread",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "gauri"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "'कौन लोग?' मुन्नी ने देवेंद्र की तरफ़ देखा। और मुस्कुराई। वो मुस्कान बच्चे की नहीं थी।",
+     "image_prompt": "the little girl smiling eerily at the slick man, torchlight, villagers stepping back",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "devendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "देवेंद्र का चेहरा पीला पड़ गया। वो पीछे हटा, और अपनी गाड़ी में बैठकर खदान की तरफ़ चला गया।",
+     "image_prompt": "the slick man retreating to a black SUV, headlights cutting through fog toward the mine",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "गौरी ने मुन्नी का हाथ पकड़ा। मुन्नी का हाथ बर्फ़ जैसा ठंडा था। और वो धीरे से गुनगुना रही थी, वही लोरी, पर उल्टी।",
+     "image_prompt": "a woman holding an ice-cold little hand, frost forming on her fingers, dark village lane",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — गुफा का दूसरा दरवाज़ा",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "आधी रात, गौरी खदान में घुसी। पुरानी पटरियाँ, टूटे लालटेन, और दीवारों से टपकता पानी।",
+     "image_prompt": "an old abandoned mine tunnel with rusted rails and broken lanterns, a woman with a torch entering",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "खदान के अंत में एक दीवार थी। पर उस पर पंजों के निशान थे, अंदर की तरफ़ से। गौरी ने धक्का दिया। दीवार एक दरवाज़ा थी।",
+     "image_prompt": "a stone wall in a mine with claw marks, a hidden door creaking open into darkness",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अंदर एक विशाल गुफा थी, सोने की नसों से चमकती। और वहाँ, तीनों बच्चे, पत्थर पर नंगे हाथों से खुदाई कर रहे थे। आँखें बंद, जैसे सपने में हों।",
+     "image_prompt": "a vast cavern glowing with veins of gold, three entranced children digging with bare bleeding hands",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "बीच में एक काली पत्थर की मूर्ति थी। सोने की आँखें। वही, जो मुन्नी ने बनाई थी।",
+     "image_prompt": "a towering black stone idol with glowing golden eyes in the centre of a gold cavern",
+     "camera": "tilt-up",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "और मूर्ति के पैरों में, काली ज़ंजीरों से बँधी, एक धुंधली औरत थी। खुले बाल, उदास आँखें। माँ।",
+     "image_prompt": "a faint glowing woman ghost chained with black chains at the feet of the idol, long loose hair",
+     "camera": "push-in",
+     "refs": [
+      "sharda"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "शारदा ने आँखें उठाईं। 'गौरी, भाग जा! ये तेरे लिए जाल है!'",
+     "image_prompt": "the chained ghost mother crying out in warning, her daughter frozen at the cavern edge",
+     "camera": "push-in",
+     "refs": [
+      "sharda",
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पीछे दरवाज़ा बंद हो गया। और अँधेरे से देवेंद्र की आवाज़ आई। 'स्वागत है, मास्टरनी। भैरो को आख़िरकार शारदा का ख़ून मिलेगा।'",
+     "image_prompt": "a hidden door slamming shut, the slick man stepping out of darkness with a lantern, smiling",
+     "camera": "push-in",
+     "refs": [
+      "devendra",
+      "gauri"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — माँ की ज़ंजीर",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
+   "scenes": [
+    {
+     "narration": "देवेंद्र के आदमियों ने गौरी को पकड़ लिया। देवेंद्र बोला, 'बीस साल तेरी माँ ने भैरो को भूखा रखा। हर बच्चे को बचाया। इसीलिए उसे बाँधा गया।'",
+     "image_prompt": "men in black jackets holding the heroine, the slick man explaining in the golden cavern",
+     "camera": "push-in",
+     "refs": [
+      "devendra",
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'पर बँधी आत्मा उसे ताक़त नहीं देती। उसे चाहिए शारदा का ज़िंदा ख़ून। तू।'",
+     "image_prompt": "the slick man raising an old ritual knife, golden light on his face",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "शारदा ज़ंजीरों में तड़पी। 'मेरी बच्ची को छोड़ दो! मुझे ले लो!' भैरो की सोने की आँखें और तेज़ चमकीं।",
+     "image_prompt": "the chained ghost mother struggling, the idol's golden eyes blazing brighter",
+     "camera": "push-in",
+     "refs": [
+      "sharda"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "गौरी ने माँ की तरफ़ देखा। बोली, 'माँ, बीस साल तुम अकेली लड़ीं। अब मैं हूँ।'",
+     "image_prompt": "the heroine held by men, looking with fierce love at her chained ghost mother",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "sharda"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "शारदा ने फुसफुसाया, 'सुन, उसे सिर्फ़ एक चीज़ रोक सकती है। जो सोना उससे लिया गया, वो सब लौटाना होगा। पूरे गाँव का।'",
+     "image_prompt": "the ghost mother whispering urgently, her chains glowing",
+     "camera": "push-in",
+     "refs": [
+      "sharda"
+     ]
+    },
+    {
+     "narration": "देवेंद्र हँसा। 'पूरा गाँव इसी सोने पर पला है। कोई नहीं लौटाएगा।' उसने गौरी को घसीटकर गुफा से बाहर ले जाने का इशारा किया।",
+     "image_prompt": "the slick man laughing, men dragging the heroine away from the idol",
+     "camera": "push-in",
+     "refs": [
+      "devendra",
+      "gauri"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "'अमावस में तीन दिन हैं। तब तक इसे बंद रखो। और बच्चों को खोदने दो।'",
+     "image_prompt": "a wooden cell door in the mine closing on the heroine, children digging in the golden glow beyond",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — मुन्नी के अंदर",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "गाँव में मुन्नी अब दिन में भी अजीब हो गई थी। वो किसी से बात नहीं करती। बस रात को खदान की तरफ़ देखती रहती।",
+     "image_prompt": "a little girl sitting on a wooden porch at dusk staring at a distant mine, villagers whispering",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पर उसके अंदर, कहीं बहुत गहरे, असली मुन्नी अब भी थी। और वो दीदी की लोरी याद कर रही थी।",
+     "image_prompt": "a dreamlike dark void with a tiny little girl curled up, holding a glowing thread of light",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उसी रात छोटू की रोशनी मुन्नी की खिड़की पर आई। 'मुन्नी, लड़ो। दीदी को तुम्हारी ज़रूरत है।'",
+     "image_prompt": "a glowing boy spirit at a village window at night, a little girl inside",
+     "camera": "push-in",
+     "refs": [
+      "chhotu",
+      "munni"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "मुन्नी ने सिर पकड़ लिया। उसके मुँह से दो आवाज़ें निकलीं, एक बूढ़े आदमी की, एक बच्ची की।",
+     "image_prompt": "a little girl clutching her head, half her face shadowed, frost spreading on the window",
+     "camera": "push-in",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "फिर बच्ची की आवाज़ जीत गई। मुन्नी ने आँखें खोलीं, साफ़, भूरी। और फुसफुसाई, 'मुझे पता है दीदी कहाँ है।'",
+     "image_prompt": "a little girl opening clear brown eyes, determined, the glowing boy beside her",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "chhotu"
+     ],
+     "mood": "khushi"
+    },
+    {
+     "narration": "वो चुपके से घर से निकली। हाथ में एक लालटेन, और गले में दीदी का दिया शॉल।",
+     "image_prompt": "a little girl with a lantern and an old shawl slipping out into a misty village night",
+     "camera": "pan-right",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पर गाँव के मोड़ पर देवेंद्र की गाड़ी खड़ी थी। हेडलाइट जलीं। 'कहाँ जा रही है, बिटिया?'",
+     "image_prompt": "headlights blazing on a little girl with a lantern on a foggy mountain road, a man's silhouette",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "devendra"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — गौरी?",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "मुन्नी भागी, देवदार के बीच। देवेंद्र के आदमी पीछे। उसे एक पुराना रास्ता याद था, जो हरि काका ने दिखाया था।",
+     "image_prompt": "a little girl running between giant deodar trees at night, torches chasing behind",
+     "camera": "pan-left",
+     "refs": [
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "वो खदान के पिछले रास्ते से अंदर पहुँची। लकड़ी की कोठरी में गौरी बैठी थी, थकी, पर ज़िंदा।",
+     "image_prompt": "a little girl reaching a wooden cell in a mine tunnel, the heroine inside looking up",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "gauri"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "मुन्नी ने हरि काका की पुरानी चाबी से ताला खोला। गौरी ने उसे गले लगा लिया।",
+     "image_prompt": "a woman hugging a little girl tightly in a dark mine tunnel, an old key in the lock",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "पर गले लगते ही मुन्नी के अंदर से एक काली हवा निकली। और गौरी के अंदर समा गई।",
+     "image_prompt": "a black smoke-like shadow pouring from a child into a woman during a hug, both gasping",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "भैरो ने मुन्नी को छोड़ दिया था। क्योंकि उसे इससे बेहतर बर्तन मिल गया था। शारदा का ख़ून।",
+     "image_prompt": "the heroine's eyes turning gold for a moment, the little girl falling back in fear",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "गौरी उठी। उसकी चाल बदल गई थी। उसने मुन्नी का हाथ पकड़ा। बोली, 'चल मुन्नी, घर चलते हैं।' पर आवाज़ उसकी नहीं थी।",
+     "image_prompt": "the possessed heroine walking with a frightened little girl down a mine tunnel, lantern light, golden eyes",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उस रात गाँव वालों ने देखा, मास्टरनी जंगल की तरफ़ जा रही थी, हाथ में लालटेन। और उसके पीछे, एक कतार में, गाँव के सारे बच्चे।",
+     "image_prompt": "a woman with a lantern walking into a misty forest at night followed by a silent line of village children",
+     "camera": "drone-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — बच्चों की कतार",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "गाँव में हाहाकार मच गया। माएँ चीख़ रही थीं। 'डायन की बेटी भी डायन निकली!'",
+     "image_prompt": "village mothers screaming in a torch-lit square, men grabbing axes and sticks",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "gussa"
+    },
+    {
+     "narration": "पर जंगल में, गौरी के अंदर, एक लड़ाई चल रही थी। भैरो बच्चों को खदान की तरफ़ खींच रहा था। और गौरी, पूरी ताक़त से, उन्हें मंदिर की तरफ़ मोड़ रही थी।",
+     "image_prompt": "a split image of a woman's face, one eye gold one eye brown, a forest fork with a mine and a temple",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "हर क़दम पर उसका शरीर काँपता। नाक से ख़ून बहता। पर उसने लालटेन नीचे नहीं की।",
+     "image_prompt": "the heroine trembling with blood from her nose, still holding a lantern high, children behind her",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "सुबह से पहले बच्चे पहाड़ी के पुराने देवी मंदिर में पहुँच गए। गौरी ने आख़िरी बच्चे को अंदर किया, और मंदिर की देहरी पर गिर पड़ी।",
+     "image_prompt": "children safe inside an old hill temple at dawn, the heroine collapsed on the threshold",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "भैरो देहरी पार नहीं कर सकता था। गौरी के अंदर वो चीख़ा, ग़ुस्से से, दर्द से।",
+     "image_prompt": "a dark shadow screaming as it is stopped at a temple threshold by a glowing line of light",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "पर तभी मंदिर के बाहर मशालें आईं। देवेंद्र के साथ पूरा गाँव। हाथों में कुल्हाड़ियाँ।",
+     "image_prompt": "a mob with torches and axes surrounding a hill temple at dawn, the slick man leading",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "देवेंद्र बोला, 'देख लो! ये बच्चों को मंदिर में बलि देने लाई है! बीस साल पहले इसकी माँ के साथ जो हुआ, वही आज होगा!'",
+     "image_prompt": "the slick man shouting and pointing at the collapsed heroine, the mob raising axes",
+     "camera": "push-in",
+     "refs": [
+      "devendra",
+      "gauri"
+     ],
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — इतिहास",
+   "mood": "horror",
+   "music": "dark Himalayan horror score, low drones, distant temple conch, eerie flute, wind in pine trees, slow tension, no drums",
+   "scenes": [
+    {
+     "narration": "भीड़ आगे बढ़ी। तभी मंदिर के अंदर से मुन्नी निकली, और गौरी के सामने खड़ी हो गई। फिर उसके पीछे सारे बच्चे।",
+     "image_prompt": "a little girl standing before the fallen heroine, then all the village children lining up behind her",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "gauri"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "'दीदी हमें बचाने लाई हैं! खदान में वो काला भैरो है, और उसका पुजारी ये है!' मुन्नी ने देवेंद्र की तरफ़ उँगली उठाई।",
+     "image_prompt": "the little girl pointing at the slick man, the crowd hesitating, torches flickering",
+     "camera": "push-in",
+     "refs": [
+      "munni",
+      "devendra"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "भीड़ रुक गई। और तभी हवा ठंडी हो गई। मंदिर के ऊपर रोशनी उठी। शारदा। उसकी ज़ंजीरें टूटी हुई थीं।",
+     "image_prompt": "a radiant ghost woman rising above a hill temple at dawn, broken chains falling, the crowd gasping",
+     "camera": "tilt-up",
+     "refs": [
+      "sharda"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसके साथ छोटू और वो सारे बच्चे, जो बरसों पहले गायब हुए थे। रोशनी के बच्चे। गाँव वालों ने अपने खोए बच्चों को पहचाना।",
+     "image_prompt": "glowing child spirits standing beside the ghost mother, villagers dropping their axes and weeping",
+     "camera": "push-in",
+     "refs": [
+      "chhotu",
+      "sharda"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "शारदा बोलीं, 'डायन मैं नहीं थी। डायन वो सोना था, जिसके लालच में तुमने अपने बच्चे गँवाए।'",
+     "image_prompt": "the ghost mother speaking to the kneeling crowd, golden dawn light behind her",
+     "camera": "push-in",
+     "refs": [
+      "sharda"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "गौरी ने आँखें खोलीं। आधी भूरी, आधी सोने की। बोली, 'माँ, उसे रोकने के लिए मुझे अंदर जाना होगा। सोने के कमरे में। अकेले।'",
+     "image_prompt": "the heroine rising weakly, one brown eye one golden eye, looking at her ghost mother",
+     "camera": "push-in",
+     "refs": [
+      "gauri",
+      "sharda"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसके अंदर भैरो हँसा। 'जा, अंदर आ। तू भी अपनी माँ की तरह वहीं मरेगी।'",
+     "image_prompt": "a dark distorted reflection of the heroine's face in a temple bell, laughing",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — सोने का कमरा",
+   "mood": "horror",
+   "music": "terrifying Himalayan horror score, deep drones, whispering voices, sudden silences, creaking wood, heartbeat",
+   "scenes": [
+    {
+     "narration": "अमावस की रात। गौरी के पीछे पूरा गाँव था। हर घर से एक पोटली। सोने के गहने, सिक्के, ईंटें। सौ साल का सोना।",
+     "image_prompt": "villagers carrying bundles of gold jewellery and coins in a torchlit line toward a mine at night",
+     "camera": "drone-in",
+     "refs": [
+      "gauri"
+     ]
+    },
+    {
+     "narration": "सबने अपना सोना खदान के मुहाने पर रख दिया। देवेंद्र अकेला पीछे खड़ा था, अपनी सोने की चेन कसकर पकड़े।",
+     "image_prompt": "a pile of gold at a mine entrance, the slick man alone in the background clutching his gold chain",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "गौरी सोना लेकर अंदर गई। भैरो की मूर्ति की आँखें धधक रही थीं। गुफा हिल रही थी।",
+     "image_prompt": "the heroine dragging a cart of gold into a glowing cavern, the idol's eyes blazing, rocks falling",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उसने सोना मूर्ति के सामने के गड्ढे में डालना शुरू किया। हर मुट्ठी के साथ भैरो चीख़ता, और गौरी के अंदर से काली हवा निकलती।",
+     "image_prompt": "gold coins pouring into a dark pit before the idol, black smoke leaving the heroine's body",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "आख़िरी पोटली बची थी। तभी पीछे से किसी ने गौरी को धक्का दिया। देवेंद्र। 'ये सोना मेरा है!'",
+     "image_prompt": "the slick man shoving the heroine, grabbing the last bundle of gold in the shaking cavern",
+     "camera": "push-in",
+     "refs": [
+      "devendra",
+      "gauri"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "भैरो की आँखें देवेंद्र की तरफ़ मुड़ीं। और ज़मीन से काली जड़ें निकलकर उसके पैरों से लिपट गईं।",
+     "image_prompt": "black roots erupting from the ground wrapping around the slick man's legs, his terrified face",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "गुफा की छत टूटने लगी। रास्ता बंद हो गया। और गौरी, अँधेरे में, अकेली रह गई।",
+     "image_prompt": "a cavern ceiling collapsing, the exit sealed by rock, a woman alone in the dark with a dying lantern",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "अमावस की लोरी — आख़िरी लोरी — फ़िनाले",
+   "mood": "horror",
+   "music": "emotional Indian score after horror, soft bansuri and sarangi, gentle strings, hopeful and heartbreaking, slow",
+   "scenes": [
+    {
+     "narration": "अँधेरा। धूल। गौरी की साँस टूट रही थी। तभी उसने एक धुन सुनी। वही लोरी। माँ की।",
+     "image_prompt": "a dusty dark collapsed cave, a faint warm glow appearing, a woman on the ground looking up",
+     "camera": "push-in",
+     "refs": [
+      "gauri"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "शारदा रोशनी बनकर आई। उसके पीछे छोटू, और सारे रोशनी के बच्चे। उन्होंने मिलकर गिरती चट्टानों को थाम लिया।",
+     "image_prompt": "a radiant ghost mother and glowing children holding up falling rocks with their light",
+     "camera": "tilt-up",
+     "refs": [
+      "sharda",
+      "chhotu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "देवेंद्र ने आख़िरी पोटली गड्ढे में फेंक दी, रोते हुए। 'मुझे माफ़ करो!' भैरो की मूर्ति चटकी, और धूल बनकर बिखर गई।",
+     "image_prompt": "the slick man throwing gold into a pit in tears, the black idol cracking and crumbling to dust",
+     "camera": "push-in",
+     "refs": [
+      "devendra"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "बच्चों ने एक रास्ता बनाया, रोशनी का। गौरी और देवेंद्र रेंगते हुए बाहर निकले, जहाँ पूरा गाँव इंतज़ार कर रहा था।",
+     "image_prompt": "a glowing tunnel of light in the rocks, two people crawling out of a mine into dawn, villagers rushing forward",
+     "camera": "zoom-out",
+     "refs": [
+      "gauri",
+      "devendra"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "शारदा ने गौरी के माथे को छुआ। 'अब मैं जा सकती हूँ, मेरी गौरी।' और छोटू ने आख़िरी बार कहा, 'दीदी, लोरी गाती रहना।'",
+     "image_prompt": "a glowing ghost mother kissing her daughter's forehead at sunrise, a glowing boy waving",
+     "camera": "push-in",
+     "refs": [
+      "sharda",
+      "gauri",
+      "chhotu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "सारी रोशनियाँ सूरज की पहली किरण के साथ आसमान में घुल गईं। देवेंद्र ने खुद पुलिस को सब बता दिया। खदान हमेशा के लिए बंद कर दी गई।",
+     "image_prompt": "lights rising into a golden Himalayan sunrise, police and villagers sealing a mine entrance with stones",
+     "camera": "drone-in",
+     "refs": [],
+     "mood": "khushi"
+    },
+    {
+     "narration": "अगले बसंत, खदान के ऊपर गाँव वालों ने देवदार के सौ पौधे लगाए, हर खोए बच्चे के नाम एक। और हर शाम, गौरी और मुन्नी उनके बीच बैठकर, वही लोरी गाते हैं।",
+     "image_prompt": "a teacher and a little girl with a red ribbon singing among young deodar saplings at sunset, mountains glowing",
+     "camera": "zoom-out",
+     "refs": [
+      "gauri",
+      "munni"
+     ],
+     "mood": "pyaar"
     }
    ]
   }
