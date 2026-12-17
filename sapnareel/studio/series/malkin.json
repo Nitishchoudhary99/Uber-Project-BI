@@ -485,7 +485,7 @@
     },
     {
      "narration": "उसी रात जयपुर जेल में अचानक बिजली चली गई, और दस मिनट तक सिर्फ़ अँधेरा और सायरन की चीख़ थी। जब बत्तियाँ लौटीं, तो कोठरी नंबर सत्रह का दरवाज़ा खुला पड़ा था।",
-     "image_prompt": "A dark Indian prison corridor during a power cut, with an open empty cell door and a single emergency light that is visibly flashing red. Ensure the corridor is dark and the light is visibly flashing red.",
+     "image_prompt": "A dark Indian prison corridor during a power cut, with an open empty cell door and a single emergency light that is visibly flashing red. Ensure the corridor is dark and the light is visibly flashing red, with clear indication of the flashing effect. Make sure the light is actually flashing and not just a steady red light.",
      "camera": "pan-right",
      "refs": [],
      "mood": "dar",
@@ -493,7 +493,7 @@
     },
     {
      "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
-     "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor, no visible text, letters or graffiti",
+     "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor, no visible text, letters or graffiti, no text on the wall",
      "camera": "push-in",
      "refs": [
       "kamini"
