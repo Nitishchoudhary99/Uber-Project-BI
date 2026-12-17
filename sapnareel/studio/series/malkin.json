@@ -1282,7 +1282,8 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "बिल्ली तड़पने लगी। दो पल। बस दो पल। अनन्या ने पेट पर हाथ रखा और काँप गई। ज़हर उसके बच्चे से बस एक घूँट दूर था।",
@@ -1291,43 +1292,48 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
-     "image_prompt": "the hero pulling a veil off a maid, revealing a woman with short hair, shock",
+     "image_prompt": "The scene should show: the hero pulling a veil off a maid, revealing a woman with short hair and a warm smile, shock. Ensure the woman has short hair and is wearing a pastel designer saree with pearl earrings.",
      "camera": "push-in",
      "refs": [
       "raghu",
       "tara"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the hero pulling a veil off a maid, revealing a woman with short hair, shock"
     },
     {
      "narration": "तारा पागलों की तरह हँसी। 'कामिनी ने भेजा है मुझे। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।'",
-     "image_prompt": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
+     "image_prompt": "A vertical Indian film scene showing a woman with short stylish hair laughing madly as she is held by the hero in a dark corridor. Ensure the woman has short hair.",
      "camera": "push-in",
      "refs": [
       "tara",
       "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor"
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
-     "image_prompt": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying",
+     "image_prompt": "The scene should show Raghu, a 32-year-old tall handsome Indian man with a sharp jawline, short black hair, light stubble, and intense calm dark eyes, wearing a plain white shirt with sleeves rolled up, looking around a dark haveli hall in panic, with an empty rocking chair swaying.",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying"
     },
     {
      "narration": "सावित्री का कमरा ख़ाली था। खिड़की खुली थी। पर्दे पर एक नोट टँगा था, हवा में फड़फड़ाता। 'माँ चाहिए, तो वसीयत चाहिए। अकेले आना। जोधपुर।'",
-     "image_prompt": "an empty bedroom with an open window, a note pinned to the curtain fluttering in the wind",
+     "image_prompt": "An empty bedroom with an open window, a note pinned to the curtain and clearly fluttering in the wind.",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an empty bedroom with an open window, a note pinned to the curtain fluttering in the wind"
     },
     {
      "narration": "राघव ने गाड़ी की चाबी उठाई। अनन्या ने उसकी कलाई पकड़ ली। आवाज़ धीमी थी, पर इरादा पत्थर। 'इस बार अकेले नहीं। वो मेरी माँ हैं। और ये मेरी लड़ाई है।'",
@@ -1337,7 +1343,8 @@
       "ananya",
       "raghu"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     }
    ]
   },
