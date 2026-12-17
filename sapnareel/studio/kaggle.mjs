@@ -10,6 +10,7 @@
 // Clips are saved as studio/.state/<series>-eN-sM.motion.mp4; film.mjs uses them when present.
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { picturePrompt } from "./picprompt.mjs";
 
@@ -91,6 +92,11 @@ if (cmd === "push") {
   // --only 4.2,5.4: just these scenes (a voice the auto check did not like); --seed N: another take of the voice.
   const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1].split(",").map((r) => `e${r.replace(".", "-s")}`) : null;
   if (only) scenes.splice(0, scenes.length, ...scenes.filter((x) => only.includes(x.name)));
+  // --local DIR: speak on this machine's CPU instead of the Kaggle GPU (when Kaggle is busy or stuck).
+  if (process.argv.includes("--local")) {
+    execFileSync("python3", [path.join(HERE, "kaggle_voice.py")], { stdio: "inherit", env: { ...process.env, VOICE_OUT: process.argv[process.argv.indexOf("--local") + 1], KAHANITV_JOB: JSON.stringify({ scenes, gender, seed: opt("seed", 7) }) } });
+    process.exit(0);
+  }
   const text = fs.readFileSync(path.join(HERE, "kaggle_voice.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ scenes, gender, seed: opt("seed", 7) })));
   const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
     isPrivate: true, enableGpu: true, enableInternet: true });

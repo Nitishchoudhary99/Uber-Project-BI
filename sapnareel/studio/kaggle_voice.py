@@ -4,9 +4,10 @@
 # character's line) are joined with a short pause, like film.mjs does.
 import json, os, re, subprocess, sys, time
 JOB = json.loads(os.environ.get("KAHANITV_JOB") or "__JOB__")
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git"], check=True)
+LOCAL = bool(os.environ.get("VOICE_OUT"))
+if not LOCAL: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git"], check=True)
 # parler-tts pulls an old protobuf that the newer sentencepiece cannot import; upgrade it on its own.
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "--no-deps", "protobuf>=5.29"], check=True)
+if not LOCAL: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "--no-deps", "protobuf>=5.29"], check=True)
 import numpy as np, soundfile as sf, torch
 from parler_tts import ParlerTTSForConditionalGeneration
 from transformers import AutoTokenizer
@@ -40,6 +41,6 @@ for sc in JOB["scenes"]:
     a = np.concatenate(pieces[:-1])
     n = int(len(a) * OUT / SR)
     a = np.interp(np.linspace(0, len(a) - 1, n), np.arange(len(a)), a).astype(np.float32)
-    sf.write(f"/kaggle/working/{sc['name']}.wav", a, OUT, subtype="PCM_16")
+    sf.write(f"{os.environ.get('VOICE_OUT', '/kaggle/working')}/{sc['name']}.wav", a, OUT, subtype="PCM_16")
     print(f"[{time.time()-t0:6.0f}s] {sc['name']} {len(a)/OUT:.1f}s", flush=True)
 print("all done", flush=True)

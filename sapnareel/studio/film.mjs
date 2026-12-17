@@ -583,6 +583,16 @@ async function kaggleVoice(out) {
   if (!m) return false;
   const env = { ...process.env, KAGGLE_SLUG: `kahanitv-voice-${slug}`.slice(0, 50) };
   const run = (...a) => execFileSync("node", [path.join(HERE, "kaggle.mjs"), ...a], { env, encoding: "utf8" });
+  if (process.env.LOCAL_VOICE === "1") {
+    // Kaggle busy or stuck: the same voice on this machine's CPU (a few minutes a scene).
+    const dir = fs.mkdtempSync(path.join(HERE, ".state", "lv-"));
+    try {
+      run("voice", file, `${m[1]}-${m[1]}`, "--only", `${m[1]}.${m[2]}`, "--seed", String(7 + Math.floor(Math.random() * 90)), "--local", dir);
+      fs.copyFileSync(path.join(dir, `e${m[1]}-s${m[2]}.wav`), out);
+    } catch (err) { console.error(`  local voice failed: ${String(err.message).slice(0, 200)}`); }
+    fs.rmSync(dir, { recursive: true, force: true });
+    return fs.existsSync(out);
+  }
   try {
     for (let t = 0; t < 120 && /running|queued/.test(run("status")); t++) await new Promise((r) => setTimeout(r, 60000));
     run("voice", file, `${m[1]}-${m[1]}`, "--only", `${m[1]}.${m[2]}`, "--seed", String(7 + Math.floor(Math.random() * 90)));

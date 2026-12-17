@@ -13,6 +13,7 @@
 3. The episode is made again and checked again, at most 2 rounds. Every step goes to .state/qc/report.txt in
    plain words, so a person (or Claude) only reads one line per episode.
 """
+import tempfile, shutil
 import base64
 import json
 import os
@@ -198,6 +199,15 @@ def main():
             env = dict(os.environ, KAGGLE_SLUG=kslug)
             # only the missing scenes, in another take; then wait while Kaggle has it queued or running
             missing = ",".join(f"{e}.{s}" for s in range(1, n + 1) if not os.path.exists(os.path.join(STATE, f"{slug}-e{e}-s{s}.wav")))
+            if os.environ.get("LOCAL_VOICE") == "1":
+                # Kaggle busy or stuck: the same voice on this machine's CPU, straight into .state
+                d = tempfile.mkdtemp(dir=STATE, prefix="lv-")
+                subprocess.run(["node", "kaggle.mjs", "voice", file, f"{e}-{e}", "--only", missing, "--seed", str(7 + rnd), "--local", d], cwd=HERE, env=env)
+                for f in os.listdir(d):
+                    shutil.move(os.path.join(d, f), os.path.join(STATE, f"{slug}-{f}"))
+                shutil.rmtree(d, ignore_errors=True)
+                subprocess.run(["node", "film.mjs", file, "--episodes", str(e)], cwd=HERE)
+                continue
             subprocess.run(["node", "kaggle.mjs", "voice", file, f"{e}-{e}", "--only", missing, "--seed", str(7 + rnd)], cwd=HERE, env=env)
             time.sleep(90)
             while re.search(r'"(running|queued)"', subprocess.run(["curl", "-s", "https://www.kaggle.com/api/v1/kernels/status?userName="
