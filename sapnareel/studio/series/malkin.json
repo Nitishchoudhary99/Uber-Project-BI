@@ -1336,7 +1336,7 @@
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
-     "image_prompt": "The scene should show: the hero pulling a veil off a maid, revealing a woman with short hair and a warm smile, shock. Ensure the woman has short hair and is wearing a pastel designer saree with pearl earrings.",
+     "image_prompt": "The scene should show: the hero pulling a veil off a woman, revealing Tara with short hair and a warm smile, shock. Ensure the woman has short hair and is wearing a pastel designer saree with pearl earrings. Avoid using a woman with long hair or a different saree. Avoid using a woman with long hair.",
      "camera": "push-in",
      "refs": [
       "raghu",
@@ -1354,7 +1354,8 @@
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor"
+     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
+     "qc_ok": true
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
@@ -1364,11 +1365,12 @@
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying"
+     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री का कमरा ख़ाली था। खिड़की खुली थी। पर्दे पर एक नोट टँगा था, हवा में फड़फड़ाता। 'माँ चाहिए, तो वसीयत चाहिए। अकेले आना। जोधपुर।'",
-     "image_prompt": "An empty bedroom with an open window, a note pinned to the curtain and clearly fluttering in the wind.",
+     "image_prompt": "An empty bedroom with an open window, a note pinned to the curtain and clearly fluttering in the wind. Ensure the note is visibly moving as if affected by the wind.",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
