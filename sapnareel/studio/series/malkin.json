@@ -1208,7 +1208,8 @@
      "refs": [
       "kamini"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "उसने पुराना फ़ोन घुमाया। 'विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी, मैं हूँ।'",
@@ -1217,7 +1218,8 @@
      "refs": [
       "kamini"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "उधर उदयपुर में अनन्या रिपोर्ट हाथ में लिए खड़ी थी। आँखों से आँसू, होंठों पर हँसी। 'राघव, तुम पापा बनने वाले हो।' राघव ने उसे गोद में उठा लिया।",
@@ -1227,7 +1229,8 @@
       "ananya",
       "raghu"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "उस रात हवेली में हज़ार दीये जले। और बरसों बाद, विक्रम और सावित्री ने एक साथ आरती की। घंटी बजी, और पहली बार ये घर सच में मंदिर जैसा लगा।",
@@ -1236,21 +1239,24 @@
      "refs": [
       "vikram"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "आधी रात। रसोई में एक नई नौकरानी। घूँघट नीचे तक। धीमी चाल। उसने अनन्या के लिए दूध गरम किया, और उसमें कुछ मिलाया। चुपचाप।",
      "image_prompt": "a veiled maid warming milk in a haveli kitchen at night, her face hidden",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री पानी पीने आई थीं। उनकी नज़र नौकरानी के हाथ पर पड़ी। उँगली पर एक पुराना जला हुआ निशान। बिल्कुल वैसा, जैसा बीस साल पहले कामिनी के हाथ पर था।",
      "image_prompt": "close-up of a maid's hand with an old scar holding a glass of milk, an old woman noticing",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री गलियारे में दौड़ीं। अनन्या के कमरे का दरवाज़ा खुला था। और अनन्या, गिलास होंठों तक ले जा चुकी थी।",
@@ -1259,7 +1265,8 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
