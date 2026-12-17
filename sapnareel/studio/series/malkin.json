@@ -1170,11 +1170,12 @@
       "vikram"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes"
+     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
-     "image_prompt": "An old man kneeling before an old white-haired woman, both crying, white cremation clothes. The man should have silver hair and a moustache, and be wearing a cream silk kurta, matching the reference photo of Vikram Malhotra.",
+     "image_prompt": "An old man kneeling before an old white-haired woman, both crying, white cremation clothes. The man should have silver hair and a moustache, and be wearing a cream silk kurta, matching the reference photo of Vikram Malhotra. Ensure the man has a clear moustache.",
      "camera": "push-in",
      "refs": [
       "vikram"
@@ -1204,7 +1205,7 @@
     },
     {
      "narration": "'अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।' स्याही पर एक आँसू गिरा, और शब्द धुँधले हो गए।",
-     "image_prompt": "A vertical Indian film scene showing a close-up of handwriting on a letter, with a tear drop smudging the ink. Avoid showing any readable text on the letter.",
+     "image_prompt": "A vertical Indian film scene showing a close-up of handwriting on a letter, with a tear drop smudging the ink. Ensure no text is readable on the letter. Blur or obscure the text to make it unreadable.",
      "camera": "push-in",
      "refs": [
       "ananya"
@@ -1214,14 +1215,15 @@
     },
     {
      "narration": "अनन्या दौड़ी। राघव को झकझोरा। 'राघव! पुलिस ने जो लाश निकाली थी, उसका चेहरा पहचान में आया था?' राघव उठ बैठा। 'नहीं।'",
-     "image_prompt": "A vertical Indian film scene showing a woman waking her husband at night, holding a letter, with alarm in her eyes. Ensure the woman's expression clearly shows alarm.",
+     "image_prompt": "A vertical Indian film scene showing a woman waking her husband at night, holding a letter, with clear alarm in her eyes. Ensure the woman's facial expression shows visible concern and alarm.",
      "camera": "push-in",
      "refs": [
       "ananya",
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes"
+     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes",
+     "qc_ok": true
     },
     {
      "narration": "उसी पल, हवेली के गेट के बाहर, अँधेरे में, किसी ने सिगरेट सुलगाई। लाइटर की लौ में दो अक्षर चमके। एस। एम।",
