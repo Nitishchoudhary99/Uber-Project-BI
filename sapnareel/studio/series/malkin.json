@@ -1126,22 +1126,24 @@
    "scenes": [
     {
      "narration": "पिछोला के घाट पर समर की चिता जली। सफ़ेद कपड़ों में पूरा परिवार। और सावित्री ने बीस साल में पहली बार अपने बेटे को छुआ, वो भी लकड़ियों के बीच।",
-     "image_prompt": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
+     "image_prompt": "A vertical Indian film scene showing a cremation by a lake in Udaipur, with Ananya, a 26-year-old beautiful Indian woman with big expressive kohl-lined eyes, long silky black hair, and a small red bindi, weeping while wearing a soft pink anarkali or red saree. Include Vikram Malhotra, a 60-year-old dignified Indian man with silver hair and moustache, wearing a cream silk kurta. Also include family members in white clothes. Avoid using different women for Ananya.",
      "camera": "push-in",
      "refs": [
       "ananya",
       "vikram"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes"
     },
     {
      "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
-     "image_prompt": "an old man kneeling before an old white-haired woman, both crying, white cremation clothes",
+     "image_prompt": "An old man kneeling before an old white-haired woman, both crying, white cremation clothes. The man should have silver hair and a moustache, and be wearing a cream silk kurta, matching the reference photo of Vikram Malhotra.",
      "camera": "push-in",
      "refs": [
       "vikram"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "an old man kneeling before an old white-haired woman, both crying, white cremation clothes"
     },
     {
      "narration": "सावित्री ने उन्हें उठाया। धुआँ दोनों के बीच था। 'तुमने मुझे बचा लिया, विक्रम। पर मेरा बेटा खो दिया। ये ज़ख़्म अब कभी नहीं भरेगा।'",
@@ -1150,7 +1152,8 @@
      "refs": [
       "vikram"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के ख़ाली कमरे में गई। मेज़ पर एक अधूरी चिट्ठी थी। बहन के नाम।",
@@ -1159,33 +1162,37 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।' स्याही पर एक आँसू गिरा, और शब्द धुँधले हो गए।",
-     "image_prompt": "close-up of handwriting on a letter, a tear drop smudging the ink",
+     "image_prompt": "A vertical Indian film scene showing a close-up of handwriting on a letter, with a tear drop smudging the ink. Avoid showing any readable text on the letter.",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of handwriting on a letter, a tear drop smudging the ink"
     },
     {
      "narration": "अनन्या दौड़ी। राघव को झकझोरा। 'राघव! पुलिस ने जो लाश निकाली थी, उसका चेहरा पहचान में आया था?' राघव उठ बैठा। 'नहीं।'",
-     "image_prompt": "a woman waking her husband in the night, holding the letter, alarm in her eyes",
+     "image_prompt": "A vertical Indian film scene showing a woman waking her husband at night, holding a letter, with alarm in her eyes. Ensure the woman's expression clearly shows alarm.",
      "camera": "push-in",
      "refs": [
       "ananya",
       "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes"
     },
     {
      "narration": "उसी पल, हवेली के गेट के बाहर, अँधेरे में, किसी ने सिगरेट सुलगाई। लाइटर की लौ में दो अक्षर चमके। एस। एम।",
      "image_prompt": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
