@@ -952,7 +952,7 @@
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
-     "image_prompt": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial. Make sure the woman with short hair has a cold smile.",
+     "image_prompt": "An elegant woman with short hair standing in a doorway with a cold smile, a frightened woman holding a vial. Make sure the woman with short hair is smiling coldly.",
      "camera": "push-in",
      "refs": [
       "tara",
@@ -963,7 +963,7 @@
     },
     {
      "narration": "'मैं राघव की सगी बहन नहीं हूँ। पापा ने मुझे गोद लिया था। तीस साल उनकी सेवा की। और वसीयत में मुझे मिला, एक रुपया।' उसकी आवाज़ में बरसों का ज़हर था।",
-     "image_prompt": "The scene should show: the woman with short hair speaking bitterly by a window, city lights behind her. Ensure the woman has short hair.",
+     "image_prompt": "The scene should show: the woman with short hair speaking bitterly by a window, city lights behind her. Ensure the woman has short hair and is the same person as in the reference photo.",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -973,7 +973,7 @@
     },
     {
      "narration": "तारा ने क़रीब आकर फुसफुसाया। 'और पता है, पापा के गिलास में ज़हर किसने डाला था? कामिनी ने। पर कामिनी तक ज़हर पहुँचाया किसने? मैंने।'",
-     "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close, ensure the woman has short hair",
+     "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close, ensure the woman has short hair and is the same person as in the reference photo",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -990,11 +990,12 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman with a vial advancing on a frightened young woman in a locked bedroom"
+     "image_prompt_first": "a woman with a vial advancing on a frightened young woman in a locked bedroom",
+     "qc_ok": true
     },
     {
      "narration": "तभी दरवाज़े के बाहर, ताली की आवाज़। एक। दो। तीन। धीमी, सधी हुई। दरवाज़ा खुला। लाल साड़ी। कामिनी। 'शाबाश, तारा। अब असली खेल शुरू होगा।'",
-     "image_prompt": "A glamorous cruel woman in a red saree with sharp eyebrows, dark red lipstick, hair in a tight bun, and heavy diamond jewellery entering slowly and clapping, two other women frozen.",
+     "image_prompt": "A glamorous cruel woman in a red saree with sharp eyebrows, dark red lipstick, hair in a tight bun, and heavy diamond jewellery entering slowly and clapping, two other women frozen. Ensure the woman in the red saree has sharp eyebrows and her hair is in a tight bun.",
      "camera": "push-in",
      "refs": [
       "kamini",
