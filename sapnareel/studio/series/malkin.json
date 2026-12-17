@@ -779,12 +779,14 @@
    "scenes": [
     {
      "narration": "अनन्या ने राघव को कुछ नहीं बताया। माँ की बात थी। वो अकेली निकल पड़ी। कुंभलगढ़ की लंबी दीवार चाँद के नीचे किसी सोते हुए साँप जैसी फैली थी। और हवा में सिर्फ़ उसकी लालटेन की आवाज़ थी।",
-     "image_prompt": "the great wall of Kumbhalgarh fort under moonlight, a lone woman with a lantern walking on it",
+     "image_prompt": "the great wall of Kumbhalgarh fort under moonlight, a lone woman with a lantern walking on it, avoid showing a different fort",
      "camera": "drone-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the great wall of Kumbhalgarh fort under moonlight, a lone woman with a lantern walking on it",
+     "qc_ok": true
     },
     {
      "narration": "क़िले का एक बंद कमरा। पत्थर की ठंडी दीवारें। कोने में एक बूढ़ी औरत। सफ़ेद बाल, ख़ाली आँखें। अनन्या ने साँस रोकी, और धीरे से पुकारा, 'माँ?'",
@@ -793,26 +795,30 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "औरत ने सिर उठाया। कुछ नहीं बोली। फिर उसके होंठ हिले, और एक लोरी निकली। वही लोरी, जो अनन्या को बचपन में सपनों में सुनाई देती थी, और जिसे वो कभी समझ नहीं पाई।",
-     "image_prompt": "close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light",
+     "image_prompt": "Close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light. Ensure the singing woman is old and clearly distinguishable from the young woman.",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light"
     },
     {
      "narration": "अनन्या माँ से लिपट गई। बीस साल। बीस साल का इंतज़ार। तभी पीछे भारी दरवाज़ा धड़ाम से बंद हुआ। बाहर से समर की आवाज़ आई। 'माँ-बेटी का मिलन मुबारक हो।'",
-     "image_prompt": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside",
+     "image_prompt": "a vertical Indian film scene. The scene should show: a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside. Only the young woman and the old woman should be inside the fort.",
      "camera": "push-in",
      "refs": [
       "ananya",
       "samar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside",
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़े के नीचे से धुआँ आने लगा। फिर आग की लपटें। अनन्या ने माँ को अपने आँचल में छुपा लिया। 'कुछ नहीं होगा माँ। इस बार मैं हूँ।'",
@@ -821,7 +827,8 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "पत्थर की खिड़की चूर-चूर हुई। धुएँ को चीरता हुआ राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था। 'मुझसे छुपकर आई थी? बाद में बात करेंगे। पहले चलो।'",
@@ -830,7 +837,8 @@
      "refs": [
       "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "तीनों बाहर निकले। पर क़िले की दीवार पर, आग की रोशनी में, समर खड़ा था। हाथ में बंदूक। और उसका निशाना अनन्या नहीं, राघव नहीं। बूढ़ी सावित्री थी।",
@@ -841,7 +849,8 @@
       "raghu",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
