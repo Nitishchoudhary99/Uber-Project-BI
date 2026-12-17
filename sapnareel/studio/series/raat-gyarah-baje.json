@@ -940,12 +940,13 @@
    "scenes": [
     {
      "narration": "आधी रात 'नैना' घर लौटी। पीला दुपट्टा, थकी आँखें। ईशान ने दौड़कर उसे सीने से लगा लिया। 'कहाँ थी तुम? फ़ोन क्यों बंद था? मैं मर रहा था डर से।'",
-     "image_prompt": "a man hugging a woman in a yellow dupatta at the door of a home at night",
+     "image_prompt": "a man hugging a woman in a black leather jacket over a maroon top at the door of a home at night",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "a man hugging a woman in a yellow dupatta at the door of a home at night"
     },
     {
      "narration": "माँ ने चाय बनाई। 'नैना' ने कप उठाया, और दो चम्मच चीनी डाल दी। माँ का हाथ रुक गया। नैना बारह साल से बिना चीनी की चाय पीती थी।",
@@ -954,27 +955,30 @@
      "refs": [
       "maa",
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रात को खिड़की के पास ईशान ने वो धुन गुनगुनाई। उनकी धुन। जिसकी अगली पंक्ति हमेशा नैना पूरी करती थी। उसने गुनगुनाकर इंतज़ार किया।",
-     "image_prompt": "the hero humming softly at a window at night, a woman in a yellow dupatta behind him",
+     "image_prompt": "The scene should show: the hero humming softly at a window at night, Meera in a yellow dupatta behind him. Make sure the woman in the yellow dupatta matches the reference photo of Meera.",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the hero humming softly at a window at night, a woman in a yellow dupatta behind him"
     },
     {
      "narration": "पर पीछे से कोई आवाज़ नहीं आई। 'नैना' ने करवट ले ली। 'आज बहुत थक गई हूँ, कल।' ईशान मुस्कुराया। पर वो मुस्कान, उसकी आँखों तक नहीं पहुँची।",
-     "image_prompt": "a woman turning away to bed, the man watching her back with dawning suspicion",
+     "image_prompt": "A woman turning away to bed, the man watching her back with dawning suspicion. Make sure the woman is clearly turning away and moving towards a bed.",
      "camera": "push-in",
      "refs": [
       "meera",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman turning away to bed, the man watching her back with dawning suspicion"
     },
     {
      "narration": "रात के तीन बजे ईशान की नींद खुली। बालकनी का दरवाज़ा आधा खुला था। 'नैना' फ़ोन पर फुसफुसा रही थी। 'उसे कोई शक नहीं है। कल वो स्टेशन के कागज़ों पर दस्तख़त कर देगा।'",
@@ -984,16 +988,18 @@
       "meera",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "ईशान चुपचाप बिस्तर पर लौट आया। आँखें बंद कीं, जैसे सो रहा हो। पर चाँद की रोशनी में, उसकी खुली आँखें छत को घूरती रहीं।",
-     "image_prompt": "a man lying awake in the dark, eyes open, moonlight on his face",
+     "image_prompt": "a man lying awake in the dark, eyes open, moonlight on his face, make sure the man's eyes are open and he is awake",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a man lying awake in the dark, eyes open, moonlight on his face"
     },
     {
      "narration": "उसी वक़्त, शहर के बाहर, एक तहख़ाने में असली नैना ने आँखें खोलीं। हाथ-पैर बँधे। सिर में दर्द। और कोने के अँधेरे में, ज़ंजीरों में जकड़ा, एक दाढ़ी वाला आदमी। मीरा का पति, जो तीन साल से 'विदेश' में था।",
@@ -1002,7 +1008,8 @@
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
