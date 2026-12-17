@@ -937,7 +937,8 @@
      "refs": [
       "ananya",
       "tara"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रात को अनन्या चुपके से तारा के कमरे में घुसी। डिज़ाइनर बैग की परत फाड़ी। अंदर एक छोटी शीशी थी, और एक कागज़। सिंघानिया ग्रुप की नई वसीयत। सब कुछ, तारा के नाम।",
@@ -946,56 +947,62 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
-     "image_prompt": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial",
+     "image_prompt": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial. Make sure the woman with short hair has a cold smile.",
      "camera": "push-in",
      "refs": [
       "tara",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial"
     },
     {
      "narration": "'मैं राघव की सगी बहन नहीं हूँ। पापा ने मुझे गोद लिया था। तीस साल उनकी सेवा की। और वसीयत में मुझे मिला, एक रुपया।' उसकी आवाज़ में बरसों का ज़हर था।",
-     "image_prompt": "the woman with short hair speaking bitterly by a window, city lights behind her",
+     "image_prompt": "The scene should show: the woman with short hair speaking bitterly by a window, city lights behind her. Ensure the woman has short hair.",
      "camera": "push-in",
      "refs": [
       "tara"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the woman with short hair speaking bitterly by a window, city lights behind her"
     },
     {
      "narration": "तारा ने क़रीब आकर फुसफुसाया। 'और पता है, पापा के गिलास में ज़हर किसने डाला था? कामिनी ने। पर कामिनी तक ज़हर पहुँचाया किसने? मैंने।'",
-     "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close",
+     "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close, ensure the woman has short hair",
      "camera": "push-in",
      "refs": [
       "tara"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a cruel confession in a dim room, the woman with short hair leaning in close"
     },
     {
      "narration": "अनन्या पीछे हटी। दरवाज़े का हैंडल घुमाया। बंद। तारा ने शीशी खोली। 'घबराओ मत। ये दर्द नहीं देता। बस नींद आती है, धीरे-धीरे। जैसे भैया को आ रही थी।'",
-     "image_prompt": "a woman with a vial advancing on a frightened young woman in a locked bedroom",
+     "image_prompt": "A woman holding a vial menacingly advancing on a frightened young woman in a locked bedroom. The woman with the vial should have a serious or threatening expression, and the young woman should look scared.",
      "camera": "push-in",
      "refs": [
       "tara",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman with a vial advancing on a frightened young woman in a locked bedroom"
     },
     {
      "narration": "तभी दरवाज़े के बाहर, ताली की आवाज़। एक। दो। तीन। धीमी, सधी हुई। दरवाज़ा खुला। लाल साड़ी। कामिनी। 'शाबाश, तारा। अब असली खेल शुरू होगा।'",
-     "image_prompt": "a glamorous cruel woman in a red saree entering slowly and clapping, two other women frozen",
+     "image_prompt": "A glamorous cruel woman in a red saree with sharp eyebrows, dark red lipstick, hair in a tight bun, and heavy diamond jewellery entering slowly and clapping, two other women frozen.",
      "camera": "push-in",
      "refs": [
       "kamini",
       "tara",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a glamorous cruel woman in a red saree entering slowly and clapping, two other women frozen"
     }
    ]
   },
