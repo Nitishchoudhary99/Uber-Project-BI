@@ -1360,16 +1360,18 @@
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "नैना ने पिलास नीले तार पर रखा। दस सेकंड। हाथ काँपे। पाँच। उसने साँस रोकी। काटा। टाइमर रुक गया। तीन पर।",
-     "image_prompt": "close-up of pliers cutting a blue wire, a timer frozen at a few seconds",
+     "image_prompt": "A vertical Indian film scene showing a close-up of pliers cutting a blue wire, with a timer frozen at a few seconds visible in the frame. Ensure the timer is clearly seen and the character matches the reference photo of Naina.",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of pliers cutting a blue wire, a timer frozen at a few seconds"
     },
     {
      "narration": "ऊपर किनारे पर लोग तालियाँ बजा रहे थे, गले मिल रहे थे। किसी को नहीं पता था कि पुल के नीचे, कीचड़ में बैठी एक औरत, बच्चों की तरह रो रही थी।",
@@ -1378,31 +1380,35 @@
      "refs": [
       "naina"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "स्टेशन के फ़र्श पर ईशान ने मीरा का सिर अपनी गोद में रखा। मीरा मुस्कुराई, होंठों पर ख़ून। 'दीदी से कहना, मैं हमेशा उसके जैसी बनना चाहती थी। बस, कभी कह नहीं पाई।'",
-     "image_prompt": "the hero holding a wounded woman's head in his lap on a studio floor, her faint smile",
+     "image_prompt": "The scene should show: the hero holding a wounded woman's head in his lap on a studio floor, her faint smile. Ensure the woman has no bindi on her forehead.",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the hero holding a wounded woman's head in his lap on a studio floor, her faint smile"
     },
     {
      "narration": "एम्बुलेंस आई, पुलिस आई। पर राय की कुर्सी ख़ाली थी। और बगल की कुर्सी पर, कटी हुई टेप पड़ी थी।",
-     "image_prompt": "an ambulance outside a radio station at night, an empty chair with cut tape",
+     "image_prompt": "an ambulance outside a radio station at night, an empty chair with cut tape. Avoid visible text.",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an ambulance outside a radio station at night, an empty chair with cut tape"
     },
     {
      "narration": "माँ। राय भागते हुए माँ को भी ले गया था। उसकी काली गाड़ी शहर के सबसे ऊँचे रेडियो टावर की तरफ़ जा रही थी, जिसकी लाल बत्ती पूरे लखनऊ से दिखती थी।",
-     "image_prompt": "a black car speeding toward a tall red-lit radio tower at night",
+     "image_prompt": "a black car speeding toward a tall red-lit radio tower at night, ensure the car is in motion",
      "camera": "drone-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a black car speeding toward a tall red-lit radio tower at night"
     },
     {
      "narration": "ईशान के फ़ोन पर एक आख़िरी मैसेज आया। 'आख़िरी शो, बेटा। टावर पर। अकेले। और इस बार, ऑन एयर कोई नहीं होगा।'",
@@ -1411,7 +1417,8 @@
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
