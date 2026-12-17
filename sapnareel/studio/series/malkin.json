@@ -705,17 +705,20 @@
       "raghu",
       "vikram"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम बहुत देर चुप रहे। फिर उनकी आवाज़ टूट गई। 'क्योंकि समर मेरा बेटा है, राघव। मेरी जवानी की एक ग़लती।'",
-     "image_prompt": "an old man breaking down in tears in a dark study, the hero stunned",
+     "image_prompt": "An old man with silver hair and moustache wearing a cream silk kurta breaking down in tears in a dark study, the hero stunned",
      "camera": "push-in",
      "refs": [
       "vikram",
       "raghu"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "an old man breaking down in tears in a dark study, the hero stunned",
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़े के बाहर अनन्या का हाथ मुँह पर था। जो आदमी उसकी ज़िंदगी बर्बाद करना चाहता था, वो उसका भाई निकला।",
@@ -724,7 +727,8 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम ने फुसफुसाकर बात पूरी की। 'और समर को वो सच पता है, जो किसी को नहीं पता। अगर उसने मुँह खोला, तो सावित्री की मौत का इल्ज़ाम मुझ पर आएगा।'",
@@ -732,7 +736,8 @@
      "camera": "push-in",
      "refs": [
       "vikram"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उधर एक वीरान फ़ार्महाउस। मोमबत्ती की लौ। आमने-सामने कामिनी और समर। कामिनी ने गिलास उठाया। 'विक्रम को डराते रहो। हवेली हमारी, कंपनी हमारी।'",
@@ -742,7 +747,8 @@
       "kamini",
       "samar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "समर ने गिलास उठाया, पर पिया नहीं। उसकी नज़र दीवार पर टँगी एक तस्वीर पर अटक गई। सावित्री। और उस घमंडी आदमी की आँखों में, एक अजीब सा दर्द तैर गया।",
@@ -750,16 +756,19 @@
      "camera": "push-in",
      "refs": [
       "samar"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रात के ढाई बजे अनन्या का फ़ोन चमका। अनजान नंबर। 'मुझे पता है तेरी माँ कहाँ है। अकेली आना। कुंभलगढ़ क़िला। आधी रात। किसी को बताया, तो वो सच में मर जाएगी।'",
-     "image_prompt": "a phone screen glowing in the dark with an unknown message, a young woman's face lit by it",
+     "image_prompt": "a phone screen glowing in the dark with an unknown message, a young woman's face lit by it, no visible text on the phone screen",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a phone screen glowing in the dark with an unknown message, a young woman's face lit by it",
+     "qc_ok": true
     }
    ]
   },
