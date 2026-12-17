@@ -1020,16 +1020,19 @@
       "kamini",
       "tara"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'पंद्रह साल,' कामिनी ग़ुर्राई। 'ज़हर तेरा था, जेल मैं गई। तेरे बाप ने मुझे मोहरा बनाया, और तूने मेरी ज़िंदगी। आज हिसाब होगा।'",
-     "image_prompt": "a furious woman in a red saree accusing another woman, harsh light from a window",
+     "image_prompt": "A furious Kamini, 45, glamorous cruel Indian woman with sharp eyebrows, dark red lipstick, hair in a tight bun, red silk saree with heavy diamond jewellery, accusing another woman. Harsh light from a window.",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a furious woman in a red saree accusing another woman, harsh light from a window",
+     "qc_ok": true
     },
     {
      "narration": "दोनों औरतें एक-दूसरे पर टूट पड़ीं। अनन्या ने एक पल नहीं गँवाया। सीढ़ियाँ, आँगन, गेट। साड़ी हवा में उड़ती रही, और वो भागती रही, सीधे अस्पताल।",
@@ -1038,41 +1041,49 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव ने आँखें बंद कर लीं। 'तारा को मैंने अपनी उँगली पकड़कर चलना सिखाया था। उसे सज़ा भी मैं ही दिलवाऊँगा।'",
-     "image_prompt": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face",
+     "image_prompt": "A wounded man in a hospital bed holding his wife's hand, with visible signs of injury and pain on his face, and resolve in his eyes. Ensure the man appears injured.",
      "camera": "push-in",
      "refs": [
       "raghu",
       "ananya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face",
+     "qc_ok": true
     },
     {
      "narration": "उधर एक छोटे कमरे में, समर अपनी असली माँ के पैरों के पास बैठा था। सिर उनकी गोद में। 'माँ, मैंने बहुत पाप किए। पर अब एक काम सही करूँगा।'",
-     "image_prompt": "a repentant man sitting at the feet of an old white-haired woman in a quiet room",
+     "image_prompt": "a repentant man sitting at the feet of an old white-haired woman in a quiet room. Make sure the older person is a woman.",
      "camera": "push-in",
      "refs": [
       "samar"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a repentant man sitting at the feet of an old white-haired woman in a quiet room",
+     "qc_ok": true
     },
     {
      "narration": "अँधेरे गैराज में समर ने राघव को फ़ोन किया। 'कल रात की बोर्ड मीटिंग में तारा और कामिनी तुम्हारी कंपनी छीनने वाली हैं। मेरे पास वीडियो है। सबूत।'",
-     "image_prompt": "a man making a secret phone call in a dark garage",
+     "image_prompt": "A man making a secret phone call in a dark garage. Make sure the background is a dark garage, not a well-lit indoor area. Avoid bright lighting and ensure the setting looks like an indoor garage with dim or shadowy lighting.",
      "camera": "push-in",
      "refs": [
       "samar"
-     ]
+     ],
+     "image_prompt_first": "a man making a secret phone call in a dark garage"
     },
     {
      "narration": "फ़ोन कटा। समर मुड़ा। पीछे कोई साया था। अगली सुबह, पिछोला झील में पुलिस की बत्तियाँ जल रही थीं। समर की गाड़ी पानी में डूबी हुई थी।",
-     "image_prompt": "a car sinking into a dark lake at dawn, ripples spreading, police lights on the shore",
+     "image_prompt": "a car sinking into a dark lake at dawn, with the sky showing the first light of day, ripples spreading, police lights on the shore",
      "camera": "drone-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a car sinking into a dark lake at dawn, ripples spreading, police lights on the shore",
+     "qc_ok": true
     }
    ]
   },
