@@ -323,7 +323,11 @@ function sceneMood(sc) {
  * Music made once per prompt and shared: an episode or series asking for the same music gets the same loop
  * (STATE/music-<hash>.wav) instead of half an hour of MusicGen on the CPU again.
  */
+// Busy prompts (tabla, heartbeat drums, shehnai) came out cluttered under the voice. Every score is asked for
+// as a quiet underscore: few instruments, slow, no drums or vocals, so it sits behind the story.
+const UNDERSCORE = ", minimal soft ambient underscore for a spoken story, sparse, slow, no drums, no percussion, no vocals, gentle";
 function makeMusic(prompt, f) {
+  prompt = prompt.replace(/,?\s*(heavy |tense |light |heartbeat )?(tabla|drum|drums|percussion)\b[^,]*/gi, "") + UNDERSCORE;
   const shared = path.join(STATE, `music-${crypto.createHash("sha1").update(prompt).digest("hex").slice(0, 12)}.wav`);
   if (!fs.existsSync(shared)) {
     const [py, script] = process.env.MUSICGEN.split(" ");
@@ -511,13 +515,15 @@ ${events.join("\n")}
   const moodTracks = score ? Object.entries(moods).map(([md, r]) => ({ file: moodScore(md), ranges: r })) : [];
   if (!score) for (const r of Object.values(moods)) scary.push(...r);
   // Phone speakers: the music keeps out of the deep bass (it would rattle) and leaves room around the voice.
+  // The story is the voice: music stays a quiet bed under it (listeners found it too loud at 0.8).
+  const MUSIC_LEVEL = Number(process.env.MUSIC_LEVEL || 0.3);
   const PHONE = "highpass=f=85,equalizer=f=2800:t=q:w=1.4:g=-3.5";
   chain += score
-    ? `[${m}:a]aresample=48000,volume=0.8,${musicGate(scary, total)}afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4,${PHONE}[mus0];`
+    ? `[${m}:a]aresample=48000,volume=${MUSIC_LEVEL},${musicGate(scary, total)}afade=t=in:d=3,afade=t=out:st=${(total - 4).toFixed(2)}:d=4,${PHONE}[mus0];`
     : `[${m}:a]lowpass=f=1400,aecho=0.8:0.6:180|420:0.25|0.15,afade=t=in:d=3,afade=t=out:st=${(total - 3).toFixed(2)}:d=3[mus0];`;
   const mm = m + 1;
   moodTracks.forEach((t, k) => {
-    chain += `[${mm + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.75,${musicGate(t.ranges, total)}${PHONE}[mt${k}];`;
+    chain += `[${mm + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume=${(MUSIC_LEVEL * 0.9).toFixed(2)},${musicGate(t.ranges, total)}${PHONE}[mt${k}];`;
   });
   // Scene sounds: each fades in and out with its scene (the hit starts at full strength).
   const ma = mm + moodTracks.length;
@@ -536,7 +542,7 @@ ${events.join("\n")}
     + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key0];[key0]apad[key];";
   // Music and effects step back while someone speaks (side-chain ducking), then come up again in the gaps.
   // The key is padded with silence so the music runs on under the end card after the last line.
-  chain += "[mus][key]sidechaincompress=threshold=0.02:ratio=8:attack=25:release=700[duck];";
+  chain += "[mus][key]sidechaincompress=threshold=0.012:ratio=14:attack=15:release=900[duck];";
   // Phones: -14 LUFS like YouTube / Instagram, peaks kept under -1.5 dB.
   chain += `[nar][duck]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total.toFixed(2)},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]`;
 
