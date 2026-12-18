@@ -64,6 +64,7 @@ async function kagglePaint(e) {
   const env = { ...process.env, KAGGLE_SLUG: `kahanitv-paint-${slug}`.slice(0, 50),
     PICTURES_BRANCH: process.env.PICTURES_BRANCH || "ccr-74969fd4-ff9ez3" };
   const run = (...a) => execFileSync("node", [path.join(HERE, "kaggle.mjs"), ...a], { env, encoding: "utf8" });
+  if (process.env.LOCAL_VOICE === "1") return false; // Kaggle is stuck: don't wait hours in its queue
   try {
     if (!/pushed/.test(run("paint", file, `${e}-${e}`))) return false;
     for (let t = 0; t < 120; t++) { // up to 2 hours in the queue and painting
