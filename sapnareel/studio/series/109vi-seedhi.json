@@ -2920,29 +2920,33 @@
      "fx": [
       "flicker"
      ],
-     "motion": "He bursts out of the water gasping, water streaming off him"
+     "motion": "He bursts out of the water gasping, water streaming off him",
+     "qc_ok": true
     },
     {
      "narration": "बाबा ने मोहन की अस्थियाँ केसरिया कपड़े में हवन-कुंड के पास रखीं। दादी ने लाल जोड़ा उनके पास बिछा दिया।",
-     "image_prompt": "At night, remains wrapped in saffron cloth placed beside a sacred fire, a red bridal lehenga spread beside them, marigolds, lamps",
+     "image_prompt": "At night, remains wrapped in saffron cloth placed beside a sacred fire, a red bridal lehenga spread beside them, marigolds, lamps. Ensure the person in the image is not wearing the lehenga and that the remains are visible. The person should not be wearing the lehenga.",
      "camera": "zoom-in",
      "fx": [
       "embers",
       "glow"
-     ]
+     ],
+     "image_prompt_first": "At night, remains wrapped in saffron cloth placed beside a sacred fire, a red bridal lehenga spread beside them, marigolds, lamps"
     },
     {
      "narration": "तभी बावड़ी से धुंध उठी। सीढ़ियों पर गीले पैरों के निशान बनने लगे, ऊपर की ओर आते हुए। छन्न... छन्न...।",
-     "image_prompt": "Mist rising from the stepwell at night, wet bare footprints appearing on the stone steps one by one, climbing upward, lamps",
+     "image_prompt": "A vertical Indian film scene showing a mist rising from the stepwell at night, wet bare footprints appearing on the stone steps one by one, climbing upward, lamps.",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "motion": "Wet footprints appear step by step, climbing out of the mist"
+     "motion": "Wet footprints appear step by step, climbing out of the mist",
+     "image_prompt_first": "Mist rising from the stepwell at night, wet bare footprints appearing on the stone steps one by one, climbing upward, lamps",
+     "qc_ok": true
     },
     {
      "narration": "धुंध में रुक्मणी खड़ी थी। पर अब उसके बाल चेहरे पर नहीं थे। वो उन्नीस बरस की वही लड़की थी, लाल जोड़े में, आँखों में काजल।",
-     "image_prompt": "Rukmini as a beautiful young bride in a glowing red bridal lehenga standing in mist at the top of the stepwell, peaceful face, soft ethereal light",
+     "image_prompt": "Rukmini as a beautiful young bride in a glowing red bridal lehenga standing in mist at the top of the stepwell, peaceful face, soft ethereal light. Ensure the character's face matches the reference photo of Rukmini.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive"
@@ -2951,11 +2955,13 @@
       "fog",
       "glow"
      ],
-     "motion": "Her veil moves gently in the mist"
+     "motion": "Her veil moves gently in the mist",
+     "image_prompt_first": "Rukmini as a beautiful young bride in a glowing red bridal lehenga standing in mist at the top of the stepwell, peaceful face, soft ethereal light",
+     "qc_ok": true
     },
     {
      "narration": "हवन की आग से एक रोशनी उठी, और उसमें एक जवान आदमी उभरा, केसरिया साफ़े में। मोहन। सवा सौ साल बाद।",
-     "image_prompt": "Mohan forming out of the light of a sacred fire at night, golden glow, sparks, ethereal",
+     "image_prompt": "Mohan, 22, lean sun-tanned Rajasthani stonemason in 1897, short moustache, white kurta and dhoti, orange safa turban, forming out of the light of a sacred fire at night, golden glow, sparks, ethereal. Ensure the person in the scene matches the reference photo of Mohan.",
      "camera": "zoom-in",
      "refs": [
       "mohan"
@@ -2964,11 +2970,13 @@
       "embers",
       "glow"
      ],
-     "motion": "Sparks swirl upward as the figure takes shape in the light"
+     "motion": "Sparks swirl upward as the figure takes shape in the light",
+     "image_prompt_first": "Mohan forming out of the light of a sacred fire at night, golden glow, sparks, ethereal",
+     "qc_ok": true
     },
     {
      "narration": "दादी ने गीत ऊँचा किया। बाबा ने मंत्र पढ़े। और दोनों ने आग के चारों ओर बाक़ी फेरे लेने शुरू किए। पाँचवाँ। छठा।",
-     "image_prompt": "Glowing ghostly Rukmini and Mohan walking around a sacred fire at night with their clothes tied, Dadi Kesar and Baba Bhairavnath watching in awe",
+     "image_prompt": "Glowing ghostly Rukmini and Mohan walking around a sacred fire at night with their clothes tied, Dadi Kesar and Baba Bhairavnath watching in awe. Use the provided reference photos of Rukmini and Mohan to ensure the faces match. Make sure Rukmini's face matches the reference photo exactly.",
      "camera": "pan-left",
      "refs": [
       "rukmini_alive",
@@ -2980,7 +2988,8 @@
       "embers",
       "glow"
      ],
-     "motion": "The glowing couple walks slowly around the fire"
+     "motion": "The glowing couple walks slowly around the fire",
+     "image_prompt_first": "Glowing ghostly Rukmini and Mohan walking around a sacred fire at night with their clothes tied, Dadi Kesar and Baba Bhairavnath watching in awe"
     },
     {
      "narration": "सातवाँ फेरा पूरा हुआ। रुक्मणी आरव की ओर मुड़ी, और आरव की कलाई से लाल चुनरी अपने आप खुलकर हवा में उड़ गई।",
@@ -2994,7 +3003,8 @@
       "glow",
       "embers"
      ],
-     "motion": "The red cloth unwinds and floats up into the air"
+     "motion": "The red cloth unwinds and floats up into the air",
+     "qc_ok": true
     },
     {
      "narration": "रुक्मणी मुस्कुराई। 'क़र्ज़ उतर गया, ठाकुर। तेरा ख़ून अब आज़ाद है।' और दोनों रोशनी बनकर आसमान में घुल गए।",
@@ -3009,7 +3019,8 @@
       "embers"
      ],
      "motion": "The two figures dissolve into rising golden light",
-     "who": "rukmini"
+     "who": "rukmini",
+     "qc_ok": true
     }
    ]
   },
