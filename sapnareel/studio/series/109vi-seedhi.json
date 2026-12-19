@@ -2719,7 +2719,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Men from different eras, 1920s, 1950s and 1990s clothes, sinking in red water and reaching upwards, sepia mixed with red"
+     "image_prompt_first": "Men from different eras, 1920s, 1950s and 1990s clothes, sinking in red water and reaching upwards, sepia mixed with red",
+     "qc_ok": true
     },
     {
      "narration": "आख़िरी तस्वीर उसके पापा की थी। वो भी यहाँ आए थे, सच जानने। और कभी नहीं लौटे।",
@@ -2729,11 +2730,12 @@
       "fog"
      ],
      "motion": "The photo drifts slowly upward out of the pocket",
-     "image_prompt_first": "Underwater, a man in 1990s clothes sinking in red water with his hand reaching up, a small boy's photo floating out of his pocket"
+     "image_prompt_first": "Underwater, a man in 1990s clothes sinking in red water with his hand reaching up, a small boy's photo floating out of his pocket",
+     "qc_ok": true
     },
     {
      "narration": "रुक्मणी की आवाज़ उसके अंदर गूँजी, 'हर ठाकुर लड़ा। हर ठाकुर ने भागना चाहा। तू क्या करेगा?'",
-     "image_prompt": "Underwater, the ghost bride's face inches from Aarav's face, her hand on his throat, his eyes wide open with a red glow.",
+     "image_prompt": "Underwater, the ghost bride's face inches from Aarav's face, her hand on his throat, his eyes wide open with a red glow. Ensure Aarav's eye has a red glow.",
      "camera": "zoom-in",
      "refs": [
       "rukmini",
