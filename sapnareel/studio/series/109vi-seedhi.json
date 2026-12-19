@@ -3038,17 +3038,19 @@
      "fx": [
       "glow",
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कालीसर में सवा सौ साल बाद दरवाज़े खुले। बच्चे गलियों में दौड़ने लगे, और औरतें मटके लेकर बावड़ी की ओर चल पड़ीं।",
-     "image_prompt": "A Rajasthani village in bright morning, doors open, children running in the lanes, women in colourful odhnis carrying water pots towards the stepwell",
+     "image_prompt": "A Rajasthani village in bright morning light, doors open, children running in the lanes, women in colorful odhnis carrying water pots towards the stepwell. Ensure the scene is brightly lit to reflect morning light and includes children running in the lanes.",
      "camera": "pan-right",
      "fx": [
       "dust",
       "glow"
      ],
-     "motion": "Children run through the lanes, colourful fabrics flutter"
+     "motion": "Children run through the lanes, colourful fabrics flutter",
+     "image_prompt_first": "A Rajasthani village in bright morning, doors open, children running in the lanes, women in colourful odhnis carrying water pots towards the stepwell"
     },
     {
      "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
@@ -3059,7 +3061,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कबीर पूरी तरह ठीक था। बस अब वो कभी अकेले पानी के पास नहीं जाता। और ब्याह के गानों से उसे चिढ़ हो गई थी।",
@@ -3072,7 +3075,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दिल्ली लौटकर आरव ने फ़िल्म बनाई — 'एक सौ नौवीं सीढ़ी'। तीन दिन में करोड़ों व्यूज़। पर उसने इसे फिर कभी 'कंटेंट' नहीं कहा।",
@@ -3083,7 +3087,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उसने पापा की तस्वीर के आगे दीया जलाया। 'आप लौट नहीं पाए, पापा। पर मैं लौट आया। आपके हिस्से का सच लेकर।'",
@@ -3096,7 +3101,8 @@
       "flicker",
       "glow"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "उस रात, बहुत दिनों बाद, आरव को चैन की नींद आई। तभी बाथरूम में नल टपकने लगा। टप... टप... और फिर — छन्न।",
@@ -3108,17 +3114,20 @@
      "fx": [
       "fog"
      ],
-     "motion": "Water drips steadily from the tap in the dark bathroom"
+     "motion": "Water drips steadily from the tap in the dark bathroom",
+     "qc_ok": true
     },
     {
      "narration": "फ़र्श पर गीले पैरों के निशान थे, बाथरूम से उसके बिस्तर तक। दरवाज़े पर सफ़ेद साड़ी में कोई खड़ी थी। ये रुक्मणी नहीं थी। ठाकुर जसवंत की डायरी में एक नाम और था... वो पन्ना किसी ने पलटा ही नहीं था।",
-     "image_prompt": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, a faint figure in a white saree in the bathroom doorway",
+     "image_prompt": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, with a faint figure in a white saree standing in the bathroom doorway.",
      "camera": "zoom-in",
      "fx": [
       "fog",
       "flicker"
      ],
-     "motion": "The footprints glisten and a faint figure shifts in the doorway"
+     "motion": "The footprints glisten and a faint figure shifts in the doorway",
+     "image_prompt_first": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, a faint figure in a white saree in the bathroom doorway",
+     "qc_ok": true
     }
    ]
   }
