@@ -2803,7 +2803,8 @@
      "fx": [
       "glow"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "'मैं लड़ने नहीं आया। तुम्हारा मोहन लौटाने आया हूँ। और अगर इसकी क़ीमत मैं हूँ... तो मैं तैयार हूँ।'",
@@ -2816,7 +2817,8 @@
      "fx": [
       "glow"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "ऊपर, बावड़ी के किनारे, बाबा भैरवनाथ ने हवन शुरू कर दिया था। दादी काँपती आवाज़ में ब्याह का गीत गा रही थी।",
@@ -2830,7 +2832,8 @@
       "embers",
       "glow"
      ],
-     "motion": "The fire flares as ghee is poured, sparks rise"
+     "motion": "The fire flares as ghee is poured, sparks rise",
+     "qc_ok": true
     },
     {
      "narration": "तभी कबीर का शरीर अकड़ गया। आँखें फिर सफ़ेद हो गईं। उसने चाकू निकाला और रस्सी की ओर बढ़ा।",
@@ -2841,7 +2844,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रिया ने बिना सोचे अपनी कलाई से दादी की काली डोरी खोली, उसे कबीर की कलाई पर लपेटा, और उसका हाथ दोनों हाथों से जकड़ लिया।",
@@ -2855,7 +2859,8 @@
       "embers",
       "flicker"
      ],
-     "motion": "They struggle, the knife shaking between their hands"
+     "motion": "They struggle, the knife shaking between their hands",
+     "qc_ok": true
     },
     {
      "narration": "'कबीर! लड़ो इससे! आरव तुम्हारा भाई है!' कबीर काँपा, चीख़ा, और चाकू उसके हाथ से छूट गया।",
@@ -2868,11 +2873,12 @@
      "fx": [
       "flicker"
      ],
-     "who": "riya"
+     "who": "riya",
+     "qc_ok": true
     },
     {
      "narration": "नीचे, रुक्मणी ने कंगन को छुआ। वही धागा, जो उसने ख़ुद, सवा सौ साल पहले, मोहन की कलाई पर बाँधा था। और पूरी बावड़ी का पानी घूमने लगा।",
-     "image_prompt": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them",
+     "image_prompt": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them. Only show the ghost bride and Aarav.",
      "camera": "zoom-in",
      "refs": [
       "rukmini"
@@ -2880,7 +2886,9 @@
      "fx": [
       "glow"
      ],
-     "motion": "The water begins to spiral around them"
+     "motion": "The water begins to spiral around them",
+     "image_prompt_first": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them",
+     "qc_ok": true
     },
     {
      "narration": "पानी में एक भँवर बना, और उसके बीच से, एक झटके के साथ, आरव ऊपर की ओर उछल पड़ा।",
@@ -2892,7 +2900,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The whirlpool spins faster and the diver rises through it"
+     "motion": "The whirlpool spins faster and the diver rises through it",
+     "qc_ok": true
     }
    ]
   },
