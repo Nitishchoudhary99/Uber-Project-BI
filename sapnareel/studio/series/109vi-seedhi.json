@@ -2697,7 +2697,8 @@
      "fx": [
       "glow"
      ],
-     "motion": "The ghost forms from swirling red light, hair floating upward"
+     "motion": "The ghost forms from swirling red light, hair floating upward",
+     "qc_ok": true
     },
     {
      "narration": "उसके बाल धीरे-धीरे पीछे हटे। आरव ने पहली बार उसका चेहरा देखा। सफ़ेद, दरारों से भरा, आँखों की जगह दो काले गड्ढे।",
@@ -2708,28 +2709,31 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उसने आरव का गला पकड़ा। और उसके दिमाग़ में तस्वीरें भरने लगीं। पीढ़ी दर पीढ़ी, ठाकुर ख़ानदान के बेटे, इसी पानी में डूबते हुए।",
-     "image_prompt": "Men from different eras, 1920s, 1950s and 1990s clothes, sinking in red water and reaching upwards, sepia mixed with red",
+     "image_prompt": "Men from different eras, 1920s, 1950s, and 1990s clothes, standing in red water and reaching upwards, sepia mixed with red. Ensure the men are shown reaching upwards and standing in the water.",
      "camera": "pan-right",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Men from different eras, 1920s, 1950s and 1990s clothes, sinking in red water and reaching upwards, sepia mixed with red"
     },
     {
      "narration": "आख़िरी तस्वीर उसके पापा की थी। वो भी यहाँ आए थे, सच जानने। और कभी नहीं लौटे।",
-     "image_prompt": "Underwater, a man in 1990s clothes sinking in red water with his hand reaching up, a small boy's photo floating out of his pocket",
+     "image_prompt": "Underwater, a man in 1990s clothes sinking in red water with his hands reaching up. A small boy's photo should be floating out of his pocket. Make sure there are only two people: the man and the floating photo of the boy.",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "motion": "The photo drifts slowly upward out of the pocket"
+     "motion": "The photo drifts slowly upward out of the pocket",
+     "image_prompt_first": "Underwater, a man in 1990s clothes sinking in red water with his hand reaching up, a small boy's photo floating out of his pocket"
     },
     {
      "narration": "रुक्मणी की आवाज़ उसके अंदर गूँजी, 'हर ठाकुर लड़ा। हर ठाकुर ने भागना चाहा। तू क्या करेगा?'",
-     "image_prompt": "Underwater, the ghost bride's face inches from Aarav's mask, her hand on his throat, his eyes wide, red glow",
+     "image_prompt": "Underwater, the ghost bride's face inches from Aarav's face, her hand on his throat, his eyes wide open with a red glow.",
      "camera": "zoom-in",
      "refs": [
       "rukmini",
@@ -2738,7 +2742,8 @@
      "fx": [
       "glow"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "image_prompt_first": "Underwater, the ghost bride's face inches from Aarav's mask, her hand on his throat, his eyes wide, red glow"
     },
     {
      "narration": "आरव की आँखों के आगे अँधेरा छाने लगा। ऊपर रस्सी तनी हुई थी। इस बार कबीर ने उसे छोड़ा नहीं था।",
@@ -2750,7 +2755,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव ने लड़ना बंद कर दिया। हाथ ढीले छोड़ दिए। और गले से मोहन का कंगन निकालकर उसकी ओर बढ़ा दिया।",
@@ -2763,7 +2769,8 @@
      "fx": [
       "glow"
      ],
-     "motion": "His hand opens slowly, offering the bracelet"
+     "motion": "His hand opens slowly, offering the bracelet",
+     "qc_ok": true
     },
     {
      "narration": "रुक्मणी की पकड़ एक पल को ढीली पड़ी। उसकी काली आँखों में, सवा सौ साल में पहली बार, कुछ और था। आँसू।",
@@ -2774,7 +2781,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
