@@ -9,6 +9,8 @@ export const PLANS = {
   // Debited automatically every 14 days: UPI Autopay's "fortnightly" (it has no 15-day frequency).
   pass: { label: "14 days", paise: 29900, days: 14 },
   pass15: { label: "15 days", paise: 29900, days: 15, old: true }, // only for the labels of older payments
+  p3: { label: "3 days", paise: 1900, days: 3 }, // one-time pass
+  p15: { label: "15 days", paise: 4900, days: 15 }, // one-time pass
 };
 
 /** Adds `days` to the user's pass (from now, or from the end of the current pass). Returns the updated user. */

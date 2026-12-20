@@ -1,3 +1,4 @@
+import { routePasses } from "./passes.js";
 // Payments. KahaniTV sells one thing: Autopay (Cashfree or Razorpay Subscriptions).
 //
 //   Rs 1 today for a 1-day trial (once per account), then Rs 299 is debited automatically every
@@ -23,6 +24,7 @@ export const paymentsMode = autopayMode;
 export async function routeBilling(request, env, path, url) {
   const { method } = request;
   if (path === "/api/billing/autopay" || path.startsWith("/api/billing/autopay/")) return routeAutopay(request, env, path);
+  if (path.startsWith("/api/billing/pass/")) return routePasses(request, env, path, url);
   if (path.startsWith("/api/billing/cashfree/")) return routeCashfree(request, env, path, url);
   if (method === "POST" && path === "/api/billing/webhook") return webhook(request, env);
   if (method === "GET" && path === "/api/billing/history") return history(request, env);

@@ -47,7 +47,7 @@ export function updateBanner() {
     if (left > 0 && left < 2 * 864e5) {
       parts.push(`Your pass ends in ${timeLeft(me.access_until)}. <a href="#/plans">Turn on autopay</a> to keep watching.`);
     } else if (left <= 0 && me.trial_used) {
-      parts.push(`Your pass has ended. <a href="#/plans">Turn on autopay (₹299 / 14 days)</a>`);
+      parts.push(`Your pass has ended. <a href="#/plans">Get a pass (₹19 / 3 days, ₹49 / 15 days)</a>`);
     }
   }
   banner.hidden = parts.length === 0;
@@ -172,7 +172,7 @@ function quickView(mode, message) {
       <div class="auth-head">
         <div class="mark">${ico("mail", 26)}</div>
         <h1>${signup ? "Start watching" : "Welcome back"}</h1>
-        <p class="hint">${signup && cfg.payments !== "off" ? "₹1 for a 1-day trial, then ₹299 every 14 days by autopay. Cancel any time." : "Sign in with Google, or get a code by email."}</p>
+        <p class="hint">${signup && cfg.payments !== "off" ? "Passes from ₹19 for 3 days or ₹49 for 15 days. No auto-debit." : "Sign in with Google, or get a code by email."}</p>
       </div>
       ${message ? `<p class="form-error" role="alert">${esc(message)}</p>` : ""}
       ${cfg.google_login ? `<a class="btn btn-google btn-block" href="/api/auth/google" id="google-btn">${GOOGLE_G}<span>Continue with Google</span></a>` : ""}
@@ -302,7 +302,7 @@ function passwordView(mode) {
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Create your account" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 14 days by autopay. Cancel any time." : "Log in to watch the stories."}</p>
+      <p class="hint">${signup ? "Passes from ₹19 for 3 days or ₹49 for 15 days. No auto-debit." : "Log in to watch the stories."}</p>
       <form id="auth-form" novalidate>
         ${signup ? `<div class="field"><label for="name">Name</label><input id="name" autocomplete="name" maxlength="80" required></div>` : ""}
         <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
@@ -388,7 +388,7 @@ function phoneView(mode) {
   app().innerHTML = `
     <section class="auth">
       <h1>${signup ? "Start watching" : "Welcome back"}</h1>
-      <p class="hint">${signup ? "₹1 for a 1-day trial, then ₹299 every 14 days by autopay. Cancel any time." : "Log in with your mobile number."}</p>
+      <p class="hint">${signup ? "Passes from ₹19 for 3 days or ₹49 for 15 days. No auto-debit." : "Log in with your mobile number."}</p>
       <form id="phone-form" novalidate>
         <div class="field">
           <label for="phone">Mobile number</label>
@@ -621,15 +621,21 @@ export async function plansView(note) {
           <h2>Coming soon</h2>
           <p>Premium is being set up. Until then, the first ${state.config.free_episodes || 2} episodes of every series are free.</p>
           <a class="btn btn-play btn-block" href="#/">${ico("play", 18)} Start watching</a>
-        </article>` : autopayCard(auto)}
+        </article>` : passCards(auto) + autopayCard(auto)}
       </div>
       <p class="pay-status" id="pay-status" role="status"></p>
       ${auto.mode === "off" ? "" : `<p class="hint small">Secure payment by ${GATEWAY[auto.mode] || "our payment partner"}: UPI Autopay${auto.mode === "cashfree" ? " or cards" : ", cards or e-mandate"}. ${rupees(auto.price)} is debited automatically every ${auto.days} days until you cancel (one tap on your account page). Days you have paid for stay active after cancelling. <a href="#/terms">Terms</a> · <a href="#/refund">Refunds</a></p>`}
     </section>`;
   app().querySelector("[data-autopay]")?.addEventListener("click", (e) => startAutopay(e.currentTarget));
+  app().querySelectorAll("[data-pass]").forEach((b) => b.addEventListener("click", (e) => startPass(e.currentTarget)));
   // Back from Cashfree's checkout page (it returns through /api/billing/cashfree/return).
   const statusEl = document.getElementById("pay-status");
-  if (note === "done") {
+  if (note === "paid") {
+    statusEl.className = "pay-status ok";
+    statusEl.textContent = me && me.has_access ? `Payment done! Your pass is active until ${formatDate(me.access_until)}.` : "Payment received. Your pass will switch on within a few minutes.";
+    history.replaceState(null, "", "#/plans");
+    if (me && me.has_access) setTimeout(returnToNext, 2500);
+  } else if (note === "done") {
     statusEl.className = "pay-status ok";
     statusEl.textContent = me && me.has_access
       ? `Autopay is on! Your pass is active until ${formatDate(me.access_until)}.`
@@ -640,6 +646,74 @@ export async function plansView(note) {
     statusEl.className = "pay-status error";
     statusEl.textContent = "Autopay was not set up. If money was deducted, it will show here within a few minutes; otherwise please try again.";
     history.replaceState(null, "", "#/plans");
+  }
+}
+
+const PASSES = [
+  { plan: "p3", price: 1900, days: 3, tag: "Try it" },
+  { plan: "p15", price: 4900, days: 15, tag: "Best value" },
+];
+
+function passCards(auto) {
+  if (auto.mode === "off") return "";
+  return PASSES.map((p) => `
+    <article class="plan${p.plan === "p15" ? " best" : ""}">
+      <span class="tag">${p.tag} · no autopay</span>
+      <h2>${rupees(p.price)}</h2>
+      <p class="per">${p.days} days, pay once</p>
+      <ul><li>Every episode of every series</li><li>No auto-debit, renew when you like</li><li>UPI, cards or netbanking</li></ul>
+      <button class="btn btn-play btn-block" data-pass="${p.plan}">Buy ${p.days}-day pass</button>
+    </article>`).join("");
+}
+
+async function startPass(button) {
+  const statusEl = document.getElementById("pay-status");
+  const body = { plan: button.dataset.pass };
+  const phone = document.getElementById("pay-phone")?.value?.trim() || localStorage.getItem("pay-phone");
+  if (phone) body.phone = phone;
+  const email = document.getElementById("pay-email")?.value?.trim() || localStorage.getItem("pay-email");
+  if (email) body.email = email;
+  button.disabled = true;
+  statusEl.className = "pay-status";
+  statusEl.textContent = "Starting payment…";
+  try {
+    const o = await api("/api/billing/pass/start", { method: "POST", body });
+    let result;
+    if (o.mode === "cashfree") {
+      statusEl.textContent = "Opening Cashfree…";
+      await loadScript("https://sdk.cashfree.com/js/v3/cashfree.js", "Cashfree");
+      const cashfree = window.Cashfree({ mode: o.cf_env === "sandbox" ? "sandbox" : "production" });
+      const r = await cashfree.checkout({ paymentSessionId: o.session_id, redirectTarget: "_self" });
+      if (r && r.error) throw new Error(r.error.message || "Cashfree could not open. Please try again.");
+      return;
+    }
+    if (o.mode === "mock") {
+      if (!confirm(`Test mode: pretend to pay for ${o.description}?`)) { statusEl.textContent = "Payment cancelled."; return; }
+      result = await api("/api/billing/pass/mock-pay", { method: "POST", body: { ref: o.ref } });
+    } else {
+      await loadScript("https://checkout.razorpay.com/v1/checkout.js", "Razorpay");
+      const resp = await new Promise((resolve) => {
+        const rz = new window.Razorpay({ key: o.key_id, order_id: o.order_id, amount: o.amount, currency: "INR",
+          name: o.name, description: o.description, prefill: o.prefill, theme: { color: "#e0237f" },
+          handler: (r) => resolve(r), modal: { ondismiss: () => resolve(null) } });
+        rz.open();
+      });
+      if (!resp) { statusEl.textContent = "Payment cancelled."; return; }
+      statusEl.textContent = "Confirming payment…";
+      result = await api("/api/billing/pass/verify", { method: "POST", body: { ...resp, ref: o.ref } });
+    }
+    state.me = result.user;
+    renderAccountArea();
+    updateBanner();
+    statusEl.className = "pay-status ok";
+    statusEl.textContent = `Payment done! Your pass is active until ${formatDate(state.me.access_until)}.`;
+    setTimeout(returnToNext, 2200);
+  } catch (err) {
+    if (err.redirected) return;
+    statusEl.className = "pay-status error";
+    statusEl.textContent = err.message;
+  } finally {
+    button.disabled = false;
   }
 }
 
