@@ -1173,7 +1173,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "हरीश ने अपनी जेब से एक पुराना पर्चा निकाला। अस्पताल का वही पर्चा, उन्नीस सौ सत्तासी। ‘देख, मैंने अपनी बेटी की लिखावट कभी नहीं देखी। आज पहली बार देखूँगा, तो पहचानूँगा कैसे?’",
@@ -1183,7 +1184,8 @@
       "harish",
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने उसका हाथ अपने हाथ में लिया। ‘नानाजी, माँ हर ‘म’ के ऊपर एक घुमाव बनाती थीं। जैसे कोई गोल टोपी पहना दी हो। आप देखेंगे, तो पहचान जाएँगे।’ हरीश पहली बार मुस्कुराए।",
@@ -1193,14 +1195,16 @@
       "meera",
       "harish"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "धारचूला का डाकघर काली नदी के किनारे था, उस पार नेपाल। बूढ़े डाकिये ने रजिस्टर पलटा। ‘डिब्बा नंबर सत्रह। हर महीने की पहली तारीख़ को एक औरत आती है, स्लेटी शॉल में। चेहरा कभी नहीं दिखाती।’",
      "image_prompt": "a tiny post office by a rushing grey river in a Himalayan border town, a row of old metal post boxes, an old postman pointing to box number 17, a suspension bridge to Nepal behind",
      "camera": "pan-right",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "आज पहली तारीख़ थी। मीरा और हरीश सामने चाय की दुकान पर बैठ गए। चाय ठंडी होती रही। घड़ी की सुई तीन पर पहुँची, फिर चार पर।",
@@ -1213,7 +1217,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "फिर पुल की तरफ़ से एक औरत आई। स्लेटी शॉल, धीमी चाल, बाईं कलाई पर लाल ऊन का धागा बँधा हुआ। उसने डिब्बा सत्रह खोला, और एक चिट्ठी अंदर डाली।",
@@ -1223,7 +1228,8 @@
       "kamla"
      ],
      "mood": "dar",
-     "motion": "The woman in the grey shawl slides a letter into the old metal post box and closes its small door"
+     "motion": "The woman in the grey shawl slides a letter into the old metal post box and closes its small door",
+     "qc_ok": true
     },
     {
      "narration": "मीरा उठ खड़ी हुई। उसके मुँह से बस एक शब्द निकला, ‘माँ?’ औरत ने मुड़कर देखा। एक पल को दोनों की आँखें मिलीं। फिर वो पलटी, और पुल की ओर भाग गई।",
@@ -1237,7 +1243,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The woman in the grey shawl turns and runs towards the swaying suspension bridge as the young woman starts after her"
+     "motion": "The woman in the grey shawl turns and runs towards the swaying suspension bridge as the young woman starts after her",
+     "qc_ok": true
     }
    ]
   },
