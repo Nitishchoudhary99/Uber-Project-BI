@@ -1263,11 +1263,12 @@
      "fx": [
       "fog"
      ],
-     "motion": "The young woman runs across the swaying bridge, the planks bouncing, the red scarf streaming behind her"
+     "motion": "The young woman runs across the swaying bridge, the planks bouncing, the red scarf streaming behind her",
+     "qc_ok": true
     },
     {
      "narration": "पुल के बीच में वो औरत रुक गई। धीरे से मुड़ी। शॉल सिर से सरक गई। बाल सफ़ेद हो चले थे, पर आँखें वही थीं, जिनसे मीरा ने दुनिया देखना सीखा था।",
-     "image_prompt": "Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) standing still in the middle of a suspension bridge, her grey shawl slipping off her head, wind in her greying hair, tears in her eyes, river mist",
+     "image_prompt": "Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) standing still in the middle of a suspension bridge, her grey shawl slipping off her head, wind in her greying hair, tears in her eyes, river mist. Make sure the shawl is visibly slipping off her head.",
      "camera": "zoom-in",
      "refs": [
       "kamla"
@@ -1275,7 +1276,9 @@
      "mood": "dukh",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) standing still in the middle of a suspension bridge, her grey shawl slipping off her head, wind in her greying hair, tears in her eyes, river mist",
+     "qc_ok": true
     },
     {
      "narration": "‘मीरा। तू इतनी बड़ी हो गई।’ कमला ने काँपता हाथ बढ़ाया, और बेटी के मफ़लर का अधूरा सिरा छुआ। ‘ये फंदा पूरा करना था। चौदह साल से रोज़ सोचती थी।’",
@@ -1285,11 +1288,12 @@
       "kamla",
       "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "मीरा कुछ बोल नहीं पाई। बस इतना कहा, ‘माँ।’ और माँ की गोद में ऐसे गिरी, जैसे बारह बरस की बच्ची हो। पीछे खड़े हरीश ने आँखें मूँद लीं। उनकी बेटी। पहली बार।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) collapsing into Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s embrace on a bridge, mother holding daughter's head to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing a few steps behind with closed eyes and folded hands",
+     "image_prompt": "This picture is for a vertical Indian film scene. The scene should show: Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) collapsing into Kamla (appears older than 50, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s embrace on a bridge, mother holding daughter's head to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing a few steps behind with closed eyes and folded hands. Ensure Kamla appears to be an older woman.",
      "camera": "zoom-out",
      "refs": [
       "meera",
@@ -1299,7 +1303,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) collapsing into Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s embrace on a bridge, mother holding daughter's head to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing a few steps behind with closed eyes and folded hands"
     },
     {
      "narration": "नदी किनारे, एक छोटी सी कोठरी में, कमला ने सच बताया। ‘महेंद्र मामा का एक रजिस्टर मेरे हाथ लग गया था। चालीस गाँवों की ज़मीन, झूठे काग़ज़ों पर। उन्होंने कहा, मुँह खोला, तो तेरी बेटी नहीं बचेगी।’",
@@ -1310,7 +1315,8 @@
       "meera",
       "harish"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "‘बाढ़ आई, तो मैंने सोचा, यही मौक़ा है। दुनिया मुझे मरा हुआ समझे, तो तू ज़िंदा रहेगी।’ कमला की आवाज़ टूट गई। ‘चौदह साल। हर महीने तुझे एक चिट्ठी लिखी, और कभी भेजी नहीं।’",
@@ -1319,7 +1325,8 @@
      "refs": [
       "kamla"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "तभी बाहर गाड़ी की बत्तियाँ जलीं। दरवाज़े पर दस्तक हुई। एक भारी आवाज़ आई, बड़े आराम से। ‘कमला दीदी। चौदह साल बाद मिल रहे हैं। दरवाज़ा तो खोलो।’",
@@ -1330,7 +1337,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Headlight beams sweep through the cracks of the wooden door as a heavy shadow knocks"
+     "motion": "Headlight beams sweep through the cracks of the wooden door as a heavy shadow knocks",
+     "qc_ok": true
     }
    ]
   },
