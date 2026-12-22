@@ -1353,7 +1353,8 @@
      "refs": [
       "vikram"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "‘डरो मत, दीदी। मैं लड़ने नहीं आया।’ विक्रम बिना पूछे अंदर आया और कुर्सी पर बैठ गया। ‘पापा जेल में हैं। सारे खाते बंद हैं। और मेरी बेटी गुड़िया के दिल में छेद है।’",
@@ -1364,7 +1365,8 @@
       "kamla",
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "उसने फ़ोन पर एक तस्वीर दिखाई। अस्पताल के बिस्तर पर सात साल की बच्ची, दो छोटी चोटियाँ, हाथ में टूटी हुई गुड़िया। ‘दिल्ली में ऑपरेशन होगा। बारह लाख। तीस दिन में।’",
@@ -1373,16 +1375,19 @@
      "refs": [
       "gudiya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "‘वो रजिस्टर बताता है, पापा ने गाँवों का पैसा कहाँ छुपाया है। मुझे बस मेरी बेटी की जान जितना चाहिए। बाक़ी सब गाँव वालों को दे देना। क़सम से।’",
-     "image_prompt": "close-up of Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes)'s face in candle light, eyes wet, pleading, his gold ring catching the light",
+     "image_prompt": "Close-up of Vikram (40, Indian man, heavy built, short beard, wearing a black leather jacket, with a gold ring, tired worried eyes) in candlelight, eyes wet, pleading, with the gold ring catching the light.",
      "camera": "push-in",
      "refs": [
       "vikram"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "close-up of Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes)'s face in candle light, eyes wet, pleading, his gold ring catching the light",
+     "qc_ok": true
     },
     {
      "narration": "कमला ने धीरे से कहा, ‘तेरे पापा ने भी यही कहा था, विक्रम। बस इतना। क़सम से।’ विक्रम चुप रहा। बाहर बारिश टीन की छत पर बजती रही।",
@@ -1392,7 +1397,8 @@
       "kamla",
       "vikram"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
      "narration": "रात को सब सो गए, सिवाय मीरा के। उसने माँ का हाथ देखा, सोते हुए भी मुट्ठी बंद थी। मीरा ने धीरे से मुट्ठी खोली। अंदर डाकघर की एक पुरानी चाबी थी। उस पर खुदा था, रानीखेत।",
@@ -1402,7 +1408,8 @@
       "meera",
       "kamla"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "सुबह फ़ोन बजा। अल्मोड़ा से। दूसरी तरफ़ सिर्फ़ साँसों की आवाज़ थी। फिर एक अजनबी, ठंडी आवाज़ आई। ‘शांति जी बहुत प्यारा गाती हैं। रजिस्टर लेकर आओ, तो गाना पूरा सुनना।’",
@@ -1412,7 +1419,8 @@
       "meera",
       "harish"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
