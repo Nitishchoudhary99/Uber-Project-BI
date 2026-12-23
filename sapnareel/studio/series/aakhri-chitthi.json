@@ -1612,7 +1612,8 @@
      "fx": [
       "fog",
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने रजिस्टर ज़मीन पर रखा, और धीरे से पीछे हटी। उसकी नज़र फ़र्श पर थी। रसोई की वही टूटी टाइलें, जिनके नीचे हरीश नानाजी का बचपन वाला तहख़ाना था।",
@@ -1624,7 +1625,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "भैरव ने रजिस्टर उठाया, और लालटेन की ओर बढ़ा। तभी विक्रम उस पर टूट पड़ा। दोनों गिरे। डिब्बा उलटा। और लालटेन तेल में जा गिरी।",
@@ -1638,7 +1640,8 @@
      "fx": [
       "embers"
      ],
-     "motion": "The two men crash to the floor as the lantern falls and flames leap up from the spilled oil"
+     "motion": "The two men crash to the floor as the lantern falls and flames leap up from the spilled oil",
+     "qc_ok": true
     },
     {
      "narration": "आग फिर उसी कोठी में थी। मीरा ने तहख़ाने का दरवाज़ा खोला। ‘नानी, नीचे।’ हरीश ने शांति जी की रस्सी काटी, और दोनों को सीढ़ियों से नीचे उतारा। ऊपर लपटें छत छू रही थीं।",
@@ -1653,11 +1656,12 @@
      "fx": [
       "embers",
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "विक्रम ने रजिस्टर को अपनी जैकेट में दबाया, और भैरव को घसीटते हुए बाहर निकला। उसकी बाँह जल चुकी थी। भैरव बेहोश था। विक्रम घास पर गिरा, और हँसने लगा।",
-     "image_prompt": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind",
+     "image_prompt": "Vikram (40, Indian man, heavy built, short beard matching the reference photo, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind. Ensure the actor for Vikram matches the provided reference photo.",
      "camera": "zoom-out",
      "refs": [
       "vikram",
@@ -1666,11 +1670,13 @@
      "mood": "gussa",
      "fx": [
       "embers"
-     ]
+     ],
+     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind",
+     "qc_ok": true
     },
     {
      "narration": "तहख़ाने में धुएँ के बीच शांति जी ने कमला का चेहरा अपनी उँगलियों से छुआ, जैसे कोई अंधा पहली बार अपने बच्चे को देखता है। फिर बस इतना कहा, ‘मेरी बच्ची।’",
-     "image_prompt": "in a smoky stone cellar lit by orange firelight from above, Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) touching Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s face with trembling fingers, both crying, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) holding them",
+     "image_prompt": "in a smoky stone cellar lit by orange firelight from above, Shanti (60, silver hair in a bun, wearing thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) touching Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s face with trembling fingers, both crying, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) holding them",
      "camera": "push-in",
      "refs": [
       "shanti",
@@ -1680,7 +1686,9 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "image_prompt_first": "in a smoky stone cellar lit by orange firelight from above, Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) touching Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s face with trembling fingers, both crying, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) holding them",
+     "qc_ok": true
     },
     {
      "narration": "सुबह जंगल में सायरन गूँजे। सबसे आगे, छड़ी के सहारे, इंस्पेक्टर जोशी। पर उन्होंने सबसे पहले कमला को देखा, और फ़ाइल खोली। ‘कमला रावत। काग़ज़ों में आप चौदह साल से मरी हुई हैं। अब अदालत को जवाब देना होगा।’",
@@ -1693,7 +1701,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
