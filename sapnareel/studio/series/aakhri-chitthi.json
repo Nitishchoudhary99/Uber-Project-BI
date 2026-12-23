@@ -1430,14 +1430,16 @@
    "scenes": [
     {
      "narration": "विक्रम ने फ़ोन छीनकर नंबर देखा। उसका चेहरा सफ़ेद पड़ गया। ‘ये भैरव है। पापा का पुराना आदमी। उसका नाम भी उसी रजिस्टर में है। उसे रजिस्टर बाँटना नहीं, जलाना है।’",
-     "image_prompt": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staring at a phone screen in fear, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) and Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) beside him in a grey morning room",
+     "image_prompt": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staring at a phone screen in fear, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) and Kamla (55, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) beside him in a grey morning room. Make sure Kamla has greying hair and looks older.",
      "camera": "push-in",
      "refs": [
       "vikram",
       "meera",
       "kamla"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staring at a phone screen in fear, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) and Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) beside him in a grey morning room",
+     "qc_ok": true
     },
     {
      "narration": "कमला ने पीतल की चाबी दिखाई। ‘रजिस्टर मैंने कहीं छुपाया नहीं, बेटी। मैंने उसे डाक में डाल दिया था। ख़ुद के नाम, ऐसे पते पर, जो कभी था ही नहीं।’",
@@ -1447,7 +1449,8 @@
       "kamla",
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "रानीखेत का डाकघर। ‘बिना पते की डाक’ वाली लोहे की अलमारी, जिसे बरसों से किसी ने नहीं खोला था। चाबी घूमी, और ज़ंग लगा ताला चरमराकर खुल गया।",
@@ -1460,16 +1463,19 @@
      "fx": [
       "dust"
      ],
-     "motion": "The rusty lock turns and the iron door creaks open, dust drifting in the light beams"
+     "motion": "The rusty lock turns and the iron door creaks open, dust drifting in the light beams",
+     "qc_ok": true
     },
     {
      "narration": "अंदर सैकड़ों लौटी हुई चिट्ठियाँ थीं। सबसे नीचे एक मोटा भूरा पैकेट, लाल ऊन से बँधा। पते पर लिखा था, कमला, मकान नंबर शून्य। हर ‘म’ पर वही गोल टोपी।",
-     "image_prompt": "close-up of a thick brown parcel tied with red wool at the bottom of a cabinet full of old returned letters, looping handwriting on the label, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s hands lifting it",
+     "image_prompt": "Close-up of a thick brown parcel tied with red wool at the bottom of a cabinet full of old returned letters, looping handwriting on the label, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s hands lifting it. Ensure the hands match the reference photo of Meera.",
      "camera": "zoom-in",
      "refs": [
       "meera"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "image_prompt_first": "close-up of a thick brown parcel tied with red wool at the bottom of a cabinet full of old returned letters, looping handwriting on the label, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s hands lifting it",
+     "qc_ok": true
     },
     {
      "narration": "उसी शाम कमला अल्मोड़ा के उस घर के आगे खड़ी थी, जहाँ उसकी असली माँ रहती थीं। पर घर में ताला था। आँगन में तुलसी के पास शांति जी का चश्मा टूटा पड़ा था।",
@@ -1478,7 +1484,8 @@
      "refs": [
       "kamla"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "कमला ने चश्मा उठाया, और सीने से लगा लिया। ‘मैंने आपको कभी देखा भी नहीं, माँ। और आज भी देर कर दी।’ हरीश ने उसके कंधे पर हाथ रखा। ‘इस बार हम दोनों साथ हैं। देर नहीं होगी।’",
@@ -1488,7 +1495,8 @@
       "kamla",
       "harish"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "फ़ोन पर एक तस्वीर आई। शांति जी, एक कुर्सी से बँधी, पीछे जली हुई दीवारें। मीरा ने तुरंत पहचाना। देवदार कोठी। वही जगह, जहाँ उनतालीस साल पहले आग लगी थी।",
@@ -1497,7 +1505,8 @@
      "refs": [
       "shanti"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
