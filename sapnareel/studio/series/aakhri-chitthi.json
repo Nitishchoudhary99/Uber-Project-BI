@@ -1717,7 +1717,8 @@
      "refs": [
       "kamla"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "फिर विक्रम खड़ा हुआ, बाँह पर पट्टी बँधी। उसने अपने पापा की ओर देखा, और कहा, ‘हाँ, ये लिखावट मेरे पापा की है।’ महेंद्र ने नज़रें फेर लीं। पहली बार वो कुछ बोल नहीं पाया।",
@@ -1726,18 +1727,20 @@
      "refs": [
       "vikram"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
-     "narration": "लॉकर नंबर नौ खुला। गाँवों का पैसा गाँवों को लौटा। और उस शाम शांति जी अपनी घंटी वाली चेन लेकर बैंक पहुँचीं। ‘ये बेचकर गुड़िया का ऑपरेशन कराओ। घंटी तो मेरे पास पहले ही लौट आई है।’ उन्होंने कमला का हाथ थामा।",
-     "image_prompt": "Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) handing her thin gold chain with a tiny bell across a bank counter, her other hand holding Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s hand, Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) watching in disbelief, warm light",
+     "narration": "लॉकर नंबर नौ खुला और गाँवों का पैसा आख़िरकार गाँवों को लौट आया। उसी शाम शांति जी अपनी घंटी वाली चेन लेकर बैंक पहुँचीं और कमला से बोलीं कि इसे बेचकर गुड़िया का ऑपरेशन करा दो क्योंकि उनकी घंटी तो उनके पास पहले ही लौट आई है। फिर उन्होंने चुपचाप कमला का हाथ थाम लिया।",
+     "image_prompt": "This picture is for a vertical Indian film scene. The scene should show: Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) handing her thin gold chain with a tiny bell across a bank counter, her other hand holding Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s hand, Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) watching in disbelief, warm light. Ensure Shanti's hair is in a bun and matches the reference photo.",
      "camera": "push-in",
      "refs": [
       "shanti",
       "kamla",
       "vikram"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) handing her thin gold chain with a tiny bell across a bank counter, her other hand holding Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s hand, Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) watching in disbelief, warm light"
     },
     {
      "narration": "दिल्ली के अस्पताल से एक तस्वीर आई। गुड़िया, ऑपरेशन के बाद, मुस्कुराती हुई। हाथ में नई गुड़िया। पीछे लिखा था, ‘थैंक यू, शांति दादी।’ विक्रम ने तस्वीर पहली बार अपने पिता को जेल में दिखाई।",
@@ -1747,7 +1750,8 @@
       "gudiya",
       "vikram"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "qc_ok": true
     },
     {
      "narration": "रानीखेत की उस शाम, कमला ने चौदह साल बाद ऊन की सलाइयाँ उठाईं। मीरा का लाल मफ़लर गोद में था। एक फंदा, फिर दूसरा। मीरा माँ के कंधे पर सिर रखे देखती रही।",
@@ -1760,7 +1764,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "अगली सुबह डाक में एक चिट्ठी थी। पता, मीरा, डाकघर रानीखेत। वही टेढ़ी लिखावट। अंदर लिखा था, ‘मेरी बेटी, इस बार मैं चिट्ठी के साथ ख़ुद भी आई हूँ। अब कहीं नहीं जाऊँगी।’",
@@ -1769,11 +1774,12 @@
      "refs": [
       "meera"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "qc_ok": true
     },
     {
      "narration": "पुराने पुल पर चार पीढ़ियाँ खड़ी थीं। हरीश, शांति, कमला, और मीरा। सूरज पहाड़ों के पीछे ढल रहा था। मीरा ने थैला कंधे पर डाला। कुछ चिट्ठियाँ देर से पहुँचती हैं। पर पहुँचती ज़रूर हैं।",
-     "image_prompt": "golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell), Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky",
+     "image_prompt": "This picture is for a vertical Indian film scene. The scene should show: golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) - ensure Shanti has the exact same face as the reference photo, Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky. Avoid changing Shanti's facial features.",
      "camera": "drone-in",
      "refs": [
       "harish",
@@ -1785,7 +1791,9 @@
      "fx": [
       "glow"
      ],
-     "motion": "The family stands together on the bridge as the sun sinks behind the mountains and the light turns gold"
+     "motion": "The family stands together on the bridge as the sun sinks behind the mountains and the light turns gold",
+     "image_prompt_first": "golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell), Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky",
+     "qc_ok": true
     }
    ]
   }
