@@ -664,6 +664,7 @@ body:not(.is-admin) .admin-only { display: none !important; }
   @supports (animation-timeline: view()) {
     .top10 .rail { grid-auto-columns: 206px; gap: 0; padding-left: calc(50% - 103px); padding-right: calc(50% - 103px); scroll-padding: 0; scroll-snap-type: x mandatory; }
     .top10 .card { scroll-snap-align: center; }
+    .top10 .p-info { padding-right: 14px; }
     .top10 .pwrap { animation-name: cover-flow; }
     @keyframes cover-flow {
       0% { transform: perspective(620px) rotateY(-62deg) scale(.72); }
