@@ -63,7 +63,7 @@ body.is-home .topbar.solid { background: rgba(10, 10, 12, .92); backdrop-filter:
 .banner { margin: 8px var(--pad); padding: 10px 14px; border-radius: var(--r-sm); background: rgba(251, 191, 36, .1); border: 1px solid rgba(251, 191, 36, .25); color: #fde68a; font-size: 14px; }
 .banner a { color: #fff; font-weight: 700; }
 
-main { padding: 0 var(--pad) 48px; max-width: 1320px; margin: 0 auto; outline: none; }
+main { padding: 0 var(--pad) 48px; max-width: 1320px; margin: 0 auto; outline: none; overflow-x: clip; }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -129,11 +129,10 @@ textarea { min-height: 120px; resize: vertical; }
 /* ---------- Home: featured banner ---------- */
 .hero { position: relative; overflow: hidden; height: min(74svh, 640px); margin: 0 calc(var(--pad) * -1) 20px; background: #000; }
 .hero-track { position: absolute; inset: 0; }
-.slide { position: absolute; inset: 0; display: flex; align-items: flex-end; opacity: 0; transition: opacity .8s ease; pointer-events: none; }
-.slide.on { opacity: 1; pointer-events: auto; }
-.slide-bg { position: absolute; inset: 0; background: center 22% / cover no-repeat; transform: scale(1.06); }
-.slide.on .slide-bg { animation: hero-drift 10s ease-out forwards; }
-@keyframes hero-drift { to { transform: scale(1); } }
+.slide { position: absolute; inset: 0; display: flex; align-items: flex-end; overflow: hidden; visibility: hidden; pointer-events: none; backface-visibility: hidden; background: #000; transition: transform .8s cubic-bezier(.3,.75,.25,1), visibility 0s .8s; }
+.slide.near { visibility: visible; }
+.slide.on { transition-delay: 0s; visibility: visible; pointer-events: auto; }
+.slide-bg { position: absolute; inset: 0; background: center 22% / cover no-repeat; transform: translate3d(calc(var(--px, 0) * -16px), calc(var(--py, 0) * -12px), 0) scale(1.07); transition: transform .35s ease-out; }
 .slide::after { content: ""; position: absolute; inset: 0;
   background: linear-gradient(0deg, var(--bg) 2%, rgba(10,10,12,.82) 26%, rgba(10,10,12,.1) 62%, rgba(10,10,12,.3) 100%); }
 .hero-body { position: relative; z-index: 1; width: 100%; padding: 0 var(--pad) 44px; max-width: 720px; }
@@ -365,14 +364,15 @@ body.reels-mode main { padding: 0; max-width: none; }
 body.reels-mode { overflow: hidden; }
 .reels { overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; scrollbar-width: none; background: #000; }
 .reels::-webkit-scrollbar { display: none; }
-.reel { position: relative; height: 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow: hidden; display: grid; place-items: center; max-width: 560px; margin: 0 auto; background: #000; }
+.reel { position: relative; height: 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow: hidden; overflow: clip; max-width: 560px; margin: 0 auto; background: #000; }
+.reel-in { position: absolute; inset: 0; overflow: hidden; display: grid; place-items: center; background: #000; }
 .reel-bg { position: absolute; inset: -20px; background-size: cover; background-position: center; filter: blur(24px) brightness(.4); }
 .reel-media { position: relative; width: 100%; max-height: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: transparent; cursor: pointer; }
 .reel.tall .reel-media { aspect-ratio: 9 / 16; width: auto; height: 100%; max-width: 100%; object-fit: cover; }
 .reel-still { display: grid; place-items: center; background-size: cover; background-position: center; text-decoration: none; }
 .reel-play { display: inline-flex; gap: 6px; align-items: center; background: rgba(0,0,0,.55); color: #fff; font-weight: 700; padding: 10px 18px; border-radius: 99px; }
 .reel-paused { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(255,255,255,.92); background: rgba(0,0,0,.2); cursor: pointer; }
-.reel-info { position: absolute; left: 0; right: 68px; bottom: 0; padding: 80px 16px 20px; background: linear-gradient(transparent, rgba(0,0,0,.8)); color: #fff; pointer-events: none; }
+.reel-info { position: absolute; left: 0; right: 0; bottom: 0; padding: 80px 84px 20px 16px; background: linear-gradient(transparent, rgba(0,0,0,.82) 45%, rgba(0,0,0,.92)); color: #fff; pointer-events: none; }
 .reel-info strong { font-size: 17px; display: block; }
 .reel-info p { margin: 4px 0 6px; font-size: 14px; color: var(--text-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .reel-info > span:last-child { font-size: 12px; color: var(--muted); }
@@ -564,7 +564,7 @@ body:not(.is-admin) .admin-only { display: none !important; }
   body.reels-mode .footer { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .slide, .slide-bg, .sk, .sk .thumb, .layer { animation: none !important; transition: none !important; }
+  .slide, .slide::before, .slide-bg, .hero-body, .sk, .sk .thumb, .layer { animation: none !important; transition: none !important; }
 }
 .pay-switch { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: .6rem 0; }
 .pay-switch strong.ok { color: var(--ok); }
@@ -593,3 +593,82 @@ body:not(.is-admin) .admin-only { display: none !important; }
 .qc-old { opacity: .75; }
 .qc-run label { display: inline-flex; align-items: center; gap: .4rem; }
 .qc-run input[type="checkbox"] { width: auto; height: auto; margin: 0; }
+
+/* ---------- 3D look (with public/fx3d.js) ----------
+   Depth comes from transforms and shadows only, so phones draw it on the graphics chip. */
+.hero { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.hero .btn-glass { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(60, 60, 68, .8); } /* blur breaks inside a 3D scene */
+.hero-track { perspective: 1400px; }
+.slide::before { content: ""; position: absolute; inset: 0; z-index: 2; background: #000; opacity: var(--shade, 0); transition: opacity .8s; pointer-events: none; }
+.hero-body { transform: translate3d(calc(var(--px, 0) * 12px), calc(var(--py, 0) * 8px), 0); transition: transform .35s ease-out; }
+.hero h1 { text-shadow: 0 1px 0 rgba(0,0,0,.5), 0 3px 0 rgba(0,0,0,.35), 0 10px 28px rgba(0,0,0,.7); }
+.dots button { position: relative; }
+.dots button::after { content: ""; position: absolute; inset: -14px -3px; } /* easier to tap */
+
+/* Buttons are raised keys that go down when pressed */
+.btn-play, .btn-primary, .btn-google { --edge: #b4b2ad; box-shadow: 0 4px 0 var(--edge), 0 10px 20px rgba(0,0,0,.4); transition: background .15s, transform .1s, box-shadow .1s, opacity .15s; }
+.btn-primary { --edge: #b01f3b; }
+.btn-play:active, .btn-primary:active, .btn-google:active { transform: translateY(4px); box-shadow: 0 0 0 var(--edge), 0 3px 8px rgba(0,0,0,.4); }
+.btn-play:disabled, .btn-primary:disabled { transform: none; }
+.ep { box-shadow: 0 3px 0 #0f0f12, 0 6px 12px rgba(0,0,0,.35); transition: background .15s, transform .1s, box-shadow .1s; }
+.ep.now { box-shadow: 0 3px 0 #b01f3b, 0 6px 16px rgba(255,59,92,.3); }
+.ep:active { transform: translateY(3px); box-shadow: 0 0 0 #0f0f12; }
+.ep-new { box-shadow: none; }
+.chip:active { transform: scale(.94); }
+
+/* Posters, plans and lists lean toward the finger or mouse, with a light that follows it */
+.card.poster .thumb { box-shadow: 0 1px 0 rgba(255,255,255,.12) inset, 0 10px 18px rgba(0,0,0,.45); }
+.card.poster .thumb, .plan, .notice, .end-next, .dl-main { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+.tilt { transform: perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) !important; transition-duration: .08s !important; }
+.card.poster .thumb.tilt { transform: perspective(700px) translateZ(26px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) !important; box-shadow: 0 22px 34px rgba(0,0,0,.6); }
+.card.poster .thumb::after { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .25s; pointer-events: none;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255,255,255,.34), transparent 55%); }
+.card.poster .thumb.tilt::after { opacity: 1; }
+.plan { box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 0 18px 36px rgba(0,0,0,.45); }
+.rail { padding-top: 14px; padding-bottom: 26px; margin-top: -14px; margin-bottom: -22px; } /* room to lean without being cut */
+
+/* Icons at the bottom: the open tab stands up */
+.tabbar svg { transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
+.tabbar a.on svg { transform: translateY(-3px) scale(1.14); filter: drop-shadow(0 5px 5px rgba(255,59,92,.55)); }
+.tabbar a:active svg { transform: scale(.86); }
+.topbar nav a.on:not(.btn) { color: var(--text); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tabbar a.on svg { animation: tab-flip .5s cubic-bezier(.3,.7,.3,1); }
+  @keyframes tab-flip { from { transform: perspective(160px) rotateY(-180deg); } }
+  .auth-head .mark, .plan-locked .mark { box-shadow: 0 4px 0 #0f0f12, 0 14px 24px rgba(0,0,0,.5); animation: mark-sway 5s ease-in-out infinite; }
+  @keyframes mark-sway { 0%, 100% { transform: perspective(260px) rotateY(-24deg) rotateX(8deg); } 50% { transform: perspective(260px) rotateY(24deg) rotateX(-4deg); } }
+
+  /* Scrolling in depth. Browsers without scroll timelines simply show the flat rows. */
+  @supports (animation-timeline: view()) {
+    .row { animation: row-rise linear both; animation-timeline: view(block); animation-range: entry 0% entry 55%; }
+    @keyframes row-rise { from { opacity: .25; transform: perspective(900px) translateY(46px) rotateX(-16deg); } to { opacity: 1; transform: none; } }
+
+    .rail .pwrap { animation: rail-turn linear both; animation-timeline: view(inline); }
+    @keyframes rail-turn {
+      0% { transform: perspective(600px) rotateY(-42deg) scale(.86); }
+      27%, 73% { transform: none; }
+      100% { transform: perspective(600px) rotateY(42deg) scale(.86); }
+    }
+
+    .reel-in { animation: reel-roll linear both; animation-timeline: view(block); }
+    @keyframes reel-roll {
+      0% { transform: perspective(1100px) rotateX(-34deg) scale(.84); opacity: .35; }
+      49%, 51% { transform: none; opacity: 1; }
+      100% { transform: perspective(1100px) rotateX(34deg) scale(.84); opacity: .35; }
+    }
+  }
+}
+/* Top 10 on phones: a cover flow, one poster facing you and its neighbours turned aside */
+@media (max-width: 700px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .top10 .rail { grid-auto-columns: 206px; gap: 0; padding-left: calc(50% - 103px); padding-right: calc(50% - 103px); scroll-padding: 0; scroll-snap-type: x mandatory; }
+    .top10 .card { scroll-snap-align: center; }
+    .top10 .pwrap { animation-name: cover-flow; }
+    @keyframes cover-flow {
+      0% { transform: perspective(620px) rotateY(-62deg) scale(.72); }
+      46%, 54% { transform: none; }
+      100% { transform: perspective(620px) rotateY(62deg) scale(.72); }
+    }
+  }
+}

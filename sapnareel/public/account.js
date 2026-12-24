@@ -650,8 +650,8 @@ export async function plansView(note) {
 }
 
 const PASSES = [
-  { plan: "p3", price: 1900, days: 3, tag: "Try it" },
-  { plan: "p15", price: 4900, days: 15, tag: "Best value" },
+  { plan: "p3", price: 19, days: 3, tag: "Try it" },
+  { plan: "p15", price: 49, days: 15, tag: "Best value" },
 ];
 
 function passCards(auto) {

@@ -16,6 +16,7 @@ import { startOneTap } from "/onetap.js";
 import { ico, LOGO_MARK } from "/icons.js";
 import { downloadsView } from "/downloads.js";
 import { cleanDownloads } from "/offline.js";
+import { cube, pageIn } from "/fx3d.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
 
@@ -128,8 +129,10 @@ function route() {
   document.body.classList.toggle("is-home", !views[section]);
   document.body.classList.toggle("watch-mode", section === "watch");
   (views[section] || homeView)();
+  if (state.navs > 1 && section !== "watch" && section !== "reels") pageIn(app());
   document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === (section || "home") ||
     (a.dataset.tab === "account" && ["login", "signup", "plans", "account"].includes(section))));
+  document.querySelectorAll(".topbar nav a:not(.btn)").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === `#/${section || ""}`));
   window.scrollTo(0, 0);
 }
 
@@ -300,40 +303,22 @@ function skeleton() {
   </div>`;
 }
 
-/** The featured banner: slides by itself every 6 s, dots and swipes change it. */
+/** The featured banner: a cube that turns by itself every 6 s, or by hand (fx3d.js). Pictures load just before they are needed. */
 function heroCarousel(n) {
   const hero = document.getElementById("hero");
-  if (!hero || n < 2) return;
+  if (!hero || !n) return;
   const slides = [...hero.querySelectorAll(".slide")];
-  const dots = [...hero.querySelectorAll(".dots button")];
-  let i = 0;
-  let timer = 0;
   let started = false;
   const load = (k) => {
     const bg = slides[k % n].querySelector(".slide-bg[data-bg]");
     if (bg) { bg.style.backgroundImage = `url('${bg.dataset.bg}')`; bg.removeAttribute("data-bg"); }
   };
-  const show = (k) => {
-    i = (k + n) % n;
+  cube(hero, (i) => {
     load(i);
-    if (started) load(i + 1); // the next picture is ready before it slides in
-    else setTimeout(() => document.contains(hero) && load(i + 1), 2500); // first screen: the first picture gets the whole connection
+    if (started) load(i + 1); // the next picture is ready before it turns in
+    else setTimeout(() => document.contains(hero) && load(1), 2500); // first screen: the first picture gets the whole connection
     started = true;
-    slides.forEach((s, j) => { s.classList.toggle("on", j === i); s.setAttribute("aria-hidden", String(j !== i)); });
-    dots.forEach((d, j) => d.classList.toggle("on", j === i));
-    clearInterval(timer);
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) timer = setInterval(() => document.contains(hero) ? show(i + 1) : clearInterval(timer), 6000);
-  };
-  hero.querySelector(".dots").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) show(Number(b.dataset.i)); });
-  let x0 = null;
-  hero.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
-  hero.addEventListener("touchend", (e) => {
-    if (x0 == null) return;
-    const dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1));
-    x0 = null;
   });
-  show(0);
 }
 
 /** A tall poster card for a series: cover, episode count, and where you are in it. */
@@ -400,7 +385,7 @@ async function reelsView(startId) {
   app().innerHTML = `
     <section class="reels" id="reels" aria-label="Reels. Swipe up for the next episode.">
       ${stories.map((s) => `
-        <article class="reel ${s.format === "vertical" ? "tall" : ""}" data-id="${s.id}">
+        <article class="reel ${s.format === "vertical" ? "tall" : ""}" data-id="${s.id}"><div class="reel-in">
           <div class="reel-bg" data-bg="${mediaUrl(s.cover_key)}"></div>
           ${LOGO_MARK}
           ${s.video_key && !lockedR(s)
@@ -423,7 +408,7 @@ async function reelsView(startId) {
           </div>
           ${s.video_key && !lockedR(s) ? `<div class="reel-progress"><i></i></div>` : ""}
           ${!lockedR(s) ? "" : `<div class="reel-gate"><span class="mark">${ico("lock", 26)}</span><p>${state.config.payments === "off" ? `Episode ${s.episode} onwards is Premium. It is coming soon.` : "Enjoying it? Watch every episode in full."}</p>${gate}</div>`}
-        </article>`).join("")}
+        </div></article>`).join("")}
     </section>`;
 
   const feed = document.getElementById("reels");

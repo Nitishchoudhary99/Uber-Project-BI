@@ -305,6 +305,7 @@ Har scene alag request me banta hai, isliye free plan ki CPU/time limits me fit 
 - `public/player.js` — player + video export
 - `public/music.js` — background music composer
 - `public/policies.js` — Contact/Terms/Privacy/Refund/Delivery pages (templates — apne hisaab se edit karo)
+- `public/fx3d.js` — 3D look: home ka ghoomta cube banner, card tilt, icon flip (scroll wale 3D effects `style.css` ke aakhir me; "reduce motion" par sab band)
 - `public/sw.js` — offline cache
 - `wrangler.jsonc` — Cloudflare bindings + settings
 - `src/login.js` — Google login + email code
