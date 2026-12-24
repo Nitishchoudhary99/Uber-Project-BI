@@ -1,6 +1,8 @@
 // The 3D feel: things tilt toward the finger or mouse, the home banner turns like a cube, icons flip.
 // Scrolling effects (rows, Top 10, reels) are pure CSS in style.css, so they cost nothing here.
 // Everything is off when the phone asks for reduced motion.
+import { state } from "/lib.js";
+
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 export const reduced = () => calm.matches;
 
@@ -56,6 +58,76 @@ document.addEventListener("pointercancel", endTilt, { passive: true });
 document.documentElement.addEventListener("pointerleave", endTilt, { passive: true });
 document.addEventListener("scroll", endTilt, { passive: true, capture: true });
 
+// Weak phones and "data saver" keep the simple movements and skip the decorations (particles, slow zoom).
+const lite = () => reduced() || navigator.connection?.saveData || (navigator.deviceMemory || 8) <= 2 || (navigator.hardwareConcurrency || 8) <= 2;
+if (lite()) document.documentElement.classList.add("lite");
+
+// Tapping a poster: its picture grows out of the row and becomes the player's first screen.
+document.addEventListener("click", (e) => {
+  if (reduced() || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const img = e.target.closest?.(".card.poster")?.querySelector(".thumb img");
+  if (!img?.complete || !img.naturalWidth) return;
+  const r = img.closest(".pwrap").getBoundingClientRect();
+  const fly = new Image();
+  fly.src = img.currentSrc;
+  fly.className = "fly";
+  fly.alt = "";
+  fly.style.cssText = `left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;
+  document.body.append(fly);
+  const k = Math.min(innerWidth / r.width, innerHeight / r.height) * .92;
+  const to = `translate(${innerWidth / 2 - r.left - r.width / 2}px, ${innerHeight / 2 - r.top - r.height / 2}px)`;
+  const a = fly.animate([
+    { transform: "perspective(900px) translate(0,0) rotateY(0) scale(1)", opacity: 1 },
+    { transform: `perspective(900px) ${to} rotateY(-14deg) scale(${k * .8})`, opacity: 1, offset: .6 },
+    { transform: `perspective(900px) ${to} rotateY(0) scale(${k})`, opacity: 0 },
+  ], { duration: 520, easing: "cubic-bezier(.3,.7,.2,1)" });
+  a.onfinish = a.oncancel = () => fly.remove();
+});
+
+// A like throws a few hearts up.
+document.addEventListener("click", (e) => {
+  const b = e.target.closest?.('.reel-btn[data-act="like"], .pl-act#like');
+  if (!b || !state.me || reduced() || b.classList.contains("on")) return;
+  const r = b.getBoundingClientRect();
+  for (let k = 0; k < 6; k++) {
+    const h = document.createElement("i");
+    h.className = "heart-fly";
+    h.textContent = "\u2665";
+    h.style.cssText = `left:${r.left + r.width / 2 - 9}px;top:${r.top}px`;
+    document.body.append(h);
+    const x = (Math.random() - .7) * 90, t = (Math.random() - .5) * 80;
+    const a = h.animate([{ transform: "translate(0,0) scale(.4)", opacity: 1 }, { transform: `translate(${x}px,${-90 - Math.random() * 90}px) rotate(${t}deg) scale(1.3)`, opacity: 0 }],
+      { duration: 700 + Math.random() * 400, easing: "cubic-bezier(.2,.7,.4,1)", fill: "forwards" });
+    a.onfinish = () => h.remove();
+  }
+});
+
+/** The light under the open tab slides to it. */
+export function tabGlide() {
+  const bar = document.querySelector(".tabbar");
+  const on = bar?.querySelector("a.on");
+  bar?.classList.toggle("none", !on);
+  if (on?.offsetWidth) bar.style.setProperty("--tab-x", `${on.offsetLeft + on.offsetWidth / 2}px`);
+}
+window.addEventListener("resize", tabGlide);
+
+// The air in the banner follows the story: embers, rain, hearts or golden dust.
+const AIR = { horror: "embers", thriller: "embers", mystery: "dust", romantic: "hearts", sad: "rain" };
+function air(hero) {
+  if (lite()) return () => {};
+  const box = document.createElement("div");
+  box.className = "air";
+  box.setAttribute("aria-hidden", "true");
+  box.innerHTML = Array.from({ length: 12 }, (_, k) => {
+    const d = 5 + Math.random() * 5;
+    return `<i style="left:${Math.round((k + Math.random()) * 8.3)}%;--d:${d.toFixed(1)}s;--w:${(-Math.random() * d).toFixed(1)}s;--s:${(.5 + Math.random()).toFixed(2)}"></i>`;
+  }).join("");
+  hero.append(box);
+  // Nothing moves while the banner is off screen.
+  new IntersectionObserver(([e]) => hero.classList.toggle("away", !e.isIntersecting)).observe(hero);
+  return (mood) => { box.className = `air ${AIR[mood] || "dust"}`; };
+}
+
 // Like, My List and the other round buttons flip like a coin when tapped.
 document.addEventListener("click", (e) => {
   if (reduced()) return;
@@ -82,6 +154,7 @@ export function cube(hero, onShow) {
   const n = slides.length;
   let i = 0;
   let timer = 0;
+  const setAir = air(hero);
   const at = slides.map(() => null); // where each face is now: 0 front, -1 left, 1 right
 
   const place = (drag = 0, moving = false) => {
@@ -108,6 +181,7 @@ export function cube(hero, onShow) {
   const show = (k) => {
     i = (k + n) % n;
     onShow(i);
+    setAir(slides[i].dataset.mood);
     slides.forEach((s, j) => { s.classList.toggle("on", j === i); s.setAttribute("aria-hidden", String(j !== i)); s.inert = j !== i; });
     dots.forEach((d, j) => d.classList.toggle("on", j === i));
     place();

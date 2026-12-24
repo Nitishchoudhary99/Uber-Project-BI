@@ -13,6 +13,9 @@ export const mediaUrl = (key) => `/media/${key.split("/").map(encodeURIComponent
 export const thumbUrl = (key) => mediaUrl(/\.webp$/.test(key) ? key.replace(/\.webp$/, "-s.webp") : key);
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/** Shown while a page loads: the logo turning. */
+export const LOADING = `<div class="loading" role="status" aria-label="Loading"><img src="/icons/icon.svg" alt="" width="52" height="52"></div>`;
+
 export const app = () => document.getElementById("app");
 
 /** The page's current player / feed; the router calls destroy() on it before showing another page. */

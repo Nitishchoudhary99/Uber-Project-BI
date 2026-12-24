@@ -1,7 +1,7 @@
 // Quality Check (#/admin/quality): the AI script editor, audio / video checks, and fixes for the studio.
 // The audio and video of each episode are measured right here in the admin's browser (no server cost).
 
-import { api, app, esc, mediaUrl, sleep } from "/lib.js";
+import { LOADING, api, app, esc, mediaUrl, sleep } from "/lib.js";
 
 const SEV = { high: "Must fix", medium: "Should fix", low: "Nice to fix" };
 const KIND = {
@@ -19,7 +19,7 @@ export async function qualityView(seriesId) {
 }
 
 async function listView() {
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  app().innerHTML = LOADING;
   let d;
   try {
     d = await api("/api/admin/quality");
@@ -51,7 +51,7 @@ async function listView() {
 let current = null; // the series on screen
 
 async function seriesView(seriesId, keepOpen) {
-  if (!keepOpen) app().innerHTML = `<p class="hint">Loading…</p>`;
+  if (!keepOpen) app().innerHTML = LOADING;
   let d, o;
   try {
     [d, o] = await Promise.all([api(`/api/admin/quality/series/${encodeURIComponent(seriesId)}`), api("/api/admin/quality")]);

@@ -1,5 +1,5 @@
 // Login / signup / password reset, plans + autopay checkout (Cashfree or Razorpay), account and admin pages.
-import { state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
+import { LOADING, state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
 import { passkeySupported, signUpWithPasskey, logInWithPasskey, recoverWithCode, showRecoveryCode } from "/passkey.js";
 import { ico } from "/icons.js";
 
@@ -596,7 +596,7 @@ export async function logout() {
 const GATEWAY = { cashfree: "Cashfree", razorpay: "Razorpay", mock: "test mode" };
 
 export async function plansView(note) {
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  app().innerHTML = LOADING;
   const auto = await api("/api/billing/autopay");
   if (auto.user) state.me = auto.user;
   state.autopay = auto.subscription;
@@ -855,7 +855,7 @@ function loadScript(src, global) {
 
 export async function accountView() {
   if (!state.me) return goAfter("#/login");
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  app().innerHTML = LOADING;
   await refreshMe({ autopay: false }); // read below
   const me = state.me;
   if (!me) return goAfter("#/login");
@@ -949,7 +949,7 @@ function autopayText(sub) {
 }
 
 export async function adminView(message) {
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  app().innerHTML = LOADING;
   let s;
   let drive;
   try {
@@ -1220,7 +1220,7 @@ function copyRow(text) {
 }
 
 export async function setupView() {
-  app().innerHTML = `<p class="hint">Loading…</p>`;
+  app().innerHTML = LOADING;
   let s;
   let cfg = null;
   let drive = null;

@@ -9,14 +9,14 @@
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
-import { state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
 import { groupSeries, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
 import { ico, LOGO_MARK } from "/icons.js";
 import { downloadsView } from "/downloads.js";
 import { cleanDownloads } from "/offline.js";
-import { cube, pageIn } from "/fx3d.js";
+import { cube, pageIn, tabGlide } from "/fx3d.js";
 import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, forgotView, resetView, plansView, accountView, adminView, setupView } from "/account.js";
 
 
@@ -133,6 +133,7 @@ function route() {
   document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === (section || "home") ||
     (a.dataset.tab === "account" && ["login", "signup", "plans", "account"].includes(section))));
   document.querySelectorAll(".topbar nav a:not(.btn)").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === `#/${section || ""}`));
+  tabGlide();
   window.scrollTo(0, 0);
 }
 
@@ -161,11 +162,12 @@ async function homeView() {
   if (location.hash.replace(/^#\/?/, "") !== "") return; // the visitor already went elsewhere
   if (cached && JSON.stringify(cached) === JSON.stringify(stories)) return; // nothing changed
   const y = window.scrollY;
-  drawHome(stories);
+  drawHome(stories, !!cached?.length);
   if (cached?.length) window.scrollTo(0, y);
 }
 
-function drawHome(stories) {
+/** `again`: the same page drawn with fresh numbers, so the banner does not play its entrance twice. */
+function drawHome(stories, again = false) {
   const me = state.me;
   const cta = !me || !me.has_access
     ? `<a class="btn btn-play" href="#/reels">${PLAY_ICON} Watch free episodes</a>`
@@ -192,10 +194,10 @@ function drawHome(stories) {
 
   const slides = trending.slice(0, 5);
   app().innerHTML = `
-    <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured stories">
+    <section class="hero ${again ? "again" : ""}" id="hero" aria-roledescription="carousel" aria-label="Featured stories">
       <div class="hero-track">
         ${slides.map((h, i) => `
-        <article class="slide ${i ? "" : "on"}" aria-hidden="${i ? "true" : "false"}">
+        <article class="slide ${i ? "" : "on"}" data-mood="${esc(h.mood || "")}" aria-hidden="${i ? "true" : "false"}">
           <div class="slide-bg" ${i ? `data-bg="${mediaUrl(h.cover_key)}"` : `style="background-image:url('${mediaUrl(h.cover_key)}')"`}></div>
           <div class="hero-body">
             <span class="kicker">${i === 0 ? "Most watched" : MOODS[h.mood] ? esc(MOODS[h.mood]) : "Featured"}</span>
@@ -349,7 +351,7 @@ const PREVIEW_SECONDS = 15; // without a pass: a taste of each video, then the â
 let soundOn = false;
 
 async function reelsView(startId) {
-  app().innerHTML = `<p class="hint">Loadingâ€¦</p>`;
+  app().innerHTML = LOADING;
   let list;
   try {
     list = await api("/api/stories");
@@ -439,7 +441,9 @@ async function reelsView(startId) {
   const activate = (reel) => {
     if (active === reel) return;
     if (active) videoOf(active)?.pause();
+    active?.classList.remove("live");
     active = reel;
+    reel.classList.add("live");
     load(reel);
     load(reel.nextElementSibling); // the next one starts loading early, so swiping is instant
     // Far-away reels stop downloading, so the one on screen gets all the bandwidth.

@@ -673,3 +673,93 @@ body:not(.is-admin) .admin-only { display: none !important; }
     }
   }
 }
+
+/* ---------- Motion ----------
+   Only transform and opacity move (the graphics chip does the work). html.lite = weak phone or data saver. */
+.loading { display: grid; place-items: center; min-height: 50svh; }
+.loading img { border-radius: 13px; }
+.fly { position: fixed; z-index: 60; object-fit: cover; border-radius: var(--r-sm); pointer-events: none; box-shadow: 0 30px 60px rgba(0,0,0,.6); }
+.heart-fly { position: fixed; z-index: 60; color: var(--accent); font: 700 20px/1 var(--font); pointer-events: none; }
+.air { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+.air i { position: absolute; bottom: -20px; width: 5px; height: 5px; border-radius: 50%; opacity: 0; font-style: normal; }
+.air.embers i { background: #ff8a3c; }
+.air.dust i { background: #ffe2a0; width: 4px; height: 4px; }
+.air.hearts i { background: none; width: auto; height: auto; color: #ff6b88; font-size: 15px; }
+.air.hearts i::before { content: "\2665"; }
+.air.rain i { bottom: auto; top: -60px; width: 1px; height: 46px; border-radius: 0; background: linear-gradient(transparent, rgba(190,215,255,.8)); }
+.eq { position: absolute; left: 6px; bottom: 6px; display: flex; align-items: flex-end; gap: 2px; height: 10px; }
+.eq u { width: 2px; height: 100%; background: #fff; transform: scaleY(.4); transform-origin: bottom; }
+.dots button.on { width: 26px; overflow: visible; background: rgba(255,255,255,.35); }
+.dots button::before { content: ""; position: absolute; inset: 0; border-radius: 99px; background: #fff; transform: scaleX(0); transform-origin: left; }
+.dots button.on::before { transform: none; }
+
+@media (max-width: 700px) {
+  .tabbar::before { content: ""; position: absolute; top: -1px; left: -22px; width: 44px; height: 3px; border-radius: 0 0 6px 6px; background: var(--accent); box-shadow: 0 4px 14px var(--accent);
+    transform: translateX(var(--tab-x, -60px)); transition: transform .38s cubic-bezier(.3,1.3,.5,1); }
+  .tabbar.none::before { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .loading img { animation: logo-turn 1.2s cubic-bezier(.5,.1,.5,.9) infinite; }
+  @keyframes logo-turn { from { transform: perspective(220px) rotateY(0); } to { transform: perspective(220px) rotateY(360deg); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+  @keyframes pop { from { opacity: 0; transform: perspective(500px) translateY(16px) rotateX(-35deg) scale(.86); } }
+
+  /* Banner: words arrive one after another, the picture slowly comes closer, the dot fills until the next turn */
+  .hero:not(.again) .slide.on .hero-body > *, .hero .slide.on:not(:first-child) .hero-body > * { animation: rise .55s cubic-bezier(.2,.8,.2,1) backwards; }
+  .hero .slide.on .hero-body > :nth-child(2) { animation-delay: .07s; }
+  .hero .slide.on .hero-body > :nth-child(3) { animation-delay: .14s; }
+  .hero .slide.on .hero-body > :nth-child(4) { animation-delay: .2s; }
+  .hero .slide.on .hero-body > :nth-child(5) { animation-delay: .26s; }
+  html:not(.lite) .slide.on .slide-bg { animation: come-closer 7s ease-out both; }
+  @keyframes come-closer { from { scale: 1; } to { scale: 1.07; } }
+  .dots button.on::before { animation: dot-fill 6s linear; }
+  @keyframes dot-fill { from { transform: scaleX(0); } }
+  .air i { animation: float-up var(--d) linear var(--w) infinite; }
+  .air.rain i { animation-name: rain-down; animation-duration: calc(var(--d) * .14); }
+  .hero.away .air i { animation-play-state: paused; }
+  @keyframes float-up { 0% { opacity: 0; transform: translate3d(0,0,0) scale(var(--s)); } 15%, 60% { opacity: .85; } 100% { opacity: 0; transform: translate3d(30px,-420px,0) scale(calc(var(--s) * .5)); } }
+  @keyframes rain-down { 0% { opacity: .5; transform: translate3d(0,0,0); } 100% { opacity: .2; transform: translate3d(-40px,760px,0); } }
+
+  /* Search results, episode tiles and lists arrive in order */
+  .grid .card, .dl-list .dl, .check, .setup-step, .account-card > div, .tile { animation: pop .4s cubic-bezier(.2,.8,.2,1) backwards; }
+  :is(.grid .card, .dl, .check, .tile):nth-child(2) { animation-delay: .05s; }
+  :is(.grid .card, .dl, .check, .tile):nth-child(3) { animation-delay: .1s; }
+  :is(.grid .card, .dl, .check, .tile):nth-child(4) { animation-delay: .15s; }
+  :is(.grid .card, .dl, .check, .tile):nth-child(n+5) { animation-delay: .2s; }
+  .ep-grid .ep { animation: pop .34s cubic-bezier(.2,.9,.3,1.2) backwards; animation-delay: calc(var(--k, 0) * 16ms); }
+  .eq u { animation: eq .7s ease-in-out infinite alternate; }
+  .eq u:nth-child(2) { animation-delay: -.45s; }
+  .eq u:nth-child(3) { animation-delay: -.2s; }
+  @keyframes eq { to { transform: scaleY(1); } }
+
+  /* Watch page and reels: words slide in for the video on screen */
+  .watch-info > * { animation: rise .45s cubic-bezier(.2,.8,.2,1) backwards; }
+  .watch-info > :nth-child(2) { animation-delay: .05s; } .watch-info > :nth-child(3) { animation-delay: .1s; } .watch-info > :nth-child(n+4) { animation-delay: .15s; }
+  .reel.live .reel-info > * { animation: rise .45s cubic-bezier(.2,.8,.2,1) .1s backwards; }
+  .reel.live .reel-side > * { animation: from-right .45s cubic-bezier(.2,.9,.3,1.2) backwards; }
+  .reel-side > :nth-child(2) { animation-delay: .06s !important; } .reel-side > :nth-child(3) { animation-delay: .12s !important; } .reel-side > :nth-child(n+4) { animation-delay: .18s !important; }
+  @keyframes from-right { from { opacity: 0; transform: translateX(40px); } }
+  .reel.live .reel-gate .mark, .ep-lock .mark { animation: lock-shake .7s ease .35s; }
+  @keyframes lock-shake { 0%, 100% { transform: none; } 20%, 60% { transform: rotate(-12deg); } 40%, 80% { transform: rotate(12deg); } }
+  .pl-end > * { animation: pop .45s cubic-bezier(.2,.8,.2,1) backwards; }
+  .pl-end > :nth-child(2) { animation-delay: .08s; } .pl-end > :nth-child(3) { animation-delay: .16s; }
+
+  /* Plans, login, empty pages */
+  .plan { animation: pop .5s cubic-bezier(.2,.8,.2,1) backwards; }
+  .plan:nth-child(2) { animation-delay: .1s; } .plan:nth-child(3) { animation-delay: .2s; }
+  .plan li::before { animation: tick .35s cubic-bezier(.3,1.6,.5,1) .45s backwards; }
+  @keyframes tick { from { transform: rotate(-45deg) scale(0); } }
+  .plan.best .btn, .hero .btn-play { position: relative; overflow: hidden; }
+  .plan.best .btn::after, .hero .slide.on .btn-play::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,120,150,.4), transparent); transform: translateX(-120%); animation: shine 4s ease-in-out 1.2s infinite; }
+  @keyframes shine { 0% { transform: translateX(-120%); } 30%, 100% { transform: translateX(300%); } }
+  .hero.away .btn-play::after { animation-play-state: paused !important; }
+  .auth > * { animation: rise .45s cubic-bezier(.2,.8,.2,1) backwards; }
+  .auth > :nth-child(2) { animation-delay: .06s; } .auth > :nth-child(3) { animation-delay: .12s; } .auth > :nth-child(n+4) { animation-delay: .18s; }
+  .form-error:not(:empty) { animation: no-no .4s; }
+  @keyframes no-no { 20%, 60% { transform: translateX(-7px); } 40%, 80% { transform: translateX(7px); } }
+  .dl-empty > .i { animation: bob 1.8s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateY(10px); } }
+  .empty > * { animation: rise .5s cubic-bezier(.2,.8,.2,1) backwards; }
+  .notice .i { animation: lock-shake .8s ease 2s; }
+}

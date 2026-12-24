@@ -4,7 +4,7 @@
 //   - speed 0.75x-2x · seek bar you can drag · picture-in-picture · full screen · lock-screen controls
 //   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
-import { state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
@@ -25,7 +25,7 @@ const isPhone = () => matchMedia("(max-width: 700px)").matches;
 const epName = (title, series) => (title && title !== series ? title.split(" — ").pop() : "");
 
 export async function watchView(id, extra) {
-  app().innerHTML = `<p class="hint">Loading…</p>`; // free episodes open for all; the server sends others to login / plans
+  app().innerHTML = LOADING; // free episodes open for all; the server sends others to login / plans
   let story;
   try {
     story = await api(`/api/stories/${id}`);
@@ -387,11 +387,11 @@ function warmVideo(story) {
 
 function episodeGrid(eps, currentId, isOwner, locked = () => false) {
   return `<div class="ep-grid">
-    ${eps.map((e) => {
+    ${eps.map((e, k) => {
       const p = e.duration ? Math.min(1, e.position / e.duration) : 0;
       const lock = e.id !== currentId && locked(e);
-      return `<a class="ep ${e.id === currentId ? "now" : ""} ${p >= 0.92 ? "seen" : ""} ${lock ? "locked" : ""}" href="#/watch/${e.id}" title="${esc(e.title)}" aria-label="Episode ${e.episode}${lock ? " (Premium)" : ""}">
-        <span>${e.episode}</span>${lock ? ico("lock", 12) : ""}${p > 0 && p < 0.92 ? `<i style="width:${Math.round(p * 100)}%"></i>` : ""}</a>`;
+      return `<a class="ep ${e.id === currentId ? "now" : ""} ${p >= 0.92 ? "seen" : ""} ${lock ? "locked" : ""}" style="--k:${Math.min(k, 24)}" href="#/watch/${e.id}" title="${esc(e.title)}" aria-label="Episode ${e.episode}${lock ? " (Premium)" : ""}">
+        <span>${e.episode}</span>${e.id === currentId ? `<em class="eq" aria-hidden="true"><u></u><u></u><u></u></em>` : ""}${lock ? ico("lock", 12) : ""}${p > 0 && p < 0.92 ? `<i style="width:${Math.round(p * 100)}%"></i>` : ""}</a>`;
     }).join("")}
     ${isOwner ? `<button class="ep ep-new" type="button" data-new-ep aria-label="Make the next episode">${ico("plus", 22)}</button>` : ""}
   </div>`;
