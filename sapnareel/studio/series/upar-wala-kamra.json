@@ -538,7 +538,8 @@
      "refs": [
       "dr_sen",
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "‘नियम है, मीरा जी। दाता का नाम नहीं बताते।’ डॉक्टर सेन ने आँखें झुका लीं। ‘पर उस रात, अस्पताल के गलियारे में, एक माँ ने काँपते हाथों से एक काग़ज़ पर दस्तख़त किए थे। मैं उस रात ड्यूटी पर था।’",
@@ -546,7 +547,8 @@
      "camera": "zoom-in",
      "refs": [
       "dr_sen"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मीरा को धुँधला सा याद आया। पट्टियों में लिपटा उसका हाथ, किसी नर्स की आवाज़, ‘आपकी बेटी किसी और को ज़िंदगी दे सकती है।’ और उसने हाँ कहा था। फिर सब भूल गई थी।",
@@ -554,17 +556,19 @@
      "camera": "push-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उस दोपहर डॉक्टर सेन ने अपना स्टेथोस्कोप मीरा के कानों में लगाया, और उसका सिरा तारा के सीने पर रखा। धक-धक, धक-धक। धीमी, पक्की धड़कन। मीरा की आँखों से आँसू बह निकले।",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light",
+     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin visible surgery scar at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light. Ensure Meera's hair is in a loose braid.",
      "camera": "push-in",
      "refs": [
       "meera",
       "tara",
       "dr_sen"
-     ]
+     ],
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light"
     },
     {
      "narration": "तारा ने पूछा, ‘दीदी, आप रो क्यों रही हो?’ मीरा ने उसका हाथ चूमा। ‘क्योंकि तुम्हारे अंदर कोई बहुत प्यारा गाना गा रहा है।’ तारा हँसी। ‘हाँ, वही वाला।’",
@@ -573,25 +577,29 @@
      "refs": [
       "meera",
       "tara"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तभी दरवाज़ा ज़ोर से खुला। एक आदमी अंदर आया, ट्रक ड्राइवरों वाली भूरी जैकेट, ऊनी टोपी। उसने तारा को गोद में उठाया, और मीरा को देखकर ऐसे पीछे हटा, जैसे भूत देख लिया हो।",
-     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) bursting into a hospital room, grabbing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) into his arms, staring at Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in terror, stepping back",
+     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) bursting into a hospital room, grabbing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, with a visible thin surgery scar at her collar) into his arms, staring at Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in terror, stepping back. Ensure Tara has a short bob haircut and the surgery scar is clearly visible at her collar.",
      "camera": "push-in",
      "refs": [
       "mohan",
       "tara",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) bursting into a hospital room, grabbing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) into his arms, staring at Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in terror, stepping back"
     },
     {
      "narration": "बाहर पार्किंग में एक पुराना ट्रक खड़ा था। मीरा की नज़र उसके आगे वाले हिस्से पर पड़ी। ताज़ा नीला रंग। और रंग के नीचे, एक पुराना गहरा पिचका हुआ निशान, बिल्कुल उसकी गाड़ी के दरवाज़े के आकार का।",
-     "image_prompt": "close-up of the front grille of an old Indian truck in a snowy hospital parking lot, fresh blue paint over a deep old dent, cold grey light",
+     "image_prompt": "A vertical Indian film scene showing a close-up of the front grille of an old Indian truck in a snowy hospital parking lot. The truck has fresh blue paint over a deep old dent. The scene is lit with cold grey light. Avoid including any people in the scene.",
      "camera": "zoom-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "image_prompt_first": "close-up of the front grille of an old Indian truck in a snowy hospital parking lot, fresh blue paint over a deep old dent, cold grey light",
+     "qc_ok": true
     }
    ],
    "music": "tender emotional film score, soft piano, warm cello, slow heartbeat-like pulse, bittersweet, no drums"
