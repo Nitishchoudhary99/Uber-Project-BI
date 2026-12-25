@@ -1410,12 +1410,13 @@
     },
     {
      "narration": "दरबार हॉल। सावित्री एक खंभे से बँधी थीं। और सामने टूटे सिंहासन पर कामिनी बैठी थी, जैसे किसी उजड़ी रियासत की रानी हो।",
-     "image_prompt": "a ruined durbar hall lit by torches, an old woman tied to a pillar, a cruel woman seated on a throne",
+     "image_prompt": "The ruined durbar hall of an abandoned palace in Jodhpur at night, broken roof, torches. On the left Savitri, an old mother with white hair in a white saree, stands tied to a stone pillar with thick ropes; on the right on a broken throne sits Kamini in a red saree and diamonds like a queen. Exactly two women",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a ruined durbar hall lit by torches, an old woman tied to a pillar, a cruel woman seated on a throne"
     },
     {
      "narration": "कामिनी ने कागज़ आगे किए। 'दस्तख़त करो। सब कुछ मेरे नाम। वरना ये बुढ़िया दूसरी बार मरेगी। और इस बार, सच में।'",
@@ -1490,21 +1491,23 @@
     },
     {
      "narration": "कामिनी काँपने लगी। बीस साल की नफ़रत, एक झूठ पर खड़ी थी। वो सिंहासन से उतरी, और अपने हाथों से सावित्री की रस्सियाँ खोल दीं।",
-     "image_prompt": "a broken woman untying an old woman from a pillar, torchlight, tears",
+     "image_prompt": "The ruined durbar hall at night, torchlight. Kamini in a red saree, her hair come loose, crying, unties with trembling hands the ropes around Savitri, an old mother with white hair in a white saree, who looks at her with forgiveness. Exactly two women, one in red, one in white",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a broken woman untying an old woman from a pillar, torchlight, tears"
     },
     {
      "narration": "सुबह की पहली रोशनी में कामिनी ने खुद पुलिस को बुलाया। 'इस बार भागूँगी नहीं। मेरी मीनू से माफ़ी माँगने का, यही एक रास्ता है।'",
-     "image_prompt": "a woman in a red saree surrendering calmly to police at a palace gate at dawn",
+     "image_prompt": "First light of dawn at the gate of a ruined palace. Kamini in her red saree, hair loose, no jewellery, calm for the first time, holds out both her wrists to two women police officers in khaki; a police jeep behind. No letters",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn"
     },
     {
      "narration": "कुछ महीने बाद, मल्होत्रा हवेली के आँगन में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",

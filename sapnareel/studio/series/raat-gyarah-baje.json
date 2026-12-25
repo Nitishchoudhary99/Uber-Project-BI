@@ -1019,12 +1019,13 @@
    "scenes": [
     {
      "narration": "सुबह ईशान ने 'नैना' को नाश्ते पर बुलाया। पराठे, हँसी, पुरानी बातें। जैसे कल रात कुछ हुआ ही न हो। अच्छा रेडियो होस्ट, अच्छा एक्टर भी होता है।",
-     "image_prompt": "a man smiling at breakfast across from a woman in a yellow dupatta, sunlight",
+     "image_prompt": "Morning sun in a small Indian kitchen, a breakfast table with parathas, curd and steaming tea. Ishaan laughs across the table, but his eyes watch closely; opposite sits Meera in a mustard yellow dupatta, smiling back. Exactly two people, daylight",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "a man smiling at breakfast across from a woman in a yellow dupatta, sunlight"
     },
     {
      "narration": "फिर रसोई में, माँ के कान में, उसने सब बताया। माँ ने उसका हाथ दबाया। 'मुझे कल रात ही शक हो गया था, बेटा। चाय की चीनी।'",
@@ -1061,12 +1062,13 @@
     },
     {
      "narration": "नैना ने ज़मीन पर पड़ी अपनी टूटी चूड़ी उठाई। काँच का एक तीखा किनारा। और अँधेरे में, रस्सी पर रगड़ना शुरू किया। धीरे। बहुत धीरे। उँगलियों से ख़ून बहता रहा।",
-     "image_prompt": "a woman's hands cutting a rope with a broken glass bangle, blood on her fingers",
+     "image_prompt": "Inside a dark windowless basement, damp brick walls, one bare bulb, no street, no water. Close-up of the tied hands of Naina, yellow sleeves: between her fingers a sharp piece of a broken red glass bangle saws through a thick rope, a few drops of blood on her fingers; her determined face half in the dark behind",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman's hands cutting a rope with a broken glass bangle, blood on her fingers"
     },
     {
      "narration": "उसी शाम 'नैना' ने मेज़ पर कागज़ रखे। आवाज़ में शहद। 'स्टेशन राय साहब को दे दो, ईशान। हम कहीं दूर चलें। सिर्फ़ हम दोनों।' ईशान ने उसकी आँखों में देखा, और पेन उठा लिया।",
@@ -1095,13 +1097,14 @@
     },
     {
      "narration": "राय टावर। राय ने कागज़ खोले, दस्तख़त देखा, और व्हिस्की का गिलास दीवार पर दे मारा। काँच के टुकड़े मीरा के पैरों के पास आकर गिरे।",
-     "image_prompt": "a powerful man hurling a glass at a wall in a penthouse office, a frightened woman nearby",
+     "image_prompt": "A luxurious penthouse office at night, glass walls. Rajeev Rai, his face twisted with rage, has just hurled a whisky glass: it bursts against the wall in a cloud of glass and amber drops; Meera in her black leather jacket flinches and covers her face. Exactly two people, nobody smiles",
      "camera": "push-in",
      "refs": [
       "rai",
       "meera"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a powerful man hurling a glass at a wall in a penthouse office, a frightened woman nearby"
     },
     {
      "narration": "राय ने धीरे से मीरा की तरफ़ देखा। 'उसे पता है।' फिर उसकी आवाज़ और धीमी हुई, और और ख़तरनाक। 'और तू, किसी काम की नहीं निकली।' मीरा पहली बार डरी।",
@@ -1168,12 +1171,13 @@
     },
     {
      "narration": "दोनों अँधेरे में भागे। पीछे कुत्ते, टॉर्चें, चिल्लाते आदमी। सामने गन्ने का खेत। नैना ने एक पल नहीं सोचा, और लंबे पत्तों के बीच कूद गई।",
-     "image_prompt": "a woman and a man running through a sugarcane field at night, torches and dogs behind",
+     "image_prompt": "Night in a tall sugarcane field. Naina in her mustard yellow kurta, exhausted, pulls a thin bearded man in torn grey clothes along by the hand, both running towards the camera, looking back in fear; far behind them torch beams and the shapes of dogs cut through the fog. They carry nothing",
      "camera": "pan-left",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman and a man running through a sugarcane field at night, torches and dogs behind"
     },
     {
      "narration": "पौ फटने तक वो एक ही जगह पहुँची, जहाँ उसे कोई नहीं ढूँढेगा। जहाँ सब शुरू हुआ था। चाँद वाली खिड़की वाला घर।",
@@ -1193,12 +1197,13 @@
     },
     {
      "narration": "फ़ाइल का नाम था, 'गोमती पुल'। अंदर नक्शे, बैंक के कागज़, और एक ठेकेदार का वीडियो बयान। ठेकेदार डरा हुआ था। 'राय साहब कहते हैं, पुल ख़ुद गिरेगा।'",
-     "image_prompt": "a laptop screen showing bridge blueprints and documents, a woman's shocked reflection",
+     "image_prompt": "A dusty dark room at night. Naina sits before one open laptop, its blue light on her shocked face, her hand over her mouth; in the glass of the window behind her the pale reflection of a technical drawing of a river bridge. One woman, one laptop, no readable letters",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a laptop screen showing bridge blueprints and documents, a woman's shocked reflection"
     },
     {
      "narration": "राय पुराने गोमती पुल को गिराकर वहाँ अपना मॉल बनाना चाहता था। पर सरकार ने इजाज़त नहीं दी। पुल शहर की विरासत था।",
@@ -1208,12 +1213,13 @@
     },
     {
      "narration": "तो उसने तय किया था, पुल हादसे में गिरेगा। नक्शे पर लाल गोला। तारीख़, कल। शरद पूर्णिमा का मेला। समय, ठीक रात के ग्यारह बजे। जिस वक़्त ईशान का शो लाइव होता है।",
-     "image_prompt": "a calendar circled on a date, a hand-drawn bomb sketch on the bridge plan, a woman horrified",
+     "image_prompt": "Close-up of a large technical drawing of an old arched bridge spread on a table under a lamp; one pillar is circled thickly in red; the finger of Naina, yellow sleeve, trembles on the red circle, her horrified face behind it. One person, no readable letters",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a calendar circled on a date, a hand-drawn bomb sketch on the bridge plan, a woman horrified"
     }
    ]
   },
@@ -1269,10 +1275,11 @@
     },
     {
      "narration": "दीवार पर घड़ी। दस बजकर पचपन मिनट। और फिर, लाल बत्ती जली। 'ऑन एयर'।",
-     "image_prompt": "a studio clock at 10:55 and an ON AIR sign turning red",
+     "image_prompt": "A dark radio studio seen past a big microphone: on the wall a plain round clock without numbers, its long hand just before the top, and next to it one bare red lamp that has just lit up and paints the whole room red. No people, no letters, no sign",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a studio clock at 10:55 and an ON AIR sign turning red"
     },
     {
      "narration": "ईशान माइक के पास झुका। उसकी आवाज़ पूरे लखनऊ में गूँजी। 'लखनऊ, आज रात मैं तुमसे एक भी झूठ नहीं बोलूँगा।' राय का चेहरा पत्थर हो गया।",
@@ -1316,12 +1323,13 @@
     },
     {
      "narration": "पुल के नीचे, कीचड़ में, नैना और मीरा का पति टॉर्च लिए खड़े थे। खंभे से एक बक्सा बँधा था, जिसमें लाल और नीले तार उलझे थे, और उसके टाइमर पर सिर्फ़ चार मिनट बचे थे।",
-     "image_prompt": "a woman and a man under a bridge with torches finding a bomb with a red timer",
+     "image_prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Naina in her mud-stained yellow kurta and a thin bearded man in torn grey clothes shine electric torches at a grey metal box strapped to the pillar, with wires in many colours and a small glowing red display. Exactly two people, horror on their faces",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman and a man under a bridge with torches finding a bomb with a red timer"
     },
     {
      "narration": "स्टेशन में मीरा आगे बढ़ी, और राय का हाथ पकड़ लिया। 'बस करो! वो तुम्हारा बेटा है!' बरसों में पहली बार, उसने किसी और के लिए आवाज़ उठाई थी।",
@@ -1345,12 +1353,13 @@
     },
     {
      "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, नैना की टॉर्च की रोशनी में, टाइमर पर लाल अंक चमके। एक मिनट।",
-     "image_prompt": "a bomb timer showing one minute under a bridge, a woman's trembling hands over the wires",
+     "image_prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a bomb timer showing one minute under a bridge, a woman's trembling hands over the wires"
     }
    ]
   },
@@ -1389,7 +1398,7 @@
     },
     {
      "narration": "स्टेशन के फ़र्श पर ईशान ने मीरा का सिर अपनी गोद में रखा। मीरा मुस्कुराई, होंठों पर ख़ून। 'दीदी से कहना, मैं हमेशा उसके जैसी बनना चाहती थी। बस, कभी कह नहीं पाई।'",
-     "image_prompt": "The scene should show: the hero holding a wounded woman's head in his lap on a studio floor, her faint smile. Ensure the woman has no bindi on her forehead.",
+     "image_prompt": "The floor of a dark radio studio covered with splinters of glass. Ishaan sits on the floor and cries; Meera in her black leather jacket lies on her back across his lap, her head resting on his arm, blood on her lips, looking up at him with a faint peaceful smile. Exactly two people",
      "camera": "push-in",
      "refs": [
       "ishaan",
@@ -1400,7 +1409,7 @@
     },
     {
      "narration": "एम्बुलेंस आई, पुलिस आई। पर राय की कुर्सी ख़ाली थी। और बगल की कुर्सी पर, कटी हुई टेप पड़ी थी।",
-     "image_prompt": "an ambulance outside a radio station at night, an empty chair with cut tape. Avoid visible text.",
+     "image_prompt": "A dark radio studio after the shooting, blue and red ambulance light flashing through a broken window. In the middle stand two empty chairs; torn grey tape hangs from the armrests of one of them. No people, no letters",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1433,44 +1442,48 @@
    "scenes": [
     {
      "narration": "रेडियो टावर। ज़मीन से दो सौ फ़ुट ऊपर। बारिश, और ऐसी हवा जो इंसान को उड़ा ले जाए। राय सबसे ऊपर, किनारे पर खड़ा था, माँ की कलाई पकड़े।",
-     "image_prompt": "the top of a tall radio tower in rain at night, a silver-haired man holding an old woman near the edge",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Rajeev Rai, wet silver hair, black bandhgala, holds Sudha by the arm close to the edge, a wild lost look in his eyes; she is frightened, her saree blowing in the wind. Exactly two people, nobody smiles",
      "camera": "tilt-up",
      "refs": [
       "rai",
       "maa"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the top of a tall radio tower in rain at night, a silver-haired man holding an old woman near the edge"
     },
     {
      "narration": "ईशान भीगी सीढ़ियाँ चढ़कर ऊपर पहुँचा। राय चिल्लाया, 'मैंने सब तेरे लिए किया! ये शहर, ये ताक़त, सब तेरा होता!'",
-     "image_prompt": "the hero reaching the top of the tower in the rain, facing his father",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Ishaan, soaked, out of breath, has just climbed up through the hatch and stands up; across the platform Rajeev Rai in his black bandhgala turns towards him. Exactly two people, tense",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "rai"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the hero reaching the top of the tower in the rain, facing his father"
     },
     {
      "narration": "ईशान ने हाथ आगे बढ़ाया। 'मुझे ताक़त नहीं चाहिए थी, पापा। मुझे बस एक बाप चाहिए था। आज भी देर नहीं हुई। माँ को छोड़ दीजिए।'",
-     "image_prompt": "the hero reaching out his hand to his father in the rain, pleading",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Ishaan, tears and rain on his face, stretches his open hand out towards Rajeev Rai, who stands with his back to the edge and looks at the hand, his cold face breaking. Exactly two people, their hands do not touch",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "rai"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the hero reaching out his hand to his father in the rain, pleading"
     },
     {
      "narration": "पापा। तीस साल में पहली बार किसी ने उसे पापा कहा था। राय के हाथ काँपे। उसने माँ की कलाई छोड़ दी। माँ बेटे की तरफ़ दौड़ीं। और नीचे पुलिस की बत्तियों के बीच, राजीव राय घुटनों पर बैठ गया।",
-     "image_prompt": "a silver-haired man sinking to his knees on a tower platform, police lights below, the old mother running to her son",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. In front Rajeev Rai has sunk to his knees, his head bowed, his glasses fallen; behind him Sudha in her cotton saree has run into the arms of Ishaan and holds her son tightly. Blue police lights far below. Exactly three people",
      "camera": "push-in",
      "refs": [
       "rai",
       "maa",
       "ishaan"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a silver-haired man sinking to his knees on a tower platform, police lights below, the old mother running to her son"
     },
     {
      "narration": "कुछ हफ़्ते बाद मीरा अस्पताल से घर आई। दरवाज़े पर नैना खड़ी थी। दोनों बहनें कुछ नहीं बोलीं। बस लिपट गईं। बरसों बाद, एक साथ रोईं, और फिर एक साथ हँसीं।",

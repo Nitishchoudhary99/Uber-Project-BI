@@ -104,24 +104,6 @@
    "prompt": "A modern glass boardroom high above Mumbai at dusk, one big leather chair standing empty and still turning beside an open window, white curtains blowing out into the wind, the city lights far below. No people",
    "refs": []
   },
-  "19.2": {
-   "prompt": "The ruined durbar hall of an abandoned palace in Jodhpur at night, broken roof, torches. On the left Savitri, an old mother with white hair in a white saree, stands tied to a stone pillar with thick ropes; on the right on a broken throne sits Kamini in a red saree and diamonds like a queen. Exactly two women",
-   "refs": [
-    "kamini"
-   ]
-  },
-  "20.3": {
-   "prompt": "The ruined durbar hall at night, torchlight. Kamini in a red saree, her hair come loose, crying, unties with trembling hands the ropes around Savitri, an old mother with white hair in a white saree, who looks at her with forgiveness. Exactly two women, one in red, one in white",
-   "refs": [
-    "kamini"
-   ]
-  },
-  "20.4": {
-   "prompt": "First light of dawn at the gate of a ruined palace. Kamini in her red saree, hair loose, no jewellery, calm for the first time, holds out both her wrists to two women police officers in khaki; a police jeep behind. No letters",
-   "refs": [
-    "kamini"
-   ]
-  },
   "16.5": {
    "prompt": "Night, one lamp. Close-up from above over Ananya's shoulder: in her two hands with red bangles lies one handwritten letter, thin blue unreadable lines; a tear has just fallen on it and the ink runs into a round blue stain. Her face in profile above it, eyes full of tears, lips pressed together, no smile. Exactly one person",
    "refs": [
@@ -274,9 +256,8 @@
    "refs": []
   },
   "12.4": {
-   "prompt": "A dim farmhouse room, candles, dark curtains. Exactly two women with the same face: in front Meera in a black leather jacket, straight hair, red lipstick, leans back on a sofa turning a wine glass with a cold smile; behind her in the open door Naina in a mustard yellow kurta, long wavy hair and a small black bindi, frightened and confused",
+   "prompt": "A dim farmhouse room, candles, dark curtains, an open empty door behind. Exactly one person: Meera in a black leather jacket, straight hair, red lipstick, leans back alone on an old sofa, slowly turning a wine glass, and looks at us with a cold smile. Nobody else in the room",
    "refs": [
-    "naina",
     "meera"
    ]
   },
@@ -287,104 +268,9 @@
    ]
   },
   "13.1": {
-   "prompt": "Midnight at the open door of a small warm flat. Ishaan holds a woman tightly with closed eyes, full of relief. Meera wears a mustard yellow dupatta wrapped around her neck over a maroon top; over his shoulder, unseen by him, her face is cold and calculating. Exactly two people, not smiling at the camera",
+   "prompt": "Midnight in the doorway of a small warm flat. A man in a denim jacket, seen only from behind, holds a woman tightly in his arms. Over his shoulder we see her face: Meera, straight hair, a mustard yellow dupatta around her neck, her eyes open, cold and calculating, looking past him. Exactly two people, one man from behind and one woman",
    "refs": [
-    "ishaan",
     "meera"
-   ]
-  },
-  "14.1": {
-   "prompt": "Morning sun in a small Indian kitchen, a breakfast table with parathas, curd and steaming tea. Ishaan laughs across the table, but his eyes watch closely; opposite sits Meera in a mustard yellow dupatta, smiling back. Exactly two people, daylight",
-   "refs": [
-    "ishaan",
-    "meera"
-   ]
-  },
-  "14.6": {
-   "prompt": "Inside a dark windowless basement, damp brick walls, one bare bulb, no street, no water. Close-up of the tied hands of Naina, yellow sleeves: between her fingers a sharp piece of a broken red glass bangle saws through a thick rope, a few drops of blood on her fingers; her determined face half in the dark behind",
-   "refs": [
-    "naina"
-   ]
-  },
-  "15.2": {
-   "prompt": "A luxurious penthouse office at night, glass walls. Rajeev Rai, his face twisted with rage, has just hurled a whisky glass: it bursts against the wall in a cloud of glass and amber drops; Meera in her black leather jacket flinches and covers her face. Exactly two people, nobody smiles",
-   "refs": [
-    "rai",
-    "meera"
-   ]
-  },
-  "16.2": {
-   "prompt": "Night in a tall sugarcane field. Naina in her mustard yellow kurta, exhausted, pulls a thin bearded man in torn grey clothes along by the hand, both running towards the camera, looking back in fear; far behind them torch beams and the shapes of dogs cut through the fog. They carry nothing",
-   "refs": [
-    "naina"
-   ]
-  },
-  "16.5": {
-   "prompt": "A dusty dark room at night. Naina sits before one open laptop, its blue light on her shocked face, her hand over her mouth; in the glass of the window behind her the pale reflection of a technical drawing of a river bridge. One woman, one laptop, no readable letters",
-   "refs": [
-    "naina"
-   ]
-  },
-  "16.7": {
-   "prompt": "Close-up of a large technical drawing of an old arched bridge spread on a table under a lamp; one pillar is circled thickly in red; the finger of Naina, yellow sleeve, trembles on the red circle, her horrified face behind it. One person, no readable letters",
-   "refs": [
-    "naina"
-   ]
-  },
-  "17.6": {
-   "prompt": "A dark radio studio seen past a big microphone: on the wall a plain round clock without numbers, its long hand just before the top, and next to it one bare red lamp that has just lit up and paints the whole room red. No people, no letters, no sign",
-   "refs": []
-  },
-  "18.4": {
-   "prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Naina in her mud-stained yellow kurta and a thin bearded man in torn grey clothes shine electric torches at a grey metal box strapped to the pillar, with wires in many colours and a small glowing red display. Exactly two people, horror on their faces",
-   "refs": [
-    "naina"
-   ]
-  },
-  "18.7": {
-   "prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person",
-   "refs": [
-    "naina"
-   ]
-  },
-  "19.4": {
-   "prompt": "The floor of a dark radio studio covered with splinters of glass. Ishaan sits on the floor and cries; Meera in her black leather jacket lies on her back across his lap, her head resting on his arm, blood on her lips, looking up at him with a faint peaceful smile. Exactly two people",
-   "refs": [
-    "ishaan",
-    "meera"
-   ]
-  },
-  "19.5": {
-   "prompt": "A dark radio studio after the shooting, blue and red ambulance light flashing through a broken window. In the middle stand two empty chairs; torn grey tape hangs from the armrests of one of them. No people, no letters",
-   "refs": []
-  },
-  "20.1": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Rajeev Rai, wet silver hair, black bandhgala, holds Sudha by the arm close to the edge, a wild lost look in his eyes; she is frightened, her saree blowing in the wind. Exactly two people, nobody smiles",
-   "refs": [
-    "rai",
-    "maa"
-   ]
-  },
-  "20.2": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Ishaan, soaked, out of breath, has just climbed up through the hatch and stands up; across the platform Rajeev Rai in his black bandhgala turns towards him. Exactly two people, tense",
-   "refs": [
-    "ishaan",
-    "rai"
-   ]
-  },
-  "20.3": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Ishaan, tears and rain on his face, stretches his open hand out towards Rajeev Rai, who stands with his back to the edge and looks at the hand, his cold face breaking. Exactly two people, their hands do not touch",
-   "refs": [
-    "ishaan",
-    "rai"
-   ]
-  },
-  "20.4": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. In front Rajeev Rai has sunk to his knees, his head bowed, his glasses fallen; behind him Sudha in her cotton saree has run into the arms of Ishaan and holds her son tightly. Blue police lights far below. Exactly three people",
-   "refs": [
-    "rai",
-    "maa",
-    "ishaan"
    ]
   },
   "11.2": {
@@ -419,7 +305,7 @@
    ]
   },
   "1.4": {
-   "prompt": "Inside an old wooden house in the hills at night, black windows, one warm hanging lamp over a small wooden dinner table with steel plates of roti and dal. Pihu, sitting at the table, has stopped eating and looks up at the ceiling with a happy, secret smile. Vikram, sitting opposite her, stares at her, uneasy. Exactly two people",
+   "prompt": "Inside an old wooden house in the hills at night, one warm hanging lamp over a small wooden dinner table with steel plates of roti and dal. Pihu holds a piece of roti forgotten in her hand, her chin lifted, both eyes turned straight up to the wooden ceiling above her, a happy secret smile. Vikram, opposite her, stares at her, uneasy. Exactly two people",
    "refs": [
     "pihu",
     "vikram"
@@ -449,7 +335,7 @@
    ]
   },
   "2.5": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, lit only by one candle flame. Thick dust and cobwebs, the swing empty and still, on the window sill a neatly folded maroon woollen shawl, the window black. Nobody in the room",
+   "prompt": "An upstairs attic room under a sloping wooden roof, one small window, at night, lit only by one candle on the floor. In the middle hangs exactly one swing: a single wide wooden plank held at its left end and its right end by two long ropes from the roof beam, empty and still. On the window sill lies one neatly folded maroon woollen shawl. Thick dust and cobwebs, the window black. Nobody in the room",
    "refs": []
   },
   "2.6": {
@@ -485,10 +371,13 @@
    ]
   },
   "4.3": {
-   "prompt": "Inside an old wooden house in the hills, close-up by the warm light of a fireplace. Exactly one person. Dr. Sen has taken off his rimless glasses, holds them in his hand and speaks very gently, his eyes full of pity",
+   "prompt": "Inside an old wooden house in the hills, close-up by the warm light of a fireplace. Exactly one person. Dr. Sen, his face bare without any glasses, speaks very gently, his tired eyes full of pity; in his lowered hand he holds his one pair of rimless glasses",
    "refs": [
     "dr_sen"
-   ]
+   ],
+   "looks": {
+    "dr_sen": "Dr. Sen, a kind Indian doctor of about sixty, neat grey hair, short grey beard, navy jacket over a light blue shirt, no glasses on his face"
+   }
   },
   "5.1": {
    "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, blue moonlight and one candle. Exactly one person. Meera stands beside the swing, crying, tears running down her cheeks, one hand stretched out towards us",
@@ -512,10 +401,11 @@
    }
   },
   "5.5": {
-   "prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. Kamla lays a ring of old iron keys into the hands of Meera, who stands on the step with a white bandage around her forehead and a small bag. Behind them in the shadow the faint pale see-through outline of a man watches, unnoticed",
+   "prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. In front Kamla lays a ring of old iron keys into the hands of Meera, who stands on the step with a white bandage around her forehead. Behind them in the dark doorway stands Vikram in his brown sweater, pale blue and see-through like a ghost, watching them sadly, unnoticed. Exactly three people, two women and one man",
    "refs": [
     "kamla",
-    "meera"
+    "meera",
+    "vikram"
    ],
    "looks": {
     "meera": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta, white bandage around her forehead"
@@ -542,11 +432,11 @@
    ]
   },
   "6.3": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, soft golden dawn light. On the floor Vikram holds sleeping Pihu in his arms, her head on his shoulder, a peaceful smile on her face; Meera sits close beside them, one hand on Pihu's hair, singing softly with tears in her eyes. Vikram and Pihu glow faintly pale. Exactly three people",
+   "prompt": "An upstairs attic room under a sloping wooden roof, one small window, soft golden dawn light. Vikram, a man with short black hair, grey at the temples, in his brown sweater, sits on the floor and holds little Pihu in her yellow cardigan asleep in his lap, her head on his chest, a peaceful smile on her face. Beside them Meera, one long braid, maroon shawl, strokes the child's hair and sings softly with tears in her eyes. Exactly three people: one man, one woman, one small girl",
    "refs": [
-    "meera",
     "vikram",
-    "pihu"
+    "pihu",
+    "meera"
    ]
   },
   "6.4": {
@@ -567,7 +457,7 @@
    ]
   },
   "7.5": {
-   "prompt": "A bright children's hospital ward, white iron beds behind. Exactly one person, close-up. Tara lays her small hand on her chest, where the upper end of a thin pale surgery scar shows at the collar, and smiles shyly",
+   "prompt": "A bright children's hospital ward, white iron beds behind. Exactly one person, close-up. Tara, clear smooth forehead, lays her small open hand flat on the middle of her chest over her heart, her eyes lowered to it, and smiles shyly",
    "refs": [
     "tara"
    ]
@@ -593,36 +483,8 @@
    ]
   },
   "8.7": {
-   "prompt": "Close-up of the front corner of an old Indian truck in a hospital car park, grey daylight, wet ground. Fresh bright blue paint covers the metal, but under the paint the mudguard is pressed in by a big deep old dent, rust showing at its edge. Nobody, no letters, no number plate",
+   "prompt": "Close-up of the front bumper and left front fender of an old Indian truck in a hospital car park, grey daylight, wet ground. Freshly painted in bright shiny blue, but the whole fender is deeply crushed inwards, a wide long old dent with folded metal under the new paint. No hole, nobody, no letters, no number plate",
    "refs": []
-  },
-  "9.3": {
-   "prompt": "A poor little one-room hut of tin and stone on a steep hillside in the afternoon. Exactly one person. Meera stands before its small window and stares, shaken: a child's crayon drawing is stuck to the inside of the glass, a house with a woman with one long braid in the upstairs window",
-   "refs": [
-    "meera"
-   ]
-  },
-  "9.4": {
-   "prompt": "Close-up: the two hands of a woman in cream sleeves and a maroon shawl hold two children's crayon drawings side by side, one old and yellowed, one new. Both show almost the same picture: a house with two floors, a man and a little girl in front of it, a woman with one long black braid in the upstairs window. No letters",
-   "refs": [
-    "meera"
-   ]
-  },
-  "9.5": {
-   "prompt": "The open door of a poor hut, dim light inside. Mohan stands in the doorway, frozen with terror; a paper bag has just slipped from his hand and white pills scatter over the stone floor. Meera faces him, seen from the side, serious, her eyes searching his face, no smile. Exactly two people",
-   "refs": [
-    "mohan",
-    "meera"
-   ]
-  },
-  "9.7": {
-   "prompt": "Midnight, heavy snowfall before the door of an old hill house, a lantern above. Exactly one person. Mohan stands knee-deep in the snow, bareheaded, snow on his short grey hair and shoulders, his hands folded, tears frozen on his weathered face",
-   "refs": [
-    "mohan"
-   ],
-   "looks": {
-    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-   }
   },
   "10.1": {
    "prompt": "Inside an old wooden house in the hills at night, a dim sitting room with stone walls and a burning fireplace, black window. Mohan sits on the floor by the fire, his woollen cap crushed in his hands, his head bowed in shame; behind him an empty chair; Meera stands beside the fireplace, stiff, pale, her arms wrapped around herself. Exactly two people",
@@ -674,44 +536,8 @@
     "tara"
    ]
   },
-  "11.3": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, snow on the window, blue moonlight. Exactly one person. Tara sits curled up on the swing, arms around her knees, shivering, her lips pale blue, her eyes half closed, singing very softly; the ropes of the swing hang slanted in mid movement",
-   "refs": [
-    "tara"
-   ]
-  },
-  "11.4": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, snow on the window, warm candle light. Meera kneels and wraps her maroon shawl tightly around Tara, who sits on the swing in a yellow woollen cardigan, shivering, her lips pale; Meera's face is full of fear and love. Exactly two people",
-   "refs": [
-    "meera",
-    "tara"
-   ]
-  },
-  "11.5": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, warm candle light. In front Meera, on the floor, holds Tara, in a yellow woollen cardigan, in her arms, both singing softly. On the misted window behind them two pale shadows of mist: one tall man and one little girl with two braids, hand in hand",
-   "refs": [
-    "meera",
-    "tara"
-   ]
-  },
-  "11.6": {
-   "prompt": "The open doorway of an attic room at night, warm candle light from inside, a dark wooden staircase behind. Exactly one person. Mohan has fallen on his knees on the threshold, hands folded before his face, weeping, snow on his jacket",
-   "refs": [
-    "mohan"
-   ],
-   "looks": {
-    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-   }
-  },
-  "11.7": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, candle light. Tara, wrapped in a maroon shawl, presses her hand to her chest and gasps for air, her face white; Meera holds her in one arm and presses a mobile phone to her ear with the other hand, terrified. Exactly two people",
-   "refs": [
-    "tara",
-    "meera"
-   ]
-  },
   "12.1": {
-   "prompt": "Inside an old Indian truck cab at night, snow falling outside the windscreen. Mohan behind the big steering wheel drives with a worried face; beside him Meera holds Tara, a thin eight-year-old schoolgirl with short bob hair, wrapped in a blanket, her head on Meera's shoulder, eyes closed, pale. Exactly three people",
+   "prompt": "Inside an old truck cab at night, seen from the front through the windscreen, snow falling. On the right Mohan holds the one and only big round steering wheel, his face worried. On the left Meera sits as passenger, nothing in front of her, and holds Tara, a thin schoolgirl with short bob hair, wrapped in a blanket, her head on Meera's shoulder, eyes closed, pale. Exactly three people, exactly one steering wheel",
    "refs": [
     "mohan",
     "meera",
@@ -835,20 +661,19 @@
    "refs": []
   },
   "12.4": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In the middle stands a towering ancient black stone idol, three times as tall as a man, with two glowing golden eyes, old iron chains and extinguished lamps at its feet. No people",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In the middle stands one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes, old iron chains and extinguished oil lamps at its foot. No people, no statue",
    "refs": []
   },
   "12.5": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. At the feet of a huge black idol Sharda, a faintly glowing pale ghost mother with long loose hair and a torn blue kurta, kneels bound by heavy black iron chains, her head raised in hope",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Behind stands one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes. In front of it Sharda, a faintly glowing pale ghost mother with long loose hair and a torn blue kurta, kneels bound by heavy black iron chains, her sad eyes raised in hope. Exactly one person, no statue",
    "refs": [
     "sharda"
    ]
   },
   "12.6": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In front Gauri has stopped dead at the edge of the cavern, tears in her eyes. Behind, at the feet of a black idol, the glowing ghost mother Sharda in black chains stretches both hands towards her and cries out a warning. Exactly two women",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person, close: the glowing ghost mother Sharda, long loose hair, torn blue kurta, heavy black iron chains around her wrists, leans towards us with both hands stretched out and cries out a desperate warning. Far behind her in the dark burn two round golden lights in a black rock wall. No statue",
    "refs": [
-    "sharda",
-    "gauri"
+    "sharda"
    ]
   },
   "12.7": {
@@ -859,10 +684,10 @@
    ]
   },
   "13.1": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Two strong men in black jackets hold Gauri by both arms; before her Devendra, slick hair, moustache, black jacket over a white kurta, walks up and down and explains, one hand pointing at the gold in the walls",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In front Gauri, seen from the side, is held by the arm by a strong man in a black jacket standing behind her; she glares. Facing her stands Devendra, slick hair, moustache, black jacket over a white kurta, one hand raised, explaining with a cold smile. Exactly three people, only one woman",
    "refs": [
-    "devendra",
-    "gauri"
+    "gauri",
+    "devendra"
    ]
   },
   "13.2": {
@@ -872,7 +697,7 @@
    ]
   },
   "13.3": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The glowing ghost mother Sharda throws herself against her black iron chains with all her strength, hair flying; above her the golden eyes of the huge black idol blaze up. One woman",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The glowing ghost mother Sharda, long loose hair, torn blue kurta, throws herself forward against the heavy black iron chains on her wrists with all her strength, screaming; behind her one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes, blazing brighter. Exactly one person, no statue",
    "refs": [
     "sharda"
    ]
@@ -891,50 +716,15 @@
    ]
   },
   "13.6": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Devendra throws his head back and laughs beneath the huge black idol with golden eyes, while behind him two men in black jackets drag Gauri away; she looks back over her shoulder",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person, seen from below: Devendra, slick hair, moustache, black jacket over a white kurta, throws his head back and roars with laughter, one arm stretched out in command; behind him two round golden lights burn in a black rock wall. No statue",
    "refs": [
-    "devendra",
-    "gauri"
+    "devendra"
    ]
   },
   "13.7": {
    "prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Seen from outside the bars: a heavy wooden cell door cut into the rock is closing on Gauri, her hands gripping its bars, her face desperate; behind the camera's edge a golden glow falls on her. One person",
    "refs": [
     "gauri"
-   ]
-  },
-  "14.2": {
-   "prompt": "An endless dark dreamlike void, black mist, nothing else, no trees, no houses. In the middle, very small, little Munni in her green sweater lies curled up and holds one thin glowing golden thread that leads upwards into the dark",
-   "refs": [
-    "munni"
-   ]
-  },
-  "15.2": {
-   "prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Little Munni in her green sweater, a lantern in her hand, has reached a wooden cell door with bars in the rock; behind the bars Gauri kneels and looks at her in disbelief, their fingers touch through the bars. Exactly two people",
-   "refs": [
-    "munni",
-    "gauri"
-   ]
-  },
-  "15.3": {
-   "prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. The cell door stands open, an old iron key in its lock. Gauri on her knees hugs little Munni tightly with closed eyes, a lantern on the ground beside them. Exactly two people",
-   "refs": [
-    "gauri",
-    "munni"
-   ]
-  },
-  "15.4": {
-   "prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. While Gauri hugs little Munni, a thick black smoke-like shadow streams out of the child's back and pours into Gauri's chest; both throw their heads back and gasp. Lantern light. Exactly two people",
-   "refs": [
-    "gauri",
-    "munni"
-   ]
-  },
-  "15.6": {
-   "prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Gauri walks towards the camera holding a lantern, her face stiff and strange, both her eyes glowing gold; she pulls frightened little Munni along by the hand, the child looks up at her. Exactly two people",
-   "refs": [
-    "gauri",
-    "munni"
    ]
   },
   "16.2": {
@@ -944,7 +734,7 @@
    ]
   },
   "16.4": {
-   "prompt": "Dawn inside an old stone hill temple, brass bell, oil lamps. Seven village children sit safe and close together on the floor; at the threshold in front Gauri lies collapsed, exhausted, one arm stretched over the doorstep, the lantern fallen beside her",
+   "prompt": "Dawn, seen from inside an old stone hill temple, a brass bell above. Across the stone doorstep lies exactly one woman, Gauri, face down, unconscious, one arm stretched into the temple, a lantern fallen on its side next to her hand, blue morning mist outside behind her. Nobody else is lying; in the soft dark at the edge two small children crouch and look at her, frightened",
    "refs": [
     "gauri"
    ]
@@ -953,26 +743,20 @@
    "prompt": "The stone threshold of an old hill temple at dawn, seen from inside. Outside a tall black shadow made of smoke with golden eyes rears up and screams, stopped by a glowing white line of light along the doorstep that it cannot cross. No people",
    "refs": []
   },
-  "17.7": {
-   "prompt": "Close-up of a big old brass temple bell. In its curved shining metal the reflection of Gauri's face is stretched and distorted: it laughs with golden eyes. In front the real Gauri from behind, still. No forest, no moon",
-   "refs": [
-    "gauri"
-   ]
-  },
   "18.3": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Gauri strains with both hands to pull a wooden cart loaded with gold jewellery and coins towards the huge black idol, whose golden eyes blaze; stones fall from the ceiling, dust. One person",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person: Gauri strains with both hands and her whole weight to push a wooden cart loaded with gold jewellery and coins towards one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes, blazing like the sun; stones fall from the ceiling, dust. No statue",
    "refs": [
     "gauri"
    ]
   },
   "18.4": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Gauri empties a sack of gold coins into a round black pit before the idol; at the same moment thick black smoke is torn out of her back and sucked down into the pit, her face in pain and relief. One person",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person: Gauri kneels at the edge of a deep round black pit in the ground and lets a handful of gold coins fall into it; her head is thrown back, eyes closed, and from her open mouth a stream of black smoke pours out and is sucked down into the pit. No statue, nobody behind her",
    "refs": [
     "gauri"
    ]
   },
   "18.5": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The ground shakes, stones fall. Devendra in his black jacket shoves Gauri to the ground and tears the last bundle of gold out of her hands, his face full of greed. Exactly two people",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The ground shakes, stones fall. Devendra, slick hair, moustache, black jacket over a white kurta, stands and clutches a cloth bundle of gold tightly to his chest with both arms, his face twisted with greed and rage. At his feet Gauri has fallen on the stones and looks up at him in anger. Exactly two people, nobody smiles",
    "refs": [
     "devendra",
     "gauri"
@@ -1004,13 +788,13 @@
    ]
   },
   "19.3": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Devendra, crying, his jacket torn, throws the last gold into a round black pit; above him the huge black idol cracks from head to foot and crumbles to dust, its golden eyes going out. One person, not smiling",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person: Devendra, his hair wild, his face wet with tears, his mouth open in a sob, thick black roots wound around his chest and legs, stretches out his empty hand over a deep black pit into which the last gold chain falls. Behind him a gigantic black rock bursts into cracks full of golden light and crumbles to dust. He begs for forgiveness, no smile, no statue",
    "refs": [
     "devendra"
    ]
   },
   "19.4": {
-   "prompt": "Dawn at the outside of a collapsed mine entrance, boulders. Through a gap filled with golden light Gauri, covered in dust, crawls out and pulls Devendra out behind her by the hand; villagers with blankets run towards them. Nobody smiles",
+   "prompt": "Early morning at a wall of fallen boulders on a hillside. From a gap between the stones shines golden light; Gauri, her face and clothes covered in grey dust, has just crawled out on her knees and pulls the hand of Devendra, dusty, exhausted, his jacket torn, who is still half inside the gap. Both serious and worn out, tears on their faces, nobody smiles. Far behind villagers hurry closer with open arms",
    "refs": [
     "gauri",
     "devendra"
@@ -1062,127 +846,24 @@
     "aarav"
    ]
   },
-  "18.3": {
-   "prompt": "Night at a desert cremation ground, firelight from below. Exactly one man, in close-up: Kabir in glasses and a maroon shirt sits upright, mouth wide open as if another voice is speaking through him, his eyes rolled back to plain white, veins standing out on his neck. Only his own shadow on the ash behind him has the outline of a veiled bride. No second person",
-   "refs": [
-    "kabir"
-   ]
-  },
-  "18.6": {
-   "prompt": "Night ritual ground in the desert. Exactly one person. Baba Bhairavnath, the ash-smeared holy man with long matted grey hair, is thrown backwards through the air by a violent gust, body flung back, arms and legs out, robe and hair whipping forward; below him four small clay lamps have just gone out, thin smoke rising, a cloud of ash bursting from the broken circle on the ground",
-   "refs": [
-    "bhairav"
-   ]
-  },
-  "19.2": {
-   "prompt": "Close-up of a young woman's two hands holding one old tarnished silver anklet, a wide curved chain with tiny bells, broken open at the clasp, faint worn scratches on its inner side, morning sunlight on the metal, a mud wall with an empty nail behind. It is an anklet for the foot, not a ring. No readable letters",
-   "refs": []
-  },
-  "19.6": {
-   "prompt": "Dark murky green underwater scene at the bottom of an old stepwell. A huge heavy rectangular stone slab lies flat on the silt; from under its edge sticks out exactly one old skeletal hand and wrist, five finger bones resting on the silt, one faded red thread bracelet on the wrist. A pale beam of light from far above, drifting particles. No people",
-   "refs": []
-  },
-  "20.3": {
-   "prompt": "High noon at an ancient square Rajasthani stepwell, carved sandstone steps going down on all sides to green water, no lake and no city. Aarav in a black diving wetsuit with a mask and an oxygen tank on his back has just jumped feet first into the water, a big splash around his waist. On the steps in front Riya in her olive jacket holds the long rope tied to him, tense",
-   "refs": [
-    "aarav",
-    "riya"
-   ]
-  },
-  "20.4": {
-   "prompt": "Fully underwater, deep murky green water. Exactly one diver: Aarav in a black wetsuit, a diving mask over his eyes, a breathing regulator in his mouth and an oxygen tank, swims forward holding a waterproof electric torch, its white beam reaching only a short way into the haze full of drifting particles, faint carved stone steps below him, bubbles rising. No flame",
-   "refs": [
-    "aarav"
-   ]
-  },
-  "20.5": {
-   "prompt": "Fully underwater, murky green water. An ancient sandstone wall of a stepwell carved with lotus flowers and peacocks, half covered with algae, lit by the round white beam of a diver's electric torch coming from the lower corner, the steps going down into darkness beside it, floating particles. No flame, no people",
-   "refs": []
-  },
-  "20.7": {
-   "prompt": "Fully underwater, murky green water. Aarav in a black wetsuit, diving mask, breathing regulator and oxygen tank pushes with both hands against a heavy mossy stone slab on the bottom. Behind him in the haze a huge dark shape with long drifting black hair glides past, no face visible, silt swirling. One diver only",
-   "refs": [
-    "aarav"
-   ]
-  },
   "16.4": {
    "prompt": "Morning light in an old bare room. Every wall is covered from floor to ceiling with thick rough charcoal rings, plain empty circles drawn over each other by a mad hand, hundreds of them, black dust on the floor. Riya in her olive jacket stands in the middle, her back half turned, looking at the walls in shock. Only empty rings, no faces, no letters",
    "refs": [
     "riya"
    ]
   },
-  "21.1": {
-   "prompt": "Fully underwater, murky green water. Exactly one diver: Aarav in a black wetsuit, diving mask, breathing regulator and oxygen tank, thrashing as masses of long black hair drift in from every side and wind around his arms, chest and neck; the white beam of his waterproof torch cuts through the hair, bubbles bursting upward. No flame",
-   "refs": [
-    "aarav"
-   ]
-  },
-  "21.4": {
-   "prompt": "Fully underwater, extreme close-up. Aarav's face behind a diving mask that is half filled with water, eyes wide with panic, the regulator slipping from his mouth, a burst of bubbles; in his gloved hand close to the camera a round air pressure gauge with its needle deep in the red zone. Black wetsuit, no hoodie",
-   "refs": [
-    "aarav"
-   ]
-  },
-  "21.6": {
-   "prompt": "Dusk on the steps of the stepwell. Exactly two people. In front Kabir in glasses and a maroon shirt holds the taut rope in one hand and a shining knife in the other, his eyes completely white without pupils, a faint smile; a few steps behind him Riya, the only woman, in her olive jacket, has just seen his eyes and freezes in horror",
-   "refs": [
-    "kabir",
-    "riya"
-   ]
-  },
-  "21.8": {
-   "prompt": "Fully underwater, deep dark green water. Aarav in a black wetsuit and diving mask, his arms spread, sinks backwards into the darkness, the last bubbles leaving his mouth. Above him the ghost bride in torn red wedding clothes, long black hair floating around her pale face, looks down at him and smiles. Exactly two figures",
-   "refs": [
-    "aarav",
-    "rukmini"
-   ]
-  },
-  "22.2": {
-   "prompt": "1897, sepia tones, inside a lamp-lit haveli. Close-up of Aarav's own face as a cruel Rajput lord, jewelled turban, gold embroidered sherwani, pearl necklaces, jaw clenched, eyes burning with rage; in an ornate mirror behind him the small reflection of a frightened young village woman in a red odhni. No modern clothes",
-   "refs": [
-    "aarav"
-   ],
-   "looks": {
-    "aarav": "Aarav, 28, Indian man, light stubble, here a Rajput lord in a jewelled turban and gold embroidered sherwani"
-   }
-  },
   "23.8": {
-   "prompt": "Night, the burning gate of an old haveli, flames and embers behind. Exactly three people running towards the camera: in front Aarav in his black hoodie carries Kabir, unconscious, in glasses and a maroon shirt, over his shoulder; with his other hand he pulls Riya in her olive jacket along by the hand. Aarav is the one who carries",
+   "prompt": "Night, the burning gate of an old haveli, flames and embers behind. Aarav, clean face without glasses, in his black hoodie, runs towards the camera with a man slung over his shoulder: only the back of the maroon shirt and the dark jeans of that unconscious man are seen, his head hangs down behind. With his other hand Aarav pulls Riya in her olive jacket along. Nobody wears glasses",
    "refs": [
     "aarav",
-    "kabir",
     "riya"
-   ]
-  },
-  "24.3": {
-   "prompt": "Close-up of an old oil painting in a carved gold frame on a wall, on fire. The painted turban and face of a Rajput lord melt and run down the canvas in thick drops, and from the layer beneath appears another painted face with short messy hair and light stubble, Aarav's face, calm, looking straight out. Flames along the frame. No living person",
-   "refs": [
-    "aarav"
-   ]
-  },
-  "25.6": {
-   "prompt": "Last light of dusk at the rim of the stepwell. Exactly two young men side by side. Kabir, 27, full black beard, black hair, thick black-framed glasses, maroon flannel shirt, pale and weak but with clear brown eyes, holds a coil of thick rope against his chest; Aarav in his black hoodie looks at him with trust. Nobody old",
-   "refs": [
-    "kabir",
-    "aarav"
-   ]
-  },
-  "25.8": {
-   "prompt": "Dark night, mist rolling over the stone rim of the stepwell. A circle of frightened people holding small oil lamps, seen from inside the circle: in front Aarav in a black hoodie, Riya in an olive jacket and Kabir in glasses and a maroon shirt, beside them Dadi Kesar in a white odhni, villagers in turbans behind. All turn their heads to listen in different directions",
-   "refs": [
-    "aarav",
-    "riya",
-    "kabir",
-    "kesar"
    ]
   },
   "29.6": {
-   "prompt": "Night, a sacred wedding fire among marigolds and oil lamps. Two softly glowing translucent figures walk around the fire one behind the other, the end of her red bridal odhni tied to his white shawl: Rukmini, a young village bride, and Mohan, a young stonemason with a short moustache and an orange turban, at peace. Behind them, solid and still, Dadi Kesar in white sings and Baba Bhairavnath, ash-smeared, chants. Exactly four people",
+   "prompt": "Night, a small sacred wedding fire between marigold garlands and oil lamps. Exactly two people, both softly glowing and a little see-through like moonlight, walk around the fire one behind the other: in front Rukmini, a young village bride in a red bridal lehenga and odhni, behind her Mohan, a young stonemason with a short moustache, an orange turban and a white shawl; the end of her odhni is tied to his shawl with a knot. Peaceful faces, seen from the side",
    "refs": [
     "rukmini_alive",
-    "mohan",
-    "kesar",
-    "bhairav"
+    "mohan"
    ]
   },
   "2.7": {

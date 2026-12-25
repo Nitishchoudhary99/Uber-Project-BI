@@ -1051,12 +1051,13 @@
     },
     {
      "narration": "पर मुन्नी के अंदर, बहुत गहरे, एक अँधेरे में, असली मुन्नी अब भी थी। सिकुड़ी हुई, डरी हुई। पर उसकी मुट्ठी में रोशनी का एक धागा था। दीदी की लोरी।",
-     "image_prompt": "a dreamlike dark void with a tiny little girl curled up, holding a glowing thread of light",
+     "image_prompt": "An endless dark dreamlike void, black mist, nothing else, no trees, no houses. In the middle, very small, little Munni in her green sweater lies curled up and holds one thin glowing golden thread that leads upwards into the dark",
      "camera": "push-in",
      "refs": [
       "munni"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a dreamlike dark void with a tiny little girl curled up, holding a glowing thread of light"
     },
     {
      "narration": "उस रात खिड़की पर एक छोटी रोशनी आई। लाल स्वेटर। 'मुन्नी, लड़ो। दीदी को तुम्हारी ज़रूरत है। सिर्फ़ तुम जानती हो, वो कहाँ हैं।'",
@@ -1124,33 +1125,36 @@
     },
     {
      "narration": "रास्ता सीधा खदान के पिछले हिस्से में निकला। अँधेरी सुरंग। और उसके अंत में, लकड़ी की कोठरी। दरारों से झाँकती दो थकी आँखें। 'मुन्नी?'",
-     "image_prompt": "a little girl reaching a wooden cell in a mine tunnel, the heroine inside looking up",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Little Munni in her green sweater, a lantern in her hand, has reached a wooden cell door with bars in the rock; behind the bars Gauri kneels and looks at her in disbelief, their fingers touch through the bars. Exactly two people",
      "camera": "push-in",
      "refs": [
       "munni",
       "gauri"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a little girl reaching a wooden cell in a mine tunnel, the heroine inside looking up"
     },
     {
      "narration": "मुन्नी ने शॉल की गाँठ से एक जंग लगी चाबी निकाली। हरि काका की। ताला खुला। गौरी बाहर आई, और मुन्नी को ऐसे सीने से लगाया, जैसे दुनिया की सबसे क़ीमती चीज़ हो।",
-     "image_prompt": "a woman hugging a little girl tightly in a dark mine tunnel, an old key in the lock",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. The cell door stands open, an old iron key in its lock. Gauri on her knees hugs little Munni tightly with closed eyes, a lantern on the ground beside them. Exactly two people",
      "camera": "push-in",
      "refs": [
       "gauri",
       "munni"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a woman hugging a little girl tightly in a dark mine tunnel, an old key in the lock"
     },
     {
      "narration": "पर जैसे ही दोनों ने एक-दूसरे को थामा, मुन्नी के मुँह से काली हवा निकली। धुएँ जैसी। और वो गौरी की साँसों में समा गई। गौरी हाँफी।",
-     "image_prompt": "a black smoke-like shadow pouring from a child into a woman during a hug, both gasping",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. While Gauri hugs little Munni, a thick black smoke-like shadow streams out of the child's back and pours into Gauri's chest; both throw their heads back and gasp. Lantern light. Exactly two people",
      "camera": "push-in",
      "refs": [
       "gauri",
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a black smoke-like shadow pouring from a child into a woman during a hug, both gasping"
     },
     {
      "narration": "भैरो ने मुन्नी को छोड़ दिया था। क्योंकि उसे इससे बेहतर बर्तन मिल गया था। शारदा का ख़ून। गौरी ने आँखें झपकाईं। एक पल के लिए, उनमें सोना चमका।",
@@ -1163,13 +1167,14 @@
     },
     {
      "narration": "गौरी उठी। उसकी चाल बदल गई थी। धीमी, भारी। उसने मुन्नी का हाथ पकड़ा। 'चल मुन्नी, घर चलते हैं।' मुन्नी जम गई। ये आवाज़, दीदी की नहीं थी।",
-     "image_prompt": "the possessed heroine walking with a frightened little girl down a mine tunnel, lantern light, golden eyes",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Gauri walks towards the camera holding a lantern, her face stiff and strange, both her eyes glowing gold; she pulls frightened little Munni along by the hand, the child looks up at her. Exactly two people",
      "camera": "push-in",
      "refs": [
       "gauri",
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the possessed heroine walking with a frightened little girl down a mine tunnel, lantern light, golden eyes"
     },
     {
      "narration": "उसी रात गाँव की खिड़कियों से लोगों ने देखा। मास्टरनी लालटेन लिए जंगल की तरफ़ जा रही थी। और उसके पीछे, एक लंबी, चुप कतार में, गाँव के सारे बच्चे।",
@@ -1314,12 +1319,13 @@
     },
     {
      "narration": "और गौरी के अंदर, भैरो धीरे से हँसा। 'हाँ, आ जा। अंदर आ जा। तू भी अपनी माँ की तरह, वहीं मरेगी।'",
-     "image_prompt": "a dark distorted reflection of the heroine's face in a temple bell, laughing",
+     "image_prompt": "Close-up of a big old brass temple bell. In its curved shining metal the reflection of Gauri's face is stretched and distorted: it laughs with golden eyes. In front the real Gauri from behind, still. No forest, no moon",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a dark distorted reflection of the heroine's face in a temple bell, laughing"
     }
    ]
   },

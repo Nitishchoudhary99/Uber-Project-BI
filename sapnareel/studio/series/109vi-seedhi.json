@@ -1858,17 +1858,17 @@
     },
     {
      "narration": "फिर कबीर के मुँह से एक औरत की आवाज़ निकली। 'ठाकुर... तू आ गया? तेरी दुल्हन एक सौ तीस बरस से राह देख रही है।'",
-     "image_prompt": "Kabir's face in firelight with his mouth open and eyes white, a faint ghostly bride's face overlapping his",
+     "image_prompt": "Night at a desert cremation ground, firelight from below. Exactly one man, in close-up: Kabir in glasses and a maroon shirt sits upright, mouth wide open as if another voice is speaking through him, his eyes rolled back to plain white, veins standing out on his neck. Only his own shadow on the ash behind him has the outline of a veiled bride. No second person",
      "camera": "zoom-in",
      "refs": [
-      "kabir",
-      "rukmini"
+      "kabir"
      ],
      "fx": [
       "flicker",
       "fog"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "image_prompt_first": "Kabir's face in firelight with his mouth open and eyes white, a faint ghostly bride's face overlapping his"
     },
     {
      "narration": "बाबा गरजे, 'कौन है तू? बोल!' आवाज़ ने जवाब दिया, 'मैं रुक्मणी हूँ। और मेरे तीन फेरे बाक़ी हैं।'",
@@ -1902,7 +1902,7 @@
     },
     {
      "narration": "अचानक चारों दीये एक साथ बुझ गए। हवा का एक ज़ोरदार झोंका आया, और बाबा दस फ़ुट दूर जा गिरे।",
-     "image_prompt": "Baba Bhairavnath thrown backwards by an invisible force at night, lamps blown out, ash exploding, the circle broken",
+     "image_prompt": "Night ritual ground in the desert. Exactly one person. Baba Bhairavnath, the ash-smeared holy man with long matted grey hair, is thrown backwards through the air by a violent gust, body flung back, arms and legs out, robe and hair whipping forward; below him four small clay lamps have just gone out, thin smoke rising, a cloud of ash bursting from the broken circle on the ground",
      "camera": "zoom-out",
      "refs": [
       "bhairav"
@@ -1911,7 +1911,8 @@
       "embers",
       "dust"
      ],
-     "motion": "Ash explodes outward and the old man is flung back"
+     "motion": "Ash explodes outward and the old man is flung back",
+     "image_prompt_first": "Baba Bhairavnath thrown backwards by an invisible force at night, lamps blown out, ash exploding, the circle broken"
     },
     {
      "narration": "कबीर बेहोश होकर गिर पड़ा। उसके चारों ओर रेत पर गीले पैरों के निशान उभर आए, जो बावड़ी की तरफ़ जा रहे थे।",
@@ -1956,12 +1957,14 @@
     },
     {
      "narration": "दीवार पर वही टूटी पायल टँगी थी। रिया ने उसे उतारा। उस पर बारीक अक्षरों में खुदा था — 'रुक्मणी, मोहन की'।",
-     "image_prompt": "Close-up of a woman's hands holding an old tarnished silver anklet with tiny engraved letters, sunlight",
+     "image_prompt": "Close-up of a young woman's two hands holding one old tarnished silver anklet, a wide curved chain with tiny bells, broken open at the clasp, faint worn scratches on its inner side, morning sunlight on the metal, a mud wall with an empty nail behind. It is an anklet for the foot, not a ring. No readable letters",
      "camera": "zoom-in",
      "fx": [
       "dust",
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Close-up of a woman's hands holding an old tarnished silver anklet with tiny engraved letters, sunlight",
+     "refs": []
     },
     {
      "narration": "दादी लौटी तो रिया ने पायल आगे कर दी। दादी ने दीवार की उस फटी फ़ोटो की ओर देखा। 'वो मोहन है। और मोहन की बहन मेरी परदादी थी।'",
@@ -2000,13 +2003,15 @@
     },
     {
      "narration": "'मोहन की लाश कभी नहीं मिली। ठाकुर ने उसे पत्थर के नीचे दबवा दिया था। वो आज भी उसी पानी में है।'",
-     "image_prompt": "Underwater darkness, a large stone slab lying on the stepwell floor, a faint skeletal hand visible under it with a red thread bracelet, murky green",
+     "image_prompt": "Dark murky green underwater scene at the bottom of an old stepwell. A huge heavy rectangular stone slab lies flat on the silt; from under its edge sticks out exactly one old skeletal hand and wrist, five finger bones resting on the silt, one faded red thread bracelet on the wrist. A pale beam of light from far above, drifting particles. No people",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
      "motion": "Silt drifts slowly around the stone",
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Underwater darkness, a large stone slab lying on the stepwell floor, a faint skeletal hand visible under it with a red thread bracelet, murky green",
+     "refs": []
     },
     {
      "narration": "रिया का दिल ज़ोर से धड़का। 'तो अगर मोहन मिल जाए... तो फेरे पूरे हो सकते हैं? आरव के बिना?'",
@@ -2062,17 +2067,18 @@
     },
     {
      "narration": "दोपहर बारह बजे, जब सूरज सबसे ऊपर था, आरव ने पानी में छलाँग लगाई। रिया ने रस्सी थामी।",
-     "image_prompt": "Aarav in diving gear jumping into the green water of the stepwell, a big splash, Riya holding the rope on the steps, midday sun",
+     "image_prompt": "High noon at an ancient square Rajasthani stepwell, carved sandstone steps going down on all sides to green water, no lake and no city. Aarav in a black diving wetsuit with a mask and an oxygen tank on his back has just jumped feet first into the water, a big splash around his waist. On the steps in front Riya in her olive jacket holds the long rope tied to him, tense",
      "camera": "zoom-in",
      "refs": [
       "aarav",
       "riya"
      ],
-     "motion": "Aarav plunges into the water and a big splash rises"
+     "motion": "Aarav plunges into the water and a big splash rises",
+     "image_prompt_first": "Aarav in diving gear jumping into the green water of the stepwell, a big splash, Riya holding the rope on the steps, midday sun"
     },
     {
      "narration": "पानी के नीचे की दुनिया हरी और धुंधली थी। टॉर्च सिर्फ़ दो हाथ आगे तक देख पा रही थी।",
-     "image_prompt": "Underwater, Aarav in a diving mask with a torch in murky green water, particles floating, carved stone walls barely visible",
+     "image_prompt": "Fully underwater, deep murky green water. Exactly one diver: Aarav in a black wetsuit, a diving mask over his eyes, a breathing regulator in his mouth and an oxygen tank, swims forward holding a waterproof electric torch, its white beam reaching only a short way into the haze full of drifting particles, faint carved stone steps below him, bubbles rising. No flame",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -2080,15 +2086,18 @@
      "fx": [
       "dust"
      ],
-     "motion": "Aarav swims slowly forward, bubbles rising from his regulator"
+     "motion": "Aarav swims slowly forward, bubbles rising from his regulator",
+     "image_prompt_first": "Underwater, Aarav in a diving mask with a torch in murky green water, particles floating, carved stone walls barely visible"
     },
     {
      "narration": "सीढ़ियाँ नीचे जाती रहीं। दीवारों पर कमल और मोर उकेरे थे। मोहन के हाथों का काम, सवा सौ साल बाद भी ज़िंदा।",
-     "image_prompt": "Underwater carved stone walls with lotus and peacock reliefs covered in algae, a diver's torch beam revealing them",
+     "image_prompt": "Fully underwater, murky green water. An ancient sandstone wall of a stepwell carved with lotus flowers and peacocks, half covered with algae, lit by the round white beam of a diver's electric torch coming from the lower corner, the steps going down into darkness beside it, floating particles. No flame, no people",
      "camera": "pan-left",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Underwater carved stone walls with lotus and peacock reliefs covered in algae, a diver's torch beam revealing them",
+     "refs": []
     },
     {
      "narration": "एक बड़े पत्थर के नीचे कुछ चमका। आरव ने काई हटाई। हड्डियों का एक हाथ। और उसकी कलाई पर, लाल धागे का कंगन।",
@@ -2101,15 +2110,15 @@
     },
     {
      "narration": "आरव ने पत्थर को धकेलना चाहा। तभी पानी में हलचल हुई, जैसे कोई बहुत बड़ी चीज़ पास से गुज़री हो।",
-     "image_prompt": "Underwater, Aarav pushing against a heavy stone slab, a dark shape with long drifting black hair passing behind him in the murk",
+     "image_prompt": "Fully underwater, murky green water. Aarav in a black wetsuit, diving mask, breathing regulator and oxygen tank pushes with both hands against a heavy mossy stone slab on the bottom. Behind him in the haze a huge dark shape with long drifting black hair glides past, no face visible, silt swirling. One diver only",
      "camera": "zoom-out",
      "refs": [
-      "aarav",
-      "rukmini"
+      "aarav"
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Underwater, Aarav pushing against a heavy stone slab, a dark shape with long drifting black hair passing behind him in the murk"
     },
     {
      "narration": "ऊपर रिया के हाथ में रस्सी अचानक ढीली पड़ गई। फिर एक झटके से तनी, और नीचे की ओर खिंचने लगी।",
@@ -2128,7 +2137,7 @@
    "scenes": [
     {
      "narration": "पानी के नीचे, आरव के चारों ओर बाल फैलने लगे। लंबे, काले बाल, जो हर तरफ़ से उसे लपेट रहे थे।",
-     "image_prompt": "Underwater, a diver surrounded and entangled by masses of long black hair drifting in murky green water, torch beam, terrifying",
+     "image_prompt": "Fully underwater, murky green water. Exactly one diver: Aarav in a black wetsuit, diving mask, breathing regulator and oxygen tank, thrashing as masses of long black hair drift in from every side and wind around his arms, chest and neck; the white beam of his waterproof torch cuts through the hair, bubbles bursting upward. No flame",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -2136,7 +2145,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The black hair slowly wraps around the diver"
+     "motion": "The black hair slowly wraps around the diver",
+     "image_prompt_first": "Underwater, a diver surrounded and entangled by masses of long black hair drifting in murky green water, torch beam, terrifying"
     },
     {
      "narration": "दीवारों पर चेहरे उभर आए। डूबे हुए चेहरे। ठाकुर ख़ानदान के बेटे, जो पीढ़ियों से इसी पानी में उतरे थे।",
@@ -2157,12 +2167,13 @@
     },
     {
      "narration": "आरव की साँस अटकी। उसके मास्क में पानी भरने लगा। ऑक्सीजन का मीटर लाल हो चुका था।",
-     "image_prompt": "Close-up of a diving mask filling with water, Aarav's panicked eyes inside, bubbles escaping, a gauge needle in the red zone",
+     "image_prompt": "Fully underwater, extreme close-up. Aarav's face behind a diving mask that is half filled with water, eyes wide with panic, the regulator slipping from his mouth, a burst of bubbles; in his gloved hand close to the camera a round air pressure gauge with its needle deep in the red zone. Black wetsuit, no hoodie",
      "camera": "zoom-in",
      "refs": [
       "aarav"
      ],
-     "motion": "Water floods into the mask as bubbles escape"
+     "motion": "Water floods into the mask as bubbles escape",
+     "image_prompt_first": "Close-up of a diving mask filling with water, Aarav's panicked eyes inside, bubbles escaping, a gauge needle in the red zone"
     },
     {
      "narration": "ऊपर रिया और कबीर दोनों रस्सी खींच रहे थे। आरव धीरे-धीरे ऊपर आ रहा था। रिया को उम्मीद बँधी।",
@@ -2175,7 +2186,7 @@
     },
     {
      "narration": "फिर रिया ने कबीर की आँखें देखीं। पूरी सफ़ेद। और उसके हाथ में एक चाकू चमक रहा था।",
-     "image_prompt": "Close-up of Kabir with fully white eyes holding the rope, a knife blade glinting in his other hand, Riya behind him realising",
+     "image_prompt": "Dusk on the steps of the stepwell. Exactly two people. In front Kabir in glasses and a maroon shirt holds the taut rope in one hand and a shining knife in the other, his eyes completely white without pupils, a faint smile; a few steps behind him Riya, the only woman, in her olive jacket, has just seen his eyes and freezes in horror",
      "camera": "zoom-in",
      "refs": [
       "kabir",
@@ -2183,7 +2194,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Close-up of Kabir with fully white eyes holding the rope, a knife blade glinting in his other hand, Riya behind him realising"
     },
     {
      "narration": "रिया के चीख़ने से पहले कबीर ने रस्सी काट दी। कटा हुआ सिरा साँप की तरह पानी में फिसल गया।",
@@ -2197,7 +2209,7 @@
     },
     {
      "narration": "नीचे, आरव अँधेरे में डूबता जा रहा था। और उसकी आख़िरी नज़र एक चेहरे पर थी — दुल्हन का चेहरा, जो मुस्कुरा रहा था।",
-     "image_prompt": "Underwater, Aarav sinking into darkness with arms spread, last bubbles rising, the ghost bride above him watching",
+     "image_prompt": "Fully underwater, deep dark green water. Aarav in a black wetsuit and diving mask, his arms spread, sinks backwards into the darkness, the last bubbles leaving his mouth. Above him the ghost bride in torn red wedding clothes, long black hair floating around her pale face, looks down at him and smiles. Exactly two figures",
      "camera": "zoom-out",
      "refs": [
       "aarav",
@@ -2206,7 +2218,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "He sinks slowly into the dark, bubbles rising past the bride"
+     "motion": "He sinks slowly into the dark, bubbles rising past the bride",
+     "image_prompt_first": "Underwater, Aarav sinking into darkness with arms spread, last bubbles rising, the ghost bride above him watching"
     }
    ]
   },
@@ -2227,14 +2240,18 @@
     },
     {
      "narration": "वो जसवंत की आँखों से देख रहा था। उसका ग़ुस्सा महसूस कर रहा था। ऐसा ग़ुस्सा, जो हर चीज़ को अपना बनाना चाहता था।",
-     "image_prompt": "1897 sepia, close-up of Aarav's face as a Rajput lord, eyes burning with rage, the reflection of a young woman in a mirror behind him",
+     "image_prompt": "1897, sepia tones, inside a lamp-lit haveli. Close-up of Aarav's own face as a cruel Rajput lord, jewelled turban, gold embroidered sherwani, pearl necklaces, jaw clenched, eyes burning with rage; in an ornate mirror behind him the small reflection of a frightened young village woman in a red odhni. No modern clothes",
      "camera": "zoom-in",
      "refs": [
       "aarav"
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "1897 sepia, close-up of Aarav's face as a Rajput lord, eyes burning with rage, the reflection of a young woman in a mirror behind him",
+     "looks": {
+      "aarav": "Aarav, 28, Indian man, light stubble, here a Rajput lord in a jewelled turban and gold embroidered sherwani"
+     }
     },
     {
      "narration": "उसने देखा, कैसे उसके हाथ ने मोहन को पानी में धकेलने का इशारा किया। वो रोकना चाहता था। पर ये हाथ उसके नहीं थे।",
@@ -2429,7 +2446,7 @@
     },
     {
      "narration": "रंग पिघले, और नीचे से एक और परत झाँकी। किसी ने सवा सौ साल पहले उसके नीचे एक और चेहरा बनाया था। आज का आरव। जैसे बावड़ी हमेशा से जानती थी कि वो आएगा।",
-     "image_prompt": "A burning portrait with melted paint revealing a different face underneath, the face of Aarav, staring out, flames",
+     "image_prompt": "Close-up of an old oil painting in a carved gold frame on a wall, on fire. The painted turban and face of a Rajput lord melt and run down the canvas in thick drops, and from the layer beneath appears another painted face with short messy hair and light stubble, Aarav's face, calm, looking straight out. Flames along the frame. No living person",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -2437,7 +2454,8 @@
      "fx": [
       "embers",
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "A burning portrait with melted paint revealing a different face underneath, the face of Aarav, staring out, flames"
     },
     {
      "narration": "सुबह सरपंच ग़ुस्से में आया। 'तुम लोगों ने सवा सौ साल की चुप्पी तोड़ दी। अब पूरा गाँव भुगतेगा।'",
@@ -2562,7 +2580,7 @@
     },
     {
      "narration": "कबीर कमज़ोर था, पर साथ खड़ा था। उसकी आँखें अब भूरी थीं। 'इस बार रस्सी मैं पकड़ूँगा, भाई। अपने होश में।'",
-     "image_prompt": "Kabir, pale and weak but clear-eyed, holding a coil of rope beside Aarav at the stepwell rim, determined",
+     "image_prompt": "Last light of dusk at the rim of the stepwell. Exactly two young men side by side. Kabir, 27, full black beard, black hair, thick black-framed glasses, maroon flannel shirt, pale and weak but with clear brown eyes, holds a coil of thick rope against his chest; Aarav in his black hoodie looks at him with trust. Nobody old",
      "camera": "pan-left",
      "refs": [
       "kabir",
@@ -2571,7 +2589,8 @@
      "fx": [
       "dust"
      ],
-     "who": "kabir"
+     "who": "kabir",
+     "image_prompt_first": "Kabir, pale and weak but clear-eyed, holding a coil of rope beside Aarav at the stepwell rim, determined"
     },
     {
      "narration": "सूरज डूबा। आख़िरी रोशनी बावड़ी की दीवारों से फिसलकर नीचे पानी में डूब गई।",
@@ -2584,7 +2603,7 @@
     },
     {
      "narration": "और फिर हर दिशा से एक साथ पायल की आवाज़ आई। छन्न... छन्न... छन्न। सैकड़ों पायलें। वो आ रही थी।",
-     "image_prompt": "Dark night around the stepwell, villagers and the group holding lamps in a circle, all faces turning in fear, mist rolling in",
+     "image_prompt": "Dark night, mist rolling over the stone rim of the stepwell. A circle of frightened people holding small oil lamps, seen from inside the circle: in front Aarav in a black hoodie, Riya in an olive jacket and Kabir in glasses and a maroon shirt, beside them Dadi Kesar in a white odhni, villagers in turbans behind. All turn their heads to listen in different directions",
      "camera": "zoom-out",
      "refs": [
       "aarav",
@@ -2596,7 +2615,8 @@
       "fog",
       "flicker"
      ],
-     "motion": "Mist rolls in from all sides, the lamp flames bend"
+     "motion": "Mist rolls in from all sides, the lamp flames bend",
+     "image_prompt_first": "Dark night around the stepwell, villagers and the group holding lamps in a circle, all faces turning in fear, mist rolling in"
     }
    ]
   },
