@@ -85,14 +85,14 @@
     },
     {
      "narration": "दरवाज़े पर मीरा की माँ, कमला देवी, चाबियों का गुच्छा लिए खड़ी थीं। उन्होंने विक्रम से नज़र तक नहीं मिलाई। बस धीरे से बोलीं, 'सब कमरे खुले हैं... बस ऊपर वाले कमरे में कोई नहीं जाएगा।'",
-     "image_prompt": "Kamla Devi handing an old brass key to Vikram at a wooden door, warm lantern light, Pihu peeking behind him",
+     "image_prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. Kamla stands in the doorway with a big ring of old iron keys in her hand and looks past Vikram, cold and hurt, not at him. Vikram stands before her on the step with a suitcase, his head lowered with guilt, no smile. Exactly two people",
      "camera": "pan-right",
      "refs": [
       "kamla",
-      "vikram",
-      "pihu"
+      "vikram"
      ],
-     "who": "kamla"
+     "who": "kamla",
+     "image_prompt_first": "Kamla Devi handing an old brass key to Vikram at a wooden door, warm lantern light, Pihu peeking behind him"
     },
     {
      "narration": "विक्रम समझता था। उस रात गाड़ी वही चला रहा था। और उस रात के बाद से, कमला देवी ने उससे सीधे एक शब्द नहीं कहा था।",
@@ -107,13 +107,14 @@
     },
     {
      "narration": "रात को खाना खाते हुए पीहू अचानक छत की ओर देखकर मुस्कुराई। 'पापा, ऊपर मम्मा गा रही हैं।'",
-     "image_prompt": "Pihu at a small dining table looking up at the ceiling with a smile, Vikram holding a spoon frozen mid-air, single bulb",
+     "image_prompt": "Inside an old wooden house in the hills at night, one warm hanging lamp over a small wooden dinner table with steel plates of roti and dal. Pihu holds a piece of roti forgotten in her hand, her chin lifted, both eyes turned straight up to the wooden ceiling above her, a happy secret smile. Vikram, opposite her, stares at her, uneasy. Exactly two people",
      "camera": "push-in",
      "refs": [
       "pihu",
       "vikram"
      ],
-     "who": "pihu"
+     "who": "pihu",
+     "image_prompt_first": "Pihu at a small dining table looking up at the ceiling with a smile, Vikram holding a spoon frozen mid-air, single bulb"
     },
     {
      "narration": "विक्रम ने कान लगाए। सिर्फ़ हवा थी, और लकड़ी की छत की चरमराहट। 'मम्मा अब नहीं हैं, बेटा। चलो, सो जाओ।'",
@@ -147,50 +148,57 @@
    "scenes": [
     {
      "narration": "सुबह नाश्ते पर पीहू ने बताया, 'रात को मम्मा मेरे पास बैठी थीं। मेरे बालों में हाथ फेर रही थीं, और वही लोरी गा रही थीं।'",
-     "image_prompt": "Pihu at breakfast table drawing with crayons, sunlight through fog, Vikram looking at her worried",
+     "image_prompt": "Inside an old wooden house in the hills, a small kitchen in morning light, a wooden breakfast table with a glass of milk and toast. Pihu touches her own hair, dreamy, telling her father something; Vikram across the table has stopped moving and listens, frightened. Exactly two people",
      "camera": "pan-left",
      "refs": [
       "pihu",
       "vikram"
      ],
-     "who": "pihu"
+     "who": "pihu",
+     "image_prompt_first": "Pihu at breakfast table drawing with crayons, sunlight through fog, Vikram looking at her worried"
     },
     {
      "narration": "विक्रम के हाथ में कॉफ़ी ठंडी हो गई। वो लोरी मीरा ने ख़ुद बनाई थी, पीहू के लिए। दुनिया में उसे कोई और नहीं जानता था।",
-     "image_prompt": "close-up of Vikram's face, eyes wet, holding a coffee mug, soft window light",
+     "image_prompt": "Inside an old wooden house in the hills, close-up in a dim kitchen. Exactly one person. Vikram holds a white cup of coffee in both hands and has forgotten it, his eyes wide and wet, his face pale, a plain wooden wall behind him",
      "camera": "push-in",
      "refs": [
       "vikram"
-     ]
+     ],
+     "image_prompt_first": "close-up of Vikram's face, eyes wet, holding a coffee mug, soft window light"
     },
     {
      "narration": "पीहू की ड्रॉइंग में घर था, पापा थे, पीहू थी। और ऊपर की खिड़की में मम्मा, लंबी चोटी वाली। 'मम्मा वहीं रहती हैं, पापा। बस हर रात रोती हैं।'",
-     "image_prompt": "a child's crayon drawing on paper: a house, a father, a little girl, and a woman with a long braid in the upstairs window",
+     "image_prompt": "Close-up from above of a child's crayon drawing lying on a wooden table in morning light, wax crayons around it. The drawing shows a house with two floors; in front of the house stand one man and one little girl hand in hand; in the upstairs window under the roof one woman with one long black braid. Childish wobbly lines, no letters",
      "camera": "still",
-     "who": "pihu"
+     "who": "pihu",
+     "image_prompt_first": "a child's crayon drawing on paper: a house, a father, a little girl, and a woman with a long braid in the upstairs window",
+     "refs": []
     },
     {
      "narration": "उस रात विक्रम मोमबत्ती लेकर ऊपर गया। दरवाज़े पर पुराना ताला लटका था। उसने चाबी घुमाई, और ताला ऐसे खुल गया, जैसे कभी बंद ही न था।",
-     "image_prompt": "Vikram's hand turning an old brass key in a rusty padlock, candle in other hand, night",
+     "image_prompt": "The dark top of an indoor wooden staircase in an old house at night, plank walls and a plank ceiling all around, no window. Exactly one person. Vikram stands close to an old closed plank door, one lit candle in his left hand, its flame the only light on his tense face, while his right hand turns an old brass key in a rusty iron padlock on the door latch",
      "camera": "push-in",
      "refs": [
       "vikram"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Vikram's hand turning an old brass key in a rusty padlock, candle in other hand, night"
     },
     {
      "narration": "अंदर धूल थी, एक पुराना झूला, और खिड़की पर तह किया हुआ एक मैरून शॉल। वही शॉल, जो मीरा उस रात ओढ़े हुए थी।",
-     "image_prompt": "dusty empty attic room, an old wooden cradle, a maroon shawl folded on the window sill in moonlight",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, one small window, at night, lit only by one candle on the floor. In the middle hangs exactly one swing: a single wide wooden plank held at its left end and its right end by two long ropes from the roof beam, empty and still. On the window sill lies one neatly folded maroon woollen shawl. Thick dust and cobwebs, the window black. Nobody in the room",
      "camera": "pan-right",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "dusty empty attic room, an old wooden cradle, a maroon shawl folded on the window sill in moonlight",
+     "refs": []
     },
     {
      "narration": "पीछे सीढ़ियों पर आहट हुई। मोमबत्ती की लौ एक तरफ़ झुक गई। और दरवाज़े से एक जानी-पहचानी आवाज़ आई, 'विक्रम...?'",
-     "image_prompt": "Vikram turning around sharply in the dark attic, candle flame bending, a soft silhouette of a woman in the doorway out of focus",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night. Exactly one person. Vikram in front holds a candle whose flame bends to one side; he has frozen and slowly turns his head to look back over his shoulder in fear at the dark open door behind him, where a soft pale light begins to glow",
      "camera": "push-in",
      "refs": [
       "vikram"
@@ -198,7 +206,8 @@
      "fx": [
       "fog"
      ],
-     "who": "meera"
+     "who": "meera",
+     "image_prompt_first": "Vikram turning around sharply in the dark attic, candle flame bending, a soft silhouette of a woman in the doorway out of focus"
     }
    ],
    "music": "tender Indian lullaby melody on soft flute and piano, slightly eerie, music box feel, slow, nostalgic, no drums"
@@ -289,22 +298,27 @@
     },
     {
      "narration": "अंगीठी के पास विक्रम ने सब कह डाला। 'मैं उसे रोज़ देखता हूँ, डॉक्टर साहब। ऊपर वाले कमरे में। वो लोरी गाती है, और पीहू उसके पास सोती है।'",
-     "image_prompt": "Vikram and Dr Sen sitting by a fireplace, Vikram speaking with hands clasped, firelight",
+     "image_prompt": "Inside an old wooden house in the hills, a dim sitting room with stone walls and a burning fireplace. Vikram leans forward from a low stool and pours his heart out, desperate, one hand on his chest; Dr. Sen sits in an armchair and looks sadly into the flames, not at him. Exactly two people",
      "camera": "push-in",
      "refs": [
       "vikram",
       "dr_sen"
      ],
-     "who": "vikram"
+     "who": "vikram",
+     "image_prompt_first": "Vikram and Dr Sen sitting by a fireplace, Vikram speaking with hands clasped, firelight"
     },
     {
      "narration": "डॉक्टर सेन ने चश्मा उतारा, और बहुत नरमी से बोले, 'जो चले गए, वो लौटते नहीं। जब तक आप उन्हें पकड़े रहेंगे, वो भी जा नहीं पाएँगे।'",
-     "image_prompt": "Dr Sen taking off his glasses, looking at Vikram with deep compassion, firelight",
+     "image_prompt": "Inside an old wooden house in the hills, close-up by the warm light of a fireplace. Exactly one person. Dr. Sen, his face bare without any glasses, speaks very gently, his tired eyes full of pity; in his lowered hand he holds his one pair of rimless glasses",
      "camera": "push-in",
      "refs": [
       "dr_sen"
      ],
-     "who": "dr_sen"
+     "who": "dr_sen",
+     "image_prompt_first": "Dr Sen taking off his glasses, looking at Vikram with deep compassion, firelight",
+     "looks": {
+      "dr_sen": "Dr. Sen, a kind Indian doctor of about sixty, neat grey hair, short grey beard, navy jacket over a light blue shirt, no glasses on his face"
+     }
     },
     {
      "narration": "विक्रम को ग़ुस्सा आ गया। 'मैं पागल नहीं हूँ! पीहू से पूछ लीजिए, वो वहीं बैठी है।' उसने कोने की कुर्सी की ओर इशारा किया।",
@@ -411,43 +425,47 @@
    "scenes": [
     {
      "narration": "भोर से ठीक पहले विक्रम ऊपर गया। मीरा खिड़की पर बैठी थी। थकी हुई, अकेली... पर ज़िंदा। उसने उसे पहली बार सचमुच देखा।",
-     "image_prompt": "Vikram's translucent figure entering the attic at dawn, Meera at the window, first sunlight on her face",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, just before dawn, the first blue light in the small window. Exactly one person. Meera sits on the window seat, knees drawn up, forehead against the glass, worn out and alone, no smile",
      "camera": "push-in",
      "refs": [
-      "vikram",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Vikram's translucent figure entering the attic at dawn, Meera at the window, first sunlight on her face"
     },
     {
      "narration": "'माफ़ करना, मीरा। उस रात के लिए भी, और इस पूरे साल के लिए भी। अब जी लो... हम दोनों के हिस्से का भी।'",
-     "image_prompt": "Vikram's soft glowing figure touching Meera's cheek, she closes her eyes, dawn light",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, dawn light in the small window. Vikram, glowing faintly pale like moonlight, kneels before Meera and holds her face in his hands, begging her forgiveness; Meera, sitting, cries with closed eyes. Exactly two people",
      "camera": "still",
      "refs": [
       "vikram",
       "meera"
      ],
-     "who": "vikram"
+     "who": "vikram",
+     "image_prompt_first": "Vikram's soft glowing figure touching Meera's cheek, she closes her eyes, dawn light"
     },
     {
      "narration": "मीरा ने आख़िरी बार वो लोरी गाई। पीहू पापा की गोद में मुस्कुराते हुए सो गई।",
-     "image_prompt": "Meera singing, Pihu asleep in Vikram's arms, all three bathed in warm golden dawn light",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, one small window, soft golden dawn light. Vikram, a man with short black hair, grey at the temples, in his brown sweater, sits on the floor and holds little Pihu in her yellow cardigan asleep in his lap, her head on his chest, a peaceful smile on her face. Beside them Meera, one long braid, maroon shawl, strokes the child's hair and sings softly with tears in her eyes. Exactly three people: one man, one woman, one small girl",
      "camera": "push-in",
      "refs": [
-      "meera",
+      "vikram",
       "pihu",
-      "vikram"
+      "meera"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Meera singing, Pihu asleep in Vikram's arms, all three bathed in warm golden dawn light"
     },
     {
      "narration": "सुबह की पहली धूप में, धुंध के बीच, दो परछाइयाँ धीरे-धीरे घुल गईं। एक बड़ी... और एक छोटी।",
-     "image_prompt": "two faint silhouettes, a man and a little girl, fading into morning mist on the hillside, pine trees, sunrise",
+     "image_prompt": "Sunrise over a misty Himachal hillside with pine trees. Far away in the mist exactly two faint shadows walk away hand in hand, one tall man and one small girl with two braids, already half dissolved into the golden light. Nobody else",
      "camera": "pull-out",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "two faint silhouettes, a man and a little girl, fading into morning mist on the hillside, pine trees, sunrise",
+     "refs": []
     },
     {
      "narration": "कमला देवी ने ऊपर वाले कमरे की खिड़की पूरी खोल दी। एक साल बाद उस कमरे में धूप आई। और उस दिन, उस पर ताला नहीं लगा।",
@@ -474,11 +492,12 @@
    "scenes": [
     {
      "narration": "एक साल बाद, शिमला के बच्चों वाले अस्पताल में, मीरा हर इतवार कहानियाँ सुनाने जाती थी। उस दिन वो दरवाज़े पर ही रुक गई। अंदर कोई बच्ची वही लोरी गा रही थी। पीहू की लोरी।",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) frozen at the doorway of a bright children's hospital ward in Shimla, holding a storybook, snow outside the window, soft morning light",
+     "image_prompt": "The corridor of a small children's hospital, soft daylight, coloured paper birds on the wall. Exactly one person. Meera, a story book pressed to her chest, has stopped dead at the half open door of a ward, her hand on the frame, her face pale with shock, listening",
      "camera": "push-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) frozen at the doorway of a bright children's hospital ward in Shimla, holding a storybook, snow outside the window, soft morning light"
     },
     {
      "narration": "वो लोरी मीरा ने ख़ुद बनाई थी, एक बरसात की रात, पीहू को सुलाने के लिए। दुनिया में तीन लोग उसे जानते थे। उनमें से दो अब नहीं थे।",
@@ -498,21 +517,22 @@
     },
     {
      "narration": "मीरा उसके पास घुटनों पर बैठ गई। आवाज़ काँप रही थी। ‘बेटा, ये गाना तुम्हें किसने सिखाया?’ लड़की ने सिर हिलाया। ‘किसी ने नहीं, दीदी। ये तो मुझे अपने आप आता है।’",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kneeling beside Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) on a swing, eye level, Meera's eyes wet, the girl calm and curious",
+     "image_prompt": "A bright children's hospital ward, white iron beds, a window with rain drops. Meera kneels on the floor before a small indoor swing and holds its rope, her eyes wet, shaken; Tara sits on the swing and looks at her with calm, innocent eyes. Exactly two people",
      "camera": "push-in",
      "refs": [
       "meera",
       "tara"
-     ]
+     ],
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kneeling beside Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) on a swing, eye level, Meera's eyes wet, the girl calm and curious"
     },
     {
      "narration": "‘मेरा नाम तारा है।’ लड़की ने अपने सीने पर हाथ रखा, जहाँ कपड़े के नीचे एक पतला सा निशान झाँक रहा था। ‘जब मैं ये गाना गाती हूँ ना, तो यहाँ धक-धक कम हो जाती है।’",
-     "image_prompt": "close-up of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand on her chest, a thin surgery scar visible at the collar of her sweater, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) watching",
+     "image_prompt": "A bright children's hospital ward, white iron beds behind. Exactly one person, close-up. Tara, clear smooth forehead, lays her small open hand flat on the middle of her chest over her heart, her eyes lowered to it, and smiles shyly",
      "camera": "zoom-in",
      "refs": [
-      "tara",
-      "meera"
-     ]
+      "tara"
+     ],
+     "image_prompt_first": "close-up of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand on her chest, a thin surgery scar visible at the collar of her sweater, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) watching"
     },
     {
      "narration": "घर लौटकर मीरा ऊपर वाले कमरे में गई। पुराना झूला, खिड़की, और पीहू का पीला स्वेटर, जो वो अब भी तह करके रखती थी। उसने स्वेटर सीने से लगाया, और पहली बार किसी से बात की। ‘पीहू, क्या वो तू है?’",
@@ -558,33 +578,32 @@
     },
     {
      "narration": "मीरा को धुँधला सा याद आया। पट्टियों में लिपटा उसका हाथ, किसी नर्स की आवाज़, ‘आपकी बेटी किसी और को ज़िंदगी दे सकती है।’ और उसने हाँ कहा था। फिर सब भूल गई थी।",
-     "image_prompt": "blurred flashback of a hospital corridor at night, a bandaged woman's hand signing a paper, a nurse's silhouette, harsh fluorescent light, out of focus",
+     "image_prompt": "A hospital corridor at night, cold green light, a memory. Exactly one person clearly seen. Meera lies half sitting on a stretcher, a white bandage around her head, her bandaged hand shaking as it signs a sheet of paper on a clipboard held out by a nurse's hands; her face numb, tears running, no smile",
      "camera": "push-in",
      "refs": [
       "meera"
      ],
-     "qc_ok": true
+     "image_prompt_first": "blurred flashback of a hospital corridor at night, a bandaged woman's hand signing a paper, a nurse's silhouette, harsh fluorescent light, out of focus"
     },
     {
      "narration": "उस दोपहर डॉक्टर सेन ने अपना स्टेथोस्कोप मीरा के कानों में लगाया, और उसका सिरा तारा के सीने पर रखा। धक-धक, धक-धक। धीमी, पक्की धड़कन। मीरा की आँखों से आँसू बह निकले।",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin visible surgery scar at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light. Ensure Meera's hair is in a loose braid.",
+     "image_prompt": "A doctor's room in a children's hospital, soft daylight. Meera kneels before Tara with a stethoscope in her ears and holds its round end on the girl's chest; she hears the heart and breaks into tears, her free hand over her mouth; Tara watches her, curious. Exactly two people",
      "camera": "push-in",
      "refs": [
       "meera",
-      "tara",
-      "dr_sen"
+      "tara"
      ],
      "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light"
     },
     {
      "narration": "तारा ने पूछा, ‘दीदी, आप रो क्यों रही हो?’ मीरा ने उसका हाथ चूमा। ‘क्योंकि तुम्हारे अंदर कोई बहुत प्यारा गाना गा रहा है।’ तारा हँसी। ‘हाँ, वही वाला।’",
-     "image_prompt": "close-up of Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kissing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand, both smiling through tears, warm light",
+     "image_prompt": "A doctor's room in a children's hospital, soft daylight, close-up. Meera, tears on her cheeks, kisses the small hand of Tara; Tara laughs brightly. Exactly two people",
      "camera": "zoom-in",
      "refs": [
       "meera",
       "tara"
      ],
-     "qc_ok": true
+     "image_prompt_first": "close-up of Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kissing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand, both smiling through tears, warm light"
     },
     {
      "narration": "तभी दरवाज़ा ज़ोर से खुला। एक आदमी अंदर आया, ट्रक ड्राइवरों वाली भूरी जैकेट, ऊनी टोपी। उसने तारा को गोद में उठाया, और मीरा को देखकर ऐसे पीछे हटा, जैसे भूत देख लिया हो।",
@@ -599,13 +618,10 @@
     },
     {
      "narration": "बाहर पार्किंग में एक पुराना ट्रक खड़ा था। मीरा की नज़र उसके आगे वाले हिस्से पर पड़ी। ताज़ा नीला रंग। और रंग के नीचे, एक पुराना गहरा पिचका हुआ निशान, बिल्कुल उसकी गाड़ी के दरवाज़े के आकार का।",
-     "image_prompt": "A vertical Indian film scene showing a close-up of the front grille of an old Indian truck in a snowy hospital parking lot. The truck has fresh blue paint over a deep old dent. The scene is lit with cold grey light. Avoid including any people in the scene.",
+     "image_prompt": "Close-up of the front bumper and left front fender of an old Indian truck in a hospital car park, grey daylight, wet ground. Freshly painted in bright shiny blue, but the whole fender is deeply crushed inwards, a wide long old dent with folded metal under the new paint. No hole, nobody, no letters, no number plate",
      "camera": "zoom-in",
-     "refs": [
-      "meera"
-     ],
-     "image_prompt_first": "close-up of the front grille of an old Indian truck in a snowy hospital parking lot, fresh blue paint over a deep old dent, cold grey light",
-     "qc_ok": true
+     "refs": [],
+     "image_prompt_first": "close-up of the front grille of an old Indian truck in a snowy hospital parking lot, fresh blue paint over a deep old dent, cold grey light"
     }
    ],
    "music": "tender emotional film score, soft piano, warm cello, slow heartbeat-like pulse, bittersweet, no drums"
@@ -848,7 +864,7 @@
    "scenes": [
     {
      "narration": "मोहन ने ट्रक की चाबी उठाई। ‘सड़कें बंद हैं, मेरा ट्रक नहीं।’ मीरा ने एक पल उसे देखा। फिर तारा को गोद में उठाया, और ट्रक में उसके बगल वाली सीट पर बैठ गई।",
-     "image_prompt": "Inside an old Indian truck cab at night, snow falling outside the windscreen. In the driver's seat Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) grips the big steering wheel, grim and determined. In the seat beside him sits Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta), her braid clearly visible, face full of fear, holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater) in her lap; the girl is wrapped in a maroon shawl, unconscious and pale. Exactly three people. Nobody smiles, nobody looks at the camera, no text. Ensure Mohan's hair is short under the woollen cap.",
+     "image_prompt": "Inside an old truck cab at night, seen from the front through the windscreen, snow falling. On the right Mohan holds the one and only big round steering wheel, his face worried. On the left Meera sits as passenger, nothing in front of her, and holds Tara, a thin schoolgirl with short bob hair, wrapped in a blanket, her head on Meera's shoulder, eyes closed, pale. Exactly three people, exactly one steering wheel",
      "camera": "push-in",
      "refs": [
       "mohan",
@@ -859,7 +875,7 @@
     },
     {
      "narration": "वही कुफ़री रोड। वही मोड़। वही धुंध। मोहन के हाथ काँप रहे थे। मीरा ने अपना हाथ उसके हाथ पर रखा। ‘इस बार रुकना मत, मोहन भैया। इस बार हम दोनों साथ हैं।’",
-     "image_prompt": "Inside an old Indian truck cab on a foggy snowy mountain road at night. Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) is the driver: he sits behind the large steering wheel and holds it with one hand, looking at the road, eyes wet and frightened. In the passenger seat, with no steering wheel in front of her, Meera (34, grown Indian woman, very long dark hair in one thick loose braid over her shoulder, maroon shawl over a cream kurta) lays her hand on his trembling hand on the gear stick and looks at him with strength. Fog lit by their own headlights ahead through the windscreen. Exactly two people. Nobody smiles, no text.",
+     "image_prompt": "Inside an old Indian truck cab at night, fog and snow in the headlights. Mohan sits behind a big round steering wheel and holds it with both trembling hands, sweat on his face; Meera beside him lays her hand gently on his. Exactly two people, seen from the side, the steering wheel clearly visible",
      "camera": "push-in",
      "refs": [
       "meera",
@@ -910,13 +926,13 @@
     },
     {
      "narration": "रात को मीरा ने तारा के सीने पर कान रखा। धक-धक, धक-धक। फिर धीरे से वो लोरी गाई। तारा ने आँखें बंद कीं, और नींद में बुदबुदाई, ‘गुड नाइट, मम्मा।’ मीरा मुस्कुराई। कुछ लोग जाते नहीं। बस किसी और की धड़कन बनकर लौट आते हैं।",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) lying beside a sleeping Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) at night, her ear resting on the girl's chest, eyes closed, peaceful smile, warm lamp light, a yellow cardigan folded on the pillow. Very quiet and tender, a single tear on Meera's cheek. No text",
+     "image_prompt": "A cosy bedroom at night, warm lamp light, a wooden wall. Tara sleeps under a blanket with a peaceful smile; Meera rests her ear on the girl's chest and listens to her heartbeat, eyes closed, one happy tear on her cheek. Exactly two people",
      "camera": "push-in",
      "refs": [
       "meera",
       "tara"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) lying beside a sleeping Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) at night, her ear resting on the girl's chest, eyes closed, peaceful smile, warm lamp light, a yellow cardigan folded on the pillow. Very quiet and tender, a single tear on Meera's cheek. No text"
     }
    ],
    "music": "hopeful farewell film score, soft piano and warm strings, gentle flute, sunrise, slow, no drums"

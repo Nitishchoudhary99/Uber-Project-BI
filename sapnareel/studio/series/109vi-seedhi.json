@@ -2424,17 +2424,17 @@
     },
     {
      "narration": "आरव ने कबीर को कंधे पर उठाया, रिया का हाथ पकड़ा, और तीनों जलती हवेली से बाहर भागे।",
-     "image_prompt": "Aarav carrying Kabir over his shoulder, running out of a burning haveli gate with Riya at night, flames behind them, embers in the air",
+     "image_prompt": "Night, the burning gate of an old haveli, flames and embers behind. Aarav, clean face without glasses, in his black hoodie, runs towards the camera with a man slung over his shoulder: only the back of the maroon shirt and the dark jeans of that unconscious man are seen, his head hangs down behind. With his other hand Aarav pulls Riya in her olive jacket along. Nobody wears glasses",
      "camera": "zoom-in",
      "refs": [
       "aarav",
-      "kabir",
       "riya"
      ],
      "fx": [
       "embers"
      ],
-     "motion": "They run towards the camera as fire roars behind them"
+     "motion": "They run towards the camera as fire roars behind them",
+     "image_prompt_first": "Aarav carrying Kabir over his shoulder, running out of a burning haveli gate with Riya at night, flames behind them, embers in the air"
     }
    ]
   },
@@ -3031,13 +3031,11 @@
     },
     {
      "narration": "दादी ने गीत ऊँचा किया। बाबा ने मंत्र पढ़े। और दोनों ने आग के चारों ओर बाक़ी फेरे लेने शुरू किए। पाँचवाँ। छठा।",
-     "image_prompt": "Glowing ghostly Rukmini and Mohan walking around a sacred fire at night with their clothes tied, Dadi Kesar and Baba Bhairavnath watching in awe. Use the provided reference photos of Rukmini and Mohan to ensure the faces match. Make sure Rukmini's face matches the reference photo exactly.",
+     "image_prompt": "Night, a small sacred wedding fire between marigold garlands and oil lamps. Exactly two people, both softly glowing and a little see-through like moonlight, walk around the fire one behind the other: in front Rukmini, a young village bride in a red bridal lehenga and odhni, behind her Mohan, a young stonemason with a short moustache, an orange turban and a white shawl; the end of her odhni is tied to his shawl with a knot. Peaceful faces, seen from the side",
      "camera": "pan-left",
      "refs": [
       "rukmini_alive",
-      "mohan",
-      "kesar",
-      "bhairav"
+      "mohan"
      ],
      "fx": [
       "embers",

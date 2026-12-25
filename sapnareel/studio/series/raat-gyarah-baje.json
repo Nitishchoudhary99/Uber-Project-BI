@@ -943,12 +943,13 @@
     },
     {
      "narration": "'मीरा? तू ठीक है? वो फ़ोन, वो चीख़?' मीरा ने गिलास घुमाया। 'नाटक था, दीदी। तुझे यहाँ तक लाने के लिए। और तू आ गई। हमेशा की तरह, अच्छी बहन।'",
-     "image_prompt": "the woman in the leather jacket smiling coldly at her twin, candle light",
+     "image_prompt": "A dim farmhouse room, candles, dark curtains, an open empty door behind. Exactly one person: Meera in a black leather jacket, straight hair, red lipstick, leans back alone on an old sofa, slowly turning a wine glass, and looks at us with a cold smile. Nobody else in the room",
      "camera": "push-in",
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the woman in the leather jacket smiling coldly at her twin, candle light"
     },
     {
      "narration": "'बचपन से सब तुझे प्यार करते थे। अच्छी नैना, समझदार नैना, सुंदर नैना। और मैं? घर की ग़लती। आज वो ग़लती, अपना हिसाब लेगी।'",
@@ -962,12 +963,13 @@
     },
     {
      "narration": "पीछे से किसी ने नैना के मुँह पर गीला रुमाल दबा दिया। मीठी, तीखी गंध। कमरा घूमने लगा। मीरा का चेहरा दो हुआ, फिर चार, फिर धुँधला।",
-     "image_prompt": "a hand pressing a cloth over a struggling woman's mouth, everything blurring",
+     "image_prompt": "A dim farmhouse room, everything tilted and swimming. A large man's hand in a black glove, reaching from behind, presses a white cloth over the mouth of Naina in her mustard yellow kurta; her eyes wide with terror, her hands pulling at his arm. One woman, the man only a dark shape behind her",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a hand pressing a cloth over a struggling woman's mouth, everything blurring"
     },
     {
      "narration": "आख़िरी चीज़ जो नैना ने देखी, वो थी मीरा, शीशे के सामने, नैना का पीला दुपट्टा अपने गले में लपेटते हुए। 'आज से नैना मैं हूँ, दीदी। और तेरा ईशान भी।'",
@@ -987,10 +989,9 @@
    "scenes": [
     {
      "narration": "आधी रात 'नैना' घर लौटी। पीला दुपट्टा, थकी आँखें। ईशान ने दौड़कर उसे सीने से लगा लिया। 'कहाँ थी तुम? फ़ोन क्यों बंद था? मैं मर रहा था डर से।'",
-     "image_prompt": "a man hugging a woman in a black leather jacket over a maroon top at the door of a home at night",
+     "image_prompt": "Midnight in the doorway of a small warm flat. A man in a denim jacket, seen only from behind, holds a woman tightly in his arms. Over his shoulder we see her face: Meera, straight hair, a mustard yellow dupatta around her neck, her eyes open, cold and calculating, looking past him. Exactly two people, one man from behind and one woman",
      "camera": "push-in",
      "refs": [
-      "ishaan",
       "meera"
      ],
      "image_prompt_first": "a man hugging a woman in a yellow dupatta at the door of a home at night"

@@ -912,64 +912,70 @@
    "scenes": [
     {
      "narration": "आधी रात। गौरी टॉर्च लेकर खदान में घुसी। जंग लगी पटरियाँ, टूटी लालटेनें, और छत से टपकता पानी। टप। टप। टप। जैसे कोई गिनती गिन रहा हो।",
-     "image_prompt": "an old abandoned mine tunnel with rusted rails and broken lanterns, a woman with a torch entering",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Rusted rails run into the dark between old wooden props, broken miner's lanterns on the walls. Gauri enters slowly with an electric torch in her hand, its white beam in the dust. One person",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an old abandoned mine tunnel with rusted rails and broken lanterns, a woman with a torch entering"
     },
     {
      "narration": "खदान के आख़िरी छोर पर एक दीवार। उस पर पंजों के गहरे निशान। अंदर की तरफ़ से। गौरी ने हाथ रखा। ठंडा पत्थर। उसने धक्का दिया, और दीवार, दरवाज़े की तरह, चरमराकर खुल गई।",
-     "image_prompt": "a stone wall in a mine with claw marks, a hidden door creaking open into darkness",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. A wet stone wall deeply scratched by fingernails; in it a hidden stone door stands half open into blackness. Gauri's hand with a torch pushes it, her frightened face from the side",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a stone wall in a mine with claw marks, a hidden door creaking open into darkness"
     },
     {
      "narration": "अंदर एक विशाल गुफा थी। दीवारों में सोने की नसें, जैसे कोई ज़िंदा चीज़ साँस ले रही हो। और बीच में, तीनों बच्चे। आँखें बंद, नंगे हाथों से पत्थर खोदते हुए। उँगलियों से ख़ून बह रहा था। पर वो रुक नहीं रहे थे।",
-     "image_prompt": "a vast cavern glowing with veins of gold, three entranced children digging with bare bleeding hands",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Three Indian village children in dirty sweaters kneel and dig in the earth with their bare bleeding hands, their eyes open and empty as if asleep, golden light on their faces",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a vast cavern glowing with veins of gold, three entranced children digging with bare bleeding hands"
     },
     {
      "narration": "गुफा के बीच, छत तक ऊँची, एक काली मूर्ति। और उसकी आँखें। सोने की। धधकती हुई। बिल्कुल वैसी, जैसी मुन्नी ने बनाई थी।",
-     "image_prompt": "a towering black stone idol with glowing golden eyes in the centre of a gold cavern",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In the middle stands one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes, old iron chains and extinguished oil lamps at its foot. No people, no statue",
      "camera": "tilt-up",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a towering black stone idol with glowing golden eyes in the centre of a gold cavern"
     },
     {
      "narration": "और मूर्ति के पैरों में, काली ज़ंजीरों में जकड़ी, एक धुँधली औरत। खुले बाल। उदास आँखें। गौरी के होंठों से बस एक शब्द निकला। 'माँ।'",
-     "image_prompt": "a faint glowing woman ghost chained with black chains at the feet of the idol, long loose hair",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Behind stands one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes. In front of it Sharda, a faintly glowing pale ghost mother with long loose hair and a torn blue kurta, kneels bound by heavy black iron chains, her sad eyes raised in hope. Exactly one person, no statue",
      "camera": "push-in",
      "refs": [
       "sharda"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a faint glowing woman ghost chained with black chains at the feet of the idol, long loose hair"
     },
     {
      "narration": "शारदा ने सिर उठाया। उसकी आवाज़ गुफा में गूँजी। 'गौरी! भाग जा! ये तेरे लिए बिछाया गया जाल है!'",
-     "image_prompt": "the chained ghost mother crying out in warning, her daughter frozen at the cavern edge",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person, close: the glowing ghost mother Sharda, long loose hair, torn blue kurta, heavy black iron chains around her wrists, leans towards us with both hands stretched out and cries out a desperate warning. Far behind her in the dark burn two round golden lights in a black rock wall. No statue",
      "camera": "push-in",
      "refs": [
-      "sharda",
-      "gauri"
+      "sharda"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the chained ghost mother crying out in warning, her daughter frozen at the cavern edge"
     },
     {
      "narration": "पीछे पत्थर का दरवाज़ा धड़ाम से बंद हुआ। अँधेरे से एक लालटेन की रोशनी आगे आई, और उसके पीछे एक मुस्कुराता चेहरा। 'स्वागत है, मास्टरनी। आज भैरो को आख़िरकार, शारदा का ख़ून मिलेगा।'",
-     "image_prompt": "a hidden door slamming shut, the slick man stepping out of darkness with a lantern, smiling",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. A stone door has just slammed shut behind Gauri, dust falling, she turns around in alarm; out of the darkness steps Devendra, slick hair, moustache, black jacket, a lantern in his hand, with a thin cruel smile. Exactly two people",
      "camera": "push-in",
      "refs": [
       "devendra",
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a hidden door slamming shut, the slick man stepping out of darkness with a lantern, smiling"
     }
    ]
   },
@@ -980,68 +986,74 @@
    "scenes": [
     {
      "narration": "देवेंद्र के आदमियों ने गौरी की बाँहें जकड़ लीं। देवेंद्र आराम से टहलता हुआ आया। 'बीस साल तेरी माँ ने भैरो को भूखा रखा। हर बच्चे को बचाया। इसीलिए उसे बाँधा गया।'",
-     "image_prompt": "men in black jackets holding the heroine, the slick man explaining in the golden cavern",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In front Gauri, seen from the side, is held by the arm by a strong man in a black jacket standing behind her; she glares. Facing her stands Devendra, slick hair, moustache, black jacket over a white kurta, one hand raised, explaining with a cold smile. Exactly three people, only one woman",
      "camera": "push-in",
      "refs": [
-      "devendra",
-      "gauri"
+      "gauri",
+      "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "men in black jackets holding the heroine, the slick man explaining in the golden cavern"
     },
     {
      "narration": "उसने एक पुराना, घुमावदार चाकू निकाला। सोने की रोशनी उसकी धार पर चमकी। 'पर बँधी आत्मा उसे ताक़त नहीं देती। उसे चाहिए शारदा का ज़िंदा ख़ून। यानी, तू।'",
-     "image_prompt": "the slick man raising an old ritual knife, golden light on his face",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Close-up of Devendra, slick hair, moustache, black jacket, raising an old curved ritual knife, golden light running along the blade and over his greedy eyes. One person",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the slick man raising an old ritual knife, golden light on his face"
     },
     {
      "narration": "ज़ंजीरों में शारदा तड़पीं। 'मेरी बच्ची को छोड़ दो! मुझे ले लो!' और जवाब में, भैरो की सोने की आँखें और तेज़ धधक उठीं। जैसे वो हँस रहा हो।",
-     "image_prompt": "the chained ghost mother struggling, the idol's golden eyes blazing brighter",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The glowing ghost mother Sharda, long loose hair, torn blue kurta, throws herself forward against the heavy black iron chains on her wrists with all her strength, screaming; behind her one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes, blazing brighter. Exactly one person, no statue",
      "camera": "push-in",
      "refs": [
       "sharda"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the chained ghost mother struggling, the idol's golden eyes blazing brighter"
     },
     {
      "narration": "गौरी ने माँ की तरफ़ देखा। बाँहें जकड़ी थीं, पर आवाज़ आज़ाद। 'माँ, बीस साल तुम अकेली लड़ीं। अब मैं हूँ।'",
-     "image_prompt": "the heroine held by men, looking with fierce love at her chained ghost mother",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Close-up of Gauri, held from behind by the hands of two men, not struggling any more: she looks with fierce love and wet eyes at the soft white glow of her ghost mother Sharda in chains in front of her",
      "camera": "push-in",
      "refs": [
       "gauri",
       "sharda"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the heroine held by men, looking with fierce love at her chained ghost mother"
     },
     {
      "narration": "शारदा ने फुसफुसाया, इतने धीरे कि सिर्फ़ गौरी सुन पाई। 'सुन, उसे सिर्फ़ एक चीज़ रोक सकती है। जो सोना उससे लिया गया, वो सब लौटाना होगा। पूरे गाँव का।'",
-     "image_prompt": "the ghost mother whispering urgently, her chains glowing",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Close-up of the ghost mother Sharda, pale and glowing, her long hair loose, black chains with red-hot links around her shoulders, whispering urgently, her finger on her lips. One woman",
      "camera": "push-in",
      "refs": [
       "sharda"
-     ]
+     ],
+     "image_prompt_first": "the ghost mother whispering urgently, her chains glowing"
     },
     {
      "narration": "देवेंद्र ठहाका मारकर हँसा। 'पूरा गाँव इसी सोने पर पला है। कोई अपनी चूड़ी तक नहीं लौटाएगा।' उसने इशारा किया। आदमी गौरी को घसीटकर ले जाने लगे।",
-     "image_prompt": "the slick man laughing, men dragging the heroine away from the idol",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person, seen from below: Devendra, slick hair, moustache, black jacket over a white kurta, throws his head back and roars with laughter, one arm stretched out in command; behind him two round golden lights burn in a black rock wall. No statue",
      "camera": "push-in",
      "refs": [
-      "devendra",
-      "gauri"
+      "devendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the slick man laughing, men dragging the heroine away from the idol"
     },
     {
      "narration": "'अमावस में तीन दिन हैं। तब तक इसे बंद रखो।' लकड़ी की कोठरी का दरवाज़ा गौरी के मुँह पर बंद हुआ। और दरारों से, सोने की रोशनी में, बच्चों के खोदने की आवाज़ आती रही। ठक। ठक। ठक।",
-     "image_prompt": "a wooden cell door in the mine closing on the heroine, children digging in the golden glow beyond",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Seen from outside the bars: a heavy wooden cell door cut into the rock is closing on Gauri, her hands gripping its bars, her face desperate; behind the camera's edge a golden glow falls on her. One person",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a wooden cell door in the mine closing on the heroine, children digging in the golden glow beyond"
     }
    ]
   },
@@ -1211,12 +1223,13 @@
     },
     {
      "narration": "पर जंगल में, गौरी के अंदर, एक लड़ाई चल रही थी। भैरो बच्चों को खदान की तरफ़ खींच रहा था। और गौरी, अपनी आख़िरी ताक़त से, हर क़दम पर, उन्हें दूसरी तरफ़ मोड़ रही थी। पहाड़ी के पुराने देवी मंदिर की तरफ़।",
-     "image_prompt": "a split image of a woman's face, one eye gold one eye brown, a forest fork with a mine and a temple",
+     "image_prompt": "Night, extreme close-up of one woman's face straight on, filling the picture: Gauri, split by light down the middle. On the left half her eye is glowing gold and the light is golden; on the right half her eye is brown and full of tears and the light is soft and warm. One face, one single picture, no frames",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a split image of a woman's face, one eye gold one eye brown, a forest fork with a mine and a temple"
     },
     {
      "narration": "हर क़दम पर उसका शरीर काँपता। नाक से ख़ून बहता। घुटने लड़खड़ाते। पर उसने लालटेन नीचे नहीं की। बच्चों को रोशनी चाहिए थी।",
@@ -1229,19 +1242,21 @@
     },
     {
      "narration": "पौ फटने से ठीक पहले, आख़िरी बच्चा मंदिर की देहरी के अंदर गया। और गौरी, देहरी पर, बेहोश होकर गिर पड़ी।",
-     "image_prompt": "children safe inside an old hill temple at dawn, the heroine collapsed on the threshold",
+     "image_prompt": "Dawn, seen from inside an old stone hill temple, a brass bell above. Across the stone doorstep lies exactly one woman, Gauri, face down, unconscious, one arm stretched into the temple, a lantern fallen on its side next to her hand, blue morning mist outside behind her. Nobody else is lying; in the soft dark at the edge two small children crouch and look at her, frightened",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "children safe inside an old hill temple at dawn, the heroine collapsed on the threshold"
     },
     {
      "narration": "उसके अंदर भैरो चीख़ा। ग़ुस्से से, दर्द से। वो देहरी पार नहीं कर सकता था। मंदिर के फ़र्श पर रोशनी की एक लकीर थी, जो उसे जला रही थी।",
-     "image_prompt": "a dark shadow screaming as it is stopped at a temple threshold by a glowing line of light",
+     "image_prompt": "The stone threshold of an old hill temple at dawn, seen from inside. Outside a tall black shadow made of smoke with golden eyes rears up and screams, stopped by a glowing white line of light along the doorstep that it cannot cross. No people",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a dark shadow screaming as it is stopped at a temple threshold by a glowing line of light"
     },
     {
      "narration": "तभी नीचे से मशालें दिखीं। पूरा गाँव, कुल्हाड़ियों और लाठियों के साथ। और सबसे आगे, सफ़ेद कुर्ते में, देवेंद्र।",
@@ -1363,49 +1378,54 @@
     },
     {
      "narration": "गौरी सोने से भरी गाड़ी धकेलती हुई अंदर गई। गुफा हिल रही थी। छत से पत्थर गिर रहे थे। और भैरो की आँखें, सूरज की तरह धधक रही थीं।",
-     "image_prompt": "the heroine dragging a cart of gold into a glowing cavern, the idol's eyes blazing, rocks falling",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person: Gauri strains with both hands and her whole weight to push a wooden cart loaded with gold jewellery and coins towards one gigantic jagged black rock that reaches up to the ceiling, a natural boulder and not a statue, no face, no body, no carving, only two round holes high up in it that burn with golden fire like two eyes, blazing like the sun; stones fall from the ceiling, dust. No statue",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the heroine dragging a cart of gold into a glowing cavern, the idol's eyes blazing, rocks falling"
     },
     {
      "narration": "मूर्ति के सामने एक गहरा, काला गड्ढा। गौरी ने पहली मुट्ठी सोना उसमें डाला। भैरो चीख़ा। और गौरी के मुँह से काली हवा का एक झोंका निकला। दूसरी मुट्ठी। तीसरी। हर मुट्ठी के साथ, वो थोड़ी और आज़ाद होती गई।",
-     "image_prompt": "gold coins pouring into a dark pit before the idol, black smoke leaving the heroine's body",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person: Gauri kneels at the edge of a deep round black pit in the ground and lets a handful of gold coins fall into it; her head is thrown back, eyes closed, and from her open mouth a stream of black smoke pours out and is sucked down into the pit. No statue, nobody behind her",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "gold coins pouring into a dark pit before the idol, black smoke leaving the heroine's body"
     },
     {
      "narration": "आख़िरी पोटली बची थी। तभी किसी ने पीछे से गौरी को धक्का दिया। वो पत्थरों पर गिरी। देवेंद्र, पोटली छाती से चिपकाए खड़ा था। 'ये सोना मेरा है! मेरे बाप-दादा का!'",
-     "image_prompt": "the slick man shoving the heroine, grabbing the last bundle of gold in the shaking cavern",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The ground shakes, stones fall. Devendra, slick hair, moustache, black jacket over a white kurta, stands and clutches a cloth bundle of gold tightly to his chest with both arms, his face twisted with greed and rage. At his feet Gauri has fallen on the stones and looks up at him in anger. Exactly two people, nobody smiles",
      "camera": "push-in",
      "refs": [
       "devendra",
       "gauri"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the slick man shoving the heroine, grabbing the last bundle of gold in the shaking cavern"
     },
     {
      "narration": "भैरो की सोने की आँखें धीरे से देवेंद्र की तरफ़ मुड़ीं। और ज़मीन फटी। काली, मोटी जड़ें निकलीं, और साँपों की तरह देवेंद्र के पैरों से लिपट गईं। वो चीख़ा।",
-     "image_prompt": "black roots erupting from the ground wrapping around the slick man's legs, his terrified face",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Thick black roots break out of the ground and wind around the legs and waist of Devendra in his black jacket; he screams in terror, gold falling from his hands. One person, not smiling",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "black roots erupting from the ground wrapping around the slick man's legs, his terrified face"
     },
     {
      "narration": "तभी गुफा की छत टूटी। एक भयानक गड़गड़ाहट। बाहर का रास्ता पत्थरों से बंद हो गया। लालटेन टिमटिमाई, और बुझ गई। गौरी, अँधेरे में, अकेली रह गई।",
-     "image_prompt": "a cavern ceiling collapsing, the exit sealed by rock, a woman alone in the dark with a dying lantern",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. The tunnel has collapsed, the way out is closed by huge boulders, dust hangs in the air. Gauri sits alone in the dark against the rock, a dying lantern in her lap lights only her face. One person",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a cavern ceiling collapsing, the exit sealed by rock, a woman alone in the dark with a dying lantern"
     }
    ]
   },
@@ -1416,41 +1436,45 @@
    "scenes": [
     {
      "narration": "अँधेरा। धूल। सीने पर पत्थर का बोझ। गौरी की साँस टूट रही थी। तभी, बहुत दूर से, एक धुन आई। धीमी, मीठी। वही लोरी। माँ की।",
-     "image_prompt": "a dusty dark collapsed cave, a faint warm glow appearing, a woman on the ground looking up",
+     "image_prompt": "Deep inside an old mine under solid rock, no sky, no moon, no trees, no houses. Gauri lies on the ground in the dust of the collapsed cave and lifts her head: from a gap in the boulders a warm golden glow falls on her face, hope in her eyes. One person",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a dusty dark collapsed cave, a faint warm glow appearing, a woman on the ground looking up"
     },
     {
      "narration": "अँधेरे में एक रोशनी खिली। शारदा। उसके पीछे छोटू। और फिर एक के बाद एक, रोशनी के सारे बच्चे। उन्होंने अपने छोटे-छोटे हाथ ऊपर उठाए, और गिरती चट्टानें, हवा में रुक गईं।",
-     "image_prompt": "a radiant ghost mother and glowing children holding up falling rocks with their light",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The ceiling is coming down, huge boulders hang in the air, held up by light: Sharda, the radiant ghost mother in blue, stands with both arms raised, around her a circle of small glowing child spirits with raised hands, among them Chhotu in a red sweater",
      "camera": "tilt-up",
      "refs": [
       "sharda",
       "chhotu"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a radiant ghost mother and glowing children holding up falling rocks with their light"
     },
     {
      "narration": "जड़ों में जकड़े देवेंद्र ने रोते हुए आख़िरी पोटली गड्ढे में फेंक दी। अपनी चेन भी। 'मुझे माफ़ कर दो! मुझे माफ़ कर दो!' भैरो की मूर्ति पर दरार पड़ी। फिर एक और। और वो धूल बनकर बिखर गई।",
-     "image_prompt": "the slick man throwing gold into a pit in tears, the black idol cracking and crumbling to dust",
+     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Exactly one person: Devendra, his hair wild, his face wet with tears, his mouth open in a sob, thick black roots wound around his chest and legs, stretches out his empty hand over a deep black pit into which the last gold chain falls. Behind him a gigantic black rock bursts into cracks full of golden light and crumbles to dust. He begs for forgiveness, no smile, no statue",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the slick man throwing gold into a pit in tears, the black idol cracking and crumbling to dust"
     },
     {
      "narration": "बच्चों ने पत्थरों के बीच रोशनी की एक सुरंग बनाई। गौरी और देवेंद्र रेंगते हुए बाहर निकले। सामने सुबह थी। और पूरा गाँव, बाँहें फैलाए।",
-     "image_prompt": "a glowing tunnel of light in the rocks, two people crawling out of a mine into dawn, villagers rushing forward",
+     "image_prompt": "Early morning at a wall of fallen boulders on a hillside. From a gap between the stones shines golden light; Gauri, her face and clothes covered in grey dust, has just crawled out on her knees and pulls the hand of Devendra, dusty, exhausted, his jacket torn, who is still half inside the gap. Both serious and worn out, tears on their faces, nobody smiles. Far behind villagers hurry closer with open arms",
      "camera": "zoom-out",
      "refs": [
       "gauri",
       "devendra"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a glowing tunnel of light in the rocks, two people crawling out of a mine into dawn, villagers rushing forward"
     },
     {
      "narration": "शारदा ने गौरी के माथे को चूमा। ठंडा नहीं, गर्म। 'अब मैं जा सकती हूँ, मेरी गौरी।' और छोटू ने हाथ हिलाया। 'दीदी, लोरी गाती रहना। हम सुनेंगे।'",
