@@ -1,6 +1,6 @@
 {
  "series": "मालकिन",
-  "description": "शादी से इनकार किया, तो सौतेली माँ ने अनन्या को घर के ड्राइवर से ब्याह दिया। पर रघु ड्राइवर नहीं है। वो इस हवेली में अपने पिता के कातिल को ढूँढने आया है।",
+ "description": "शादी से इनकार किया, तो सौतेली माँ ने अनन्या को घर के ड्राइवर से ब्याह दिया। पर रघु ड्राइवर नहीं है। वो इस हवेली में अपने पिता के कातिल को ढूँढने आया है।",
  "about": "An original KahaniTV Studio family drama: in an Udaipur haveli a cruel stepmother marries Ananya off to the driver as punishment. The driver Raghu is secretly Raghav Singhania, a billionaire who came looking for his father's killer. Love, betrayal and twists across 20 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-female",
@@ -8,7 +8,7 @@
  "pause": 1.7,
  "recap": true,
  "format": "vertical",
- "style": "cinematic photoreal Indian family drama, 35mm, royal Udaipur haveli, marble, jharokha windows, warm golden lamps, lake reflections, monsoon rain, rich reds and golds, film grain",
+ "style": "cinematic photoreal Indian family drama, 35mm, warm golden light, rich reds and golds, film grain",
  "grade": "eq=contrast=1.06:saturation=1.05,colorbalance=rs=0.05:bs=-0.01",
  "gemini_voice": "Aoede",
  "gemini_style": "Narrate in Hindi slowly and dramatically, like an emotional family drama told close to the listener, with natural pauses",

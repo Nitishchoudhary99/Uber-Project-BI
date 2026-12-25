@@ -1,6 +1,6 @@
 {
  "series": "अमावस की लोरी",
-  "description": "हर सात साल में, अमावस की रात, इस गाँव का एक बच्चा गायब हो जाता है। बीस साल पहले वो बच्चा गौरी का छोटा भाई था। अब वो टीचर बनकर लौटी है, और अमावस में नौ दिन बचे हैं।",
+ "description": "हर सात साल में, अमावस की रात, इस गाँव का एक बच्चा गायब हो जाता है। बीस साल पहले वो बच्चा गौरी का छोटा भाई था। अब वो टीचर बनकर लौटी है, और अमावस में नौ दिन बचे हैं।",
  "about": "An original KahaniTV Studio horror with a heart: a young teacher returns to the Uttarakhand hill village where her little brother vanished into the forest cave twenty years ago. The village calls the woman in the cave a witch. She is the only one who has been saving the children. 19 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-male",
@@ -8,7 +8,7 @@
  "pause": 1.8,
  "recap": true,
  "format": "vertical",
- "style": "cinematic photoreal Indian horror film, 35mm, Uttarakhand Himalayan village in a dense deodar and pine forest, thick night fog, slate-roof stone houses, a dark cave mouth in the hillside, kerosene lantern light, cold blue moonlight, shallow depth of field, film grain",
+ "style": "cinematic photoreal Indian horror film, 35mm, low-key light, deep shadows, cold blue and warm lantern tones, shallow depth of field, film grain",
  "grade": "eq=contrast=1.1:saturation=0.82,colorbalance=rs=-0.03:bs=0.06",
  "gemini_voice": "Charon",
  "gemini_style": "Narrate in Hindi slowly and darkly, like a storyteller by a fire at midnight, with pauses",
