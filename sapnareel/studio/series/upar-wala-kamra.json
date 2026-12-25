@@ -829,22 +829,24 @@
    "scenes": [
     {
      "narration": "मोहन ने ट्रक की चाबी उठाई। ‘सड़कें बंद हैं, मेरा ट्रक नहीं।’ मीरा ने एक पल उसे देखा। फिर तारा को गोद में उठाया, और ट्रक में उसके बगल वाली सीट पर बैठ गई।",
-     "image_prompt": "Inside an old Indian truck cab at night, snow falling outside the windscreen. In the driver's seat Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) grips the big steering wheel, grim and determined. In the seat beside him sits Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta), her braid clearly visible, face full of fear, holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater) in her lap; the girl is wrapped in a maroon shawl, unconscious and pale. Exactly three people. Nobody smiles, nobody looks at the camera, no text",
+     "image_prompt": "Inside an old Indian truck cab at night, snow falling outside the windscreen. In the driver's seat Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) grips the big steering wheel, grim and determined. In the seat beside him sits Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta), her braid clearly visible, face full of fear, holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater) in her lap; the girl is wrapped in a maroon shawl, unconscious and pale. Exactly three people. Nobody smiles, nobody looks at the camera, no text. Ensure Mohan's hair is short under the woollen cap.",
      "camera": "push-in",
      "refs": [
       "mohan",
       "meera",
       "tara"
-     ]
+     ],
+     "image_prompt_first": "Inside an old Indian truck cab at night, snow falling outside the windscreen. In the driver's seat Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) grips the big steering wheel, grim and determined. In the seat beside him sits Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta), her braid clearly visible, face full of fear, holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater) in her lap; the girl is wrapped in a maroon shawl, unconscious and pale. Exactly three people. Nobody smiles, nobody looks at the camera, no text"
     },
     {
      "narration": "वही कुफ़री रोड। वही मोड़। वही धुंध। मोहन के हाथ काँप रहे थे। मीरा ने अपना हाथ उसके हाथ पर रखा। ‘इस बार रुकना मत, मोहन भैया। इस बार हम दोनों साथ हैं।’",
-     "image_prompt": "Inside an old Indian truck cab on a foggy snowy mountain road at night. Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) is the driver: he sits behind the large steering wheel and holds it with one hand, looking at the road, eyes wet and frightened. In the passenger seat, with no steering wheel in front of her, Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta) lays her hand on his trembling hand on the gear stick and looks at him with strength. Fog lit by their own headlights ahead through the windscreen. Exactly two people. Nobody smiles, no text",
+     "image_prompt": "Inside an old Indian truck cab on a foggy snowy mountain road at night. Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) is the driver: he sits behind the large steering wheel and holds it with one hand, looking at the road, eyes wet and frightened. In the passenger seat, with no steering wheel in front of her, Meera (34, grown Indian woman, very long dark hair in one thick loose braid over her shoulder, maroon shawl over a cream kurta) lays her hand on his trembling hand on the gear stick and looks at him with strength. Fog lit by their own headlights ahead through the windscreen. Exactly two people. Nobody smiles, no text.",
      "camera": "push-in",
      "refs": [
       "meera",
       "mohan"
-     ]
+     ],
+     "image_prompt_first": "Inside an old Indian truck cab on a foggy snowy mountain road at night. Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) is the driver: he sits behind the large steering wheel and holds it with one hand, looking at the road, eyes wet and frightened. In the passenger seat, with no steering wheel in front of her, Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta) lays her hand on his trembling hand on the gear stick and looks at him with strength. Fog lit by their own headlights ahead through the windscreen. Exactly two people. Nobody smiles, no text"
     },
     {
      "narration": "तारा मीरा की गोद में आधी बेहोश थी। मीरा उसके कान में लोरी गुनगुनाती रही, पूरे रास्ते। हर मोड़ पर, हर ढलान पर। धक-धक, धक-धक। धड़कन रुकी नहीं।",
@@ -853,35 +855,39 @@
      "refs": [
       "meera",
       "tara"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सुबह चंडीगढ़ के अस्पताल में डॉक्टर बाहर आए, और मुस्कुराए। ‘ख़तरा टल गया।’ मोहन ने मीरा के पैर छूने चाहे। मीरा ने उसे रोका, और कहा, ‘मैंने माफ़ किया। अब तुम भी ख़ुद को माफ़ कर दो।’",
-     "image_prompt": "a hospital corridor at sunrise, a doctor smiling, Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) bending to touch Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta)'s feet, Meera stopping him gently, warm golden light. Mohan is crying with relief and guilt, Meera has wet eyes and a gentle forgiving face. No text",
+     "image_prompt": "A hospital corridor at sunrise, a doctor smiling in the background, Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) bending to touch Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta)'s feet, Meera stopping him gently, warm golden light. Mohan is crying with relief and guilt, Meera has wet eyes and a gentle forgiving face. No text.",
      "camera": "push-in",
      "refs": [
       "mohan",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "a hospital corridor at sunrise, a doctor smiling, Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) bending to touch Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta)'s feet, Meera stopping him gently, warm golden light. Mohan is crying with relief and guilt, Meera has wet eyes and a gentle forgiving face. No text"
     },
     {
      "narration": "उसी दोपहर मोहन ख़ुद थाने गया। जाते वक़्त उसने तारा का माथा चूमा। ‘पापा लौटेंगे, बेटा। तब तक मीरा दीदी के पास रहना। और रोज़ रात को गाना गाना।’",
-     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kissing the forehead of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in a hospital bed, a policeman waiting at the door, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding the girl's hand, soft daylight. A sad, tender goodbye: Mohan's eyes are full of tears, Tara looks up at him bravely. No text",
+     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kissing the forehead of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar visible at her collar) in a hospital bed, a policeman waiting at the door, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding the girl's hand, soft daylight. A sad, tender goodbye: Mohan's eyes are full of tears, Tara looks up at him bravely. Make sure Tara has a visible thin surgery scar at her collar. No text.",
      "camera": "push-in",
      "refs": [
       "mohan",
       "tara",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kissing the forehead of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in a hospital bed, a policeman waiting at the door, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding the girl's hand, soft daylight. A sad, tender goodbye: Mohan's eyes are full of tears, Tara looks up at him bravely. No text"
     },
     {
      "narration": "बसंत आया। शिमला के उस पुराने घर में ऊपर वाला कमरा अब कभी बंद नहीं होता था। खिड़की खुली रहती, और झूले पर तारा बैठती, पीला स्वेटर पहने। कमला देवी नीचे से उसकी हँसी सुनकर मुस्कुरातीं।",
-     "image_prompt": "Spring sunshine in an open attic with flowers in the open window, bright green hills outside. Tara (8, thin Indian girl, short bob hair) wears a bright YELLOW knitted cardigan, buttoned up, over a white frock, and laughs on a wooden swing. Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiles from the doorway. The yellow cardigan is the brightest thing in the picture. Pure joy, no text",
+     "image_prompt": "Spring sunshine in an open attic with flowers in the open window, bright green hills outside. Tara (8, thin Indian girl, short bob hair) wears a bright YELLOW knitted cardigan, buttoned up, over a white frock, and laughs on a wooden swing. Make sure Tara has a short bob haircut. Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiles from the doorway. The yellow cardigan is the brightest thing in the picture. Pure joy, no text.",
      "camera": "zoom-out",
      "refs": [
       "tara",
       "kamla"
-     ]
+     ],
+     "image_prompt_first": "Spring sunshine in an open attic with flowers in the open window, bright green hills outside. Tara (8, thin Indian girl, short bob hair) wears a bright YELLOW knitted cardigan, buttoned up, over a white frock, and laughs on a wooden swing. Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiles from the doorway. The yellow cardigan is the brightest thing in the picture. Pure joy, no text"
     },
     {
      "narration": "रात को मीरा ने तारा के सीने पर कान रखा। धक-धक, धक-धक। फिर धीरे से वो लोरी गाई। तारा ने आँखें बंद कीं, और नींद में बुदबुदाई, ‘गुड नाइट, मम्मा।’ मीरा मुस्कुराई। कुछ लोग जाते नहीं। बस किसी और की धड़कन बनकर लौट आते हैं।",
@@ -890,7 +896,8 @@
      "refs": [
       "meera",
       "tara"
-     ]
+     ],
+     "qc_ok": true
     }
    ],
    "music": "hopeful farewell film score, soft piano and warm strings, gentle flute, sunrise, slow, no drums"
