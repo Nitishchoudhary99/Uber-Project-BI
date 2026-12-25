@@ -614,7 +614,8 @@
      "camera": "push-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कमला देवी ने उसका हाथ पकड़ा। ‘बेटी, ज़ख़्म को कुरेदेगी, तो फिर से ख़ून निकलेगा।’ मीरा ने धीरे से कहा, ‘माँ, विक्रम पूरे साल ख़ुद को दोषी मानता रहा। मुझे जानना है, ग़लती किसकी थी।’",
@@ -623,7 +624,8 @@
      "refs": [
       "kamla",
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "ट्रक का नंबर उसे मोहन के घर तक ले गया। ढलान पर एक छोटा सा कमरा। खिड़की पर तारा की ड्रॉइंग चिपकी थी। एक घर, एक पापा, एक तारा। और ऊपर की खिड़की में, लंबी चोटी वाली एक औरत।",
@@ -631,13 +633,15 @@
      "camera": "zoom-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मीरा की साँस रुक गई। ये ड्रॉइंग उसने पहले भी देखी थी। एक साल पहले, पीहू ने बिल्कुल ऐसी ही बनाई थी। वही घर, वही खिड़की, वही चोटी।",
      "image_prompt": "split image: two nearly identical children's crayon drawings side by side, one older and creased with a red ribbon on it, one new, both showing a woman with a long braid in an upper window",
      "camera": "push-in",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़ा खुला। मोहन खड़ा था, हाथ में तारा की दवाइयों की थैली। उसने मीरा को देखा, और थैली उसके हाथ से गिर गई। गोलियाँ फ़र्श पर बिखर गईं।",
@@ -646,7 +650,8 @@
      "refs": [
       "mohan",
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "‘आप जाइए, मैडम।’ उसकी आवाज़ टूट रही थी। ‘तारा की दवाइयों का टाइम हो गया है।’ मीरा बिना कुछ कहे लौट आई। पर पूरी रात उसे नींद नहीं आई।",
@@ -654,16 +659,18 @@
      "camera": "zoom-out",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आधी रात को दरवाज़े पर दस्तक हुई। बर्फ़ गिर रही थी। बाहर मोहन खड़ा था, नंगे सिर, घुटनों तक बर्फ़ में। उसने हाथ जोड़े, और बस इतना कहा, ‘उस रात ट्रक मैं ही चला रहा था।’",
-     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kneeling in falling snow at night outside the wooden door of an old Shimla house, bare-headed, hands folded, a lantern on the porch, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in the doorway",
+     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kneeling in falling snow at night outside the wooden door of an old Shimla house, wearing the woollen cap, hands folded, a lantern on the porch, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in the doorway.",
      "camera": "zoom-in",
      "refs": [
       "mohan",
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kneeling in falling snow at night outside the wooden door of an old Shimla house, bare-headed, hands folded, a lantern on the porch, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in the doorway"
     }
    ],
    "music": "dark suspense film score, low strings, soft distant piano notes, tense and sad, slow, no drums"
