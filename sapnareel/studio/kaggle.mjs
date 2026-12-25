@@ -161,15 +161,46 @@ if (cmd === "push") {
     isPrivate: true, enableGpu: true, enableInternet: true, ...(MACHINE ? { machineShape: MACHINE } : {}) });
   if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
   console.log("pushed:", r.url, "version", r.versionNumber, `(${jobs.length} pictures)`);
+} else if (cmd === "repaint") {
+  // repaint <slug:e.s,slug:e.s,...> [--gpu]: scenes of series/repaint.json with their new description, any series
+  // together. "fetch --repaint" lays them in .state/repaint/<slug>/, where repaint.py takes them from.
+  const todo = JSON.parse(fs.readFileSync(path.join(HERE, "series", "repaint.json"), "utf8"));
+  const raw = `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.PICTURES_BRANCH || "main"}/sapnareel/studio/series`;
+  const jobs = file.split(",").map((x, i) => {
+    const [slug, key] = x.split(":");
+    const { prompt, refs } = todo[slug][key];
+    const series = JSON.parse(fs.readFileSync(path.join(HERE, "series", `${slug}.json`), "utf8"));
+    const [e, s] = key.split(".").map(Number);
+    return { name: `${slug}--e${e}-s${s}`, prompt: picturePrompt(series, { image_prompt: prompt, refs }).prompt,
+      refs: refs.map((r) => `${raw}/${slug}-pictures/cast-${r}.jpg`), seed: 2000 + opt("seed", 0) * 100 + e * 10 + s };
+  });
+  const gpu = process.argv.includes("--gpu");
+  const job = { jobs, sizes: [[640, 1120], [512, 896]], budget_s: opt("budget", 11 * 3600) };
+  const text = fs.readFileSync(path.join(HERE, "kaggle_paint.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify(job)));
+  const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
+    isPrivate: true, enableGpu: gpu, enableInternet: true, ...(MACHINE ? { machineShape: MACHINE } : {}) });
+  if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
+  console.log("pushed:", r.url, "version", r.versionNumber, `(${jobs.length} pictures)`);
 } else if (cmd === "status") {
   const r = await call("GetKernelSessionStatus", { userName: USER, kernelSlug: SLUG });
   console.log(typeof r.status === "number" ? STATUS[r.status] : r.status || "queued", r.failureMessage || "");
 } else if (cmd === "fetch") {
-  const slug = path.basename(file, ".json");
+  const slug = path.basename(file || "", ".json");
   const r = await call("ListKernelSessionOutput", { userName: USER, kernelSlug: SLUG });
   if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
+    const again = name.match(/^([\w-]+)--(e\d+-s\d+\.jpg)$/);
+    if (again) { // painted again: waits until repaint.py takes the old picture away
+      const out = path.join(HERE, ".state", "repaint", again[1], again[2]);
+      if (fs.existsSync(out)) continue;
+      const res = await patient(f.url);
+      if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
+      fs.mkdirSync(path.dirname(out), { recursive: true });
+      fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+      console.log("  got", out);
+      continue;
+    }
     if (!/^(e\d+-s\d+|cast-[\w-]+|poster-art)\.(mp4|wav|jpg|json)$/.test(name)) continue;
     const res = await patient(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }

@@ -25,7 +25,8 @@ for key, prompt in mine.items():
     s = int(key.split(".")[1])
     sc = series["episodes"][e - 1]["scenes"][s - 1]
     sc.setdefault("image_prompt_first", sc["image_prompt"])
-    sc["image_prompt"] = prompt
+    sc["image_prompt"] = prompt["prompt"]
+    sc["refs"] = prompt["refs"]  # only the characters the new description names
     sc.pop("qc_ok", None)
     name = f"{slug}-e{e}-s{s}"
     for f in (os.path.join(HERE, "series", f"{slug}-pictures", f"e{e}-s{s}.jpg"), os.path.join(STATE, f"{name}.jpg")):
@@ -34,6 +35,9 @@ for key, prompt in mine.items():
     for f in (f"{name}.hd.jpg", f"{name}.depth.npy", f"{name}.motion.mp4", f"{name}.motion.hd.mp4"):
         if os.path.exists(os.path.join(STATE, f)):
             shutil.move(os.path.join(STATE, f), os.path.join(STATE, "old-pictures", f))
+    waiting = os.path.join(STATE, "repaint", slug, f"e{e}-s{s}.jpg")  # already painted on Kaggle: kaggle.mjs repaint
+    if os.path.exists(waiting):
+        shutil.move(waiting, os.path.join(HERE, "series", f"{slug}-pictures", f"e{e}-s{s}.jpg"))
     todo[slug].pop(key)
     print(f"{slug} e{e} s{s}: to be painted again")
 json.dump(series, open(file, "w"), ensure_ascii=False, indent=1)
