@@ -168,10 +168,10 @@ if (cmd === "push") {
   const raw = `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.PICTURES_BRANCH || "main"}/sapnareel/studio/series`;
   const jobs = file.split(",").map((x, i) => {
     const [slug, key] = x.split(":");
-    const { prompt, refs } = todo[slug][key];
+    const { prompt, refs, looks } = todo[slug][key];
     const series = JSON.parse(fs.readFileSync(path.join(HERE, "series", `${slug}.json`), "utf8"));
     const [e, s] = key.split(".").map(Number);
-    return { name: `${slug}--e${e}-s${s}`, prompt: picturePrompt(series, { image_prompt: prompt, refs }).prompt,
+    return { name: `${slug}--e${e}-s${s}`, prompt: picturePrompt(series, { image_prompt: prompt, refs, looks }).prompt,
       refs: refs.map((r) => `${raw}/${slug}-pictures/cast-${r}.jpg`), seed: 2000 + opt("seed", 0) * 100 + e * 10 + s };
   });
   const gpu = process.argv.includes("--gpu");

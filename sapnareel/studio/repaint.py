@@ -27,6 +27,9 @@ for key, prompt in mine.items():
     sc.setdefault("image_prompt_first", sc["image_prompt"])
     sc["image_prompt"] = prompt["prompt"]
     sc["refs"] = prompt["refs"]  # only the characters the new description names
+    sc.pop("looks", None)
+    if prompt.get("looks"):  # other clothes than in the character's portrait
+        sc["looks"] = prompt["looks"]
     sc.pop("qc_ok", None)
     name = f"{slug}-e{e}-s{s}"
     for f in (os.path.join(HERE, "series", f"{slug}-pictures", f"e{e}-s{s}.jpg"), os.path.join(STATE, f"{name}.jpg")):

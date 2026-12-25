@@ -1,7 +1,7 @@
 {
  "malkin": {
   "1.5": {
-   "prompt": "Interior of a tiny bare servant quarter room at night, one hanging bulb, plain cracked walls, no palace arches. Exactly two people. In the background Ananya in her red bridal saree sits alone on a narrow iron cot, arms folded, hurt and angry, looking away. In the foreground Raghav, the only man in the picture, lies asleep on his side on a thin mat on the floor, a pillow under his head, his back to her. Nobody else is in the room and nobody sits beside her",
+   "prompt": "A tiny bare servant quarter room at night, one hanging bulb, plain cracked walls. In front Raghav, a man in a white shirt and black trousers, lies asleep on his side on a thin mat on the floor, his head on a pillow. Behind him Ananya, a young bride in a red saree, sits at the end of an iron cot, arms folded, hurt and angry, her face turned to the wall; the rest of the cot is empty. One man and one woman, two people in all",
    "refs": [
     "ananya",
     "raghu"
@@ -21,7 +21,7 @@
    ]
   },
   "3.2": {
-   "prompt": "The bright marble lobby of a five-star palace hotel. In the centre Raghav, in his plain white shirt, stands straight and calm, head up. Before him two hotel men bow low towards him: a uniformed doorman in a turban and a manager in a black suit. In the background at the glass entrance Ananya in her red saree watches, confused. Raghav is not bowing",
+   "prompt": "The bright marble lobby of a five-star palace hotel. Raghav, in his plain white shirt, stands straight and calm in the middle, head up. Next to him one hotel manager in a black suit and black shoes folds his hands in a namaste and bows his head to him with great respect. Far behind them at the glass entrance Ananya in her red saree stares, confused. Two men and one woman, three people in all",
    "refs": [
     "raghu",
     "ananya"
@@ -36,7 +36,7 @@
    ]
   },
   "4.2": {
-   "prompt": "Close-up in the rain at the haveli gate. Raghav, in his white shirt, looks back over his shoulder with honest pained eyes, his two wrists in front of him locked in steel handcuffs, an Indian policeman in khaki holding his arm; a plain white jeep out of focus behind. No letters or signs anywhere",
+   "prompt": "Close-up in the rain at the haveli gate. Raghav, in his white shirt, looks back over his shoulder with honest pained eyes, his two wrists in front of him locked in steel handcuffs, an Indian policeman in khaki holding his arm; a plain white jeep behind. No letters or signs anywhere",
    "refs": [
     "raghu"
    ]
@@ -46,7 +46,10 @@
    "refs": [
     "ananya",
     "raghu"
-   ]
+   ],
+   "looks": {
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+   }
   },
   "15.5": {
    "prompt": "A grand boardroom in an old palace, lamps lit. In front Tara, in a pastel saree, has fallen on her knees and clings to Raghav's feet, crying and begging; Raghav, in his plain white shirt, stands above her, his face turned away in pain. Behind them two Indian police officers in khaki wait at the door and board members stand up from a long table. No letters",
@@ -60,7 +63,11 @@
    "refs": [
     "ananya",
     "raghu"
-   ]
+   ],
+   "looks": {
+    "ananya": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, small red bindi, plain white saree",
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, plain white kurta"
+   }
   },
   "7.4": {
    "prompt": "A bare grey prison cell, iron bars, a cold bulb, nobody inside, the door open. On the wall a big angry smear of dark red lipstick in the shape of a bridal mehndi hand, no letters; on the floor below a broken hand mirror and a crushed lipstick",
@@ -82,7 +89,10 @@
    "prompt": "A plain prison office, grey walls, steel cupboard, barred window. An Indian jailer in a khaki uniform and cap holds out one sheet of paper across the desk; Raghav in a black suit stares at it, frozen with shock. Exactly two people, no readable letters",
    "refs": [
     "raghu"
-   ]
+   ],
+   "looks": {
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+   }
   },
   "12.5": {
    "prompt": "A plain modern Indian hospital corridor at night, white tiles, tube lights, no palace arches. A closed door of an operation theatre with a glowing red lamp above it. On a steel bench in front Ananya sits bent forward in her red saree, pressing a simple black-bead mangalsutra in her fist against her lips, tears on her face. One person",
@@ -122,7 +132,10 @@
    "refs": [
     "raghu",
     "ananya"
-   ]
+   ],
+   "looks": {
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+   }
   },
   "15.4": {
    "prompt": "A modern glass boardroom on the fifty-fifth floor of a Mumbai office tower, skyline and sea behind the windows, no palace arches. On a large wall screen the face of Samar in a white suit, tired, speaking a confession into the camera; before it in the half dark the shocked faces of the people at the table, Ananya standing beside the screen with her arms folded. No letters",
@@ -136,7 +149,10 @@
    "refs": [
     "raghu",
     "tara"
-   ]
+   ],
+   "looks": {
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+   }
   },
   "15.7": {
    "prompt": "A modern glass boardroom high above Mumbai at dusk, one big leather chair standing empty and still turning beside an open window, white curtains blowing out into the wind, the city lights far below. No people",
@@ -189,19 +205,22 @@
    ]
   },
   "1.6": {
-   "prompt": "A dark radio studio at night. Exactly one person. Ishaan sits frozen at the microphone in close-up, eyes wet, black headphones on his ears, his lips slightly open as if he knows the tune he is hearing, one small red light glowing softly on the console, rain and yellow street lamps out of focus behind the window",
+   "prompt": "A dark radio studio at night. Exactly one person. Ishaan sits frozen at the microphone in close-up, one single pair of black headphones on his ears, his neck bare, eyes wet, his lips slightly open as if he knows the tune he is hearing, one small red light glowing softly on the console, rain and yellow street lamps behind the window",
    "refs": [
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
+   }
   },
   "2.2": {
-   "prompt": "Dusk inside a narrow old Lucknow house. Close-up of an old lime-washed wall under a window with a big yellow moon painted on its glass; a few lines of faded pencil handwriting too soft to read; Ishaan's fingers touch them, his face beside the wall in shock. No letters on the glass",
+   "prompt": "Dusk inside a narrow old Lucknow house. Exactly one person. Ishaan kneels at a bare old lime-washed wall below a window and lays his fingertips on it, his face close to the wall, shocked, eyes wide. On the wall only a few faint grey pencil scratches, too worn to read; the full moon shines through the clear window glass above him",
    "refs": [
     "ishaan"
    ]
   },
   "2.6": {
-   "prompt": "A small cafe table by a rainy window at dusk, close-up. One old faded cinema ticket stub, torn at the edge, lies next to a cup of tea still steaming, an empty chair on the other side; Ishaan's hand reaches for the ticket. Soft focus, no readable words",
+   "prompt": "A small round cafe table by a rainy window at dusk. Exactly one person. Ishaan sits alone and looks down with sad eyes at one old faded cinema ticket stub that lies on the table in front of him, his right hand flat beside it; a cup of tea steams, the chair on the other side is empty. No other hand, no other ticket, no readable words",
    "refs": [
     "ishaan"
    ]
@@ -213,52 +232,77 @@
    ]
   },
   "3.6": {
-   "prompt": "A hospital room, cold blue morning light. Exactly two people. Ishaan lies in the hospital bed with a white bandage around his head and a pale hospital gown, no jacket and no headphones, waking up in shock; beside him an Indian police inspector in khaki holds up a cut black brake cable. No signs, no letters",
+   "prompt": "A hospital room, cold blue morning light. Exactly two men who look nothing alike. Ishaan lies in the hospital bed with a white bandage around his head, waking up in shock. Beside the bed stands a heavy police inspector of 55 with a thick grey moustache, a khaki uniform, a brown leather belt and a khaki peaked cap, and holds up a cut black brake cable. No signs, no letters",
    "refs": [
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown"
+   }
   },
   "4.1": {
    "prompt": "A quiet hospital room at night, one soft lamp. Exactly two people. Naina, in a plain white nurse's uniform with her hair tied back and a surgical mask pulled down, gently sets the pillow behind the patient; Ishaan lies in bed in a pale hospital gown with a white bandage around his head, no jacket and no headphones, watching her curiously. No signs, no letters",
    "refs": [
     "naina",
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head",
+    "naina": "Naina, 29, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, plain white nurse's uniform"
+   }
   },
   "4.2": {
    "prompt": "Midnight in the hospital room, moonlight through the window. Exactly two people. Naina, in a white nurse's uniform, bends close over the bed and whispers with loving wet eyes; Ishaan, lying in a pale hospital gown with a bandaged head, no jacket and no headphones, has just opened his eyes wide in recognition. A full moon outside. No signs, no letters",
    "refs": [
     "naina",
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head",
+    "naina": "Naina, 29, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, plain white nurse's uniform"
+   }
   },
   "4.3": {
    "prompt": "Hospital room at night. Exactly two people. In front Naina, in a white nurse's uniform, runs out through the open door, looking back with tears on her face; behind her Ishaan, in a pale hospital gown with a bandaged head, no jacket, sits up in the bed and stretches out one hand to stop her. No other man, no signs",
    "refs": [
     "naina",
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head",
+    "naina": "Naina, 29, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, plain white nurse's uniform"
+   }
   },
   "4.4": {
    "prompt": "Hospital room in soft morning light. Exactly two people. Sudha, the grey-haired mother in a cotton saree, breaks down crying beside the bed, holding out an old wedding photograph with a trembling hand; Ishaan, in a pale hospital gown with a bandaged head, no jacket and no headphones, holds her other hand and stares at the photograph. No signs, no letters",
    "refs": [
     "maa",
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head"
+   }
   },
   "4.5": {
    "prompt": "Close-up of an old printed wedding photograph held in a man's two hands in warm morning light: a laughing Indian bride with kohl-lined eyes and a small black bindi in a red bridal saree, and Ishaan as the groom in a cream sherwani and turban. One teardrop has fallen on the corner of the photograph. White hospital bed sheet below. No letters",
    "refs": [
     "ishaan",
     "naina"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 28 here, Indian man, warm eyes, wavy black hair, light beard, cream sherwani and groom's turban",
+    "naina": "Naina, 26 here, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, red bridal saree"
+   }
   },
   "4.6": {
-   "prompt": "Dark hospital room at night. In front, out of focus, Kunal's hand with an expensive watch reaches quickly for his mobile phone glowing on the bedside table, its screen only a plain bright blur; behind, in sharp focus, Ishaan in a hospital gown with a bandaged head pretends to sleep, one eye open, watching the phone with fear. No letters",
+   "prompt": "Dark hospital room at night. In front Kunal's hand with an expensive watch reaches quickly for his mobile phone glowing on the bedside table, its screen only a plain bright blur; behind it Ishaan in a hospital gown with a bandaged head pretends to sleep, one eye open, watching the phone with fear. No letters",
    "refs": [
     "kunal",
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head"
+   }
   },
   "5.2": {
    "prompt": "Rainy night on an empty road, flashback. A dark car, its headlights blazing, has just rammed the side of a small white car, glass and rain flying through the air, tyre smoke, wet black road. No people visible, no signs, no number plates, no letters",
@@ -271,17 +315,20 @@
    ]
   },
   "5.6": {
-   "prompt": "Extreme close-up of a man's hand holding a mobile phone in a dark corridor. The phone screen shows one photograph: Naina in her mustard kurta sitting on a chair in a dark room, ropes around her arms, afraid. Behind the phone, out of focus, Ishaan's horrified face. No letters or words on the screen",
+   "prompt": "Extreme close-up of a man's hand holding a mobile phone in a dark corridor. The phone screen shows one photograph: Naina in her mustard kurta sitting on a chair in a dark room, ropes around her arms, afraid. Behind the phone Ishaan's horrified face. No letters or words on the screen",
    "refs": [
     "ishaan",
     "naina"
    ]
   },
   "6.1": {
-   "prompt": "A dark radio studio at night. Exactly one person. Ishaan leans in to a plain black studio microphone, headphones on his ears, taking a deep breath, eyes determined; a plain round red light burns on the wall behind him, rain on the window. No signs, no letters",
+   "prompt": "A dark radio studio at night. Exactly one person. Ishaan leans in to a plain black studio microphone, one single pair of black headphones on his ears, his neck bare, taking a deep breath, eyes determined; a plain round red light burns on the wall behind him, rain on the window. No signs, no letters",
    "refs": [
     "ishaan"
-   ]
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
+   }
   },
   "6.2": {
    "prompt": "A dark room at night, one bulb. Exactly one person. Kunal in his grey blazer laughs into a mobile phone, proud and careless; on the shelf behind him an old wooden radio glows with a small warm dial light. No television, no signs, no letters",
@@ -308,13 +355,16 @@
    ]
   },
   "9.5": {
-   "prompt": "A prison visiting room, cold light. Kunal, unshaven, in a plain white prison kurta, sits behind a thick glass pane with tears in his eyes and draws on the misted glass with one fingertip; a single letter R shows in the mist. On the near side, out of focus, the back of Ishaan's head. No blazer, no signs, no other letters",
+   "prompt": "A prison visiting room, cold light. Kunal, unshaven, in a plain white prison kurta, sits behind a thick glass pane with tears in his eyes and draws on the misted glass with one fingertip; a single letter R shows in the mist. On the near side the back of Ishaan's head. No blazer, no signs, no other letters",
    "refs": [
     "kunal"
-   ]
+   ],
+   "looks": {
+    "kunal": "Kunal, 33, Indian man, unshaven, plain white prison kurta"
+   }
   },
   "10.1": {
-   "prompt": "Early morning at a Lucknow newspaper stall, a pile of fresh folded newspapers in the seller's hands. The front page is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala, a cold smile. All print around the photograph is out of focus and cannot be read",
+   "prompt": "Early morning at a Lucknow newspaper stall, a pile of fresh folded newspapers in the seller's hands. The front page is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala, a cold smile. Around the photograph only thin grey lines instead of print",
    "refs": [
     "rai"
    ]
@@ -477,13 +527,13 @@
    "refs": []
   },
   "2.4": {
-   "prompt": "Inside an old wooden house at night, no sky and no hills visible. Exactly one person. Vikram stands close to an old plank door at the top of the stairs, holding one lit candle in his left hand, its flame the only light on his tense face, while his right hand turns an old brass key in a rusty iron padlock hanging on the door latch",
+   "prompt": "The dark top of an indoor wooden staircase in an old house at night, plank walls and a plank ceiling all around, no window. Exactly one person. Vikram stands close to an old closed plank door, one lit candle in his left hand, its flame the only light on his tense face, while his right hand turns an old brass key in a rusty iron padlock on the door latch",
    "refs": [
     "vikram"
    ]
   },
   "3.2": {
-   "prompt": "Night inside a small wooden attic room, sloping roof beams, an old cradle in the corner, several candles on the floor. Exactly two people. Vikram kneels on the wooden floor and cries, face in his hands; Meera in her cream kurta and maroon shawl stands before him, her hand on his shoulder, tears in her own eyes",
+   "prompt": "Night inside a small wooden attic room, sloping roof beams, an old cradle in the corner, several candles on the floor. Exactly two people. Vikram kneels on the wooden floor and cries, face in his hands; Meera in her cream kurta and maroon shawl bends over him, her hand on his shoulder, and weeps too: her face full of grief, tears on her cheeks, lips pressed together, no smile",
    "refs": [
     "vikram",
     "meera"
@@ -683,7 +733,7 @@
    ]
   },
   "13.4": {
-   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Close-up of Gauri, held from behind by the hands of two men, not struggling any more: she looks with fierce love and wet eyes at the soft white glow of her ghost mother Sharda in chains, out of focus in front of her",
+   "prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Close-up of Gauri, held from behind by the hands of two men, not struggling any more: she looks with fierce love and wet eyes at the soft white glow of her ghost mother Sharda in chains in front of her",
    "refs": [
     "gauri",
     "sharda"
@@ -759,7 +809,7 @@
    "refs": []
   },
   "17.7": {
-   "prompt": "Close-up of a big old brass temple bell. In its curved shining metal the reflection of Gauri's face is stretched and distorted: it laughs with golden eyes. In front, out of focus, the real Gauri from behind, still. No forest, no moon",
+   "prompt": "Close-up of a big old brass temple bell. In its curved shining metal the reflection of Gauri's face is stretched and distorted: it laughs with golden eyes. In front the real Gauri from behind, still. No forest, no moon",
    "refs": [
     "gauri"
    ]
@@ -860,7 +910,7 @@
    ]
   },
   "9.3": {
-   "prompt": "Close-up of one old faded colour family photograph lying on a dusty wooden floor. The photo shows exactly two people: a smiling young Indian father in his thirties and his small son of about five sitting on his shoulders. One corner of the photograph is dark and curled with a water stain, a few drops of water shining on it. No other person",
+   "prompt": "Close-up of one old faded photograph lying on a dusty wooden floor. In the photograph one Indian father in his thirties laughs and carries one little boy of five on his shoulders: one man and one child, two faces in all. One corner of the photograph is dark and curled with a water stain, a few drops of water shining on it",
    "refs": []
   },
   "12.5": {
@@ -878,7 +928,7 @@
    ]
   },
   "5.5": {
-   "prompt": "A single small torn sepia photograph pinned flat on a cracked mud wall, seen close by lamp light. The whole photograph is inside its own white border and shows Mohan, a young stone carver in an orange turban and white kurta, standing beside a stepwell. An old wrinkled woman's hand with silver bangles reaches in from the side and touches the edge of the photograph. Nothing else on the wall",
+   "prompt": "A single small torn, yellowed photograph pinned flat on a cracked mud wall, seen close by lamp light. In the photograph stands exactly one man, alone: Mohan, a young stone carver in an orange turban and white kurta, beside the steps of a stepwell. An old wrinkled woman's hand with silver bangles reaches in from the side and touches the edge of the photograph. Nothing else on the wall",
    "refs": [
     "mohan"
    ]
@@ -994,7 +1044,10 @@
    "prompt": "1897, sepia tones, inside a lamp-lit haveli. Close-up of Aarav's own face as a cruel Rajput lord, jewelled turban, gold embroidered sherwani, pearl necklaces, jaw clenched, eyes burning with rage; in an ornate mirror behind him the small reflection of a frightened young village woman in a red odhni. No modern clothes",
    "refs": [
     "aarav"
-   ]
+   ],
+   "looks": {
+    "aarav": "Aarav, 28, Indian man, light stubble, here a Rajput lord in a jewelled turban and gold embroidered sherwani"
+   }
   },
   "23.8": {
    "prompt": "Night, the burning gate of an old haveli, flames and embers behind. Exactly three people running towards the camera: in front Aarav in his black hoodie carries Kabir, unconscious, in glasses and a maroon shirt, over his shoulder; with his other hand he pulls Riya in her olive jacket along by the hand. Aarav is the one who carries",
@@ -1083,11 +1136,11 @@
    ]
   },
   "7.3": {
-   "prompt": "Close-up of an old open diary under a warm lamp at night, the paper yellow and worn; the lines of blue handwriting are blurred by age and fully unreadable, and one fresh tear drop has just fallen on the page and spreads the ink into a soft blue stain. A corner of a red woollen scarf at the edge. No readable letters",
+   "prompt": "Close-up of an old open diary under a warm lamp at night, the paper yellow and worn. One fresh tear drop has just fallen on the page and the ink around it has dissolved into a wide soft blue stain; the rest of the page is bare old paper with a few faint pale blue smears, no handwriting at all. A corner of a red woollen scarf at the edge",
    "refs": []
   },
   "9.2": {
-   "prompt": "Close-up of the back of an old folded hospital slip in a young woman's hands, warm lamp light, a small pressed dried marigold lying on it; the shaky pencil lines are faded and out of focus, fully unreadable. A red scarf and a khaki sleeve at the edge",
+   "prompt": "Close-up of the back of an old folded hospital slip in a young woman's hands, warm lamp light, a small pressed dried marigold lying on it; a few shaky pencil lines have faded to pale grey smears, no handwriting left. A red scarf and a khaki sleeve at the edge",
    "refs": []
   },
   "10.5": {
@@ -1109,7 +1162,7 @@
    "refs": []
   },
   "13.3": {
-   "prompt": "Extreme close-up of an old postcard held in a young woman's hands in khaki sleeves, a red woollen scarf behind it. On the card a few short lines of looping blue ink, soft and out of focus, fully unreadable, an Indian postage stamp and one round black postmark in the corner. Only the hands and the scarf, no face",
+   "prompt": "Extreme close-up of an old postcard held in a young woman's hands in khaki sleeves, a red woollen scarf behind it. On the card the blue ink has faded to a few pale smears, no handwriting left; an Indian postage stamp and one round black postmark in the corner. Only the hands and the scarf, no face",
    "refs": []
   },
   "13.4": {
@@ -1117,7 +1170,7 @@
    "refs": []
   },
   "2.8": {
-   "prompt": "An old yellowed letter lying flat under warm lamp light, photographed straight from above, every fibre of the paper tack sharp from corner to corner; the blue ink lines have run and faded so far that not one word can be read; in the middle one fresh clear tear drop, beside it a broken red wax seal. Nothing out of focus, no readable letters",
+   "prompt": "An old yellowed sheet of paper lying flat under warm lamp light, photographed straight from above, every fibre of the paper tack sharp from corner to corner. Water has washed the ink away: only pale blue stains and long soft smears are left where the lines were, no handwriting at all. In the middle one fresh clear tear drop, at the bottom a smear of dark red ink",
    "refs": []
   }
  }
