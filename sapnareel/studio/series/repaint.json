@@ -443,6 +443,26 @@
     "maa",
     "ishaan"
    ]
+  },
+  "7.7": {
+   "prompt": "Night at the door of a small warm flat, a lamp on the wall. Close to each other, Ishaan holds an old wedding photograph seen only from the back and looks up from it at Naina, hurt and full of questions; Naina in her mustard yellow kurta looks back at him, tears filling her kohl-lined eyes. Exactly two people",
+   "refs": [
+    "ishaan",
+    "naina"
+   ]
+  },
+  "8.4": {
+   "prompt": "Inside a small living room at night, plain wall behind, one table lamp. Ishaan and Naina sit at the two far ends of an old sofa, a wide empty gap between them, he stares at the floor, she wipes her tears with the end of her mustard yellow dupatta; a photograph lies face down on the cushion between them. Exactly two people, nobody looks at the camera",
+   "refs": [
+    "ishaan",
+    "naina"
+   ]
+  },
+  "11.2": {
+   "prompt": "A luxurious penthouse office at night, a wall of glass, the lights of Lucknow far below. Rajeev Rai, alone, silver hair, black bandhgala, stands before the glass with both arms spread wide as if the whole city belonged to him, and looks back over his shoulder with a cold proud smile. Exactly one person, no signs",
+   "refs": [
+    "rai"
+   ]
   }
  },
  "upar-wala-kamra": {
