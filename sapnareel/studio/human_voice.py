@@ -64,6 +64,9 @@ def load_ears():
     from transformers import pipeline
     asr = pipeline("automatic-speech-recognition", model="openai/whisper-large-v3-turbo", device=DEV,
                    dtype=torch.float16 if DEV == "cuda" else torch.float32)
+    # The story is written in Devanagari, so the listener writes in it too: "content" against कंटेंट counted as half a line wrong.
+    latin = [i for i in range(asr.tokenizer.vocab_size) if re.search("[A-Za-z]", asr.tokenizer.decode([i]))]
+    asr.hindi_only = list(asr.model.generation_config.suppress_tokens or []) + latin
     mos = torch.jit.load(hf_hub_download("balacoon/utmos", "utmos.jit"), map_location="cpu").eval()
     for m in [mos] + list(mos.modules()):  # traced on a graphics card: point it at the processor
         for name in m._c._method_names():
@@ -132,7 +135,7 @@ def apart(said, heard):
 def judge(a, text, ears):
     asr, mos = ears
     x = torchaudio.functional.resample(torch.from_numpy(a), SR, 16000)
-    heard = asr({"raw": x.numpy(), "sampling_rate": 16000}, generate_kwargs={"language": "hi", "task": "transcribe"})["text"]
+    heard = asr({"raw": x.numpy(), "sampling_rate": 16000}, generate_kwargs={"language": "hi", "task": "transcribe", "suppress_tokens": asr.hindi_only})["text"]
     y = x / x.abs().max().clamp(min=1e-4) * 0.7
     with torch.inference_mode():
         nat = float(mos((y * 32767).to(torch.int16)[None]).reshape(-1)[0])
