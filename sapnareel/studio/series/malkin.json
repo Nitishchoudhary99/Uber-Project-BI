@@ -143,13 +143,14 @@
     },
     {
      "narration": "पर अनन्या को कुछ पता नहीं था। वो हर सुबह उसके लिए चाय रखती, बिना कुछ बोले। और रघु हर सुबह मुस्कुराता, जैसे उसे दुनिया का सबसे बड़ा तोहफ़ा मिला हो।",
-     "image_prompt": "morning light in a tiny servant quarter kitchen, the young woman placing a cup of chai on a shelf without looking, the man smiling softly behind her",
+     "image_prompt": "Early morning in a tiny plain servant quarter kitchen, soft window light, steel utensils on a shelf. Exactly two people. Ananya in front sets a steel cup of chai on the shelf, her face turned away. A few steps behind her Raghav, the only man in the picture, stands in the doorway in his plain white shirt with a soft grateful smile. There is no second man and no one else",
      "camera": "pan-right",
      "refs": [
       "ananya",
       "raghu"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "morning light in a tiny servant quarter kitchen, the young woman placing a cup of chai on a shelf without looking, the man smiling softly behind her"
     },
     {
      "narration": "उस शाम ज़ोर की बारिश हुई। अनन्या छत पर कपड़े उतारने गई, और फिसल गई। रघु ने उसे थाम लिया। बारिश में भीगी दो साँसें, बस एक पल को रुक गईं।",
@@ -186,13 +187,14 @@
     },
     {
      "narration": "रात को अनन्या ने रघु की कमीज़ धोने को उठाई। जेब से एक काला कार्ड गिरा। उस पर सुनहरे अक्षरों में लिखा था, सिंघानिया ग्रुप, चेयरमैन।",
-     "image_prompt": "close-up of a woman's hand holding a matte black metal card with gold lettering that fell from a white shirt pocket, dim lamp light, shocked eyes reflected",
+     "image_prompt": "Night in a small servant quarter room, dim lamp light. Exactly one person. Ananya, alone, sits on the floor beside a bucket of washing with a man's white shirt across her lap; in her own right hand, with her own bangles on the wrist, she holds up a small plain matte black metal card with a thin gold border and no letters on it, and stares at it with shocked wide eyes. No other hand or person in the picture",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "motion": "The woman's trembling hand slowly turns the black card with gold letters, the lamp light glinting on it, her shocked eyes in the background"
+     "motion": "The woman's trembling hand slowly turns the black card with gold letters, the lamp light glinting on it, her shocked eyes in the background",
+     "image_prompt_first": "close-up of a woman's hand holding a matte black metal card with gold lettering that fell from a white shirt pocket, dim lamp light, shocked eyes reflected"
     }
    ]
   },

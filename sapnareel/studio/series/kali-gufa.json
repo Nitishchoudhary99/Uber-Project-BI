@@ -207,7 +207,7 @@
     },
     {
      "narration": "उस दोपहर मुन्नी बहुत चुप थी। उसने धीरे से बताया, 'जंगल वाली अम्मा सपने में आती हैं। कहती हैं, मुन्नी, अमावस से पहले गाँव छोड़ दे।'",
-     "image_prompt": "The scene should show: the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling beside her to listen, foggy pine trees behind. Make sure the little girl is alone on the steps and the teacher is kneeling beside her, not sitting next to her.",
+     "image_prompt": "Quiet foggy afternoon on the stone steps of a small hill school, deodar trees behind. Exactly two people. Munni, a small girl of seven with messy hair, a red woollen ribbon and a big green sweater, a child half the size of the adult, sits hugging her knees and whispers with frightened eyes; Gauri, the grown teacher in a maroon kurta and grey shawl, kneels beside her and listens",
      "camera": "push-in",
      "refs": [
       "munni",
@@ -218,12 +218,12 @@
     },
     {
      "narration": "अगली सुबह गौरी ने क्लास का दरवाज़ा खोला, और उसकी साँस रुक गई। ब्लैकबोर्ड पर गीली मिट्टी से लिखा था, 'मुन्नी'। और उसके नीचे देवदार की एक सूखी टहनी रखी थी।",
-     "image_prompt": "a village classroom blackboard with a child's name written in wet dark mud, a dry deodar twig below it, the teacher frozen at the door",
+     "image_prompt": "Inside a small village classroom at cold blue dawn, wooden benches. A black slate blackboard fills the wall, smeared with thick wet brown mud drawn by a small finger into rough streaks and tiny handprints, mud still dripping, no readable letters; a single dry deodar twig lies on the ledge below it. Gauri stands frozen at the open classroom door, her hand over her mouth, looking at the blackboard. Exactly one person",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a village classroom blackboard with a child's name written in wet dark mud, a dry deodar twig below it, the teacher frozen at the door"
     }
    ]
   },
@@ -258,7 +258,7 @@
     },
     {
      "narration": "अचानक अंधेरे से दो ठंडे हाथ निकले और गौरी की कलाई जकड़ ली। वो चीखी। कोई उसे गुफा के और अंदर खींच रहा था।",
-     "image_prompt": "Pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror. Show only one woman in the scene with no additional hands visible.",
+     "image_prompt": "Inside a pitch dark cave. Gauri, in her maroon kurta and grey shawl, screams and pulls back with all her strength: two deathly pale grey hands reach out of the blackness and grip both her wrists tightly, no body visible behind them. Her lantern has fallen on its side on the wet rock and lights the scene from below. One woman only",
      "camera": "push-in",
      "refs": [
       "gauri"

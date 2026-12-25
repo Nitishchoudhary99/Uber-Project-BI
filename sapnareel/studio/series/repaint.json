@@ -7,19 +7,6 @@
     "raghu"
    ]
   },
-  "2.2": {
-   "prompt": "Early morning in a tiny plain servant quarter kitchen, soft window light, steel utensils on a shelf. Exactly two people. Ananya in front sets a steel cup of chai on the shelf, her face turned away. A few steps behind her Raghav, the only man in the picture, stands in the doorway in his plain white shirt with a soft grateful smile. There is no second man and no one else",
-   "refs": [
-    "ananya",
-    "raghu"
-   ]
-  },
-  "2.6": {
-   "prompt": "Night in a small servant quarter room, dim lamp light. Exactly one person. Ananya, alone, sits on the floor beside a bucket of washing with a man's white shirt across her lap; in her own right hand, with her own bangles on the wrist, she holds up a small plain matte black metal card with a thin gold border and no letters on it, and stares at it with shocked wide eyes. No other hand or person in the picture",
-   "refs": [
-    "ananya"
-   ]
-  },
   "3.2": {
    "prompt": "The bright marble lobby of a five-star palace hotel. Raghav, in his plain white shirt, stands straight and calm in the middle, head up. Next to him one hotel manager in a black suit and black shoes folds his hands in a namaste and bows his head to him with great respect. Far behind them at the glass entrance Ananya in her red saree stares, confused. Two men and one woman, three people in all",
    "refs": [
@@ -516,16 +503,6 @@
   }
  },
  "upar-wala-kamra": {
-  "1.5": {
-   "prompt": "Inside an old wooden Himachali house at night, no sky and no hills visible. Exactly one person. Vikram stands at the foot of a narrow indoor wooden staircase that climbs into darkness, one hand on the banister, his head tilted, listening, cold blue moonlight falling from a small window across the old wooden walls, uneasy mood",
-   "refs": [
-    "vikram"
-   ]
-  },
-  "1.6": {
-   "prompt": "Inside an old wooden house at midnight, no sky, no trees, no stone. Seen from below, a narrow indoor wooden staircase leads up to a single closed old plank door; a thin line of warm yellow light glows only through the gap under the door and spills over the top step, everything else in deep shadow, silent and eerie, nobody in the picture",
-   "refs": []
-  },
   "2.4": {
    "prompt": "The dark top of an indoor wooden staircase in an old house at night, plank walls and a plank ceiling all around, no window. Exactly one person. Vikram stands close to an old closed plank door, one lit candle in his left hand, its flame the only light on his tense face, while his right hand turns an old brass key in a rusty iron padlock on the door latch",
    "refs": [
@@ -567,25 +544,6 @@
   }
  },
  "kali-gufa": {
-  "2.6": {
-   "prompt": "Inside a small village classroom at cold blue dawn, wooden benches. A black slate blackboard fills the wall, smeared with thick wet brown mud drawn by a small finger into rough streaks and tiny handprints, mud still dripping, no readable letters; a single dry deodar twig lies on the ledge below it. Gauri stands frozen at the open classroom door, her hand over her mouth, looking at the blackboard. Exactly one person",
-   "refs": [
-    "gauri"
-   ]
-  },
-  "2.5": {
-   "prompt": "Quiet foggy afternoon on the stone steps of a small hill school, deodar trees behind. Exactly two people. Munni, a small girl of seven with messy hair, a red woollen ribbon and a big green sweater, a child half the size of the adult, sits hugging her knees and whispers with frightened eyes; Gauri, the grown teacher in a maroon kurta and grey shawl, kneels beside her and listens",
-   "refs": [
-    "munni",
-    "gauri"
-   ]
-  },
-  "3.3": {
-   "prompt": "Inside a pitch dark cave. Gauri, in her maroon kurta and grey shawl, screams and pulls back with all her strength: two deathly pale grey hands reach out of the blackness and grip both her wrists tightly, no body visible behind them. Her lantern has fallen on its side on the wet rock and lights the scene from below. One woman only",
-   "refs": [
-    "gauri"
-   ]
-  },
   "5.1": {
    "prompt": "Midnight outside a black cave mouth in a foggy deodar forest, burning torches in the hands of village men in the background. In front the village head Gajendra, grey beard, black cap and brown waistcoat, leads one small girl of seven by the wrist towards the cave: Munni, dressed like a little bride in red clothes with a red ribbon, looking back in fear. Only one child in the picture",
    "refs": [
@@ -873,29 +831,6 @@
   }
  },
  "109vi-seedhi": {
-  "3.3": {
-   "prompt": "Close-up low on the floor of an old rest house room by candlelight. Exactly one person. Kabir sits on the edge of a cot, bent forward, pulling up one trouser leg with both hands; on his bare ankle are clear dark blue bruises in the shape of five long fingers that gripped it. His frightened bearded face with glasses is above, looking down at the ankle",
-   "refs": [
-    "kabir"
-   ]
-  },
-  "4.7": {
-   "prompt": "One single continuous photograph, not a split screen and not a collage. Night at the stone rim of the stepwell. Aarav in front shouts in anger with one arm thrown out at a silent line of Rajasthani villagers in turbans holding flaming torches; Riya stands close behind him, crying, one hand on his arm. All in the same place in the same picture",
-   "refs": [
-    "aarav",
-    "riya"
-   ]
-  },
-  "6.8": {
-   "prompt": "Extreme close-up of Kabir's face filling the frame, grainy night vision horror film look. Exactly one person. His glasses are gone, both eyes are completely white with no iris and no pupil, his soaked black hair sticks to his forehead, water runs down his grey pale skin and beard, and his mouth is stretched in a much too wide, unnatural smile",
-   "refs": [
-    "kabir"
-   ]
-  },
-  "7.5": {
-   "prompt": "Underwater close-up of one ancient carved sandstone step in murky green water, a worn carved lotus border around it, soft green algae along the edges, a weak beam of light from above, floating particles. Chiselled deep into the middle of the stone are only the three large digits \"109\", old and worn; no other letters or words",
-   "refs": []
-  },
   "8.7": {
    "prompt": "A dark corridor of a ruined Rajput haveli at night. Exactly one living person. Aarav pulls a dusty white sheet off a huge gold-framed old oil painting on the wall, dust bursting in the torch light; in the painting only the shoulders of a Rajput lord in a maroon jewelled turban and a curled moustache are uncovered so far",
    "refs": [
@@ -1110,31 +1045,6 @@
   }
  },
  "aakhri-chitthi": {
-  "4.5": {
-   "prompt": "Close-up on a wooden post office table under a warm lamp: a young woman's hands with a thin silver ring hold one old yellowed Indian envelope marked with a single thick red ink stripe and a dark round postmark, a red scarf edge at her wrist; other old letters are fanned out below, their handwriting soft and out of focus. No readable words anywhere",
-   "refs": []
-  },
-  "5.8": {
-   "prompt": "Inside a dim old post office at evening. Exactly two people. Mahendra Rawat, a heavy Indian politician of 66 with a grey moustache, white kurta and saffron-white stole, rests a heavy hand with gold rings on the shoulder of the thin balding postmaster kaka in a brown sweater, smiling like a threat; kaka looks down, afraid. Plain walls, no signboard, no letters",
-   "refs": [
-    "mahendra",
-    "kaka"
-   ]
-  },
-  "6.3": {
-   "prompt": "Night at the door of a small cottage, warm lamp light. Exactly two people. In front Shanti, 60, silver hair in a bun, reading glasses, pale yellow saree, pushes a box of sweets back with a steady hand, her eyes fierce. Behind the box Mahendra Rawat, 66, heavy built, grey moustache, white kurta and saffron-white stole, his smile dying on his face",
-   "refs": [
-    "shanti",
-    "mahendra"
-   ]
-  },
-  "6.6": {
-   "prompt": "Inside the old post office in the morning. Exactly two people. The thin balding postmaster kaka in a brown sweater turns his face away in shame, a small folded bundle of purple Indian rupee notes peeking out of his sweater pocket; Meera, with her long black braid, khaki postal jacket and red scarf, has just noticed the bundle and looks at him, hurt. No dollars, nothing in his hands",
-   "refs": [
-    "kaka",
-    "meera"
-   ]
-  },
   "7.3": {
    "prompt": "Close-up of an old open diary under a warm lamp at night, the paper yellow and worn. One fresh tear drop has just fallen on the page and the ink around it has dissolved into a wide soft blue stain; the rest of the page is bare old paper with a few faint pale blue smears, no handwriting at all. A corner of a red woollen scarf at the edge",
    "refs": []

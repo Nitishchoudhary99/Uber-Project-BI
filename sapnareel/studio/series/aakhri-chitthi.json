@@ -364,9 +364,11 @@
     },
     {
      "narration": "उसने चिट्ठियाँ एक एक करके देखीं। एक पर लिखा था, ज़रूरी, थाना रानीखेत, इंस्पेक्टर साहब के नाम। लिफ़ाफ़ा अब भी बंद था।",
-     "image_prompt": "a woman's hands holding an old envelope marked urgent in red ink addressed to a police station, other old letters fanned out on the table, lamp light",
+     "image_prompt": "Close-up on a wooden post office table under a warm lamp: a young woman's hands with a thin silver ring hold one old yellowed Indian envelope marked with a single thick red ink stripe and a dark round postmark, a red scarf edge at her wrist; other old letters are fanned out below, their handwriting soft and out of focus. No readable words anywhere",
      "camera": "push-in",
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman's hands holding an old envelope marked urgent in red ink addressed to a police station, other old letters fanned out on the table, lamp light",
+     "refs": []
     },
     {
      "narration": "मीरा ने वो चिट्ठी खोलने के लिए उँगली लगाई ही थी, कि बाहर से किसी गाड़ी की तेज़ रोशनी खिड़की पर पड़ी। और फिर बुझ गई।",
@@ -469,7 +471,7 @@
     },
     {
      "narration": "महेंद्र रावत सीधा डाकघर पहुँचा। पोस्टमास्टर काका के कंधे पर हाथ रखा, और मुस्कुराकर पूछा, सुना है, कोई पुराना थैला मिला है?",
-     "image_prompt": "Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) standing inside the small old post office with his heavy hand on the shoulder of the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face), smiling coldly, the postmaster sweating with fear",
+     "image_prompt": "Inside a dim old post office at evening. Exactly two people. Mahendra Rawat, a heavy Indian politician of 66 with a grey moustache, white kurta and saffron-white stole, rests a heavy hand with gold rings on the shoulder of the thin balding postmaster kaka in a brown sweater, smiling like a threat; kaka looks down, afraid. Plain walls, no signboard, no letters",
      "camera": "push-in",
      "refs": [
       "mahendra",
@@ -477,7 +479,7 @@
      ],
      "mood": "dar",
      "motion": "The heavy man slowly tightens his hand on the frightened postmaster's shoulder and leans closer with a cold smile",
-     "qc_ok": true
+     "image_prompt_first": "Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) standing inside the small old post office with his heavy hand on the shoulder of the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face), smiling coldly, the postmaster sweating with fear"
     }
    ]
   },
@@ -507,13 +509,15 @@
     },
     {
      "narration": "शांति जी ने मिठाई का डिब्बा वापस थमा दिया। बोलीं, भोला को भी कभी घर लौटना था, भैया। महेंद्र की मुस्कान ग़ायब हो गई।",
-     "image_prompt": "close-up of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) pushing back the sweet box with steady hands, her eyes fierce, the man's smile fading in the background",
+     "image_prompt": "Night at the door of a small cottage, warm lamp light. Exactly two people. In front Shanti, 60, silver hair in a bun, reading glasses, pale yellow saree, pushes a box of sweets back with a steady hand, her eyes fierce. Behind the box Mahendra Rawat, 66, heavy built, grey moustache, white kurta and saffron-white stole, his smile dying on his face",
      "camera": "push-in",
      "refs": [
-      "shanti"
+      "shanti",
+      "mahendra"
      ],
      "mood": "gussa",
-     "motion": "The old woman firmly pushes the sweet box back into the man's hands while his smile slowly fades into anger"
+     "motion": "The old woman firmly pushes the sweet box back into the man's hands while his smile slowly fades into anger",
+     "image_prompt_first": "close-up of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) pushing back the sweet box with steady hands, her eyes fierce, the man's smile fading in the background"
     },
     {
      "narration": "जाते जाते महेंद्र ने धीरे से कहा, उस डाकिया लड़की को समझा देना। पहाड़ों में रास्ते बहुत फिसलन भरे होते हैं।",
@@ -535,13 +539,14 @@
     },
     {
      "narration": "पोस्टमास्टर काका नज़रें चुरा रहे थे। मीरा ने उनकी आँखों में देखा, और समझ गई। काका की जेब से नोटों की एक गड्डी झाँक रही थी।",
-     "image_prompt": "the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face) avoiding eye contact, a bundle of cash notes peeking out of his sweater pocket, Meera (26, long black braid, khaki postal jacket, red woollen scarf) staring at him in disbelief",
+     "image_prompt": "Inside the old post office in the morning. Exactly two people. The thin balding postmaster kaka in a brown sweater turns his face away in shame, a small folded bundle of purple Indian rupee notes peeking out of his sweater pocket; Meera, with her long black braid, khaki postal jacket and red scarf, has just noticed the bundle and looks at him, hurt. No dollars, nothing in his hands",
      "camera": "push-in",
      "refs": [
       "kaka",
       "meera"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face) avoiding eye contact, a bundle of cash notes peeking out of his sweater pocket, Meera (26, long black braid, khaki postal jacket, red woollen scarf) staring at him in disbelief"
     },
     {
      "narration": "काका रो पड़े। बोले, बिटिया, मेरी बेटी की शादी है। उन्होंने कहा, चिट्ठियाँ दे दो, वरना। मुझे माफ़ कर दो।",

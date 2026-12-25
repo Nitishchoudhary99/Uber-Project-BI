@@ -117,7 +117,7 @@
     },
     {
      "narration": "विक्रम ने कान लगाए। सिर्फ़ हवा थी, और लकड़ी की छत की चरमराहट। 'मम्मा अब नहीं हैं, बेटा। चलो, सो जाओ।'",
-     "image_prompt": "Vikram listening intently near a wooden staircase leading up into darkness, shadows, cold blue moonlight",
+     "image_prompt": "Inside an old wooden Himachali house at night, no sky and no hills visible. Exactly one person. Vikram stands at the foot of a narrow indoor wooden staircase that climbs into darkness, one hand on the banister, his head tilted, listening, cold blue moonlight falling from a small window across the old wooden walls, uneasy mood",
      "camera": "tilt-up",
      "refs": [
       "vikram"
@@ -125,15 +125,18 @@
      "who": "vikram",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Vikram listening intently near a wooden staircase leading up into darkness, shadows, cold blue moonlight"
     },
     {
      "narration": "पर आधी रात को, ऊपर वाले कमरे के दरवाज़े के नीचे से एक पीली रोशनी झाँक रही थी। और कोई बहुत धीरे से, वही पुरानी लोरी गुनगुना रहा था।",
-     "image_prompt": "a closed old wooden door at the top of narrow stairs, warm yellow light glowing through the gap under it, darkness around",
+     "image_prompt": "Inside an old wooden house at midnight, no sky, no trees, no stone. Seen from below, a narrow indoor wooden staircase leads up to a single closed old plank door; a thin line of warm yellow light glows only through the gap under the door and spills over the top step, everything else in deep shadow, silent and eerie, nobody in the picture",
      "camera": "push-in",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "a closed old wooden door at the top of narrow stairs, warm yellow light glowing through the gap under it, darkness around",
+     "refs": []
     }
    ],
    "music": "slow mysterious film score, soft felt piano, gentle cello, light wind chimes, misty hill station night, curious and calm, no drums"

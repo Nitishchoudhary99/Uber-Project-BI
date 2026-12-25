@@ -378,7 +378,7 @@
     },
     {
      "narration": "कबीर ज़बरदस्ती हँसा, 'ये तो मिलियन व्यूज़ वाला शॉट है!' फिर उसने अपना टख़ना देखा। वहाँ उँगलियों के नीले निशान थे।",
-     "image_prompt": "Close-up of Kabir pulling up his jeans to reveal dark blue finger-shaped bruises around his ankle, candlelight, his nervous face",
+     "image_prompt": "Close-up low on the floor of an old rest house room by candlelight. Exactly one person. Kabir sits on the edge of a cot, bent forward, pulling up one trouser leg with both hands; on his bare ankle are clear dark blue bruises in the shape of five long fingers that gripped it. His frightened bearded face with glasses is above, looking down at the ankle",
      "camera": "pan-right",
      "refs": [
       "kabir"
@@ -386,7 +386,8 @@
      "fx": [
       "flicker"
      ],
-     "who": "kabir"
+     "who": "kabir",
+     "image_prompt_first": "Close-up of Kabir pulling up his jeans to reveal dark blue finger-shaped bruises around his ankle, candlelight, his nervous face"
     },
     {
      "narration": "रात के तीन बजकर सात मिनट। रिया की नींद खुली। गलियारे में कोई चल रहा था। छन्न... छन्न... छन्न।",
@@ -513,7 +514,7 @@
     },
     {
      "narration": "रिया रो रही थी। आरव ग़ुस्से में चिल्लाया, 'आख़िर वो है कौन? चाहती क्या है?' भीड़ में सन्नाटा छा गया।",
-     "image_prompt": "Riya crying, Aarav shouting angrily at a silent crowd of villagers holding torches at the stepwell rim at night",
+     "image_prompt": "One single continuous photograph, not a split screen and not a collage. Night at the stone rim of the stepwell. Aarav in front shouts in anger with one arm thrown out at a silent line of Rajasthani villagers in turbans holding flaming torches; Riya stands close behind him, crying, one hand on his arm. All in the same place in the same picture",
      "camera": "pan-right",
      "refs": [
       "aarav",
@@ -522,7 +523,8 @@
      "fx": [
       "embers"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "image_prompt_first": "Riya crying, Aarav shouting angrily at a silent crowd of villagers holding torches at the stepwell rim at night"
     },
     {
      "narration": "भीड़ को चीरती हुई केसर दादी आगे आई। 'वो तेरे लिए आई है, आरव। उस लड़के को तो उसने बस चारा बनाया है।'",
@@ -720,7 +722,7 @@
     },
     {
      "narration": "उसकी आँखें पूरी सफ़ेद थीं। और उसके होंठों पर एक मुस्कान थी, जो कबीर की नहीं थी।",
-     "image_prompt": "Extreme close-up of Kabir's face with completely white eyes and an unnatural creepy smile, wet hair, grainy horror film look",
+     "image_prompt": "Extreme close-up of Kabir's face filling the frame, grainy night vision horror film look. Exactly one person. His glasses are gone, both eyes are completely white with no iris and no pupil, his soaked black hair sticks to his forehead, water runs down his grey pale skin and beard, and his mouth is stretched in a much too wide, unnatural smile",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -728,7 +730,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "His white eyes stare into the lens as the smile slowly widens"
+     "motion": "His white eyes stare into the lens as the smile slowly widens",
+     "image_prompt_first": "Extreme close-up of Kabir's face with completely white eyes and an unnatural creepy smile, wet hair, grainy horror film look"
     }
    ]
   },
@@ -780,11 +783,13 @@
     },
     {
      "narration": "एक सीढ़ी पर कुछ खुदा हुआ था। रिया ने ज़ूम किया। पुरानी लिखावट में, पत्थर पर — एक सौ नौ।",
-     "image_prompt": "Underwater close-up of an ancient carved stone step with an old engraved inscription, algae around it, murky green light",
+     "image_prompt": "Underwater close-up of one ancient carved sandstone step in murky green water, a worn carved lotus border around it, soft green algae along the edges, a weak beam of light from above, floating particles. Chiselled deep into the middle of the stone are only the three large digits \"109\", old and worn; no other letters or words",
      "camera": "zoom-in",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Underwater close-up of an ancient carved stone step with an old engraved inscription, algae around it, murky green light",
+     "refs": []
     },
     {
      "narration": "उसके नीचे एक पत्थर का दरवाज़ा था, चूने से बंद। और उस पर हाथों के निशान थे। छोटे, नाज़ुक हाथ। सैकड़ों बार। जैसे किसी ने तीन दिन तक वो दरवाज़ा पीटा हो।",
