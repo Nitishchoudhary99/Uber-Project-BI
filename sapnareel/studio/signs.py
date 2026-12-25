@@ -8,7 +8,8 @@ Letters are found by RapidOCR (Apache-2.0), at normal size and enlarged. The hol
 Pictures waiting in series/repaint.json are left alone: they get a new picture. The old picture is kept in
 .state/old-pictures, and qc_ok is taken away, so the normal check judges the changed picture like a new one.
 Needs: pip install rapidocr-onnxruntime. Letters that belong to the story (a note, a ticket) stay: --skip 9.2,12.4 leaves the
-picture alone, --lit 14.7,15.1 takes only glowing red signs out of it.
+picture alone, --lit 14.7,15.1 takes only glowing red signs out of it. A sign the reader misses is named by hand, in
+thousandths of the picture: --box 3.2:640:285:780:325,16.6:770:845:955:965 (only these places are painted over then).
 """
 import json
 import os
@@ -103,21 +104,45 @@ def erase(img, mask):
     return img
 
 
+def keep(img, pic, name, old, file, e, s):
+    if not os.path.exists(os.path.join(old, f"{name}.jpg")):
+        shutil.copy(pic, os.path.join(old, f"{name}.jpg"))
+    cv2.imwrite(pic, img, [1, 95])
+    for f in (f"{name}.jpg", f"{name}.hd.jpg", f"{name}.depth.npy"):  # made again from the new picture
+        if os.path.exists(os.path.join(STATE, f)):
+            os.remove(os.path.join(STATE, f))
+    series = json.load(open(file))
+    series["episodes"][e - 1]["scenes"][s - 1].pop("qc_ok", None)
+    json.dump(series, open(file, "w"), ensure_ascii=False, indent=1)
+
+
 def main():
     file, (a, _, b) = sys.argv[1], sys.argv[2].partition("-")
     slug = os.path.basename(file).replace(".json", "")
     skip = set(sys.argv[sys.argv.index("--skip") + 1].split(",")) if "--skip" in sys.argv else set()
     skip |= set(json.load(open(os.path.join(HERE, "series", "repaint.json"))).get(slug, {}))
     red = set(sys.argv[sys.argv.index("--lit") + 1].split(",")) if "--lit" in sys.argv else set()
-    ocr = RapidOCR(intra_op_num_threads=THREADS, inter_op_num_threads=1)
+    box = {}
+    for b1 in sys.argv[sys.argv.index("--box") + 1].split(",") if "--box" in sys.argv else []:
+        k, *at = b1.split(":")
+        box.setdefault(k, []).append([int(v) / 1000 for v in at])
+    ocr = None if box else RapidOCR(intra_op_num_threads=THREADS, inter_op_num_threads=1)
     old = os.path.join(STATE, "old-pictures")
     os.makedirs(old, exist_ok=True)
     for e in range(int(a), int(b or a) + 1):
         for s in range(1, len(json.load(open(file))["episodes"][e - 1]["scenes"]) + 1):
             pic, name = os.path.join(HERE, "series", f"{slug}-pictures", f"e{e}-s{s}.jpg"), f"{slug}-e{e}-s{s}"
-            if f"{e}.{s}" in skip or not os.path.exists(pic):
+            if f"{e}.{s}" in skip or not os.path.exists(pic) or (box and f"{e}.{s}" not in box):
                 continue
             img = cv2.imread(pic)
+            if box:
+                h, w = img.shape[:2]
+                m = np.zeros((h, w), np.uint8)
+                for x0, y0, x1, y1 in box[f"{e}.{s}"]:
+                    m[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 255
+                print(f"{e}.{s} painted over by hand", flush=True)
+                keep(erase(img, m), pic, name, old, file, e, s)
+                continue
             read = lambda i: [f for f in letters(ocr, i) if f"{e}.{s}" not in red or lit(i, f)]
             found = read(img)
             if not found:
@@ -132,15 +157,7 @@ def main():
                     break
             if found:
                 print(f"{e}.{s} still says", [f[0] for f in found], flush=True)
-            if not os.path.exists(os.path.join(old, f"{name}.jpg")):
-                shutil.copy(pic, os.path.join(old, f"{name}.jpg"))
-            cv2.imwrite(pic, img, [1, 95])
-            for f in (f"{name}.jpg", f"{name}.hd.jpg", f"{name}.depth.npy"):  # made again from the new picture
-                if os.path.exists(os.path.join(STATE, f)):
-                    os.remove(os.path.join(STATE, f))
-            series = json.load(open(file))
-            series["episodes"][e - 1]["scenes"][s - 1].pop("qc_ok", None)
-            json.dump(series, open(file, "w"), ensure_ascii=False, indent=1)
+            keep(img, pic, name, old, file, e, s)
 
 
 if __name__ == "__main__":
