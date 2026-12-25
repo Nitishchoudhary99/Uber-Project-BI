@@ -90,6 +90,8 @@ class Particles:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--image", required=True)
+    ap.add_argument("--graded", help="the same picture in the series' colours: this one is filmed, --image gives the depth")
+    ap.add_argument("--vignette", action="store_true", help="darker towards the corners (like ffmpeg's vignette=PI/5)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--seconds", type=float, required=True)
     ap.add_argument("--camera", default="zoom-in")
@@ -107,6 +109,8 @@ def main():
     depth = depth_map(img, a.depth_model, os.path.splitext(a.image)[0].removesuffix(".hd") + ".depth.npy")
     if depth.shape != img.shape[:2]:
         depth = cv2.resize(depth, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_LINEAR)
+    if a.graded:
+        img = cv2.imread(a.graded, cv2.IMREAD_COLOR)[:, (w0 - cw) // 2:(w0 - cw) // 2 + cw]
     src = img.astype(np.float32)
     h, w = src.shape[:2]
     depth = cv2.GaussianBlur(depth.astype(np.float32), (0, 0), max(2.0, depth.shape[1] / 90))  # soft depth edges: no tearing
@@ -131,6 +135,10 @@ def main():
     # Behind the title the picture stays sharp (a blurred one looked like a bad video): only a soft dark band for the words.
     band = np.exp(-(((np.arange(H, dtype=np.float32) + 0.5) / H - 0.55) / 0.17) ** 4)
     shade = (0.86 - 0.50 * band)[:, None, None]
+    corners = None
+    if a.vignette:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        corners = cv2.merge([np.cos(math.pi / 5 * np.hypot(xx - W / 2, yy - H / 2) / math.hypot(W / 2, H / 2)) ** 4] * 3)
     cam = a.camera
     for i in range(n):
         t = i / FPS
@@ -174,6 +182,8 @@ def main():
             frame = frame + 255 * embers.draw(t)
         if a.dim:
             frame = frame * shade
+        if corners is not None:
+            frame = cv2.multiply(frame.astype(np.float32, copy=False), corners)
         enc.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
     enc.stdin.close()
     if enc.wait() != 0:

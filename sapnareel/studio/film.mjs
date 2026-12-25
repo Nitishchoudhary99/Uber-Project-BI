@@ -229,12 +229,20 @@ function sharpen(files) {
   if (todo.length) execFileSync("python3", [path.join(HERE, "sharpen.py"), "--model", SHARP, "--light", LIGHT, ...todo.map((f) => `${f}=${hd(f)}`)], { stdio: ["ignore", "inherit", "inherit"] });
 }
 
+// The series' colours and the darker corners go into each scene's clip: the colours once into the still picture (colour
+// balance frame by frame took half of the final pass), the corners in motion.py.
+const GRADE = series.grade || "eq=contrast=1.05:saturation=1.05";
+const VIGNETTE = "vignette=PI/5";
+
 function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
   sharpen([image]);
   image = hd(image);
   if (!FLAT) {
-    execFileSync("python3", [path.join(HERE, "motion.py"), "--image", image, "--out", out, "--seconds", seconds.toFixed(3),
+    const graded = out.replace(/\.mp4$/, "-g.png");
+    ff("-i", image, "-vf", `scale=out_range=tv,format=yuv444p,${GRADE},format=bgr24`, "-frames:v", "1", graded);
+    execFileSync("python3", [path.join(HERE, "motion.py"), "--image", image, "--graded", graded, "--vignette", "--out", out, "--seconds", seconds.toFixed(3),
       "--camera", camera, "--fx", fx.join(","), "--depth-model", DEPTH, ...(dim ? ["--dim"] : [])], { stdio: ["ignore", "inherit", "inherit"] });
+    fs.rmSync(graded);
     return;
   }
   const n = Math.round(seconds * FPS);
@@ -250,6 +258,8 @@ function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
     `scale=${W * 3}:${H * 3}:flags=lanczos`, // zoom from a big frame, so the slow move does not shake
     `zoompan=z='${move[0]}':x='${move[1]}':y='${move[2]}':d=${n}:s=${W}x${H}:fps=${FPS}`,
     dim ? "eq=brightness=-0.18" : null,
+    GRADE,
+    VIGNETTE,
     "format=yuv420p",
   ].filter(Boolean).join(",");
   ff("-i", image, "-vf", vf, "-frames:v", String(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
@@ -266,7 +276,7 @@ function motionScene(image, moving, seconds, sc, out) {
   moving = hd(moving);
   const clipLen = secondsOf(moving) / SLOW;
   const motionPart = out.replace(/\.mp4$/, "-clip.mp4");
-  ff("-i", moving, "-vf", `setpts=PTS/${SLOW},fps=${FPS},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=${W}:${H}:flags=lanczos,unsharp=5:5:0.6,format=yuv420p`,
+  ff("-i", moving, "-vf", `setpts=PTS/${SLOW},fps=${FPS},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=${W}:${H}:flags=lanczos,unsharp=5:5:0.6,${GRADE},${VIGNETTE},format=yuv420p`,
     "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", motionPart);
   if (seconds <= clipLen + 1) {
     ff("-i", motionPart, "-vf", `tpad=stop_mode=clone:stop_duration=${seconds}`, "-t", seconds.toFixed(3),
@@ -413,7 +423,7 @@ function musicGate(ranges, total) {
 }
 
 function film(e, ep) {
-  const dir = path.join(WORK, `e${e}-hd`); // scene clips filmed from the crisp pictures; the older soft ones are in e${e}
+  const dir = path.join(WORK, `e${e}-graded`); // scene clips from the crisp pictures, in the series' colours
   fs.mkdirSync(dir, { recursive: true });
   sharpen([...(series.recap && e > 1 ? [pic(e - 1, series.episodes[e - 2].scenes.length)] : []), ...ep.scenes.map((_, i) => pic(e, i + 1))]);
   const clips = [];
@@ -519,7 +529,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 ${events.join("\n")}
 `);
 
-  // Pictures joined with cross-fades, then grade, grain and subtitles.
+  // Scenes joined with cross-fades, then grain and subtitles.
   const inputs = clips.flatMap((c) => ["-i", c.file]);
   let chain = "";
   let prev = "[0:v]";
@@ -531,7 +541,7 @@ ${events.join("\n")}
     prev = label;
   }
   const assPath = ass.replace(/\\/g, "/").replace(/:/g, "\\:").replace(/'/g, "\\'");
-  chain += `[vx]${series.grade || "eq=contrast=1.05:saturation=1.05"},vignette=PI/5,noise=alls=3:allf=t,fade=t=in:d=0.6,fade=t=out:st=${(total - 1).toFixed(2)}:d=1,ass='${assPath}':shaping=complex,format=yuv420p[v];`;
+  chain += `[vx]noise=alls=3:allf=t,fade=t=in:d=0.6,fade=t=out:st=${(total - 1).toFixed(2)}:d=1,ass='${assPath}':shaping=complex,format=yuv420p[v];`;
 
   // Narration at its places, music bed underneath.
   const n0 = clips.length;

@@ -97,7 +97,7 @@ def judge_picture(series, slug, e, s, sc):
 
 def film_dirs(slug, e):
     """where film.mjs keeps an episode's scene clips: film3d, or film for --flat"""
-    return [os.path.join(STATE, d, slug, f"e{e}-hd") for d in ("film3d", "film")]
+    return [os.path.join(STATE, d, slug, f"e{e}-graded") for d in ("film3d", "film")]
 
 
 def scene_at(slug, e, t, n):
