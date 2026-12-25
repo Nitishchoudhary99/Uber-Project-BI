@@ -265,7 +265,7 @@
     },
     {
      "narration": "शांति जी ने चिट्ठी पढ़ी। एक बार, फिर दोबारा। आँखों से आँसू बहते रहे, पर होंठों पर एक मुस्कान आ गई। बोलीं, मैं सोचती रही, वो मुझे भूल गया।",
-     "image_prompt": "Emotional close-up of Shanti (elderly Indian woman, 60, silver hair in a bun, reading glasses, cream woollen shawl) alone, reading an old letter held in her hands, tears on her cheeks and a gentle smile, warm golden sunlight, very shallow depth of field, the letter seen from behind so no writing is visible",
+     "image_prompt": "Close-up by a sunny window of an old hill house. Shanti, silver hair in a bun, thin reading glasses, cream woollen shawl, holds one old yellowed handwritten letter against her heart with both hands, tears running down her cheeks, her eyes closed, a small trembling smile. The writing on the letter is hidden by her hands. Exactly one person",
      "camera": "zoom-in",
      "refs": [
       "shanti"
@@ -275,7 +275,7 @@
       "dust"
      ],
      "motion": "The old woman reads the letter, tears rolling down her cheeks as a gentle smile slowly spreads across her face, golden light",
-     "qc_ok": true
+     "image_prompt_first": "Emotional close-up of Shanti (elderly Indian woman, 60, silver hair in a bun, reading glasses, cream woollen shawl) alone, reading an old letter held in her hands, tears on her cheeks and a gentle smile, warm golden sunlight, very shallow depth of field, the letter seen from behind so no writing is visible"
     },
     {
      "narration": "उसी शाम, मीरा शांति जी को लेकर उसी पुराने पुल पर पहुँची। पुल के दूसरे छोर पर, छड़ी के सहारे, हरीश बिष्ट खड़े थे।",
@@ -448,11 +448,14 @@
     },
     {
      "narration": "मीरा के हाथ से चिट्ठी छूटते छूटते बची। तो आग हादसा नहीं थी। आग जानबूझकर लगाई गई थी। और लगाने वाला था, शांति जी का अपना भाई।",
-     "image_prompt": "An old yellowed letter trembling in a young woman's hand, the word 'kerosene' visible in old Hindi handwriting but no other text is legible. Use a shallow depth of field. Avoid showing any other visible text or letters clearly. Ensure the letter is the only text visible. Make sure no other text is legible.",
+     "image_prompt": "Meera, in her red scarf, stands in a dim room by a window, shock on her face, her hand open: one old yellowed letter has just slipped from her fingers and floats down in the air in front of her, its writing only thin unreadable lines. Her eyes stare ahead, as if she saw a fire. Exactly one person",
      "camera": "zoom-in",
      "mood": "dar",
      "motion": "The old letter trembles in the woman's hand as the wind lifts its corner, the handwriting coming into focus",
-     "image_prompt_first": "an old yellowed letter trembling in a young woman's hand, the words kerosene visible in old Hindi handwriting, shallow depth of field"
+     "image_prompt_first": "an old yellowed letter trembling in a young woman's hand, the words kerosene visible in old Hindi handwriting, shallow depth of field",
+     "refs": [
+      "meera"
+     ]
     },
     {
      "narration": "बूढ़ी माँ ने चिट्ठी सीने से लगा ली। बोलीं, मेरा भोला डर रहा था, और मैं समझ भी नहीं पाई। बिटिया, उसे इंसाफ़ दिला देना।",
@@ -888,26 +891,26 @@
     },
     {
      "narration": "तभी मीरा ने जेब से फ़ोन निकाला। रिकॉर्डिंग चल रही थी। और पुल के नीचे से टॉर्च की रोशनियाँ जलीं। पुलिस। सबसे आगे, छड़ी के सहारे, इंस्पेक्टर जोशी।",
-     "image_prompt": "police torches lighting up beneath the foggy bridge, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) stepping forward with his walking stick, Meera (26, long black braid, khaki postal jacket, red woollen scarf) holding up her phone showing a recording",
+     "image_prompt": "Night under a foggy iron bridge. Retired inspector Joshi, white hair, thick spectacles, old khaki jacket, leaning on his walking stick, comes up the steps towards us with a grim smile; behind him four policemen in khaki with peaked caps switch on their electric torches, white beams cutting through the fog. Only men",
      "camera": "push-in",
      "refs": [
-      "joshi",
-      "meera"
+      "joshi"
      ],
      "mood": "dar",
      "fx": [
       "glow"
-     ]
+     ],
+     "image_prompt_first": "police torches lighting up beneath the foggy bridge, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) stepping forward with his walking stick, Meera (26, long black braid, khaki postal jacket, red woollen scarf) holding up her phone showing a recording"
     },
     {
      "narration": "जोशी जी बोले, उनतालीस साल लग गए, महेंद्र। पर फ़ाइल आज बंद होगी। महेंद्र के आदमी भाग खड़े हुए। उसके हाथों में हथकड़ी लगी।",
-     "image_prompt": "police handcuffing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) on the bridge, his face full of rage, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) watching calmly",
+     "image_prompt": "Night on a foggy bridge, police torch light. Mahendra Rawat, the heavy politician with a grey moustache, white kurta and saffron-white stole, his face twisted with rage, holds both fists in front of his chest, his wrists locked together in shining steel handcuffs; at each side of him a young policeman in khaki and a peaked cap holds him by the elbow. Three men in all",
      "camera": "push-in",
      "refs": [
-      "mahendra",
-      "joshi"
+      "mahendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "police handcuffing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) on the bridge, his face full of rage, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) watching calmly"
     },
     {
      "narration": "मीरा दौड़कर शांति जी के पास पहुँची, और उनके हाथ खोल दिए। उसी पल पुल के दूसरे छोर से, पट्टी बँधे हाथों के साथ, हरीश दौड़ते हुए आए।",
@@ -1034,9 +1037,11 @@
     },
     {
      "narration": "मैंने डर के मारे एक माँ से उसकी बेटी छीनी, एक प्रेमी से उसका इंतज़ार। तेरी माँ कमला को पालना मेरी ज़िंदगी की सबसे बड़ी ख़ुशी थी। पर वो मेरी नहीं थी।",
-     "image_prompt": "flashback: a younger kind postmaster (60s, white moustache, postal uniform) lifting a laughing little girl in a mountain courtyard, warm faded colours",
+     "image_prompt": "Warm faded film colours of the nineties. The stone courtyard of a small Himalayan village house. An Indian grandfather in his sixties, brown skin, white moustache, khaki postman's uniform and cap, carries a laughing Indian girl of four with two short black braids and a small red scarf on his arm, her cheek against his. One old man and one small girl, two people in all",
      "camera": "push-in",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "flashback: a younger kind postmaster (60s, white moustache, postal uniform) lifting a laughing little girl in a mountain courtyard, warm faded colours",
+     "refs": []
     },
     {
      "narration": "बेटी, चिट्ठियाँ सिर्फ़ काग़ज़ नहीं होतीं। वो किसी का इंतज़ार होती हैं। उन्हें कभी रुकने मत देना।",

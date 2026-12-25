@@ -185,25 +185,23 @@
     },
     {
      "narration": "बूढ़े वन-रक्षक हरि काका ने रजिस्टर देखा तो उनका चेहरा पीला पड़ गया। 'ये पन्ने बंद ही रहने दो, बेटी। इस गाँव में जो सवाल पूछता है, वो जंगल में मिलता है।'",
-     "image_prompt": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the woman beside him in a plain maroon woollen kurta with a grey Pahadi shawl and long black hair in a plait, dim school corridor",
+     "image_prompt": "Inside a dim old village school corridor at night, bare stone walls. Old forest guard Hari kaka, in his woollen cap and patched khaki coat, holds up a lantern in one hand and an open old register in the other, his face gone pale with fear as he reads it; beside him Gauri in her maroon kurta and grey shawl watches his face, worried. One man and one woman, two people in all",
      "camera": "pan-left",
      "refs": [
       "rehmat",
       "gauri"
      ],
      "who": "rehmat",
-     "image_prompt_first": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor",
-     "qc_ok": true
+     "image_prompt_first": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor"
     },
     {
      "narration": "गौरी ने गिनती की। आज से ठीक नौ दिन बाद अमावस थी। और सात साल पूरे हो रहे थे।",
-     "image_prompt": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker, Gauri, 27, Indian woman, sharp brave eyes, long black hair in a plait, small nose stud, plain maroon woollen kurta with a grey Pahadi shawl",
+     "image_prompt": "Inside a small bare village schoolroom at night, one kerosene lamp on a table. Close-up from the side. Gauri in her maroon kurta and grey shawl stands before an old paper wall calendar and lays one finger on a day that is ringed with thick red pencil; the lamp throws her large shadow on the wall, her face tense, counting under her breath. Only plain empty squares on the calendar, no letters. Exactly one person",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "image_prompt_first": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker",
-     "qc_ok": true
+     "image_prompt_first": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker"
     },
     {
      "narration": "उस दोपहर मुन्नी बहुत चुप थी। उसने धीरे से बताया, 'जंगल वाली अम्मा सपने में आती हैं। कहती हैं, मुन्नी, अमावस से पहले गाँव छोड़ दे।'",
@@ -384,7 +382,7 @@
    "scenes": [
     {
      "narration": "आधी रात। गुफा के बाहर मशालें जल रही थीं। लाल कपड़ों में सजी मुन्नी को प्रधान गुफा के अंदर ले जा रहा था।",
-     "image_prompt": "midnight ritual at a cave mouth in a foggy forest, burning torches, chanting men, the little girl in red led into the cave by the village head",
+     "image_prompt": "Midnight outside a black cave mouth in a foggy deodar forest, burning torches in the hands of village men in the background. In front the village head Gajendra, grey beard, black cap and brown waistcoat, leads one small girl of seven by the wrist towards the cave: Munni, dressed like a little bride in red clothes with a red ribbon, looking back in fear. Only one child in the picture",
      "camera": "push-in",
      "refs": [
       "gajendra",
@@ -392,7 +390,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "midnight ritual at a cave mouth in a foggy forest, burning torches, chanting men, the little girl in red led into the cave by the village head"
     },
     {
      "narration": "गौरी भीड़ को चीरती हुई पहुँची। 'रुक जाइए! ये बच्ची है, बलि नहीं!' प्रधान हँसा। 'बीस साल पहले तेरी माँ ने भी यही कहा था।'",
@@ -429,14 +428,13 @@
     },
     {
      "narration": "इससे पहले कि कोई रोकता, प्रधान ने मुन्नी को गुफा के गहरे गड्ढे की ओर धकेल दिया। गौरी ने एक पल नहीं सोचा। वो भी उसके पीछे कूद गई।",
-     "image_prompt": "inside a cave, the little girl falling toward a deep dark pit, the teacher leaping after her, torchlight above, horror",
+     "image_prompt": "Inside a cave by torchlight, seen from above, at the edge of a deep black pit. Gauri, the teacher in a maroon kurta and grey shawl, leaps over the edge, her arms stretched down into the darkness, her shawl flying, her mouth open in a scream; far below her in the blackness one tiny red ribbon falls. Exactly one person",
      "camera": "push-in",
      "refs": [
-      "munni",
-      "gauri",
-      "gajendra"
+      "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "inside a cave, the little girl falling toward a deep dark pit, the teacher leaping after her, torchlight above, horror"
     },
     {
      "narration": "नीचे घुप अंधेरा था। फिर दूर, छोटी-छोटी रोशनियाँ दिखीं, जुगनुओं जैसी। एक के बाद एक। और उनमें से एक रोशनी मुड़ी... वो छोटू था।",
@@ -729,29 +727,32 @@
     },
     {
      "narration": "घर लौटकर गौरी ने ठंडे पानी से मुँह धोया। लालटेन की पीली रोशनी में शीशे में देखा। थका हुआ चेहरा। लाल आँखें।",
-     "image_prompt": "a young woman washing her face at a small mirror in a wooden house, lantern light",
+     "image_prompt": "Inside a small wooden bedroom of a hill house at night, one lantern, plank walls, no forest visible. Exactly one woman. Gauri bends over a basin and washes her tired face, in front of her a small old mirror on the wall shows her reflection",
      "camera": "push-in",
      "refs": [
       "gauri"
-     ]
+     ],
+     "image_prompt_first": "a young woman washing her face at a small mirror in a wooden house, lantern light"
     },
     {
      "narration": "फिर शीशे वाली गौरी मुस्कुराई। असली गौरी के होंठ बंद थे। उसकी साँस गले में अटक गई।",
-     "image_prompt": "a mirror reflection of the woman smiling eerily while the real woman stares in horror",
+     "image_prompt": "Inside a small wooden bedroom of a hill house at night, one lantern, plank walls, no forest visible. Over the shoulder of Gauri, who stares at an old wall mirror in horror, her hand on her mouth. The face in the mirror is hers but does something else: it smiles slowly, eerily, looking straight at her",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a mirror reflection of the woman smiling eerily while the real woman stares in horror"
     },
     {
      "narration": "शीशे वाली गौरी के होंठ हिले। एक बूढ़े आदमी की आवाज़। 'तेरी माँ ने मुझसे बच्चे छीने। अब मैं तेरी गोद से छीनूँगा।' और शीशा बीच से चटक गया।",
-     "image_prompt": "a mirror cracking down the middle, a woman stumbling back, lantern swinging",
+     "image_prompt": "Inside a small wooden bedroom of a hill house at night, one lantern on a table. One old wall mirror, cracked from top to bottom by a jagged line, splinters bursting out of it. Gauri in front of it shrinks back, both hands raised before her face, her eyes wide with terror. One woman, one mirror",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a mirror cracking down the middle, a woman stumbling back, lantern swinging"
     }
    ]
   },
@@ -762,64 +763,71 @@
    "scenes": [
     {
      "narration": "देहरादून जेल का मुलाक़ात कमरा। शीशे के उस पार गजेंद्र नेगी। बूढ़ा, बीमार, खाँसता हुआ। पर काली टोपी के नीचे आँखें वैसी ही ठंडी।",
-     "image_prompt": "an old sick man in a prison visiting room with a black Pahadi cap, cold eyes, the heroine across",
+     "image_prompt": "Inside a bare prison, grey concrete walls, one cold tube light, no forest and no village outside. A visiting room with a table and iron bars across it. On one side the old village head Gajendra, sick and thin, black cap, grey prison blanket, cold eyes; on the other side Gauri sits straight and looks at him without fear. Exactly two people",
      "camera": "push-in",
      "refs": [
       "gajendra",
       "gauri"
-     ]
+     ],
+     "image_prompt_first": "an old sick man in a prison visiting room with a black Pahadi cap, cold eyes, the heroine across"
     },
     {
      "narration": "'मैंने कोई ख़ुशी से बलि नहीं दी, मास्टरनी।' उसकी आवाज़ खोखली थी। 'जिस साल बलि नहीं होती, उस साल खदान में मज़दूर मरते थे। बीस, तीस, पचास। मैं चुनता था। एक बच्चा, या पचास बाप।'",
-     "image_prompt": "the old prisoner leaning forward, haunted, prison bars casting shadows on his face",
+     "image_prompt": "Inside a bare prison, grey concrete walls, one cold tube light, no forest and no village outside. Close-up of the old Gajendra leaning forward behind iron bars, the bars throw striped shadows on his haunted face, for the first time afraid. One person, not smiling",
      "camera": "push-in",
      "refs": [
       "gajendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the old prisoner leaning forward, haunted, prison bars casting shadows on his face"
     },
     {
      "narration": "'वो ख़ुद चुनता है। पहले मेरे दादा को चुना। फिर मेरे बाप को। फिर मुझे। और अब,' उसने गौरी की आँखों में देखा, 'उसने देवेंद्र को चुन लिया है।'",
-     "image_prompt": "a sepia flashback of three generations of village heads bowing before a black idol in a mine",
+     "image_prompt": "Sepia flashback, deep inside an old mine under solid rock, no sky. A tall rough black stone without any face or figure, shining wet, stands in the middle, oil lamps at its foot. Before it kneel three men side by side in old Pahadi woollen clothes and caps, seen from behind: a young man, a middle-aged man and a very old man with a white beard",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a sepia flashback of three generations of village heads bowing before a black idol in a mine"
     },
     {
      "narration": "'उसे रोकें कैसे?' गजेंद्र शीशे के पास झुका। 'सोना। उसका सोना उसे लौटा दो। सारा। पर आज तक किसी ने नहीं लौटाया। लालच, भैरो से भी बड़ा देवता है।'",
-     "image_prompt": "the old man whispering through the prison glass, the heroine leaning close",
+     "image_prompt": "Inside a bare prison, grey concrete walls, one cold tube light, no forest and no village outside. Through the iron bars the old Gajendra whispers a secret, his hand on the bar, eyes wide with fear; Gauri on the other side leans close to hear. Exactly two people, nobody smiles",
      "camera": "push-in",
      "refs": [
       "gajendra",
       "gauri"
-     ]
+     ],
+     "image_prompt_first": "the old man whispering through the prison glass, the heroine leaning close"
     },
     {
      "narration": "गौरी उठकर बाहर चली। तभी पीछे से कुर्सी गिरने की आवाज़। पहरेदारों की चीख़। गजेंद्र फ़र्श पर तड़प रहा था। साँस टूट रही थी।",
-     "image_prompt": "guards rushing to an old man collapsed on a prison floor, the heroine turning back",
+     "image_prompt": "Inside a bare prison visiting room, grey concrete walls, one cold tube light. The old Gajendra lies on the concrete floor beside a fallen chair, writhing, one hand at his throat, his black cap rolled away; a young guard in khaki uniform kneels down beside him, alarmed. Two men in all",
      "camera": "push-in",
      "refs": [
       "gajendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "guards rushing to an old man collapsed on a prison floor, the heroine turning back"
     },
     {
      "narration": "उसकी आँखें सफ़ेद हो चुकी थीं। होंठ काँपे, और एक आख़िरी शब्द निकला। 'मुन्नी।'",
-     "image_prompt": "close-up of a dying old man's lips, his eyes white",
+     "image_prompt": "Inside a bare prison, grey concrete walls, one cold tube light, no forest and no village outside. Extreme close-up of the dying old Gajendra lying on a concrete floor, his lips moving to say one last word, his eyes completely white. One person, not smiling",
      "camera": "push-in",
      "refs": [
       "gajendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "close-up of a dying old man's lips, his eyes white"
     },
     {
      "narration": "ठीक उसी पल, पहाड़ों में धुंगा गाँव। अँधेरे कमरे में सोती हुई मुन्नी ने आँखें खोलीं। पूरी तरह काली। बिना सफ़ेदी के।",
-     "image_prompt": "a little girl in a dark village bedroom opening completely black eyes, moonlight",
+     "image_prompt": "Extreme close-up of the face of little Munni, seven, green sweater, a red ribbon in her messy hair, sitting up in the dark, lit by blue moonlight from the side. Both her eyes are completely black from lid to lid like polished black glass, no white and no iris in them; her face is calm and still. One child only",
      "camera": "push-in",
      "refs": [
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a little girl in a dark village bedroom opening completely black eyes, moonlight"
     }
    ]
   },
@@ -830,19 +838,21 @@
    "scenes": [
     {
      "narration": "गौरी रात भर पहाड़ी सड़क पर गाड़ी दौड़ाती रही। सुबह मुन्नी के घर का दरवाज़ा धकेला। मुन्नी बिस्तर पर सो रही थी। शांत। सामान्य। माँ ने कहा, 'कुछ नहीं हुआ, मास्टरनी जी।'",
-     "image_prompt": "a woman rushing into a village home at dawn, a little girl peacefully asleep",
+     "image_prompt": "Inside a poor hill village home at first light, plank walls. Gauri has rushed in through the open door, out of breath; in front of her little Munni sleeps peacefully under a quilt in her bed, a red ribbon in her hair. Exactly two people",
      "camera": "push-in",
      "refs": [
       "gauri",
       "munni"
-     ]
+     ],
+     "image_prompt_first": "a woman rushing into a village home at dawn, a little girl peacefully asleep"
     },
     {
      "narration": "पर उसी रात गाँव के तीन बच्चे गायब हो गए। कोई आहट नहीं। कोई चीख़ नहीं। बस तीनों बिस्तरों पर गीली, ठंडी मिट्टी।",
-     "image_prompt": "three empty children's beds with wet earth on the sheets, a weeping mother, lanterns",
+     "image_prompt": "Inside a poor hill village home at dawn, one lantern. Three small empty children's beds in a row, the blankets thrown back, wet black earth on the white sheets. Beside them an Indian village mother in a Pahadi woollen shawl, a headscarf and a long skirt kneels on the floor and weeps into a tiny sweater. One woman, nobody else",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "three empty children's beds with wet earth on the sheets, a weeping mother, lanterns"
     },
     {
      "narration": "चौक पर गाँव इकट्ठा हुआ। मशालें, ग़ुस्सा, आँसू। देवेंद्र ने भीड़ के बीच से उँगली उठाई। 'ये मास्टरनी रात को गुफा में जाती है। इसकी माँ डायन थी। बच्चे, इसने लिए हैं!'",

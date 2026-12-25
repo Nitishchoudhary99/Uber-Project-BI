@@ -81,22 +81,24 @@
     },
     {
      "narration": "एक हादसे ने उसकी ज़िंदगी का पूरा एक साल मिटा दिया था। डॉक्टर कहते थे, यादें शायद कभी नहीं लौटेंगी।",
-     "image_prompt": "the man touching a thin scar above his eyebrow, looking at his reflection in the dark studio glass, melancholy",
+     "image_prompt": "Exactly one person. Ishaan alone in a dark radio studio at night, in close-up from the side, two fingertips touching the thin scar above his left eyebrow, eyes lowered, lost and sad, headphones resting around his neck, rain running down the dark window beside him with soft yellow city lights beyond. No second person, no mirror image, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the man touching a thin scar above his eyebrow, looking at his reflection in the dark studio glass, melancholy"
     },
     {
      "narration": "उस रात एक कॉल आया। एक लड़की की धीमी आवाज़। 'ईशान, आज गोमती पुल से चाँद कैसा दिख रहा है? तुमने वादा किया था, हर रात मुझे बताओगे।'",
-     "image_prompt": "close-up of a glowing phone line light on a radio console, the host freezing with headphones on, a soft silhouette of a woman by a window far away",
+     "image_prompt": "Exactly one man. Ishaan at a radio console at night, frozen in surprise, one pair of black headphones on his ears and nothing around his neck, a single small red telephone light glowing on the console in front of him, rain on the window behind, soft yellow street lamps out of focus. No sign, no letters, no second pair of headphones",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
      "who": "naina",
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "close-up of a glowing phone line light on a radio console, the host freezing with headphones on, a soft silhouette of a woman by a window far away"
     },
     {
      "narration": "ईशान ठिठक गया। 'माफ़ कीजिए, आपका नाम?' कुछ पल ख़ामोशी रही। फिर वो बोली, 'चाँदनी... तुम मुझे यही बुलाते थे।' और लाइन कट गई।",
@@ -122,13 +124,16 @@
     },
     {
      "narration": "अगली रात, ठीक ग्यारह बजे, फिर कॉल आया। इस बार चाँदनी ने कुछ नहीं कहा। बस एक धुन गुनगुनाई। वही धुन, जो ईशान हर रात नींद में गुनगुनाता था, बिना जाने कि वो कहाँ से आई।",
-     "image_prompt": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window",
+     "image_prompt": "A dark radio studio at night. Exactly one person. Ishaan sits frozen at the microphone in close-up, the receiver of an old black telephone pressed to his ear, eyes wet, his lips slightly open as if he knows the tune he is hearing, one small red light glowing softly on the console, rain and yellow street lamps behind the window",
      "camera": "push-in",
      "refs": [
-      "ishaan",
-      "naina"
+      "ishaan"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
+     }
     }
    ]
   },
@@ -254,7 +259,7 @@
     },
     {
      "narration": "आख़िरी पल में उसने बाइक मोड़ दी। वो सड़क किनारे गिरा, ज़ख़्मी, पर ज़िंदा। धुंधली आँखों से उसने देखा, कोई पीले दुपट्टे में उसकी तरफ़ भाग रही थी।",
-     "image_prompt": "a man lying injured on a wet roadside, blurred vision, a woman in a yellow dupatta running toward him under street lights",
+     "image_prompt": "Rainy night at the edge of an empty road under yellow street lamps. In front Ishaan lies on his side on the wet road beside his fallen motorbike, blood on his forehead, eyes half open, his face twisted with pain; in the background Naina in a mustard yellow kurta and a flying yellow dupatta runs towards him, her arm stretched out, screaming. One man and one woman, two people in all",
      "camera": "push-in",
      "refs": [
       "ishaan",
@@ -262,7 +267,11 @@
      ],
      "fx": [
       "rain"
-     ]
+     ],
+     "image_prompt_first": "a man lying injured on a wet roadside, blurred vision, a woman in a yellow dupatta running toward him under street lights",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
+     }
     },
     {
      "narration": "अस्पताल में होश आया तो पुलिस वाले ने कहा, 'आपकी बाइक के ब्रेक के तार किसी ने जान-बूझकर काटे थे।'",
@@ -285,66 +294,93 @@
    "scenes": [
     {
      "narration": "अस्पताल में एक नई नाइट नर्स आई थी, बहुत ख़ामोश। पर वो जानती थी कि ईशान को अस्पताल की चाय पसंद नहीं। वो जानती थी कि वो दाईं करवट नहीं सो पाता।",
-     "image_prompt": "a gentle nurse in a hospital at night adjusting the patient's pillow, soft lamp light, he watches her curiously",
+     "image_prompt": "A quiet hospital room at night, one soft lamp. Exactly two people. Naina, in a plain white nurse's uniform with her hair tied back and a surgical mask pulled down, gently sets the pillow behind the patient; Ishaan lies in bed in a pale hospital gown with a white bandage around his head, no jacket and no headphones, watching her curiously. No signs, no letters",
      "camera": "push-in",
      "refs": [
       "naina",
       "ishaan"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a gentle nurse in a hospital at night adjusting the patient's pillow, soft lamp light, he watches her curiously",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head",
+      "naina": "Naina, 29, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, plain white nurse's uniform"
+     }
     },
     {
      "narration": "आधी रात को उसने धीरे से कहा, 'सो जाओ, ईशान। चाँद आज बहुत सुंदर है।' ईशान की आँखें खुल गईं। वो आवाज़ चाँदनी की थी।",
-     "image_prompt": "the nurse whispering by the bed, moonlight through hospital window, the man's eyes opening wide in recognition",
+     "image_prompt": "Midnight in the hospital room, moonlight through the window. Exactly two people. Naina, in a white nurse's uniform, bends close over the bed and whispers with loving wet eyes; Ishaan, lying in a pale hospital gown with a bandaged head, no jacket and no headphones, has just opened his eyes wide in recognition. A full moon outside. No signs, no letters",
      "camera": "push-in",
      "refs": [
       "naina",
       "ishaan"
      ],
      "who": "naina",
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the nurse whispering by the bed, moonlight through hospital window, the man's eyes opening wide in recognition",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head",
+      "naina": "Naina, 29, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, plain white nurse's uniform"
+     }
     },
     {
      "narration": "'चाँदनी?' वो पलटी, उसकी आँखों में आँसू थे। और वो बिना कुछ कहे, कमरे से भाग गई।",
-     "image_prompt": "the woman turning with tears, the man reaching out from the bed, she runs out of the hospital room, door swinging",
+     "image_prompt": "Hospital room at night. Exactly two people. In front Naina, in a white nurse's uniform, runs out through the open door, looking back with tears on her face; behind her Ishaan, in a pale hospital gown with a bandaged head, no jacket, sits up in the bed and stretches out one hand to stop her. No other man, no signs",
      "camera": "pan-left",
      "refs": [
       "naina",
       "ishaan"
      ],
      "who": "ishaan",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the woman turning with tears, the man reaching out from the bed, she runs out of the hospital room, door swinging",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head",
+      "naina": "Naina, 29, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, plain white nurse's uniform"
+     }
     },
     {
      "narration": "सुबह माँ आईं, और इस बार वो टूट गईं। 'उसका नाम नैना है, बेटा। तुम्हारी पत्नी। हादसे के बाद कुणाल ने कहा कि गलती नैना की थी, कि उसे देखकर तुम्हारी हालत बिगड़ जाएगी। मैंने उसे दूर कर दिया।'",
-     "image_prompt": "the mother crying, holding her son's hand at the hospital bed, an old wedding photo in her trembling hand",
+     "image_prompt": "Hospital room in soft morning light. Exactly two people. Sudha, the grey-haired mother in a cotton saree, breaks down crying beside the bed, holding out an old wedding photograph with a trembling hand; Ishaan, in a pale hospital gown with a bandaged head, no jacket and no headphones, holds her other hand and stares at the photograph. No signs, no letters",
      "camera": "push-in",
      "refs": [
       "maa",
       "ishaan"
      ],
      "who": "maa",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the mother crying, holding her son's hand at the hospital bed, an old wedding photo in her trembling hand",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head"
+     }
     },
     {
      "narration": "ईशान ने तस्वीर देखी। शादी का जोड़ा, और वो हँसती हुई लड़की। उसे कुछ याद नहीं आया। पर दिल ने उसे पहचान लिया।",
-     "image_prompt": "close-up of a wedding photo, a laughing bride and groom, the man's tear falling on it, warm light",
+     "image_prompt": "Close-up of an old printed wedding photograph held in a man's two hands in warm morning light: a laughing Indian bride with kohl-lined eyes and a small black bindi in a red bridal saree, and Ishaan as the groom in a cream sherwani and turban. One teardrop has fallen on the corner of the photograph. White hospital bed sheet below. No letters",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "naina"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "close-up of a wedding photo, a laughing bride and groom, the man's tear falling on it, warm light",
+     "looks": {
+      "ishaan": "Ishaan, 28 here, Indian man, warm eyes, wavy black hair, light beard, cream sherwani and groom's turban",
+      "naina": "Naina, 26 here, Indian woman, expressive kohl-lined eyes, long wavy hair, small black bindi, red bridal saree"
+     }
     },
     {
      "narration": "उसी रात, ईशान ने कुणाल के फ़ोन पर एक मैसेज चमकते देखा। 'पिछली बार बच गया। इस बार काम पूरा करना।'",
-     "image_prompt": "a phone screen glowing in the dark with a threatening message, the friend's hand reaching for it, the host watching from the bed",
+     "image_prompt": "Dark hospital room at night. Exactly one person. Ishaan lies on his side in the hospital bed and, only half awake, stares with fear at a mobile phone that lights up on the bedside table right in front of him, its screen a plain bright glow on his face",
      "camera": "push-in",
      "refs": [
-      "kunal",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a phone screen glowing in the dark with a threatening message, the friend's hand reaching for it, the host watching from the bed",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown, white bandage around his head"
+     }
     }
    ]
   },
@@ -365,25 +401,25 @@
     },
     {
      "narration": "'उस रात हमें पता चला था कि कुणाल स्टेशन के पैसे चुरा रहा है। हम पुलिस के पास जा रहे थे। तभी एक गाड़ी ने हमें टक्कर मार दी। वो गाड़ी कुणाल की थी।'",
-     "image_prompt": "the woman telling the truth with tears, a flashback image of a car crash on a rainy night, headlights",
+     "image_prompt": "Rainy night on an empty country road, a flashback. Two cars have just crashed: in front a small white car lies turned on its side in the ditch, its windows shattered, one wheel still spinning; behind it on the road stands a big black car with a crushed bonnet, headlights blazing through rain and smoke. No people, no letters, no number plates",
      "camera": "push-in",
-     "refs": [
-      "naina"
-     ],
+     "refs": [],
      "who": "naina",
      "fx": [
       "rain"
-     ]
+     ],
+     "image_prompt_first": "the woman telling the truth with tears, a flashback image of a car crash on a rainy night, headlights"
     },
     {
      "narration": "'डॉक्टर ने कहा था, अचानक झटका तुम्हारे लिए ख़तरनाक है। पर आवाज़ यादें लौटा सकती है। इसलिए मैं हर रात ग्यारह बजे फ़ोन करती रही।'",
-     "image_prompt": "the woman holding an old phone, nights of calling shown as candles burning down, her loving tired face",
+     "image_prompt": "Night in an old house, a window with a big yellow moon painted on its glass. Exactly one person. Naina sits on the floor under the window in her mustard kurta, an old telephone receiver held to her ear, tired and full of love; beside her a long row of candles burnt down to different heights. No signs, no letters",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
      "who": "naina",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the woman holding an old phone, nights of calling shown as candles burning down, her loving tired face"
     },
     {
      "narration": "ईशान ने उसका हाथ थामा। 'मुझे हमारी कहानी याद नहीं, नैना। पर दो साल में पहली बार, तुम्हारी आवाज़ सुनकर मुझे नींद आई। अब मेरी बारी है, तुम्हें बचाने की।'",
@@ -407,12 +443,14 @@
     },
     {
      "narration": "पर शो से एक घंटा पहले, नैना का फ़ोन बंद हो गया। और ईशान के फ़ोन पर एक तस्वीर आई। रस्सियों से बँधी नैना। नीचे लिखा था, 'शो कैंसिल करो।'",
-     "image_prompt": "a phone screen showing a photo of the tied-up woman in a dark room, the man's horrified face in the radio station corridor",
+     "image_prompt": "Extreme close-up of a man's hand holding a mobile phone in a dark corridor. The phone screen shows one photograph: Naina in her mustard kurta sitting on a chair in a dark room, ropes around her arms, afraid. Behind the phone Ishaan's horrified face. No letters or words on the screen",
      "camera": "push-in",
      "refs": [
-      "ishaan"
+      "ishaan",
+      "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a phone screen showing a photo of the tied-up woman in a dark room, the man's horrified face in the radio station corridor"
     }
    ]
   },
@@ -423,7 +461,7 @@
    "scenes": [
     {
      "narration": "रात ग्यारह बजे। लाल बत्ती जली, 'ऑन एयर'। ईशान ने गहरी साँस ली और माइक से कहा, 'आज की रात, एक दोस्त की कहानी।'",
-     "image_prompt": "the host at the microphone, red ON AIR light glowing, determined face, rain on the studio glass",
+     "image_prompt": "A dark radio studio at night. Exactly one person. Ishaan leans in to a plain black studio microphone, one single pair of black headphones on his ears, his neck bare, taking a deep breath, eyes determined; a plain round red light burns on the wall behind him, rain on the window. No signs, no letters",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -431,11 +469,15 @@
      "who": "ishaan",
      "fx": [
       "rain"
-     ]
+     ],
+     "image_prompt_first": "the host at the microphone, red ON AIR light glowing, determined face, rain on the studio glass",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
+     }
     },
     {
      "narration": "फिर उसने कुणाल को फ़ोन किया। 'तुम जीत गए। शो बंद है। बस इतना बता दो, उस रात तुमने ऐसा क्यों किया?' कुणाल हँसा। 'क्योंकि स्टेशन मेरा होना चाहिए था। और तुम दोनों रास्ते में थे।'",
-     "image_prompt": "the villain laughing on a phone in a dark room, unaware a radio on the shelf is broadcasting his voice live to the whole city",
+     "image_prompt": "A dark room at night, one bulb. Exactly one person. Kunal in his grey blazer leans back in a chair and laughs, proud and careless, one mobile phone at his right ear, his left hand holding a glass; on the shelf behind him an old wooden radio glows with a small warm dial light",
      "camera": "push-in",
      "refs": [
       "kunal"
@@ -444,26 +486,29 @@
       "ishaan",
       "kunal"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the villain laughing on a phone in a dark room, unaware a radio on the shelf is broadcasting his voice live to the whole city"
     },
     {
      "narration": "उसे नहीं पता था कि ऑन एयर की बत्ती जल रही थी। पूरा लखनऊ उसका कबूलनामा सुन रहा था। पुलिस भी।",
-     "image_prompt": "radios in tea stalls, cars and homes across Lucknow at night all playing the confession, people listening shocked, police jeeps starting",
+     "image_prompt": "Night at a small tea stall in an old Lucknow lane, warm yellow bulb. Six ordinary people, a tea seller, a rickshaw driver, students, two policemen, stand still around one old radio on the counter, listening in shock, cups of tea in their hands. No signs, no letters",
      "camera": "pan-right",
      "fx": [
       "rain"
-     ]
+     ],
+     "image_prompt_first": "radios in tea stalls, cars and homes across Lucknow at night all playing the confession, people listening shocked, police jeeps starting",
+     "refs": []
     },
     {
      "narration": "कॉल ट्रेस हुआ। पुलिस और ईशान चाँद वाली खिड़की वाले घर पहुँचे। कुणाल पकड़ा गया। और अंधेरे कमरे में, नैना ज़िंदा थी।",
-     "image_prompt": "police arresting the villain in the old house, the man rushing to untie the woman in a dark room lit by the painted moon window",
+     "image_prompt": "A dark room in an old house, a window with one big round yellow moon painted on its glass. Ishaan kneels and unties a rope from the wrists of Naina, who sits on a wooden chair in her mustard kurta, weak but alive, tears of relief on her face; he looks up at her as if he had found his life again. One man and one woman, two people in all",
      "camera": "push-in",
      "refs": [
-      "kunal",
       "naina",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "police arresting the villain in the old house, the man rushing to untie the woman in a dark room lit by the painted moon window"
     },
     {
      "narration": "ईशान ने उसे गले लगाया। नैना ने काँपती आवाज़ में वही धुन गुनगुनाई। और अचानक ईशान ने अगली पंक्ति पूरी कर दी। एक-एक करके, सारी यादें लौट आईं।",
@@ -725,11 +770,12 @@
    "scenes": [
     {
      "narration": "अगली सुबह हर अख़बार के पहले पन्ने पर एक ही चेहरा था। चाँदी जैसे बाल, सुनहरा चश्मा, काला बंदगला। मीडिया किंग राजीव राय। हेडलाइन, 'राय ग्रुप ने ख़रीदा रेडियो चाँदनी'।",
-     "image_prompt": "a newspaper front page with a powerful silver-haired man in a black bandhgala, headline about a takeover",
+     "image_prompt": "Close-up of a pile of fresh folded newspapers on a wooden stall in early morning light, a cup of tea beside it. The front page of the top one is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, gold-rimmed glasses, black bandhgala, a cold smile; around it only thin grey lines instead of print. No people in the street",
      "camera": "push-in",
      "refs": [
       "rai"
-     ]
+     ],
+     "image_prompt_first": "a newspaper front page with a powerful silver-haired man in a black bandhgala, headline about a takeover"
     },
     {
      "narration": "राजीव राय स्टेशन आए, फूलों और कैमरों के साथ। ईशान से बड़े प्यार से हाथ मिलाया। 'तुम्हारी आवाज़ में जादू है, बेटा। मैं तुम्हें पूरे देश की आवाज़ बनाऊँगा।'",
@@ -742,13 +788,13 @@
     },
     {
      "narration": "उसी वक़्त माँ टिफ़िन लेकर अंदर आईं। राय पर नज़र पड़ी, और स्टील का डिब्बा उनके हाथ से छूटकर फ़र्श पर लुढ़क गया। दाल पूरे फ़र्श पर फैल गई।",
-     "image_prompt": "an old mother dropping a steel tiffin box in a lobby, staring at a silver-haired man",
+     "image_prompt": "The bright lobby of a radio station. Exactly one person clearly seen. Sudha, in a soft cotton saree, stands frozen with shock, both hands empty and trembling in the air; on the shiny floor at her feet lies a fallen steel tiffin box, its lid rolled away, yellow dal spilled over the tiles",
      "camera": "push-in",
      "refs": [
-      "maa",
-      "rai"
+      "maa"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an old mother dropping a steel tiffin box in a lobby, staring at a silver-haired man"
     },
     {
      "narration": "राय मुस्कुराए, बहुत धीरे। 'सुधा जी। तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ ने कोई जवाब नहीं दिया। बस मुड़ीं, और लगभग भागती हुई बाहर चली गईं।",
@@ -771,12 +817,11 @@
     },
     {
      "narration": "माँ बहुत देर चुप रहीं। फिर अलमारी से एक पुराना एल्बम निकाला। एक पीली तस्वीर। जवान सुधा, और उनके कंधे पर हाथ रखे, जवान राजीव।",
-     "image_prompt": "an old photograph of a young couple from the 1990s in Lucknow, held by trembling old hands",
+     "image_prompt": "Close-up of an old photo album open in the trembling hands of an old woman in lamp light. One yellowed photograph from the nineties fills it: a young Indian woman in a simple saree and a handsome young man with black hair, his hand on her shoulder, both smiling before an old Lucknow gate. Only the hands and the photograph, no letters",
      "camera": "push-in",
-     "refs": [
-      "maa"
-     ],
-     "mood": "dukh"
+     "refs": [],
+     "mood": "dukh",
+     "image_prompt_first": "an old photograph of a young couple from the 1990s in Lucknow, held by trembling old hands"
     },
     {
      "narration": "माँ की आवाज़ बस एक फुसफुसाहट थी। 'ये तेरे पिता हैं, ईशान। जिन्होंने तुझे पैदा होने से पहले छोड़ दिया था। और जिनसे मैं तीस साल से छुपती रही।'",
@@ -806,11 +851,12 @@
     },
     {
      "narration": "'आपको पता था कि मैं आपका बेटा हूँ?' राय मुड़े। मुस्कुराए। 'हमेशा से, बेटा। हर रात तुम्हारा शो सुनता था। इसीलिए तो स्टेशन ख़रीदा। अब ये शहर, सब तुम्हारा होगा।'",
-     "image_prompt": "a silver-haired man spreading his arms toward the city lights, smiling at his son",
+     "image_prompt": "A luxurious penthouse office at night, a wall of glass, the lights of Lucknow far below. Exactly one person. Rajeev Rai, silver hair, black bandhgala, stands before the glass, one hand behind his back, the other hand open towards the city below, and turns his head to us with a cold proud smile",
      "camera": "push-in",
      "refs": [
       "rai"
-     ]
+     ],
+     "image_prompt_first": "a silver-haired man spreading his arms toward the city lights, smiling at his son"
     },
     {
      "narration": "'और कुणाल? उसे पैसे आपने दिए थे?' राय ने आराम से व्हिस्की डाली। बर्फ़ के टुकड़े खनके। 'कुणाल लालची था। मैंने बस उसकी लालच की क़ीमत लगाई।'",
@@ -844,14 +890,13 @@
     },
     {
      "narration": "याद साफ़ होती गई। सामने वाली गाड़ी में दो लोग थे। स्टीयरिंग पर कुणाल। और बगल की सीट पर, अँधेरे में चमकता, सुनहरा चश्मा।",
-     "image_prompt": "a blurry flashback of a car at night with headlights, two men inside, gold-rimmed glasses glinting",
+     "image_prompt": "Rainy night, a memory. Seen from the front through the windscreen of a dark car: behind the wheel Kunal in a grey blazer, his face cold and tense, eyes fixed on the road; on the seat beside him a man sits in deep black shadow, nothing of him can be seen but a pair of round gold-rimmed glasses that flash in the light of a street lamp. Two men in all, nobody smiles",
      "camera": "push-in",
      "refs": [
-      "kunal",
-      "rai"
+      "kunal"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a blurry flashback of a car at night with headlights, two men inside, gold-rimmed glasses glinting"
     },
     {
      "narration": "लिफ़्ट का दरवाज़ा खुला। ईशान वहीं खड़ा रहा, आँखों में आँसू, मुट्ठियाँ भिंची हुई। जिस पिता का इंतज़ार उसने तीस साल किया था, उसी ने उसे मारने की कोशिश की थी।",

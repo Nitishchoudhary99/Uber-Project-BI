@@ -215,12 +215,12 @@
     },
     {
      "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
-     "image_prompt": "a luxurious five-star palace hotel lobby, uniformed staff bowing deeply to the man in plain clothes, the young woman watching confused from the entrance",
+     "image_prompt": "The bright marble lobby of a five-star palace hotel. Raghav, in his plain white shirt, stands straight and calm, head up. Beside him an older hotel manager with grey hair, black suit and black shoes folds his hands in a namaste and bows his head to him with great respect; behind them at the glass door a doorman in a big red turban salutes. Three men in all, no woman",
      "camera": "push-in",
      "refs": [
-      "raghu",
-      "ananya"
-     ]
+      "raghu"
+     ],
+     "image_prompt_first": "a luxurious five-star palace hotel lobby, uniformed staff bowing deeply to the man in plain clothes, the young woman watching confused from the entrance"
     },
     {
      "narration": "फिर एक ख़ूबसूरत औरत आई, तारा। उसने रघु को गले लगाया, और गाल चूम लिया। अनन्या के हाथ से फूलों का गुलदस्ता छूट गया।",
@@ -273,24 +273,24 @@
    "scenes": [
     {
      "narration": "पुलिस आई। रघु को हथकड़ी लगी। कामिनी ने रोने का नाटक किया। और अनन्या? वो बस चुप खड़ी रही।",
-     "image_prompt": "police officers handcuffing the calm man in the haveli courtyard, the woman in red fake crying, the young woman standing frozen in the background",
-     "camera": "push-in",
-     "refs": [
-      "raghu",
-      "kamini",
-      "ananya"
-     ],
-     "mood": "dukh",
-     "motion": "Police slowly lock handcuffs on the calm man's wrists as he looks back at his wife standing frozen, the woman in red wiping fake tears"
-    },
-    {
-     "narration": "रघु ने जाते-जाते बस इतना कहा, मैंने कुछ नहीं किया अनन्या। तुम पर भरोसा करना मेरी आदत है, तुम भी कोशिश करना।",
-     "image_prompt": "close-up of the handcuffed man looking back with honest pained eyes as he is led to a police jeep, the haveli gate behind",
+     "image_prompt": "Rainy morning in the courtyard of a grand haveli. Raghav, in his plain white shirt, wet with rain, stands calm and proud, his two wrists locked together in steel handcuffs in front of him; at each side of him an older policeman with a moustache, khaki uniform and peaked cap holds him by the elbow. Three men in all, no woman",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "motion": "Police slowly lock handcuffs on the calm man's wrists as he looks back at his wife standing frozen, the woman in red wiping fake tears",
+     "image_prompt_first": "police officers handcuffing the calm man in the haveli courtyard, the woman in red fake crying, the young woman standing frozen in the background"
+    },
+    {
+     "narration": "रघु ने जाते-जाते बस इतना कहा, मैंने कुछ नहीं किया अनन्या। तुम पर भरोसा करना मेरी आदत है, तुम भी कोशिश करना।",
+     "image_prompt": "Close-up in the rain at the haveli gate. Raghav, in his white shirt, looks back over his shoulder with honest pained eyes, his two wrists in front of him locked in steel handcuffs, an Indian policeman in khaki holding his arm; a plain white jeep behind. No letters or signs anywhere",
+     "camera": "push-in",
+     "refs": [
+      "raghu"
+     ],
+     "mood": "dukh",
+     "image_prompt_first": "close-up of the handcuffed man looking back with honest pained eyes as he is led to a police jeep, the haveli gate behind"
     },
     {
      "narration": "उसी रात तारा हवेली आई। अनन्या ने गुस्से से कहा, तुम्हारी हिम्मत कैसे हुई? तारा ने धीरे से कहा, भाभी, मैं राघव भैया की बहन हूँ।",
@@ -303,11 +303,12 @@
     },
     {
      "narration": "राघव? कौन राघव? तारा ने सब बताया। सिंघानिया ग्रुप, करोड़ों का साम्राज्य। और वो आदमी, जो उसके सामने ज़मीन पर सोता था, उसका मालिक था।",
-     "image_prompt": "the young woman sitting stunned on a bed holding a magazine with the man in a black suit on the cover titled business tycoon, tears in her eyes",
+     "image_prompt": "Night in a small bedroom, lamp light. Exactly one person. Ananya in her red saree sits stunned on the edge of the bed, tears in her eyes, and stares at a large glossy photograph in her hands; the photograph, turned to us, shows a tall handsome man with light stubble in a black business suit before a glass tower",
      "camera": "push-in",
      "refs": [
       "ananya"
-     ]
+     ],
+     "image_prompt_first": "the young woman sitting stunned on a bed holding a magazine with the man in a black suit on the cover titled business tycoon, tears in her eyes"
     },
     {
      "narration": "पर फिर तारा ने वो कहा, जिसने अनन्या को तोड़ दिया। बोली, भैया यहाँ आए थे अपने पिता के कातिल को ढूँढने। और सबको लगता था, वो कातिल है, विक्रम मल्होत्रा। तुम्हारे पापा।",
@@ -654,7 +655,7 @@
     },
     {
      "narration": "तभी तारा का फ़ोन आया। आवाज़ घबराई हुई। 'भैया, हमारे शेयर गिर रहे हैं। तीन घंटे में चार सौ करोड़। कोई चुपके से कंपनी ख़रीद रहा है।'",
-     "image_prompt": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens. Ensure the woman has short hair.",
+     "image_prompt": "A modern glass office at night, red falling stock curves glowing on several screens, no readable numbers. Tara, 28, short stylish hair, pastel saree, holds a phone to her ear with a worried, frightened face, not smiling. One person",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -664,7 +665,7 @@
     },
     {
      "narration": "न्यूज़ चैनल पर ब्रेकिंग चल रही थी। ख़रीदार, एस एम होल्डिंग्स। और स्क्रीन पर मुस्कुराता हुआ एक चेहरा। सफ़ेद सूट। समर।",
-     "image_prompt": "a business news screen showing a smug rich man in a white suit, a takeover headline, no visible text",
+     "image_prompt": "A big flat television on the wall of a dark empty living room fills the picture. On its screen Samar in his white suit, gold chain, slicked-back hair, smiles smugly before a red news studio background; the red glow falls on the empty sofa and the floor. The room itself is empty, no letters on the screen",
      "camera": "push-in",
      "refs": [
       "samar"
@@ -673,13 +674,16 @@
     },
     {
      "narration": "पर समर तो जेल में था। राघव सीधे जेल पहुँचा। जेलर ने एक कागज़ आगे किया। 'दो हफ़्ते पहले ज़मानत हो गई, साहब।' ज़मानत भरने वाले का नाम पढ़कर राघव जम गया। विक्रम मल्होत्रा।",
-     "image_prompt": "A vertical Indian film scene showing: a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper. The jailer should be Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, plain white shirt with sleeves rolled up.",
+     "image_prompt": "A plain prison office, grey walls, steel cupboard, barred window. An Indian jailer in a khaki uniform and cap holds out one sheet of paper across the desk; Raghav in a black suit stares at it, frozen with shock. Exactly two people, no readable letters",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper"
+     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
+     "looks": {
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+     }
     },
     {
      "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
@@ -1098,65 +1102,77 @@
    "scenes": [
     {
      "narration": "मुंबई, सिंघानिया टावर, पचपनवीं मंज़िल। शीशे का बोर्ड रूम। बारह लोग। सबसे ऊपर तारा। बगल में कामिनी। और एक कुर्सी ख़ाली। चेयरमैन की।",
-     "image_prompt": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table",
+     "image_prompt": "A modern glass boardroom on the fifty-fifth floor of a Mumbai office tower, skyline and sea behind the windows. In the middle, at the head of a long glass table, one big black leather chair stands empty. On its left sits Tara, short hair, pastel saree, serious; on its right Kamini in a red saree and diamonds, with a cold proud look; along the table men in dark suits, serious and silent. Nobody smiles",
      "camera": "drone-in",
      "refs": [
       "tara",
       "kamini"
-     ]
+     ],
+     "image_prompt_first": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table"
     },
     {
      "narration": "तारा खड़ी हुई। 'राघव ज़ख़्मी है। और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी? वोट कीजिए।'",
-     "image_prompt": "a woman with short hair addressing a boardroom confidently, men in suits nodding",
+     "image_prompt": "A modern glass boardroom on the fifty-fifth floor of a Mumbai office tower, skyline and sea behind the windows, no palace arches. Tara, short hair, pearl earrings, pastel saree, stands at the head of the long table with both hands on it and speaks coldly and confidently; men in suits around the table nod",
      "camera": "push-in",
      "refs": [
       "tara"
-     ]
+     ],
+     "image_prompt_first": "a woman with short hair addressing a boardroom confidently, men in suits nodding"
     },
     {
      "narration": "तभी दरवाज़ा खुला। काला सूट, कंधे पर पट्टी, पर चाल वही। राघव सिंघानिया। और उसके साथ, राजसी साड़ी में, अनन्या। पूरे कमरे में सन्नाटा छा गया।",
-     "image_prompt": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree",
+     "image_prompt": "A modern boardroom of a Mumbai office tower, plain wooden inner wall with an open double door, a bright office corridor behind it. Through the door walk Raghav in a black suit, a white bandage over his left shoulder and his left arm in a white sling, calm and dangerous, and at his side Ananya in a royal red saree, head high; in front, seen from behind, men in dark suits at a long table turn round to them. Exactly one woman in the picture",
      "camera": "push-in",
      "refs": [
       "raghu",
       "ananya"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree"
     },
     {
      "narration": "अनन्या ने एक पेन-ड्राइव लगाई। स्क्रीन पर समर का चेहरा आया। मरने से एक रात पहले रिकॉर्ड किया हुआ। और उसकी ज़ुबानी, तारा और कामिनी की पूरी साज़िश।",
-     "image_prompt": "a large boardroom screen playing a video confession, shocked faces of board members",
+     "image_prompt": "A modern glass boardroom on the fifty-fifth floor of a Mumbai office tower, skyline and sea behind the windows, no palace arches. On a large wall screen the face of Samar in a white suit, tired, speaking a confession into the camera; before it in the half dark the shocked faces of the people at the table, Ananya standing beside the screen with her arms folded. No letters",
      "camera": "push-in",
      "refs": [
+      "samar",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a large boardroom screen playing a video confession, shocked faces of board members"
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
-     "image_prompt": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
+     "image_prompt": "A grand boardroom in an old palace, lamps lit. In front Tara, in a pastel saree, has fallen on her knees and clings to Raghav's feet, crying and begging; Raghav, in his plain white shirt, stands above her, his face turned away in pain. Behind them two Indian police officers in khaki wait at the door and board members stand up from a long table. No letters",
      "camera": "push-in",
      "refs": [
       "tara",
       "raghu"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom"
     },
     {
      "narration": "राघव ने नज़रें फेर लीं। आँखें गीली थीं, पर आवाज़ पत्थर। 'सौगंध तूने तोड़ी थी, तारा। उस दिन, जब पापा के गिलास तक ज़हर पहुँचाया।'",
-     "image_prompt": "the hero turning away from his sister, tears in his eyes, police leading her away",
+     "image_prompt": "A modern glass boardroom on the fifty-fifth floor of a Mumbai office tower, skyline and sea behind the windows, no palace arches. In front Raghav in a black suit, his arm in a sling, turns his face away, tears in his eyes; behind him two police officers in khaki lead away his sister Tara, short hair, pastel saree, who looks back crying",
      "camera": "push-in",
      "refs": [
-      "raghu"
+      "raghu",
+      "tara"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the hero turning away from his sister, tears in his eyes, police leading her away",
+     "looks": {
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+     }
     },
     {
      "narration": "पुलिस कामिनी की तरफ़ मुड़ी। कुर्सी ख़ाली थी। पचपनवीं मंज़िल की खिड़की खुली थी, और पर्दे हवा में फड़फड़ा रहे थे। नीचे सड़क पर, कोई नहीं था।",
-     "image_prompt": "an empty chair beside an open boardroom window high above Mumbai, curtains blowing",
+     "image_prompt": "A modern glass boardroom high above Mumbai at dusk, one big leather chair standing empty and still turning beside an open window, white curtains blowing out into the wind, the city lights far below. No people",
      "camera": "tilt-up",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an empty chair beside an open boardroom window high above Mumbai, curtains blowing"
     }
    ]
   },
@@ -1167,15 +1183,18 @@
    "scenes": [
     {
      "narration": "पिछोला के घाट पर समर की चिता जली। सफ़ेद कपड़ों में पूरा परिवार। और सावित्री ने बीस साल में पहली बार अपने बेटे को छुआ, वो भी लकड़ियों के बीच।",
-     "image_prompt": "A vertical Indian film scene showing a cremation by a lake in Udaipur, with Ananya, a 26-year-old beautiful Indian woman with big expressive kohl-lined eyes, long silky black hair, and a small red bindi, weeping while wearing a soft pink anarkali or red saree. Include Vikram Malhotra, a 60-year-old dignified Indian man with silver hair and moustache, wearing a cream silk kurta. Also include family members in white clothes. Avoid using different women for Ananya.",
+     "image_prompt": "Grey dawn on the stone ghat of Lake Pichola in Udaipur, a wooden funeral pyre burning by the water. The family stands around it all in plain white clothes, Ananya and Raghav among them, heads bowed. In front Savitri, an old mother in a white saree, reaches out her hand to touch the wood of the pyre, weeping. Nobody in colours, no letters",
      "camera": "push-in",
      "refs": [
       "ananya",
-      "vikram"
+      "raghu"
      ],
      "mood": "dukh",
      "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
-     "qc_ok": true
+     "looks": {
+      "ananya": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, small red bindi, plain white saree",
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, plain white kurta"
+     }
     },
     {
      "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
@@ -1209,7 +1228,7 @@
     },
     {
      "narration": "'अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।' स्याही पर एक आँसू गिरा, और शब्द धुँधले हो गए।",
-     "image_prompt": "A vertical Indian film scene showing a close-up of handwriting on a letter, with a tear drop smudging the ink. Ensure no text is readable on the letter. Blur or obscure the text to make it unreadable.",
+     "image_prompt": "Night, one lamp. Close-up from above over Ananya's shoulder: in her two hands with red bangles lies one handwritten letter, thin blue unreadable lines; a tear has just fallen on it and the ink runs into a round blue stain. Her face in profile above it, eyes full of tears, lips pressed together, no smile. Exactly one person",
      "camera": "push-in",
      "refs": [
       "ananya"
