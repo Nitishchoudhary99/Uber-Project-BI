@@ -121,6 +121,12 @@
    "refs": [
     "kamini"
    ]
+  },
+  "16.5": {
+   "prompt": "Night, one lamp. Close-up from above over Ananya's shoulder: in her two hands with red bangles lies one handwritten letter, thin blue unreadable lines; a tear has just fallen on it and the ink runs into a round blue stain. Her face in profile above it, eyes full of tears, lips pressed together, no smile. Exactly one person",
+   "refs": [
+    "ananya"
+   ]
   }
  },
  "raat-gyarah-baje": {
@@ -385,6 +391,22 @@
    "prompt": "A luxurious penthouse office at night, a wall of glass, the lights of Lucknow far below. Exactly one person. Rajeev Rai, silver hair, black bandhgala, stands before the glass, one hand behind his back, the other hand open towards the city below, and turns his head to us with a cold proud smile",
    "refs": [
     "rai"
+   ]
+  },
+  "3.5": {
+   "prompt": "Rainy night at the edge of an empty road under yellow street lamps. In front Ishaan lies on his side on the wet road beside his fallen motorbike, blood on his forehead, eyes half open, his face twisted with pain; in the background Naina in a mustard yellow kurta and a flying yellow dupatta runs towards him, her arm stretched out, screaming. One man and one woman, two people in all",
+   "refs": [
+    "ishaan",
+    "naina"
+   ],
+   "looks": {
+    "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
+   }
+  },
+  "11.6": {
+   "prompt": "Rainy night, a memory. Seen from the front through the windscreen of a dark car: behind the wheel Kunal in a grey blazer, his face cold and tense, eyes fixed on the road; on the seat beside him a man sits in deep black shadow, nothing of him can be seen but a pair of round gold-rimmed glasses that flash in the light of a street lamp. Two men in all, nobody smiles",
+   "refs": [
+    "kunal"
    ]
   }
  },
@@ -1169,6 +1191,43 @@
     "riya",
     "aarav"
    ]
+  },
+  "6.5": {
+   "prompt": "Extreme close-up of Kabir's face at night in cold green light, wet hair, water drops on his glasses, eyes glassy and empty, lips parted in a whisper; behind his shoulder in the dark stands the faint silhouette of a woman with a veil. Every eyelash and drop tack sharp",
+   "refs": [
+    "kabir"
+   ]
+  },
+  "6.7": {
+   "prompt": "Night on the stone steps of an ancient stepwell, cold green light from the front. Kabir, seen from the chest up, has turned his head over his shoulder and stares straight into the camera, his face fully lit and clearly visible, empty eyes behind his glasses, no expression. Exactly one person",
+   "refs": [
+    "kabir"
+   ]
+  },
+  "7.4": {
+   "prompt": "Under clear green water, a strong torch beam from above lights ancient carved stone steps that lead further and further down into blackness, every chisel mark, moss tuft and carved flower on the steps sharp and clear, small bubbles rising. Nobody in the picture",
+   "refs": []
+  },
+  "7.6": {
+   "prompt": "Under clear green water, a strong torch beam lights an ancient stone doorway walled up with pale lime plaster; pressed deep into the plaster are dozens of small delicate handprints of a woman, one over the other, some with long scratch marks of fingernails. Carved Rajasthani stone frame, every crack sharp. Nobody in the picture",
+   "refs": []
+  },
+  "5.7": {
+   "prompt": "Night, close to the ground on a wet stone step at the edge of black water, torch light. A pale grey woman's hand with dark bridal henna and red glass bangles has shot up out of the water and grips the ankle of a man in jeans and a black boot, water drops flying in the air, every drop frozen and sharp. Only the leg and the hand in the picture, no faces",
+   "refs": []
+  },
+  "7.1": {
+   "prompt": "Blazing white midday sun straight above an ancient Rajasthani stepwell, bright golden sandstone, hundreds of geometric steps with hard black shadows, a small square of blue sky. Aarav in his black hoodie and Riya in her olive jacket climb down the steps, she points at the steps and counts, he shades his eyes. One man and one woman, two people in all",
+   "refs": [
+    "aarav",
+    "riya"
+   ]
+  },
+  "16.2": {
+   "prompt": "A small doctor's room, cold white light. In front an Indian doctor of 60 with grey hair and a white coat holds a thin glass thermometer up to the light and stares at it, shocked, eyes wide; behind him on the examination bed sits Kabir in glasses and a maroon shirt, pale as wax, and smiles calmly. Two men in all, both faces sharp",
+   "refs": [
+    "kabir"
+   ]
   }
  },
  "aakhri-chitthi": {
@@ -1187,6 +1246,18 @@
   "12.3": {
    "prompt": "Warm faded film colours of the nineties. The stone courtyard of a small Himalayan village house. An Indian grandfather in his sixties, brown skin, white moustache, khaki postman's uniform and cap, carries a laughing Indian girl of four with two short black braids and a small red scarf on his arm, her cheek against his. One old man and one small girl, two people in all",
    "refs": []
+  },
+  "3.5": {
+   "prompt": "Close-up by a sunny window of an old hill house. Shanti, silver hair in a bun, thin reading glasses, cream woollen shawl, holds one old yellowed handwritten letter against her heart with both hands, tears running down her cheeks, her eyes closed, a small trembling smile. The writing on the letter is hidden by her hands. Exactly one person",
+   "refs": [
+    "shanti"
+   ]
+  },
+  "5.5": {
+   "prompt": "Meera, in her red scarf, stands in a dim room by a window, shock on her face, her hand open: one old yellowed letter has just slipped from her fingers and floats down in the air in front of her, its writing only thin unreadable lines. Her eyes stare ahead, as if she saw a fire. Exactly one person",
+   "refs": [
+    "meera"
+   ]
   }
  }
 }

@@ -11,7 +11,8 @@
 import fs from "node:fs";
 import crypto from "node:crypto";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import os from "node:os";
+import { execFileSync, spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { speak } from "./voice.mjs";
 import { geminiSpeak, geminiPaint } from "./gemini.mjs";
@@ -234,15 +235,35 @@ function sharpen(files) {
 const GRADE = series.grade || "eq=contrast=1.05:saturation=1.05";
 const VIGNETTE = "vignette=PI/5";
 
-function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
+// Scenes waiting to be filmed: several at once, one after the other left most of the machine idle.
+const waiting = [];
+const AT_ONCE = Number(process.env.SCENES_AT_ONCE || Math.max(1, os.cpus().length - 1));
+
+async function filmWaiting() {
+  const one = async () => {
+    for (let job; (job = waiting.shift());) {
+      const part = job.out.replace(/\.mp4$/, ".part.mp4"); // a clip that was cut off must not pass for a finished one
+      const code = await new Promise((done) => spawn("python3", [...job.args, "--out", part], { stdio: ["ignore", "inherit", "inherit"] }).on("close", done));
+      if (code) throw new Error(`motion.py failed (${code}) for ${job.out}`);
+      fs.renameSync(part, job.out);
+      fs.rmSync(job.graded);
+    }
+  };
+  await Promise.all(Array.from({ length: AT_ONCE }, one));
+}
+
+function sceneClip(image, seconds, camera, out, { dim = false, fx = [], now = false } = {}) {
   sharpen([image]);
   image = hd(image);
   if (!FLAT) {
     const graded = out.replace(/\.mp4$/, "-g.png");
     ff("-i", image, "-vf", `scale=out_range=tv,format=yuv444p,${GRADE},format=bgr24`, "-frames:v", "1", graded);
-    execFileSync("python3", [path.join(HERE, "motion.py"), "--image", image, "--graded", graded, "--vignette", "--out", out, "--seconds", seconds.toFixed(3),
-      "--camera", camera, "--fx", fx.join(","), "--depth-model", DEPTH, ...(dim ? ["--dim"] : [])], { stdio: ["ignore", "inherit", "inherit"] });
-    fs.rmSync(graded);
+    const args = [path.join(HERE, "motion.py"), "--image", image, "--graded", graded, "--vignette", "--seconds", seconds.toFixed(3),
+      "--camera", camera, "--fx", fx.join(","), "--depth-model", DEPTH, ...(dim ? ["--dim"] : [])];
+    if (now) {
+      execFileSync("python3", [...args, "--out", out], { stdio: ["ignore", "inherit", "inherit"] });
+      fs.rmSync(graded);
+    } else waiting.push({ args, graded, out });
     return;
   }
   const n = Math.round(seconds * FPS);
@@ -285,7 +306,7 @@ function motionScene(image, moving, seconds, sc, out) {
   }
   const stillLen = seconds - clipLen + DIS;
   const still = out.replace(/\.mp4$/, "-still.mp4");
-  sceneClip(image, stillLen, "zoom-out", still, { fx: sc.fx });
+  sceneClip(image, stillLen, "zoom-out", still, { fx: sc.fx, now: true });
   ff("-i", still, "-i", motionPart, "-filter_complex",
     `[0:v][1:v]xfade=transition=fade:duration=${DIS}:offset=${(stillLen - DIS).toFixed(3)},format=yuv420p[v]`,
     "-map", "[v]", "-t", seconds.toFixed(3), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
@@ -422,7 +443,7 @@ function musicGate(ranges, total) {
   return `volume='min(1,${ranges.map(([a, b, i, o]) => r(a, b, i, o)).join("+")})':eval=frame,`;
 }
 
-function film(e, ep) {
+async function film(e, ep) {
   const dir = path.join(WORK, `e${e}-graded`); // scene clips from the crisp pictures, in the series' colours
   fs.mkdirSync(dir, { recursive: true });
   sharpen([...(series.recap && e > 1 ? [pic(e - 1, series.episodes[e - 2].scenes.length)] : []), ...ep.scenes.map((_, i) => pic(e, i + 1))]);
@@ -504,6 +525,7 @@ function film(e, ep) {
   events.push(`Dialogue: 0,${assTime(at + 0.5)},${assTime(at + END - 0.2)},Title,,0,0,0,,{\\fad(500,500)}${endText}`);
   events.push(`Dialogue: 0,${assTime(at + 1)},${assTime(at + END - 0.2)},Small,,0,0,0,,{\\fad(500,500)}KahaniTV`);
   const total = at + END;
+  await filmWaiting();
   scary.push([at + 0.9, total + 2, 1.2, 1.5]); // and under the end card ("next episode…"), after the hit
   if (!last) amb.push({ src: STINGER, start: at - 0.05, len: 3 });
   // A very quiet room tone under the whole episode, so the gaps between lines are never dead silence
@@ -710,7 +732,7 @@ for (const [i, ep] of series.episodes.entries()) {
       await sceneVoice(sc, wav(n, s));
     }
   }
-  if (!PREP) film(e, ep);
+  if (!PREP) await film(e, ep);
   if (!PREP && series.poster && e === 1) await poster();
 }
 

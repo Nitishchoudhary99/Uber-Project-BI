@@ -40,7 +40,9 @@ def depth_map(img, model_path, cache):
     # Soft edges: a hard depth step tears the picture; a soft one stretches it gently.
     d = cv2.GaussianBlur(d, (0, 0), sigmaX=w / 90)
     if cache:
-        np.save(cache, d)
+        part = f"{cache}.{os.getpid()}.npy"  # the title card films the same picture at the same moment
+        np.save(part, d)
+        os.replace(part, cache)
     return d
 
 
@@ -100,6 +102,7 @@ def main():
     ap.add_argument("--depth-model", required=True)
     ap.add_argument("--seed", type=int, default=7)
     a = ap.parse_args()
+    cv2.setNumThreads(2)  # film.mjs films several scenes at once
 
     img = cv2.imread(a.image, cv2.IMREAD_COLOR)
     h0, w0 = img.shape[:2]
