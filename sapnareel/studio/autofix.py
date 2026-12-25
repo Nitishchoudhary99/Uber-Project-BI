@@ -40,7 +40,12 @@ def say(line):
     print(line, flush=True)
 
 
+used_up = []  # the day's free allowance of the vision AI is gone: every further question of this run would only wait
+
+
 def ask(content, max_tokens=400):
+    if used_up:
+        raise RuntimeError(used_up[0])
     body = json.dumps({"messages": [{"role": "user", "content": content}], "max_tokens": max_tokens, "temperature": 0.2}).encode()
     req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT}/ai/run/{VISION}", data=body,
                                  headers={"authorization": f"Bearer {TOKEN}", "content-type": "application/json"})
@@ -50,6 +55,9 @@ def ask(content, max_tokens=400):
                 out = json.load(r)["result"]
             return out["choices"][0]["message"]["content"] if "choices" in out else out.get("response", "")
         except Exception as err:  # noqa: BLE001
+            if getattr(err, "code", 0) == 429 and b"daily free allocation" in err.read():
+                used_up.append("the vision AI's free allowance is used up until 00:00 UTC")
+                raise RuntimeError(used_up[0]) from err
             if i == 2:
                 raise
             time.sleep(10)
