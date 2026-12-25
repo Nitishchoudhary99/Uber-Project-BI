@@ -7,7 +7,8 @@
 Letters are found by RapidOCR (Apache-2.0), at normal size and enlarged. The hole is filled by LaMa (Apache-2.0).
 Pictures waiting in series/repaint.json are left alone: they get a new picture. The old picture is kept in
 .state/old-pictures, and qc_ok is taken away, so the normal check judges the changed picture like a new one.
-Needs: pip install rapidocr-onnxruntime. Letters that belong to the story (a note, a ticket): --skip 9.2,12.4
+Needs: pip install rapidocr-onnxruntime. Letters that belong to the story (a note, a ticket) stay: --skip 9.2,12.4 leaves the
+picture alone, --lit 14.7,15.1 takes only glowing red signs out of it.
 """
 import json
 import os
@@ -40,6 +41,12 @@ def letters(ocr, img):
             if not any(n[2] < o[4] and o[2] < n[4] and n[3] < o[5] and o[3] < n[5] for o in out):
                 out.append(n)
     return out
+
+
+def lit(img, f):
+    x0, y0, x1, y1 = [int(max(0, v)) for v in f[2:6]]
+    h, s, v = cv2.split(cv2.cvtColor(img[y0:y1 + 1, x0:x1 + 1], cv2.COLOR_BGR2HSV))
+    return float((((h < 14) | (h > 163)) & (s > 110) & (v > 90)).mean()) > 0.3
 
 
 def boards(shape, found):
@@ -101,6 +108,7 @@ def main():
     slug = os.path.basename(file).replace(".json", "")
     skip = set(sys.argv[sys.argv.index("--skip") + 1].split(",")) if "--skip" in sys.argv else set()
     skip |= set(json.load(open(os.path.join(HERE, "series", "repaint.json"))).get(slug, {}))
+    red = set(sys.argv[sys.argv.index("--lit") + 1].split(",")) if "--lit" in sys.argv else set()
     ocr = RapidOCR(intra_op_num_threads=THREADS, inter_op_num_threads=1)
     old = os.path.join(STATE, "old-pictures")
     os.makedirs(old, exist_ok=True)
@@ -110,7 +118,8 @@ def main():
             if f"{e}.{s}" in skip or not os.path.exists(pic):
                 continue
             img = cv2.imread(pic)
-            found = letters(ocr, img)
+            read = lambda i: [f for f in letters(ocr, i) if f"{e}.{s}" not in red or lit(i, f)]
+            found = read(img)
             if not found:
                 continue
             print(f"{e}.{s}", [(f[0], round(f[1], 2)) for f in found], flush=True)
@@ -118,7 +127,7 @@ def main():
                 continue
             for _ in range(2):  # a second look for what the first one missed
                 img = erase(img, boards(img.shape, found))
-                found = letters(ocr, img)
+                found = read(img)
                 if not found:
                     break
             if found:
