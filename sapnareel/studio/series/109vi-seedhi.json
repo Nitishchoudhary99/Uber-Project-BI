@@ -1,6 +1,6 @@
 {
  "series": "109वीं सीढ़ी",
-  "description": "राजस्थान की एक बावड़ी में दिन को एक सौ आठ सीढ़ियाँ होती हैं, और रात को एक सौ नौ। उस आख़िरी सीढ़ी से कोई लौटकर नहीं आया। आरव कैमरा लेकर वही गिनने निकला है।",
+ "description": "राजस्थान की एक बावड़ी में दिन को एक सौ आठ सीढ़ियाँ होती हैं, और रात को एक सौ नौ। उस आख़िरी सीढ़ी से कोई लौटकर नहीं आया। आरव कैमरा लेकर वही गिनने निकला है।",
  "about": "An original KahaniTV Studio horror series: a ghost-hunting YouTuber finds a Rajasthani stepwell that has 108 steps by day and 109 by night, and learns the curse is about his own family. 30 episodes of about 2 minutes. voice_speed and pause slow the telling down; recap opens each episode with the last scene of the one before. Cast entries are clean portraits (painted from 'look'); a scene that lists a cast key in refs gets that portrait as a reference and the look in its prompt.",
  "lang": "hi",
  "voice": "ai-male",
@@ -1019,11 +1019,12 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तब कालीसर हरा-भरा था। गाँव वाले नई बावड़ी बना रहे थे, और उसकी आख़िरी सीढ़ियाँ गढ़ रहा था एक जवान कारीगर — मोहन।",
-     "image_prompt": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan carving a step with a chisel",
+     "image_prompt": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan with an orange safa turban carving a step with a chisel",
      "camera": "pan-right",
      "refs": [
       "mohan"
@@ -1031,7 +1032,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "Mohan strikes the chisel with a hammer, stone dust flying"
+     "motion": "Mohan strikes the chisel with a hammer, stone dust flying",
+     "image_prompt_first": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan carving a step with a chisel"
     },
     {
      "narration": "मोहन के हाथों में जादू था। जिस पत्थर को छूता, वो फूल बन जाता। बावड़ी की हर दीवार पर उसने कमल और मोर उकेरे थे।",
@@ -1042,11 +1044,12 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "हर दोपहर गाँव की एक लड़की पानी भरने आती। रुक्मणी। सिर पर मटका, पैरों में पायल, और आँखों में मोहन के लिए एक चोरी-छिपी मुस्कान।",
-     "image_prompt": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, silver anklets, a shy smile",
+     "image_prompt": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, silver anklets, and a shy smile. Ensure the scene is in sepia and the girl has a shy smile.",
      "camera": "zoom-out",
      "refs": [
       "rukmini_alive"
@@ -1055,11 +1058,12 @@
       "dust",
       "glow"
      ],
-     "motion": "She walks gracefully down the steps, her skirt swaying"
+     "motion": "She walks gracefully down the steps, her skirt swaying",
+     "image_prompt_first": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, silver anklets, a shy smile"
     },
     {
      "narration": "मोहन कहता, 'ये बावड़ी पूरी हो जाए, फिर तेरे बापू से तेरा हाथ माँगूँगा।' रुक्मणी हँसकर पानी के छींटे मारती और भाग जाती।",
-     "image_prompt": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water",
+     "image_prompt": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water. Mohan should have an orange safa turban and a visible white dhoti.",
      "camera": "pan-left",
      "refs": [
       "rukmini_alive",
@@ -1068,11 +1072,12 @@
      "fx": [
       "glow"
      ],
-     "who": "mohan"
+     "who": "mohan",
+     "image_prompt_first": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water"
     },
     {
      "narration": "एक शाम दोनों सबसे नीचे की सीढ़ी पर बैठे थे। मोहन ने उसकी कलाई पर लाल धागे का कंगन बाँधा, और रुक्मणी ने वैसा ही एक धागा मोहन की कलाई पर। 'ये हमारा वादा है।'",
-     "image_prompt": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light",
+     "image_prompt": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light. Ensure Rukmini has kohl-lined eyes, a gold nose ring, a red odhni with a gold border, and silver anklets.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive",
@@ -1081,7 +1086,8 @@
      "fx": [
       "glow"
      ],
-     "who": "mohan"
+     "who": "mohan",
+     "image_prompt_first": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light"
     },
     {
      "narration": "रिया रुककर बोली, 'ये सब ठाकुर ने लिखा है... इतने ध्यान से। जैसे वो रोज़ इन्हें देख रहा था।'",
@@ -1094,11 +1100,12 @@
      "fx": [
       "flicker"
      ],
-     "who": "riya"
+     "who": "riya",
+     "qc_ok": true
     },
     {
      "narration": "और वो देख रहा था। बावड़ी के ऊपर, घोड़े पर बैठा, ठाकुर जसवंत सिंह रुक्मणी को ऐसे घूर रहा था, जैसे शिकारी अपने शिकार को।",
-     "image_prompt": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind",
+     "image_prompt": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind. Ensure the turban is maroon with a jewel and the attire matches the reference photo, including the thick upturned moustache and embroidered angarkha.",
      "camera": "zoom-in",
      "refs": [
       "jaswant"
@@ -1106,7 +1113,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "The horse shifts restlessly, the Thakur's cape moves in the wind"
+     "motion": "The horse shifts restlessly, the Thakur's cape moves in the wind",
+     "image_prompt_first": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind"
     }
    ]
   },
