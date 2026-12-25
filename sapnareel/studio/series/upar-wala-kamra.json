@@ -8,7 +8,7 @@
  "pause": 1.8,
  "recap": true,
  "format": "vertical",
- "style": "cinematic photoreal Indian drama film, 35mm, soft natural light, misty Himachal hills, warm amber and cool blue tones, film grain",
+ "style": "cinematic photoreal Indian drama film, 35mm, soft natural light, warm amber and cool blue tones, film grain",
  "grade": "eq=contrast=1.06:saturation=0.9,colorbalance=rs=0.03:bs=0.04",
  "gemini_voice": "Charon",
  "gemini_style": "Narrate in Hindi warmly and slowly, like a human storyteller with feeling",
@@ -30,7 +30,7 @@
    "gemini_style": "Speak in Hindi as a sweet, innocent little girl"
   },
   "meera": {
-   "look": "Meera, 34, Indian woman, long dark hair in a loose braid, soft smile, maroon shawl over a cream kurta",
+   "look": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta",
    "voice": "hf_beta",
    "voice_speed": 0.95,
    "pitch": 1,
@@ -38,7 +38,7 @@
    "gemini_style": "Speak in Hindi as a warm, loving mother, softly"
   },
   "kamla": {
-   "look": "Kamla Devi, 65, Indian landlady, silver hair in a bun, round glasses, grey shawl, prayer beads in hand",
+   "look": "Kamla Devi, 65, Indian grandmother, silver hair in a bun, round glasses, grey shawl",
    "voice": "hf_beta",
    "voice_speed": 0.88,
    "pitch": 0.9,

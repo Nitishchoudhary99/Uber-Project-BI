@@ -503,28 +503,301 @@
   }
  },
  "upar-wala-kamra": {
+  "1.2": {
+   "prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. Kamla stands in the doorway with a big ring of old iron keys in her hand and looks past Vikram, cold and hurt, not at him. Vikram stands before her on the step with a suitcase, his head lowered with guilt, no smile. Exactly two people",
+   "refs": [
+    "kamla",
+    "vikram"
+   ]
+  },
+  "1.4": {
+   "prompt": "Inside an old wooden house in the hills at night, black windows, one warm hanging lamp over a small wooden dinner table with steel plates of roti and dal. Pihu, sitting at the table, has stopped eating and looks up at the ceiling with a happy, secret smile. Vikram, sitting opposite her, stares at her, uneasy. Exactly two people",
+   "refs": [
+    "pihu",
+    "vikram"
+   ]
+  },
+  "2.1": {
+   "prompt": "Inside an old wooden house in the hills, a small kitchen in morning light, a wooden breakfast table with a glass of milk and toast. Pihu touches her own hair, dreamy, telling her father something; Vikram across the table has stopped moving and listens, frightened. Exactly two people",
+   "refs": [
+    "pihu",
+    "vikram"
+   ]
+  },
+  "2.2": {
+   "prompt": "Inside an old wooden house in the hills, close-up in a dim kitchen. Exactly one person. Vikram holds a white cup of coffee in both hands and has forgotten it, his eyes wide and wet, his face pale, a plain wooden wall behind him",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "2.3": {
+   "prompt": "Close-up from above of a child's crayon drawing lying on a wooden table in morning light, wax crayons around it. The drawing shows a house with two floors; in front of the house stand one man and one little girl hand in hand; in the upstairs window under the roof one woman with one long black braid. Childish wobbly lines, no letters",
+   "refs": []
+  },
   "2.4": {
    "prompt": "The dark top of an indoor wooden staircase in an old house at night, plank walls and a plank ceiling all around, no window. Exactly one person. Vikram stands close to an old closed plank door, one lit candle in his left hand, its flame the only light on his tense face, while his right hand turns an old brass key in a rusty iron padlock on the door latch",
    "refs": [
     "vikram"
    ]
   },
+  "2.5": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, lit only by one candle flame. Thick dust and cobwebs, the swing empty and still, on the window sill a neatly folded maroon woollen shawl, the window black. Nobody in the room",
+   "refs": []
+  },
+  "2.6": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night. Exactly one person. Vikram in front holds a candle whose flame bends to one side; he has frozen and slowly turns his head to look back over his shoulder in fear at the dark open door behind him, where a soft pale light begins to glow",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "3.1": {
+   "prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, one hand on the frame, her eyes full of tears, a small trembling smile of longing, black darkness behind her",
+   "refs": [
+    "meera"
+   ]
+  },
   "3.2": {
-   "prompt": "Night inside a small wooden attic room, sloping roof beams, an old cradle in the corner, several candles on the floor. Exactly two people. Vikram kneels on the wooden floor and cries, face in his hands; Meera in her cream kurta and maroon shawl bends over him, her hand on his shoulder, and weeps too: her face full of grief, tears on her cheeks, lips pressed together, no smile",
+   "prompt": "Night inside a small wooden attic room, sloping roof beams, an old wooden plank swing hanging on two ropes from the roof beam, several candles on the floor. Exactly two people. Vikram kneels on the wooden floor and cries, face in his hands; Meera in her cream kurta and maroon shawl bends over him, her hand on his shoulder, and weeps too: her face full of grief, tears on her cheeks, lips pressed together, no smile",
    "refs": [
     "vikram",
     "meera"
+   ]
+  },
+  "3.3": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, close-up by candle light. Exactly one person. Meera looks at us with deep strange sorrow, her lips parted as if she wants to say something and cannot, tears standing in her eyes",
+   "refs": [
+    "meera"
+   ]
+  },
+  "4.2": {
+   "prompt": "Inside an old wooden house in the hills, a dim sitting room with stone walls and a burning fireplace. Vikram leans forward from a low stool and pours his heart out, desperate, one hand on his chest; Dr. Sen sits in an armchair and looks sadly into the flames, not at him. Exactly two people",
+   "refs": [
+    "vikram",
+    "dr_sen"
+   ]
+  },
+  "4.3": {
+   "prompt": "Inside an old wooden house in the hills, close-up by the warm light of a fireplace. Exactly one person. Dr. Sen has taken off his rimless glasses, holds them in his hand and speaks very gently, his eyes full of pity",
+   "refs": [
+    "dr_sen"
+   ]
+  },
+  "5.1": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, blue moonlight and one candle. Exactly one person. Meera stands beside the swing, crying, tears running down her cheeks, one hand stretched out towards us",
+   "refs": [
+    "meera"
+   ]
+  },
+  "5.3": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night. Vikram, seen from behind over his shoulder, stands before a big old mirror in a carved wooden frame. The glass shows only the empty room: the swing, the window and a burning candle, and no person at all. His hand touches the glass in horror",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "5.4": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, one candle on the floor. Exactly one person. Meera, small and alone, a white bandage around her forehead, sits on the floor beside the empty swing, her cheek against its rope, her eyes closed, singing softly, tears on her face",
+   "refs": [
+    "meera"
+   ],
+   "looks": {
+    "meera": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta, white bandage around her forehead"
+   }
+  },
+  "5.5": {
+   "prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. Kamla lays a ring of old iron keys into the hands of Meera, who stands on the step with a white bandage around her forehead and a small bag. Behind them in the shadow the faint pale see-through outline of a man watches, unnoticed",
+   "refs": [
+    "kamla",
+    "meera"
+   ],
+   "looks": {
+    "meera": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta, white bandage around her forehead"
+   }
+  },
+  "5.6": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, soft moonlight. Pihu takes her father's hand in both of hers and looks up at him with wise, loving eyes; Vikram kneels before her, crying. Both glow faintly pale, as if made of moonlight. Exactly two people",
+   "refs": [
+    "pihu",
+    "vikram"
+   ]
+  },
+  "6.1": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, just before dawn, the first blue light in the small window. Exactly one person. Meera sits on the window seat, knees drawn up, forehead against the glass, worn out and alone, no smile",
+   "refs": [
+    "meera"
+   ]
+  },
+  "6.2": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, dawn light in the small window. Vikram, glowing faintly pale like moonlight, kneels before Meera and holds her face in his hands, begging her forgiveness; Meera, sitting, cries with closed eyes. Exactly two people",
+   "refs": [
+    "vikram",
+    "meera"
+   ]
+  },
+  "6.3": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, soft golden dawn light. On the floor Vikram holds sleeping Pihu in his arms, her head on his shoulder, a peaceful smile on her face; Meera sits close beside them, one hand on Pihu's hair, singing softly with tears in her eyes. Vikram and Pihu glow faintly pale. Exactly three people",
+   "refs": [
+    "meera",
+    "vikram",
+    "pihu"
    ]
   },
   "6.4": {
    "prompt": "Sunrise over a misty Himachal hillside with pine trees. Far away in the mist exactly two faint shadows walk away hand in hand, one tall man and one small girl with two braids, already half dissolved into the golden light. Nobody else",
    "refs": []
   },
+  "7.1": {
+   "prompt": "The corridor of a small children's hospital, soft daylight, coloured paper birds on the wall. Exactly one person. Meera, a story book pressed to her chest, has stopped dead at the half open door of a ward, her hand on the frame, her face pale with shock, listening",
+   "refs": [
+    "meera"
+   ]
+  },
+  "7.4": {
+   "prompt": "A bright children's hospital ward, white iron beds, a window with rain drops. Meera kneels on the floor before a small indoor swing and holds its rope, her eyes wet, shaken; Tara sits on the swing and looks at her with calm, innocent eyes. Exactly two people",
+   "refs": [
+    "meera",
+    "tara"
+   ]
+  },
+  "7.5": {
+   "prompt": "A bright children's hospital ward, white iron beds behind. Exactly one person, close-up. Tara lays her small hand on her chest, where the upper end of a thin pale surgery scar shows at the collar, and smiles shyly",
+   "refs": [
+    "tara"
+   ]
+  },
+  "8.3": {
+   "prompt": "A hospital corridor at night, cold green light, a memory. Exactly one person clearly seen. Meera lies half sitting on a stretcher, a white bandage around her head, her bandaged hand shaking as it signs a sheet of paper on a clipboard held out by a nurse's hands; her face numb, tears running, no smile",
+   "refs": [
+    "meera"
+   ]
+  },
+  "8.4": {
+   "prompt": "A doctor's room in a children's hospital, soft daylight. Meera kneels before Tara with a stethoscope in her ears and holds its round end on the girl's chest; she hears the heart and breaks into tears, her free hand over her mouth; Tara watches her, curious. Exactly two people",
+   "refs": [
+    "meera",
+    "tara"
+   ]
+  },
+  "8.5": {
+   "prompt": "A doctor's room in a children's hospital, soft daylight, close-up. Meera, tears on her cheeks, kisses the small hand of Tara; Tara laughs brightly. Exactly two people",
+   "refs": [
+    "meera",
+    "tara"
+   ]
+  },
+  "8.7": {
+   "prompt": "Close-up of the front corner of an old Indian truck in a hospital car park, grey daylight, wet ground. Fresh bright blue paint covers the metal, but under the paint the mudguard is pressed in by a big deep old dent, rust showing at its edge. Nobody, no letters, no number plate",
+   "refs": []
+  },
+  "9.3": {
+   "prompt": "A poor little one-room hut of tin and stone on a steep hillside in the afternoon. Exactly one person. Meera stands before its small window and stares, shaken: a child's crayon drawing is stuck to the inside of the glass, a house with a woman with one long braid in the upstairs window",
+   "refs": [
+    "meera"
+   ]
+  },
+  "9.4": {
+   "prompt": "Close-up: the two hands of a woman in cream sleeves and a maroon shawl hold two children's crayon drawings side by side, one old and yellowed, one new. Both show almost the same picture: a house with two floors, a man and a little girl in front of it, a woman with one long black braid in the upstairs window. No letters",
+   "refs": [
+    "meera"
+   ]
+  },
+  "9.5": {
+   "prompt": "The open door of a poor hut, dim light inside. Mohan stands in the doorway, frozen with terror; a paper bag has just slipped from his hand and white pills scatter over the stone floor. Meera faces him, seen from the side, serious, her eyes searching his face, no smile. Exactly two people",
+   "refs": [
+    "mohan",
+    "meera"
+   ]
+  },
+  "9.7": {
+   "prompt": "Midnight, heavy snowfall before the door of an old hill house, a lantern above. Exactly one person. Mohan stands knee-deep in the snow, bareheaded, snow on his short grey hair and shoulders, his hands folded, tears frozen on his weathered face",
+   "refs": [
+    "mohan"
+   ],
+   "looks": {
+    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
+   }
+  },
+  "10.1": {
+   "prompt": "Inside an old wooden house in the hills at night, a dim sitting room with stone walls and a burning fireplace, black window. Mohan sits on the floor by the fire, his woollen cap crushed in his hands, his head bowed in shame; behind him an empty chair; Meera stands beside the fireplace, stiff, pale, her arms wrapped around herself. Exactly two people",
+   "refs": [
+    "mohan",
+    "meera"
+   ],
+   "looks": {
+    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
+   }
+  },
+  "10.3": {
+   "prompt": "Inside an old wooden house in the hills at night, close-up by the light of a fireplace. Exactly one person. Mohan weeps, his face hidden in his two rough hands, sparks rising from the burning wood behind him",
+   "refs": [
+    "mohan"
+   ],
+   "looks": {
+    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
+   }
+  },
+  "10.4": {
+   "prompt": "Inside an old wooden house in the hills at night by the light of a fireplace. Mohan, on his knees on the floor, looks up with a face wet with tears, his hands open; Meera, standing over him, has clapped both hands over her mouth, her eyes wide with pain. Exactly two people",
+   "refs": [
+    "mohan",
+    "meera"
+   ],
+   "looks": {
+    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
+   }
+  },
   "10.5": {
    "prompt": "Evening in a cold hospital corridor. Mohan, woollen cap in his hand, eyes full of tears, holds out a small worn photograph of a little girl with short bob hair and pleads; Meera in her maroon shawl looks at the photograph, her lips pressed together, torn between anger and pity. Exactly two people, nobody smiles",
    "refs": [
     "meera",
     "mohan"
+   ]
+  },
+  "10.6": {
+   "prompt": "Inside an old wooden house in the hills at night by the light of a fireplace. Exactly one person. Meera sits on a low stool with a small yellow woollen children's cardigan in her lap and strokes it with her fingertips, silent tears falling on it",
+   "refs": [
+    "meera"
+   ]
+  },
+  "10.7": {
+   "prompt": "Night, a heavy snowstorm, seen from the porch of an old hill house. Exactly one person. Tara, small, in her blue pinafore and grey sweater, without a coat, runs away from us up the dark snowy hill, looking back over her shoulder, crying",
+   "refs": [
+    "tara"
+   ]
+  },
+  "11.3": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, snow on the window, blue moonlight. Exactly one person. Tara sits curled up on the swing, arms around her knees, shivering, her lips pale blue, her eyes half closed, singing very softly; the ropes of the swing hang slanted in mid movement",
+   "refs": [
+    "tara"
+   ]
+  },
+  "11.4": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, snow on the window, warm candle light. Meera kneels and wraps her maroon shawl tightly around Tara, who sits on the swing in a yellow woollen cardigan, shivering, her lips pale; Meera's face is full of fear and love. Exactly two people",
+   "refs": [
+    "meera",
+    "tara"
+   ]
+  },
+  "11.5": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, warm candle light. In front Meera, on the floor, holds Tara, in a yellow woollen cardigan, in her arms, both singing softly. On the misted window behind them two pale shadows of mist: one tall man and one little girl with two braids, hand in hand",
+   "refs": [
+    "meera",
+    "tara"
+   ]
+  },
+  "11.6": {
+   "prompt": "The open doorway of an attic room at night, warm candle light from inside, a dark wooden staircase behind. Exactly one person. Mohan has fallen on his knees on the threshold, hands folded before his face, weeping, snow on his jacket",
+   "refs": [
+    "mohan"
+   ],
+   "looks": {
+    "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
+   }
+  },
+  "11.7": {
+   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, candle light. Tara, wrapped in a maroon shawl, presses her hand to her chest and gasps for air, her face white; Meera holds her in one arm and presses a mobile phone to her ear with the other hand, terrified. Exactly two people",
+   "refs": [
+    "tara",
+    "meera"
    ]
   },
   "12.1": {
@@ -540,6 +813,13 @@
    "refs": [
     "meera",
     "mohan"
+   ]
+  },
+  "12.7": {
+   "prompt": "A cosy bedroom at night, warm lamp light, a wooden wall. Tara sleeps under a blanket with a peaceful smile; Meera rests her ear on the girl's chest and listens to her heartbeat, eyes closed, one happy tear on her cheek. Exactly two people",
+   "refs": [
+    "meera",
+    "tara"
    ]
   }
  },
