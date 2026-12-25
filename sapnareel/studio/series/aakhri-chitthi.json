@@ -1,11 +1,11 @@
 {
  "series": "आख़िरी चिट्ठी",
-  "description": "डाकघर की बंद अलमारी से एक नीला लिफ़ाफ़ा निकला, जो उनतालीस साल से अपने पते पर नहीं पहुँचा। मीरा उसे पहुँचाने निकली, और हर मोड़ पर कहानी उसके अपने घर के और क़रीब आती गई।",
+ "description": "डाकघर की बंद अलमारी से एक नीला लिफ़ाफ़ा निकला, जो उनतालीस साल से अपने पते पर नहीं पहुँचा। मीरा उसे पहुँचाने निकली, और हर मोड़ पर कहानी उसके अपने घर के और क़रीब आती गई।",
  "about": "An original KahaniTV Studio series: a young postwoman in a Himalayan town finds a letter that was never delivered in 1987, and then a whole sack of them: a fire, a brother's crime, a stolen baby and a family found again. 20 episodes: season 2 finds Meera's mother Kamla, alive. Scene refs (\"episode.scene\") name earlier pictures whose people should look the same. fx: atmosphere on the moving shot (fog, dust, embers, flicker, glow). motion: what moves in the shot, for the image-to-video model.",
  "lang": "hi",
  "voice": "ai",
  "format": "vertical",
- "style": "cinematic photoreal, 35mm film look, soft Himalayan light, shallow depth of field, rich natural colours",
+ "style": "cinematic photoreal, 35mm film look, soft Himalayan light, rich natural colours",
  "episodes": [
   {
    "title": "आख़िरी चिट्ठी — बिना पते की चिट्ठी",

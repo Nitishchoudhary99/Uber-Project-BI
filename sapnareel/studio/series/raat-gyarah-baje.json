@@ -8,7 +8,7 @@
  "pause": 1.7,
  "recap": true,
  "format": "vertical",
- "style": "cinematic photoreal Indian romantic film, 35mm, old Lucknow, warm light, soft bokeh, film grain",
+ "style": "cinematic photoreal Indian romantic film, 35mm, old Lucknow, warm light, film grain",
  "grade": "eq=contrast=1.05:saturation=1.0,colorbalance=rs=0.04:bs=0.02",
  "gemini_voice": "Aoede",
  "gemini_style": "Narrate in Hindi softly and warmly, like a late-night love story told close to the listener",

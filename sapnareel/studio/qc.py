@@ -8,6 +8,8 @@ Checks
   film:   opens, has video + audio, 1080x1920, length 60-240 s, no black stretch > 1.5 s, no frozen picture > 6 s
           (a still picture with a camera move is not frozen), loudness -18..-11 LUFS, no clipping
           and never blurred: twice a second the frame is compared with its painted picture (title and end card too)
+  faces:  the biggest face of every painted picture is in focus (a picture can be painted with its main person blurred;
+          next to its own picture such a film looks fine). Faces are found with YuNet (OpenCV Zoo, MIT licence)
   voices: every scene has one, 1-40 s, not silent, no long dead air inside, and all scenes sound like the same
           voice engine (sample-rate, exact-zero samples and high-frequency share within the series' range;
           this caught episodes that were half one voice and half another)
@@ -101,6 +103,42 @@ def edges(hd, painted):
     a, b = g(hd), g(painted)
     at = b >= np.percentile(b, 97)
     return float(np.median(a[at] / b[at]))
+
+
+FOCUS = 0.085  # the main face's strongest edges against its contrast (712 painted faces: the only blurred one 0.07, all others 0.10 and more)
+
+
+def focus(picture):
+    """How sharp the biggest face of a painted picture is; None without a face big enough to judge (60 of 768 px)."""
+    im = cv2.imread(picture)
+    if im is None:
+        return None
+    k = 768 / im.shape[1]
+    im = cv2.resize(im, (768, round(im.shape[0] * k)), interpolation=cv2.INTER_AREA) if k != 1 else im
+    small = cv2.resize(im, (384, im.shape[0] // 2), interpolation=cv2.INTER_AREA)
+    cv2.setLogLevel(2)  # errors only
+    finder = cv2.FaceDetectorYN.create(os.path.join(HERE, "models", "face_detection_yunet_2023mar.onnx"), "", (small.shape[1], small.shape[0]), 0.6)
+    found = finder.detect(small)[1]
+    if found is None:
+        return None
+    x, y, w, h = max(([2 * float(v) for v in f[:4]] for f in found), key=lambda f: f[2] * f[3])
+    if w < 60:
+        return None
+    c = im[max(0, int(y + 0.12 * h)):int(y + 0.95 * h), max(0, int(x + 0.08 * w)):int(x + 0.92 * w)]
+    g = cv2.cvtColor(cv2.bilateralFilter(c, 5, 28, 3), cv2.COLOR_BGR2GRAY)  # the film grain goes, edges stay
+    g = cv2.resize(g, (160, round(g.shape[0] * 160 / g.shape[1])), interpolation=cv2.INTER_AREA if g.shape[1] > 160 else cv2.INTER_CUBIC)
+    g = cv2.medianBlur(g, 3).astype(np.float32)
+    edge = np.hypot(cv2.Sobel(g, cv2.CV_32F, 1, 0) / 8, cv2.Sobel(g, cv2.CV_32F, 0, 1) / 8)
+    return float(np.percentile(edge, 99) / (np.percentile(g, 97) - np.percentile(g, 3) + 8))
+
+
+def face_checks(slug, e, nscenes):
+    bad = []
+    for s in range(1, nscenes + 1):
+        k = focus(os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg"))
+        if k is not None and k < FOCUS:
+            bad.append(f"unfocused face (scene {s}): {k:.3f}, the picture itself must be painted again")
+    return bad
 
 
 def seen(f, fps=2):
@@ -253,6 +291,7 @@ def main():
         bad, vstats = voice_checks(slug, e, n)
         if "--voices" not in sys.argv:
             bad += motion_checks(slug, e, n)
+            bad += face_checks(slug, e, n)
             bad += film_checks(os.path.join(STATE, f"{slug}-episode-{e}.mp4"))
             bad += sharp_checks(slug, e, n, os.path.join(STATE, f"{slug}-episode-{e}.mp4"))
         ok = not bad

@@ -11,6 +11,6 @@ export function picturePrompt(series, scene) {
     || `Character portrait of ${scene.look}, upper body, looking at the camera, plain softly lit dark grey background`;
   const who = looks.length && scene.image_prompt ? ` Characters: ${looks.join("; ")}.` : "";
   const prompt = `${keep}${body}.${who} Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
-    + "main subject well inside the frame, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
+    + "main subject well inside the frame, deep focus: every face and the main subject tack sharp, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
   return { prompt, body, who };
 }

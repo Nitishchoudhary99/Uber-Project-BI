@@ -89,7 +89,8 @@ def judge_picture(series, slug, e, s, sc):
         "\"better_prompt\": \"a rewritten picture prompt that fixes the problem, or empty\"}.\n"
         "Mark ok=false only for real problems a viewer would notice: a character clearly not the same person as the "
         "reference photo (different age, gender or face), deformed or extra faces, hands or limbs, wrong number of "
-        "people, visible text, letters or watermarks, or a picture that does not show the scene at all. Small style "
+        "people, visible text, letters or watermarks, the main person or main object out of focus or blurry, or a picture "
+        "that does not show the scene at all. Small style "
         "differences are fine. The better_prompt must keep the scene's meaning and say plainly what to avoid.")}]
     return as_json(ask(content))
 
@@ -166,6 +167,10 @@ def main():
         # 2. film, voices, motion (qc.py)
         bad, _ = qc.voice_checks(slug, e, n)
         bad += qc.motion_checks(slug, e, n)
+        blurred = qc.face_checks(slug, e, n)
+        if blurred and not fixes:  # filming it again does not help: the scene goes into series/repaint.json with a new description
+            say(f"{slug} e{e} FAIL: " + "; ".join(blurred))
+            return 1
         if os.path.exists(episode_mp4) and not fixes:
             bad += qc.film_checks(episode_mp4)
             bad += qc.sharp_checks(slug, e, n, episode_mp4)
