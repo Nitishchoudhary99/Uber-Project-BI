@@ -4,11 +4,11 @@
 //   - speed 0.75x-2x · seek bar you can drag · picture-in-picture · full screen · lock-screen controls
 //   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
-import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view, waitSign, warmVideo } from "/lib.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
-import { fmtTime, fmtCount, setMark, shareLink, ProgressSaver, GENRES as MOODS } from "/series.js";
+import { fmtTime, fmtCount, setMark, shareLink, seriesName, savedList, withPhoneProgress, about, ProgressSaver, GENRES as MOODS } from "/series.js";
 import { ico, LOGO_MARK } from "/icons.js";
 import { download, isDownloaded, downloading, supported as offlineOk } from "/offline.js";
 
@@ -22,20 +22,26 @@ const getSpeed = () => {
 };
 const autoNextOn = () => localStorage.getItem("kahanitv-autonext") !== "off";
 const isPhone = () => matchMedia("(max-width: 700px)").matches;
-const epName = (title, series) => (title && title !== series ? title.split(" — ").pop() : "");
+const epName = (title, series) => { const n = String(title || "").split(" — ").pop(); return n === series ? "" : n; };
 
 export async function watchView(id, extra) {
-  app().innerHTML = LOADING; // free episodes open for all; the server sends others to login / plans
-  let story;
-  try {
-    story = await api(`/api/stories/${id}`);
-  } catch (err) {
-    if (!err.redirected) {
-      app().innerHTML = `<div class="empty"><h1>Story not found</h1><p>${esc(err.message)}</p><a class="btn" href="#/">Back home</a></div>`;
+  let story = extra ? null : fromList(id);
+  if (!story) {
+    waiting(id);
+    try {
+      story = await api(`/api/stories/${id}`); // free episodes open for all; the server sends others to login / plans
+    } catch (err) {
+      if (!err.redirected && location.hash.split("/")[2] === id) {
+        document.body.classList.remove("feed-mode");
+        const gone = err.status === 404;
+        app().innerHTML = `<div class="empty"><h1>${gone ? "Story not found" : "Can't open this story"}</h1><p>${esc(gone ? err.message : "Check the internet and try again.")}</p>
+          ${gone ? "" : `<button class="btn btn-play" id="again">${ico("replay", 18)} Try again</button>`} <a class="btn" href="#/">Back home</a></div>`;
+        document.getElementById("again")?.addEventListener("click", () => watchView(id, extra));
+      }
+      return;
     }
-    return;
+    if (location.hash.split("/")[2] !== id) return; // the viewer already went elsewhere
   }
-  if (location.hash.split("/")[2] !== id) return; // the viewer already went elsewhere
   const c = context(story);
   if (isPhone()) return feedView(story, c, extra);
 
@@ -48,11 +54,50 @@ export async function watchView(id, extra) {
   view.active = { destroy: ep.destroy };
 }
 
+/**
+ * An episode put together from the story list this visit already fetched: the video starts with the tap, with no
+ * question to the server first. Null when the list does not have all that is needed (stories without a video, the
+ * team's tools, locked episodes): those ask the server.
+ */
+function fromList(id) {
+  const ep = state.list?.find((s) => s.id === id);
+  if (!ep?.video_key || state.me?.is_admin) return null;
+  if (!state.me?.has_access && (ep.episode || 1) > (state.config.free_episodes || 2)) return null;
+  const eps = state.list.filter((s) => s.series_id === ep.series_id).sort((a, b) => a.episode - b.episode).map((s) => ({ ...s, status: "ready" }));
+  return {
+    ...ep, idea: about(eps[0]), scenes: [], episodes: eps, series_title: eps[0].title,
+    progress: ep.duration ? { position: ep.position, duration: ep.duration, watched_at: ep.watched_at } : null,
+  };
+}
+
+/** While the server answers, phones already show the episode's picture and name (from the last list), not a blank page. */
+function waiting(id) {
+  const ep = isPhone() && savedList()?.find((s) => s.id === id);
+  if (!ep) {
+    app().innerHTML = LOADING;
+    return;
+  }
+  document.body.classList.add("feed-mode");
+  view.active = { destroy: () => document.body.classList.remove("feed-mode") };
+  app().innerHTML = `
+    <section class="ep-feed"><article class="ep-slide ${ep.format === "vertical" ? "" : "wide"}">
+      <div class="ep-cover" style="background-image:url('${ep.cover_key ? thumbUrl(ep.cover_key) : ""}')"></div>
+      ${LOGO_MARK}
+      <a class="pl-icon ep-back" href="#/" aria-label="Back">${ico("back", 22)}</a>
+      <div class="ep-cap"><strong>${esc(seriesName(ep.title))}</strong><span>Episode ${ep.episode}</span></div>
+      <div class="ep-wait" role="status" aria-label="Loading"></div>
+    </article></section>`;
+}
+
 /** What every part of the page needs to know about this episode and its viewer. */
 function context(story) {
   const me = state.me;
   const isOwner = !!me?.is_admin; // only the KahaniTV team makes and edits stories
-  const eps = story.episodes.filter((e) => e.status === "ready" || e.id === story.id);
+  const eps = withPhoneProgress(story.episodes.filter((e) => e.status === "ready" || e.id === story.id));
+  story.series_title = eps.length > 1 ? seriesName(story.series_title) : story.series_title;
+  // Where this viewer left off: what the server knows, or this phone if that is newer.
+  const [here] = withPhoneProgress([{ id: story.id, ...story.progress }]);
+  story.progress = here.duration ? here : null;
   const at = eps.findIndex((e) => e.id === story.id);
   const free = state.config.free_episodes || 2;
   const pass = !!(me?.has_access || me?.is_admin);
@@ -89,10 +134,12 @@ function playerHtml(story, c, { feed = false } = {}) {
       <div class="pl ${video ? "pl-video" : "pl-scenes"}" id="pl" tabindex="-1">
         ${cover ? `<div class="pl-bg" style="background-image:url('${cover}')"></div>` : ""}
         ${media}
+        ${video ? `<div class="pl-mid" aria-hidden="true">${ico("play", 40)}</div><div class="pl-wait" role="status" aria-label="Loading"></div>` : ""}
         <div class="pl-tap" id="pl-tap" aria-hidden="true"></div>
         ${LOGO_MARK}
         <div class="pl-flash" id="pl-flash" aria-live="polite"></div>
         <div class="pl-toast" id="pl-toast" hidden></div>
+        <div class="pl-sound" aria-hidden="true">${ico("mute", 18)} Tap for sound</div>
         <div class="pl-top">
           <a class="pl-icon" href="#/" id="pl-back" aria-label="Back">${ico("back", 22)}</a>
           <div class="pl-title"><strong>${esc(story.series_title)}</strong>${epLabel ? `<span>Episode ${story.episode}${eps.length > 1 ? ` of ${Math.max(eps.length, ...eps.map(x => +x.episode || 0))}` : ""}</span>` : ""}</div>
@@ -277,7 +324,8 @@ function feedView(first, c0, extra) {
   const known = new Map([[first.id, Promise.resolve(first)]]);
   const getEp = (id) => {
     if (!known.has(id)) {
-      known.set(id, fetch(`/api/stories/${id}`, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+      const ready = fromList(id);
+      known.set(id, ready ? Promise.resolve(ready) : fetch(`/api/stories/${id}`, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
     }
     return known.get(id);
   };
@@ -341,7 +389,7 @@ function feedView(first, c0, extra) {
     mounted = { slide, pl, ep: mountEpisode(story, c, pl, i === start ? extra : "", { goNext: nextSlide ? () => goTo(nextSlide) : null, onPick: pick }) };
     // The next episode gets ready while this one plays, so the swipe is instant.
     const n = eps[i + 1];
-    if (n && !c0.locked(n)) getEp(n.id).then(warmVideo);
+    if (n && !c0.locked(n)) getEp(n.id).then(loadStart);
   };
   const io = new IntersectionObserver((entries) => {
     for (const en of entries) if (en.isIntersecting && en.intersectionRatio >= 0.6) activate(en.target);
@@ -379,8 +427,9 @@ function lockCard(e, c) {
 }
 
 /** Fetches the first part of the next video so it starts at once (it also warms the server cache). */
-function warmVideo(story) {
+function loadStart(story) {
   if (!story?.video_key) return;
+  if (navigator.connection?.saveData) return warmVideo(story.video_key);
   fetch(mediaUrl(story.video_key), { headers: { range: "bytes=0-1048575" }, credentials: "same-origin" })
     .then((r) => r.arrayBuffer()).catch(() => {});
 }
@@ -458,6 +507,7 @@ function playerShell(story, pl, ctl, { next, isOwner, eps, goNext: feedNext, onP
     $("#toggle").innerHTML = ico(playing ? "pause" : "play", 24);
     $("#toggle").setAttribute("aria-label", playing ? "Pause" : "Play");
     pl.classList.toggle("playing", playing);
+    pl.classList.toggle("paused", !playing); // the big Play sign in the middle
     wake();
   };
 
@@ -495,6 +545,7 @@ function playerShell(story, pl, ctl, { next, isOwner, eps, goNext: feedNext, onP
     }
     const now = Date.now();
     const side = e.clientX - pl.getBoundingClientRect().left < pl.clientWidth / 2 ? -1 : 1;
+    if (ctl.unmute?.()) return; // the first tap on a silent start brings the sound
     if (now - lastTap < 300) {
       clearTimeout(tapTimer);
       lastTap = 0;
@@ -502,7 +553,8 @@ function playerShell(story, pl, ctl, { next, isOwner, eps, goNext: feedNext, onP
       return;
     }
     lastTap = now;
-    tapTimer = setTimeout(() => ctl.toggle(), 260);
+    if (ctl.playing()) tapTimer = setTimeout(() => ctl.toggle(), 260); // wait: it may be a double tap
+    else ctl.toggle(); // play at once
   };
   tap.addEventListener("pointerup", release);
   tap.addEventListener("pointercancel", release);
@@ -714,10 +766,29 @@ function videoControls(story, pl) {
   let rate = getSpeed();
   v.playbackRate = rate;
 
+  let gone = false; // the viewer left this episode
+  let retriedAt = 0;
   const ctl = {
     canHold: true,
     playing: () => !v.paused && !v.ended,
-    play: () => v.play().catch(() => ctl.onState?.(false)),
+    async play() {
+      try {
+        await v.play();
+      } catch (err) {
+        if (gone || err.name === "AbortError") return;
+        if (err.name !== "NotAllowedError" || v.muted) return ctl.onState?.(false);
+        // Opened from a link: browsers want a tap before sound. Start silent, and the first tap turns it on.
+        v.muted = true;
+        await v.play().then(() => pl.classList.add("silent")).catch(() => { v.muted = false; ctl.onState?.(false); });
+      }
+    },
+    unmute() {
+      if (!pl.classList.contains("silent")) return false;
+      pl.classList.remove("silent");
+      v.muted = false;
+      ctl.flashIcon?.("volume");
+      return true;
+    },
     pause: () => v.pause(),
     toggle() {
       if (v.paused || v.ended) {
@@ -726,7 +797,6 @@ function videoControls(story, pl) {
         ctl.flashIcon?.("play");
       } else {
         v.pause();
-        ctl.flashIcon?.("pause");
       }
     },
     skip(dir) {
@@ -742,6 +812,7 @@ function videoControls(story, pl) {
       ctl.play();
     },
     destroy() {
+      gone = true;
       saver.update(v.currentTime, v.duration, true);
       saver.stop();
       v.pause();
@@ -749,6 +820,33 @@ function videoControls(story, pl) {
       v.load();
     },
   };
+
+  waitSign(v, pl);
+  let slow = 0;
+  v.addEventListener("waiting", () => { clearTimeout(slow); slow = setTimeout(() => ctl.toast?.("Slow internet. Still loading…", 5000), 6000); });
+  for (const e of ["playing", "pause", "emptied"]) v.addEventListener(e, () => clearTimeout(slow));
+  // A video that breaks off goes on from the same second: once by itself, then with a button.
+  const reload = () => {
+    pl.querySelector(".pl-fail")?.remove();
+    v.dataset.resumeAt = String(v.currentTime || Number(v.dataset.resumeAt) || 0);
+    v.src = offlineSrc(story, mediaUrl(story.video_key));
+    v.load();
+  };
+  v.addEventListener("error", async () => {
+    if (gone) return;
+    if (Date.now() - retriedAt > 20e3) {
+      retriedAt = Date.now();
+      setTimeout(() => { if (!gone) reload(); }, 1200);
+      return;
+    }
+    ctl.onState?.(false);
+    // The server knows why: a pass that ended goes to the plans page, a deleted story says so.
+    const moved = await api(`/api/stories/${story.id}`).then(() => false, (err) => err.redirected);
+    if (gone || moved || pl.querySelector(".pl-fail")) return;
+    pl.insertAdjacentHTML("beforeend", `<div class="pl-end pl-fail"><h2>The video did not load</h2><p>Check the internet, then try again.</p>
+      <div class="end-actions"><button class="btn btn-play" type="button">${ico("replay", 18)} Try again</button><a class="btn btn-glass" href="#/">More stories</a></div></div>`);
+    pl.querySelector(".pl-fail button").addEventListener("click", reload);
+  });
 
   const paint = () => {
     const d = v.duration || 0;
@@ -818,6 +916,7 @@ function videoControls(story, pl) {
 
   const mute = pl.querySelector("#mute");
   mute.addEventListener("click", () => {
+    if (ctl.unmute()) return;
     v.muted = !v.muted;
     mute.innerHTML = ico(v.muted ? "mute" : "volume", 22);
   });

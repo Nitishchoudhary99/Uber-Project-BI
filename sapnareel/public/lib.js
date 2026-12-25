@@ -4,7 +4,36 @@ export const state = {
   me: null, // logged-in user, see userOut() in src/auth.js
   autopay: null, // the user's autopay (Cashfree / Razorpay subscription), see subOut() in src/autopay.js
   config: { mock: false, payments: "off" },
+  list: null, // the story list, once this visit has fetched it
 };
+
+// Who was here last time and the app's settings, so the next visit draws at once instead of waiting for the
+// server. Only what the screens need (first name and pass, no phone or email); the server still decides everything.
+const BOOT_KEY = "kahanitv-boot";
+export function keepBoot() {
+  const m = state.me;
+  const me = m && { id: m.id, name: String(m.name || "").split(" ")[0], has_access: m.has_access, is_admin: m.is_admin, trial_used: m.trial_used, access_until: m.access_until };
+  try { localStorage.setItem(BOOT_KEY, JSON.stringify({ config: state.config, me })); } catch { /* storage full: fine */ }
+}
+export function lastBoot() {
+  try { return JSON.parse(localStorage.getItem(BOOT_KEY)); } catch { return null; }
+}
+
+/** Asks for a GET answer ahead of time; the next api() call for it (within 30 s) uses that answer. */
+export function early(path) {
+  const all = (window.__early ||= {});
+  if (all[path]) return;
+  const p = all[path] = fetch(path, { credentials: "same-origin" }).catch(() => null);
+  setTimeout(() => { if (all[path] === p) delete all[path]; }, 30e3);
+}
+
+/** Readies the start of a video at the server (2 bytes on the phone), so Play does not wait for Google Drive. */
+const warmed = new Set();
+export function warmVideo(key) {
+  if (!key || warmed.has(key) || navigator.connection?.saveData) return;
+  warmed.add(key);
+  fetch(mediaUrl(key), { headers: { range: "bytes=0-1" }, credentials: "same-origin" }).then((r) => r.arrayBuffer()).catch(() => {});
+}
 
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -15,6 +44,15 @@ export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Shown while a page loads: the logo turning. */
 export const LOADING = `<div class="loading" role="status" aria-label="Loading"><img src="/icons/icon.svg" alt="" width="52" height="52"></div>`;
+
+/** Marks `box` "busy" (a spinner shows) whenever the video keeps the viewer waiting for more than a moment. */
+export function waitSign(v, box) {
+  let t = 0;
+  const on = () => { clearTimeout(t); t = setTimeout(() => box.classList.add("busy"), 300); };
+  const off = () => { clearTimeout(t); box.classList.remove("busy"); };
+  for (const e of ["loadstart", "waiting"]) v.addEventListener(e, on);
+  for (const e of ["canplay", "playing", "pause", "error", "emptied"]) v.addEventListener(e, off);
+}
 
 export const app = () => document.getElementById("app");
 

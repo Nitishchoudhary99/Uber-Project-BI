@@ -172,23 +172,50 @@ async function videoFile(env, key) {
 
 const blockReq = (key, size, k) => new Request(`https://edge.kahanitv/vblock/${encodeURIComponent(key)}/${size}/${k}`);
 
-/** Blocks a..b (inclusive) from Drive in one call, each put in the edge cache; returns them in order. */
-async function fetchBlocks(env, key, size, a, b, cache, ctx) {
+/** Puts `all` (the bytes from block a on) in the edge cache, block by block. */
+function putBlocks(cache, key, size, a, all) {
+  const puts = [];
+  for (let k = 0; k * BLOCK < all.length; k++) {
+    puts.push(cache.put(blockReq(key, size, a + k), new Response(all.slice(k * BLOCK, (k + 1) * BLOCK), {
+      headers: { "content-type": "application/octet-stream", "cache-control": "public, max-age=2592000" },
+    })).catch(() => null));
+  }
+  return Promise.all(puts);
+}
+
+/** Reads blocks a..b (inclusive) from Drive in one call into the edge cache. */
+async function readAhead(env, key, size, a, b, cache) {
   const from = a * BLOCK;
   const to = Math.min(size, (b + 1) * BLOCK) - 1;
   const res = await driveStream(env, key, `bytes=${from}-${to}`);
-  if (!res || res.status !== 206) return null;
+  if (!res || res.status !== 206) return;
   const all = new Uint8Array(await res.arrayBuffer());
-  if (all.length !== to - from + 1) return null;
-  const out = [];
-  for (let k = a; k <= b; k++) {
-    const part = all.slice((k - a) * BLOCK, Math.min(all.length, (k - a + 1) * BLOCK));
-    out.push(part);
-    const put = cache.put(blockReq(key, size, k), new Response(part, { headers: { "content-type": "application/octet-stream", "cache-control": "public, max-age=2592000" } })).catch(() => null);
-    if (ctx?.waitUntil) ctx.waitUntil(put);
-  }
-  return out;
+  if (all.length === to - from + 1) await putBlocks(cache, key, size, a, all);
 }
+
+/** `count` bytes of a stream after its first `skip` bytes. */
+function cut(stream, skip, count) {
+  return stream.pipeThrough(new TransformStream({
+    transform(chunk, c) {
+      const piece = chunk.subarray(Math.min(skip, chunk.length), Math.min(chunk.length, skip + count));
+      skip -= Math.min(skip, chunk.length);
+      count -= piece.length;
+      if (piece.length) c.enqueue(piece);
+      if (count <= 0) c.terminate();
+    },
+  }));
+}
+
+const videoPart = (body, file, start, end) => new Response(body, {
+  status: 206,
+  headers: {
+    "content-type": file.type || "video/mp4",
+    "accept-ranges": "bytes",
+    "content-range": `bytes ${start}-${end}/${file.size}`,
+    "content-length": String(end - start + 1),
+    "cache-control": "public, max-age=86400",
+  },
+});
 
 async function videoFromEdge(request, env, key, ctx) {
   const cache = typeof caches !== "undefined" ? caches.default : null;
@@ -208,20 +235,34 @@ async function videoFromEdge(request, env, key, ctx) {
   const hits = await Promise.all(Array.from({ length: nEnd - n + 1 }, (_, i) => cache.match(blockReq(key, size, n + i))));
   let blocks = [];
   for (const h of hits) { if (!h) break; blocks.push(new Uint8Array(await h.arrayBuffer())); }
-  if (!blocks.length) {
-    blocks = await fetchBlocks(env, key, size, n, nEnd, cache, ctx);
-    if (!blocks) return null;
-  }
   const bStart = n * BLOCK;
-  const end = Math.min(want, bStart + blocks.reduce((t, b) => t + b.length, 0) - 1);
-  // Read ahead: the next window, in one Drive call, unless its first block is already cached.
-  const a = n + blocks.length;
-  if (ctx?.waitUntil && a <= last) {
+  // Read ahead: the next window from block a on, in one Drive call, unless its first block is already cached.
+  // (So a tiny "bytes=0-1" request from the app, sent before the viewer taps Play, readies the first 5 MB.)
+  const ahead = (a) => {
+    if (!ctx?.waitUntil || a > last) return;
     ctx.waitUntil((async () => {
       if (await cache.match(blockReq(key, size, a))) return;
-      await fetchBlocks(env, key, size, a, Math.min(last, a + WINDOW - 1), cache, null);
+      await readAhead(env, key, size, a, Math.min(last, a + WINDOW - 1), cache);
     })().catch(() => null));
+  };
+  if (!blocks.length) {
+    // Nothing at the edge yet: the viewer gets the bytes while Drive is still sending them (no waiting for the
+    // whole window), and a second copy fills the edge cache for the next request.
+    const to = Math.min(size, (nEnd + 1) * BLOCK) - 1;
+    const end = Math.min(want, to);
+    const res = await driveStream(env, key, `bytes=${bStart}-${to}`);
+    if (!res || res.status !== 206 || !res.body) return null;
+    const [live, copy] = res.body.tee();
+    const store = new Response(copy).arrayBuffer().then((buf) => {
+      const all = new Uint8Array(buf);
+      return all.length === to - bStart + 1 ? putBlocks(cache, key, size, n, all) : null;
+    }).catch(() => null);
+    if (ctx?.waitUntil) ctx.waitUntil(store);
+    ahead(nEnd + 1);
+    return videoPart(start === bStart && end === to ? live : cut(live, start - bStart, end - start + 1), file, start, end);
   }
+  const end = Math.min(want, bStart + blocks.reduce((t, b) => t + b.length, 0) - 1);
+  ahead(n + blocks.length);
   // Streamed block by block, no copy into one big buffer.
   let off = start - bStart;
   let left = end - start + 1;
@@ -236,14 +277,5 @@ async function videoFromEdge(request, env, key, ctx) {
       if (left <= 0) c.close();
     },
   });
-  return new Response(body, {
-    status: 206,
-    headers: {
-      "content-type": file.type || "video/mp4",
-      "accept-ranges": "bytes",
-      "content-range": `bytes ${start}-${end}/${size}`,
-      "content-length": String(end - start + 1),
-      "cache-control": "public, max-age=86400",
-    },
-  });
+  return videoPart(body, file, start, end);
 }

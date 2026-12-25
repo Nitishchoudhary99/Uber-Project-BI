@@ -19,6 +19,8 @@
       get("/api/config");
       get("/api/auth/me");
       if (!h || h === "#" || h === "#/" || h.indexOf("#/reels") === 0) get("/api/stories");
+      var w = /^#\/watch\/([\w-]+)$/.exec(h);
+      if (w) get("/api/stories/" + w[1]);
     })();
   </script>
   <link rel="stylesheet" href="/style.css">
@@ -43,6 +45,7 @@
       <a href="#/reels">Reels</a>
       <a href="#/downloads">Downloads</a>
       <a href="#/plans">Premium</a>
+      <button class="top-icon" id="find" aria-label="Search stories"><svg viewBox="0 0 24 24" width="22" height="22" class="i" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
       <button class="btn btn-sm" id="install" hidden>Install app</button>
       <a href="#/create" class="btn btn-primary btn-sm admin-only">Create</a>
       <a href="#/login" class="btn btn-sm" id="account-link">Log in</a>

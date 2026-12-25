@@ -9,8 +9,8 @@
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
-import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view } from "/lib.js";
-import { groupSeries, fmtCount, setMark, GENRES as MOODS } from "/series.js";
+import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view, lastBoot, early, warmVideo, waitSign } from "/lib.js";
+import { groupSeries, savedList, fetchList, savePhoneProgress, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
 import { ico, LOGO_MARK } from "/icons.js";
@@ -23,27 +23,35 @@ import { refreshMe, renderAccountArea, updateBanner, authView, signedInView, for
 window.addEventListener("hashchange", route);
 // The top bar is see-through over the home banner and turns solid once the page scrolls.
 window.addEventListener("scroll", () => document.querySelector(".topbar").classList.toggle("solid", window.scrollY > 40), { passive: true });
-init();
 
 async function init() {
-  try {
-    state.config = await api("/api/config");
-  } catch { /* offline: keep defaults */ }
   if ("serviceWorker" in navigator) {
     // A new version of the app takes over: reload once so the screen shows it straight away,
-    // unless a story or video is being made right now (then it shows on the next open).
+    // unless a story or video is being made or watched right now (then it shows on the next open).
     const hadOld = !!navigator.serviceWorker.controller;
     let reloading = false;
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (!hadOld || reloading || document.querySelector("#progress .progress, .export-preview, #add-voice:disabled")) return;
+      if (!hadOld || reloading || document.querySelector("#progress .progress, .export-preview, #add-voice:disabled, .pl.playing")) return;
       reloading = true;
       location.reload();
     });
   }
   setupInstallButton();
+  // The screen is drawn at once from the last visit; the server's answer then corrects it if anything changed.
+  const boot = lastBoot();
+  const quick = boot && /^(#?\/?|#\/(reels|watch|downloads)(\/.*)?)$/.test(location.hash);
+  if (boot) Object.assign(state, { config: { ...state.config, ...boot.config }, me: boot.me });
   renderAccountArea();
-  await refreshMe();
-  route();
+  if (quick) route();
+  else app().innerHTML = LOADING;
+  const viewer = () => JSON.stringify([state.me?.id, state.me?.has_access, state.me?.is_admin, state.config.payments, state.config.free_episodes]);
+  const before = viewer();
+  await Promise.all([
+    api("/api/config").then((c) => { state.config = c; }).catch(() => { /* offline: keep what we had */ }),
+    refreshMe(),
+  ]);
+  renderAccountArea();
+  if (!quick || viewer() !== before) route();
   // Everything below waits until the first screen is up, so it never slows it down.
   afterLoad(() => {
     if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
@@ -75,6 +83,17 @@ function lazy(path, draw) {
     if (state.navs === nav) app().innerHTML = `<div class="empty"><h1>Could not open this page</h1><p>${esc(err.message)}</p></div>`;
   });
 }
+
+// Search (the glass in the top bar): the full list on Home, with the keyboard open.
+document.getElementById("find").addEventListener("click", () => {
+  const go = () => {
+    document.getElementById("all")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    document.getElementById("q")?.focus({ preventScroll: true });
+  };
+  if (document.getElementById("q")) return go();
+  location.hash = "#/";
+  setTimeout(go, 60);
+});
 
 // "Install app" button, shown when the browser offers PWA installation.
 function setupInstallButton() {
@@ -141,29 +160,31 @@ function route() {
 
 let homeFilter = { mood: "", q: "" };
 
-// The last story list is kept on the phone, so Home draws at once and then refreshes quietly.
-const LIST_KEY = "kahanitv-stories";
-// Per account, because the list carries this viewer's likes and progress.
-const listKey = () => `${LIST_KEY}:${state.me?.id || "guest"}`;
-const lastList = () => { try { return JSON.parse(localStorage.getItem(listKey())); } catch { return null; } };
-
 async function homeView() {
-  const cached = lastList();
-  if (cached?.length) drawHome(cached);
-  else app().innerHTML = skeleton();
+  const saved = savedList();
+  let shown = saved?.length ? JSON.stringify(saved) : "";
+  try {
+    if (shown) drawHome(saved);
+  } catch (err) {
+    console.error(err); // a list saved by another version of the app: wait for the new one
+    shown = "";
+  }
+  if (!shown) app().innerHTML = skeleton();
   let stories;
   try {
-    stories = await api("/api/stories");
+    stories = await fetchList();
   } catch (err) {
-    if (!cached?.length) app().innerHTML = `<div class="empty"><h1>Can't load stories</h1><p>${esc(err.message)}</p></div>`;
+    if (!shown) {
+      app().innerHTML = `<div class="empty"><h1>Can't load stories</h1><p>${esc(err.message)}</p><button class="btn btn-play" id="again">${ico("replay", 18)} Try again</button></div>`;
+      document.getElementById("again").addEventListener("click", homeView);
+    }
     return;
   }
-  try { localStorage.setItem(listKey(), JSON.stringify(stories)); } catch { /* storage full: fine */ }
   if (location.hash.replace(/^#\/?/, "") !== "") return; // the visitor already went elsewhere
-  if (cached && JSON.stringify(cached) === JSON.stringify(stories)) return; // nothing changed
+  if (shown === JSON.stringify(stories)) return; // nothing changed
   const y = window.scrollY;
-  drawHome(stories, !!cached?.length);
-  if (cached?.length) window.scrollTo(0, y);
+  drawHome(stories, !!shown);
+  if (shown) window.scrollTo(0, y);
 }
 
 /** `again`: the same page drawn with fresh numbers, so the banner does not play its entrance twice. */
@@ -187,11 +208,12 @@ function drawHome(stories, again = false) {
 
   const all = groupSeries(stories);
   const score = (s) => s.views + s.likes * 3 + s.count;
-  const byNew = [...all].sort((a, b) => b.created_at - a.created_at);
   const trending = [...all].sort((a, b) => score(b) - score(a) || b.created_at - a.created_at);
   const continueRow = all.filter((s) => s.last && !(s.last === s.resume && s.last.duration && s.last.position >= s.last.duration * 0.92))
     .sort((a, b) => b.watched_at - a.watched_at);
 
+  const pass = !!(me?.has_access || me?.is_admin);
+  const free = state.config.free_episodes || 2;
   const slides = trending.slice(0, 5);
   app().innerHTML = `
     <section class="hero ${again ? "again" : ""}" id="hero" aria-roledescription="carousel" aria-label="Featured stories">
@@ -208,7 +230,7 @@ function drawHome(stories, again = false) {
               <span>${h.lang === "hi" ? "हिन्दी" : "English"}</span>
               ${h.views ? `<span>${fmtCount(h.views)} views</span>` : ""}
             </div>
-            <p class="teaser">${esc(h.teaser || h.idea)}</p>
+            <p class="teaser">${esc(h.about)}</p>
             <div class="actions">
               <a class="btn btn-play btn-lg" href="#/watch/${h.resume.id}">${PLAY_ICON} ${h.last ? `Continue EP ${h.resume.episode}` : h.count > 1 ? "Play EP 1" : "Play"}</a>
               <button class="btn btn-glass btn-lg btn-icon ${h.saved ? "on" : ""}" data-save="${h.episodes[0].id}" aria-pressed="${!!h.saved}" aria-label="My List">${ico(h.saved ? "check" : "plus", 24)}</button>
@@ -218,43 +240,42 @@ function drawHome(stories, again = false) {
       </div>
       ${slides.length > 1 ? `<div class="dots">${slides.map((_, i) => `<button class="${i ? "" : "on"}" data-i="${i}" aria-label="Story ${i + 1}"></button>`).join("")}</div>` : ""}
     </section>
-    ${me && me.has_access ? "" : `
+    ${pass ? "" : `
     <a class="notice" href="#/plans">
       ${ico("lock", 20)}
-      <span><strong>First ${state.config.free_episodes || 2} episodes of every series are free</strong>Premium for all episodes is coming soon</span>
+      <span><strong>First ${free} episodes of every series are free</strong>${state.config.payments === "off" ? "Premium for all episodes is coming soon" : "Get Premium to watch every episode"}</span>
     </a>`}
+    <div id="rows">${[
+      row("Continue watching", continueRow, (s) => poster(s, { progress: true })),
+      row("My List", all.filter((s) => s.saved).sort((a, b) => b.created_at - a.created_at), poster),
+      row("Most watched", trending.slice(0, 10), (s, i) => poster(s, { rank: i + 1 }), "top10"),
+      pass
+        ? row("New episodes", all.flatMap((s) => s.episodes.filter((e) => s.count > 1 && e.created_at > s.created_at - 7 * DAY).slice(-3).map((e) => ({ e, s }))).sort((a, b) => b.e.created_at - a.e.created_at).slice(0, 15), episodeCard)
+        : row("Free to watch", trending.flatMap((s) => s.episodes.filter((e) => (e.episode || 1) <= free).map((e) => ({ e, s }))), episodeCard),
+    ].join("")}</div>
+    <section class="row all" id="all">
+      <h2>All stories <small>${all.length}</small></h2>
     <div class="filters">
       <input type="search" id="q" placeholder="Search stories…" value="${esc(homeFilter.q)}" aria-label="Search stories">
       <div class="chips" role="group" aria-label="Genre">
         <button class="chip ${homeFilter.mood ? "" : "on"}" data-mood="">All</button>
         ${Object.entries(MOODS).filter(([m]) => all.some((x) => x.mood === m)).map(([m, label]) => `<button class="chip ${homeFilter.mood === m ? "on" : ""}" data-mood="${m}">${esc(label)}</button>`).join("")}
       </div>
-    </div>
-    <div id="rows"></div>`;
+      </div>
+      <div class="stories" id="found" aria-live="polite"></div>
+    </section>`;
 
   const draw = () => {
     const q = homeFilter.q.toLowerCase();
-    const match = (s) => (!homeFilter.mood || s.mood === homeFilter.mood) &&
-      (!q || `${s.title} ${s.idea} ${s.episodes.map((e) => e.title).join(" ")}`.toLowerCase().includes(q));
-    const rows = document.getElementById("rows");
-    if (homeFilter.mood || q) {
-      const found = trending.filter(match);
-      rows.innerHTML = found.length
-        ? `<section class="row"><h2>${found.length} result${found.length > 1 ? "s" : ""}</h2><div class="grid">${found.map((s) => poster(s)).join("")}</div></section>`
-        : `<p class="hint">Nothing found. Try another word.</p>`;
-      return;
-    }
-    rows.innerHTML = [
-      row("Continue watching", continueRow, (s) => poster(s, { progress: true })),
-      row("My List", all.filter((s) => s.saved).sort((a, b) => b.created_at - a.created_at), poster),
-      row("Top 10 today", trending.slice(0, 10), (s, i) => poster(s, { rank: i + 1 }), "top10"),
-      row("New episodes", byNew.slice(0, 20), poster),
-      row("My stories", byNew.filter((s) => s.mine), poster),
-      ...Object.entries(MOODS).map(([mood, label]) => row(label, trending.filter((s) => s.mood === mood), poster)),
-    ].join("");
+    const found = trending.filter((s) => (!homeFilter.mood || s.mood === homeFilter.mood) &&
+      (!q || `${s.title} ${s.about} ${MOODS[s.mood] || ""} ${s.episodes.map((e) => e.title).join(" ")}`.toLowerCase().includes(q)));
+    document.getElementById("found").innerHTML = found.map(storyRow).join("") || `<p class="hint">Nothing found. Try another word.</p>`;
   };
   draw();
-  heroCarousel(slides.length);
+  heroCarousel(slides.length, (i) => afterLoad(() => ready(slides[i].resume), 1200));
+  // The videos most likely to be opened next are readied at the server, so Play starts without a wait.
+  const ready = (e) => { if (pass || (e.episode || 1) <= free) warmVideo(e.video_key); };
+  afterLoad(() => continueRow.slice(0, 2).forEach((s) => ready(s.resume)), 1500);
   // My List from the banner
   document.getElementById("hero").addEventListener("click", async (e) => {
     const b = e.target.closest("[data-save]");
@@ -267,7 +288,6 @@ function drawHome(stories, again = false) {
     b.classList.toggle("on", s.saved);
     b.setAttribute("aria-pressed", String(s.saved));
     b.innerHTML = ico(s.saved ? "check" : "plus", 24);
-    draw();
   });
   let t = 0;
   document.getElementById("q").addEventListener("input", (e) => {
@@ -305,8 +325,11 @@ function skeleton() {
   </div>`;
 }
 
-/** The featured banner: a cube that turns by itself every 6 s, or by hand (fx3d.js). Pictures load just before they are needed. */
-function heroCarousel(n) {
+/**
+ * The featured banner: a cube that turns by itself every 6 s, or by hand (fx3d.js). Pictures load just before they
+ * are needed; onShow(i) is told which story is in front.
+ */
+function heroCarousel(n, onShow) {
   const hero = document.getElementById("hero");
   if (!hero || !n) return;
   const slides = [...hero.querySelectorAll(".slide")];
@@ -317,6 +340,7 @@ function heroCarousel(n) {
   };
   cube(hero, (i) => {
     load(i);
+    onShow?.(((i % n) + n) % n); // the cube counts on past the last slide
     if (started) load(i + 1); // the next picture is ready before it turns in
     else setTimeout(() => document.contains(hero) && load(1), 2500); // first screen: the first picture gets the whole connection
     started = true;
@@ -345,19 +369,66 @@ function poster(s, opts = {}) {
     </a>`;
 }
 
+/** One episode: its own picture and name, and it opens that episode. */
+function episodeCard({ e, s }) {
+  const name = e.title.split(" — ").pop();
+  return `
+    <a class="card poster ep-card" href="#/watch/${e.id}" aria-label="${esc(s.title)}, episode ${e.episode}">
+      <div class="pwrap"><div class="thumb">
+        <img src="${thumbUrl(e.cover_key || s.cover_key)}" alt="" loading="lazy" decoding="async">
+        <span class="ep-tag">${PLAY_ICON} EP ${e.episode}</span>
+      </div></div>
+      <div class="p-info"><strong>${esc(s.title)}</strong><span>${esc(name === s.title ? MOODS[s.mood] || "" : name)}</span></div>
+    </a>`;
+}
+
+/** A series in the full list: what it is about, not just its poster. */
+function storyRow(s) {
+  const meta = [MOODS[s.mood], s.count > 1 ? `${s.count} episodes` : "", s.views ? `${fmtCount(s.views)} views` : ""].filter(Boolean);
+  return `
+    <a class="card poster story" href="#/watch/${s.resume.id}">
+      <div class="pwrap"><div class="thumb"><img src="${thumbUrl(s.cover_key)}" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="s-info">
+        <strong>${esc(s.title)}</strong>
+        <span>${meta.map(esc).join(" · ")}</span>
+        <p>${esc(s.about)}</p>
+        <em>${PLAY_ICON} ${s.last ? `Continue EP ${s.resume.episode}` : "Play"}</em>
+      </div>
+    </a>`;
+}
+
+// A finger on a story (or the mouse resting on it) already asks for it, so it opens without a wait.
+// Scrolling cancels the touch before the 40 ms are over.
+let asking = 0;
+const ask = (e, ms) => {
+  const id = /^#\/watch\/([\w-]+)$/.exec(e.target.closest?.('a[href^="#/watch/"]')?.getAttribute("href") || "")?.[1];
+  clearTimeout(asking);
+  if (id && !location.hash.includes(id)) asking = setTimeout(() => early(`/api/stories/${id}`), ms);
+};
+document.addEventListener("pointerdown", (e) => ask(e, 40), { passive: true });
+document.addEventListener("pointercancel", () => clearTimeout(asking), { passive: true });
+document.addEventListener("pointerover", (e) => { if (e.pointerType === "mouse") ask(e, 120); }, { passive: true });
+
 // ---------- Reels (#/reels, #/reels/:id): swipe up for the next episode / story ----------
 
 const PREVIEW_SECONDS = 15; // without a pass: a taste of each video, then the ₹1 offer
-let soundOn = false;
+// Stories are made to be heard: reels start with sound once the visitor has touched the page (browsers want
+// that first), unless they switched it off.
+let soundOn = null;
 
 async function reelsView(startId) {
-  app().innerHTML = LOADING;
-  let list;
-  try {
-    list = await api("/api/stories");
-  } catch (err) {
-    app().innerHTML = `<div class="empty"><h1>Can't load reels</h1><p>${esc(err.message)}</p></div>`;
-    return;
+  soundOn ??= !!navigator.userActivation?.hasBeenActive && localStorage.getItem("kahanitv-sound") !== "off";
+  let list = savedList();
+  const fresh = fetchList();
+  if (list?.length && (!startId || list.some((s) => s.id === startId))) fresh.catch(() => {}); // for the next time
+  else {
+    app().innerHTML = LOADING;
+    try {
+      list = await fresh;
+    } catch (err) {
+      app().innerHTML = `<div class="empty"><h1>Can't load reels</h1><p>${esc(err.message)}</p></div>`;
+      return;
+    }
   }
   if (!location.hash.startsWith("#/reels")) return;
   if (!list.length) {
@@ -392,13 +463,14 @@ async function reelsView(startId) {
           ${LOGO_MARK}
           ${s.video_key && !lockedR(s)
             ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
+               <div class="pl-wait" aria-hidden="true"></div>
                <div class="reel-paused" hidden>${ico("play", 64)}</div>`
             : `<a class="reel-media reel-still" href="#/watch/${s.id}" data-bg="${mediaUrl(s.cover_key)}">
                  <span class="reel-play">${ico("play", 18)} Play ${s.series.count > 1 ? `EP ${s.episode}` : "story"}</span></a>`}
           <div class="reel-info">
             ${s.series.count > 1 ? `<span class="reel-ep">EP ${s.episode} / ${s.series.count}</span>` : ""}
             <strong>${esc(s.series.title)}</strong>
-            <p>${esc(s.episode > 1 ? s.title : s.teaser || s.idea)}</p>
+            <p>${esc(s.episode > 1 ? s.title.split(" — ").pop() : s.series.about)}</p>
             <span>${[MOODS[s.mood], `${fmtCount(s.series.views)} views`].filter(Boolean).map(esc).join(" · ")}</span>
           </div>
           <div class="reel-side">
@@ -434,9 +506,20 @@ async function reelsView(startId) {
     const v = videoOf(reel);
     if (!v) return;
     v.muted = !soundOn;
-    v.play().then(() => (reel.querySelector(".reel-paused").hidden = true)).catch(() => {
-      reel.querySelector(".reel-paused").hidden = false; // the browser wants a tap first
+    const paused = reel.querySelector(".reel-paused");
+    v.play().then(() => { paused.hidden = true; }).catch((err) => {
+      if (reel !== active) return; // swiped on meanwhile
+      if (err.name === "NotAllowedError" && soundOn) { // no sound before a tap: start silent, the button turns it on
+        setSound(false);
+        return play(reel);
+      }
+      if (err.name !== "AbortError") paused.hidden = false; // the browser wants a tap first
     });
+  };
+  const setSound = (on) => {
+    soundOn = on;
+    feed.querySelectorAll('[data-act="sound"] b').forEach((b) => (b.innerHTML = ico(on ? "volume" : "mute", 26)));
+    if (videoOf(active)) videoOf(active).muted = !on;
   };
   const activate = (reel) => {
     if (active === reel) return;
@@ -465,8 +548,10 @@ async function reelsView(startId) {
     if (!v) return;
     const bar = reel.querySelector(".reel-progress i");
     const gateEl = reel.querySelector(".reel-gate");
+    waitSign(v, reel);
     v.addEventListener("timeupdate", () => {
-      if (v.duration) bar.style.width = `${(v.currentTime / v.duration) * 100}%`;
+      if (v.duration) bar.style.transform = `scaleX(${v.currentTime / v.duration})`;
+      savePhoneProgress(reel.dataset.id, v.currentTime, v.duration); // "Continue watching" on Home
       if (gateEl && v.currentTime >= PREVIEW_SECONDS) {
         v.pause();
         gateEl.hidden = false;
@@ -496,9 +581,8 @@ async function reelsView(startId) {
     const story = stories.find((s) => s.id === reel.dataset.id);
     const act = btn.dataset.act;
     if (act === "sound") {
-      soundOn = !soundOn;
-      feed.querySelectorAll('[data-act="sound"] b').forEach((b) => (b.innerHTML = ico(soundOn ? "volume" : "mute", 26)));
-      if (videoOf(active)) videoOf(active).muted = !soundOn;
+      setSound(!soundOn);
+      localStorage.setItem("kahanitv-sound", soundOn ? "on" : "off");
       if (reel === active && videoOf(reel)?.paused) play(reel);
     } else if (act === "like" || act === "save") {
       const s = story.series;
@@ -554,3 +638,6 @@ function fitReels() {
   const bottom = tabbar && getComputedStyle(tabbar).display !== "none" ? tabbar.offsetHeight : 0;
   feed.style.height = `${Math.max(320, window.innerHeight - top - bottom)}px`;
 }
+
+// Last, so everything above is ready: a returning visitor's screen is drawn right here, before any answer.
+init();

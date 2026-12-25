@@ -1,5 +1,5 @@
 // Login / signup / password reset, plans + autopay checkout (Cashfree or Razorpay), account and admin pages.
-import { LOADING, state, api, app, esc, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
+import { LOADING, state, api, app, esc, keepBoot, rupees, formatDate, timeLeft, goAfter, returnToNext, lightImage } from "/lib.js";
 import { passkeySupported, signUpWithPasskey, logInWithPasskey, recoverWithCode, showRecoveryCode } from "/passkey.js";
 import { ico } from "/icons.js";
 
@@ -21,6 +21,7 @@ export async function refreshMe({ autopay = true } = {}) {
 export function renderAccountArea() {
   // Making stories is for the KahaniTV team only; its buttons show just for admins.
   document.body.classList.toggle("is-admin", !!state.me?.is_admin);
+  keepBoot();
   const link = document.getElementById("account-link");
   if (state.me) {
     link.textContent = state.me.name.split(" ")[0];

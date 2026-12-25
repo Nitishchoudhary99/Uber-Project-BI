@@ -262,11 +262,9 @@ async function listStories(env, request) {
   if (hit) return json(await hit.json());
   // Every ready episode; the app groups them into series. Likes / My List / progress are this user's.
   const { results } = await env.DB.prepare(
-    `SELECT s.id, s.title, s.idea, s.style, s.lang, s.mood, s.cover_key, s.created_at,
+    `SELECT s.id, s.title, s.idea, s.lang, s.mood, s.cover_key, s.created_at,
             (SELECT substr(narration, 1, 160) FROM scenes WHERE story_id = s.id AND idx = 0) AS teaser,
             s.video_key, s.format, s.episode, ${SERIES} AS series_id, s.views, (s.user_id = ?1) AS mine,
-            (SELECT u.name FROM users u WHERE u.id = s.user_id) AS author,
-            (SELECT COUNT(*) FROM scenes c WHERE c.story_id = s.id) AS scene_count,
             (SELECT COUNT(*) FROM story_likes l WHERE l.series_id = ${SERIES}) AS likes,
             EXISTS (SELECT 1 FROM story_likes l WHERE l.series_id = ${SERIES} AND l.user_id = ?1) AS liked,
             EXISTS (SELECT 1 FROM story_saves v WHERE v.series_id = ${SERIES} AND v.user_id = ?1) AS saved,
@@ -277,8 +275,12 @@ async function listStories(env, request) {
       ORDER BY s.created_at DESC, s.rowid DESC
       LIMIT 400`
   ).bind(uid).all();
-  const list = results.map((r) => ({
-    ...r, mine: !!r.mine, liked: !!r.liked, saved: !!r.saved, author: String(r.author || "KahaniTV").split(" ")[0],
+  // The description and the opening lines are sent once per series, with its first episode: the app shows them
+  // there only, and the list is half the size.
+  const first = new Map();
+  for (const r of results) if (!first.has(r.series_id) || r.episode < first.get(r.series_id)) first.set(r.series_id, r.episode);
+  const list = results.map(({ idea, teaser, ...r }) => ({
+    ...r, ...(r.episode === first.get(r.series_id) ? { idea, teaser } : {}), mine: !!r.mine, liked: !!r.liked, saved: !!r.saved,
   }));
   if (edge) await edge.put(key, json(list, 200, { "cache-control": "public, max-age=60" })).catch(() => {});
   return json(list);
@@ -310,7 +312,8 @@ async function getStory(env, id, user = null) {
     env.DB.prepare(
       `SELECT s.id, s.episode, s.title, s.cover_key, s.video_key, s.status,
               (SELECT position FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS position,
-              (SELECT duration FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS duration
+              (SELECT duration FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS duration,
+              (SELECT updated_at FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS watched_at
          FROM stories s WHERE ${SERIES} = ?1 AND (s.status = 'ready' OR s.id = ?3) ORDER BY s.episode, s.created_at`
     ).bind(series, uid, id),
     env.DB.prepare(
@@ -319,7 +322,7 @@ async function getStory(env, id, user = null) {
               EXISTS (SELECT 1 FROM story_saves WHERE series_id = ?1 AND user_id = ?2) AS saved,
               (SELECT title FROM stories WHERE id = ?1) AS series_title`
     ).bind(series, uid),
-    env.DB.prepare("SELECT position, duration FROM watch_progress WHERE user_id = ? AND story_id = ?").bind(uid, id),
+    env.DB.prepare("SELECT position, duration, updated_at AS watched_at FROM watch_progress WHERE user_id = ? AND story_id = ?").bind(uid, id),
   ]);
   const m = marks.results[0] || {};
   return {

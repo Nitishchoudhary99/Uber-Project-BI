@@ -23,6 +23,7 @@ const SCOPE = "https://www.googleapis.com/auth/drive.file";
 const BACKUPS_KEPT = 30;
 const BACKUP_EVERY_MS = 20 * 3600e3;
 const TOKEN_KEY = "drive_refresh_token";
+const ACCESS_KEY = "drive_access_token"; // the current one-hour token, encrypted like the one above
 const STATE_TTL_MS = 10 * 60e3;
 // Tables saved in the daily backup (media bytes are not: they are in Drive or R2 already).
 const BACKUP_TABLES = ["users", "payments", "subscriptions", "stories", "scenes", "drive_files"];
@@ -132,7 +133,7 @@ async function callback(request, env) {
   });
   if (!tok.refresh_token) return back("Google did not give a refresh token. Remove this app from your Google account's third-party access and connect again.");
   await setSetting(env, TOKEN_KEY, await encrypt(env, tok.refresh_token));
-  cachedToken = { value: tok.access_token, until: Date.now() + (tok.expires_in - 120) * 1000 };
+  await rememberToken(env, tok);
 
   try {
     const about = await driveJson(env, "GET", "/about?fields=user(emailAddress)");
@@ -154,8 +155,8 @@ async function disconnect(env) {
     const token = await decrypt(env, enc).catch(() => null);
     if (token) await fetch(`${g(env).revoke}?token=${encodeURIComponent(token)}`, { method: "POST" }).catch(() => null);
   }
-  await env.DB.prepare("DELETE FROM settings WHERE k IN (?, ?, ?, ?, ?, ?)")
-    .bind(TOKEN_KEY, "drive_email", "drive_root", "drive_media", "drive_backups", "drive_last_error").run();
+  await env.DB.prepare("DELETE FROM settings WHERE k IN (?, ?, ?, ?, ?, ?, ?)")
+    .bind(TOKEN_KEY, ACCESS_KEY, "drive_email", "drive_root", "drive_media", "drive_backups", "drive_last_error").run();
   cachedToken = null;
   // drive_files stays: the files are still in Drive, and reconnecting the same account serves them again.
   return json({ ok: true });
@@ -250,11 +251,24 @@ let cachedToken = null; // { value, until } — per Worker instance
 
 async function accessToken(env, fresh = false) {
   if (!fresh && cachedToken && cachedToken.until > Date.now()) return cachedToken.value;
-  const enc = await getSetting(env, TOKEN_KEY);
-  if (!enc) throw httpError(400, "Google Drive is not connected.");
-  const tok = await tokenRequest(env, { grant_type: "refresh_token", refresh_token: await decrypt(env, enc) });
-  cachedToken = { value: tok.access_token, until: Date.now() + (tok.expires_in - 120) * 1000 };
+  const set = await getSettings(env, [TOKEN_KEY, ACCESS_KEY]);
+  if (!set[TOKEN_KEY]) throw httpError(400, "Google Drive is not connected.");
+  // A new Worker instance uses the token another one fetched this hour: a video starts one Google call sooner.
+  if (!fresh && set[ACCESS_KEY]) {
+    const kept = await decrypt(env, set[ACCESS_KEY]).then(JSON.parse).catch(() => null);
+    if (kept?.until > Date.now()) {
+      cachedToken = kept;
+      return kept.value;
+    }
+  }
+  const tok = await tokenRequest(env, { grant_type: "refresh_token", refresh_token: await decrypt(env, set[TOKEN_KEY]) });
+  await rememberToken(env, tok);
   return tok.access_token;
+}
+
+async function rememberToken(env, tok) {
+  cachedToken = { value: tok.access_token, until: Date.now() + (tok.expires_in - 120) * 1000 };
+  await setSetting(env, ACCESS_KEY, await encrypt(env, JSON.stringify(cachedToken))).catch(() => {}); // only a shortcut
 }
 
 async function tokenRequest(env, params) {

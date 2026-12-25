@@ -1,5 +1,6 @@
 {
  "series": "109वीं सीढ़ी",
+  "description": "राजस्थान की एक बावड़ी में दिन को एक सौ आठ सीढ़ियाँ होती हैं, और रात को एक सौ नौ। उस आख़िरी सीढ़ी से कोई लौटकर नहीं आया। आरव कैमरा लेकर वही गिनने निकला है।",
  "about": "An original KahaniTV Studio horror series: a ghost-hunting YouTuber finds a Rajasthani stepwell that has 108 steps by day and 109 by night, and learns the curse is about his own family. 30 episodes of about 2 minutes. voice_speed and pause slow the telling down; recap opens each episode with the last scene of the one before. Cast entries are clean portraits (painted from 'look'); a scene that lists a cast key in refs gets that portrait as a reference and the look in its prompt.",
  "lang": "hi",
  "voice": "ai-male",
