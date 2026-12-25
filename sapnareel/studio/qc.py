@@ -24,6 +24,7 @@ import subprocess
 import sys
 import wave
 
+os.environ.setdefault("OPENCV_LOG_LEVEL", "ERROR")
 import cv2
 import numpy as np
 
@@ -116,7 +117,6 @@ def focus(picture):
     k = 768 / im.shape[1]
     im = cv2.resize(im, (768, round(im.shape[0] * k)), interpolation=cv2.INTER_AREA) if k != 1 else im
     small = cv2.resize(im, (384, im.shape[0] // 2), interpolation=cv2.INTER_AREA)
-    cv2.setLogLevel(2)  # errors only
     finder = cv2.FaceDetectorYN.create(os.path.join(HERE, "models", "face_detection_yunet_2023mar.onnx"), "", (small.shape[1], small.shape[0]), 0.6)
     found = finder.detect(small)[1]
     if found is None:
