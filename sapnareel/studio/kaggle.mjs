@@ -85,14 +85,36 @@ if (cmd === "push") {
       if (!text.trim() || !/[\p{L}\p{N}]/u.test(text)) return;
       const c = k % 2 ? series.cast?.[whos[Math.min((k - 1) / 2, whos.length - 1)]] : null;
       const desc = c ? c.parler_desc || `${String(c.voice || "").startsWith("hm") ? "Rohit" : "Rani"} speaks slowly and naturally with real emotion, very clear audio with no background noise.` : NARR;
-      parts.push({ text: text.trim(), desc });
+      const man = String(c?.voice || "").startsWith("hm");
+      parts.push({ text: text.trim(), desc, ref: c ? c.voice_ref || (man ? "rohit" : "rani") : "divya" });
     });
-    scenes.push({ name: `e${e}-s${i + 1}`, parts });
+    // The feeling of the scene: its own mood, or the episode's (a horror story is told with fear in the voice).
+    scenes.push({ name: `e${e}-s${i + 1}`, parts, mood: sc.mood || (series.episodes[e - 1].mood === "horror" ? "dar" : undefined) });
   });
   // --only 4.2,5.4: just these scenes (a voice the auto check did not like); --seed N: another take of the voice.
   const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1].split(",").map((r) => `e${r.replace(".", "-s")}`) : null;
   if (only) scenes.splice(0, scenes.length, ...scenes.filter((x) => only.includes(x.name)));
   // --local DIR: speak on this machine's CPU instead of the Kaggle GPU (when Kaggle is busy or stuck).
+  // --human: Divya cloned by Chatterbox with real feeling (human_voice.py). The default for new voices: HUMAN_VOICE=1.
+  const human = process.argv.includes("--human") || process.env.HUMAN_VOICE === "1";
+  const VOICES = [...new Set(scenes.flatMap((x) => x.parts.map((p) => p.ref)))];
+  if (human && process.argv.includes("--local")) {
+    const refs = Object.fromEntries(VOICES.map((v) => [v, path.join(HERE, "voices", `${v}.flac`)]));
+    execFileSync(process.env.HUMAN_PYTHON || "python3", [path.join(HERE, "human_voice.py")], { stdio: "inherit", env: { ...process.env,
+      VOICE_OUT: path.resolve(process.argv[process.argv.indexOf("--local") + 1]), KAHANITV_JOB: JSON.stringify({ scenes, refs, seed: opt("seed", 7), takes: opt("takes", 4) }) } });
+    process.exit(0);
+  }
+  if (human) {
+    const base = `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.VOICES_BRANCH || "main"}/sapnareel/studio/voices`;
+    const refs = Object.fromEntries(VOICES.map((v) => [v, `${base}/${v}.flac`]));
+    const text = fs.readFileSync(path.join(HERE, "human_voice.py"), "utf8").replace('"__JOB__"', JSON.stringify(JSON.stringify({ scenes, refs, seed: opt("seed", 7), takes: opt("takes", 4) })));
+    // On Kaggle's processors, not the GPU: slower, but there is no queue and no weekly limit.
+    const r = await call("SaveKernel", { slug: `${USER}/${SLUG}`, newTitle: SLUG, text, language: "python", kernelType: "script",
+      isPrivate: true, enableGpu: process.argv.includes("--gpu"), enableInternet: true });
+    if (r.error || !r.url) throw new Error(`Kaggle refused the push: ${JSON.stringify(r)}`);
+    console.log("pushed:", r.url, "version", r.versionNumber, `(${scenes.length} voices)`);
+    process.exit(0);
+  }
   if (process.argv.includes("--local")) {
     execFileSync("python3", [path.join(HERE, "kaggle_voice.py")], { stdio: "inherit", env: { ...process.env, VOICE_OUT: process.argv[process.argv.indexOf("--local") + 1], KAHANITV_JOB: JSON.stringify({ scenes, gender, seed: opt("seed", 7) }) } });
     process.exit(0);

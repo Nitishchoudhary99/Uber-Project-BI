@@ -35,7 +35,7 @@ fs.mkdirSync(WORK, { recursive: true });
 const MODEL = "@cf/black-forest-labs/flux-2-klein-4b";
 let cfOff = process.env.PICTURES === "gemini"; // true once Cloudflare's free daily images run out
 const W = 1080, H = 1920, FPS = 30;
-const XF = 0.7; // cross-fade seconds
+const XF = 0.3; // cross-fade seconds: short, because two pictures over each other look like a blurred one
 const LEAD = 0.6; // picture before the voice starts
 const TAIL = series.pause ?? 0.9; // picture after the voice ends (the next cross-fade eats part of it)
 const SPEED = series.voice_speed ?? 1; // narration speed, below 1 is slower
@@ -204,7 +204,31 @@ async function depthModel() {
   fs.renameSync(`${DEPTH}.part`, DEPTH);
 }
 
+// Every picture is made crisp before it is filmed (sharpen.py: Real-ESRGAN's small general model, BSD-3-Clause).
+const SHARP_URL = "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth";
+const SHARP = path.join(path.dirname(DEPTH), "realesr-general-x4v3.pth");
+
+async function sharpModel() {
+  if (fs.existsSync(SHARP)) return;
+  const res = await fetch(SHARP_URL);
+  if (!res.ok) throw new Error(`Sharpening model download failed (${res.status})`);
+  fs.mkdirSync(path.dirname(SHARP), { recursive: true });
+  fs.writeFileSync(`${SHARP}.part`, Buffer.from(await res.arrayBuffer()));
+  fs.renameSync(`${SHARP}.part`, SHARP);
+}
+
+/** The crisp copy of a picture (….hd.jpg) or motion clip (….hd.mp4). */
+const hd = (f) => f.replace(/(\.motion)?\.(jpg|mp4)$/, "$1.hd.$2");
+
+/** Makes the crisp copies that are missing or older than their picture, all in one go. */
+function sharpen(files) {
+  const todo = [...new Set(files)].filter((f) => fs.existsSync(f) && !(fs.existsSync(hd(f)) && fs.statSync(hd(f)).mtimeMs >= fs.statSync(f).mtimeMs));
+  if (todo.length) execFileSync("python3", [path.join(HERE, "sharpen.py"), "--model", SHARP, ...todo.map((f) => `${f}=${hd(f)}`)], { stdio: ["ignore", "inherit", "inherit"] });
+}
+
 function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
+  sharpen([image]);
+  image = hd(image);
   if (!FLAT) {
     execFileSync("python3", [path.join(HERE, "motion.py"), "--image", image, "--out", out, "--seconds", seconds.toFixed(3),
       "--camera", camera, "--fx", fx.join(","), "--depth-model", DEPTH, ...(dim ? ["--dim"] : [])], { stdio: ["ignore", "inherit", "inherit"] });
@@ -219,10 +243,10 @@ function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
     "pan-left": ["1.12", `(iw-iw/zoom)*(1-${p})`, "ih/2-(ih/zoom/2)"],
   }[camera] || ["1+0.08*" + p, "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"];
   const vf = [
-    "crop=756:1344", // 9:16
+    "crop=ih*9/16:ih", // 9:16
     `scale=${W * 3}:${H * 3}:flags=lanczos`, // zoom from a big frame, so the slow move does not shake
     `zoompan=z='${move[0]}':x='${move[1]}':y='${move[2]}':d=${n}:s=${W}x${H}:fps=${FPS}`,
-    dim ? "gblur=sigma=6,eq=brightness=-0.22:saturation=0.7" : null,
+    dim ? "eq=brightness=-0.18" : null,
     "format=yuv420p",
   ].filter(Boolean).join(",");
   ff("-i", image, "-vf", vf, "-frames:v", String(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
@@ -235,6 +259,8 @@ function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {
 function motionScene(image, moving, seconds, sc, out) {
   const SLOW = 0.75;
   const DIS = 0.6;
+  sharpen([moving]);
+  moving = hd(moving);
   const clipLen = secondsOf(moving) / SLOW;
   const motionPart = out.replace(/\.mp4$/, "-clip.mp4");
   ff("-i", moving, "-vf", `setpts=PTS/${SLOW},fps=${FPS},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=${W}:${H}:flags=lanczos,unsharp=5:5:0.6,format=yuv420p`,
@@ -384,8 +410,9 @@ function musicGate(ranges, total) {
 }
 
 function film(e, ep) {
-  const dir = path.join(WORK, `e${e}`);
+  const dir = path.join(WORK, `e${e}-hd`); // scene clips filmed from the crisp pictures; the older soft ones are in e${e}
   fs.mkdirSync(dir, { recursive: true });
+  sharpen([...(series.recap && e > 1 ? [pic(e - 1, series.episodes[e - 2].scenes.length)] : []), ...ep.scenes.map((_, i) => pic(e, i + 1))]);
   const clips = [];
   const events = [];
   const voices = [];
@@ -556,7 +583,7 @@ ${events.join("\n")}
     ...amb.flatMap((a) => ["-f", "lavfi", "-t", a.len.toFixed(2), "-i", a.src.input]),
     "-filter_complex", chain,
     "-map", "[v]", "-map", "[a]", "-t", total.toFixed(2),
-    "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-profile:v", "high", "-pix_fmt", "yuv420p",
+    "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out
   );
   console.log(`  film: ${out} (${Math.round(total)} s)`);
@@ -654,6 +681,7 @@ async function sceneVoice(sc, out) {
 const gender = series.voice === "ai-male" ? "male" : "female";
 if (args.includes("--poster-only")) { await poster(); process.exit(0); }
 await depthModel();
+await sharpModel();
 for (const [i, ep] of series.episodes.entries()) {
   const e = i + 1;
   if (pick && !pick.includes(e)) continue;

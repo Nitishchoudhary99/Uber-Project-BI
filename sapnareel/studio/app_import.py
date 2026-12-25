@@ -183,8 +183,9 @@ def main():
             q("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera, image_key, audio_key) VALUES (?, ?, ?, ?, ?, ?, ?)",
               (sid, *row))
         if video:
-            ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "medium",
-               "-crf", "21", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
+            # Full HD, encoded once from a clean master; the cap keeps it playable on a phone's mobile data.
+            ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "3200k",
+               "-bufsize", "6400k", "-g", "60", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
             data = open(f"{tmp}/v.mp4", "rb").read()
             if os.environ.get("STUDIO_KEY"):  # straight to Drive: no video byte through the Worker or the database
                 direct_upload(sid, data)

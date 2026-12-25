@@ -94,7 +94,7 @@ def main():
     ap.add_argument("--seconds", type=float, required=True)
     ap.add_argument("--camera", default="zoom-in")
     ap.add_argument("--fx", default="")
-    ap.add_argument("--dim", action="store_true", help="dark, blurred background for title cards")
+    ap.add_argument("--dim", action="store_true", help="title cards: the sharp picture, darker behind the words")
     ap.add_argument("--depth-model", required=True)
     ap.add_argument("--seed", type=int, default=7)
     a = ap.parse_args()
@@ -103,9 +103,10 @@ def main():
     h0, w0 = img.shape[:2]
     cw = min(w0, int(h0 * 9 / 16))  # 9:16
     img = img[:, (w0 - cw) // 2:(w0 - cw) // 2 + cw]
-    depth = depth_map(img, a.depth_model, os.path.splitext(a.image)[0] + ".depth.npy")
-    if a.dim:
-        img = cv2.GaussianBlur(img, (0, 0), 5)
+    # A sharpened picture (….hd.jpg, see sharpen.py) shares the depth map of the picture it came from.
+    depth = depth_map(img, a.depth_model, os.path.splitext(a.image)[0].removesuffix(".hd") + ".depth.npy")
+    if depth.shape != img.shape[:2]:
+        depth = cv2.resize(depth, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_LINEAR)
     src = img.astype(np.float32)
     h, w = src.shape[:2]
     depth = cv2.GaussianBlur(depth.astype(np.float32), (0, 0), max(2.0, depth.shape[1] / 90))  # soft depth edges: no tearing
@@ -127,6 +128,9 @@ def main():
          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", a.out],
         stdin=subprocess.PIPE,
     )
+    # Behind the title the picture stays sharp (a blurred one looked like a bad video): only a soft dark band for the words.
+    band = np.exp(-(((np.arange(H, dtype=np.float32) + 0.5) / H - 0.55) / 0.17) ** 4)
+    shade = (0.86 - 0.50 * band)[:, None, None]
     cam = a.camera
     for i in range(n):
         t = i / FPS
@@ -169,7 +173,7 @@ def main():
         if embers is not None:
             frame = frame + 255 * embers.draw(t)
         if a.dim:
-            frame = frame * 0.62
+            frame = frame * shade
         enc.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
     enc.stdin.close()
     if enc.wait() != 0:
