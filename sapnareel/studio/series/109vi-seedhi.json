@@ -1024,7 +1024,7 @@
     },
     {
      "narration": "तब कालीसर हरा-भरा था। गाँव वाले नई बावड़ी बना रहे थे, और उसकी आख़िरी सीढ़ियाँ गढ़ रहा था एक जवान कारीगर — मोहन।",
-     "image_prompt": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan with an orange safa turban carving a step with a chisel",
+     "image_prompt": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan with an orange safa turban and short moustache, wearing a white kurta and dhoti, carving a step with a chisel. Ensure Mohan looks like the reference photo.",
      "camera": "pan-right",
      "refs": [
       "mohan"
@@ -1049,7 +1049,7 @@
     },
     {
      "narration": "हर दोपहर गाँव की एक लड़की पानी भरने आती। रुक्मणी। सिर पर मटका, पैरों में पायल, और आँखों में मोहन के लिए एक चोरी-छिपी मुस्कान।",
-     "image_prompt": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, silver anklets, and a shy smile. Ensure the scene is in sepia and the girl has a shy smile.",
+     "image_prompt": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, gold nose ring, silver anklets, and a shy smile. Ensure the scene is in sepia and the girl has a shy smile.",
      "camera": "zoom-out",
      "refs": [
       "rukmini_alive"
@@ -1063,7 +1063,7 @@
     },
     {
      "narration": "मोहन कहता, 'ये बावड़ी पूरी हो जाए, फिर तेरे बापू से तेरा हाथ माँगूँगा।' रुक्मणी हँसकर पानी के छींटे मारती और भाग जाती।",
-     "image_prompt": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water. Mohan should have an orange safa turban and a visible white dhoti.",
+     "image_prompt": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water. Mohan should have an orange safa turban, a visible white dhoti, and a short moustache.",
      "camera": "pan-left",
      "refs": [
       "rukmini_alive",
@@ -1077,7 +1077,7 @@
     },
     {
      "narration": "एक शाम दोनों सबसे नीचे की सीढ़ी पर बैठे थे। मोहन ने उसकी कलाई पर लाल धागे का कंगन बाँधा, और रुक्मणी ने वैसा ही एक धागा मोहन की कलाई पर। 'ये हमारा वादा है।'",
-     "image_prompt": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light. Ensure Rukmini has kohl-lined eyes, a gold nose ring, a red odhni with a gold border, and silver anklets.",
+     "image_prompt": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light. Ensure Rukmini has kohl-lined eyes, a gold nose ring, a red odhni with a gold border draped over her head and shoulders, and silver anklets. Avoid missing any specified accessories.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive",
@@ -1105,7 +1105,7 @@
     },
     {
      "narration": "और वो देख रहा था। बावड़ी के ऊपर, घोड़े पर बैठा, ठाकुर जसवंत सिंह रुक्मणी को ऐसे घूर रहा था, जैसे शिकारी अपने शिकार को।",
-     "image_prompt": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind. Ensure the turban is maroon with a jewel and the attire matches the reference photo, including the thick upturned moustache and embroidered angarkha.",
+     "image_prompt": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind. Ensure the turban is maroon with a jewel and the attire matches the reference photo, including the thick upturned moustache, embroidered angarkha, and a sword at his waist. Avoid incorrect turban color and attire.",
      "camera": "zoom-in",
      "refs": [
       "jaswant"
@@ -3153,5 +3153,12 @@
   "tagline": "दिन में 108 सीढ़ियाँ... रात में 109",
   "color": "&H002020E0"
  },
- "parler_desc": "Divya speaks slowly in a hushed, tense voice, like telling a ghost story late at night, with natural pauses, a shiver of fear at frightening moments, very close to the microphone, very clear audio with no background noise."
+ "parler_desc": "Divya speaks slowly in a hushed, tense voice, like telling a ghost story late at night, with natural pauses, a shiver of fear at frightening moments, very close to the microphone, very clear audio with no background noise.",
+ "eras": [
+  {
+   "when": "1897",
+   "style": "cinematic photoreal Indian period film, 35mm, warm faded sepia and amber colours, low-key lighting, deep shadows, film grain",
+   "no": "no electric poles, no wires, no modern buildings, no railings, no wristwatches, no shirts with pockets"
+  }
+ ]
 }

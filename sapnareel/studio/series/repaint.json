@@ -1042,6 +1042,18 @@
     "riya",
     "kabir"
    ]
+  },
+  "10.2": {
+   "prompt": "1897, daylight, a stepwell being built in a green Rajasthani village of mud huts and trees. In front Mohan kneels on a sandstone step and carves it with a hammer and a small chisel, stone dust around his hands; behind him a few turbaned villagers carry stones on their heads",
+   "refs": [
+    "mohan"
+   ]
+  },
+  "10.8": {
+   "prompt": "1897, sunset, seen from below, from the bottom of a stepwell: Thakur Jaswant Singh sits on a black horse at the stone rim high above and stares down at us like a hunter at his prey, the orange sky behind him, one sheathed curved sword at his waist, both hands on the reins",
+   "refs": [
+    "jaswant"
+   ]
   }
  },
  "aakhri-chitthi": {

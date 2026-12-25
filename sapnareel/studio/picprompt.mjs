@@ -10,7 +10,9 @@ export function picturePrompt(series, scene) {
   const body = scene.image_prompt
     || `Character portrait of ${scene.look}, upper body, looking at the camera, plain softly lit dark grey background`;
   const who = looks.length && scene.image_prompt ? ` Characters: ${looks.join("; ")}.` : "";
-  const prompt = `${keep}${body}.${who} Style: ${series.style}. Cinematic film still, vertical 9:16 frame, `
-    + "main subject well inside the frame, deep focus: every face and the main subject tack sharp, dramatic natural lighting, highly detailed, no text, no letters, no watermark.";
+  // A story that goes back in time has its own look and no modern things there: series.eras = [{ when: "1897", style, no }]
+  const era = (series.eras || []).find((x) => body.includes(x.when));
+  const prompt = `${keep}${body}.${who} Style: ${era?.style || series.style}. ${era ? `Nothing modern anywhere: ${era.no}. ` : ""}Cinematic film still, vertical 9:16 frame, `
+    + "main subject well inside the frame, deep focus: every face and the main subject tack sharp, dramatic natural lighting, highly detailed, the picture fills the frame to all four edges without a border, no text, no letters, no watermark.";
   return { prompt, body, who };
 }
