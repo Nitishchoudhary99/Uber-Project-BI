@@ -759,13 +759,15 @@
      "refs": [
       "mohan",
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "फिर हवा में कुछ सुनाई दिया। बहुत धीमा। वही लोरी। आवाज़ नीचे से नहीं, मीरा के अपने घर से आ रही थी। ऊपर वाले कमरे से।",
      "image_prompt": "an old Shimla house at night in a snowstorm, a faint warm light glowing in the attic window, snow swirling around it",
      "camera": "zoom-in",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "ऊपर वाले कमरे का दरवाज़ा खुला था। तारा पुराने झूले पर सिकुड़ी बैठी थी, होंठ नीले, फिर भी गा रही थी। और झूला अपने आप, धीरे-धीरे, आगे-पीछे हिल रहा था।",
@@ -773,25 +775,28 @@
      "camera": "push-in",
      "refs": [
       "tara"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने अपना मैरून शॉल उतारकर तारा को लपेट लिया। वही शॉल, जो उस रात उसने ओढ़ा था। फिर उसने पीहू का पीला स्वेटर निकाला, और काँपती बच्ची को पहना दिया।",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wrapping a maroon shawl around a shivering Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar), then pulling a small yellow woollen cardigan onto her, in a moonlit attic",
+     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wrapping a yellow shawl around a shivering Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar), then pulling a small yellow woollen cardigan onto her, in a moonlit attic.",
      "camera": "push-in",
      "refs": [
       "meera",
       "tara"
-     ]
+     ],
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wrapping a maroon shawl around a shivering Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar), then pulling a small yellow woollen cardigan onto her, in a moonlit attic"
     },
     {
      "narration": "मीरा ने लोरी का बाक़ी हिस्सा गाया। तारा की आवाज़ उसके साथ मिल गई। दो आवाज़ें, एक धुन। खिड़की पर धुंध में दो परछाइयाँ बनीं, एक बड़ी, एक छोटी। और धीरे से हवा में घुल गईं।",
-     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in her lap on the swing, both singing, two faint translucent silhouettes of a man and a small girl in the frosted window glass, soft glow",
+     "image_prompt": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, with a visible thin surgery scar at her collar) in her lap on the swing, both singing, two faint translucent silhouettes of a man and a small girl in the frosted window glass, soft glow. Ensure Tara has a short bob haircut and the scar is visible.",
      "camera": "zoom-out",
      "refs": [
       "meera",
       "tara"
-     ]
+     ],
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in her lap on the swing, both singing, two faint translucent silhouettes of a man and a small girl in the frosted window glass, soft glow"
     },
     {
      "narration": "मोहन दरवाज़े पर खड़ा था। उसने वो परछाइयाँ देखीं। वो घुटनों पर गिर गया, और रोते हुए बोला, ‘माफ़ कर देना, बिटिया। माफ़ कर देना, भाई साहब।’",
@@ -799,7 +804,8 @@
      "camera": "push-in",
      "refs": [
       "mohan"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "पर तारा की साँस उखड़ने लगी। उसका हाथ सीने पर गया। डॉक्टर सेन का फ़ोन मिला। ‘ठंड से दिल पर ज़ोर पड़ा है। चंडीगढ़ ले जाना होगा। अभी। पर सारी सड़कें बर्फ़ से बंद हैं।’",
@@ -809,7 +815,8 @@
       "meera",
       "tara",
       "mohan"
-     ]
+     ],
+     "qc_ok": true
     }
    ],
    "music": "haunting tender score, music box lullaby melody, soft strings, wind, slow, no drums"
