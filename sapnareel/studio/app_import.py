@@ -20,6 +20,7 @@ import urllib.request
 import uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+STATE_DIR = os.path.join(HERE, ".state")
 ACC = os.environ["CF_ACCOUNT_ID"]
 TOKEN = os.environ["CF_API_TOKEN"]
 PART = 512 * 1024
@@ -69,13 +70,20 @@ def cover_scene(ep):
 COVER_VF = "scale=720:-2,eq=contrast=1.08:saturation=1.12:brightness=-0.01,vignette=PI/4.5,unsharp=5:5:0.5:5:5:0"
 
 
+def crisp(pics, name):
+    """The redrawn full-HD copy of a scene picture when the film was made from one (sharpen.py), else the painted one."""
+    painted = os.path.join(pics, f"{name}.jpg")
+    hd = os.path.join(STATE_DIR, f"{os.path.basename(pics).removesuffix('-pictures')}-{name}.hd.jpg")
+    return hd if os.path.exists(hd) and os.path.getmtime(hd) >= os.path.getmtime(painted) else painted
+
+
 def make_cover(series, e, pics, tmp, sid):
     """Uploads episode e's cover (the poster for episode 1 when there is one) and its thumbnail; returns the key."""
     poster = os.path.join(pics, "poster.jpg")
     if e == 1 and os.path.exists(poster):
         src, vf, key = poster, "scale=720:-2", f"{sid}/poster-{uuid.uuid4().hex[:6]}.webp"
     else:
-        src, vf, key = os.path.join(pics, f"e{e}-s{cover_scene(series['episodes'][e - 1])}.jpg"), COVER_VF, f"{sid}/cover-{uuid.uuid4().hex[:6]}.webp"
+        src, vf, key = crisp(pics, f"e{e}-s{cover_scene(series['episodes'][e - 1])}"), COVER_VF, f"{sid}/cover-{uuid.uuid4().hex[:6]}.webp"
     ff("-i", src, "-vf", vf, "-q:v", "85", f"{tmp}/c.webp")
     put_media(key, f"{tmp}/c.webp", "image/webp")
     ff("-i", f"{tmp}/c.webp", "-vf", f"scale={THUMB_W}:-2", "-q:v", "75", f"{tmp}/t.webp")
@@ -165,7 +173,7 @@ def main():
             s = i + 1
             img_key = f"{sid}/{i}-{tag}.webp"
             aud_key = f"{sid}/{i}-{tag}.ogg"
-            ff("-i", os.path.join(pics, f"e{e}-s{s}.jpg"), "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/p.webp")
+            ff("-i", crisp(pics, f"e{e}-s{s}"), "-vf", "scale=720:-2", "-q:v", "85", f"{tmp}/p.webp")
             ff("-i", os.path.join(state, f"{slug}-e{e}-s{s}.wav"), "-ac", "1", "-c:a", "libopus", "-b:a", "48k", f"{tmp}/a.ogg")
             put_media(img_key, f"{tmp}/p.webp", "image/webp")
             put_media(aud_key, f"{tmp}/a.ogg", "audio/ogg")

@@ -25,6 +25,7 @@ if not os.environ.get("VOICE_OUT"):
     pip("--no-deps", "git+https://github.com/resemble-ai/chatterbox.git")
     pip("s3tokenizer", "resemble-perth", "conformer==0.3.2", "diffusers==0.29.0", "transformers==5.2.0", "librosa", "omegaconf", "pyloudnorm",
         "soundfile", "setuptools<81")
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # plain downloads: they work behind every proxy
 import numpy as np
 import soundfile as sf
 import torch
@@ -168,7 +169,8 @@ class Reader:
             score = nat - 6 * max(0, w - 0.06) - (0.6 if not 5 <= rate <= 15 else 0)
             if best is None or score > best[0]:
                 best = (score, a, w, nat, heard)
-            if t >= 1 and best[2] <= 0.08 and best[3] >= 3.7:
+            # The first take when it is excellent, the best of two when it is good; a third and fourth only for a line that needs it.
+            if best[2] <= 0.08 and best[3] >= (3.95 if t == 0 else 3.7) or t == 2 and best[2] <= 0.12 and best[3] >= 3.5:
                 break
         if best is None:
             raise RuntimeError(f"no sound for: {text}")
@@ -204,6 +206,9 @@ def main():
         out = os.path.join(OUT_DIR, sc["name"] + ".wav")
         if os.path.exists(out):
             continue
+        if time.time() - T0 > JOB.get("hours", 10.5) * 3600:  # Kaggle stops a notebook after 12 h and keeps nothing of it
+            log("out of time before", sc["name"])
+            break
         y, notes = r.scene(sc, refs, JOB.get("seed", 7))
         sf.write(out + ".part", y, SR, subtype="PCM_16", format="WAV")
         os.replace(out + ".part", out)

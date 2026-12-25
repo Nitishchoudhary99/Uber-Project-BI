@@ -172,7 +172,10 @@ if (cmd === "push") {
       console.log("  got", keep);
       continue;
     }
-    const out = path.join(HERE, ".state", `${slug}-${name.replace(".mp4", ".motion.mp4")}`); // voices: <slug>-eN-sM.wav
+    // voices: <slug>-eN-sM.wav; with --to DIR they wait there as eN-sM.wav and the present ones stay
+    const dir = process.argv.includes("--to") ? process.argv[process.argv.indexOf("--to") + 1] : null;
+    if (dir) fs.mkdirSync(dir, { recursive: true });
+    const out = dir ? path.join(dir, name) : path.join(HERE, ".state", `${slug}-${name.replace(".mp4", ".motion.mp4")}`);
     fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
     console.log("  got", out);
   }

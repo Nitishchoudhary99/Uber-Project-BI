@@ -193,6 +193,7 @@ function subtitleLines(text, start, seconds) {
 const DEPTH_URL = "https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/4472b7362082ad9968fee890ca0f1e5aca36b93d/onnx/model.onnx";
 const DEPTH = path.join(process.env.KAHANITV_VOICE_CACHE || path.join(HERE, ".cache"), "depth-anything-v2-small.onnx");
 const FLAT = args.includes("--flat");
+const HUMAN = process.env.HUMAN_VOICE === "1"; // Divya as a person tells it (human_voice.py), see kaggle.mjs voice --human
 
 async function depthModel() {
   if (FLAT || fs.existsSync(DEPTH)) return;
@@ -565,10 +566,11 @@ ${events.join("\n")}
   chain += beds.length > 1 ? `${beds.join("")}amix=inputs=${beds.length}:normalize=0[mus];` : "[mus0]anull[mus];";
   // Voice: clean low rumble, a little warmth and presence, soft de-essing and compression, a touch of air
   // (the AI voice is made at 24 kHz, so it has no top end of its own) and a small room so it doesn't sound dry.
+  // The human voice (human_voice.py) needs none of that: every effect measured made it sound less like a person.
   chain += `${voices.map((_, k) => `[a${k}]`).join("")}amix=inputs=${voices.length}:normalize=0,`
-    + "highpass=f=75,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=2.5,deesser=i=0.4,"
+    + (HUMAN ? "highpass=f=70,acompressor=threshold=-22dB:ratio=2:attack=15:release=220:makeup=1.5,asplit=2[nar][key0];[key0]apad[key];" : "highpass=f=75,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=2.5,deesser=i=0.4,"
     + "acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,aexciter=amount=0.6:drive=6:freq=6500,"
-    + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key0];[key0]apad[key];";
+    + "aecho=0.9:0.5:28|47:0.10|0.06,asplit=2[nar][key0];[key0]apad[key];");
   // Music and effects step back while someone speaks (side-chain ducking), then come up again in the gaps.
   // The key is padded with silence so the music runs on under the end card after the last line.
   chain += "[mus][key]sidechaincompress=threshold=0.012:ratio=14:attack=15:release=900[duck];";
