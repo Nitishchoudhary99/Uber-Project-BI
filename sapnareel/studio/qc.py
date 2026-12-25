@@ -91,9 +91,15 @@ def voice_stats(f):
     for q in quiet:
         cur = cur + 1 if q else 0
         longest = max(longest, cur)
-    # exact-zero samples while someone is speaking: an engine signature (silence padding is left out)
+    # exact-zero samples while someone is speaking: an engine signature. Runs of more than 8 zeros are the silence added
+    # between sentences, not the voice: they are left out, or a scene with fewer sentences looks like another voice.
     loud = np.repeat(env >= 0.01, win)[: len(a)] if len(a) > win else np.zeros(len(a), bool)
-    zero = float(np.mean(a[: len(loud)][loud] == 0)) if loud.any() else 1.0
+    z = a[: len(loud)] == 0
+    edge = np.diff(np.concatenate([[0], z.astype(np.int8), [0]]))
+    for i, j in zip(np.where(edge == 1)[0], np.where(edge == -1)[0]):
+        if j - i > 8:
+            loud[i:j] = False
+    zero = float(np.mean(z[loud])) if loud.any() else 1.0
     return {"sr": sr, "dur": dur, "rms": rms, "zero": zero, "hf": hf, "gap": longest * win / sr}
 
 
@@ -120,8 +126,11 @@ def voice_checks(slug, e, nscenes):
         zero = np.array([v["zero"] for v in stats.values()])
         med_hf, med_zero = float(np.median(hf)), float(np.median(zero))
         for s, v in stats.items():
-            if abs(v["hf"] - med_hf) > max(0.12, med_hf * 0.6) or abs(v["zero"] - med_zero) > 0.01:
-                bad.append(f"s{s} sounds like a different voice (hf {v['hf']:.2f} vs {med_hf:.2f}, zero {v['zero']:.3f} vs {med_zero:.3f})")
+            # Limits measured on 79 finished episodes: 3 of 547 good scenes flagged, 76% of swapped-in Kokoro scenes caught
+            # (the older rule, with the added silence counted: 3 of 547 and 61%).
+            other = v["zero"] > med_zero * 1.4 and v["hf"] < med_hf * 0.75
+            if abs(v["hf"] - med_hf) > max(0.12, med_hf * 0.6) or abs(v["zero"] - med_zero) > 0.0012 or other:
+                bad.append(f"s{s} sounds like a different voice (hf {v['hf']:.2f} vs {med_hf:.2f}, zero {v['zero']:.4f} vs {med_zero:.4f})")
     return bad, {k: {kk: round(vv, 4) for kk, vv in v.items()} for k, v in stats.items()}
 
 

@@ -56,6 +56,21 @@ def tone(a, sr):
     return float(np.median(f)), float(np.std(np.log2(f)) * 12), float(spec[band].sum() / spec[fr < 11000].sum())
 
 
+def talk(a, sr):
+    """seconds of actual speech, and the longer silences between sentences"""
+    win = int(sr * .02)
+    env = np.array([np.abs(a[i:i + win]).max() for i in range(0, len(a) - win, win)])
+    on = env > env.max() * .04
+    gaps, n = [], 0
+    for v in on[np.argmax(on):]:
+        if v:
+            gaps += [n * .02] if n * .02 >= .3 else []
+            n = 0
+        else:
+            n += 1
+    return on.sum() * .02, gaps
+
+
 # ---- 1. takes
 need = [(i, t) for i in range(len(sents)) for t in range(TAKES) if not os.path.exists(f"{tdir}/{i}-{t}.wav")]
 if need:
@@ -98,15 +113,20 @@ def cer(a, b):
     return row[-1] / max(1, len(a))
 
 
-ref = []
+ref, quiet, loud = [], [], []
+speech = lambda a: float(np.sqrt(np.mean(a[np.abs(a) > np.abs(a).max() * .05] ** 2)))
 for s, sc in enumerate(scenes, 1):
     f = f"{STATE}/{slug}-e{E}-s{s}.wav"
     if s == S or not os.path.exists(f):
         continue
     a, sr = sf.read(f, dtype="float32")
-    ref.append((*tone(a, sr), len(letters(sc["narration"])) / (len(a) / sr)))
+    sec, gaps = talk(a, sr)
+    quiet += gaps
+    loud.append(speech(a))
+    ref.append((*tone(a, sr), len(letters(sc["narration"])) / sec))
 P, MV, HF, PACE = np.median(np.array(ref), axis=0)
-print(f"other scenes: pitch {P:.0f} Hz, movement {MV:.1f}, highs {HF:.2f}, pace {PACE:.1f} letters/s", flush=True)
+print(f"other scenes: pitch {P:.0f} Hz, movement {MV:.1f}, highs {HF:.2f}, pace {PACE:.1f} letters/s, pauses {np.median(quiet):.2f} s ({np.percentile(quiet, 25):.2f}-{np.percentile(quiet, 75):.2f})", flush=True)
+PAUSE = float(np.clip(np.median(quiet), .5, 1.1))
 mark_file = f"{tdir}/marks.json"
 marks = json.load(open(mark_file)) if os.path.exists(mark_file) else {}
 best = []
@@ -124,7 +144,7 @@ for i, sent in enumerate(sents):
             json.dump(marks, open(mark_file, "w"), ensure_ascii=False)
         err = cer(sent, marks[k])
         p, mv, hf = tone(a, OUT)
-        pace = len(letters(sent)) / (len(a) / OUT)
+        pace = len(letters(sent)) / talk(a, OUT)[0]
         bad = 4 * err + abs(np.log2(p / P)) * 3 + max(0, MV * .7 - mv) * .15 + abs(hf - HF) * 3 + max(0, pace / PACE / 1.25 - 1) * 2 + max(0, .7 - pace / PACE) * 2
         rows.append((bad, t, err, p, mv, hf, pace, a))
         print(f"  {k} bad {bad:.2f} words {err:.2f} pitch {p:.0f} mv {mv:.1f} highs {hf:.2f} pace {pace:.1f} | {marks[k]}", flush=True)
@@ -135,12 +155,12 @@ for i, sent in enumerate(sents):
 # ---- 3. one loudness, natural pauses
 out = []
 for (*_, a), sent in zip(best, sents):
-    a = a * (.085 / np.sqrt(np.mean(a[np.abs(a) > np.abs(a).max() * .05] ** 2)))
-    a = np.tanh(a / .95) * .95 if np.abs(a).max() > .95 else a.copy()
+    a = a * (np.median(loud) / speech(a))  # as loud as the other scenes
+    a = np.where(np.abs(a) > .7, np.sign(a) * (.7 + .25 * np.tanh((np.abs(a) - .7) / .25)), a)  # peaks rounded, never clipped
     n = int(OUT * .015)
     a[:n] *= np.linspace(0, 1, n)
     a[-n:] *= np.linspace(1, 0, n)
-    out += [a, np.zeros(int(OUT * (.6 if len(sent) > 25 else .45)), np.float32)]
+    out += [a, np.zeros(int(OUT * PAUSE), np.float32)]
 a = np.concatenate(out[:-1])
 dst = f"{STATE}/{slug}-e{E}-s{S}.wav"
 if os.path.exists(dst) and not os.path.exists(dst[:-4] + ".old.wav"):
