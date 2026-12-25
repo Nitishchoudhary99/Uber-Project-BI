@@ -425,6 +425,8 @@ function film(e, ep) {
   scary.push([Math.max(0, t0 - 0.5), t0 + TITLE + 1]); // the series' theme under the title card
   at += TITLE;
 
+  // A scene clip is kept only while it is newer than its picture, voice and motion clip: a redone picture must reach the film.
+  const fresh = (clip, ...from) => fs.existsSync(clip) && from.every((f) => fs.statSync(f).mtimeMs <= fs.statSync(clip).mtimeMs);
   ep.scenes.forEach((sc, i) => {
     const s = i + 1;
     const voice = secondsOf(wav(e, s));
@@ -433,10 +435,10 @@ function film(e, ep) {
     const moving = path.join(STATE, `${slug}-e${e}-s${s}.motion.mp4`); // a real-motion clip from kaggle.mjs, if made
     if (fs.existsSync(moving)) {
       const outM = out.replace(/\.mp4$/, "m.mp4");
-      if (!fs.existsSync(outM)) motionScene(pic(e, s), moving, seconds, sc, outM);
+      if (!fresh(outM, wav(e, s), moving)) motionScene(pic(e, s), moving, seconds, sc, outM);
       clips.push({ file: outM, seconds });
     } else {
-      if (!fs.existsSync(out)) sceneClip(pic(e, s), seconds, sc.camera, out, { fx: sc.fx });
+      if (!fresh(out, wav(e, s), pic(e, s))) sceneClip(pic(e, s), seconds, sc.camera, out, { fx: sc.fx });
       clips.push({ file: out, seconds });
     }
     const start = at + LEAD;

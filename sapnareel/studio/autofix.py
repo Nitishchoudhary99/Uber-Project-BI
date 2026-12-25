@@ -94,10 +94,14 @@ def judge_picture(series, slug, e, s, sc):
     return as_json(ask(content))
 
 
+def film_dirs(slug, e):
+    """where film.mjs keeps an episode's scene clips: film3d, or film for --flat"""
+    return [os.path.join(STATE, d, slug, f"e{e}") for d in ("film3d", "film")]
+
+
 def scene_at(slug, e, t, n):
     """The scene playing at second t of the film (scene clips play one after another, 0.5 s crossfades)."""
-    d = os.path.join(STATE, "film", slug, f"e{e}")
-    d = d if os.path.isdir(d) else None
+    d = next((x for x in film_dirs(slug, e) if os.path.isdir(x)), None)
     at = 0.0
     for s in range(1, n + 1):
         f = None
@@ -114,8 +118,8 @@ def scene_at(slug, e, t, n):
 
 
 def clip_files(slug, e, s):
-    d = os.path.join(STATE, "film", slug, f"e{e}")
-    return [os.path.join(d, f"c{s:02d}{m}.mp4") for m in ("", "m") if os.path.exists(os.path.join(d, f"c{s:02d}{m}.mp4"))]
+    files = [os.path.join(d, f"c{s:02d}{m}.mp4") for d in film_dirs(slug, e) for m in ("", "m")]
+    return [f for f in files if os.path.exists(f)]
 
 
 def drop(*paths):
