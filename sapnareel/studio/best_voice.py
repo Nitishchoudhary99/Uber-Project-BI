@@ -65,15 +65,17 @@ if need:
     model = ParlerTTSForConditionalGeneration.from_pretrained(M).eval()
     tok, dtok = AutoTokenizer.from_pretrained(M), AutoTokenizer.from_pretrained(model.config.text_encoder._name_or_path)
     d = dtok(series["parler_desc"], return_tensors="pt")
-    for i, t in need:
-        q = tok(sents[i], return_tensors="pt")
-        torch.manual_seed(7 + 13 * t)
+    for i in sorted({i for i, _ in need}):  # all takes of a sentence at once: much faster than one by one
+        q = tok([sents[i]] * TAKES, return_tensors="pt")
+        torch.manual_seed(7 + i)
         with torch.no_grad():
-            a = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask, prompt_input_ids=q.input_ids, prompt_attention_mask=q.attention_mask)
-        a = np.atleast_1d(a.float().numpy().squeeze())
-        sf.write(f"{tdir}/tmp.wav", a, model.config.sampling_rate, subtype="FLOAT")
-        os.replace(f"{tdir}/tmp.wav", f"{tdir}/{i}-{t}.wav")
-        print(f"take {i}-{t} {len(a) / model.config.sampling_rate:.1f}s", flush=True)
+            r = model.generate(input_ids=d.input_ids.repeat(TAKES, 1), attention_mask=d.attention_mask.repeat(TAKES, 1), prompt_input_ids=q.input_ids,
+                               prompt_attention_mask=q.attention_mask, return_dict_in_generate=True)
+        for t, n in enumerate(r.audios_length):
+            a = r.sequences[t].float().numpy().squeeze()[:int(n)]
+            sf.write(f"{tdir}/tmp.wav", a, model.config.sampling_rate, subtype="FLOAT")
+            os.replace(f"{tdir}/tmp.wav", f"{tdir}/{i}-{t}.wav")
+            print(f"take {i}-{t} {len(a) / model.config.sampling_rate:.1f}s", flush=True)
     del model
 
 # ---- 2. marks
