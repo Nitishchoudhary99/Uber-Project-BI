@@ -85,7 +85,40 @@ def sounds(s):
     return s
 
 
+# Whisper writes numbers as digits (130), the story in words (एक सौ तीस): the same thing said.
+NUM = ("शून्य एक दो तीन चार पाँच छह सात आठ नौ दस ग्यारह बारह तेरह चौदह पंद्रह सोलह सत्रह अठारह उन्नीस बीस इक्कीस बाईस तेईस चौबीस पच्चीस छब्बीस सत्ताईस अट्ठाईस उनतीस "
+       "तीस इकतीस बत्तीस तैंतीस चौंतीस पैंतीस छत्तीस सैंतीस अड़तीस उनतालीस चालीस इकतालीस बयालीस तैंतालीस चौवालीस पैंतालीस छियालीस सैंतालीस अड़तालीस उनचास "
+       "पचास इक्यावन बावन तिरपन चौवन पचपन छप्पन सत्तावन अट्ठावन उनसठ साठ इकसठ बासठ तिरसठ चौंसठ पैंसठ छियासठ सड़सठ अड़सठ उनहत्तर "
+       "सत्तर इकहत्तर बहत्तर तिहत्तर चौहत्तर पचहत्तर छिहत्तर सतहत्तर अठहत्तर उनासी अस्सी इक्यासी बयासी तिरासी चौरासी पचासी छियासी सत्तासी अट्ठासी नवासी "
+       "नब्बे इक्यानवे बानवे तिरानवे चौरानवे पचानवे छियानवे सत्तानवे अट्ठानवे निन्यानवे").split()
+assert len(NUM) == 100
+
+
+def in_words(n, year=False):
+    if n < 100:
+        return NUM[n]
+    if year and 1100 <= n < 2000:  # 1931: उन्नीस सौ इकतीस
+        return f"{NUM[n // 100]} सौ" + (f" {NUM[n % 100]}" if n % 100 else "")
+    for size, name in ((10000000, "करोड़"), (100000, "लाख"), (1000, "हज़ार"), (100, "सौ")):
+        if n >= size:
+            return f"{in_words(n // size)} {name}" + (f" {in_words(n % size)}" if n % size else "")
+
+
+def spoken(s, year):
+    s = s.translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    s = re.sub(r"(?<=\d),(?=\d)", "", s)
+    return re.sub(r"\d{1,9}", lambda m: in_words(int(m.group()), year), s)
+
+
 def wrong(said, heard):
+    said = re.sub("छः|छे(?= )", "छह", said)
+    # A different number is a different story (108 or 109 steps), though it is only a letter or two apart.
+    known = [sounds(spoken(said, y)) for y in (True, False)]
+    other = sum(not any(sounds(in_words(int(n), y)) in k for k in known for y in (True, False)) for n in re.findall(r"[0-9]{1,9}", heard.replace(",", "")))
+    return min(apart(spoken(said, y), spoken(heard, y)) for y in (True, False)) + 0.2 * other
+
+
+def apart(said, heard):
     a, b = sounds(said), sounds(heard)
     p = list(range(len(b) + 1))
     for i, x in enumerate(a, 1):
@@ -111,7 +144,8 @@ def thoughts(text, most=95):
     """Whole sentences, short ones together: what a storyteller says in one breath."""
     out = []
     for s in [p.strip() for p in re.split(r"(?<=[।!?…])[’'”\"]?\s+|(?<=\.\.\.)\s+", text) if re.search(r"\w", p)]:
-        if out and len(out[-1]) + len(s) < most and not out[-1].endswith(("?", "...", "…")):
+        # A few words alone ("तू... तू लौट आया?") have no melody to them (2.4 against 3.5 of 5): they are said together with what follows.
+        if out and len(out[-1]) + len(s) < most and (len(out[-1]) < 22 or not out[-1].endswith(("?", "...", "…"))):
             out[-1] += " " + s
         elif len(s) > 170 and "," in s[60:-40]:  # a very long sentence: at the comma nearest its middle
             cut = min((m.start() for m in re.finditer(",", s) if 40 < m.start() < len(s) - 30), key=lambda i: abs(i - len(s) / 2), default=None)
