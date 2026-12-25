@@ -11,6 +11,7 @@ Running it again for an episode updates that episode (same story id), so a re-ma
 """
 import atexit, json, random
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -154,6 +155,7 @@ def main():
     ids = json.load(open(ids_file)) if os.path.exists(ids_file) else {}
     now = int(time.time())
     tmp = tempfile.mkdtemp()
+    atexit.register(shutil.rmtree, tmp, ignore_errors=True)
     if cover_only:
         # Just the covers (poster for episode 1, a graded best picture for the rest), nothing else touched.
         for e in eps or [int(k) for k in ids]:

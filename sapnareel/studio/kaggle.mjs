@@ -32,8 +32,17 @@ if (!USER || !TOKEN || !cmd) {
   process.exit(2);
 }
 
+/** fetch that waits as long as Kaggle asks (Retry-After) when it says "too many requests". */
+async function patient(url, options) {
+  for (let i = 0; ; i++) {
+    const res = await fetch(url, options);
+    if (res.status !== 429 || i === 4) return res;
+    await new Promise((r) => setTimeout(r, (Math.min(120, Number(res.headers.get("retry-after")) || 30) + 2) * 1000));
+  }
+}
+
 async function call(method, body) {
-  const res = await fetch(`${API}/${method}`, {
+  const res = await patient(`${API}/${method}`, {
     method: "POST",
     headers: { authorization: `Bearer ${TOKEN}`, "content-type": "application/json" },
     body: JSON.stringify(body),
@@ -162,7 +171,7 @@ if (cmd === "push") {
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
     if (!/^(e\d+-s\d+|cast-[\w-]+|poster-art)\.(mp4|wav|jpg|json)$/.test(name)) continue;
-    const res = await fetch(f.url);
+    const res = await patient(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
     if (name.endsWith(".jpg")) { // pictures go where film.mjs keeps them; one already there is not replaced
       const keep = path.join(path.dirname(path.resolve(file)), `${slug}-pictures`, name);
