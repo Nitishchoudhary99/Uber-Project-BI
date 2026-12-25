@@ -1,6 +1,6 @@
 {
  "series": "हैलो चाँदनी",
-  "description": "एक हादसे ने रेडियो वाले ईशान की ज़िंदगी का पूरा एक साल मिटा दिया। अब हर रात ग्यारह बजे एक लड़की फ़ोन करती है, जिसे उसका भूला हुआ हर वादा याद है।",
+ "description": "एक हादसे ने रेडियो वाले ईशान की ज़िंदगी का पूरा एक साल मिटा दिया। अब हर रात ग्यारह बजे एक लड़की फ़ोन करती है, जिसे उसका भूला हुआ हर वादा याद है।",
  "about": "An original KahaniTV Studio romantic suspense: a Lucknow night-radio host who lost a year of his memory starts getting calls from a woman who knows every promise he ever made. She is the wife he can't remember, and the man who made him forget is still beside him. 20 episodes of about 2 minutes.",
  "lang": "hi",
  "voice": "ai-female",
@@ -8,7 +8,7 @@
  "pause": 1.7,
  "recap": true,
  "format": "vertical",
- "style": "cinematic photoreal Indian romantic film, 35mm, old Lucknow at night, warm yellow street lamps, Gomti river reflections, radio studio with red ON AIR light, soft bokeh, rain on glass, film grain",
+ "style": "cinematic photoreal Indian romantic film, 35mm, old Lucknow, warm light, soft bokeh, film grain",
  "grade": "eq=contrast=1.05:saturation=1.0,colorbalance=rs=0.04:bs=0.02",
  "gemini_voice": "Aoede",
  "gemini_style": "Narrate in Hindi softly and warmly, like a late-night love story told close to the listener",
