@@ -18,6 +18,7 @@ import cv2
 import numpy as np
 
 W, H, FPS = 1080, 1920, 30
+CLEAR = 0.3  # a touch of clarity after the camera move, which costs a little sharpness
 
 
 def depth_map(img, model_path, cache):
@@ -168,15 +169,17 @@ def main():
         mx = (0.5 + cx + gx / z - shift * dd) * w
         my = (0.5 + cy + gy / z) * h
         frame = cv2.remap(src, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        frame = cv2.addWeighted(frame, 1 + CLEAR, cv2.GaussianBlur(frame, (0, 0), 1.1), -CLEAR, 0)
 
         if fog is not None:
             off = int((t * 40) % W)
             layer = fog[:, off:off + W]
             far = 1 - cv2.remap(depth, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-            a_ = (0.02 + 0.15 * far) * (0.6 + 0.6 * layer)  # a breath of fog far away: more of it washes the picture out
-            frame = frame * (1 - a_[..., None]) + 235 * a_[..., None]
+            a_ = 0.09 * far * far * (0.3 + 1.2 * layer)  # a breath of fog far away only: more of it looks like a blurred picture
+            frame = frame * (1 - a_[..., None]) + 215 * a_[..., None]
         if glow is not None:
-            frame = frame + 60 * glow * (0.85 + 0.15 * math.sin(t * 0.9))
+            # light falls on what is there (added flat it was a milky veil over the dark parts)
+            frame = frame * (1 + 0.32 * glow * (0.85 + 0.15 * math.sin(t * 0.9))) + 5 * glow
         if "flicker" in fx:
             frame = frame * (1 + 0.035 * math.sin(t * 9.1) + 0.025 * math.sin(t * 23.7 + 1.3))
         if dust is not None:

@@ -134,6 +134,7 @@ def main():
     slug = os.path.basename(file).replace(".json", "")
     episode_mp4 = os.path.join(STATE, f"{slug}-episode-{e}.mp4")
     pics_dir = os.path.join(os.path.dirname(os.path.abspath(file)), f"{slug}-pictures")
+    softest = []
     for rnd in (1, 2, 3):
         series = json.load(open(file))
         scenes = series["episodes"][e - 1]["scenes"]
@@ -183,6 +184,9 @@ def main():
             elif "motion clip" in p:
                 fixes.append(f"{p} -> motion clip hataya, tasveer + camera")
                 drop(os.path.join(STATE, f"{slug}-e{e}-s{s}.motion.mp4"), *clip_files(slug, e, s), episode_mp4)
+            elif p.startswith("blurred") and p.endswith("(recap)"):  # "previously", from the picture of the episode before
+                fixes.append(f"{p} -> pichhle episode ka hissa dobara")
+                drop(*(os.path.join(d, "r00.mp4") for d in film_dirs(slug, e)), episode_mp4)
             elif p.startswith("blurred"):  # the crisp copy of the picture and the scene clip are made again
                 s = int(re.search(r"scene (\d+)", p).group(1))
                 fixes.append(f"{p} -> saaf picture se scene dobara")
@@ -205,6 +209,10 @@ def main():
             return 0
         if fixes:
             say(f"{slug} e{e} round {rnd} theek kar raha: " + "; ".join(fixes))
+        soft = sorted(p for p in bad if p.startswith("blurred"))
+        if soft and soft == softest:  # the same picture gives the same film: it has to be painted again (series/repaint.json)
+            break
+        softest = soft
         if rnd == 3:
             break
         # voices of Parler series come from the Kaggle GPU, the rest from film.mjs

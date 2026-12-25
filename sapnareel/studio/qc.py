@@ -147,42 +147,66 @@ def seen(f, fps=2):
     return np.frombuffer(raw, np.uint8).reshape(-1, 1280, 720)
 
 
+def framings(pic):
+    """The picture as the camera may show it: whole to 1.21 times closer, in the middle and to both sides. A frame is compared with
+    the part it shows: against the whole picture a third of slightly soft frames passed and some sharp dark ones failed."""
+    h, w = pic.shape
+    cw = min(w, int(h * 9 / 16))
+    pic = pic[:, (w - cw) // 2:(w - cw) // 2 + cw]
+    out = []
+    for z in (1.0, 1.05, 1.09, 1.13, 1.17, 1.21):
+        for side in (0, 0.5, 1) if z > 1 else (0.5,):
+            x, y = side * (cw - cw / z), (0.5 - 0.5 / z) * h
+            c = cv2.resize(pic[round(y):round(y + h / z), round(x):round(x + cw / z)], (720, 1280), interpolation=cv2.INTER_AREA)
+            out.append((detail(c), tiny(c)))
+    return out
+
+
+def tiny(g):
+    """A frame small enough to tell which picture, and which part of it, it shows."""
+    t = cv2.resize(g, (72, 128), interpolation=cv2.INTER_AREA).astype(np.float32).ravel()
+    t -= t.mean()
+    return t / (np.linalg.norm(t) + 1e-6)
+
+
 def sharp_checks(slug, e, nscenes, f, show=False):
     """What the viewer sees against the pictures, twice a second: no stretch of the film may be blurred.
     Two steps: the crisp copy (.hd.jpg) must be at least as sharp on edges as the painted picture; the film must be as detailed
     as the crisp copy. (Straight against the painted one, its speckle counted as detail and a clean face looked "blurred".)"""
-    small = lambda g: cv2.resize(g, (36, 64), interpolation=cv2.INTER_AREA).astype(np.float32).ravel()
     pics, bad = [], []
     for s in range(1, nscenes + 1):
         p = os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg")
         img, hd = (cv2.imread(x, cv2.IMREAD_GRAYSCALE) for x in (p, p[:-4] + ".hd.jpg"))
         if img is not None:
-            img = cv2.resize(img, (720, 1280), interpolation=cv2.INTER_AREA)
             if hd is not None:
-                hd = cv2.resize(hd, (720, 1280), interpolation=cv2.INTER_AREA)
-                k = edges(hd, img)
+                k = edges(*(cv2.resize(x, (720, 1280), interpolation=cv2.INTER_AREA) for x in (hd, img)))
                 if show:
                     print(f"picture {s}: edges {k:.2f}")
                 if k < EDGE:
                     bad.append(f"blurred crisp copy (scene {s}): edges {k:.2f} of the painted picture")
                 img = hd
-            z = img[96:1184, 54:666]  # about what the camera frames
-            pics.append((s, detail(z), small(z)))
+            pics += [(f"scene {s}", want, look) for want, look in framings(img)]
+    series = json.load(open(os.path.join(HERE, "series", f"{slug}.json")))
+    if pics and series.get("recap") and e > 1:  # "previously": the last picture of the episode before (it used to be taken for a blurred scene)
+        p = os.path.join(STATE, f"{slug}-e{e - 1}-s{len(series['episodes'][e - 2]['scenes'])}.jpg")
+        before = next((x for x in (cv2.imread(y, cv2.IMREAD_GRAYSCALE) for y in (p[:-4] + ".hd.jpg", p)) if x is not None), None)
+        if before is not None:
+            pics += [("recap", want, look) for want, look in framings(before)]
     if not pics or not os.path.exists(f):
         return []
     film, soft, run = seen(f), [], 0
     for i, g in enumerate(film):
         if i < 2 or i > len(film) - 4:  # fading in from black, fading out
             continue
-        me = small(g)
-        s, want, _ = max(pics, key=lambda p: np.corrcoef(me, p[2])[0, 1])
+        me = tiny(g)
+        s, want, _ = max(pics, key=lambda p: float(me @ p[2]))
         c = crispness(detail(g), want)
         if show:
-            print(f"{i / 2:.1f}s s{s} {c:.2f}", end="  ")
+            print(f"{i / 2:.1f}s {s} {c:.2f}", end="  ")
         run = run + 1 if c < SOFT else 0
         if run == 2:  # a second of it: a 0.3 s cross-fade between scenes is fine
             soft.append((i / 2 - 0.5, s))
-    return bad + [f"blurred picture at {t:.0f}s (scene {s})" for t, s in soft]
+    return bad + [f"blurred picture at {t:.0f}s ({s})" for t, s in soft]
 
 
 def voice_stats(f):
