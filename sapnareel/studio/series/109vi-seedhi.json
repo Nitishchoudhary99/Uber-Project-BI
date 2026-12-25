@@ -2585,7 +2585,7 @@
     },
     {
      "narration": "रिया ने उसका कॉलर पकड़ा। 'तुम्हें लौटना होगा, आरव। तुम्हारे बिना ये कहानी कभी पूरी नहीं होगी।'",
-     "image_prompt": "Riya gripping Aarav's collar, tears in her eyes, both close, the last light of dusk behind them",
+     "image_prompt": "Close shot at dusk, the last orange light of the evening behind them. Exactly two people, face to face, both in profile: Riya on the left grips the collar of Aarav's black hoodie with both hands and looks up at him, tears on her cheeks, pleading. Aarav on the right looks down at her, sad and silent. Both faces clear and sharp, lit from the front",
      "camera": "zoom-in",
      "refs": [
       "riya",
@@ -2594,7 +2594,8 @@
      "fx": [
       "glow"
      ],
-     "who": "riya"
+     "who": "riya",
+     "image_prompt_first": "Riya gripping Aarav's collar, tears in her eyes, both close, the last light of dusk behind them"
     },
     {
      "narration": "कबीर कमज़ोर था, पर साथ खड़ा था। उसकी आँखें अब भूरी थीं। 'इस बार रस्सी मैं पकड़ूँगा, भाई। अपने होश में।'",
@@ -2705,7 +2706,7 @@
     },
     {
      "narration": "आरव ने उन्हें एक कपड़े में लपेटा। तभी पीछे से पत्थर रगड़ने की आवाज़ आई। एक सौ नौवीं सीढ़ी का दरवाज़ा खुल रहा था।",
-     "image_prompt": "Underwater, an ancient sealed stone door covered in handprints slowly grinding open behind a diver, red light spilling out",
+     "image_prompt": "Under water at the bottom of an old stone stepwell, clear green water. Exactly one person: Aarav in front, seen from the chest up, holds a small bundle of white cloth against his chest and looks back over his shoulder, startled, his face well lit. Behind him a high ancient stone door covered in carved handprints stands half open, and bright red light pours through the gap",
      "camera": "zoom-out",
      "refs": [
       "aarav"
@@ -2715,7 +2716,7 @@
       "glow"
      ],
      "motion": "The stone door grinds open and red light pours out",
-     "qc_ok": true
+     "image_prompt_first": "Underwater, an ancient sealed stone door covered in handprints slowly grinding open behind a diver, red light spilling out"
     },
     {
      "narration": "कोठरी के अंदर, एक पत्थर पर, लाल जोड़े के चीथड़ों में लिपटा एक कंकाल बैठा था। गहनों से लदा। एक दुल्हन।",

@@ -1112,12 +1112,13 @@
     },
     {
      "narration": "वो चुपके से घर से निकली। एक हाथ में लालटेन। गले में वो पुराना शॉल, जिस पर किनारे पर कढ़ा था, शारदा। धुंध में उसके छोटे क़दम गुम होते गए।",
-     "image_prompt": "a little girl with a lantern and an old shawl slipping out into a misty village night",
+     "image_prompt": "A misty hill village at night, a narrow stone path between dark pine trees and one small stone house. Exactly one person, seen from the front, full length: Munni, a small girl, walks quietly along the path towards us, a lit brass lantern in her right hand, an old brown woollen shawl with an embroidered border around her neck and shoulders. She looks ahead, brave and a little frightened. Clear sharp face in the warm lantern light",
      "camera": "pan-right",
      "refs": [
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a little girl with a lantern and an old shawl slipping out into a misty village night"
     },
     {
      "narration": "पर गाँव के आख़िरी मोड़ पर एक काली गाड़ी खड़ी थी। अचानक हेडलाइटें जलीं। अँधेरे से एक नरम, ठंडी आवाज़ आई। 'इतनी रात को कहाँ जा रही है, बिटिया?'",
