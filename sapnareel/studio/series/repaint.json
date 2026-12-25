@@ -1,42 +1,4 @@
 {
- "upar-wala-kamra": {
-  "5.1": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, blue moonlight and one candle. Exactly one person. Meera stands beside the swing, crying, tears running down her cheeks, one hand stretched out towards us",
-   "refs": [
-    "meera"
-   ]
-  },
-  "5.3": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night. Vikram, seen from behind over his shoulder, stands before a big old mirror in a carved wooden frame. The glass shows only the empty room: the swing, the window and a burning candle, and no person at all. His hand touches the glass in horror",
-   "refs": [
-    "vikram"
-   ]
-  },
-  "5.4": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, one candle on the floor. Exactly one person. Meera, small and alone, a white bandage around her forehead, sits on the floor beside the empty swing, her cheek against its rope, her eyes closed, singing softly, tears on her face",
-   "refs": [
-    "meera"
-   ],
-   "looks": {
-    "meera": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta, white bandage around her forehead"
-   }
-  },
-  "5.5": {
-   "prompt": "Dusk, the open wooden front door of an old hill house, a lantern above it. In front, close to us, Kamla gives a ring of old iron keys to Meera, their two faces turned to each other. Far behind the two women, deep inside the dark doorway, Vikram stands alone in the shadow, small and dim, and looks at them sadly; nobody notices him. Three people in all: Kamla on the left, Meera on the right, Vikram behind in the middle",
-   "refs": [
-    "kamla",
-    "meera",
-    "vikram"
-   ]
-  },
-  "5.6": {
-   "prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, soft moonlight. Pihu takes her father's hand in both of hers and looks up at him with wise, loving eyes; Vikram kneels before her, crying. Both glow faintly pale, as if made of moonlight. Exactly two people",
-   "refs": [
-    "pihu",
-    "vikram"
-   ]
-  }
- },
  "kali-gufa": {
   "14.6": {
    "prompt": "A misty hill village at night, a narrow stone path between dark pine trees and one small stone house. Exactly one person, seen from the front, full length: Munni, a small girl, walks quietly along the path towards us, a lit brass lantern in her right hand, an old brown woollen shawl with an embroidered border around her neck and shoulders. She looks ahead, brave and a little frightened. Clear sharp face in the warm lantern light",

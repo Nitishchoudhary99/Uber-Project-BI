@@ -359,7 +359,7 @@
    "scenes": [
     {
      "narration": "उस रात मीरा फिर आई। इस बार वो रो रही थी। 'विक्रम, अब तुम्हें सच सुनना होगा। मेरे लिए... और पीहू के लिए।'",
-     "image_prompt": "Meera in the attic in soft moonlight, tears on her face, holding the maroon shawl",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, blue moonlight and one candle. Exactly one person. Meera stands beside the swing, crying, tears running down her cheeks, one hand stretched out towards us",
      "camera": "push-in",
      "refs": [
       "meera"
@@ -367,7 +367,8 @@
      "who": "meera",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Meera in the attic in soft moonlight, tears on her face, holding the maroon shawl"
     },
     {
      "narration": "'उस रात गाड़ी में हम तीनों थे। लोगों ने मुझे तो बाहर निकाल लिया, विक्रम... पर तुम्हें और पीहू को नहीं।'",
@@ -380,41 +381,49 @@
     },
     {
      "narration": "विक्रम आईने की ओर मुड़ा। आईने में कमरा था, झूला था, मोमबत्ती थी। बस वो नहीं था। न वो, न पीहू।",
-     "image_prompt": "Vikram staring into an old mirror in the dark room, the mirror shows an empty room, no reflection",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night. Vikram, seen from behind over his shoulder, stands before a big old mirror in a carved wooden frame. The glass shows only the empty room: the swing, the window and a burning candle, and no person at all. His hand touches the glass in horror",
      "camera": "push-in",
      "refs": [
       "vikram"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Vikram staring into an old mirror in the dark room, the mirror shows an empty room, no reflection"
     },
     {
      "narration": "उस पहले दिन, मीरा अस्पताल से सीधी यहीं लौटी थी। तब से हर रात वो पीहू के पुराने झूले के पास बैठकर वही लोरी गाती थी। उसी लोरी ने उन दोनों को यहाँ रोक रखा था।",
-     "image_prompt": "Meera alone sitting on the attic floor beside the cradle, singing softly, a single candle, empty room",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, one candle on the floor. Exactly one person. Meera, small and alone, a white bandage around her forehead, sits on the floor beside the empty swing, her cheek against its rope, her eyes closed, singing softly, tears on her face",
      "camera": "pan-right",
      "refs": [
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Meera alone sitting on the attic floor beside the cradle, singing softly, a single candle, empty room",
+     "looks": {
+      "meera": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta, white bandage around her forehead"
+     }
     },
     {
      "narration": "चाबियाँ कमला देवी ने मीरा को दी थीं। चाय मीरा के लिए आती थी। डॉक्टर सेन मीरा को देखने आए थे। और विक्रम हर बार वहीं खड़ा रहा... बस वही सुनता रहा, जो वो सुनना चाहता था।",
-     "image_prompt": "Kamla Devi and Dr Sen standing together at the bottom of the stairs looking up at the attic door with sorrow",
+     "image_prompt": "Dusk, the open wooden front door of an old hill house, a lantern above it. In front, close to us, Kamla gives a ring of old iron keys to Meera, their two faces turned to each other. Far behind the two women, deep inside the dark doorway, Vikram stands alone in the shadow, small and dim, and looks at them sadly; nobody notices him. Three people in all: Kamla on the left, Meera on the right, Vikram behind in the middle",
      "camera": "tilt-up",
      "refs": [
       "kamla",
-      "dr_sen"
-     ]
+      "meera",
+      "vikram"
+     ],
+     "image_prompt_first": "Kamla Devi and Dr Sen standing together at the bottom of the stairs looking up at the attic door with sorrow"
     },
     {
      "narration": "पीहू ने पापा का हाथ थाम लिया। 'पापा, मम्मा हमारी वजह से रोज़ रोती हैं। चलो ना... अब चलते हैं।'",
-     "image_prompt": "Pihu holding Vikram's hand, looking up at him, soft golden light starting to glow behind them",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, soft moonlight. Pihu takes her father's hand in both of hers and looks up at him with wise, loving eyes; Vikram kneels before her, crying. Both glow faintly pale, as if made of moonlight. Exactly two people",
      "camera": "push-in",
      "refs": [
       "pihu",
       "vikram"
      ],
-     "who": "pihu"
+     "who": "pihu",
+     "image_prompt_first": "Pihu holding Vikram's hand, looking up at him, soft golden light starting to glow behind them"
     }
    ],
    "music": "heartbreaking revelation film score, slow rising strings, solo sarangi lament, deep cello, very emotional, no drums"
