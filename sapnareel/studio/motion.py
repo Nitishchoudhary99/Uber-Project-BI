@@ -162,7 +162,7 @@ def main():
             off = int((t * 40) % W)
             layer = fog[:, off:off + W]
             far = 1 - cv2.remap(depth, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-            a_ = (0.10 + 0.22 * far) * (0.6 + 0.6 * layer)
+            a_ = (0.02 + 0.15 * far) * (0.6 + 0.6 * layer)  # a breath of fog far away: more of it washes the picture out
             frame = frame * (1 - a_[..., None]) + 235 * a_[..., None]
         if glow is not None:
             frame = frame + 60 * glow * (0.85 + 0.15 * math.sin(t * 0.9))

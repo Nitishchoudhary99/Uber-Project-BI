@@ -74,7 +74,9 @@ def film_checks(f):
     return bad
 
 
-SOFT = 0.8  # softer than this next to its own picture = blurred (measured: good scenes 0.86-1.1; soft title, end card and 480p clips 0.1-0.8)
+SOFT = 0.9  # softer than this next to its own crisp picture = blurred (measured: a good film 0.94-1.2; the same film blurred by 2 px 0.68-0.9)
+
+EDGE = 0.9  # the crisp copy's edges against the painted picture's (good copies 0.94-1.1; blurred by 1.5 px 0.7-0.86)
 
 
 def detail(g):
@@ -93,6 +95,14 @@ def crispness(film, picture):
     return float(np.median((fl / fc)[busy] / np.maximum((pl / pc)[busy], 1e-3)))
 
 
+def edges(hd, painted):
+    """The crisp copy next to the painted picture, on the painted picture's strongest edges (speckle does not reach those): under 1 = softer."""
+    g = lambda x: cv2.magnitude(*(cv2.Sobel(cv2.GaussianBlur(x, (0, 0), 0.8).astype(np.float32), cv2.CV_32F, *d) for d in ((1, 0), (0, 1))))
+    a, b = g(hd), g(painted)
+    at = b >= np.percentile(b, 97)
+    return float(np.median(a[at] / b[at]))
+
+
 def seen(f, fps=2):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-vf", f"fps={fps},scale=720:1280:flags=area,format=gray", "-f", "rawvideo", "-"],
                          capture_output=True).stdout
@@ -100,14 +110,24 @@ def seen(f, fps=2):
 
 
 def sharp_checks(slug, e, nscenes, f, show=False):
-    """What the viewer sees against the painted pictures, twice a second: no stretch of the film may be blurred."""
+    """What the viewer sees against the pictures, twice a second: no stretch of the film may be blurred.
+    Two steps: the crisp copy (.hd.jpg) must be at least as sharp on edges as the painted picture; the film must be as detailed
+    as the crisp copy. (Straight against the painted one, its speckle counted as detail and a clean face looked "blurred".)"""
     small = lambda g: cv2.resize(g, (36, 64), interpolation=cv2.INTER_AREA).astype(np.float32).ravel()
-    pics = []
+    pics, bad = [], []
     for s in range(1, nscenes + 1):
         p = os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg")
-        img = cv2.imread(p, cv2.IMREAD_GRAYSCALE)
+        img, hd = (cv2.imread(x, cv2.IMREAD_GRAYSCALE) for x in (p, p[:-4] + ".hd.jpg"))
         if img is not None:
             img = cv2.resize(img, (720, 1280), interpolation=cv2.INTER_AREA)
+            if hd is not None:
+                hd = cv2.resize(hd, (720, 1280), interpolation=cv2.INTER_AREA)
+                k = edges(hd, img)
+                if show:
+                    print(f"picture {s}: edges {k:.2f}")
+                if k < EDGE:
+                    bad.append(f"blurred crisp copy (scene {s}): edges {k:.2f} of the painted picture")
+                img = hd
             z = img[96:1184, 54:666]  # about what the camera frames
             pics.append((s, detail(z), small(z)))
     if not pics or not os.path.exists(f):
@@ -124,7 +144,7 @@ def sharp_checks(slug, e, nscenes, f, show=False):
         run = run + 1 if c < SOFT else 0
         if run == 2:  # a second of it: a 0.3 s cross-fade between scenes is fine
             soft.append((i / 2 - 0.5, s))
-    return [f"blurred picture at {t:.0f}s (scene {s})" for t, s in soft]
+    return bad + [f"blurred picture at {t:.0f}s (scene {s})" for t, s in soft]
 
 
 def voice_stats(f):

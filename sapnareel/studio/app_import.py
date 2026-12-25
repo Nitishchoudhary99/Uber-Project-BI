@@ -19,6 +19,8 @@ import urllib.error
 import urllib.request
 import uuid
 
+import qc
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(HERE, ".state")
 ACC = os.environ["CF_ACCOUNT_ID"]
@@ -191,9 +193,18 @@ def main():
             q("INSERT INTO scenes (story_id, idx, narration, image_prompt, camera, image_key, audio_key) VALUES (?, ?, ?, ?, ?, ?, ?)",
               (sid, *row))
         if video:
-            # Full HD, encoded once from a clean master; the cap keeps it playable on a phone's mobile data.
-            ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "3200k",
-               "-bufsize", "6400k", "-g", "60", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
+            # Full HD, encoded once from a clean master; the cap keeps it playable on a phone's mobile data. The settings keep
+            # fine texture in dark faces, which x264 likes to wipe smooth; a film that still gets soft is encoded finer.
+            for crf in ("22", "20"):
+                ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-c:v", "libx264", "-preset", "slow", "-tune", "film", "-crf", crf,
+                   "-x264-params", "no-dct-decimate=1:deadzone-inter=10:deadzone-intra=6", "-maxrate", "4000k", "-bufsize", "8000k",
+                   "-g", "60", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
+                soft = [] if no_qc else qc.sharp_checks(slug, e, len(ep["scenes"]), f"{tmp}/v.mp4")  # the very file the viewer gets
+                if not soft:
+                    break
+            if soft:
+                sys.exit(f"episode {e}: the app's copy is not crisp, nothing uploaded: {'; '.join(soft)}")
+            print(f"episode {e}: the app's copy is crisp, {os.path.getsize(f'{tmp}/v.mp4') / 1e6:.0f} MB")
             data = open(f"{tmp}/v.mp4", "rb").read()
             if os.environ.get("STUDIO_KEY"):  # straight to Drive: no video byte through the Worker or the database
                 direct_upload(sid, data)

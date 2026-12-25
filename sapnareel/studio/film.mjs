@@ -206,16 +206,18 @@ async function depthModel() {
 }
 
 // Every picture is made crisp before it is filmed (sharpen.py: Real-ESRGAN's small general model, BSD-3-Clause).
-const SHARP_URL = "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth";
-const SHARP = path.join(path.dirname(DEPTH), "realesr-general-x4v3.pth");
+const SHARP_URL = "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/";
+const [SHARP, LIGHT] = ["realesr-general-x4v3.pth", "realesr-general-wdn-x4v3.pth"].map((f) => path.join(path.dirname(DEPTH), f));
 
 async function sharpModel() {
-  if (fs.existsSync(SHARP)) return;
-  const res = await fetch(SHARP_URL);
-  if (!res.ok) throw new Error(`Sharpening model download failed (${res.status})`);
-  fs.mkdirSync(path.dirname(SHARP), { recursive: true });
-  fs.writeFileSync(`${SHARP}.part`, Buffer.from(await res.arrayBuffer()));
-  fs.renameSync(`${SHARP}.part`, SHARP);
+  for (const f of [SHARP, LIGHT]) {
+    if (fs.existsSync(f)) continue;
+    const res = await fetch(SHARP_URL + path.basename(f));
+    if (!res.ok) throw new Error(`Sharpening model download failed (${res.status})`);
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(`${f}.part`, Buffer.from(await res.arrayBuffer()));
+    fs.renameSync(`${f}.part`, f);
+  }
 }
 
 /** The crisp copy of a picture (….hd.jpg) or motion clip (….hd.mp4). */
@@ -224,7 +226,7 @@ const hd = (f) => f.replace(/(\.motion)?\.(jpg|mp4)$/, "$1.hd.$2");
 /** Makes the crisp copies that are missing or older than their picture, all in one go. */
 function sharpen(files) {
   const todo = [...new Set(files)].filter((f) => fs.existsSync(f) && !(fs.existsSync(hd(f)) && fs.statSync(hd(f)).mtimeMs >= fs.statSync(f).mtimeMs));
-  if (todo.length) execFileSync("python3", [path.join(HERE, "sharpen.py"), "--model", SHARP, ...todo.map((f) => `${f}=${hd(f)}`)], { stdio: ["ignore", "inherit", "inherit"] });
+  if (todo.length) execFileSync("python3", [path.join(HERE, "sharpen.py"), "--model", SHARP, "--light", LIGHT, ...todo.map((f) => `${f}=${hd(f)}`)], { stdio: ["ignore", "inherit", "inherit"] });
 }
 
 function sceneClip(image, seconds, camera, out, { dim = false, fx = [] } = {}) {

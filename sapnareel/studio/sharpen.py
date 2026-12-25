@@ -3,9 +3,10 @@
 
 The painters give about 512-768 pixels across, with a fine speckle; a 1080 film stretched that, and it looked blurred.
 This cleans and redraws the detail with Real-ESRGAN's small general model (realesr-general-x4v3, BSD-3-Clause):
-about 6 s for a picture, faces stay the same.
+about 14 s for a picture, faces stay the same. The model comes in two strengths; half of each takes the speckle away
+and leaves skin, cloth and stone their own texture (the strong one alone gave faces like plastic).
 
-  python3 sharpen.py --model x4v3.pth in.jpg=out.jpg [in2.jpg=out2.jpg ...]
+  python3 sharpen.py --model x4v3.pth [--light wdn-x4v3.pth] in.jpg=out.jpg [in2.jpg=out2.jpg ...]
   python3 sharpen.py --model x4v3.pth in.mp4=out.mp4        a real-motion clip (480x832), frame by frame
 """
 import os
@@ -36,10 +37,14 @@ class Net(nn.Module):  # SRVGGNetCompact
         return nn.functional.pixel_shuffle(y, self.up) + nn.functional.interpolate(x, scale_factor=self.up, mode="nearest")
 
 
-def load(path):
+def load(path, light=None):
     net = Net()
-    d = torch.load(path, map_location="cpu", weights_only=True)
-    net.load_state_dict(d.get("params", d))
+    read = lambda f: (lambda d: d.get("params", d))(torch.load(f, map_location="cpu", weights_only=True))
+    d = read(path)
+    if light:
+        soft = read(light)
+        d = {k: 0.5 * d[k] + 0.5 * soft[k] for k in d}
+    net.load_state_dict(d)
     return net.eval()
 
 
@@ -71,17 +76,18 @@ def clip(net, src, out):
 
 
 def main():
-    net = load(sys.argv[sys.argv.index("--model") + 1])
+    arg = lambda name: sys.argv[sys.argv.index(name) + 1] if name in sys.argv else None
+    net = load(arg("--model"), arg("--light"))
     for job in [a for a in sys.argv[1:] if "=" in a]:
         src, out = job.split("=", 1)
         tmp = out + ".part" + os.path.splitext(out)[1]
         if src.endswith(".mp4"):
-            clip(net, src, tmp)
+            clip(load(arg("--model")), src, tmp)  # a clip's speckle is from video compression: the strong model
         else:
             img = cv2.imread(src, cv2.IMREAD_COLOR)
             assert img is not None, src
             size = SIZE if img.shape[0] > img.shape[1] else SIZE[::-1]
-            cv2.imwrite(tmp, crisp(net, img, 512 if img.shape[0] > img.shape[1] else 896, size), [cv2.IMWRITE_JPEG_QUALITY, 94])
+            cv2.imwrite(tmp, crisp(net, img, min(img.shape[1], 768 if img.shape[0] > img.shape[1] else 1344), size), [cv2.IMWRITE_JPEG_QUALITY, 94])
         os.replace(tmp, out)
 
 
