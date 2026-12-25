@@ -592,14 +592,15 @@
     },
     {
      "narration": "रिया की नज़र दीवार पर टँगी एक फटी हुई, पीली पड़ चुकी फ़ोटो पर पड़ी। उसमें बावड़ी के पास एक जवान लड़का खड़ा था, सिर पर केसरिया साफ़ा। दादी ने फ़ौरन नज़र फेर ली।",
-     "image_prompt": "An old torn sepia photograph pinned to a mud wall showing Mohan standing beside a stepwell, a woman's hand reaching towards it",
+     "image_prompt": "A single small torn, yellowed photograph pinned flat on a cracked mud wall, seen close by lamp light. In the photograph stands exactly one man, alone: Mohan, a young stone carver in an orange turban and white kurta, beside the steps of a stepwell. An old wrinkled woman's hand with silver bangles reaches in from the side and touches the edge of the photograph. Nothing else on the wall",
      "camera": "zoom-in",
      "refs": [
       "mohan"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "An old torn sepia photograph pinned to a mud wall showing Mohan standing beside a stepwell, a woman's hand reaching towards it"
     },
     {
      "narration": "उस रात आरव को सपना आया। वो बावड़ी के किनारे खड़ा था, हाथ में तलवार, सिर पर जड़ाऊ पगड़ी। और नीचे पानी में कोई चीख़ रहा था।",
@@ -898,7 +899,7 @@
     },
     {
      "narration": "गलियारे के आख़िर में सबसे बड़ी तस्वीर थी, सफ़ेद कपड़े से ढकी हुई। आरव ने कपड़ा खींच दिया।",
-     "image_prompt": "Aarav pulling a dusty white sheet off a huge framed portrait at the end of a corridor, dust exploding in torch light",
+     "image_prompt": "A dark corridor of a ruined Rajput haveli at night. Exactly one living person. Aarav pulls a dusty white sheet off a huge gold-framed old oil painting on the wall, dust bursting in the torch light; in the painting only the shoulders of a Rajput lord in a maroon jewelled turban and a curled moustache are uncovered so far",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -906,20 +907,22 @@
      "fx": [
       "dust"
      ],
-     "motion": "The sheet slides off and a cloud of dust bursts into the light"
+     "motion": "The sheet slides off and a cloud of dust bursts into the light",
+     "image_prompt_first": "Aarav pulling a dusty white sheet off a huge framed portrait at the end of a corridor, dust exploding in torch light"
     },
     {
      "narration": "नीचे लिखा था, 'ठाकुर जसवंत सिंह, अठारह सौ सत्तानवे'। और वो चेहरा... बिल्कुल आरव का था। वही आँखें, वही नाक, वही ठोड़ी।",
-     "image_prompt": "A large old oil portrait of Thakur Jaswant Singh, and Aarav standing in front of it in shock, the two faces identical, torch light",
+     "image_prompt": "A dark haveli corridor at night. Exactly one living person. Aarav in his black hoodie, seen from the side, steps back in shock, his phone torch lighting a huge old cracked oil painting in a heavy gold frame on the wall. The painting shows a 19th-century Rajput lord with a maroon jewelled turban, a curled moustache and a sword, and the painted face is exactly Aarav's own face. The lord is only paint on canvas inside the frame",
      "camera": "zoom-in",
      "refs": [
-      "jaswant",
-      "aarav"
+      "aarav",
+      "jaswant"
      ],
      "fx": [
       "flicker",
       "dust"
-     ]
+     ],
+     "image_prompt_first": "A large old oil portrait of Thakur Jaswant Singh, and Aarav standing in front of it in shock, the two faces identical, torch light"
     }
    ]
   },
@@ -1029,7 +1032,7 @@
     },
     {
      "narration": "तब कालीसर हरा-भरा था। गाँव वाले नई बावड़ी बना रहे थे, और उसकी आख़िरी सीढ़ियाँ गढ़ रहा था एक जवान कारीगर — मोहन।",
-     "image_prompt": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan with an orange safa turban and short moustache, wearing a white kurta and dhoti, carving a step with a chisel. Ensure Mohan looks like the reference photo.",
+     "image_prompt": "1897, daylight, a stepwell being built in a green Rajasthani village of mud huts and trees. In front Mohan kneels on a sandstone step and carves it with a hammer and a small chisel, stone dust around his hands; behind him a few turbaned villagers carry stones on their heads",
      "camera": "pan-right",
      "refs": [
       "mohan"
@@ -1110,7 +1113,7 @@
     },
     {
      "narration": "और वो देख रहा था। बावड़ी के ऊपर, घोड़े पर बैठा, ठाकुर जसवंत सिंह रुक्मणी को ऐसे घूर रहा था, जैसे शिकारी अपने शिकार को।",
-     "image_prompt": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind. Ensure the turban is maroon with a jewel and the attire matches the reference photo, including the thick upturned moustache, embroidered angarkha, and a sword at his waist. Avoid incorrect turban color and attire.",
+     "image_prompt": "1897, sunset, seen from below, from the bottom of a stepwell: Thakur Jaswant Singh sits on a black horse at the stone rim high above and stares down at us like a hunter at his prey, the orange sky behind him, one sheathed curved sword at his waist, both hands on the reins",
      "camera": "zoom-in",
      "refs": [
       "jaswant"
@@ -1740,7 +1743,7 @@
     },
     {
      "narration": "केसर दादी बोली, 'अब सिर्फ़ एक आदमी तुम्हारी मदद कर सकता है। बाबा भैरवनाथ। श्मशान वाले।'",
-     "image_prompt": "Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, silver nose ring, faded white odhni over her head, thick silver bangles, cloudy white left eye, speaking urgently to Aarav, 28, Indian man, short messy black hair, light stubble, black hooded sweatshirt, and Riya in her hut doorway, pointing towards the distant desert. Make sure Aarav's face matches the reference photo.",
+     "image_prompt": "The doorway of a mud hut in the desert at dusk. Exactly three people. Dadi Kesar, a very old Rajasthani woman in a white odhni with thick silver bangles and one cloudy eye, stands in the doorway and points far away across the dunes; facing her outside stand Aarav in his black hoodie and Riya in her olive jacket over a white t-shirt, listening. Only one man in the picture",
      "camera": "pan-right",
      "refs": [
       "kesar",
@@ -1807,7 +1810,7 @@
     },
     {
      "narration": "बाबा ने कबीर की ओर देखा। 'ये बंधन टूटा, तो ये लड़का मरेगा। और न टूटा... तो तू।'",
-     "image_prompt": "Baba Bhairavnath, 65, ash-smeared tantric holy man, long matted grey hair, rudraksha beads, black cloth, red tilak on the forehead, pointing at Kabir, who stands smiling at the edge of the firelight. Kabir, 27, Indian man, full black beard, thick black-framed glasses, maroon flannel shirt. Aarav and Riya between them, dark desert night.",
+     "image_prompt": "Night at a cremation ground lit by a small fire. Baba Bhairavnath, an ash-smeared holy man with long matted grey hair and rudraksha beads, points his finger straight at Kabir, who stands alone on the other side of the fire in glasses and a maroon shirt with a cold smile. Behind Baba stand two young adults: Aarav in his black hoodie and Riya, a grown woman of 27 in an olive jacket and jeans, both afraid. No children",
      "camera": "zoom-out",
      "refs": [
       "bhairav",

@@ -166,13 +166,15 @@ if (cmd === "push") {
   // together. "fetch --repaint" lays them in .state/repaint/<slug>/, where repaint.py takes them from.
   const todo = JSON.parse(fs.readFileSync(path.join(HERE, "series", "repaint.json"), "utf8"));
   const raw = `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.PICTURES_BRANCH || "main"}/sapnareel/studio/series`;
-  const jobs = file.split(",").map((x, i) => {
+  // --takes 3: three pictures of every scene (<name>--t1.jpg ...), the best one is chosen by eye.
+  const takes = opt("takes", 1);
+  const jobs = file.split(",").flatMap((x) => Array.from({ length: takes }, (_, t) => [x, t + 1])).map(([x, t]) => {
     const [slug, key] = x.split(":");
     const { prompt, refs, looks } = todo[slug][key];
     const series = JSON.parse(fs.readFileSync(path.join(HERE, "series", `${slug}.json`), "utf8"));
     const [e, s] = key.split(".").map(Number);
-    return { name: `${slug}--e${e}-s${s}`, prompt: picturePrompt(series, { image_prompt: prompt, refs, looks }).prompt,
-      refs: refs.map((r) => `${raw}/${slug}-pictures/cast-${r}.jpg`), seed: 2000 + opt("seed", 0) * 100 + e * 10 + s };
+    return { name: `${slug}--e${e}-s${s}${takes > 1 ? `--t${t}` : ""}`, prompt: picturePrompt(series, { image_prompt: prompt, refs, looks }).prompt,
+      refs: refs.map((r) => `${raw}/${slug}-pictures/cast-${r}.jpg`), seed: 2000 + opt("seed", 0) * 100 + e * 10 + s + (t - 1) * 1009 };
   });
   const gpu = process.argv.includes("--gpu");
   const job = { jobs, sizes: [[640, 1120], [512, 896]], budget_s: opt("budget", 11 * 3600) };
@@ -190,7 +192,7 @@ if (cmd === "push") {
   if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
-    const again = name.match(/^([\w-]+)--(e\d+-s\d+\.jpg)$/);
+    const again = name.match(/^([\w-]+?)--(e\d+-s\d+(?:--t\d)?\.jpg)$/);
     if (again) { // painted again: waits until repaint.py takes the old picture away
       const out = path.join(HERE, ".state", "repaint", again[1], again[2]);
       if (fs.existsSync(out)) continue;

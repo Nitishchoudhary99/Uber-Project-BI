@@ -109,12 +109,13 @@
     },
     {
      "narration": "सर्वेंट क्वार्टर की पहली रात। अनन्या ने दरवाज़ा बंद कर लिया। बोली, मुझे छूना भी मत। रघु ने बस एक तकिया उठाया, और ज़मीन पर सो गया।",
-     "image_prompt": "a small servant quarter room lit by a single bulb, a bride sitting angrily on a bed, the man lying on a mat on the floor with his back to her",
+     "image_prompt": "A tiny bare servant quarter room at night, one hanging bulb, plain cracked walls. In front Raghav, a man in a white shirt and black trousers, lies asleep on his side on a thin mat on the floor, his head on a pillow. Behind him Ananya, a young bride in a red saree, sits at the end of an iron cot, arms folded, hurt and angry, her face turned to the wall; the rest of the cot is empty. One man and one woman, two people in all",
      "camera": "push-in",
      "refs": [
       "ananya",
       "raghu"
-     ]
+     ],
+     "image_prompt_first": "a small servant quarter room lit by a single bulb, a bride sitting angrily on a bed, the man lying on a mat on the floor with his back to her"
     },
     {
      "narration": "आधी रात, रघु चुपके से बाहर गया। फ़ोन पर किसी से बोला, बोर्ड मीटिंग कल सुबह होगी। और हाँ, मेरे पिता के कातिल का पता लग गया है। वो इसी हवेली में है।",
@@ -496,11 +497,9 @@
     },
     {
      "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
-     "image_prompt": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor, no visible text, letters or graffiti, no text on the wall",
+     "image_prompt": "A bare grey prison cell, iron bars, a cold bulb, nobody inside, the door open. On the wall a big angry smear of dark red lipstick in the shape of a bridal mehndi hand, no letters; on the floor below a broken hand mirror and a crushed lipstick",
      "camera": "push-in",
-     "refs": [
-      "kamini"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor"
     },
@@ -901,21 +900,23 @@
     },
     {
      "narration": "अस्पताल। ऑपरेशन थिएटर के बाहर लाल बत्ती। अनन्या बेंच पर बैठी रही, मुट्ठी में वही सादा मंगलसूत्र दबाए। 'तुमने कहा था, नौकर तो मैं हूँ, सिर्फ़ तुम्हारा। तो मुझे छोड़कर मत जाना।'",
-     "image_prompt": "a young woman praying outside an operation theatre, holding a simple mangalsutra, red light above the door",
+     "image_prompt": "A plain modern Indian hospital corridor at night, white tiles, tube lights, no palace arches. A closed door of an operation theatre with a glowing red lamp above it. On a steel bench in front Ananya sits bent forward in her red saree, pressing a simple black-bead mangalsutra in her fist against her lips, tears on her face. One person",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a young woman praying outside an operation theatre, holding a simple mangalsutra, red light above the door"
     },
     {
      "narration": "डॉक्टर बाहर आए। 'गोली निकल गई। वो ठीक हो जाएँगे।' अनन्या ने साँस ली। पर डॉक्टर रुके। 'एक बात और। उनके ख़ून में ज़हर मिला है। धीमा ज़हर। महीनों से।'",
-     "image_prompt": "a doctor in green scrubs speaking gravely to a worried woman in a hospital corridor",
+     "image_prompt": "A plain modern Indian hospital corridor at night, white tiles, tube lights, no palace arches. A doctor in green scrubs, his mask pulled down, speaks gravely; Ananya in her red saree listens, one hand on her chest, relief turning into new fear. Exactly two people",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a doctor in green scrubs speaking gravely to a worried woman in a hospital corridor"
     },
     {
      "narration": "महीनों से कोई राघव को धीरे-धीरे मार रहा था। और राघव का खाना, बचपन से, सिर्फ़ एक इंसान बनाता था। गलियारे के उस पार, मोतियों वाले कानों में एक औरत चुपचाप खड़ी थी। तारा।",
@@ -998,7 +999,7 @@
     },
     {
      "narration": "तभी दरवाज़े के बाहर, ताली की आवाज़। एक। दो। तीन। धीमी, सधी हुई। दरवाज़ा खुला। लाल साड़ी। कामिनी। 'शाबाश, तारा। अब असली खेल शुरू होगा।'",
-     "image_prompt": "A glamorous cruel woman in a red saree with sharp eyebrows, dark red lipstick, hair in a tight bun, and heavy diamond jewellery entering slowly and clapping, two other women frozen. Ensure the woman in the red saree has sharp eyebrows and her hair is in a tight bun.",
+     "image_prompt": "A door thrown wide open into a dim room at night. In the doorway, lit from behind, stands Kamini, red silk saree, heavy diamonds, hair in a tight bun, clapping her hands slowly with a cruel smile; in front with their backs half to the camera Tara with short hair and Ananya with long hair turn round to her. Exactly three women",
      "camera": "push-in",
      "refs": [
       "kamini",

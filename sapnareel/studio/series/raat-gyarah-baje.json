@@ -150,32 +150,35 @@
     },
     {
      "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' ईशान का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
-     "image_prompt": "close-up of handwriting on an old wall under a painted moon window, a man's fingers tracing the letters, shock on his face",
+     "image_prompt": "Dusk inside a narrow old Lucknow house. Exactly one person. Ishaan kneels at a bare old lime-washed wall below a window and lays his fingertips on it, his face close to the wall, shocked, eyes wide. On the wall only a few faint grey pencil scratches, too worn to read; the full moon shines through the clear window glass above him",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "close-up of handwriting on an old wall under a painted moon window, a man's fingers tracing the letters, shock on his face"
     },
     {
      "narration": "घर लौटा तो माँ के सामने उसने वो पंक्ति दोहराई। माँ के हाथ से चाय का कप छूट गया। 'कहाँ सुना तुमने ये?' और फिर बिना जवाब सुने, वो कमरे में चली गईं।",
-     "image_prompt": "an elderly mother dropping a tea cup in a warm home kitchen, her son staring, broken cup on the floor",
+     "image_prompt": "Interior of a modest warm Lucknow home kitchen at night, brass pots, a gas stove, yellow bulb light, no radio studio and no neon sign. Exactly two people. Sudha, an elderly mother in a soft cotton saree, stands shaken with her empty hand still raised, a broken tea cup and spilled tea on the floor at her feet; her son Ishaan stands in the doorway staring at her, puzzled. No letters anywhere",
      "camera": "push-in",
      "refs": [
       "maa",
       "ishaan"
      ],
-     "who": "maa"
+     "who": "maa",
+     "image_prompt_first": "an elderly mother dropping a tea cup in a warm home kitchen, her son staring, broken cup on the floor"
     },
     {
      "narration": "उसी रात कुणाल घर आया। 'ईशान, ये कोई तुम्हारे साथ खेल रहा है। तुम्हारी हालत ठीक नहीं है। उन कॉल्स को भूल जाओ।' उसकी आवाज़ में फ़िक्र थी, पर आँखों में कुछ और।",
-     "image_prompt": "the friend in a blazer gripping the host's shoulder in a living room, concerned voice, cold calculating eyes in lamp light",
+     "image_prompt": "Interior of a modest middle-class Lucknow living room at night, an old sofa, a table lamp, curtains, family photo frames, no radio studio and no neon sign. Exactly two men. Kunal in a grey blazer grips Ishaan's shoulder and leans in as if worried, but his eyes are cold and watchful; Ishaan looks down, troubled. No letters anywhere",
      "camera": "push-in",
      "refs": [
       "kunal",
       "ishaan"
      ],
-     "who": "kunal"
+     "who": "kunal",
+     "image_prompt_first": "the friend in a blazer gripping the host's shoulder in a living room, concerned voice, cold calculating eyes in lamp light"
     },
     {
      "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। ईशान सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
@@ -188,12 +191,13 @@
     },
     {
      "narration": "मेज़ पर बस एक पुराना फ़िल्म टिकट पड़ा था। दो सीटें। उसके पीछे लिखा था, 'तुमने कहा था, ये फ़िल्म हम सौवीं बार भी साथ देखेंगे।'",
-     "image_prompt": "an old cinema ticket with two seats on a cafe table, handwriting on the back, a cup of tea still steaming",
+     "image_prompt": "A small round cafe table by a rainy window at dusk. Exactly one person. Ishaan sits alone and looks down with sad eyes at one old faded cinema ticket stub that lies on the table in front of him, his right hand flat beside it; a cup of tea steams, the chair on the other side is empty. No other hand, no other ticket, no readable words",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "an old cinema ticket with two seats on a cafe table, handwriting on the back, a cup of tea still steaming"
     }
    ]
   },
@@ -237,7 +241,7 @@
     },
     {
      "narration": "घर लौटते हुए ढलान पर उसने ब्रेक दबाया। कुछ नहीं हुआ। बाइक तेज़ होती गई, और सामने से एक ट्रक आ रहा था।",
-     "image_prompt": "a motorbike speeding down a wet slope at night, headlights of a truck ahead, the rider's terrified face, rain",
+     "image_prompt": "Rainy night on a steep wet road. Exactly one rider. Ishaan alone on a motorbike rushing down the slope towards the camera, his face full of terror, his hand squeezing the brake lever in vain, spray flying from the wheels; the two big headlights of a truck blaze close behind the bend. Nobody else on the bike, no signs",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -245,7 +249,8 @@
      "fx": [
       "rain"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a motorbike speeding down a wet slope at night, headlights of a truck ahead, the rider's terrified face, rain"
     },
     {
      "narration": "आख़िरी पल में उसने बाइक मोड़ दी। वो सड़क किनारे गिरा, ज़ख़्मी, पर ज़िंदा। धुंधली आँखों से उसने देखा, कोई पीले दुपट्टे में उसकी तरफ़ भाग रही थी।",
@@ -261,11 +266,15 @@
     },
     {
      "narration": "अस्पताल में होश आया तो पुलिस वाले ने कहा, 'आपकी बाइक के ब्रेक के तार किसी ने जान-बूझकर काटे थे।'",
-     "image_prompt": "a hospital room, the bandaged man waking up, a police officer holding a cut brake wire, cold blue light",
+     "image_prompt": "A hospital room, cold blue morning light. Exactly two men who look nothing alike. Ishaan lies in the hospital bed with a white bandage around his head, waking up in shock. Beside the bed stands a heavy police inspector of 55 with a thick grey moustache, a khaki uniform, a brown leather belt and a khaki peaked cap, and holds up a cut black brake cable. No signs, no letters",
      "camera": "push-in",
      "refs": [
       "ishaan"
-     ]
+     ],
+     "image_prompt_first": "a hospital room, the bandaged man waking up, a police officer holding a cut brake wire, cold blue light",
+     "looks": {
+      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, pale blue hospital gown"
+     }
     }
    ]
   },
@@ -545,10 +554,11 @@
     },
     {
      "narration": "तस्वीर के कोने पर तारीख़ छपी थी। तीन साल पहले की। उनकी अपनी शादी से भी एक साल पहले की। ईशान ने नैना की तरफ़ देखा। और नैना की आँखों में, जवाब से पहले, आँसू आ गए।",
-     "image_prompt": "A vertical Indian film scene showing a close-up of a wedding photograph of a bride who looks exactly like Meera (29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, wearing a black leather jacket over a maroon top) beside an unknown groom, with a date stamp. Ensure the bride in the wedding photo matches Meera's appearance exactly and avoid any visible watermarks.",
+     "image_prompt": "Night at the door of a small warm flat, a lamp on the wall. Close to each other, Ishaan holds an old wedding photograph seen only from the back and looks up from it at Naina, hurt and full of questions; Naina in her mustard yellow kurta looks back at him, tears filling her kohl-lined eyes. Exactly two people",
      "camera": "push-in",
      "refs": [
-      "meera"
+      "ishaan",
+      "naina"
      ],
      "mood": "dar",
      "image_prompt_first": "close-up of a wedding photograph of a bride who looks like the heroine beside an unknown groom, a date stamp"
@@ -590,13 +600,14 @@
     },
     {
      "narration": "'तुमने मुझे कभी बताया क्यों नहीं?' नैना ने आँखें पोंछीं। 'बताया था, ईशान। उसी साल। जो तुम भूल गए।' और कमरे में फिर से वही चुप्पी लौट आई।",
-     "image_prompt": "a husband and wife sitting apart on a sofa at night, a gap between them",
+     "image_prompt": "Inside a small living room at night, plain wall behind, one table lamp. Ishaan and Naina sit at the two far ends of an old sofa, a wide empty gap between them, he stares at the floor, she wipes her tears with the end of her mustard yellow dupatta; a photograph lies face down on the cushion between them. Exactly two people, nobody looks at the camera",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "naina"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a husband and wife sitting apart on a sofa at night, a gap between them"
     },
     {
      "narration": "अगली रात, ठीक ग्यारह बजे। लाइन पर एक कॉल। नैना ने हेडफ़ोन लगाया, और उसका रंग उड़ गया। दूसरी तरफ़ की आवाज़, बिल्कुल उसकी अपनी आवाज़ थी।",
@@ -645,11 +656,13 @@
     },
     {
      "narration": "फिर एक दीवार पर टॉर्च रुकी। पत्थर पर किसी ने नाख़ून से खरोंचकर एक अक्षर लिखा था। 'आर'। और नीचे, धूल में, एक टूटी हुई लाल चूड़ी। नैना ने उसे उठाया, और सीने से लगा लिया। 'ये माँ ने हम दोनों को एक जैसी दी थीं।'",
-     "image_prompt": "a scratched letter on an old stone wall and a broken glass bangle on the floor in torchlight",
+     "image_prompt": "Inside a dark ruined stone passage at night, a torch beam on a rough old wall. One single letter R is scratched into the stone with a fingernail, crooked and shallow. In the dust below lies one broken red glass bangle, two curved pieces. Naina's hand in a mustard yellow sleeve reaches for it. No other letters, no signs, no people's faces",
      "camera": "push-in",
-     "refs": [],
+     "refs": [
+      "naina"
+     ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a scratched letter on an old stone wall and a broken glass bangle on the floor in torchlight"
     },
     {
      "narration": "अगले दिन ईशान जेल पहुँचा। शीशे के उस पार कुणाल। वही कुणाल, जो कभी उसका सबसे अच्छा दोस्त था। अब दुबला, डरा हुआ, आँखों के नीचे काले घेरे।",
@@ -673,13 +686,16 @@
     },
     {
      "narration": "'नाम बताओ, कुणाल।' कुणाल के होंठ काँपे, पर कुछ नहीं निकला। उसने बस काँच पर साँस छोड़ी, और भाप में, उँगली से, एक अक्षर लिखा। 'आर'। फिर उसकी आँखें भर आईं। 'मुझे माफ़ कर देना, यार।'",
-     "image_prompt": "A finger writing a letter on misted prison glass. The person should be writing directly on the glass, not holding a pen and paper. Make sure the person is the same as the reference photo.",
+     "image_prompt": "A prison visiting room, cold light. Kunal, unshaven, in a plain white prison kurta, sits behind a thick glass pane with tears in his eyes and draws on the misted glass with one fingertip; a single letter R shows in the mist. On the near side the back of Ishaan's head. No blazer, no signs, no other letters",
      "camera": "push-in",
      "refs": [
       "kunal"
      ],
      "mood": "dar",
-     "image_prompt_first": "a finger writing a letter on misted prison glass"
+     "image_prompt_first": "a finger writing a letter on misted prison glass",
+     "looks": {
+      "kunal": "Kunal, 33, Indian man, unshaven, plain white prison kurta"
+     }
     },
     {
      "narration": "उसी रात ईशान बालकनी में खड़ा था, जब फ़ोन बजा। जेलर। 'कुणाल अपनी कोठरी में मरा मिला है। पुलिस कह रही है, ख़ुदकुशी।' ईशान ने कुछ नहीं कहा। बस फ़ोन हाथ में लिए खड़ा रहा, जब तक शहर की बत्तियाँ धुँधली नहीं हो गईं।",

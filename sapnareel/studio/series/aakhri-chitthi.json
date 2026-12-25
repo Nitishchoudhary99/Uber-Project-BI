@@ -192,12 +192,14 @@
     },
     {
      "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
-     "image_prompt": "Extreme close-up of a yellowed old diary page filled with faded blue ink handwriting, all writing soft and out of focus so nothing can be read, a small smudge of red ink near the bottom of the page, a single tear drop falling onto the paper, oil lamp light, cinematic suspense",
+     "image_prompt": "An old yellowed sheet of paper lying flat under warm lamp light, photographed straight from above, every fibre of the paper tack sharp from corner to corner. Water has washed the ink away: only pale blue stains and long soft smears are left where the lines were, no handwriting at all. In the middle one fresh clear tear drop, at the bottom a smear of dark red ink",
      "camera": "zoom-in",
      "fx": [
       "flicker"
      ],
-     "motion": "A tear drop falls onto the old diary page and slowly spreads, the lamp light flickering over the paper"
+     "motion": "A tear drop falls onto the old diary page and slowly spreads, the lamp light flickering over the paper",
+     "image_prompt_first": "Extreme close-up of a yellowed old diary page filled with faded blue ink handwriting, all writing soft and out of focus so nothing can be read, a small smudge of red ink near the bottom of the page, a single tear drop falling onto the paper, oil lamp light, cinematic suspense",
+     "refs": []
     }
    ]
   },
@@ -593,9 +595,11 @@
     },
     {
      "narration": "पर ये चिट्ठी कभी थाने नहीं पहुँची। डायरी के आख़िरी पन्ने पर नानाजी ने लिखा था, उन्होंने मेरी बेटी को उठा लेने की धमकी दी। मैं डर गया।",
-     "image_prompt": "an old diary page with shaky handwriting under lamp light, a tear drop smudging the ink",
+     "image_prompt": "Close-up of an old open diary under a warm lamp at night, the paper yellow and worn. One fresh tear drop has just fallen on the page and the ink around it has dissolved into a wide soft blue stain; the rest of the page is bare old paper with a few faint pale blue smears, no handwriting at all. A corner of a red woollen scarf at the edge",
      "camera": "zoom-in",
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "an old diary page with shaky handwriting under lamp light, a tear drop smudging the ink",
+     "refs": []
     },
     {
      "narration": "हरीश ने कहा, उस वक़्त के इंस्पेक्टर जोशी अब भी ज़िंदा हैं। रिटायर होकर नैनीताल में रहते हैं। सबसे ईमानदार अफ़सर थे।",
@@ -765,10 +769,12 @@
     },
     {
      "narration": "पर्चे के पीछे नानाजी की लिखावट थी। बच्ची को महेंद्र से बचाने के लिए, मैंने उसे अपनी बेटी बनाकर पाला। नाम रखा, कमला। भगवान, शांति मुझे माफ़ करे।",
-     "image_prompt": "close-up of the back of an old hospital slip with shaky handwriting, a pressed dried flower, lamp light",
+     "image_prompt": "Close-up of the back of an old folded hospital slip in a young woman's hands, warm lamp light, a small pressed dried marigold lying on it; a few shaky pencil lines have faded to pale grey smears, no handwriting left. A red scarf and a khaki sleeve at the edge",
      "camera": "zoom-in",
      "mood": "dukh",
-     "motion": "The camera slowly moves over the shaky handwriting on the old slip as a dried flower petal falls away"
+     "motion": "The camera slowly moves over the shaky handwriting on the old slip as a dried flower petal falls away",
+     "image_prompt_first": "close-up of the back of an old hospital slip with shaky handwriting, a pressed dried flower, lamp light",
+     "refs": []
     },
     {
      "narration": "कमला। मीरा की माँ का नाम। मीरा ज़मीन पर बैठ गई। तो उसकी माँ, नानाजी की बेटी नहीं थी। वो शांति और हरीश की बेटी थी।",
@@ -1117,21 +1123,19 @@
     },
     {
      "narration": "मोहर पर लिखा था, धारचूला, पिछले हफ़्ते। काँपते हाथों से मीरा ने लिफ़ाफ़ा खोला। अंदर सिर्फ़ दो लाइनें थीं। ‘मुझे मत ढूँढना, बेटी। वो लोग तुझे भी ढूँढ लेंगे।’",
-     "image_prompt": "extreme close-up of a short handwritten Hindi note in looping blue ink, a postal stamp marked Dharchula, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s trembling fingers holding it",
+     "image_prompt": "Extreme close-up of an old postcard held in a young woman's hands in khaki sleeves, a red woollen scarf behind it. On the card the blue ink has faded to a few pale smears, no handwriting left; an Indian postage stamp and one round black postmark in the corner. Only the hands and the scarf, no face",
      "camera": "zoom-in",
-     "refs": [
-      "meera"
-     ],
-     "mood": "dar"
+     "refs": [],
+     "mood": "dar",
+     "image_prompt_first": "extreme close-up of a short handwritten Hindi note in looping blue ink, a postal stamp marked Dharchula, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s trembling fingers holding it"
     },
     {
      "narration": "लिफ़ाफ़े के कोने में कुछ और भी था। लाल ऊन का एक छोटा सा धागा। मीरा ने अपने गले का लाल मफ़लर छुआ। ये मफ़लर माँ ने उसके बारहवें जन्मदिन पर बुना था, और आख़िरी फंदा अधूरा छोड़ गई थीं।",
-     "image_prompt": "close-up of a short piece of red wool thread lying on an envelope next to the frayed unfinished end of a red hand-knitted scarf worn by Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)",
+     "image_prompt": "Close-up on a wooden table in lamp light: one short piece of red wool thread lies on an old envelope, right beside it the frayed unfinished end of a red hand-knitted scarf, and it is clearly the same wool. A young woman's fingertip touches the thread. Only the hand, no face, no letters",
      "camera": "push-in",
-     "refs": [
-      "meera"
-     ],
-     "mood": "dukh"
+     "refs": [],
+     "mood": "dukh",
+     "image_prompt_first": "close-up of a short piece of red wool thread lying on an envelope next to the frayed unfinished end of a red hand-knitted scarf worn by Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)"
     },
     {
      "narration": "मीरा सीधी अल्मोड़ा पहुँची। शांति नानी ने चिट्ठी पढ़ी, और देर तक चुप रहीं। फिर धीरे से बोलीं, ‘मैंने अपनी बेटी को एक बार खोया, बिना देखे। दूसरी बार नहीं खोऊँगी।’",
