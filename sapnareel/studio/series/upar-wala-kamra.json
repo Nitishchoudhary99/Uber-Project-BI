@@ -829,7 +829,7 @@
    "scenes": [
     {
      "narration": "मोहन ने ट्रक की चाबी उठाई। ‘सड़कें बंद हैं, मेरा ट्रक नहीं।’ मीरा ने एक पल उसे देखा। फिर तारा को गोद में उठाया, और ट्रक में उसके बगल वाली सीट पर बैठ गई।",
-     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) gripping the steering wheel of an old truck at night, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) climbing into the passenger seat holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) wrapped in a maroon shawl, snow falling. Tara is unconscious and very pale, Meera's face is full of fear, Mohan's face is grim and determined. Nobody smiles, nobody looks at the camera, no text",
+     "image_prompt": "Inside an old Indian truck cab at night, snow falling outside the windscreen. In the driver's seat Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) grips the big steering wheel, grim and determined. In the seat beside him sits Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta), her braid clearly visible, face full of fear, holding Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater) in her lap; the girl is wrapped in a maroon shawl, unconscious and pale. Exactly three people. Nobody smiles, nobody looks at the camera, no text",
      "camera": "push-in",
      "refs": [
       "mohan",
@@ -839,7 +839,7 @@
     },
     {
      "narration": "वही कुफ़री रोड। वही मोड़। वही धुंध। मोहन के हाथ काँप रहे थे। मीरा ने अपना हाथ उसके हाथ पर रखा। ‘इस बार रुकना मत, मोहन भैया। इस बार हम दोनों साथ हैं।’",
-     "image_prompt": "inside a truck cab on a foggy snowy mountain road at night, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta)'s hand resting on Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap)'s trembling hand on the gear stick, headlights in fog. Both are tense and tearful, looking ahead at the road, frightened but holding on. Nobody smiles, no text",
+     "image_prompt": "Inside an old Indian truck cab on a foggy snowy mountain road at night. Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) is the driver: he sits behind the large steering wheel and holds it with one hand, looking at the road, eyes wet and frightened. In the passenger seat, with no steering wheel in front of her, Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta) lays her hand on his trembling hand on the gear stick and looks at him with strength. Fog lit by their own headlights ahead through the windscreen. Exactly two people. Nobody smiles, no text",
      "camera": "push-in",
      "refs": [
       "meera",
@@ -876,7 +876,7 @@
     },
     {
      "narration": "बसंत आया। शिमला के उस पुराने घर में ऊपर वाला कमरा अब कभी बंद नहीं होता था। खिड़की खुली रहती, और झूले पर तारा बैठती, पीला स्वेटर पहने। कमला देवी नीचे से उसकी हँसी सुनकर मुस्कुरातीं।",
-     "image_prompt": "spring sunshine in an open attic with flowers in the window, Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in a small yellow cardigan on a wooden swing laughing, Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiling from the doorway. Pure joy, bright fresh air, green hills outside. No text",
+     "image_prompt": "Spring sunshine in an open attic with flowers in the open window, bright green hills outside. Tara (8, thin Indian girl, short bob hair) wears a bright YELLOW knitted cardigan, buttoned up, over a white frock, and laughs on a wooden swing. Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiles from the doorway. The yellow cardigan is the brightest thing in the picture. Pure joy, no text",
      "camera": "zoom-out",
      "refs": [
       "tara",
