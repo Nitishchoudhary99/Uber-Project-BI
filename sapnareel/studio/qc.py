@@ -11,6 +11,7 @@ Checks
   voices: every scene has one, 1-40 s, not silent, no long dead air inside, and all scenes sound like the same
           voice engine (sample-rate, exact-zero samples and high-frequency share within the series' range;
           this caught episodes that were half one voice and half another)
+          the human voice's own notes (<scene>.json): no line that sounds artificial or has words missing
   motion: each real-motion clip opens, is not black and does not flicker to black
 Writes .state/qc/<series>-eN.json and appends one line to .state/qc/report.txt (PASS / FAIL + reasons).
 """
@@ -167,6 +168,12 @@ def voice_checks(slug, e, nscenes):
             continue
         st = voice_stats(f)
         stats[s] = st
+        # human_voice.py's listeners: how natural each line sounds (1-5) and how much of it a recogniser heard wrong
+        notes = f[:-4] + ".json"
+        if os.path.exists(notes) and os.path.getmtime(notes) >= os.path.getmtime(f) - 600:
+            for line in json.load(open(notes)):
+                if line["natural"] < 3.0 or line["wrong"] > 0.3:
+                    bad.append(f"s{s} voice line not good enough (natural {line['natural']}, wrong {line['wrong']}): {line['text'][:40]}")
         if not 1 <= st["dur"] <= 40:
             bad.append(f"s{s} voice length {st['dur']:.1f}s")
         if st["rms"] < 0.01:

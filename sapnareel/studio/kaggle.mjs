@@ -161,7 +161,7 @@ if (cmd === "push") {
   if (r.log) fs.writeFileSync(path.join(HERE, ".state", `kaggle-${SLUG}.log`), typeof r.log === "string" ? r.log : JSON.stringify(r.log));
   for (const f of r.files || []) {
     const name = f.fileName || f.file_name;
-    if (!/^(e\d+-s\d+|cast-[\w-]+|poster-art)\.(mp4|wav|jpg)$/.test(name)) continue;
+    if (!/^(e\d+-s\d+|cast-[\w-]+|poster-art)\.(mp4|wav|jpg|json)$/.test(name)) continue;
     const res = await fetch(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
     if (name.endsWith(".jpg")) { // pictures go where film.mjs keeps them; one already there is not replaced

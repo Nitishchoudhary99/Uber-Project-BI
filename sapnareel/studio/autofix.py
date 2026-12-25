@@ -96,7 +96,7 @@ def judge_picture(series, slug, e, s, sc):
 
 def film_dirs(slug, e):
     """where film.mjs keeps an episode's scene clips: film3d, or film for --flat"""
-    return [os.path.join(STATE, d, slug, f"e{e}") for d in ("film3d", "film")]
+    return [os.path.join(STATE, d, slug, f"e{e}-hd") for d in ("film3d", "film")]
 
 
 def scene_at(slug, e, t, n):
@@ -168,6 +168,7 @@ def main():
         bad += qc.motion_checks(slug, e, n)
         if os.path.exists(episode_mp4) and not fixes:
             bad += qc.film_checks(episode_mp4)
+            bad += qc.sharp_checks(slug, e, n, episode_mp4)
         for p in bad:
             m = re.match(r"s(\d+) ", p)
             s = int(m.group(1)) if m else None
@@ -177,6 +178,10 @@ def main():
             elif "motion clip" in p:
                 fixes.append(f"{p} -> motion clip hataya, tasveer + camera")
                 drop(os.path.join(STATE, f"{slug}-e{e}-s{s}.motion.mp4"), *clip_files(slug, e, s), episode_mp4)
+            elif p.startswith("blurred"):  # the crisp copy of the picture and the scene clip are made again
+                s = int(re.search(r"scene (\d+)", p).group(1))
+                fixes.append(f"{p} -> saaf picture se scene dobara")
+                drop(os.path.join(STATE, f"{slug}-e{e}-s{s}.hd.jpg"), os.path.join(STATE, f"{slug}-e{e}-s{s}.motion.hd.mp4"), *clip_files(slug, e, s), episode_mp4)
             elif p.startswith("black") or p.startswith("frozen"):
                 t = float(re.search(r"at (\d+)", p).group(1))
                 s = scene_at(slug, e, t, n)
@@ -207,7 +212,7 @@ def main():
                 # Kaggle busy or stuck: the same voice on this machine's CPU, straight into .state
                 d = tempfile.mkdtemp(dir=STATE, prefix="lv-")
                 subprocess.run(["node", "kaggle.mjs", "voice", file, f"{e}-{e}", "--only", missing, "--seed", str(7 + rnd), "--local", d], cwd=HERE, env=env)
-                for f in os.listdir(d):
+                for f in [f for f in os.listdir(d) if f.endswith((".wav", ".json"))]:
                     shutil.move(os.path.join(d, f), os.path.join(STATE, f"{slug}-{f}"))
                 shutil.rmtree(d, ignore_errors=True)
                 subprocess.run(["node", "film.mjs", file, "--episodes", str(e)], cwd=HERE)
