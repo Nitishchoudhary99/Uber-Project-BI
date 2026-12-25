@@ -754,13 +754,13 @@
    "scenes": [
     {
      "narration": "बर्फ़ आँखों में चुभ रही थी। मोहन और मीरा टॉर्च लेकर पहाड़ी पर दौड़ रहे थे। ‘तारा!’ आवाज़ तूफ़ान में गुम हो जाती। बर्फ़ पर छोटे-छोटे पैरों के निशान तेज़ी से मिट रहे थे।",
-     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) and Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) with torches in a night blizzard on a snowy hillside, shouting, small footprints in the snow being covered quickly",
+     "image_prompt": "Night blizzard on a steep snowy Himalayan hillside, desperate search for a lost child. Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) runs uphill through deep snow, terrified, crying, mouth open calling out a name, snow blowing in her face, hair and shawl whipping in the wind. Just behind her Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) follows with a worried face. Each holds a modern battery flashlight with a white beam cutting through the falling snow, no fire. Small child footprints in the snow in front of them. Nobody smiles, nobody looks at the camera, dark blue night, no text",
      "camera": "push-in",
      "refs": [
       "mohan",
       "meera"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) and Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) with torches in a night blizzard on a snowy hillside, shouting, small footprints in the snow being covered quickly"
     },
     {
      "narration": "फिर हवा में कुछ सुनाई दिया। बहुत धीमा। वही लोरी। आवाज़ नीचे से नहीं, मीरा के अपने घर से आ रही थी। ऊपर वाले कमरे से।",
