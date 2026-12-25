@@ -228,7 +228,17 @@ def motion_checks(slug, e, nscenes):
             bad.append(f"s{s} motion clip broken")
         elif "black_start" in log:
             bad.append(f"s{s} motion clip goes black")
+        elif jump(f) > 25:
+            bad.append(f"s{s} motion clip flashes or jumps")
     return bad
+
+
+def jump(f):
+    """The biggest change from one frame to the next (good clips 8-18; a photo that burst into dust 30, a flashing green blob 40)."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-vf", "scale=54:96:flags=area,format=rgb24", "-f", "rawvideo", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, np.uint8).reshape(-1, 54, 3)
+    x = cv2.cvtColor(x, cv2.COLOR_RGB2LAB).astype(np.float32).reshape(-1, 96, 54, 3)
+    return float(np.abs(np.diff(x, axis=0)).sum(-1).mean((1, 2)).max()) if len(x) > 1 else 0.0
 
 
 def main():
