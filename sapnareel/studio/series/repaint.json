@@ -216,6 +216,12 @@
     "meera",
     "ishaan"
    ]
+  },
+  "2.1": {
+   "prompt": "Dusk in a narrow old Lucknow lane. Ishaan seen from behind and a little from the side at the bottom of the picture looks up at an old locked house. On the closed glass of one upstairs window somebody has painted a big pale yellow full moon. All windows and doors are shut, a rusty padlock on the front door, nobody inside, no other person. One street lamp, everything sharp",
+   "refs": [
+    "ishaan"
+   ]
   }
  },
  "kali-gufa": {
@@ -416,6 +422,13 @@
     "gauri",
     "munni"
    ]
+  },
+  "2.3": {
+   "prompt": "Night in the dim stone corridor of an old village school. Old forest guard Hari kaka in his woollen cap and khaki coat holds an open old register in both hands and stares at the page, his face pale with fear. Gauri stands beside him in her maroon kurta and grey shawl and watches him. One closed glass lantern stands on a wooden bench in front of them and lights them from below. Exactly two people",
+   "refs": [
+    "rehmat",
+    "gauri"
+   ]
   }
  },
  "aakhri-chitthi": {
@@ -527,6 +540,14 @@
    "refs": [
     "mahendra"
    ]
+  },
+  "2.2": {
+   "prompt": "Soft morning light. A young woman's hand holds up one old black and white photograph, burnt along one edge, above grey ashes and broken bricks. The photograph shows exactly two people and nobody else: one young Indian man and one young Indian woman with a long braid, standing side by side on an old iron bridge, laughing. The hand and the photograph are completely sharp",
+   "refs": []
+  },
+  "2.8": {
+   "prompt": "Warm lamp light at night. Very close view of the lower half of an old diary page, yellowed paper with rows of faded blue handwriting too small to read. Under the last row three short words are written by hand in bright red ink, underlined once. The tip of a young woman's finger rests on the paper just beside the red words. No stains, no drops, paper and finger completely sharp",
+   "refs": []
   }
  },
  "malkin": {
@@ -694,6 +715,20 @@
     "samar",
     "vikram"
    ]
+  },
+  "2.3": {
+   "prompt": "Heavy monsoon rain on the open roof terrace of a haveli at dusk. Ananya has slipped on the wet floor and leans backwards, Raghu in his white shirt has caught her with one arm behind her shoulders and holds her hand with his other hand. Both are fully dressed and wet from the rain, they look at each other, surprised and silent. Clothes hang on a washing line behind them. Exactly two people, his hands have the same skin colour as his face",
+   "refs": [
+    "ananya",
+    "raghu"
+   ]
+  },
+  "2.5": {
+   "prompt": "Daylight in a haveli courtyard, a party. Samar in a white designer suit stands at the left with his arm stretched out and an empty glass in his hand; the water he has just thrown splashes against the face and wet white shirt of Raghu, who stands an arm's length away at the right, calm, eyes closed. The glass is far from Raghu's face. A few guests stare in the background",
+   "refs": [
+    "samar",
+    "raghu"
+   ]
   }
  },
  "upar-wala-kamra": {
@@ -701,6 +736,12 @@
    "prompt": "Overcast afternoon in front of a small hill hut. Exactly one person: Meera, her long braid over her maroon shawl, holds two children's crayon drawings side by side and compares them; both show the same house with a woman with a long braid in the upper window. Her eyes are wide with shock, lips parted, not smiling",
    "refs": [
     "meera"
+   ]
+  },
+  "1.3": {
+   "prompt": "Vikram stands alone at a rain-streaked window and looks out at the fog with guilt in his face. On the window sill beside him stands a small wooden frame with a photograph of one smiling woman with a long braid. Cold grey daylight. Exactly one person in the room",
+   "refs": [
+    "vikram"
    ]
   }
  },
