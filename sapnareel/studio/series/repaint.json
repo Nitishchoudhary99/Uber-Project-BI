@@ -743,6 +743,24 @@
    "refs": [
     "vikram"
    ]
+  },
+  "3.1": {
+   "prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, her long black hair in exactly one loose braid over her left shoulder, maroon shawl over a cream kurta, one hand on the door frame, her eyes wet, a small trembling smile of longing, black darkness behind her",
+   "refs": [
+    "meera"
+   ]
+  },
+  "4.5": {
+   "prompt": "An empty old armchair in the corner of a quiet room, dim cold daylight from a window. On its seat lies a child's small yellow knitted cardigan, spread open so that both little sleeves and the row of brown buttons can be clearly seen, a thin layer of dust on it. No person",
+   "refs": []
+  },
+  "5.5": {
+   "prompt": "Dusk, the open wooden front door of an old hill house, a lantern above it. Kamla in her grey shawl at the left puts a ring of old iron keys into the hand of Meera at the right, who wears a cream kurta and a maroon shawl, one braid. Vikram in his brown wool sweater over a checked shirt stands a step behind Meera and watches the keys, forgotten by both women. Exactly three people",
+   "refs": [
+    "kamla",
+    "meera",
+    "vikram"
+   ]
   }
  },
  "109vi-seedhi": {
@@ -816,6 +834,10 @@
   },
   "7.8": {
    "prompt": "A mobile phone held in two hands in daylight, seen close. Its screen shows a live underwater picture: a swollen white dead woman's face pressed flat against the lens, filling the whole screen, black hair floating over it, one open eye. Dark green water around the face. The phone's screen is sharp and bright",
+   "refs": []
+  },
+  "13.6": {
+   "prompt": "1897, early morning fog in an old stone stepwell. On the wet stone steps just above dark green water lies one dead man in a rich golden silk coat and orange sash, straight on his stomach along one step, face turned away, both arms and both legs simply stretched out. Four villagers in white turbans and dhotis stand higher up on the steps and look down in horror. Whole body natural and complete",
    "refs": []
   }
  }
