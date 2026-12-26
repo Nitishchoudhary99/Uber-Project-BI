@@ -159,13 +159,14 @@ function parseRange(header, size) {
 const BLOCK = 1 << 20;
 const WINDOW = 4;
 const fileMemo = new Map(); // key -> { type, size, until }
-async function videoFile(env, key) {
+/** `size`: the size the app asks for (?v=); another one means that the film was made again after it was remembered. */
+async function videoFile(env, key, size = 0) {
   const hit = fileMemo.get(key);
-  if (hit && hit.until > Date.now()) return hit;
+  if (hit && hit.until > Date.now() && (!size || size === hit.size || hit.at > Date.now() - 15e3)) return hit;
   const row = await env.DB.prepare("SELECT type, size FROM drive_files WHERE key = ?").bind(key).first();
   if (!row?.size) return null;
   if (fileMemo.size > 2000) fileMemo.clear();
-  const v = { type: row.type, size: row.size, until: Date.now() + 10 * 60e3 };
+  const v = { type: row.type, size: row.size, at: Date.now(), until: Date.now() + 10 * 60e3 };
   fileMemo.set(key, v);
   return v;
 }
@@ -220,7 +221,7 @@ const videoPart = (body, file, start, end) => new Response(body, {
 async function videoFromEdge(request, env, key, ctx) {
   const cache = typeof caches !== "undefined" ? caches.default : null;
   if (!cache) return null;
-  const file = await videoFile(env, key);
+  const file = await videoFile(env, key, Number(new URL(request.url).searchParams.get("v")));
   if (!file) return null;
   const size = file.size;
   const last = Math.floor((size - 1) / BLOCK);

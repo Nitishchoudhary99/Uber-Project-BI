@@ -1,7 +1,7 @@
 // Downloads: episodes saved inside the app to watch offline (like OTT apps), never as a file.
 // The video goes into the browser's Cache Storage; sw.js plays it from there, with seeking.
 // A small list in localStorage remembers what was saved. Saved episodes are kept for 30 days.
-import { mediaUrl } from "/lib.js";
+import { mediaUrl, videoUrl } from "/lib.js";
 
 export const OFFLINE_CACHE = "kahanitv-offline-v1";
 const LIST_KEY = "kahanitv-downloads";
@@ -34,14 +34,14 @@ export async function download(story, onProgress = () => {}) {
   const tell = (p) => job.listeners.forEach((f) => f(p));
   job.done = (async () => {
     navigator.storage?.persist?.().catch(() => {});
-    const url = mediaUrl(story.video_key);
+    const url = mediaUrl(story.video_key); // its name in the offline cache (public/sw.js looks it up without the ?v=)
     // The server sends the video in parts (byte ranges); they are joined here into one file.
     const parts = [];
     let pos = 0;
     let total = story.video_size || 0;
     tell(0);
     while (!total || pos < total) {
-      const res = await fetch(url, { headers: { range: `bytes=${pos}-${pos + CHUNK - 1}` }, credentials: "same-origin", signal: job.abort.signal });
+      const res = await fetch(videoUrl(story), { headers: { range: `bytes=${pos}-${pos + CHUNK - 1}` }, credentials: "same-origin", signal: job.abort.signal });
       if (res.status !== 206 && res.status !== 200) throw new Error(res.status === 401 || res.status === 402 ? "This episode needs Premium." : "Download failed. Check the internet and try again.");
       const buf = await res.arrayBuffer();
       if (res.status === 200) { parts.length = 0; parts.push(buf); total = buf.byteLength; break; }

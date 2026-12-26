@@ -9,7 +9,7 @@
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
-import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view, lastBoot, early, warmVideo, waitSign } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, videoUrl, thumbUrl, view, lastBoot, early, warmVideo, waitSign } from "/lib.js";
 import { groupSeries, savedList, fetchList, savePhoneProgress, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
@@ -274,7 +274,7 @@ function drawHome(stories, again = false) {
   draw();
   heroCarousel(slides.length, (i) => afterLoad(() => ready(slides[i].resume), 1200));
   // The videos most likely to be opened next are readied at the server, so Play starts without a wait.
-  const ready = (e) => { if (pass || (e.episode || 1) <= free) warmVideo(e.video_key); };
+  const ready = (e) => { if (pass || (e.episode || 1) <= free) warmVideo(e); };
   afterLoad(() => continueRow.slice(0, 2).forEach((s) => ready(s.resume)), 1500);
   // My List from the banner
   document.getElementById("hero").addEventListener("click", async (e) => {
@@ -462,7 +462,7 @@ async function reelsView(startId) {
           <div class="reel-bg" data-bg="${mediaUrl(s.cover_key)}"></div>
           ${LOGO_MARK}
           ${s.video_key && !lockedR(s)
-            ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${mediaUrl(s.video_key)}"></video>
+            ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${videoUrl(s)}"></video>
                <div class="pl-wait" aria-hidden="true"></div>
                <div class="reel-paused" hidden>${ico("play", 64)}</div>`
             : `<a class="reel-media reel-still" href="#/watch/${s.id}" data-bg="${mediaUrl(s.cover_key)}">
