@@ -812,7 +812,7 @@
     },
     {
      "narration": "औरत ने सिर उठाया। कुछ नहीं बोली। फिर उसके होंठ हिले, और एक लोरी निकली। वही लोरी, जो अनन्या को बचपन में सपनों में सुनाई देती थी, और जिसे वो कभी समझ नहीं पाई।",
-     "image_prompt": "Close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light. Ensure the singing woman is old and clearly distinguishable from the young woman.",
+     "image_prompt": "Night in a bare stone room of an old fort, only warm lantern light, no window. Close-up of exactly two women side by side. On the left Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, sings softly with half closed eyes, her lips a little open. On the right Ananya in a red saree with a red blouse listens to her, tears run down her cheeks",
      "camera": "push-in",
      "refs": [
       "ananya"
@@ -842,13 +842,13 @@
     },
     {
      "narration": "पत्थर की खिड़की चूर-चूर हुई। धुएँ को चीरता हुआ राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था। 'मुझसे छुपकर आई थी? बाद में बात करेंगे। पहले चलो।'",
-     "image_prompt": "a man crashing through a stone window into a smoke-filled room, fire around him",
+     "image_prompt": "Night in a bare stone room of an old fort, thick smoke and orange firelight. Exactly one person: Raghav in a white shirt with rolled up sleeves climbs in through a broken small stone window, one leg over the sill, one hand on the wall, broken stones and dust around him, behind him only the black night sky. His face clear and sharp, determined",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a man crashing through a stone window into a smoke-filled room, fire around him"
     },
     {
      "narration": "तीनों बाहर निकले। पर क़िले की दीवार पर, आग की रोशनी में, समर खड़ा था। हाथ में बंदूक। और उसका निशाना अनन्या नहीं, राघव नहीं। बूढ़ी सावित्री थी।",
@@ -987,25 +987,25 @@
     },
     {
      "narration": "तारा ने क़रीब आकर फुसफुसाया। 'और पता है, पापा के गिलास में ज़हर किसने डाला था? कामिनी ने। पर कामिनी तक ज़हर पहुँचाया किसने? मैंने।'",
-     "image_prompt": "a cruel confession in a dim room, the woman with short hair leaning in close, ensure the woman has short hair and is the same person as in the reference photo",
-     "camera": "push-in",
-     "refs": [
-      "tara"
-     ],
-     "mood": "dar",
-     "image_prompt_first": "a cruel confession in a dim room, the woman with short hair leaning in close"
-    },
-    {
-     "narration": "अनन्या पीछे हटी। दरवाज़े का हैंडल घुमाया। बंद। तारा ने शीशी खोली। 'घबराओ मत। ये दर्द नहीं देता। बस नींद आती है, धीरे-धीरे। जैसे भैया को आ रही थी।'",
-     "image_prompt": "A woman holding a vial menacingly advancing on a frightened young woman in a locked bedroom. The woman with the vial should have a serious or threatening expression, and the young woman should look scared.",
+     "image_prompt": "Night, black sky outside the windows, no rain, no daylight. Elegant bedroom of a haveli, warm lamp light. Exactly two women. On the right Tara with short black hair and pearl earrings in a pastel saree with a pink blouse leans close to the ear of Ananya and whispers with a cold smile. On the left Ananya in a red saree with a red blouse stands stiff, her eyes wide with horror",
      "camera": "push-in",
      "refs": [
       "tara",
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman with a vial advancing on a frightened young woman in a locked bedroom",
-     "qc_ok": true
+     "image_prompt_first": "a cruel confession in a dim room, the woman with short hair leaning in close"
+    },
+    {
+     "narration": "अनन्या पीछे हटी। दरवाज़े का हैंडल घुमाया। बंद। तारा ने शीशी खोली। 'घबराओ मत। ये दर्द नहीं देता। बस नींद आती है, धीरे-धीरे। जैसे भैया को आ रही थी।'",
+     "image_prompt": "Night, black sky outside the windows, no rain, no daylight. Elegant bedroom of a haveli, warm lamp light, a closed wooden door behind. Exactly two women. In front on the left Tara with short black hair and pearl earrings in a pastel saree with a pink blouse holds up one small open glass vial, her face cold and calm. On the right Ananya in a red saree with a red blouse stands with her back against the closed door, one hand behind her on the door handle, terrified",
+     "camera": "push-in",
+     "refs": [
+      "tara",
+      "ananya"
+     ],
+     "mood": "dar",
+     "image_prompt_first": "a woman with a vial advancing on a frightened young woman in a locked bedroom"
     },
     {
      "narration": "तभी दरवाज़े के बाहर, ताली की आवाज़। एक। दो। तीन। धीमी, सधी हुई। दरवाज़ा खुला। लाल साड़ी। कामिनी। 'शाबाश, तारा। अब असली खेल शुरू होगा।'",
@@ -1028,58 +1028,55 @@
    "scenes": [
     {
      "narration": "दो दुश्मन, एक कमरे में। अनन्या को लगा, अब कोई रास्ता नहीं बचा। पर कामिनी ने अनन्या को नहीं, तारा की कलाई पकड़ी। शीशी फ़र्श पर गिरी।",
-     "image_prompt": "a woman in a red saree gripping the wrist of a woman with short hair, a vial falling",
+     "image_prompt": "Night in a bedroom of a haveli, lamp light. Exactly two women face each other as enemies. On the left Kamini in her red silk saree has seized the wrist of the other woman hard, furious eyes. On the right Tara with short hair in a pastel saree pulls back, startled, and a tiny glass bottle falls from her hand towards the marble floor. Nobody smiles",
      "camera": "push-in",
      "refs": [
       "kamini",
       "tara"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a woman in a red saree gripping the wrist of a woman with short hair, a vial falling"
     },
     {
      "narration": "'पंद्रह साल,' कामिनी ग़ुर्राई। 'ज़हर तेरा था, जेल मैं गई। तेरे बाप ने मुझे मोहरा बनाया, और तूने मेरी ज़िंदगी। आज हिसाब होगा।'",
-     "image_prompt": "A furious Kamini, 45, glamorous cruel Indian woman with sharp eyebrows, dark red lipstick, hair in a tight bun, red silk saree with heavy diamond jewellery, accusing another woman. Harsh light from a window.",
+     "image_prompt": "Night in a bedroom of a haveli, warm lamp light, dark window, no rain. Exactly one person, close: Kamini in her red silk saree with heavy diamond jewellery growls with rage at someone beside the camera, one hand clenched into a fist at her side, tears of anger in her eyes, the other arm not visible",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
      "mood": "gussa",
-     "image_prompt_first": "a furious woman in a red saree accusing another woman, harsh light from a window",
-     "qc_ok": true
+     "image_prompt_first": "a furious woman in a red saree accusing another woman, harsh light from a window"
     },
     {
      "narration": "दोनों औरतें एक-दूसरे पर टूट पड़ीं। अनन्या ने एक पल नहीं गँवाया। सीढ़ियाँ, आँगन, गेट। साड़ी हवा में उड़ती रही, और वो भागती रही, सीधे अस्पताल।",
-     "image_prompt": "a young woman running down a haveli staircase at night, saree flying",
+     "image_prompt": "Night in the stone courtyard of a haveli, lanterns at the walls, dry ground, no rain. Exactly one person: Ananya runs towards us for her life, her red saree and long black hair fly behind her, her face full of fear, mouth open, out of breath, not smiling. Behind her the lit staircase she came down",
      "camera": "pan-right",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a young woman running down a haveli staircase at night, saree flying"
     },
     {
      "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव ने आँखें बंद कर लीं। 'तारा को मैंने अपनी उँगली पकड़कर चलना सिखाया था। उसे सज़ा भी मैं ही दिलवाऊँगा।'",
-     "image_prompt": "A wounded man in a hospital bed holding his wife's hand, with visible signs of injury and pain on his face, and resolve in his eyes. Ensure the man appears injured.",
+     "image_prompt": "Morning in a plain modern hospital room, white walls. Exactly two people. Raghav sits up in the hospital bed in a light blue patient gown, a clean white bandage over his shoulder, his face without any wound, eyes closed in grief. Ananya in a red saree sits at the edge of the bed and holds his hand, worried",
      "camera": "push-in",
      "refs": [
       "raghu",
       "ananya"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face",
-     "qc_ok": true
+     "image_prompt_first": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face"
     },
     {
      "narration": "उधर एक छोटे कमरे में, समर अपनी असली माँ के पैरों के पास बैठा था। सिर उनकी गोद में। 'माँ, मैंने बहुत पाप किए। पर अब एक काम सही करूँगा।'",
-     "image_prompt": "a repentant man sitting at the feet of an old white-haired woman in a quiet room. Make sure the older person is a woman.",
+     "image_prompt": "Evening in a small simple room, one lamp. Exactly two people. Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, sits on a low bed. Samar in a white shirt sits on the floor in front of her with his head in her lap, eyes closed, weeping; her hand strokes his hair",
      "camera": "push-in",
      "refs": [
       "samar"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a repentant man sitting at the feet of an old white-haired woman in a quiet room",
-     "qc_ok": true
+     "image_prompt_first": "a repentant man sitting at the feet of an old white-haired woman in a quiet room"
     },
     {
      "narration": "अँधेरे गैराज में समर ने राघव को फ़ोन किया। 'कल रात की बोर्ड मीटिंग में तारा और कामिनी तुम्हारी कंपनी छीनने वाली हैं। मेरे पास वीडियो है। सबूत।'",

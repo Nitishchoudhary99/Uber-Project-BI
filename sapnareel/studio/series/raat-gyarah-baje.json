@@ -552,18 +552,17 @@
     },
     {
      "narration": "घर पर माँ पुराने रेडियो के पास बैठी थीं, चाय ठंडी होती जा रही थी। बेटे की हँसी सुनकर उनकी आँखें भर आईं। दो साल उन्होंने इसी आवाज़ को टूटते सुना था। आज वो फिर से ज़िंदा थी।",
-     "image_prompt": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea. Only one person should be in the scene.",
+     "image_prompt": "Evening inside a small warm living room, one table lamp. Exactly one person: his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, sits in an armchair beside an old wooden radio with a glowing dial, one hand on the radio, moved to happy tears. An untouched cup of tea stands on the table",
      "camera": "push-in",
      "refs": [
       "maa"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea",
-     "qc_ok": true
+     "image_prompt_first": "an old Indian mother in a soft saree smiling beside an old radio set at night, a cup of tea"
     },
     {
      "narration": "शो के आख़िरी पाँच मिनट। एक कॉल। एक बूढ़ी, भारी आवाज़, जैसे हर शब्द तौलकर बोल रही हो। 'ईशान, उस रात गाड़ी में कुणाल अकेला नहीं था।'",
-     "image_prompt": "A vertical Indian film scene showing a close-up of a studio phone line blinking, the man in headphones frozen, red light on his face. Ensure the man's face is clear, the headphones are visible around his neck, and include a blinking studio phone line in the scene.",
+     "image_prompt": "Night in a dim radio studio with one red lamp. Exactly one person: Ishaan in his denim jacket sits at the desk, one pair of headphones hangs around his neck, nothing on his ears, his wavy hair free. With one hand he presses a black telephone receiver to his ear and has just heard something terrible: frozen, eyes wide, lips slightly open, fear in his face, no smile. Exactly one microphone stands on the desk in front of him",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -1161,7 +1160,7 @@
     },
     {
      "narration": "राय टावर। राय ने कागज़ खोले, दस्तख़त देखा, और व्हिस्की का गिलास दीवार पर दे मारा। काँच के टुकड़े मीरा के पैरों के पास आकर गिरे।",
-     "image_prompt": "A luxurious penthouse office at night, glass walls. Rajeev Rai, his face twisted with rage, has just hurled a whisky glass: it bursts against the wall in a cloud of glass and amber drops; Meera in her black leather jacket flinches and covers her face. Exactly two people, nobody smiles",
+     "image_prompt": "Night in a dark elegant office high above the city, city lights behind the glass front. Exactly two people. On the left behind a heavy desk with papers stands Rajeev Rai in his black bandhgala, shouting with rage, brows drawn together, mouth open, his fist on the desk. On the right Meera in her black leather jacket flinches back, frightened, both hands raised in front of her. On the floor at her feet lie the shards of a broken whisky glass in a small wet puddle",
      "camera": "push-in",
      "refs": [
       "rai",
@@ -1192,12 +1191,13 @@
     },
     {
      "narration": "माँ कहीं नहीं थीं। सिर्फ़ ड्रॉइंग रूम में पुराना रेडियो बज रहा था, जिसे कोई चालू करके गया था। उसमें से एक जानी-पहचानी, ठंडी आवाज़ आई।",
-     "image_prompt": "an old radio set playing in an empty living room, the hero staring at it",
+     "image_prompt": "Night in a dark living room, the lamp is off. Exactly one person: Ishaan in his denim jacket stands bent over an old wooden radio on a table, both hands on the table, and stares at its glowing orange dial, frozen with fear. The glow lights his face from below",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an old radio set playing in an empty living room, the hero staring at it"
     },
     {
      "narration": "'बेटा, तुमने बाप से चालाकी की। अब माँ की क़ीमत चुकाओ। कल रात ग्यारह बजे, अपने शो पर, पूरे शहर के सामने कहोगे, स्टेशन राजीव राय का है।'",
