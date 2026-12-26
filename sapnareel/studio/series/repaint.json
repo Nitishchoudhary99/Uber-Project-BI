@@ -429,6 +429,40 @@
     "rehmat",
     "gauri"
    ]
+  },
+  "10.4": {
+   "prompt": "A prison visiting room, cold light. A wall of thick glass runs through the middle of the picture. On the left side of the glass old Gajendra in his black cap leans his face close to the glass and whispers. On the right side of the glass Gauri in her maroon kurta and grey shawl listens, tense. Exactly two people, each completely on their own side",
+   "refs": [
+    "gajendra",
+    "gauri"
+   ]
+  },
+  "10.5": {
+   "prompt": "A bare prison visiting room, cold tube light, a wooden chair lies knocked over on the floor. Old Gajendra has collapsed on the floor on his side, his body cramped, both hands clutching his own throat, mouth open, struggling for breath, his black cap fallen beside him. A frightened police guard in khaki runs towards him from the open door. Exactly two people",
+   "refs": [
+    "gajendra"
+   ]
+  },
+  "13.1": {
+   "prompt": "A dark cave with glowing veins of gold in the rock. Two strong men in dark jackets hold Gauri by both arms from the left and the right; she pulls against them, angry. In front of them Devendra in his black jacket over a white kurta strolls closer, hands behind his back, with a cold smile. Exactly four people, nobody shakes hands",
+   "refs": [
+    "gauri",
+    "devendra"
+   ]
+  },
+  "13.4": {
+   "prompt": "A dark cave with glowing veins of gold in the rock. In front Gauri, held at her arm by one man in a dark jacket, turns her tearful, brave face towards her mother. Further back Sharda, pale, with open black hair and a faint blue glow, kneels in black iron chains and looks at her daughter. Exactly three people",
+   "refs": [
+    "gauri",
+    "sharda"
+   ]
+  },
+  "14.7": {
+   "prompt": "Night on a foggy mountain village road. A black car stands across the road with both headlights on. Devendra in his black jacket over a white kurta stands beside the car and smiles coldly down at little Munni in her green sweater and an old shawl, who holds one lantern with both hands and looks up at him, frightened. Exactly two people, exactly one lantern",
+   "refs": [
+    "devendra",
+    "munni"
+   ]
   }
  },
  "aakhri-chitthi": {
@@ -761,6 +795,26 @@
    "refs": [
     "ananya",
     "kamini"
+   ]
+  },
+  "9.1": {
+   "prompt": "The great hall of a haveli in the evening, lamps burning. Ananya in a red saree stands face to face with her father Vikram in a cream kurta and shouts at him in pain, eyes full of tears, one hand stretched out, no smile. Vikram looks down, ashamed. A few servants stand far back against the wall",
+   "refs": [
+    "ananya",
+    "vikram"
+   ]
+  },
+  "19.4": {
+   "prompt": "Night in the ruined throne hall of an old palace, torches on the walls. Kamini in a dark red saree and white pearl necklace sits on a broken wooden throne. Ananya, a slim young woman in a red saree with a long sleeved pink blouse, the saree covering her waist completely, stands in front of her and looks calmly into her eyes. Exactly two people",
+   "refs": [
+    "ananya",
+    "kamini"
+   ]
+  },
+  "19.5": {
+   "prompt": "Night, torch light. Very close view of Ananya's two hands holding one old faded colour photograph with a white border. Inside the photograph a young mother sits and holds a little five year old girl on her lap. Everything of the photograph is inside its white border. Behind it, softly lit, Ananya's serious face",
+   "refs": [
+    "ananya"
    ]
   }
  },
