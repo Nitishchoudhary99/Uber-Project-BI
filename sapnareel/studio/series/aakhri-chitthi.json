@@ -57,16 +57,18 @@
     },
     {
      "narration": "शाम को मीरा चाय की दुकान पर बैठी लिफ़ाफ़े को देख रही थी। तभी पास बैठे एक बुज़ुर्ग की नज़र उस लिखावट पर पड़ी, और उनके हाथ से चाय का गिलास छूट गया।",
-     "image_prompt": "A small roadside tea stall in the Himalayan hills at golden sunset, steam rising from a kettle, Meera (26, long black braid, khaki postal jacket, red woollen scarf) sitting on a wooden bench with a blue envelope, beside her a 62-year-old Indian man (Harish, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) staring at the envelope in shock, a glass of tea falling from his hand",
+     "image_prompt": "Evening at a small wooden tea stall on a misty mountain road, warm light of one hanging lamp, blue dusk behind. Exactly two people sit side by side on a wooden bench. On the left Meera, one long black braid, khaki postal jacket, red woollen scarf, holds one pale blue envelope in both hands and looks down at it. On the right the elderly man Harish, grey cap, round glasses, white beard, brown coat, leans towards her and stares at her envelope in shock, his mouth open. His own hands are empty, fingers spread open in the air, he has just dropped his tea. On the ground between his shoes one tea glass lies tipped over in spilled tea. Only one envelope in the whole picture",
      "camera": "zoom-in",
      "refs": [
-      "1.1"
+      "meera",
+      "harish"
      ],
      "fx": [
       "glow",
       "fog"
      ],
-     "motion": "The bearded old man stares at the envelope in his hands, his expression turning to shock, steam rising from the tea stall kettle behind him"
+     "motion": "The bearded old man stares at the envelope in his hands, his expression turning to shock, steam rising from the tea stall kettle behind him",
+     "image_prompt_first": "A small roadside tea stall in the Himalayan hills at golden sunset, steam rising from a kettle, Meera (26, long black braid, khaki postal jacket, red woollen scarf) sitting on a wooden bench with a blue envelope, beside her a 62-year-old Indian man (Harish, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) staring at the envelope in shock, a glass of tea falling from his hand"
     },
     {
      "narration": "मीरा कुछ पूछ पाती, उससे पहले ही वो बुज़ुर्ग उठे, और बिना एक शब्द कहे, धुंध भरी गली में कहीं ग़ायब हो गए।",
@@ -215,17 +217,15 @@
    "scenes": [
     {
      "narration": "डायरी में आगे सब लिखा था। आग वाली रात, नानाजी ने ही शांति को अपनी जीप में बिठाकर अल्मोड़ा पहुँचाया था, ताकि वो अपने परिवार से बच सके। पर चिट्ठी, उन्होंने डर के मारे कभी दी ही नहीं।",
-     "image_prompt": "Flashback at night in the 1980s, an old green army style jeep driving on a dark mountain road, headlights cutting through fog, seen through the windscreen: a middle-aged postmaster with a moustache in a grey coat at the wheel and a frightened young woman (20, long braid, green salwar kameez, cream shawl) in the passenger seat, only these two people, an orange glow of fire far behind on the hill",
+     "image_prompt": "Flashback, night in the 1980s on a dark mountain road, fog. Inside an old open army style jeep seen from the side: a middle-aged Indian postmaster with a moustache and a grey coat drives, both hands on the only steering wheel, eyes on the road. Beside him in the passenger seat sits a frightened young woman of twenty with a long braid, green salwar kameez and a cream shawl, a small cloth bundle in her lap, looking back over her shoulder. Far behind them on the hill glows a distant fire. Exactly two people, one steering wheel",
      "camera": "pan-left",
-     "refs": [
-      "young_shanti"
-     ],
+     "refs": [],
      "fx": [
       "fog",
       "embers"
      ],
      "motion": "The old jeep drives through the foggy night road towards the camera, headlights glaring, the fire glowing on the hill behind",
-     "qc_ok": true
+     "image_prompt_first": "Flashback at night in the 1980s, an old green army style jeep driving on a dark mountain road, headlights cutting through fog, seen through the windscreen: a middle-aged postmaster with a moustache in a grey coat at the wheel and a frightened young woman (20, long braid, green salwar kameez, cream shawl) in the passenger seat, only these two people, an orange glow of fire far behind on the hill"
     },
     {
      "narration": "मीरा ने सुबह की पहली बस पकड़ी। हाथ में वही नीला लिफ़ाफ़ा था। उनतालीस साल की देर से ही सही, ये चिट्ठी आज अपने पते पर पहुँचेगी।",
@@ -271,7 +271,7 @@
     },
     {
      "narration": "शांति जी ने चिट्ठी पढ़ी। एक बार, फिर दोबारा। आँखों से आँसू बहते रहे, पर होंठों पर एक मुस्कान आ गई। बोलीं, मैं सोचती रही, वो मुझे भूल गया।",
-     "image_prompt": "Close-up by a sunny window of an old hill house. Shanti, silver hair in a bun, thin reading glasses, cream woollen shawl, holds one old yellowed handwritten letter against her heart with both hands, tears running down her cheeks, her eyes closed, a small trembling smile. The writing on the letter is hidden by her hands. Exactly one person",
+     "image_prompt": "Close-up by a sunny window of an old hill house. Shanti, silver hair in a bun, thin reading glasses, cream woollen shawl, holds one old yellowed handwritten letter against her heart with both hands, tears running down her cheeks, her eyes closed, a small trembling smile. The writing on the letter is hidden by her hands. Exactly one person. Handwritten in Hindi: \"मेरी शांति, तुम्हारा, हरीश\"",
      "camera": "zoom-in",
      "refs": [
       "shanti"
@@ -533,12 +533,13 @@
     },
     {
      "narration": "जाते जाते महेंद्र ने धीरे से कहा, उस डाकिया लड़की को समझा देना। पहाड़ों में रास्ते बहुत फिसलन भरे होते हैं।",
-     "image_prompt": "Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) turning back at the gate in the dark, half his face lit by a lantern, whispering a threat",
+     "image_prompt": "Night, the front yard of a small hill cottage lit by one old lantern. Mahendra, the powerful heavy-set politician of sixty-five with grey hair, moustache, white kurta and saffron scarf, is leaving, but has turned his head back over his shoulder towards the cottage: cold threatening eyes, a thin smile, one finger raised in warning. Behind him a dark steep mountain path. Exactly one person",
      "camera": "push-in",
      "refs": [
       "mahendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) turning back at the gate in the dark, half his face lit by a lantern, whispering a threat"
     },
     {
      "narration": "उसी रात रानीखेत में, डाकघर का ताला टूटा। सुबह मीरा पहुँची, तो फ़र्श का तख़्ता उखड़ा पड़ा था। थैला ग़ायब था।",
@@ -571,12 +572,13 @@
     },
     {
      "narration": "मीरा ने धीरे से अपना डाक का थैला खोला। अंदर एक लिफ़ाफ़ा था, जो उसने उस रात अलग रख लिया था। ज़रूरी, थाना रानीखेत, इंस्पेक्टर साहब के नाम।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) slowly opening her postal bag and pulling out a single old envelope marked urgent in red, a determined small smile on her face",
+     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) slowly opening her postal bag and pulling out a single old envelope marked urgent in red, a determined small smile on her face. Handwritten in Hindi: \"ज़रूरी थाना रानीखेत इंस्पेक्टर साहब\"",
      "camera": "push-in",
      "refs": [
       "meera"
      ],
-     "motion": "The young woman slowly pulls the old envelope marked in red out of her bag and looks up with a determined smile"
+     "motion": "The young woman slowly pulls the old envelope marked in red out of her bag and looks up with a determined smile",
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) slowly opening her postal bag and pulling out a single old envelope marked urgent in red, a determined small smile on her face"
     }
    ]
   },

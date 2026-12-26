@@ -1,54 +1,22 @@
 {
  "aakhri-chitthi": {
-  "3.1": {
-   "prompt": "Flashback, night in the 1980s on a dark mountain road, fog. Inside an old open army style jeep seen from the side: a middle-aged Indian postmaster with a moustache and a grey coat drives, both hands on the only steering wheel, eyes on the road. Beside him in the passenger seat sits a frightened young woman of twenty with a long braid, green salwar kameez and a cream shawl, a small cloth bundle in her lap, looking back over her shoulder. Far behind them on the hill glows a distant fire. Exactly two people, one steering wheel",
-   "refs": []
-  },
   "11.6": {
-   "prompt": "Bright morning in a small Himalayan village, stone houses, snow peaks behind. Meera has got off her old postal bicycle, which leans against a low stone wall, and has just handed over a letter. An old Indian villager with white hair, grey wool cap and brown waistcoat holds the open letter in both hands and weeps with joy; Meera stands beside him, one hand on his shoulder, and smiles warmly, her eyes moist. Exactly two people",
+   "prompt": "Bright morning in a small Himalayan village, stone houses, snow peaks behind. On the left Meera, bare head with one long black braid, khaki postal jacket, red woollen scarf, a brown leather mail bag over her shoulder, smiles warmly with moist eyes at the man beside her. On the right an old Indian villager, white hair and white moustache, grey woollen shawl over a cream kurta, holds one open letter in both hands, reads it and weeps with joy. Her old postal bicycle leans against a low stone wall. Exactly two people, different clothes",
    "refs": [
     "meera"
    ]
   },
-  "6.4": {
-   "prompt": "Night, the front yard of a small hill cottage lit by one old lantern. Mahendra, the powerful heavy-set politician of sixty-five with grey hair, moustache, white kurta and saffron scarf, is leaving, but has turned his head back over his shoulder towards the cottage: cold threatening eyes, a thin smile, one finger raised in warning. Behind him a dark steep mountain path. Exactly one person",
-   "refs": [
-    "mahendra"
-   ]
-  },
   "16.3": {
-   "prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids lies in a white hospital bed under a blanket, tired, a faint brave smile, and hugs an old rag doll with one torn arm. Exactly one hand, screen completely sharp",
-   "refs": [
-    "gudiya"
-   ]
-  },
-  "1.5": {
-   "prompt": "Evening at a small wooden tea stall on a misty mountain road, warm light of one hanging lamp, blue dusk behind. Exactly two people sit side by side on a wooden bench. On the left Meera, one long black braid, khaki postal jacket, red woollen scarf, holds one pale blue envelope in both hands and looks down at it. On the right the elderly man Harish, grey cap, round glasses, white beard, brown coat, leans towards her and stares at her envelope in shock, his mouth open. His own hands are empty, fingers spread open in the air, he has just dropped his tea. On the ground between his shoes one tea glass lies tipped over in spilled tea. Only one envelope in the whole picture",
-   "refs": [
-    "meera",
-    "harish"
-   ]
+   "prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids, in a light blue long-sleeved hospital gown closed at the neck, lies in a white hospital bed under a blanket up to her chest, pale and tired, open eyes, a faint brave smile. In her arm an old hand-sewn cloth doll in a red dress with one arm torn off. Exactly one hand, screen completely sharp",
+   "refs": []
   }
  },
  "malkin": {
-  "3.1": {
-   "prompt": "Morning in an old Udaipur market street. Ananya in a plain red saree hides behind a stone pillar at the left and watches with worry. Further down the street Raghu in his white shirt and black trousers walks away, seen from behind, the only man in white. A few other people far in the background. No rain",
-   "refs": [
-    "ananya",
-    "raghu"
-   ]
-  },
-  "3.2": {
-   "prompt": "Bright marble lobby of a five star hotel. Raghu in a plain white shirt walks in quietly, looking straight ahead. One doorman in a red uniform and turban stands beside the glass door and bows his head slightly, both arms at his sides. A hotel manager in a black suit hurries towards Raghu with folded hands. Exactly three people",
-   "refs": [
-    "raghu"
-   ]
-  },
   "5.1": {
-   "prompt": "A bare prison visiting room, grey walls, cold light. Raghu in his white shirt stands behind black iron bars. Ananya in a red saree stands in front of the bars, looks him straight in the eye, hurt and serious, lips closed, tears in her eyes, no smile. Exactly two people",
+   "prompt": "A bare prison visiting room, grey walls, cold light. A row of black iron bars runs down the middle of the picture and parts two people who face each other, both seen from the side from the waist up. On the left, behind the bars, one man: Raghu in his white shirt, his hands around two bars. On the right, in front of the bars, one woman: Ananya in a red saree, looks him straight in the eye, hurt and serious, lips closed, tears in her eyes. Nobody else, exactly one man and one woman",
    "refs": [
-    "ananya",
-    "raghu"
+    "raghu",
+    "ananya"
    ]
   },
   "5.6": {

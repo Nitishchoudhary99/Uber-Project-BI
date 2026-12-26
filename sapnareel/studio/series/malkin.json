@@ -215,16 +215,18 @@
    "scenes": [
     {
      "narration": "अनन्या ने सोचा, ये कार्ड चोरी का है। उसका पति चोर है? वो रात भर जागती रही, और सुबह चुपके से रघु के पीछे निकल पड़ी।",
-     "image_prompt": "the young woman in a dupatta hiding behind a pillar in a busy Udaipur street at morning, watching the man walk ahead",
+     "image_prompt": "Morning in an old Udaipur market street. Ananya in a plain red saree hides behind a stone pillar at the left and watches with worry. Further down the street Raghu in his white shirt and black trousers walks away, seen from behind, the only man in white. A few other people far in the background. No rain",
      "camera": "pan-right",
      "refs": [
-      "ananya"
+      "ananya",
+      "raghu"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the young woman in a dupatta hiding behind a pillar in a busy Udaipur street at morning, watching the man walk ahead"
     },
     {
      "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
-     "image_prompt": "The bright marble lobby of a five-star palace hotel. Raghav, in his plain white shirt, stands straight and calm, head up. Beside him an older hotel manager with grey hair, black suit and black shoes folds his hands in a namaste and bows his head to him with great respect; behind them at the glass door a doorman in a big red turban salutes. Three men in all, no woman",
+     "image_prompt": "Bright marble lobby of a five star hotel. Raghu in a plain white shirt walks in quietly, looking straight ahead. One doorman in a red uniform and turban stands beside the glass door and bows his head slightly, both arms at his sides. A hotel manager in a black suit hurries towards Raghu with folded hands. Exactly three people",
      "camera": "push-in",
      "refs": [
       "raghu"
