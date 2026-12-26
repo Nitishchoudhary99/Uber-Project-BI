@@ -219,7 +219,7 @@
    "scenes": [
     {
      "narration": "दरवाज़े पर मीरा खड़ी थी। वही मुस्कान, वही चोटी। उसकी आँखें भर आईं। 'तुम आ गए? मैं रोज़ बुलाती थी... रोज़।'",
-     "image_prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, one hand on the frame, her eyes full of tears, a small trembling smile of longing, black darkness behind her",
+     "image_prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, her long black hair in exactly one loose braid over her left shoulder, maroon shawl over a cream kurta, one hand on the door frame, her eyes wet, a small trembling smile of longing, black darkness behind her",
      "camera": "push-in",
      "refs": [
       "meera"
@@ -408,7 +408,7 @@
     },
     {
      "narration": "चाबियाँ कमला देवी ने मीरा को दी थीं। चाय मीरा के लिए आती थी। डॉक्टर सेन मीरा को देखने आए थे। और विक्रम हर बार वहीं खड़ा रहा... बस वही सुनता रहा, जो वो सुनना चाहता था।",
-     "image_prompt": "Dusk, the open wooden front door of an old hill house, a lantern above it. In front, close to us, Kamla gives a ring of old iron keys to Meera, their two faces turned to each other. Far behind the two women, deep inside the dark doorway, Vikram stands alone in the shadow, small and dim, and looks at them sadly; nobody notices him. Three people in all: Kamla on the left, Meera on the right, Vikram behind in the middle",
+     "image_prompt": "Dusk, the open wooden front door of an old hill house, a lantern above it. Kamla in her grey shawl at the left puts a ring of old iron keys into the hand of Meera at the right, who wears a cream kurta and a maroon shawl, one braid. Vikram in his brown wool sweater over a checked shirt stands a step behind Meera and watches the keys, forgotten by both women. Exactly three people",
      "camera": "tilt-up",
      "refs": [
       "kamla",
@@ -446,7 +446,7 @@
     },
     {
      "narration": "'माफ़ करना, मीरा। उस रात के लिए भी, और इस पूरे साल के लिए भी। अब जी लो... हम दोनों के हिस्से का भी।'",
-     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, dawn light in the small window. Vikram, glowing faintly pale like moonlight, kneels before Meera and holds her face in his hands, begging her forgiveness; Meera, sitting, cries with closed eyes. Exactly two people",
+     "image_prompt": "The attic room in the grey light before dawn. Vikram and Meera sit facing each other on the wooden floor. Vikram holds both of Meera's hands in his hands, his head bowed, asking for forgiveness; Meera looks at him with wet eyes, her long hair in one braid, maroon shawl over a cream kurta. Nobody touches a face. Exactly two people",
      "camera": "still",
      "refs": [
       "vikram",
@@ -489,11 +489,12 @@
     },
     {
      "narration": "मीरा बरामदे में बैठी थी, पीहू का पीला स्वेटर गोद में लिए। आज वो रोई नहीं। कुछ लोग जाते नहीं... बस ऊपर वाले कमरे से उतरकर, दिल में रहने लगते हैं।",
-     "image_prompt": "Meera smiling peacefully on the sunny porch holding the yellow cardigan, valley of mist behind",
+     "image_prompt": "Soft morning sun on the wooden verandah of an old hill house. Meera sits on a low wooden chair, her long hair in exactly one loose braid, maroon shawl over a cream kurta. A child's small yellow knitted cardigan with brown buttons lies in her lap, both her hands rest on it. A quiet, peaceful, slightly sad smile, dry eyes, looking at the hills. Exactly one person",
      "camera": "pull-out",
      "refs": [
       "meera"
-     ]
+     ],
+     "image_prompt_first": "Meera smiling peacefully on the sunny porch holding the yellow cardigan, valley of mist behind"
     }
    ],
    "music": "peaceful farewell film score, soft piano and strings, hopeful and sad, sunrise, gentle flute, slow, no drums"
