@@ -74,6 +74,10 @@ def load_ears():
     from transformers import pipeline
     asr = pipeline("automatic-speech-recognition", model="openai/whisper-large-v3-turbo", device=DEV,
                    dtype=torch.float16 if DEV == "cuda" else torch.float32)
+    if HALF:  # as on a graphics card: the same verdicts, to the last digit, on six scenes (a gibberish one among them), in half the time
+        asr.model.to(torch.bfloat16)
+        listen = asr.model.generate
+        asr.model.generate = lambda *a, **k: listen(*a, **{n: v.to(torch.bfloat16) if torch.is_tensor(v) and v.is_floating_point() else v for n, v in k.items()})
     # The story is written in Devanagari, so the listener writes in it too: "content" against कंटेंट counted as half a line wrong.
     latin = [i for i in range(asr.tokenizer.vocab_size) if re.search("[A-Za-z]", asr.tokenizer.decode([i]))]
     asr.hindi_only = list(asr.model.generation_config.suppress_tokens or []) + latin
