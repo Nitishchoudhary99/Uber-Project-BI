@@ -36,7 +36,7 @@ if (!USER || !TOKEN || !cmd) {
 async function patient(url, options) {
   for (let i = 0; ; i++) {
     const res = await fetch(url, options);
-    if (res.status !== 429 || i === (cmd === "status" ? 0 : 4)) return res; // a status question can wait for the next round
+    if (res.status !== 429 || i === (cmd === "status" || url.startsWith(API) ? 0 : 4)) return res; // a question to the API can wait for the next round, a file cannot
     await new Promise((r) => setTimeout(r, (Math.min(120, Number(res.headers.get("retry-after")) || 30) + 2) * 1000));
   }
 }
