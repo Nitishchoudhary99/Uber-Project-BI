@@ -1,1 +1,52 @@
-{}
+{
+ "raat-gyarah-baje": {
+  "2.5": {
+   "prompt": "A busy old Lucknow street on a bright sunny morning, clear blue sky, warm daylight, no street lamps lit, no rain. Exactly two main people. In front, close to us and seen from the side, Naina in a mustard yellow dupatta sits behind the open window of a small cafe and looks out across the road. Beyond her, on the other side of the street in full daylight, Ishaan in his denim jacket stands at the kerb between passing cycle rickshaws and looks back at her, surprised. Both faces clear and sharp",
+   "refs": [
+    "naina",
+    "ishaan"
+   ]
+  }
+ },
+ "kali-gufa": {
+  "2.1": {
+   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. Outside a stone house in a misty mountain village just after sunrise, dew on the grass. Exactly one person. Gauri kneels on the wet brown earth under her wooden window and looks down at a line of small bare footprints in the mud, which lead away towards the deodar forest. Her face clear and sharp, worried",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "4.5": {
+   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. A village path in front of a big old stone house in the hills, morning mist between the deodar trees. Exactly three people. Gajendra walks away to the left and holds little Munni by the hand; Munni, a small girl half his size, turns her head back and looks with frightened eyes at Gauri, who stands on the right and stretches out one hand towards her. All faces clear and sharp",
+   "refs": [
+    "gajendra",
+    "munni",
+    "gauri"
+   ]
+  },
+  "7.2": {
+   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. A dusty mountain road at the edge of a small stone village, green deodar slopes, dust in the air behind a row of three black SUVs with their headlights off. Exactly one person in front: Devendra has just stepped out of the first black car, one hand still on its open door, in a white kurta and a black puffer jacket, a thick gold chain around his neck, a sly smile. His face clear and sharp",
+   "refs": [
+    "devendra"
+   ]
+  },
+  "8.1": {
+   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. Outside an old forest guard's wooden hut, deodar trees and pale morning mist behind. Exactly two people. Gauri on the left holds up a sheet of paper with a child's crayon drawing of a black stone with two golden eyes; Hari kaka on the right, his wooden staff in one hand, stares at the drawing in fear. Both faces clear and sharp",
+   "refs": [
+    "gauri",
+    "rehmat"
+   ]
+  },
+  "8.6": {
+   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. The mouth of a dark rock cave on a hillside, early morning. In front Hari kaka sits upright on a flat stone, stiff and motionless, his open eyes staring ahead, white frost on his eyebrows, stubble and cap, his face pale. Behind him, some steps away, four villagers in shawls stand in the daylight and look at him in shock. His face clear and sharp",
+   "refs": [
+    "rehmat"
+   ]
+  },
+  "17.3": {
+   "prompt": "First light of the morning over a small stone hill temple, a pale pink and gold sky, no moon, soft mist. Sharda, the ghost woman, rises in the air above the temple roof in a soft silver glow, her bare feet off the ground, long loose hair, broken iron chains falling from her two wrists. Below, a small crowd of villagers seen from behind looks up in silence. Her face clear and sharp, sad and gentle",
+   "refs": [
+    "sharda"
+   ]
+  }
+ }
+}
