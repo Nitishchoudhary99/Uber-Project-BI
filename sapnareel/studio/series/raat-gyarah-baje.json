@@ -144,14 +144,15 @@
    "scenes": [
     {
      "narration": "ईशान उस बंद मकान तक पहुँचा। जंग लगा ताला, धूल भरी सीढ़ियाँ। पर ऊपर की एक खिड़की पर किसी ने बड़ा सा चाँद पेंट किया था।",
-     "image_prompt": "an old shut Lucknow house in a narrow lane at dusk, a man looking up at an upstairs window with a big painted moon, warm street lamp",
+     "image_prompt": "Dusk in a narrow old Lucknow lane. Ishaan seen from behind and a little from the side at the bottom of the picture looks up at an old locked house. On the closed glass of one upstairs window somebody has painted a big pale yellow full moon. All windows and doors are shut, a rusty padlock on the front door, nobody inside, no other person. One street lamp, everything sharp",
      "camera": "tilt-up",
      "refs": [
       "ishaan"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "an old shut Lucknow house in a narrow lane at dusk, a man looking up at an upstairs window with a big painted moon, warm street lamp"
     },
     {
      "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' ईशान का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
@@ -780,16 +781,17 @@
     },
     {
      "narration": "राजीव राय स्टेशन आए, फूलों और कैमरों के साथ। ईशान से बड़े प्यार से हाथ मिलाया। 'तुम्हारी आवाज़ में जादू है, बेटा। मैं तुम्हें पूरे देश की आवाज़ बनाऊँगा।'",
-     "image_prompt": "a silver-haired man warmly shaking the hero's hand in a radio station lobby, cameras flashing",
+     "image_prompt": "Bright morning in a radio studio, daylight in the big window, blue sky, no rain. Exactly two people. On the left Rajeev Rai, silver hair, golden glasses, black bandhgala, smiles warmly and shakes hands with Ishaan. On the right Ishaan in his denim jacket, one pair of headphones around his neck, smiles back politely. On the desk behind them stands a bouquet of flowers",
      "camera": "push-in",
      "refs": [
       "rai",
       "ishaan"
-     ]
+     ],
+     "image_prompt_first": "a silver-haired man warmly shaking the hero's hand in a radio station lobby, cameras flashing"
     },
     {
      "narration": "उसी वक़्त माँ टिफ़िन लेकर अंदर आईं। राय पर नज़र पड़ी, और स्टील का डिब्बा उनके हाथ से छूटकर फ़र्श पर लुढ़क गया। दाल पूरे फ़र्श पर फैल गई।",
-     "image_prompt": "The bright lobby of a radio station. Exactly one person clearly seen. Sudha, in a soft cotton saree, stands frozen with shock, both hands empty and trembling in the air; on the shiny floor at her feet lies a fallen steel tiffin box, its lid rolled away, yellow dal spilled over the tiles",
+     "image_prompt": "Bright morning in the lobby of a radio station, sunlight. An old Indian woman of 60, grey hair in a bun, thin metal glasses on her nose, her neck and chest bare of any jewellery or chain, in a plain cream cotton saree with a plain cream blouse, stands frozen in shock, both arms hang down, mouth open, and stares past us. On the tiled floor at her feet lies an open round steel lunch box on its side, yellow lentil soup spilled around it. Exactly one woman, nobody else",
      "camera": "push-in",
      "refs": [
       "maa"
@@ -799,7 +801,7 @@
     },
     {
      "narration": "राय मुस्कुराए, बहुत धीरे। 'सुधा जी। तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ ने कोई जवाब नहीं दिया। बस मुड़ीं, और लगभग भागती हुई बाहर चली गईं।",
-     "image_prompt": "Evening in the lobby of a radio station. In front Sudha in her cotton saree hurries away towards us, frightened, tears in her eyes, one hand holds the end of her saree. Behind her Rajeev Rai in his black bandhgala stands still with folded hands behind his back and looks after her with a thin cold smile. A steel tiffin box lies on the floor. Exactly two people",
+     "image_prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, hurries away towards the viewer, pale, in tears. Behind her stands Rajeev Rai in his black bandhgala, hands behind his back, and smiles coldly after her. A spilled steel lunch box lies on the floor between them",
      "camera": "push-in",
      "refs": [
       "maa",
@@ -810,12 +812,13 @@
     },
     {
      "narration": "घर पर ईशान ने माँ के कंधे पकड़ लिए। 'माँ, कुणाल की आख़िरी चिट्ठी में इन्हीं का नाम था। कौन हैं ये? सच बताओ।'",
-     "image_prompt": "a son holding his mother's shoulders in a dim living room, pleading",
+     "image_prompt": "Evening in a small warm living room, one table lamp, a sofa. Exactly two people stand face to face, seen from the side. On the left Ishaan in his denim jacket, urgent and worried, lays his right hand on his mother's shoulder and asks her, his left arm hangs down. On the right his mother Sudha, grey hair in a bun, thin glasses, in a plain cream cotton saree, looks down and away, afraid to answer",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "maa"
-     ]
+     ],
+     "image_prompt_first": "a son holding his mother's shoulders in a dim living room, pleading"
     },
     {
      "narration": "माँ बहुत देर चुप रहीं। फिर अलमारी से एक पुराना एल्बम निकाला। एक पीली तस्वीर। जवान सुधा, और उनके कंधे पर हाथ रखे, जवान राजीव।",
@@ -827,13 +830,14 @@
     },
     {
      "narration": "माँ की आवाज़ बस एक फुसफुसाहट थी। 'ये तेरे पिता हैं, ईशान। जिन्होंने तुझे पैदा होने से पहले छोड़ दिया था। और जिनसे मैं तीस साल से छुपती रही।'",
-     "image_prompt": "the hero frozen in shock, his mother crying, the photograph between them",
+     "image_prompt": "Evening in a small warm living room, one table lamp, a sofa. Exactly two people sit side by side. His mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, with an old open photo album on her lap, looks down and whispers, tears on her cheeks. Beside her Ishaan in his denim jacket stares at her, shattered, wet eyes",
      "camera": "push-in",
      "refs": [
-      "ishaan",
-      "maa"
+      "maa",
+      "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the hero frozen in shock, his mother crying, the photograph between them"
     }
    ]
   },

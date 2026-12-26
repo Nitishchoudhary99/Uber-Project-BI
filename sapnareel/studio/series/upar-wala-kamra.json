@@ -96,14 +96,15 @@
     },
     {
      "narration": "विक्रम समझता था। उस रात गाड़ी वही चला रहा था। और उस रात के बाद से, कमला देवी ने उससे सीधे एक शब्द नहीं कहा था।",
-     "image_prompt": "Vikram alone at a rain-streaked window, looking out at fog, a framed family photo face-down on the sill",
+     "image_prompt": "Vikram stands alone at a rain-streaked window and looks out at the fog with guilt in his face. On the window sill beside him stands a small wooden frame with a photograph of one smiling woman with a long braid. Cold grey daylight. Exactly one person in the room",
      "camera": "push-in",
      "refs": [
       "vikram"
      ],
      "fx": [
       "rain"
-     ]
+     ],
+     "image_prompt_first": "Vikram alone at a rain-streaked window, looking out at fog, a framed family photo face-down on the sill"
     },
     {
      "narration": "रात को खाना खाते हुए पीहू अचानक छत की ओर देखकर मुस्कुराई। 'पापा, ऊपर मम्मा गा रही हैं।'",

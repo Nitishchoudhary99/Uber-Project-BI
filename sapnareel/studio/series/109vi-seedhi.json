@@ -885,7 +885,7 @@
     },
     {
      "narration": "मुख्य दरवाज़े पर एक भारी, ज़ंग लगा ताला था, और उस पर सिंदूर से कुछ लिखा था — 'मत खोलना'। आरव ने पत्थर से ताला तोड़ दिया।",
-     "image_prompt": "A massive old wooden haveli door with iron studs and a big rusty lock smeared with red vermilion, Aarav raising a stone to smash it",
+     "image_prompt": "A massive old wooden haveli door with iron studs and a big rusty lock smeared with red vermilion, Aarav raising a stone to smash it. Handwritten in Hindi: \"मत खोलना\"",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -893,7 +893,7 @@
      "fx": [
       "dust"
      ],
-     "qc_ok": true
+     "image_prompt_first": "A massive old wooden haveli door with iron studs and a big rusty lock smeared with red vermilion, Aarav raising a stone to smash it"
     },
     {
      "narration": "अंदर सवा सौ साल की धूल थी। टूटे झूमर, फटे परदे, और दीवारों पर उल्टे लटके चमगादड़। हवा में किसी पुराने इत्र की महक थी।",
@@ -1024,23 +1024,27 @@
     },
     {
      "narration": "डायरी के पन्ने पीले और भुरभुरे थे। लिखावट ठाकुर जसवंत की थी — गहरी स्याही में, कड़ी और घमंडी।",
-     "image_prompt": "Close-up of yellowed brittle diary pages with old handwriting in dark ink, a candle beside, hands turning a page",
+     "image_prompt": "Close-up of yellowed brittle diary pages with old handwriting in dark ink, a candle beside, hands turning a page. Handwritten in Hindi: \"रुक्मणी आज फिर बावड़ी पर गई। मैंने रोका नहीं। उसे लगता है, मैं कुछ नहीं जानता। पर ठाकुर की आँख से कुछ नहीं छुपता।\"",
      "camera": "pan-right",
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Close-up of yellowed brittle diary pages with old handwriting in dark ink, a candle beside, hands turning a page",
+     "refs": []
     },
     {
      "narration": "रिया पन्ने पलटती गई। हर पन्ने पर एक ही नाम था। रुक्मणी। रुक्मणी। रुक्मणी। जैसे कोई पागलपन।",
-     "image_prompt": "Old diary pages filled with the same word written again and again obsessively in old ink, smudges, candlelight",
+     "image_prompt": "Old diary pages filled with the same word written again and again obsessively in old ink, smudges, candlelight. Handwritten in Hindi: \"रुक्मणी  रुक्मणी रुक्मणी रुक्मणी रुक्मणी  रुक्मणी रुक्मणी रुक्मणी रुक्मणी  रुक्मणी रुक्मणी रुक्मणी रुक्मणी  रुक्मणी\"",
      "camera": "zoom-in",
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Old diary pages filled with the same word written again and again obsessively in old ink, smudges, candlelight",
+     "refs": []
     },
     {
      "narration": "आख़िरी पन्ना बाक़ी सबसे अलग था। वो स्याही से नहीं, सूखे ख़ून से लिखा था — 'मैंने उसे एक सौ नौवीं सीढ़ी में चुनवा दिया।'",
-     "image_prompt": "The last page of an old diary with a single line written in dried dark red blood, Riya's horrified face behind it, a candle flame bending",
+     "image_prompt": "The last page of an old diary with a single line written in dried dark red blood, Riya's horrified face behind it, a candle flame bending. Handwritten in Hindi: \"मैंने उसे एक सौ नौवीं सीढ़ी में चुनवा दिया।\"",
      "camera": "zoom-in",
      "refs": [
       "riya"
@@ -1048,7 +1052,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "The candle flame bends as if breathed on, the page trembles"
+     "motion": "The candle flame bends as if breathed on, the page trembles",
+     "image_prompt_first": "The last page of an old diary with a single line written in dried dark red blood, Riya's horrified face behind it, a candle flame bending"
     }
    ]
   },

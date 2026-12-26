@@ -1,54 +1,8 @@
 {
- "raat-gyarah-baje": {
-  "2.1": {
-   "prompt": "Dusk in a narrow old Lucknow lane. Ishaan seen from behind and a little from the side at the bottom of the picture looks up at an old locked house. On the closed glass of one upstairs window somebody has painted a big pale yellow full moon. All windows and doors are shut, a rusty padlock on the front door, nobody inside, no other person. One street lamp, everything sharp",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "10.3": {
-   "prompt": "Bright morning in the lobby of a radio station, sunlight. An old Indian woman of 60, grey hair in a bun, thin metal glasses on her nose, her neck and chest bare of any jewellery or chain, in a plain cream cotton saree with a plain cream blouse, stands frozen in shock, both arms hang down, mouth open, and stares past us. On the tiled floor at her feet lies an open round steel lunch box on its side, yellow lentil soup spilled around it. Exactly one woman, nobody else",
-   "refs": [
-    "maa"
-   ]
-  },
-  "10.4": {
-   "prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, hurries away towards the viewer, pale, in tears. Behind her stands Rajeev Rai in his black bandhgala, hands behind his back, and smiles coldly after her. A spilled steel lunch box lies on the floor between them",
-   "refs": [
-    "maa",
-    "rai"
-   ]
-  },
-  "10.5": {
-   "prompt": "Evening in a small warm living room, one table lamp, a sofa. Exactly two people stand face to face, seen from the side. On the left Ishaan in his denim jacket, urgent and worried, lays his right hand on his mother's shoulder and asks her, his left arm hangs down. On the right his mother Sudha, grey hair in a bun, thin glasses, in a plain cream cotton saree, looks down and away, afraid to answer",
-   "refs": [
-    "ishaan",
-    "maa"
-   ]
-  },
-  "10.7": {
-   "prompt": "Evening in a small warm living room, one table lamp, a sofa. Exactly two people sit side by side. His mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, with an old open photo album on her lap, looks down and whispers, tears on her cheeks. Beside her Ishaan in his denim jacket stares at her, shattered, wet eyes",
-   "refs": [
-    "maa",
-    "ishaan"
-   ]
-  }
- },
- "kali-gufa": {
-  "2.3": {
-   "prompt": "Night in the dim stone corridor of an old village school. Old forest guard Hari kaka in his woollen cap and khaki coat holds an open old register in both hands and stares at the page, his face pale with fear. Gauri stands beside him in her maroon kurta and grey shawl and watches him. One closed glass lantern stands on a wooden bench in front of them and lights them from below. Exactly two people",
-   "refs": [
-    "rehmat",
-    "gauri"
-   ]
-  }
- },
  "aakhri-chitthi": {
   "3.1": {
    "prompt": "Flashback, night in the 1980s on a dark mountain road, fog. Inside an old open army style jeep seen from the side: a middle-aged Indian postmaster with a moustache and a grey coat drives, both hands on the only steering wheel, eyes on the road. Beside him in the passenger seat sits a frightened young woman of twenty with a long braid, green salwar kameez and a cream shawl, a small cloth bundle in her lap, looking back over her shoulder. Far behind them on the hill glows a distant fire. Exactly two people, one steering wheel",
-   "refs": [
-    "young_shanti"
-   ]
+   "refs": []
   },
   "11.6": {
    "prompt": "Bright morning in a small Himalayan village, stone houses, snow peaks behind. Meera has got off her old postal bicycle, which leans against a low stone wall, and has just handed over a letter. An old Indian villager with white hair, grey wool cap and brown waistcoat holds the open letter in both hands and weeps with joy; Meera stands beside him, one hand on his shoulder, and smiles warmly, her eyes moist. Exactly two people",
@@ -62,36 +16,21 @@
     "mahendra"
    ]
   },
-  "2.2": {
-   "prompt": "Soft morning light. A young woman's hand holds up one old black and white photograph, burnt along one edge, above grey ashes and broken bricks. The photograph shows exactly two people and nobody else: one young Indian man and one young Indian woman with a long braid, standing side by side on an old iron bridge, laughing. The hand and the photograph are completely sharp",
-   "refs": []
-  },
-  "2.8": {
-   "prompt": "Warm lamp light at night. Very close view of the lower half of an old diary page, yellowed paper with rows of faded blue handwriting too small to read. Under the last row three short words are written by hand in bright red ink, underlined once. The tip of a young woman's finger rests on the paper just beside the red words. No stains, no drops, paper and finger completely sharp",
-   "refs": []
-  },
   "16.3": {
    "prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids lies in a white hospital bed under a blanket, tired, a faint brave smile, and hugs an old rag doll with one torn arm. Exactly one hand, screen completely sharp",
    "refs": [
     "gudiya"
    ]
+  },
+  "1.5": {
+   "prompt": "Evening at a small wooden tea stall on a misty mountain road, warm light of one hanging lamp, blue dusk behind. Exactly two people sit side by side on a wooden bench. On the left Meera, one long black braid, khaki postal jacket, red woollen scarf, holds one pale blue envelope in both hands and looks down at it. On the right the elderly man Harish, grey cap, round glasses, white beard, brown coat, stares at the envelope in shock, his mouth open. On the ground at his feet a small tea glass lies broken in spilled tea. No bicycle",
+   "refs": [
+    "meera",
+    "harish"
+   ]
   }
  },
  "malkin": {
-  "2.3": {
-   "prompt": "Heavy monsoon rain on the open roof terrace of a haveli at dusk. Ananya has slipped on the wet floor and leans backwards, Raghu in his white shirt has caught her with one arm behind her shoulders and holds her hand with his other hand. Both are fully dressed and wet from the rain, they look at each other, surprised and silent. Clothes hang on a washing line behind them. Exactly two people, his hands have the same skin colour as his face",
-   "refs": [
-    "ananya",
-    "raghu"
-   ]
-  },
-  "2.5": {
-   "prompt": "Daylight in a haveli courtyard, a party. Samar in a white designer suit stands at the left with his arm stretched out and an empty glass in his hand; the water he has just thrown splashes against the face and wet white shirt of Raghu, who stands an arm's length away at the right, calm, eyes closed. The glass is far from Raghu's face. A few guests stare in the background",
-   "refs": [
-    "samar",
-    "raghu"
-   ]
-  },
   "3.1": {
    "prompt": "Morning in an old Udaipur market street. Ananya in a plain red saree hides behind a stone pillar at the left and watches with worry. Further down the street Raghu in his white shirt and black trousers walks away, seen from behind, the only man in white. A few other people far in the background. No rain",
    "refs": [
@@ -126,43 +65,26 @@
     "vikram"
    ]
   },
-  "16.2": {
-   "prompt": "Misty morning on the stone steps of a lake, thin smoke of a burnt-down pyre behind. Exactly two people, both in plain white. Vikram, silver hair and moustache, sits broken at the feet of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, looks up at her with folded hands and tears. She stands and looks down at him, deeply hurt",
-   "refs": [
-    "vikram"
-   ]
-  },
-  "16.4": {
-   "prompt": "Night in an empty bedroom of a haveli, dark window, one small table lamp, no rain. Exactly one person: Ananya in a red saree stands at a writing desk and picks up an unfinished handwritten letter, her other hand at her mouth. On the desk lie a pen and the framed photo of a man in a white suit",
-   "refs": [
-    "ananya"
-   ]
-  },
-  "16.6": {
-   "prompt": "Night in a bedroom, one lamp, dark window, no rain. Exactly two people. Raghav in a white shirt has just been shaken awake and sits upright in bed, wide awake, alarmed. Ananya in a red saree kneels beside him on the edge of the bed, holds him by the arm with one hand and a letter in the other, breathless, urgent",
-   "refs": [
-    "raghu",
-    "ananya"
-   ]
-  },
-  "16.7": {
-   "prompt": "Night outside the iron gate of a haveli, almost everything black. Close view of one man's right fist that holds a closed metal lighter upright, one single small calm flame stands straight on top of the lighter, clear of his fingers. The flame lights the back of the hand, where two dark tattooed capital letters stand: SM. Behind it, in the shadow, only the lower half of the man's face with a cigarette between his lips. No second hand",
-   "refs": []
-  },
   "20.1": {
    "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no rain, no daylight, behind the open archway only darkness. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, walks slowly towards us with a brown paper file full of documents in his hand, his face serious and hurt",
    "refs": [
     "samar"
    ]
-  }
- },
- "upar-wala-kamra": {
-  "1.3": {
-   "prompt": "Vikram stands alone at a rain-streaked window and looks out at the fog with guilt in his face. On the window sill beside him stands a small wooden frame with a photograph of one smiling woman with a long braid. Cold grey daylight. Exactly one person in the room",
+  },
+  "16.3": {
+   "prompt": "Misty morning on the stone steps of a lake, thin smoke rises between two people. Exactly two people, both in plain clean white clothes without any stains. On the left Vikram, silver hair and moustache, his face clean, his eyes wet. On the right Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery. She holds both his hands and looks at him, full of pain and forgiveness",
    "refs": [
     "vikram"
    ]
   },
+  "16.5": {
+   "prompt": "Night, one lamp. Close-up from above over Ananya's shoulder: in her two hands with red bangles lies one handwritten letter, thin blue unreadable lines; a tear has just fallen on it and the ink runs into a round blue stain. Her face in profile above it, eyes full of tears, lips pressed together, no smile. Exactly one person. Handwritten in Hindi: \"अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।\"",
+   "refs": [
+    "ananya"
+   ]
+  }
+ },
+ "upar-wala-kamra": {
   "3.1": {
    "prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, her long black hair in exactly one loose braid over her left shoulder, maroon shawl over a cream kurta, one hand on the door frame, her eyes wet, a small trembling smile of longing, black darkness behind her",
    "refs": [
@@ -233,10 +155,10 @@
    ]
   },
   "2.7": {
-   "prompt": "Night at the edge of black water in an ancient stepwell, hard torch light. Kabir with beard and glasses has slipped on the wet stone steps and cries out, a pale wet hand coming out of the water holds his ankle. Aarav in his black hooded sweatshirt grabs Kabir under the arms from above and pulls him up. Water splashes. Exactly two people and the one hand from the water",
+   "prompt": "Night at the edge of black water in an ancient stepwell, hard torch light. Exactly two people. Kabir with full beard, round glasses and maroon checked shirt lies on the wet stone steps, his legs in the black water, cries out in terror and looks back at the water. Above him Aarav in his black hooded sweatshirt leans down and pulls him up by one arm with both hands. Around Kabir's ankle in the water a pale grey hand grips tight. Water splashes",
    "refs": [
-    "aarav",
-    "kabir"
+    "kabir",
+    "aarav"
    ]
   },
   "2.8": {
@@ -266,6 +188,26 @@
   },
   "13.6": {
    "prompt": "1897, early morning fog in an old stone stepwell. On the wet stone steps just above dark green water lies one dead man in a rich golden silk coat and orange sash, straight on his stomach along one step, face turned away, both arms and both legs simply stretched out. Four villagers in white turbans and dhotis stand higher up on the steps and look down in horror. Whole body natural and complete",
+   "refs": []
+  }
+ },
+ "kali-gufa": {
+  "2.6": {
+   "prompt": "Cold blue early morning in a small old village classroom. Seen straight from the front: one large old blackboard in a wooden frame hangs on the wall and fills the upper half of the picture, the board is completely empty and dark, no writing, no chalk, no hand prints. On the narrow wooden ledge under it lies one dry deodar twig. At the right edge of the picture Gauri in her maroon kurta and grey shawl stands in front of the wall, seen from the side, one hand over her mouth, stares at the board in shock. Exactly one person",
+   "refs": [
+    "gauri"
+   ]
+  }
+ },
+ "raat-gyarah-baje": {
+  "2.2": {
+   "prompt": "Dusk in a narrow old lane. Seen straight from the front: the smooth pale plaster wall of an old house, completely empty and clean, no writing, no drawing, no cracks, above it the lower edge of a closed window. At the left edge of the picture Ishaan in his denim jacket stands beside the wall, seen from the side, one hand flat on the plaster, stares at the empty middle of the wall, eyes wide, deeply moved. Warm light of one street lamp on the wall. Exactly one person",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "9.7": {
+   "prompt": "Night in a bare prison cell, a hard beam of torch light falls from the left. Close view from above: one sheet of white writing paper with a fold down its middle lies flat on a thin grey prison pillow and fills the middle of the picture. The paper is completely empty, no writing, no letters, no lines. Around it dark grey blanket and the shadow of iron bars. Nobody, no hands, no torch in the picture. Paper completely sharp",
    "refs": []
   }
  }

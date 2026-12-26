@@ -162,17 +162,18 @@
     },
     {
      "narration": "उस शाम ज़ोर की बारिश हुई। अनन्या छत पर कपड़े उतारने गई, और फिसल गई। रघु ने उसे थाम लिया। बारिश में भीगी दो साँसें, बस एक पल को रुक गईं।",
-     "image_prompt": "heavy monsoon rain on a haveli rooftop at dusk, the man catching the young woman in his arms as she slips, both drenched, faces very close, intense eye contact",
+     "image_prompt": "Heavy monsoon rain at dusk on the open roof terrace of a haveli, washing on a line behind. Close view from the waist up of exactly two people, both fully dressed and wet from the rain. Raghu in his white shirt has just caught Ananya in her red saree and pink blouse as she slipped: she leans back against his arm, his arm is around her shoulders, one of her hands holds on to his collar. They look into each other's eyes, surprised and silent",
      "camera": "push-in",
      "refs": [
-      "ananya",
-      "raghu"
+      "raghu",
+      "ananya"
      ],
      "mood": "pyaar",
      "motion": "Heavy rain pours as the man holds the woman close after catching her, both breathing slowly, their faces inches apart, rain drops running down their faces",
      "fx": [
       "rain"
-     ]
+     ],
+     "image_prompt_first": "heavy monsoon rain on a haveli rooftop at dusk, the man catching the young woman in his arms as she slips, both drenched, faces very close, intense eye contact"
     },
     {
      "narration": "अनन्या ने नज़रें फेर लीं। पर उस रात, पहली बार, उसने दरवाज़ा बंद नहीं किया।",
@@ -185,13 +186,14 @@
     },
     {
      "narration": "अगले दिन समर आया। सबके सामने रघु के मुँह पर पानी फेंका। बोला, नौकर की औक़ात नौकर जैसी। रघु ने बस चेहरा पोंछा, और हल्का सा मुस्कुरा दिया।",
-     "image_prompt": "a rich arrogant young man in a white designer suit throwing a glass of water on the calm man's face in a luxurious garden party, guests laughing",
+     "image_prompt": "Daylight in a haveli courtyard, a party. Samar in a white designer suit stands at the left with his arm stretched out and an empty glass in his hand; the water he has just thrown splashes against the face and wet white shirt of Raghu, who stands an arm's length away at the right, calm, eyes closed. The glass is far from Raghu's face. A few guests stare in the background",
      "camera": "push-in",
      "refs": [
       "samar",
       "raghu"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a rich arrogant young man in a white designer suit throwing a glass of water on the calm man's face in a luxurious garden party, guests laughing"
     },
     {
      "narration": "रात को अनन्या ने रघु की कमीज़ धोने को उठाई। जेब से एक काला कार्ड गिरा। उस पर सुनहरे अक्षरों में लिखा था, सिंघानिया ग्रुप, चेयरमैन।",
@@ -507,7 +509,7 @@
     },
     {
      "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
-     "image_prompt": "A bare grey prison cell, iron bars, a cold bulb, nobody inside, the door open. On the wall a big angry smear of dark red lipstick in the shape of a bridal mehndi hand, no letters; on the floor below a broken hand mirror and a crushed lipstick",
+     "image_prompt": "A bare grey prison cell, iron bars, a cold bulb, nobody inside, the door open. On the wall a big angry smear of dark red lipstick in the shape of a bridal mehndi hand, no letters; on the floor below a broken hand mirror and a crushed lipstick. Handwritten in Hindi: \"मेहँदी का रंग इस बार ख़ून से गहरा होगा\"",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1191,7 +1193,7 @@
     },
     {
      "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
-     "image_prompt": "An old man kneeling before an old white-haired woman, both crying, white cremation clothes. The man should have silver hair and a moustache, and be wearing a cream silk kurta, matching the reference photo of Vikram Malhotra. Ensure the man has a clear moustache.",
+     "image_prompt": "Misty morning on the stone steps of a lake, thin smoke of a burnt-down pyre behind. Exactly two people, both in plain white. Vikram, silver hair and moustache, sits broken at the feet of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, looks up at her with folded hands and tears. She stands and looks down at him, deeply hurt",
      "camera": "push-in",
      "refs": [
       "vikram"
@@ -1211,13 +1213,13 @@
     },
     {
      "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के ख़ाली कमरे में गई। मेज़ पर एक अधूरी चिट्ठी थी। बहन के नाम।",
-     "image_prompt": "a young woman reading an unfinished handwritten letter by a lamp in an empty room",
+     "image_prompt": "Night in an empty bedroom of a haveli, dark window, one small table lamp, no rain. Exactly one person: Ananya in a red saree stands at a writing desk and picks up an unfinished handwritten letter, her other hand at her mouth. On the desk lie a pen and the framed photo of a man in a white suit",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "a young woman reading an unfinished handwritten letter by a lamp in an empty room"
     },
     {
      "narration": "'अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।' स्याही पर एक आँसू गिरा, और शब्द धुँधले हो गए।",
@@ -1231,23 +1233,22 @@
     },
     {
      "narration": "अनन्या दौड़ी। राघव को झकझोरा। 'राघव! पुलिस ने जो लाश निकाली थी, उसका चेहरा पहचान में आया था?' राघव उठ बैठा। 'नहीं।'",
-     "image_prompt": "A vertical Indian film scene showing a woman waking her husband at night, holding a letter, with clear alarm in her eyes. Ensure the woman's facial expression shows visible concern and alarm.",
+     "image_prompt": "Night in a bedroom, one lamp, dark window, no rain. Exactly two people. Raghav in a white shirt has just been shaken awake and sits upright in bed, wide awake, alarmed. Ananya in a red saree kneels beside him on the edge of the bed, holds him by the arm with one hand and a letter in the other, breathless, urgent",
      "camera": "push-in",
      "refs": [
-      "ananya",
-      "raghu"
+      "raghu",
+      "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes",
-     "qc_ok": true
+     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes"
     },
     {
      "narration": "उसी पल, हवेली के गेट के बाहर, अँधेरे में, किसी ने सिगरेट सुलगाई। लाइटर की लौ में उसके हाथ पर गुदे दो अक्षर चमके, एस और एम।",
-     "image_prompt": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting",
+     "image_prompt": "Night outside the iron gate of a haveli, almost everything black. Close view of one man's right fist that holds a closed metal lighter upright, one single small calm flame stands straight on top of the lighter, clear of his fingers. The flame lights the back of the hand, where two dark tattooed capital letters stand: SM. Behind it, in the shadow, only the lower half of the man's face with a cigarette between his lips. No second hand",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting"
     }
    ]
   },

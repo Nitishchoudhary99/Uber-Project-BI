@@ -34,12 +34,14 @@
     },
     {
      "narration": "लिफ़ाफ़े पर मोहर थी, मार्च, उन्नीस सौ सत्तासी। पता लिखा था, शांति, देवदार कोठी, रानीखेत। और भेजने वाले की जगह, बस एक अक्षर, ह।",
-     "image_prompt": "Extreme close-up of a weathered pale blue airmail envelope with an old faded postage stamp and a round ink postmark, elegant blurred handwriting that cannot be read, held in a young woman's hands with a silver ring, warm window light, dust in the air",
+     "image_prompt": "Extreme close-up of a weathered pale blue airmail envelope with an old faded postage stamp and a round ink postmark, elegant blurred handwriting that cannot be read, held in a young woman's hands with a silver ring, warm window light, dust in the air. Handwritten in Hindi: \"शांति देवदार कोठी, रानीखेत प्रेषक —  ह\"",
      "camera": "zoom-in",
      "fx": [
       "dust"
      ],
-     "motion": "Hands slowly turn the old blue envelope towards the light, fingers brushing over the faded postmark, dust floating in the warm light"
+     "motion": "Hands slowly turn the old blue envelope towards the light, fingers brushing over the faded postmark, dust floating in the warm light",
+     "image_prompt_first": "Extreme close-up of a weathered pale blue airmail envelope with an old faded postage stamp and a round ink postmark, elegant blurred handwriting that cannot be read, held in a young woman's hands with a silver ring, warm window light, dust in the air",
+     "refs": []
     },
     {
      "narration": "मीरा ने पोस्टमास्टर काका से पूछा। काका का चेहरा उतर गया। बोले, देवदार कोठी तो उनतालीस साल पहले एक रात आग में जल गई थी। और शांति, उस रात के बाद किसी ने उसे दोबारा नहीं देखा।",
@@ -94,12 +96,14 @@
     },
     {
      "narration": "तभी दरवाज़े के नीचे से सरसराता हुआ एक काग़ज़ अंदर आया। उस पर काँपते हाथों से लिखा था, इस चिट्ठी को जला दो। मीरा ने दरवाज़ा खोला, बाहर सिर्फ़ अँधेरा था।",
-     "image_prompt": "Close-up of a folded piece of paper sliding in under an old wooden door at night, a thin line of cold moonlight under the door, Meera's bare feet and the edge of her red scarf in the foreground, tense thriller lighting, no readable text",
+     "image_prompt": "Close-up of a folded piece of paper sliding in under an old wooden door at night, a thin line of cold moonlight under the door, Meera's bare feet and the edge of her red scarf in the foreground, tense thriller lighting, no readable text. Handwritten in Hindi: \"इस चिट्ठी को जला दो!\"",
      "camera": "zoom-in",
      "fx": [
       "dust"
      ],
-     "motion": "A folded paper slides slowly in under the old wooden door on the cold floor, a thin line of moonlight under the door, toes in the foreground twitch"
+     "motion": "A folded paper slides slowly in under the old wooden door on the cold floor, a thin line of moonlight under the door, toes in the foreground twitch",
+     "image_prompt_first": "Close-up of a folded piece of paper sliding in under an old wooden door at night, a thin line of cold moonlight under the door, Meera's bare feet and the edge of her red scarf in the foreground, tense thriller lighting, no readable text",
+     "refs": []
     }
    ]
   },
@@ -122,12 +126,14 @@
     },
     {
      "narration": "राख और टूटी ईंटों के बीच, उसे एक अधजली तस्वीर मिली। एक लड़का और एक लड़की, किसी पुल पर खड़े, खिलखिलाकर हँसते हुए।",
-     "image_prompt": "Close-up of a young woman's hand lifting a half-burnt old black and white photograph from ashes and broken bricks, the photo shows a smiling young Indian couple standing on an old iron bridge in the 1980s, burnt edges, soft morning light",
+     "image_prompt": "Soft morning light. A young woman's hand holds up one old black and white photograph, burnt along one edge, above grey ashes and broken bricks. The photograph shows exactly two people and nobody else: one young Indian man and one young Indian woman with a long braid, standing side by side on an old iron bridge, laughing. The hand and the photograph are completely sharp",
      "camera": "zoom-in",
      "fx": [
       "dust"
      ],
-     "motion": "A hand lifts the half-burnt photograph out of the ashes and brushes off the soot, small flakes of ash floating away"
+     "motion": "A hand lifts the half-burnt photograph out of the ashes and brushes off the soot, small flakes of ash floating away",
+     "image_prompt_first": "Close-up of a young woman's hand lifting a half-burnt old black and white photograph from ashes and broken bricks, the photo shows a smiling young Indian couple standing on an old iron bridge in the 1980s, burnt edges, soft morning light",
+     "refs": []
     },
     {
      "narration": "पीछे से सूखे पत्तों के चरमराने की आवाज़ आई। मीरा पलटी। वही बुज़ुर्ग थे, चाय की दुकान वाले। इस बार वो भागे नहीं।",
@@ -192,7 +198,7 @@
     },
     {
      "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
-     "image_prompt": "An old yellowed sheet of paper lying flat under warm lamp light, photographed straight from above, every fibre of the paper tack sharp from corner to corner. Water has washed the ink away: only pale blue stains and long soft smears are left where the lines were, no handwriting at all. In the middle one fresh clear tear drop, at the bottom a smear of dark red ink",
+     "image_prompt": "Warm lamp light at night. Looking straight down on one old diary that lies open on a dark wooden table, one single page fills almost the whole picture. The page is empty, plain yellowed old paper with soft creases and slightly worn edges, completely blank, no writing, no letters, no lines, no stains. At the lower right edge the tip of a young woman's finger touches the paper. Everything completely sharp",
      "camera": "zoom-in",
      "fx": [
       "flicker"
