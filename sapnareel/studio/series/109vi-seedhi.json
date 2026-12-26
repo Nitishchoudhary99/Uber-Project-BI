@@ -9,7 +9,7 @@
  "recap": true,
  "format": "vertical",
  "style": "cinematic photoreal Indian horror film, 35mm, low-key lighting, deep shadows, cold desaturated teal and amber colours, film grain",
- "grade": "eq=contrast=1.12:saturation=0.78:brightness=-0.02,colorbalance=bs=0.06:bm=0.03",
+ "grade": "eq=saturation=0.86,colorbalance=bs=0.05:bm=0.02",
  "cast": {
   "aarav": {
    "look": "Aarav, 28, Indian man, short messy black hair, light stubble, black hooded sweatshirt",

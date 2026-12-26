@@ -9,7 +9,7 @@
  "recap": true,
  "format": "vertical",
  "style": "cinematic photoreal Indian drama film, 35mm, soft natural light, warm amber and cool blue tones, film grain",
- "grade": "eq=contrast=1.06:saturation=0.9,colorbalance=rs=0.03:bs=0.04",
+ "grade": "eq=saturation=0.9,colorbalance=rs=0.03:bs=0.04",
  "gemini_voice": "Charon",
  "gemini_style": "Narrate in Hindi warmly and slowly, like a human storyteller with feeling",
  "cast": {

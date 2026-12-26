@@ -9,7 +9,7 @@
  "recap": true,
  "format": "vertical",
  "style": "cinematic photoreal Indian family drama, 35mm, warm golden light, rich reds and golds, film grain",
- "grade": "eq=contrast=1.06:saturation=1.05,colorbalance=rs=0.05:bs=-0.01",
+ "grade": "eq=saturation=1.05,colorbalance=rs=0.05:bs=-0.01",
  "gemini_voice": "Aoede",
  "gemini_style": "Narrate in Hindi slowly and dramatically, like an emotional family drama told close to the listener, with natural pauses",
  "cast": {

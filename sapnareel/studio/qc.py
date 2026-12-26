@@ -106,6 +106,8 @@ def edges(hd, painted):
     return float(np.median(a[at] / b[at]))
 
 
+LOST = 0.12  # so much more of the film than of its picture is flat black = its shadows are lost (measured: 0.17-0.5 with the old colours, under 0.05 now)
+
 FOCUS = 0.085  # the main face's strongest edges against its contrast (712 painted faces: the only blurred one 0.07, all others 0.10 and more)
 
 
@@ -173,7 +175,7 @@ def sharp_checks(slug, e, nscenes, f, show=False):
     """What the viewer sees against the pictures, twice a second: no stretch of the film may be blurred.
     Two steps: the crisp copy (.hd.jpg) must be at least as sharp on edges as the painted picture; the film must be as detailed
     as the crisp copy. (Straight against the painted one, its speckle counted as detail and a clean face looked "blurred".)"""
-    pics, bad = [], []
+    pics, bad, dark, lost = [], [], {}, {}
     for s in range(1, nscenes + 1):
         p = os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg")
         img, hd = (cv2.imread(x, cv2.IMREAD_GRAYSCALE) for x in (p, p[:-4] + ".hd.jpg"))
@@ -186,6 +188,7 @@ def sharp_checks(slug, e, nscenes, f, show=False):
                     bad.append(f"blurred crisp copy (scene {s}): edges {k:.2f} of the painted picture")
                 img = hd
             pics += [(f"scene {s}", want, look) for want, look in framings(img)]
+            dark[f"scene {s}"] = (img < 20).mean()
     series = json.load(open(os.path.join(HERE, "series", f"{slug}.json")))
     if pics and series.get("recap") and e > 1:  # "previously": the last picture of the episode before (it used to be taken for a blurred scene)
         p = os.path.join(STATE, f"{slug}-e{e - 1}-s{len(series['episodes'][e - 2]['scenes'])}.jpg")
@@ -201,11 +204,19 @@ def sharp_checks(slug, e, nscenes, f, show=False):
         me = tiny(g)
         s, want, _ = max(pics, key=lambda p: float(me @ p[2]))
         c = crispness(detail(g), want)
+        if s in dark:
+            lost.setdefault(s, []).append((g < 20).mean() - dark[s])
         if show:
             print(f"{i / 2:.1f}s {s} {c:.2f}", end="  ")
         run = run + 1 if c < SOFT else 0
         if run == 2:  # a second of it: a 0.3 s cross-fade between scenes is fine
             soft.append((i / 2 - 0.5, s))
+    for s, x in lost.items():  # crispness is measured against contrast, so a film whose shadows had gone black still counted as crisp
+        x = float(np.median(x))
+        if show:
+            print(f"{s}: {x:+.2f} black")
+        if x > LOST:
+            bad.append(f"shadows lost ({s}): {x:.0%} more flat black than the picture")
     return bad + [f"blurred picture at {t:.0f}s ({s})" for t, s in soft]
 
 

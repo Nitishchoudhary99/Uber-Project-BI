@@ -232,8 +232,11 @@ function sharpen(files) {
 
 // The series' colours and the darker corners go into each scene's clip: the colours once into the still picture (colour
 // balance frame by frame took half of the final pass), the corners in motion.py.
-const GRADE = series.grade || "eq=contrast=1.05:saturation=1.05";
-const VIGNETTE = "vignette=PI/5";
+// OPEN: contrast in the middle and the lights, while the shadows keep their drawing. The plain contrast used before turned up
+// to half of a dark picture into flat black, and corners at PI/5 took another quarter of the light: on a phone that looks blurred.
+const OPEN = "curves=all='0/0 0.04/0.032 0.12/0.125 0.3/0.33 0.55/0.61 0.8/0.87 1/1'";
+const GRADE = `${OPEN},${series.grade || "eq=saturation=1.05"}`;
+const VIGNETTE = "vignette=PI/8";
 
 // Scenes waiting to be filmed: several at once, one after the other left most of the machine idle.
 const waiting = [];
@@ -444,7 +447,7 @@ function musicGate(ranges, total) {
 }
 
 async function film(e, ep) {
-  const dir = path.join(WORK, `e${e}-graded`); // scene clips from the crisp pictures, in the series' colours
+  const dir = path.join(WORK, `e${e}-open`); // scene clips from the crisp pictures, in the series' colours
   fs.mkdirSync(dir, { recursive: true });
   sharpen([...(series.recap && e > 1 ? [pic(e - 1, series.episodes[e - 2].scenes.length)] : []), ...ep.scenes.map((_, i) => pic(e, i + 1))]);
   const clips = [];
@@ -765,7 +768,7 @@ Dialogue: 0,0:00:00.00,0:00:01.00,B,,0,0,0,,KAHANITV ORIGINAL  •  ${series.epi
 `);
   const assPath = ass.replace(/\\/g, "/").replace(/:/g, "\\:").replace(/'/g, "\\'");
   // Darken top and bottom so the words always read, a little grade, then the type.
-  ff("-i", art, "-vf", `scale=768:1344,${series.grade || "eq=contrast=1.05"},`
+  ff("-i", art, "-vf", `scale=768:1344,${GRADE},`
     + "geq=lum='lum(X,Y)*(1-0.55*max(0,1-Y/(H*0.38)))*(1-0.6*max(0,(Y-H*0.8)/(H*0.2)))':cb='cb(X,Y)':cr='cr(X,Y)',"
     + `ass='${assPath}'`, "-frames:v", "1", "-q:v", "2", out);
   fs.mkdirSync(KEEP, { recursive: true });

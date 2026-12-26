@@ -94,7 +94,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--image", required=True)
     ap.add_argument("--graded", help="the same picture in the series' colours: this one is filmed, --image gives the depth")
-    ap.add_argument("--vignette", action="store_true", help="darker towards the corners (like ffmpeg's vignette=PI/5)")
+    ap.add_argument("--vignette", action="store_true", help="darker towards the corners (like ffmpeg's vignette=PI/8)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--seconds", type=float, required=True)
     ap.add_argument("--camera", default="zoom-in")
@@ -142,7 +142,7 @@ def main():
     corners = None
     if a.vignette:
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-        corners = cv2.merge([np.cos(math.pi / 5 * np.hypot(xx - W / 2, yy - H / 2) / math.hypot(W / 2, H / 2)) ** 4] * 3)
+        corners = cv2.merge([np.cos(math.pi / 8 * np.hypot(xx - W / 2, yy - H / 2) / math.hypot(W / 2, H / 2)) ** 4] * 3)
     cam = a.camera
     for i in range(n):
         t = i / FPS
