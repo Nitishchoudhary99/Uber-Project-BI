@@ -369,7 +369,7 @@
     },
     {
      "narration": "नाइट विज़न की एक क्लिप पर रिया ने वीडियो रोका। कबीर सीढ़ियों पर बैठा था, और ठीक उसके पीछे, लाल जोड़े में, कोई खड़ा था।",
-     "image_prompt": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face completely hidden by her long wet black hair. Make sure the ghost bride's face is not visible.",
+     "image_prompt": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face completely hidden by her long wet black hair. Ensure the ghost bride's face is not visible at all and her hair completely covers her face.",
      "camera": "zoom-in",
      "refs": [
       "kabir",
