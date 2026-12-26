@@ -279,7 +279,7 @@
     },
     {
      "narration": "उसी शाम, मीरा शांति जी को लेकर उसी पुराने पुल पर पहुँची। पुल के दूसरे छोर पर, छड़ी के सहारे, हरीश बिष्ट खड़े थे।",
-     "image_prompt": "Wide cinematic shot of an old iron bridge over a mountain river at golden sunset, pine forest and Himalayan peaks behind; at the near end of the bridge an elderly woman in a pale yellow saree and cream shawl stands with Meera (red woollen scarf, long black braid) beside her; far away at the other end of the bridge stands a lone older man with a grey beard, grey Pahadi cap and brown shawl, leaning on a walking stick; nobody is sitting, no bicycle",
+     "image_prompt": "A long old narrow iron footbridge with a wooden plank floor over a mountain river, golden evening light, deodar trees and snow peaks behind. In front, close to us, Meera with her red scarf holds old Shanti in her white shawl gently by the arm, both seen from the side as they stop at the beginning of the bridge and look along it. The whole length of the bridge away, small and quite alone at the other end, an old man in a long brown coat leans on a walking stick and waits. The long empty bridge lies between them. Faces clear and sharp",
      "camera": "pan-right",
      "refs": [
       "meera",
@@ -290,7 +290,7 @@
       "glow"
      ],
      "motion": "Two women walk slowly onto the iron bridge at sunset while the old man waits at the far end leaning on his stick, the river flowing below",
-     "qc_ok": true
+     "image_prompt_first": "Wide cinematic shot of an old iron bridge over a mountain river at golden sunset, pine forest and Himalayan peaks behind; at the near end of the bridge an elderly woman in a pale yellow saree and cream shawl stands with Meera (red woollen scarf, long black braid) beside her; far away at the other end of the bridge stands a lone older man with a grey beard, grey Pahadi cap and brown shawl, leaning on a walking stick; nobody is sitting, no bicycle"
     },
     {
      "narration": "उनतालीस साल बाद, दोनों धीरे धीरे एक दूसरे की ओर बढ़े। किसी ने कुछ नहीं कहा। हरीश ने बस अपना शॉल उतारकर, शांति के कंधों पर डाल दिया।",
@@ -679,7 +679,7 @@
     },
     {
      "narration": "तभी खिड़की का शीशा टूटा। एक छड़ी अंदर आई, और फिर एक हाथ। हरीश। उनतालीस साल पहले वो पुल पर खड़ा रह गया था। आज वो रुका नहीं।",
-     "image_prompt": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) smashing a window of the burning post office with his walking stick and reaching his hand inside through the smoke, determined face lit by fire",
+     "image_prompt": "Night in front of a small burning post office, dark blue sky, orange firelight. Exactly one person: old Harish in his brown shawl and grey woollen cap has just smashed the window with his wooden walking stick, glass splinters fly, and reaches his hand through the broken window into the smoke, determined",
      "camera": "push-in",
      "refs": [
       "harish"
@@ -689,7 +689,8 @@
      "fx": [
       "embers",
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) smashing a window of the burning post office with his walking stick and reaching his hand inside through the smoke, determined face lit by fire"
     },
     {
      "narration": "हरीश ने मीरा को खिड़की से बाहर खींच लिया। दोनों ज़मीन पर गिरे। पीछे डाकघर की छत धड़ाम से गिर पड़ी।",
@@ -965,14 +966,15 @@
     },
     {
      "narration": "फेरों के बीच, मीरा ने शांति जी का आँचल थामा। सात फेरे। उनतालीस साल की देरी से। पर पूरे।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) in a festive yellow suit holding the bride's dupatta as Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) walk around the sacred fire, family and children clapping",
+     "image_prompt": "An Indian hill wedding in a school courtyard in warm afternoon light, marigold garlands, a small sacred fire in a brick fire pit in the middle. Exactly three people in front. Old Shanti as the bride in a red silk saree with a gold border and old Harish as the groom in a cream sherwani, his grey cap on, walk slowly side by side around the fire, tied together by a knotted red cloth. Behind Shanti walks Meera and holds the end of her saree, smiling with wet eyes. Guests far behind, out of focus. Faces clear and sharp",
      "camera": "push-in",
      "refs": [
-      "meera",
       "shanti",
-      "harish"
+      "harish",
+      "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) in a festive yellow suit holding the bride's dupatta as Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) walk around the sacred fire, family and children clapping"
     },
     {
      "narration": "भोला की माँ भी आई थीं। मीरा ने उनका हाथ पकड़कर उन्हें आगे बिठाया। बूढ़ी माँ ने कहा, आज मेरा भोला भी ख़ुश होगा।",

@@ -160,7 +160,7 @@
    "scenes": [
     {
      "narration": "सुबह गौरी ने खुद को समझाया, ये सपना था। पर खिड़की के नीचे गीली मिट्टी में छोटे पैरों के निशान थे, जो सीधे जंगल की ओर जाते थे।",
-     "image_prompt": "morning in a misty mountain village, the woman kneeling under her window looking at small footprints in wet earth leading toward the forest",
+     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. Outside a stone house in a misty mountain village just after sunrise, dew on the grass. Exactly one person. Gauri kneels on the wet brown earth under her wooden window and looks down at a line of small bare footprints in the mud, which lead away towards the deodar forest. Her face clear and sharp, worried",
      "camera": "tilt-up",
      "refs": [
       "gauri"
@@ -168,11 +168,11 @@
      "fx": [
       "fog"
      ],
-     "qc_ok": true
+     "image_prompt_first": "morning in a misty mountain village, the woman kneeling under her window looking at small footprints in wet earth leading toward the forest"
     },
     {
      "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
-     "image_prompt": "old dusty school register open on a wooden table, faded ink names, a woman's trembling finger stopping on one name, dust in a beam of light",
+     "image_prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a village school office, an old open wooden cupboard full of dusty files, sunbeams with dust. Exactly one person: Gauri stands at the cupboard and holds a very old thick register open with both hands, her finger on one line, shocked",
      "camera": "push-in",
      "refs": [
       "gauri"
@@ -181,7 +181,7 @@
       "dust"
      ],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "old dusty school register open on a wooden table, faded ink names, a woman's trembling finger stopping on one name, dust in a beam of light"
     },
     {
      "narration": "बूढ़े वन-रक्षक हरि काका ने रजिस्टर देखा तो उनका चेहरा पीला पड़ गया। 'ये पन्ने बंद ही रहने दो, बेटी। इस गाँव में जो सवाल पूछता है, वो जंगल में मिलता है।'",

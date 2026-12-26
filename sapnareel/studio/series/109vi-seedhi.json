@@ -219,7 +219,7 @@
     },
     {
      "narration": "तभी पीछे से एक काँपती आवाज़ आई। 'सूरज ढलने के बाद बावड़ी मत जाना।' मुड़कर देखा, तो एक बहुत बूढ़ी औरत खड़ी थी — केसर दादी।",
-     "image_prompt": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni",
+     "image_prompt": "Dusk on the edge of a desert village, last light on the horizon, clear air. Exactly one person: Dadi Kesar, 78, in her faded white odhni, stands on the sandy path and holds one burning lantern in her raised right hand, her left hand stretched out in warning. Her deeply wrinkled face is clearly lit by the lantern",
      "camera": "pan-right",
      "refs": [
       "kesar"
@@ -234,11 +234,12 @@
       "She takes one slow step forward, the lantern swinging gently",
       "Her cloudy eye stares straight ahead, her lips tremble",
       "Dust swirls around her feet as the light fades to dusk"
-     ]
+     ],
+     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni"
     },
     {
      "narration": "दादी की धुंधली आँख आरव पर टिक गई। उसका हाथ काँपने लगा। वो फुसफुसाई, 'तू... तू लौट आया? एक सौ तीस बरस बाद?'",
-     "image_prompt": "Dadi Kesar gripping Aarav's wrist with a bony hand, her cloudy eye wide with fear, Aarav startled, lantern light from below, dark lane",
+     "image_prompt": "Dusk on the sandy path of a desert village, mud houses behind, no electric lamps. Exactly two people, seen from the side, face to face. Dadi Kesar holds a lantern up between them and stares at Aarav in his black hooded sweatshirt in shock, as if she knew him. Her eyes are old and tired, one of them dull and milky grey, no eye shines or glows. Aarav looks at her, confused. Both faces clearly lit by the lantern",
      "camera": "zoom-in",
      "refs": [
       "kesar",
@@ -254,7 +255,8 @@
       "Aarav pulls back slightly, his eyes wide, breathing hard",
       "Her bony fingers tremble, her eye fills with tears and fear",
       "The lantern flame flickers wildly, shadows jump across both faces"
-     ]
+     ],
+     "image_prompt_first": "Dadi Kesar gripping Aarav's wrist with a bony hand, her cloudy eye wide with fear, Aarav startled, lantern light from below, dark lane"
     }
    ]
   },
@@ -264,7 +266,7 @@
    "scenes": [
     {
      "narration": "रिया ने कहा, ये सब गाँव वालों का अंधविश्वास है। कबीर हँसा, 'यही तो चाहिए, कंटेंट!' और तीनों आधी रात को कैमरे लेकर बावड़ी पहुँच गए।",
-     "image_prompt": "Night, Aarav, Riya and Kabir with headlamps and cameras walking through thorny bushes towards the stepwell entrance, beams of light cutting through mist",
+     "image_prompt": "Midnight under a bright full moon in the desert, clear air. Exactly three friends stand side by side at the top edge of an ancient Rajasthani stepwell with long carved sandstone steps on all sides. Each holds a small black electric flashlight whose white beam falls on the steps below, no fire and no flames anywhere: Aarav in the black hooded sweatshirt with a video camera in his other hand, Riya in the olive jacket, Kabir with glasses and full beard, headphones around his neck, grinning. The steps go down before them into the dark",
      "camera": "pan-left",
      "refs": [
       "aarav",
@@ -274,18 +276,20 @@
      "fx": [
       "fog"
      ],
-     "who": "kabir"
+     "who": "kabir",
+     "image_prompt_first": "Night, Aarav, Riya and Kabir with headlamps and cameras walking through thorny bushes towards the stepwell entrance, beams of light cutting through mist"
     },
     {
      "narration": "शाम की आख़िरी रोशनी में रिया ने सीढ़ियाँ गिनी थीं — पूरी एक सौ आठ। अब वो फिर गिनती करती हुई नीचे उतर रही थी। एक, दो, तीन... और ठंड हर क़दम पर बढ़ती जा रही थी।",
-     "image_prompt": "Riya descending narrow stone stairs of the stepwell at night with a headlamp, her breath visible in the cold air, carved stone walls, deep darkness below",
+     "image_prompt": "Night in an ancient Rajasthani stepwell with long carved sandstone steps on all sides, clear moonlight from above. Exactly one person: Riya in her olive jacket walks down the steps towards us with a torch in her hand and counts, her lips parted, her breath visible in the cold. The carved wall beside her and her face are clearly lit",
      "camera": "zoom-in",
      "refs": [
       "riya"
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Riya descending narrow stone stairs of the stepwell at night with a headlamp, her breath visible in the cold air, carved stone walls, deep darkness below"
     },
     {
      "narration": "कबीर ने हेडफ़ोन लगाए, आवाज़ रिकॉर्ड करने के लिए। और तभी उसने वो सुना। छन्न... छन्न... जैसे कोई पायल पहनकर धीरे-धीरे सीढ़ियाँ उतर रहा हो।",
@@ -309,12 +313,14 @@
     },
     {
      "narration": "रिया की गिनती जारी थी। एक सौ छह, एक सौ सात, एक सौ आठ। वो पानी के किनारे पहुँच गई थी। पर उसके पैर के नीचे, काले पानी के अंदर, एक और सीढ़ी थी।",
-     "image_prompt": "Close-up of a sneaker at the edge of black water at night, just under the surface one more carved stone step faintly visible, headlamp reflection on the water",
+     "image_prompt": "Night. Two feet in brown leather boots stand on the last dry old stone step at the edge of still black water, seen from above as by the person who wears them, dark jeans at the top edge of the picture. The white beam of a flashlight, itself not seen, falls on the clear water in front of the boots, and under the water one more old carved stone step can be seen plainly, green with moss. No lamp, no bulb, no face",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "motion": "Dark water ripples gently around the shoe, a faint glow appears under the surface"
+     "motion": "Dark water ripples gently around the shoe, a faint glow appears under the surface",
+     "image_prompt_first": "Close-up of a sneaker at the edge of black water at night, just under the surface one more carved stone step faintly visible, headlamp reflection on the water",
+     "refs": []
     },
     {
      "narration": "'एक सौ नौ,' उसके होंठों से निकला। उसी पल तीनों की टॉर्चें एक साथ बुझ गईं। अँधेरे में सिर्फ़ पानी की आवाज़ थी... और पायल की।",
@@ -369,7 +375,7 @@
     },
     {
      "narration": "नाइट विज़न की एक क्लिप पर रिया ने वीडियो रोका। कबीर सीढ़ियों पर बैठा था, और ठीक उसके पीछे, लाल जोड़े में, कोई खड़ा था।",
-     "image_prompt": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face completely hidden by her long wet black hair. Ensure the ghost bride's face is not visible at all and her hair completely covers her face.",
+     "image_prompt": "Green tinted night vision video of old stone steps at night, sharp and clear. Exactly two people. In front Kabir with full beard and glasses in his maroon shirt sits on a step and looks down at his hands, he has noticed nothing. Four steps above him stands a woman in a torn red Rajasthani bridal lehenga and long red odhni, her head bowed low, long wet black hair hangs forward like a curtain and covers her whole face down to the chest, no part of the face can be seen",
      "camera": "zoom-in",
      "refs": [
       "kabir",
@@ -492,12 +498,14 @@
     },
     {
      "narration": "पानी में हलचल हुई। धीरे-धीरे, सतह पर एक लाल चुनरी तैरती हुई ऊपर आई, जैसे किसी ने नीचे से भेजी हो।",
-     "image_prompt": "A red bridal veil with gold embroidery floating up to the surface of black water in the stepwell, ripples, moonlight",
+     "image_prompt": "Seen from above at night: still black water fills almost the whole picture, only at the lower edge one old stone step of a stepwell. A long red bridal dupatta with a gold border floats on the surface of the water, wet, folded in soft waves, spread out by the water, round ripples run away from it, cold moonlight glitters on the water. No person, no stairs under the cloth",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "motion": "The red veil rises slowly and spreads out on the water surface"
+     "motion": "The red veil rises slowly and spreads out on the water surface",
+     "image_prompt_first": "A red bridal veil with gold embroidery floating up to the surface of black water in the stepwell, ripples, moonlight",
+     "refs": []
     },
     {
      "narration": "आरव पानी में कूदने ही वाला था कि मशालों की रोशनी पड़ी। गाँव के आदमी आ गए थे। उन्होंने उसे पीछे खींच लिया।",
@@ -635,14 +643,15 @@
     },
     {
      "narration": "आरव चीख़कर उठा। बिस्तर पर बैठा था, पसीने से तर। और उसकी दोनों मुट्ठियों में... गीली रेत भरी थी।",
-     "image_prompt": "Aarav sitting up in bed in terror in a dark room, sweating, his open hands full of wet sand falling between his fingers, moonlight",
+     "image_prompt": "Before dawn in a poor room, moonlight through a window. Exactly one person: Aarav in his black sweatshirt has just started up in bed, soaked in sweat, and stares in horror at his two closed fists in front of him; wet sand runs out between his fingers onto the white sheet",
      "camera": "zoom-in",
      "refs": [
       "aarav"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "Aarav sitting up in bed in terror in a dark room, sweating, his open hands full of wet sand falling between his fingers, moonlight"
     }
    ]
   },
@@ -652,14 +661,16 @@
    "scenes": [
     {
      "narration": "सुबह आरव मुँह धोने गया। पुराना आईना धुंधला था। उसने उसे पोंछा, और एक पल के लिए उसमें उसका नहीं, किसी और का चेहरा था।",
-     "image_prompt": "Aarav wiping an old cracked mirror in a rustic bathroom, morning light, steam",
+     "image_prompt": "Morning light in an old washroom with peeling walls. Exactly one person: Aarav in his black sweatshirt, water drops on his face, wipes an old foggy mirror with his palm. In the clear patch of the mirror, instead of his own face, a man with a thick upturned moustache and a maroon turban looks back at him",
      "camera": "zoom-in",
      "refs": [
-      "aarav"
+      "aarav",
+      "jaswant"
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Aarav wiping an old cracked mirror in a rustic bathroom, morning light, steam"
     },
     {
      "narration": "घनी, ऊपर मुड़ी मूँछें। सिर पर जड़ाऊ साफ़ा। आँखों में बेरहम ठंडक। उसने पलक झपकाई, और आईने में फिर से वो ख़ुद था।",
@@ -820,7 +831,7 @@
     },
     {
      "narration": "अचानक रस्सी ज़ोर से खिंची। आरव लगभग गिर पड़ा। कोई नीचे से कैमरा खींच रहा था।",
-     "image_prompt": "Aarav struggling to hold a taut yellow rope at the water's edge, being pulled forward, Riya grabbing his waist, splashing",
+     "image_prompt": "Bright day at the bottom of an ancient Rajasthani stepwell with long carved sandstone steps on all sides, green water. Exactly two people on the lowest dry step. Aarav in his black sweatshirt leans back with all his strength and holds a tight yellow rope that something pulls down into the green water. Riya in the olive jacket grips him by the waist, frightened",
      "camera": "pan-left",
      "refs": [
       "aarav",
@@ -829,7 +840,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "The rope jerks violently and they are pulled forward"
+     "motion": "The rope jerks violently and they are pulled forward",
+     "image_prompt_first": "Aarav struggling to hold a taut yellow rope at the water's edge, being pulled forward, Riya grabbing his waist, splashing"
     },
     {
      "narration": "फ़ोन की स्क्रीन पर एक चेहरा लेंस से चिपक गया था। सफ़ेद, फूला हुआ, बालों से ढका। फिर स्क्रीन काली हो गई।",
@@ -1322,7 +1334,7 @@
     },
     {
      "narration": "ठाकुर के आदमियों ने मोहन को पकड़कर पानी में धकेल दिया। और उसके सीने पर एक भारी पत्थर रख दिया।",
-     "image_prompt": "1897, night, the bottom of a stone stepwell lit by torches. Mohan, matching the reference photo, in his orange turban and white kurta, falls backwards into black water, both arms flung out, terror in his face, water splashing high; above him on the wet steps stand three rough guards with grey turbans, their faces in shadow, torches in their hands. No woman in the picture. Ensure the person falling into the water matches the reference photo of Mohan.",
+     "image_prompt": "Night in an old stone stepwell lit by burning torches, sharp and clear. Mohan in his white kurta and orange turban stands knee deep in black water at the lowest step and fights to break free, his face desperate, mouth open in a shout. Two strong village guards in dark brown turbans hold him tightly by both arms and push him towards the deep water, water splashes high around them. A big heavy square stone lies ready on the step beside them",
      "camera": "zoom-in",
      "refs": [
       "mohan"
@@ -1384,12 +1396,13 @@
     },
     {
      "narration": "पानी का स्तर घटाया गया। सबसे नीचे, पानी के अंदर, एक छोटी सी कोठरी बनाई गई। और उसके ऊपर एक नई सीढ़ी। एक सौ नौवीं।",
-     "image_prompt": "1897, night, masons building a small stone chamber at the bottom of the partly drained stepwell, wet stones, mud, torchlight, grim faces. Show exactly 6 people.",
+     "image_prompt": "Night in 1897 at the bottom of a deep old stone stepwell whose water has been drained away, wet mud on the ground. Exactly five Indian stonemasons in 1897, bare-chested, in white dhotis and simple cloth turbans, build a small narrow chamber of heavy stone blocks into the foot of the steps; two of them lift a block together, one holds up a burning torch. Tired, frightened faces, warm torchlight, wet stones shining",
      "camera": "zoom-in",
      "fx": [
       "flicker"
      ],
-     "image_prompt_first": "1897, night, masons building a small stone chamber at the bottom of the partly drained stepwell, wet stones, mud, torchlight, grim faces"
+     "image_prompt_first": "1897, night, masons building a small stone chamber at the bottom of the partly drained stepwell, wet stones, mud, torchlight, grim faces",
+     "refs": []
     },
     {
      "narration": "रुक्मणी को उसी लाल जोड़े में कोठरी में धकेला गया। उसने ठाकुर की आँखों में देखा। उनमें डर नहीं था। सिर्फ़ आग थी।",
@@ -1470,7 +1483,7 @@
    "scenes": [
     {
      "narration": "आरव ने फ़ोन की टॉर्च जलाई। दरवाज़ा अपने आप बंद हो चुका था। उसने हैंडल खींचा। वो टस से मस नहीं हुआ।",
-     "image_prompt": "Aarav pulling hard at a heavy carved wooden door in a dark haveli, a phone torch in his other hand, Riya behind him",
+     "image_prompt": "Inside a dark old haveli at night, a tall carved wooden double door that is firmly shut. Exactly two people. Aarav pulls with both hands at the iron ring of the closed door, leaning back with all his weight, his face strained. Close beside him Riya, in her olive-green field jacket over a white T-shirt, holds up a phone whose white torch light falls on the door and on his face; she looks frightened. Both faces clear and sharp",
      "camera": "zoom-in",
      "refs": [
       "aarav",
@@ -1479,7 +1492,7 @@
      "fx": [
       "flicker"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Aarav pulling hard at a heavy carved wooden door in a dark haveli, a phone torch in his other hand, Riya behind him"
     },
     {
      "narration": "कमरे के हर आईने पर भाप जम गई। और उस भाप पर, किसी अनदेखी उँगली ने लिखना शुरू किया — दूल्हा... दूल्हा... दूल्हा।",
@@ -1507,7 +1520,7 @@
     },
     {
      "narration": "अचानक रिया की चीख़ गूँजी। आरव पलटा। रिया वहाँ नहीं थी। सिर्फ़ उसका फ़ोन पानी में चमक रहा था।",
-     "image_prompt": "Aarav alone in a dark flooded haveli room, spinning around in panic, a phone glowing under shallow water on the floor",
+     "image_prompt": "Inside a dark ruined haveli room at night, the floor covered with ankle-deep still green water. Exactly one person. Aarav stands alone in the middle of the room and looks around over his shoulder, terrified, eyes wide, mouth a little open, one hand reaching out into the dark. In front of him a phone lies under the shallow water, its screen glowing bright white and lighting his worried face from below. His face clear and sharp",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -1515,7 +1528,7 @@
      "fx": [
       "flicker"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Aarav alone in a dark flooded haveli room, spinning around in panic, a phone glowing under shallow water on the floor"
     },
     {
      "narration": "आरव रिया को पुकारता हुआ गलियारों में भागा। हर मोड़ पर एक नया दरवाज़ा, और हर दरवाज़े के पीछे और अँधेरा।",
@@ -1794,9 +1807,10 @@
     },
     {
      "narration": "हर घंटे चुनरी थोड़ी और कसती जा रही थी। उसकी कलाई नीली पड़ने लगी थी, और उँगलियाँ ठंडी।",
-     "image_prompt": "Close-up of a wrist turning blue under a tight red bridal cloth, veins visible, trembling fingers",
+     "image_prompt": "Close-up in soft window light: a young Indian man's forearm resting on a wooden table, palm down, seen from above. A red bridal cloth with a gold border is knotted very tightly around his wrist and cuts into the skin; the skin next to the knot is bruised bluish and the fingertips are pale. A natural hand with exactly four fingers and one thumb, sharp detail, no other hand",
      "camera": "zoom-in",
-     "qc_ok": true
+     "image_prompt_first": "Close-up of a wrist turning blue under a tight red bridal cloth, veins visible, trembling fingers",
+     "refs": []
     },
     {
      "narration": "केसर दादी बोली, 'अब सिर्फ़ एक आदमी तुम्हारी मदद कर सकता है। बाबा भैरवनाथ। श्मशान वाले।'",
@@ -1890,7 +1904,7 @@
    "scenes": [
     {
      "narration": "आधी रात को श्मशान में अनुष्ठान शुरू हुआ। राख का घेरा, कटे नींबू, सिंदूर, और चारों कोनों पर जलते दीये।",
-     "image_prompt": "Night ritual at a desert cremation ground, a circle drawn in ash with cut lemons, vermilion and oil lamps at four corners, smoke, Baba Bhairavnath chanting",
+     "image_prompt": "Midnight at a desert cremation ground, sand dunes behind, dark sky. Exactly one person. Baba Bhairavnath sits cross-legged on the sand in the middle of a large ring of grey ash drawn on the ground around him, his eyes closed, chanting. On the ring, at four sides, burn four small clay oil lamps; cut lemons and red vermilion powder lie beside them, thin smoke rises. Wide shot from a little above so that the whole ring on the ground is seen",
      "camera": "zoom-in",
      "refs": [
       "bhairav"
@@ -1898,7 +1912,8 @@
      "fx": [
       "embers",
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Night ritual at a desert cremation ground, a circle drawn in ash with cut lemons, vermilion and oil lamps at four corners, smoke, Baba Bhairavnath chanting"
     },
     {
      "narration": "कबीर को घेरे के बीच बिठाया गया। बाबा ने मंत्र पढ़े, और कबीर का सिर धीरे-धीरे पीछे की ओर झुकने लगा।",
@@ -2234,12 +2249,13 @@
     },
     {
      "narration": "ऊपर रिया और कबीर दोनों रस्सी खींच रहे थे। आरव धीरे-धीरे ऊपर आ रहा था। रिया को उम्मीद बँधी।",
-     "image_prompt": "Riya and Kabir pulling a rope together on the stepwell steps, straining, water dripping from the rope",
+     "image_prompt": "On the lowest wet steps of an old stone stepwell in cold evening light. Exactly two people. Riya in front and Kabir close behind her pull with both hands at the same thick rope like in a tug of war, leaning far back, arms stretched; the rope runs tight and straight from their hands down into the dark water at the lower edge of the picture, drops falling from it. Both look down at the water. Riya's face strained and full of hope. Both faces clear and sharp",
      "camera": "pan-left",
      "refs": [
       "riya",
       "kabir"
-     ]
+     ],
+     "image_prompt_first": "Riya and Kabir pulling a rope together on the stepwell steps, straining, water dripping from the rope"
     },
     {
      "narration": "फिर रिया ने कबीर की आँखें देखीं। पूरी सफ़ेद। और उसके हाथ में एक चाकू चमक रहा था।",
@@ -2312,10 +2328,15 @@
     },
     {
      "narration": "उसने देखा, कैसे उसके हाथ ने मोहन को पानी में धकेलने का इशारा किया। वो रोकना चाहता था। पर ये हाथ उसके नहीं थे।",
-     "image_prompt": "1897 sepia, night, a jewelled hand gesturing down from the stepwell rim, men below pushing a young man into the water, torchlight",
+     "image_prompt": "Night in 1897 at an old stone stepwell lit by torches. Thakur Jaswant in his maroon turban and long maroon coat stands on the upper step, seen from the side, his right arm stretched out and pointing down at the water, his left arm hanging at his side, his face hard. Below him in the black water Mohan, a young man in a white kurta and an orange turban, falls backwards with a splash, arms thrown up, his face full of fear. Exactly two people",
      "camera": "zoom-in",
      "fx": [
       "embers"
+     ],
+     "image_prompt_first": "1897 sepia, night, a jewelled hand gesturing down from the stepwell rim, men below pushing a young man into the water, torchlight",
+     "refs": [
+      "jaswant",
+      "mohan"
      ]
     },
     {
@@ -2416,7 +2437,7 @@
     },
     {
      "narration": "आरव ने डोली का परदा हटाया। अंदर कबीर बैठा था। दूल्हे के कपड़ों में, सेहरा बँधा, आँखें बंद।",
-     "image_prompt": "Aarav pulling aside the curtain of a red palanquin, inside Kabir sitting dressed as a groom with a veil of flowers, eyes closed, lamplight",
+     "image_prompt": "Night in the courtyard of an old haveli lit by many oil lamps. Exactly two people. Aarav on the left holds aside the red curtain of an old red wooden palanquin and looks in, shocked. Inside sits Kabir as a bridegroom: a cream embroidered sherwani, a maroon groom's turban with strings of white flowers hanging beside his face, his black beard and black-framed glasses, his eyes closed as if asleep. Both faces clear and sharp",
      "camera": "zoom-in",
      "refs": [
       "aarav",
@@ -2424,7 +2445,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Aarav pulling aside the curtain of a red palanquin, inside Kabir sitting dressed as a groom with a veil of flowers, eyes closed, lamplight"
     },
     {
      "narration": "आरव ने उसे झकझोरा। कबीर की आँखें खुलीं, इस बार असली कबीर की। 'आरव... वो मुझे नहीं, मोहन को ढूँढ रही है।'",
@@ -2586,18 +2608,18 @@
     },
     {
      "narration": "केसर दादी एक पुराना संदूक़ लेकर आई। उसमें एक लाल जोड़ा था। 'ये मेरी परदादी ने सँभाला था, रुक्मणी के फेरों के लिए।' फिर उसने रिया की कलाई पर एक नई काली डोरी बाँधी। 'आज रात इसकी ज़रूरत पड़ेगी।'",
-     "image_prompt": "Dadi Kesar opening an old wooden box revealing a folded red bridal lehenga with old gold embroidery, Aarav and Riya watching",
+     "image_prompt": "Inside a village hut in grey afternoon light. Exactly two people. Dadi Kesar and Riya sit facing each other; between them stands an open old wooden chest with a folded red bridal dress with gold embroidery in it. Dadi Kesar ties a thin black thread around Riya's wrist with both hands; Riya, in her olive-green field jacket over a white T-shirt, looks at her, moved. Both faces clear and sharp",
      "camera": "zoom-in",
      "refs": [
       "kesar",
-      "aarav",
       "riya"
      ],
      "fx": [
       "dust",
       "glow"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Dadi Kesar opening an old wooden box revealing a folded red bridal lehenga with old gold embroidery, Aarav and Riya watching"
     },
     {
      "narration": "बाबा भैरवनाथ ने बावड़ी के मुहाने पर एक बड़ा मंडल बनाया। हल्दी, सिंदूर और राख से। बीच में हवन-कुंड।",
@@ -2759,12 +2781,13 @@
     },
     {
      "narration": "कोठरी के अंदर, एक पत्थर पर, लाल जोड़े के चीथड़ों में लिपटा एक कंकाल बैठा था। गहनों से लदा। एक दुल्हन।",
-     "image_prompt": "Underwater inside a small stone chamber, a seated skeleton in rotted red bridal fabric with gold jewellery, nose ring and bangles, red glow, eerie and sad",
+     "image_prompt": "Inside a small dark stone chamber under water, faint red light from one side, fine particles floating. A skeleton sits upright on a stone seat, dressed in the torn remains of a red bridal dress and a red veil with a gold border, with a gold nose ring, a gold necklace and bangles on the bare bones. Sad and still, clean white bone, sharp detail, natural colours, no green light, no other person",
      "camera": "zoom-in",
      "fx": [
       "glow"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Underwater inside a small stone chamber, a seated skeleton in rotted red bridal fabric with gold jewellery, nose ring and bangles, red glow, eerie and sad",
+     "refs": []
     },
     {
      "narration": "आरव साँस रोके देख रहा था। तभी दुल्हन की खोपड़ी, बहुत धीरे-धीरे, उसकी ओर मुड़ी।",
@@ -2809,13 +2832,13 @@
     },
     {
      "narration": "उसने आरव का गला पकड़ा। और उसके दिमाग़ में तस्वीरें भरने लगीं। पीढ़ी दर पीढ़ी, ठाकुर ख़ानदान के बेटे, इसी पानी में डूबते हुए।",
-     "image_prompt": "Men from different eras, 1920s, 1950s, and 1990s clothes, standing in red water and reaching upwards, sepia mixed with red. Ensure the men are shown reaching upwards and standing in the water.",
+     "image_prompt": "Under dark red water, a ghostly vision. Exactly four Indian men of one noble Rajasthani family from different times sink slowly one behind the other into the depth, their arms reaching up towards the faint light above: in front a young man in a white kurta, behind him one in an old embroidered coat and turban, one in a plain old-fashioned shirt, one only a shadow. Sad faces, bubbles rising, sharp detail, no writing on the clothes",
      "camera": "pan-right",
      "fx": [
       "fog"
      ],
      "image_prompt_first": "Men from different eras, 1920s, 1950s and 1990s clothes, sinking in red water and reaching upwards, sepia mixed with red",
-     "qc_ok": true
+     "refs": []
     },
     {
      "narration": "आख़िरी तस्वीर उसके पापा की थी। वो भी यहाँ आए थे, सच जानने। और कभी नहीं लौटे।",
@@ -2932,7 +2955,7 @@
     },
     {
      "narration": "तभी कबीर का शरीर अकड़ गया। आँखें फिर सफ़ेद हो गईं। उसने चाकू निकाला और रस्सी की ओर बढ़ा।",
-     "image_prompt": "Kabir stiffening with white eyes at night, pulling out a knife and moving towards the taut rope, lamplight, menacing",
+     "image_prompt": "Night at the top of an old stone stepwell, lamplight from one side. Exactly one person, seen from the front down to the waist. Kabir stands stiff, his eyes completely white behind his glasses, his face empty and threatening. He has exactly two hands: the right hand holds a kitchen knife, the left hand grips one taut thick rope that runs past him down into the dark. No other hand, no other rope. His face clear and sharp",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -2940,7 +2963,7 @@
      "fx": [
       "flicker"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Kabir stiffening with white eyes at night, pulling out a knife and moving towards the taut rope, lamplight, menacing"
     },
     {
      "narration": "रिया ने बिना सोचे अपनी कलाई से दादी की काली डोरी खोली, उसे कबीर की कलाई पर लपेटा, और उसका हाथ दोनों हाथों से जकड़ लिया।",
@@ -2973,17 +2996,17 @@
     },
     {
      "narration": "नीचे, रुक्मणी ने कंगन को छुआ। वही धागा, जो उसने ख़ुद, सवा सौ साल पहले, मोहन की कलाई पर बाँधा था। और पूरी बावड़ी का पानी घूमने लगा।",
-     "image_prompt": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them. Only show the ghost bride and Aarav.",
+     "image_prompt": "Under water in soft red light. Exactly two people close together. On the left the ghost bride Rukmini, long black hair floating back from her pale face, in a red bridal dress, reaches out one pale hand and touches with her fingertips a thin red thread bracelet that lies on the open palm of Aarav, who floats on the right and looks at her calmly. Red water begins to swirl in circles around them. Both faces clear and sharp",
      "camera": "zoom-in",
      "refs": [
-      "rukmini"
+      "rukmini",
+      "aarav"
      ],
      "fx": [
       "glow"
      ],
      "motion": "The water begins to spiral around them",
-     "image_prompt_first": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them",
-     "qc_ok": true
+     "image_prompt_first": "Underwater, the ghost bride's pale hand touching the red thread bracelet in Aarav's palm, the red water beginning to swirl around them"
     },
     {
      "narration": "पानी में एक भँवर बना, और उसके बीच से, एक झटके के साथ, आरव ऊपर की ओर उछल पड़ा।",
@@ -3020,13 +3043,14 @@
     },
     {
      "narration": "बाबा ने मोहन की अस्थियाँ केसरिया कपड़े में हवन-कुंड के पास रखीं। दादी ने लाल जोड़ा उनके पास बिछा दिया।",
-     "image_prompt": "At night, remains wrapped in saffron cloth placed beside a sacred fire, a red bridal lehenga spread beside them, marigolds, lamps. Ensure the person in the image is not wearing the lehenga and that the remains are visible. The person should not be wearing the lehenga.",
+     "image_prompt": "Night beside a sacred fire on old stone ground. No person at all. In front of the fire lies a small bundle of saffron cloth, tied with a red thread, no longer than an arm, marigold flowers on it. Beside it a folded red bridal dress with gold embroidery is spread out. Brass oil lamps burn around them, warm light, thin smoke, quiet and holy",
      "camera": "zoom-in",
      "fx": [
       "embers",
       "glow"
      ],
-     "image_prompt_first": "At night, remains wrapped in saffron cloth placed beside a sacred fire, a red bridal lehenga spread beside them, marigolds, lamps"
+     "image_prompt_first": "At night, remains wrapped in saffron cloth placed beside a sacred fire, a red bridal lehenga spread beside them, marigolds, lamps",
+     "refs": []
     },
     {
      "narration": "तभी बावड़ी से धुंध उठी। सीढ़ियों पर गीले पैरों के निशान बनने लगे, ऊपर की ओर आते हुए। छन्न... छन्न...।",
@@ -3147,7 +3171,7 @@
     },
     {
      "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
-     "image_prompt": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water",
+     "image_prompt": "A river ghat in golden morning light, marigold flowers and small leaf lamps floating on the wide calm water. Exactly one person, seen in profile from her right side: Dadi Kesar stands on the last step at the water, looks out over the river, her two hands folded in prayer before her chest, both eyes gently closed, one tear on her cheek, a peaceful smile. Warm sunlight on her face, clear and sharp",
      "camera": "zoom-out",
      "refs": [
       "kesar"
@@ -3155,7 +3179,10 @@
      "fx": [
       "glow"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water",
+     "looks": {
+      "kesar": "Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, eyelids closed, silver nose ring, faded white odhni over her head, thick silver bangles"
+     }
     },
     {
      "narration": "कबीर पूरी तरह ठीक था। बस अब वो कभी अकेले पानी के पास नहीं जाता। और ब्याह के गानों से उसे चिढ़ हो गई थी।",

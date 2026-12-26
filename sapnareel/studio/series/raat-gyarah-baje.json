@@ -187,12 +187,13 @@
     },
     {
      "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। ईशान सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
-     "image_prompt": "a woman in a mustard yellow dupatta watching from a cafe window across a busy Lucknow street, the man crossing toward her, she vanishes",
+     "image_prompt": "A sunny morning in an old Lucknow street, clear blue sky, warm daylight, no street lamps lit, no rain. In front Naina in a mustard yellow dupatta sits inside a small cafe at the window, seen from outside through the open wooden window frame, a cup of tea before her, and looks out at the road with sad eyes. In the background on the other side of the road Ishaan in his denim jacket stands on the pavement and stares at her, surprised. Exactly two people. Both faces clear and sharp",
      "camera": "pan-right",
      "refs": [
       "naina",
       "ishaan"
-     ]
+     ],
+     "image_prompt_first": "a woman in a mustard yellow dupatta watching from a cafe window across a busy Lucknow street, the man crossing toward her, she vanishes"
     },
     {
      "narration": "मेज़ पर बस एक पुराना फ़िल्म टिकट पड़ा था। दो सीटें। उसके पीछे लिखा था, 'तुमने कहा था, ये फ़िल्म हम सौवीं बार भी साथ देखेंगे।'",
