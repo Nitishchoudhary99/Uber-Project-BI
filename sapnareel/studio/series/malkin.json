@@ -1498,13 +1498,14 @@
     },
     {
      "narration": "उसने कामिनी के सामने एक पुराना बैंक का कागज़ रखा। 'पापा ने पैसे भेजे थे, माँ। हर महीने। पर बीच में तारा के बाप ने सब खा लिया।'",
-     "image_prompt": "a man showing an old bank paper to a shocked woman on a throne",
+     "image_prompt": "Night, black sky outside the windows, no rain, no daylight. Ruined durbar hall of an old palace, torches on the walls. Exactly two people. Kamini in her red silk saree with heavy diamond jewellery sits on a carved throne, her face shocked. Samar in his white suit stands before her and holds out one old yellowed bank paper to her, hurt and serious",
      "camera": "push-in",
      "refs": [
       "samar",
       "kamini"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a man showing an old bank paper to a shocked woman on a throne"
     },
     {
      "narration": "कामिनी काँपने लगी। बीस साल की नफ़रत, एक झूठ पर खड़ी थी। वो सिंहासन से उतरी, और अपने हाथों से सावित्री की रस्सियाँ खोल दीं।",

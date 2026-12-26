@@ -1,67 +1,5 @@
 {
  "raat-gyarah-baje": {
-  "13.1": {
-   "prompt": "Midnight at the open door of a flat, warm light. Exactly two people. Ishaan, seen from behind, holds the woman tightly in his arms, relieved. Over his shoulder we see her face: Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; her eyes are open and cold",
-   "refs": [
-    "ishaan",
-    "meera"
-   ]
-  },
-  "13.2": {
-   "prompt": "Night in a small kitchen, warm lamp. Exactly two women. On the left Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she lets a second spoon of sugar fall into her tea cup and thinks of nothing. On the right Sudha, an old mother in a soft pale cotton saree with a cotton blouse and nothing over it, holds the teapot and stares at the sugar spoon, suddenly suspicious",
-   "refs": [
-    "naina",
-    "maa"
-   ]
-  },
-  "13.3": {
-   "prompt": "Night in a bedroom at a rain-wet window. Exactly two people. In front Ishaan hums with closed eyes, a gentle hopeful face, and waits for an answer. Behind him on the bed sits Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she looks away, blank and confused",
-   "refs": [
-    "ishaan",
-    "naina"
-   ]
-  },
-  "13.4": {
-   "prompt": "Night in a bedroom, one lamp. Exactly two people. In front in bed, turned away from him with open cold eyes, lies Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away. Behind her Ishaan sits on the edge of the bed and looks at her back; a sad smile that does not reach his eyes",
-   "refs": [
-    "meera",
-    "ishaan"
-   ]
-  },
-  "13.5": {
-   "prompt": "Three o'clock at night, moonlight. On the balcony with her back to the room stands Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she whispers into a phone, hand before her mouth. Inside behind the half open balcony door Ishaan in a dark kurta stands in the shadow and listens, shocked. Exactly two people",
-   "refs": [
-    "meera",
-    "ishaan"
-   ]
-  },
-  "13.7": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people. In front Naina in her yellow kurta sits on the floor, wrists and ankles tied with rope, just awake, dazed and frightened. In the dark corner behind her sits a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, chained by the wrists to the wall, and looks at her",
-   "refs": [
-    "naina"
-   ]
-  },
-  "18.2": {
-   "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. Exactly two people. On the left Rajeev Rai in his black bandhgala shouts with rage and presses the muzzle of one pistol against the temple of Ishaan. On the right Ishaan in his denim jacket sits at the microphone, calm and unshaken, and keeps speaking into it",
-   "refs": [
-    "rai",
-    "ishaan"
-   ]
-  },
-  "18.5": {
-   "prompt": "Night in a small radio studio, red on-air light. Exactly two people. Meera in her black leather jacket has grabbed the arm of Rajeev Rai with both hands and pushes his pistol up towards the ceiling, she cries out desperately. Rajeev Rai in his black bandhgala, furious, not smiling, tries to pull free",
-   "refs": [
-    "meera",
-    "rai"
-   ]
-  },
-  "18.6": {
-   "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. The big studio window behind has a bullet hole with long cracks. Exactly two people on the floor: Meera in her black leather jacket sinks down with closed eyes, one hand pressed on her side; Ishaan in his denim jacket kneels and catches her in his arms, horrified",
-   "refs": [
-    "meera",
-    "ishaan"
-   ]
-  },
   "2.1": {
    "prompt": "Dusk in a narrow old Lucknow lane. Ishaan seen from behind and a little from the side at the bottom of the picture looks up at an old locked house. On the closed glass of one upstairs window somebody has painted a big pale yellow full moon. All windows and doors are shut, a rusty padlock on the front door, nobody inside, no other person. One street lamp, everything sharp",
    "refs": [
@@ -75,7 +13,7 @@
    ]
   },
   "7.3": {
-   "prompt": "Night in a dim radio studio with a red lamp. Exactly one person: Ishaan in his denim jacket, headphones on his ears, at a big microphone. He has just heard something terrible: frozen, eyes wide, lips slightly open, fear in his face, no smile",
+   "prompt": "Night in a dim radio studio with one red lamp. Exactly one person: Ishaan in his denim jacket sits at the desk, one pair of headphones hangs around his neck, nothing on his ears, his wavy hair free. With one hand he presses a black telephone receiver to his ear and has just heard something terrible: frozen, eyes wide, lips slightly open, fear in his face, no smile. Exactly one microphone stands on the desk in front of him",
    "refs": [
     "ishaan"
    ]
@@ -108,7 +46,7 @@
    ]
   },
   "15.2": {
-   "prompt": "Night in a dark office high above the city, city lights behind glass. Exactly two people. On the left Rajeev Rai in his black bandhgala, furious, his arm still stretched out after a throw. On the wall behind him a wet splash of whisky runs down, broken glass lies on the floor. On the right Meera in her black leather jacket flinches back, frightened",
+   "prompt": "Night in a dark elegant office high above the city, city lights behind the glass front. Exactly two people. On the left behind a heavy desk with papers stands Rajeev Rai in his black bandhgala, shouting with rage, brows drawn together, mouth open, his fist on the desk. On the right Meera in her black leather jacket flinches back, frightened, both hands raised in front of her. On the floor at her feet lie the shards of a broken whisky glass in a small wet puddle",
    "refs": [
     "rai",
     "meera"
@@ -149,28 +87,10 @@
    ]
   },
   "10.5": {
-   "prompt": "A bare prison visiting room, cold tube light, a wooden chair lies knocked over on the floor. Old Gajendra has collapsed on the floor on his side, his body cramped, both hands clutching his own throat, mouth open, struggling for breath, his black cap fallen beside him. A frightened police guard in khaki runs towards him from the open door. Exactly two people",
+   "prompt": "A bare prison visiting room, cold tube light. In front an old man, Gajendra, with white beard, his bald grey head uncovered, brown waistcoat over a white kurta, has collapsed on the floor on his back, both hands clutching his own throat, mouth wide open, struggling for breath. Beside him lies a wooden chair tipped over on its side. A frightened police guard in khaki runs towards him from the open door. Exactly two people, no cap",
    "refs": [
     "gajendra"
    ]
-  },
-  "13.1": {
-   "prompt": "A dark cave with glowing veins of gold in the rock. Two strong men in dark jackets hold Gauri by both arms from the left and the right; she pulls against them, angry. In front of them Devendra in his black jacket over a white kurta strolls closer, hands behind his back, with a cold smile. Exactly four people, nobody shakes hands",
-   "refs": [
-    "gauri",
-    "devendra"
-   ]
-  },
-  "13.4": {
-   "prompt": "A dark cave with glowing veins of gold in the rock. In front Gauri, held at her arm by one man in a dark jacket, turns her tearful, brave face towards her mother. Further back Sharda, pale, with open black hair and a faint blue glow, kneels in black iron chains and looks at her daughter. Exactly three people",
-   "refs": [
-    "gauri",
-    "sharda"
-   ]
-  },
-  "8.7": {
-   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit. Close-up from above of the open stiff hand of an old man, palm up, resting on his knee, the sleeve of a patched khaki coat, wrinkled skin and fingers covered with white frost. In the middle of the palm lies one rough lump of raw gold as big as a walnut, with a row of small dents along its edge. Behind it, out of focus, grey rock. Only the one hand in the picture, no ring",
-   "refs": []
   },
   "17.4": {
    "prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of a small stone hill temple. In the middle the ghost woman Sharda with long loose black hair in a faded blue dress and an old shawl, and beside her the little ghost boy Chhotu, 6, in his red sweater, both in a soft silver glow. Behind them stand many small village children made of pale light. In front on the right an old village woman in a brown shawl weeps with both hands on her mouth, an axe lies on the ground before her feet",
@@ -429,13 +349,6 @@
   "18.6": {
    "prompt": "Night, black sky outside the windows, no rain, no daylight. An empty bedroom in a haveli, one warm lamp, an empty bed with a thrown back blanket. The window stands wide open into the black night, a white curtain blows into the room, one small paper note is pinned to the curtain. No person",
    "refs": []
-  },
-  "20.2": {
-   "prompt": "Night, black sky outside the windows, no rain, no daylight. Ruined durbar hall of an old palace, torches on the walls. Exactly two people. Kamini in her red silk saree with heavy diamond jewellery sits on a carved throne, her face shocked. Samar in his white suit stands before her and holds out one old yellowed bank paper to her, hurt and serious",
-   "refs": [
-    "samar",
-    "kamini"
-   ]
   }
  },
  "upar-wala-kamra": {

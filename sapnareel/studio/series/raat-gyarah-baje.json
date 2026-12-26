@@ -996,36 +996,38 @@
    "scenes": [
     {
      "narration": "आधी रात 'नैना' घर लौटी। पीला दुपट्टा, थकी आँखें। ईशान ने दौड़कर उसे सीने से लगा लिया। 'कहाँ थी तुम? फ़ोन क्यों बंद था? मैं मर रहा था डर से।'",
-     "image_prompt": "Midnight in the doorway of a small warm flat. A man in a denim jacket, seen only from behind, holds a woman tightly in his arms. Over his shoulder we see her face: Meera, straight hair, a mustard yellow dupatta around her neck, her eyes open, cold and calculating, looking past him. Exactly two people, one man from behind and one woman",
+     "image_prompt": "Midnight at the open door of a flat, warm light. Exactly two people. Ishaan, seen from behind, holds the woman tightly in his arms, relieved. Over his shoulder we see her face: Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; her eyes are open and cold",
      "camera": "push-in",
      "refs": [
+      "ishaan",
       "meera"
      ],
      "image_prompt_first": "a man hugging a woman in a yellow dupatta at the door of a home at night"
     },
     {
      "narration": "माँ ने चाय बनाई। 'नैना' ने कप उठाया, और दो चम्मच चीनी डाल दी। माँ का हाथ रुक गया। नैना बारह साल से बिना चीनी की चाय पीती थी।",
-     "image_prompt": "an old mother noticing a woman adding sugar to tea, a subtle frown",
+     "image_prompt": "Night in a small kitchen, warm lamp. Exactly two women. On the left Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she lets a second spoon of sugar fall into her tea cup and thinks of nothing. On the right Sudha, an old mother in a soft pale cotton saree with a cotton blouse and nothing over it, holds the teapot and stares at the sugar spoon, suddenly suspicious",
      "camera": "push-in",
      "refs": [
-      "maa",
-      "meera"
-     ]
+      "naina",
+      "maa"
+     ],
+     "image_prompt_first": "an old mother noticing a woman adding sugar to tea, a subtle frown"
     },
     {
      "narration": "रात को खिड़की के पास ईशान ने वो धुन गुनगुनाई। उनकी धुन। जिसकी अगली पंक्ति हमेशा नैना पूरी करती थी। उसने गुनगुनाकर इंतज़ार किया।",
-     "image_prompt": "The scene should show: the hero humming softly at a window at night, Meera in a yellow dupatta behind him. Make sure the woman in the yellow dupatta matches the reference photo of Meera.",
+     "image_prompt": "Night in a bedroom at a rain-wet window. Exactly two people. In front Ishaan hums with closed eyes, a gentle hopeful face, and waits for an answer. Behind him on the bed sits Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she looks away, blank and confused",
      "camera": "push-in",
      "refs": [
       "ishaan",
-      "meera"
+      "naina"
      ],
      "mood": "pyaar",
      "image_prompt_first": "the hero humming softly at a window at night, a woman in a yellow dupatta behind him"
     },
     {
      "narration": "पर पीछे से कोई आवाज़ नहीं आई। 'नैना' ने करवट ले ली। 'आज बहुत थक गई हूँ, कल।' ईशान मुस्कुराया। पर वो मुस्कान, उसकी आँखों तक नहीं पहुँची।",
-     "image_prompt": "A woman turning away to bed, the man watching her back with dawning suspicion. Make sure the woman is clearly turning away and moving towards a bed.",
+     "image_prompt": "Night in a bedroom, one lamp. Exactly two people. In front in bed, turned away from him with open cold eyes, lies Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away. Behind her Ishaan sits on the edge of the bed and looks at her back; a sad smile that does not reach his eyes",
      "camera": "push-in",
      "refs": [
       "meera",
@@ -1036,13 +1038,14 @@
     },
     {
      "narration": "रात के तीन बजे ईशान की नींद खुली। बालकनी का दरवाज़ा आधा खुला था। 'नैना' फ़ोन पर फुसफुसा रही थी। 'उसे कोई शक नहीं है। कल वो स्टेशन के कागज़ों पर दस्तख़त कर देगा।'",
-     "image_prompt": "a woman whispering on a phone on a dark balcony, the man listening behind a curtain",
+     "image_prompt": "Three o'clock at night, moonlight. On the balcony with her back to the room stands Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she whispers into a phone, hand before her mouth. Inside behind the half open balcony door Ishaan in a dark kurta stands in the shadow and listens, shocked. Exactly two people",
      "camera": "push-in",
      "refs": [
       "meera",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman whispering on a phone on a dark balcony, the man listening behind a curtain"
     },
     {
      "narration": "ईशान चुपचाप बिस्तर पर लौट आया। आँखें बंद कीं, जैसे सो रहा हो। पर चाँद की रोशनी में, उसकी खुली आँखें छत को घूरती रहीं।",
@@ -1056,12 +1059,13 @@
     },
     {
      "narration": "उसी वक़्त, शहर के बाहर, एक तहख़ाने में असली नैना ने आँखें खोलीं। हाथ-पैर बँधे। सिर में दर्द। और कोने के अँधेरे में, ज़ंजीरों में जकड़ा, एक दाढ़ी वाला आदमी। मीरा का पति, जो तीन साल से 'विदेश' में था।",
-     "image_prompt": "a basement with a tied-up woman waking, a gaunt bearded man in chains in the corner",
+     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people. In front Naina in her yellow kurta sits on the floor, wrists and ankles tied with rope, just awake, dazed and frightened. In the dark corner behind her sits a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, chained by the wrists to the wall, and looks at her",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a basement with a tied-up woman waking, a gaunt bearded man in chains in the corner"
     }
    ]
   },
@@ -1371,13 +1375,14 @@
     },
     {
      "narration": "राय ने बंदूक निकाली, और ईशान की कनपटी पर रख दी। 'बंद करो शो!' ईशान की आवाज़ नहीं काँपी। 'सब पुल से उतरो। बच्चों को पहले। घबराओ मत। एक-दूसरे का हाथ पकड़ो।'",
-     "image_prompt": "a silver-haired man pointing a gun at the hero who keeps speaking into the microphone",
+     "image_prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. Exactly two people. On the left Rajeev Rai in his black bandhgala shouts with rage and presses the muzzle of one pistol against the temple of Ishaan. On the right Ishaan in his denim jacket sits at the microphone, calm and unshaken, and keeps speaking into it",
      "camera": "push-in",
      "refs": [
       "rai",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a silver-haired man pointing a gun at the hero who keeps speaking into the microphone"
     },
     {
      "narration": "और लखनऊ ने उसकी बात मानी। कोई भगदड़ नहीं। लोग एक-दूसरे का हाथ पकड़कर उतरने लगे। जैसे ईशान की आवाज़, उन्हें थामे हुए थी।",
@@ -1397,23 +1402,25 @@
     },
     {
      "narration": "स्टेशन में मीरा आगे बढ़ी, और राय का हाथ पकड़ लिया। 'बस करो! वो तुम्हारा बेटा है!' बरसों में पहली बार, उसने किसी और के लिए आवाज़ उठाई थी।",
-     "image_prompt": "a woman grabbing a man's gun arm in a studio, a struggle",
+     "image_prompt": "Night in a small radio studio, red on-air light. Exactly two people. Meera in her black leather jacket has grabbed the arm of Rajeev Rai with both hands and pushes his pistol up towards the ceiling, she cries out desperately. Rajeev Rai in his black bandhgala, furious, not smiling, tries to pull free",
      "camera": "push-in",
      "refs": [
       "meera",
       "rai"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a woman grabbing a man's gun arm in a studio, a struggle"
     },
     {
      "narration": "गोली चली। माइक के पीछे का शीशा चूर-चूर हो गया। और मीरा, बहुत धीरे, ज़मीन पर गिरी।",
-     "image_prompt": "a studio window shattering, a woman falling to the floor, the hero turning in shock",
+     "image_prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. The big studio window behind has a bullet hole with long cracks. Exactly two people on the floor: Meera in her black leather jacket sinks down with closed eyes, one hand pressed on her side; Ishaan in his denim jacket kneels and catches her in his arms, horrified",
      "camera": "push-in",
      "refs": [
       "meera",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a studio window shattering, a woman falling to the floor, the hero turning in shock"
     },
     {
      "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, नैना की टॉर्च की रोशनी में, टाइमर पर लाल अंक चमके। एक मिनट।",

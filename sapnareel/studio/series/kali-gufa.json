@@ -672,11 +672,11 @@
     },
     {
      "narration": "उनकी आँखें दूध जैसी सफ़ेद थीं। और जमी हुई मुट्ठी में, सोने का एक टुकड़ा था। उस पर छोटे-छोटे दाँतों के निशान थे। किसी बच्चे के दाँत।",
-     "image_prompt": "close-up of a frozen old hand clutching a gold nugget with tiny bite marks",
+     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit. Close-up from above of the open stiff hand of an old man, palm up, resting on his knee, the sleeve of a patched khaki coat, wrinkled skin and fingers covered with white frost. In the middle of the palm lies one rough lump of raw gold as big as a walnut, with a row of small dents along its edge. Behind it, out of focus, grey rock. Only the one hand in the picture, no ring",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "close-up of a frozen old hand clutching a gold nugget with tiny bite marks"
     }
    ]
   },
@@ -991,7 +991,7 @@
    "scenes": [
     {
      "narration": "देवेंद्र के आदमियों ने गौरी की बाँहें जकड़ लीं। देवेंद्र आराम से टहलता हुआ आया। 'बीस साल तेरी माँ ने भैरो को भूखा रखा। हर बच्चे को बचाया। इसीलिए उसे बाँधा गया।'",
-     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. In front Gauri, seen from the side, is held by the arm by a strong man in a black jacket standing behind her; she glares. Facing her stands Devendra, slick hair, moustache, black jacket over a white kurta, one hand raised, explaining with a cold smile. Exactly three people, only one woman",
+     "image_prompt": "A dark cave with glowing veins of gold in the rock. Two strong men in dark jackets hold Gauri by both arms from the left and the right; she pulls against them, angry. In front of them Devendra in his black jacket over a white kurta strolls closer, hands behind his back, with a cold smile. Exactly four people, nobody shakes hands",
      "camera": "push-in",
      "refs": [
       "gauri",
@@ -1022,7 +1022,7 @@
     },
     {
      "narration": "गौरी ने माँ की तरफ़ देखा। बाँहें जकड़ी थीं, पर आवाज़ आज़ाद। 'माँ, बीस साल तुम अकेली लड़ीं। अब मैं हूँ।'",
-     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. Close-up of Gauri, held from behind by the hands of two men, not struggling any more: she looks with fierce love and wet eyes at the soft white glow of her ghost mother Sharda in chains in front of her",
+     "image_prompt": "A dark cave with glowing veins of gold in the rock. In front Gauri, held at her arm by one man in a dark jacket, turns her tearful, brave face towards her mother. Further back Sharda, pale, with open black hair and a faint blue glow, kneels in black iron chains and looks at her daughter. Exactly three people",
      "camera": "push-in",
      "refs": [
       "gauri",
