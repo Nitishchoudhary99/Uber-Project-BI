@@ -107,6 +107,86 @@
    "refs": [
     "ishaan"
    ]
+  },
+  "6.4": {
+   "prompt": "Night in a dark bare room, only cold moonlight, a big full moon in a black sky behind the window. Exactly two people. Ishaan in his denim jacket kneels and unties the ropes from the wrists of Naina in her mustard kurta, who sits on a wooden chair, exhausted, in tears of relief. In the doorway behind them the beam of one police torch",
+   "refs": [
+    "ishaan",
+    "naina"
+   ]
+  },
+  "7.2": {
+   "prompt": "Evening inside a small warm living room, one table lamp. Exactly one person: his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, sits in an armchair beside an old wooden radio with a glowing dial, one hand on the radio, moved to happy tears. An untouched cup of tea stands on the table",
+   "refs": [
+    "maa"
+   ]
+  },
+  "7.3": {
+   "prompt": "Night in a dim radio studio with a red lamp. Exactly one person: Ishaan in his denim jacket, headphones on his ears, at a big microphone. He has just heard something terrible: frozen, eyes wide, lips slightly open, fear in his face, no smile",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "10.3": {
+   "prompt": "Bright morning in the lobby of a radio station, sunlight. His mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, stands frozen in shock, both hands at her mouth, staring at something in front of her. On the tiled floor at her feet lies an open steel lunch box on its side, yellow lentil soup spilled around it. Exactly one woman, nobody else near",
+   "refs": [
+    "maa"
+   ]
+  },
+  "10.4": {
+   "prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, hurries away towards the viewer, pale, in tears. Behind her stands Rajeev Rai in his black bandhgala, hands behind his back, and smiles coldly after her. A spilled steel lunch box lies on the floor between them",
+   "refs": [
+    "maa",
+    "rai"
+   ]
+  },
+  "10.5": {
+   "prompt": "Evening in a small warm living room, one table lamp, a sofa. Exactly two people. Ishaan in his denim jacket holds his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, gently by both shoulders and asks her, urgent and worried. She looks down and away, afraid to answer",
+   "refs": [
+    "ishaan",
+    "maa"
+   ]
+  },
+  "10.7": {
+   "prompt": "Evening in a small warm living room, one table lamp, a sofa. Exactly two people sit side by side. His mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, with an old open photo album on her lap, looks down and whispers, tears on her cheeks. Beside her Ishaan in his denim jacket stares at her, shattered, wet eyes",
+   "refs": [
+    "maa",
+    "ishaan"
+   ]
+  },
+  "14.2": {
+   "prompt": "Bright morning in a small home kitchen with a gas stove and steel pots, daylight from a window. Exactly two people. Ishaan in his denim jacket bends close and whispers into the ear of his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree. She listens with a serious face and presses his hand",
+   "refs": [
+    "ishaan",
+    "maa"
+   ]
+  },
+  "15.2": {
+   "prompt": "Night in a dark office high above the city, city lights behind glass. Exactly two people. On the left Rajeev Rai in his black bandhgala, furious, his arm still stretched out after a throw. On the wall behind him a wet splash of whisky runs down, broken glass lies on the floor. On the right Meera in her black leather jacket flinches back, frightened",
+   "refs": [
+    "rai",
+    "meera"
+   ]
+  },
+  "15.5": {
+   "prompt": "Night in a dark living room, the lamp is off. Exactly one person: Ishaan in his denim jacket stands bent over an old wooden radio on a table, both hands on the table, and stares at its glowing orange dial, frozen with fear. The glow lights his face from below",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "19.7": {
+   "prompt": "Night in a dark radio studio, one red lamp. Exactly one person: Ishaan in his denim jacket looks down at the phone in his hand; we see only the dark back of the phone, its light falls on his face. Tears, clenched jaw, grim resolve, no smile",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "20.4": {
+   "prompt": "Rainy night high on the platform of a radio tower, a red warning lamp above, city lights far below. Exactly three people. On the right his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, and Ishaan in his denim jacket hold each other tight, crying. On the left, apart from them, Rajeev Rai in his black bandhgala has sunk to his knees, broken, his head bowed. Faint blue police light from below",
+   "refs": [
+    "maa",
+    "ishaan",
+    "rai"
+   ]
   }
  },
  "kali-gufa": {
@@ -219,6 +299,13 @@
    "prompt": "Night at the edge of a misty deodar forest. Exactly two people. On the left the little ghost boy Chhotu, 6, in his red sweater, a faint glow around him, stands with both arms hanging down at his sides and looks up, frightened, tears in his eyes. On the right Gauri kneels on the path in front of him, at the height of his eyes, and listens, shocked; a lit lantern stands on the ground beside her",
    "refs": [
     "chhotu",
+    "gauri"
+   ]
+  },
+  "8.5": {
+   "prompt": "Night on a forest path in the mountains, moon behind pines, far behind the dark mouth of a cave. Exactly two people. Old Hari kaka in his woollen cap and patched khaki coat holds a lit kerosene lantern by its handle in his raised right hand and smiles gently, ready to go. Gauri in her maroon kurta with grey shawl holds him back by his left arm with both hands, begging, tears in her eyes",
+   "refs": [
+    "rehmat",
     "gauri"
    ]
   }
@@ -510,6 +597,73 @@
    "refs": [
     "raghu"
    ]
+  },
+  "15.1": {
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. A long table with men in dark suits on both sides. At the head stands one big empty leather chair. To the left of it sits Tara with short hair in a pastel saree, sure of victory; to the right of it Kamini in a red silk saree with heavy diamonds. Exactly two women",
+   "refs": [
+    "tara",
+    "kamini"
+   ]
+  },
+  "15.2": {
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Tara with short hair in a pastel saree has risen at the long table, leans on it with both hands and speaks with cold contempt. Men in dark suits sit on both sides and look up at her. Exactly one woman",
+   "refs": [
+    "tara"
+   ]
+  },
+  "15.4": {
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows. On the left stands Ananya in a rich red saree with a golden border, proud and calm, one arm stretched out to a big screen on the wall. The screen shows only the face of Samar in a white suit, sad and serious. In front the backs of three men in dark suits at the table. Exactly one woman",
+   "refs": [
+    "ananya",
+    "samar"
+   ]
+  },
+  "15.6": {
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows. In front, close, Raghav in a black suit with an open white shirt and a white arm sling turns his face away, wet eyes, a face like stone. Behind him two policemen in khaki lead away Tara with short hair in a pastel saree, she looks back at him, crying. Exactly four people",
+   "refs": [
+    "raghu",
+    "tara"
+   ]
+  },
+  "16.2": {
+   "prompt": "Misty morning on the stone steps of a lake, thin smoke of a burnt-down pyre behind. Exactly two people, both in plain white. Vikram, silver hair and moustache, sits broken at the feet of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, looks up at her with folded hands and tears. She stands and looks down at him, deeply hurt",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "16.4": {
+   "prompt": "Night in an empty bedroom of a haveli, dark window, one small table lamp, no rain. Exactly one person: Ananya in a red saree stands at a writing desk and picks up an unfinished handwritten letter, her other hand at her mouth. On the desk lie a pen and the framed photo of a man in a white suit",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "16.6": {
+   "prompt": "Night in a bedroom, one lamp, dark window, no rain. Exactly two people. Raghav in a white shirt has just been shaken awake and sits upright in bed, wide awake, alarmed. Ananya in a red saree kneels beside him on the edge of the bed, holds him by the arm with one hand and a letter in the other, breathless, urgent",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  },
+  "16.7": {
+   "prompt": "Night outside the iron gate of a haveli, almost everything black. Close view of one man's right hand that holds a burning lighter with a small warm flame. The flame lights the back of the hand, where two dark tattooed capital letters stand: SM. Behind it, in the shadow, only the lower half of the man's face with a cigarette. No second hand",
+   "refs": []
+  },
+  "17.3": {
+   "prompt": "Bright morning in a room of a haveli with big sunny windows, no rain. Exactly two people. Raghav in a white shirt has lifted Ananya in a red saree up in both arms and carries her, laughing with joy; she has one arm around his neck and holds a folded paper in the other hand, laughs and cries at the same time",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  },
+  "17.4": {
+   "prompt": "Night in the courtyard of a haveli full of hundreds of small clay lamps, warm golden light, dry, no rain. Exactly two people side by side in front of a small house temple. On the left Vikram, silver hair and moustache, in a cream silk kurta. On the right Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery. Together they hold one brass plate with a burning lamp, at peace",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "17.6": {
+   "prompt": "Night in a kitchen of a haveli, one warm lamp, dark window, no rain. Close view: the hand of a veiled maid holds out a glass of milk; on one finger a pale old burn scar. Behind it, sharp, the face of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, who stares at the scar on the finger, her eyes wide with a terrible memory",
+   "refs": []
   }
  },
  "upar-wala-kamra": {
@@ -547,6 +701,13 @@
   "6.6": {
    "prompt": "Soft morning sun on the wooden verandah of an old hill house. Meera sits on a low wooden chair, her long hair in exactly one loose braid, maroon shawl over a cream kurta. A child's small yellow knitted cardigan with brown buttons lies in her lap, both her hands rest on it. A quiet, peaceful, slightly sad smile, dry eyes, looking at the hills. Exactly one person",
    "refs": [
+    "meera"
+   ]
+  },
+  "12.2": {
+   "prompt": "Night in the cab of an old truck on a foggy mountain road, dim dashboard light, white fog behind the windscreen. Exactly two people side by side, seen from the front through the windscreen. On the right Mohan in his faded brown jacket and woollen cap holds the steering wheel, afraid, tears in his eyes. On the left Meera in her maroon shawl looks at him, calm and firm, and has laid one hand on his forearm",
+   "refs": [
+    "mohan",
     "meera"
    ]
   }
