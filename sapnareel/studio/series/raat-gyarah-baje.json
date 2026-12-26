@@ -1092,11 +1092,12 @@
     },
     {
      "narration": "ईशान ने शीशे में खुद को देखा। 'अगर राय को लगता है कि मैं उसके जाल में फँस गया हूँ, तो फँसने दो उसे। इस बार खेल मैं खेलूँगा।'",
-     "image_prompt": "the hero looking at himself in a mirror, determination, dim light",
+     "image_prompt": "Bright morning daylight in a simple bathroom with white tiles, a small window. Ishaan in his denim jacket stands at the washbasin, seen from behind over his shoulder, and looks at himself in the mirror on the wall. In the mirror we see his face clear and sharp from the front: determined, cold, a hard look in his eyes. Nobody else in the picture",
      "camera": "push-in",
      "refs": [
       "ishaan"
-     ]
+     ],
+     "image_prompt_first": "the hero looking at himself in a mirror, determination, dim light"
     },
     {
      "narration": "तहख़ाने में, ज़ंजीरों वाले आदमी ने नैना को फुसफुसाकर बताया। 'राय को गोमती किनारे की सारी ज़मीन चाहिए। तुम्हारा स्टेशन, पुराना पुल, पूरा किनारा। वहाँ सबसे बड़ा मॉल बनेगा।'",

@@ -464,11 +464,9 @@
     },
     {
      "narration": "गुफा से ठंडी हवा का एक तूफ़ान उठा। मशालें बुझ गईं। और भीड़ ने देखा, गुफा के मुहाने पर रोशनी के छोटे-छोटे बच्चे खड़े थे। प्रधान घुटनों पर गिर पड़ा।",
-     "image_prompt": "Night in front of a big cave mouth, all torches have gone out, blue smoke. In the cave mouth stand six small village children in woollen sweaters and frocks, softly glowing with warm golden light, calm faces, hand in hand. In front, seen from the side, the village head Gajendra Negi in his black cap falls on his knees before them in terror, not smiling",
+     "image_prompt": "Night at the mouth of a dark cave in a pine forest, thin smoke from burnt-out torches lying dead on the ground, no fire. In the cave mouth stand five see-through little children between five and nine years old made of soft white light: two girls with plaits in long frocks and three small boys in shirts and shorts, smooth young faces, no beards, no caps, calm. In front of them, seen from behind, one grown man in a black cap and a brown waistcoat over a white kurta has fallen to his knees, his hands raised to his head in terror. Exactly five children and one man",
      "camera": "pan-right",
-     "refs": [
-      "gajendra"
-     ],
+     "refs": [],
      "fx": [
       "fog"
      ],
@@ -1492,14 +1490,15 @@
     },
     {
      "narration": "शारदा ने गौरी के माथे को चूमा। ठंडा नहीं, गर्म। 'अब मैं जा सकती हूँ, मेरी गौरी।' और छोटू ने हाथ हिलाया। 'दीदी, लोरी गाती रहना। हम सुनेंगे।'",
-     "image_prompt": "a glowing ghost mother kissing her daughter's forehead at sunrise, a glowing boy waving",
+     "image_prompt": "Early dawn in a misty deodar forest, first golden light. Exactly three people. Sharda, a softly glowing ghost with long loose hair in a blue ghagra, holds the face of Gauri in both hands, their foreheads touch, both have their eyes closed and smile through tears. A step beside them the little ghost boy Chhotu in his red sweater smiles at us and waves goodbye with one hand",
      "camera": "push-in",
      "refs": [
       "sharda",
       "gauri",
       "chhotu"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a glowing ghost mother kissing her daughter's forehead at sunrise, a glowing boy waving"
     },
     {
      "narration": "सूरज की पहली किरण के साथ सारी रोशनियाँ आसमान में घुल गईं। देवेंद्र ने ख़ुद पुलिस को सब बताया। और उसी दिन, खदान का मुँह पत्थरों से हमेशा के लिए बंद कर दिया गया।",
@@ -1510,13 +1509,14 @@
     },
     {
      "narration": "अगले बसंत, खदान के ऊपर गाँव ने देवदार के सौ पौधे लगाए। हर खोए बच्चे के नाम एक। और हर शाम, जब सूरज डूबता है, गौरी और मुन्नी उनके बीच बैठकर वही लोरी गाते हैं। और कहते हैं, हवा जवाब में, हँसती है।",
-     "image_prompt": "a teacher and a little girl with a red ribbon singing among young deodar saplings at sunset, mountains glowing",
+     "image_prompt": "Spring evening on a green hillside, golden sunset, snow peaks far away. Many small young deodar trees in rows, each with a red ribbon. In the middle Gauri and Munni sit side by side in the grass, Munni leans her head on her; both sing softly and smile, the wind in their hair",
      "camera": "zoom-out",
      "refs": [
       "gauri",
       "munni"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a teacher and a little girl with a red ribbon singing among young deodar saplings at sunset, mountains glowing"
     }
    ]
   }
