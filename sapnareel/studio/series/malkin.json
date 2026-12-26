@@ -81,7 +81,7 @@
     },
     {
      "narration": "उस रात अनन्या ने अमीर समर से शादी के लिए मना कर दिया। कामिनी मुस्कुराई। बोली, ठीक है, तो तेरी शादी इस घर के ड्राइवर से होगी।",
-     "image_prompt": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall. The older woman must have a cold or cruel smile.",
+     "image_prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women. On the left Kamini in her red silk saree with heavy diamonds, one eyebrow raised, looks down at the other with a thin, cold, mocking smile, lips closed. On the right Ananya in a simple pink anarkali with long sleeves, not a saree, stares back at her in shock, eyes wet, lips parted. Medium shot, both faces clear",
      "camera": "push-in",
      "refs": [
       "kamini",
@@ -89,8 +89,7 @@
      ],
      "mood": "gussa",
      "motion": "The elegant woman in the red saree leans closer with a cold smile while the young woman steps back in shock, chandelier light flickering",
-     "image_prompt_first": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall",
-     "qc_ok": true
+     "image_prompt_first": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall"
     },
     {
      "narration": "रघु। चुपचाप रहने वाला ड्राइवर, जिसकी आँखों में कुछ ऐसा था जो नौकरों की आँखों में नहीं होता। उसने सिर झुकाया, और हाँ कह दी।",
@@ -103,7 +102,7 @@
     },
     {
      "narration": "मंडप में न बाजे थे, न बाराती। सात फेरों में हर फेरा अनन्या के लिए एक सज़ा था। और रघु, हर फेरे पर उसका आँचल सँभाले चलता रहा।",
-     "image_prompt": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a plain white shirt with sleeves rolled up gently holding her dupatta",
+     "image_prompt": "Night, a small lonely wedding mandap with a few marigold strings and a low sacred fire, no guests, empty chairs in the dark. Exactly two people walk slowly around the fire. In front Ananya as a bride in a red lehenga, head bowed, tears on her cheeks, not smiling. One step behind her Raghav in a plain white shirt with sleeves rolled up carefully holds the end of her red dupatta so that it does not touch the fire, his face serious and gentle, not smiling",
      "camera": "push-in",
      "refs": [
       "ananya",
@@ -111,8 +110,7 @@
      ],
      "mood": "dukh",
      "motion": "The bride walks slowly around the sacred fire with tears in her eyes while the groom gently holds her dupatta, fire sparks rising in the night",
-     "image_prompt_first": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta",
-     "qc_ok": true
+     "image_prompt_first": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta"
     },
     {
      "narration": "सर्वेंट क्वार्टर की पहली रात। अनन्या ने दरवाज़ा बंद कर लिया। बोली, मुझे छूना भी मत। रघु ने बस एक तकिया उठाया, और ज़मीन पर सो गया।",
@@ -525,13 +523,13 @@
     },
     {
      "narration": "सुबह अनन्या के बिस्तर पर एक लाल मख़मल का डिब्बा रखा था। कोई नहीं जानता था कि ये अंदर कैसे आया। अंदर था एक पुराना मंगलसूत्र, और एक पीली पड़ चुकी तस्वीर।",
-     "image_prompt": "a red velvet gift box opened on a bed, inside an old gold mangalsutra and a faded photograph, a shocked young woman looking at it",
+     "image_prompt": "Morning light in a bedroom. Exactly one person: Ananya in a soft pink anarkali sits alone on the bed and looks down, shocked, at an open red velvet box in front of her. In the box lie an old gold and black bead mangalsutra and one small yellowed photograph. Nobody else in the room",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a red velvet gift box opened on a bed, inside an old gold mangalsutra and a faded photograph, a shocked young woman looking at it"
     },
     {
      "narration": "तस्वीर में एक औरत थी। बिल्कुल अनन्या जैसी। पीछे काँपती लिखावट में लिखा था, 'तेरी माँ बीमारी से नहीं मरी, अनन्या। और तेरे पापा जानते हैं, किसने मारा।'",
@@ -1141,18 +1139,18 @@
     },
     {
      "narration": "अनन्या ने एक पेन-ड्राइव लगाई। स्क्रीन पर समर का चेहरा आया। मरने से एक रात पहले रिकॉर्ड किया हुआ। और उसकी ज़ुबानी, तारा और कामिनी की पूरी साज़िश।",
-     "image_prompt": "A modern glass boardroom on the fifty-fifth floor of a Mumbai office tower, skyline and sea behind the windows, no palace arches. On a large wall screen the face of Samar in a white suit, tired, speaking a confession into the camera; before it in the half dark the shocked faces of the people at the table, Ananya standing beside the screen with her arms folded. No letters",
+     "image_prompt": "A glass board room high above Mumbai at night. Ananya in a rich gold and red silk saree stands beside a large screen and points at it. On the screen, and only there, the face of Samar speaks to the camera. Four board members in dark suits and grey hair, seen from behind, sit at the table and stare at the screen, shocked",
      "camera": "push-in",
      "refs": [
-      "samar",
-      "ananya"
+      "ananya",
+      "samar"
      ],
      "mood": "dar",
      "image_prompt_first": "a large boardroom screen playing a video confession, shocked faces of board members"
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
-     "image_prompt": "A grand boardroom in an old palace, lamps lit. In front Tara, in a pastel saree, has fallen on her knees and clings to Raghav's feet, crying and begging; Raghav, in his plain white shirt, stands above her, his face turned away in pain. Behind them two Indian police officers in khaki wait at the door and board members stand up from a long table. No letters",
+     "image_prompt": "A modern glass board room high above Mumbai at night. In the middle Tara in a pastel saree has fallen on her knees, hands folded, weeping and begging. Raghav in a black suit, one arm in a white sling, stands in front of her and looks away, hurt. Behind them two policemen in khaki and board members in dark suits stand by the table",
      "camera": "push-in",
      "refs": [
       "tara",
@@ -1192,18 +1190,11 @@
    "scenes": [
     {
      "narration": "पिछोला के घाट पर समर की चिता जली। सफ़ेद कपड़ों में पूरा परिवार। और सावित्री ने बीस साल में पहली बार अपने बेटे को छुआ, वो भी लकड़ियों के बीच।",
-     "image_prompt": "Grey dawn on the stone ghat of Lake Pichola in Udaipur, a wooden funeral pyre burning by the water. The family stands around it all in plain white clothes, Ananya and Raghav among them, heads bowed. In front Savitri, an old mother in a white saree, reaches out her hand to touch the wood of the pyre, weeping. Nobody in colours, no letters",
+     "image_prompt": "Dawn on the stone ghat of the lake in Udaipur, thin mist. A Hindu funeral pyre of stacked logs with garlands of white flowers burns quietly with high flames. In front, seen from behind, a small family all in white stands still with bowed heads; Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, stretches one hand out towards the pyre. Solemn, nobody smiles, no body visible",
      "camera": "push-in",
-     "refs": [
-      "ananya",
-      "raghu"
-     ],
+     "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
-     "looks": {
-      "ananya": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, small red bindi, plain white saree",
-      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, plain white kurta"
-     }
+     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes"
     },
     {
      "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
@@ -1217,13 +1208,13 @@
     },
     {
      "narration": "सावित्री ने उन्हें उठाया। धुआँ दोनों के बीच था। 'तुमने मुझे बचा लिया, विक्रम। पर मेरा बेटा खो दिया। ये ज़ख़्म अब कभी नहीं भरेगा।'",
-     "image_prompt": "an old woman lifting a kneeling old man by the shoulders, lake and smoke behind them",
+     "image_prompt": "Dawn on the stone ghat of the lake, smoke drifting. Exactly two people stand face to face. On the left Vikram in a white kurta, broken, tears on his face. On the right Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, holds his folded hands in hers and looks at him with deep sorrow. Nobody else",
      "camera": "push-in",
      "refs": [
       "vikram"
      ],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "an old woman lifting a kneeling old man by the shoulders, lake and smoke behind them"
     },
     {
      "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के ख़ाली कमरे में गई। मेज़ पर एक अधूरी चिट्ठी थी। बहन के नाम।",
@@ -1331,13 +1322,13 @@
     },
     {
      "narration": "सावित्री गलियारे में दौड़ीं। अनन्या के कमरे का दरवाज़ा खुला था। और अनन्या, गिलास होंठों तक ले जा चुकी थी।",
-     "image_prompt": "a young woman raising a glass of milk to her lips, an old woman rushing toward her down a corridor",
+     "image_prompt": "Night in a long corridor of a haveli, seen from behind Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, who runs towards an open bedroom door with one arm stretched out. Inside the bright room Ananya in a pink nightdress sits on the bed and lifts a glass of white milk to her lips, unaware. Exactly two women",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a young woman raising a glass of milk to her lips, an old woman rushing toward her down a corridor"
     }
    ]
   },
