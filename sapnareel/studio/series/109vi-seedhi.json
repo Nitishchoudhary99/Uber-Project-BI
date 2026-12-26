@@ -1344,23 +1344,25 @@
    "scenes": [
     {
      "narration": "उसी रात ठाकुर ने गाँव के कारीगरों को जगाया। तलवार की नोक पर उन्हें बावड़ी में उतारा गया।",
-     "image_prompt": "1897, night, frightened village masons being marched down the stepwell stairs at sword point by guards with torches",
+     "image_prompt": "1897, night, frightened village masons being marched down the stepwell stairs at sword point by guards with torches. Ensure there are 12 people in total, 10 masons and 2 guards.",
      "camera": "pan-right",
      "fx": [
       "embers"
-     ]
+     ],
+     "image_prompt_first": "1897, night, frightened village masons being marched down the stepwell stairs at sword point by guards with torches"
     },
     {
      "narration": "पानी का स्तर घटाया गया। सबसे नीचे, पानी के अंदर, एक छोटी सी कोठरी बनाई गई। और उसके ऊपर एक नई सीढ़ी। एक सौ नौवीं।",
-     "image_prompt": "1897, night, masons building a small stone chamber at the bottom of the partly drained stepwell, wet stones, mud, torchlight, grim faces",
+     "image_prompt": "1897, night, masons building a small stone chamber at the bottom of the partly drained stepwell, wet stones, mud, torchlight, grim faces. Show exactly 6 people.",
      "camera": "zoom-in",
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "1897, night, masons building a small stone chamber at the bottom of the partly drained stepwell, wet stones, mud, torchlight, grim faces"
     },
     {
      "narration": "रुक्मणी को उसी लाल जोड़े में कोठरी में धकेला गया। उसने ठाकुर की आँखों में देखा। उनमें डर नहीं था। सिर्फ़ आग थी।",
-     "image_prompt": "1897, Rukmini in her red bridal dress standing inside a narrow dark stone chamber, staring defiantly out, torchlight on her face",
+     "image_prompt": "1897, Rukmini in her red bridal dress standing inside a narrow dark stone chamber, staring defiantly out, torchlight on her face. Ensure the girl's face and nose ring match the reference photo of Rukmini.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive"
@@ -1368,11 +1370,12 @@
      "fx": [
       "flicker"
      ],
-     "motion": "She stares unblinking as the torchlight trembles over her face"
+     "motion": "She stares unblinking as the torchlight trembles over her face",
+     "image_prompt_first": "1897, Rukmini in her red bridal dress standing inside a narrow dark stone chamber, staring defiantly out, torchlight on her face"
     },
     {
      "narration": "आख़िरी पत्थर लगने से पहले वो बोली, 'तेरे ख़ून का हर बेटा इसी सीढ़ी पर उतरेगा, ठाकुर। जब तक मेरे फेरे पूरे नहीं होते।'",
-     "image_prompt": "1897, close-up of a narrowing gap in a stone wall as the last stone is placed, through the gap the bride's eye blazing with fury, a mason's hands trembling",
+     "image_prompt": "1897, close-up of a narrowing gap in a stone wall as the last stone is placed, through the gap only one of the bride's eyes visible, blazing with fury, a mason's hands trembling",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive"
@@ -1380,27 +1383,30 @@
      "fx": [
       "flicker"
      ],
-     "who": "rukmini_alive"
+     "who": "rukmini_alive",
+     "image_prompt_first": "1897, close-up of a narrowing gap in a stone wall as the last stone is placed, through the gap the bride's eye blazing with fury, a mason's hands trembling"
     },
     {
      "narration": "चूना लगा, और दीवार बंद हो गई। अंदर से पायल की आवाज़ आती रही। तीन दिन। तीन रातें। फिर सन्नाटा।",
-     "image_prompt": "1897, a freshly plastered stone wall at the bottom of the stepwell, wet lime, water seeping back in, candle stubs, silence",
+     "image_prompt": "1897, a freshly plastered stone wall at the bottom of a stepwell, wet lime, water seeping back in, candle stubs, silence. Ensure the wall looks newly plastered and the setting is clearly a stepwell.",
      "camera": "zoom-out",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "1897, a freshly plastered stone wall at the bottom of the stepwell, wet lime, water seeping back in, candle stubs, silence"
     },
     {
      "narration": "कहते हैं, ठाकुर उसी साल मर गया। उसकी लाश बावड़ी की एक सौ नौवीं सीढ़ी पर मिली थी, आँखें खुली हुईं।",
-     "image_prompt": "1897, early morning fog, a body in fine royal clothes lying face down on wet stone steps at the water's edge, villagers staring in horror from above",
+     "image_prompt": "1897, early morning fog, a body in fine royal clothes lying face down on wet stone steps at the water's edge, villagers staring in horror from above. Ensure the body is lying face down.",
      "camera": "zoom-in",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "1897, early morning fog, a body in fine royal clothes lying face down on wet stone steps at the water's edge, villagers staring in horror from above"
     },
     {
      "narration": "रिया ने डायरी बंद की। कमरे में सन्नाटा था। आरव की आँखें भीगी थीं। 'मेरे ख़ून ने ये किया था, रिया।'",
-     "image_prompt": "Present day, a dark haveli room, Riya closing the old diary, Aarav with tears in his eyes, a lantern between them",
+     "image_prompt": "Present day, a dark haveli room, Riya closing the old diary, Aarav with tears in his eyes, a lantern between them. Aarav should be wearing a black hooded sweatshirt.",
      "camera": "zoom-in",
      "refs": [
       "riya",
@@ -1409,7 +1415,8 @@
      "fx": [
       "flicker"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "image_prompt_first": "Present day, a dark haveli room, Riya closing the old diary, Aarav with tears in his eyes, a lantern between them"
     },
     {
      "narration": "तभी लालटेन अपने आप बुझ गई। और अँधेरी हवेली के किसी कोने से आवाज़ आई। छन्न... छन्न... छन्न।",
@@ -1421,7 +1428,8 @@
      ],
      "motion": "Smoke curls up from the dead lantern wick",
      "image_prompt_first": "Darkness in a haveli room, only the glowing ember of a dead lantern wick, faint moonlight through a jharokha, a vague red shape in the doorway",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ]
   },
