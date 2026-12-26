@@ -264,6 +264,177 @@
    "refs": [
     "sharda"
    ]
+  },
+  "1.4": {
+   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a simple village classroom with wooden benches, a blackboard and a sunny window. In front Munni, 7, in her oversized green sweater pulls at the grey shawl of Gauri and looks up at her, whispering, frightened. Gauri bends down to her and listens. Three other village children sit on benches in the background",
+   "refs": [
+    "munni",
+    "gauri"
+   ]
+  },
+  "2.2": {
+   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a village school office, an old open wooden cupboard full of dusty files, sunbeams with dust. Exactly one person: Gauri stands at the cupboard and holds a very old thick register open with both hands, her finger on one line, shocked",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "3.2": {
+   "prompt": "Night in a cave, lantern light on still black water. Exactly one woman stands at the water: Gauri kneels at the edge of the small pool with a lantern and looks down, frozen. In the water, where her own reflection should be, we see the pale face of Sharda with loose long hair and sad eyes looking up at her",
+   "refs": [
+    "gauri",
+    "sharda"
+   ]
+  },
+  "5.6": {
+   "prompt": "Complete darkness at the bottom of a deep rock pit, no sky, no moon, no houses. Dozens of tiny warm lights float in the dark like fireflies. In the middle one light is Chhotu, 6, a boy in an oversized red sweater, softly glowing; he turns his head and smiles gently, normal kind dark eyes",
+   "refs": [
+    "chhotu"
+   ]
+  },
+  "6.2": {
+   "prompt": "Night in front of a big cave mouth, all torches have gone out, blue smoke. In the cave mouth stand six small village children in woollen sweaters and frocks, softly glowing with warm golden light, calm faces, hand in hand. In front, seen from the side, the village head Gajendra Negi in his black cap falls on his knees before them in terror, not smiling",
+   "refs": [
+    "gajendra"
+   ]
+  },
+  "6.3": {
+   "prompt": "Before dawn on a village path, blue police light. Exactly three people in front. Gajendra Negi in his black cap and brown waistcoat, head bowed in shame, not smiling, his hands in handcuffs, is led away by two policemen in khaki. Villagers with lanterns watch in silence in the background",
+   "refs": [
+    "gajendra"
+   ]
+  },
+  "7.3": {
+   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. On a village square with stone houses. In front Devendra Negi in his black puffer jacket over a white kurta stands with folded hands and lowered eyes, humble. Around him villagers in woollen clothes listen",
+   "refs": [
+    "devendra"
+   ]
+  },
+  "7.4": {
+   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. On a village square with stone houses. Villagers in the background clap and laugh. In front exactly two people who do not clap: Gauri with a worried serious face, and beside her old Hari kaka in his khaki coat, both hands on his wooden staff, afraid",
+   "refs": [
+    "gauri",
+    "rehmat"
+   ]
+  },
+  "7.5": {
+   "prompt": "Evening in an empty village classroom, warm low light through the window. Munni, 7, in her green sweater sits alone at a wooden bench and draws in a notebook with crayons. On the page we see a big black stone figure with two yellow golden eyes. Behind her Gauri bends over her shoulder and looks at the drawing, uneasy",
+   "refs": [
+    "munni",
+    "gauri"
+   ]
+  },
+  "8.2": {
+   "prompt": "Morning inside a small wooden hut, soft daylight through one window. Exactly two people. Old Hari kaka holds a child's crayon drawing of a black stone with golden eyes, his face full of terror; his wooden staff has just fallen to the floor. Gauri looks at him, alarmed",
+   "refs": [
+    "rehmat",
+    "gauri"
+   ]
+  },
+  "8.4": {
+   "prompt": "Dim inside a small wooden hut, one small clay oil lamp on the floor. Exactly two people sit on the floor on both sides of the lamp. Old Hari kaka nods slowly, ashamed. Gauri leans forward and asks him in a low voice, tense",
+   "refs": [
+    "rehmat",
+    "gauri"
+   ]
+  },
+  "9.1": {
+   "prompt": "Grey early evening at the edge of a deodar forest. A funeral pyre of stacked logs with marigold garlands burns with high flames, no body visible. Villagers in shawls stand around it with bowed heads and weep. In front Gauri stands upright without tears, the fire reflected in her determined eyes",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "9.4": {
+   "prompt": "Night at the edge of a deodar forest, mist. Exactly two people. On the left Chhotu, 6, in his oversized red sweater, only half visible, his light flickers and breaks up into sparks, his face worried, not smiling. On the right Gauri stretches out her hand to him, desperate, her fingers reach only light",
+   "refs": [
+    "chhotu",
+    "gauri"
+   ]
+  },
+  "11.3": {
+   "prompt": "Night on a village square, torches. In front Devendra Negi in his black puffer jacket over a white kurta points his finger at Gauri and shouts, his face full of false anger, not smiling. Gauri stands alone before him, shocked. Behind them an angry crowd with torches",
+   "refs": [
+    "devendra",
+    "gauri"
+   ]
+  },
+  "11.5": {
+   "prompt": "Night on a village square, torchlight from the side. Exactly two people. In front Munni, 7, in her green sweater has slowly turned her head and looks up with a cold, knowing, much too old smile. Behind her Devendra Negi in his black puffer jacket stares at her, pale with fear, not smiling",
+   "refs": [
+    "munni",
+    "devendra"
+   ]
+  },
+  "11.6": {
+   "prompt": "Night on a village road in the mist, headlights. Exactly one person: Devendra Negi in his black puffer jacket, pale and terrified, sweating, not smiling, tears open the door of his black car and looks back over his shoulder",
+   "refs": [
+    "devendra"
+   ]
+  },
+  "15.5": {
+   "prompt": "Night in a dark mine tunnel, one lantern on the ground. Exactly one person: Gauri kneels and holds her throat, thin black smoke disappears between her lips; she looks up, and deep in her dark eyes a spark of gold begins to glow",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "16.3": {
+   "prompt": "Night in a deodar forest. In front Gauri staggers forward and holds a lantern high with a trembling arm, exhausted, one thin line of blood from her nose, brave eyes. Behind her a long row of village children in woollen clothes follows the light through the mist",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "16.7": {
+   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. In front Devendra Negi in his black puffer jacket stands before an angry crowd with torches and axes, shouts and points at the temple door, his face full of hate, not smiling. On the threshold behind him lies Gauri, unconscious",
+   "refs": [
+    "devendra",
+    "gauri"
+   ]
+  },
+  "17.1": {
+   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. In front Munni, 7, in her green sweater stands with both arms spread wide, small and fearless. Beside and behind her a row of other village children hold hands like a wall. On the threshold behind the children lies Gauri, unconscious, only once",
+   "refs": [
+    "munni",
+    "gauri"
+   ]
+  },
+  "17.2": {
+   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. Exactly two people in front. Munni, 7, in her green sweater points up at Devendra Negi with her outstretched finger and shouts bravely. Devendra Negi in his black puffer jacket steps back, caught, wide frightened eyes, not smiling. Behind them the crowd turns to look at him",
+   "refs": [
+    "munni",
+    "devendra"
+   ]
+  },
+  "17.7": {
+   "prompt": "Inside a dim stone temple, a big old brass bell. Exactly one woman and her reflection. Gauri, seen from behind, stands before the bell. In the polished brass we see her face darkly reflected: her mouth is closed in a thin cruel smile, both eyes glow golden",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "18.1": {
+   "prompt": "Dark moonless night on a forest path, many torches. In front Gauri walks ahead with a torch, determined. Behind her the whole village follows in a long line, men and women in woollen shawls, each carries a small tied cloth bundle; from some bundles gold bangles and coins shine",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "18.2": {
+   "prompt": "Night at the mouth of a mine, torchlight. A high heap of cloth bundles, gold bangles, necklaces and coins lies on the ground, villagers stand around it. Apart from all, in front, Devendra Negi in his black puffer jacket clutches the thick gold chain on his neck with his fist, greedy and afraid, not smiling",
+   "refs": [
+    "devendra"
+   ]
+  },
+  "19.5": {
+   "prompt": "First golden light of sunrise at the edge of a deodar forest. Sharda with loose long hair, in her old woollen shawl, softly glowing, kisses the forehead of her grown daughter Gauri, who is as tall as she is and closes her eyes, tears and a smile. Beside them Chhotu, 6, in his red sweater, glowing, waves goodbye. Exactly three people",
+   "refs": [
+    "sharda",
+    "gauri",
+    "chhotu"
+   ]
+  },
+  "19.7": {
+   "prompt": "Spring evening on a green hillside, golden sunset, snow peaks far away. Many small young deodar trees in rows, each with a red ribbon. In the middle Gauri and Munni sit side by side in the grass, Munni leans her head on her; both sing softly and smile, the wind in their hair",
+   "refs": [
+    "gauri",
+    "munni"
+   ]
   }
  },
  "109vi-seedhi": {
@@ -536,6 +707,14 @@
    "refs": [
     "samar",
     "vikram"
+   ]
+  }
+ },
+ "upar-wala-kamra": {
+  "9.4": {
+   "prompt": "Overcast afternoon in front of a small hill hut. Exactly one person: Meera, her long braid over her maroon shawl, holds two children's crayon drawings side by side and compares them; both show the same house with a woman with a long braid in the upper window. Her eyes are wide with shock, lips parted, not smiling",
+   "refs": [
+    "meera"
    ]
   }
  }
