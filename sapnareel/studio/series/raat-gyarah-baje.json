@@ -214,13 +214,14 @@
    "scenes": [
     {
      "narration": "उस रात चाँदनी ने पहली बार मिलने को कहा। 'कल शाम, गोमती किनारे। जहाँ तुमने मुझसे पहली बार कहा था कि तुम्हें बारिश से डर लगता है।'",
-     "image_prompt": "the host listening on air with a hopeful smile, the red ON AIR light, a woman's silhouette on a phone in rain",
+     "image_prompt": "Night in a small radio studio. Exactly one person: Ishaan sits alone at the desk with the microphone, his headphones hang around his neck, nothing on his head; he holds the receiver of an old black telephone to his ear and listens; a soft hopeful half smile, moist eyes. Rain on the dark window behind him. Nobody else in the room",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
      "who": "naina",
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the host listening on air with a hopeful smile, the red ON AIR light, a woman's silhouette on a phone in rain"
     },
     {
      "narration": "ईशान घंटों गोमती किनारे बैठा रहा। सूरज डूब गया, बारिश शुरू हो गई। चाँदनी नहीं आई।",
@@ -247,7 +248,7 @@
     },
     {
      "narration": "घर लौटते हुए ढलान पर उसने ब्रेक दबाया। कुछ नहीं हुआ। बाइक तेज़ होती गई, और सामने से एक ट्रक आ रहा था।",
-     "image_prompt": "Rainy night on a steep wet road. Exactly one rider. Ishaan alone on a motorbike rushing down the slope towards the camera, his face full of terror, his hand squeezing the brake lever in vain, spray flying from the wheels; the two big headlights of a truck blaze close behind the bend. Nobody else on the bike, no signs",
+     "image_prompt": "Night, heavy rain on a steep wet road. Seen from behind over his shoulder, Ishaan in his denim jacket races downhill on a motorcycle, both hands clutch the brake levers, his body tense. Straight ahead a big truck comes towards him, its headlights blinding, very close. Exactly one rider",
      "camera": "push-in",
      "refs": [
       "ishaan"

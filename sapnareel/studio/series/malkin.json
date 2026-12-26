@@ -874,40 +874,44 @@
    "scenes": [
     {
      "narration": "गोली चली। सावित्री नहीं गिरीं। राघव गिरा। वो बीच में आ गया था। कंधे से ख़ून बह रहा था, और अनन्या की चीख़ पूरे क़िले में गूँज गई।",
-     "image_prompt": "the hero shot in the shoulder falling on a fort wall at night, his wife screaming",
+     "image_prompt": "Night on top of a fort wall, firelight. Exactly two people. Raghav in a white shirt has sunk to the ground, face twisted in pain, one hand pressed on his shoulder where a dark red stain spreads on the white shirt. Ananya in a red saree kneels beside him, holds him in her arms and cries out in despair. Nobody smiles",
      "camera": "push-in",
      "refs": [
       "raghu",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the hero shot in the shoulder falling on a fort wall at night, his wife screaming"
     },
     {
      "narration": "सावित्री ने समर की तरफ़ हाथ उठाया। बीस साल में पहली बार, उनकी आवाज़ साफ़ थी। 'समर। बेटा। बंदूक नीचे कर।'",
-     "image_prompt": "an old white-haired woman raising her hand toward an armed man on a fort wall, moonlight",
+     "image_prompt": "Night on top of a fort wall, firelight. Exactly two people face each other. On the left Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, stretches her open hand out to him, pleading, tears on her face, like a mother. On the right Samar in his white suit holds one small pistol, half lowered, and stares at her, confused",
      "camera": "push-in",
      "refs": [
       "samar"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "an old white-haired woman raising her hand toward an armed man on a fort wall, moonlight"
     },
     {
      "narration": "समर जम गया। 'बेटा?' सावित्री रो पड़ीं। 'तू विक्रम का नहीं, मेरा बेटा है। कामिनी ने तुझे मेरी गोद से छीन लिया था, जब तू दो साल का था।'",
-     "image_prompt": "an armed man frozen in shock, gun shaking in his hand, fire glow on his face",
+     "image_prompt": "Night on top of a fort wall, dry clear black sky, firelight behind. Exactly one person, close: Samar in his white suit stands frozen, his lips open, eyes wide and wet, the pistol in his right hand sinks down and trembles; the warm glow of the fire on his face. No rain, no palace hall",
      "camera": "push-in",
      "refs": [
       "samar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an armed man frozen in shock, gun shaking in his hand, fire glow on his face"
     },
     {
      "narration": "बंदूक पत्थर पर गिरी। आवाज़ बहुत छोटी थी, पर समर के अंदर कुछ बहुत बड़ा टूटा। वो घुटनों पर बैठ गया। जिस बहन को वो बर्बाद करना चाहता था, वो उसकी सगी बहन थी।",
-     "image_prompt": "a gun falling from a man's hand onto stone, the man sinking to his knees",
+     "image_prompt": "Night on top of a fort wall, firelight. Exactly one person: Samar in his white suit has fallen on his knees, shoulders sunk, both hands empty and open on his thighs, tears on his face, broken. One pistol lies on the stones in front of him, far from his hands",
      "camera": "push-in",
      "refs": [
       "samar"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a gun falling from a man's hand onto stone, the man sinking to his knees"
     },
     {
      "narration": "अस्पताल। ऑपरेशन थिएटर के बाहर लाल बत्ती। अनन्या बेंच पर बैठी रही, मुट्ठी में वही सादा मंगलसूत्र दबाए। 'तुमने कहा था, नौकर तो मैं हूँ, सिर्फ़ तुम्हारा। तो मुझे छोड़कर मत जाना।'",

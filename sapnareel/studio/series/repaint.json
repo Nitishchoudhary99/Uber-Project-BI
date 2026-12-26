@@ -1,17 +1,5 @@
 {
  "raat-gyarah-baje": {
-  "3.1": {
-   "prompt": "Night in a small radio studio. Exactly one person: Ishaan sits alone at the desk with the microphone, his headphones hang around his neck, nothing on his head; he holds the receiver of an old black telephone to his ear and listens; a soft hopeful half smile, moist eyes. Rain on the dark window behind him. Nobody else in the room",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "3.4": {
-   "prompt": "Night, heavy rain on a steep wet road. Seen from behind over his shoulder, Ishaan in his denim jacket races downhill on a motorcycle, both hands clutch the brake levers, his body tense. Straight ahead a big truck comes towards him, its headlights blinding, very close. Exactly one rider",
-   "refs": [
-    "ishaan"
-   ]
-  },
   "9.3": {
    "prompt": "Prison visiting room, cold neon light, a thick glass wall with a telephone on each side. On the far side of the glass sits Kunal, thin, unshaven, dark circles under his frightened eyes, in a plain white prison kurta. On this side Ishaan in his denim jacket looks at him, sad and serious. Exactly two people",
    "refs": [
@@ -426,25 +414,6 @@
     "samar"
    ]
   },
-  "12.1": {
-   "prompt": "Night on top of a fort wall, firelight. Exactly two people. Raghav in a white shirt has sunk to the ground, face twisted in pain, one hand pressed on his shoulder where a dark red stain spreads on the white shirt. Ananya in a red saree kneels beside him, holds him in her arms and cries out in despair. Nobody smiles",
-   "refs": [
-    "raghu",
-    "ananya"
-   ]
-  },
-  "12.2": {
-   "prompt": "Night on top of a fort wall, firelight. Exactly two people face each other. On the left Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, stretches her open hand out to him, pleading, tears on her face, like a mother. On the right Samar in his white suit holds one small pistol, half lowered, and stares at her, confused",
-   "refs": [
-    "samar"
-   ]
-  },
-  "12.4": {
-   "prompt": "Night on top of a fort wall, firelight. Exactly one person: Samar in his white suit has fallen on his knees, shoulders sunk, both hands empty and open on his thighs, tears on his face, broken. One pistol lies on the stones in front of him, far from his hands",
-   "refs": [
-    "samar"
-   ]
-  },
   "13.2": {
    "prompt": "Night in an elegant bedroom, one table lamp. Exactly one person: Ananya in a red saree sits on the floor beside a torn open designer handbag. In her right hand she holds up a tiny glass bottle against the lamp, in her left hand a folded legal paper, her face shocked. Two hands only",
    "refs": [
@@ -550,12 +519,6 @@
    "prompt": "Night, torch light. Very close view of Ananya's two hands holding one old faded colour photograph with a white border. Inside the photograph a young mother sits and holds a little five year old girl on her lap. Everything of the photograph is inside its white border. Behind it, softly lit, Ananya's serious face",
    "refs": [
     "ananya"
-   ]
-  },
-  "12.3": {
-   "prompt": "Night on top of a fort wall, dry clear black sky, firelight behind. Exactly one person, close: Samar in his white suit stands frozen, his lips open, eyes wide and wet, the pistol in his right hand sinks down and trembles; the warm glow of the fire on his face. No rain, no palace hall",
-   "refs": [
-    "samar"
    ]
   },
   "13.3": {
