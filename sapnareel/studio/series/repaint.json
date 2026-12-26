@@ -523,6 +523,61 @@
    "refs": [
     "kesar"
    ]
+  },
+  "1.7": {
+   "prompt": "Dusk on the edge of a desert village, last light on the horizon, clear air. Exactly one person: Dadi Kesar, 78, in her faded white odhni, stands on the sandy path and holds one burning lantern in her raised right hand, her left hand stretched out in warning. Her deeply wrinkled face is clearly lit by the lantern",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "1.8": {
+   "prompt": "Dusk on the sandy path of a desert village, mud houses behind, no electric lamps. Exactly two people. Dadi Kesar holds a lantern close to the face of Aarav in his black hooded sweatshirt and stares at him in shock, as if she knew him, her hand trembles. Aarav looks at her, confused. Both faces clearly lit by the lantern",
+   "refs": [
+    "kesar",
+    "aarav"
+   ]
+  },
+  "2.1": {
+   "prompt": "Midnight under a bright full moon in the desert, clear air. Exactly three friends stand side by side at the top edge of an ancient Rajasthani stepwell with long carved sandstone steps on all sides and shine their torches down: Aarav in the black hooded sweatshirt with a video camera, Riya in the olive jacket, Kabir with glasses and full beard, headphones around his neck, grinning. The steps go down before them into the dark",
+   "refs": [
+    "aarav",
+    "riya",
+    "kabir"
+   ]
+  },
+  "2.2": {
+   "prompt": "Night in an ancient Rajasthani stepwell with long carved sandstone steps on all sides, clear moonlight from above. Exactly one person: Riya in her olive jacket walks down the steps towards us with a torch in her hand and counts, her lips parted, her breath visible in the cold. The carved wall beside her and her face are clearly lit",
+   "refs": [
+    "riya"
+   ]
+  },
+  "2.5": {
+   "prompt": "Night, torchlight from above on the edge of still black water at the foot of old stone steps. Close view of exactly two feet in brown leather boots on the last dry step. Under the clear dark water in front of the boots, in the light of the torch, one more stone step can be seen",
+   "refs": []
+  },
+  "4.4": {
+   "prompt": "Night at the bottom of an ancient Rajasthani stepwell with long carved sandstone steps on all sides, moonlight. A long red bridal dupatta with a gold border floats flat and spread out on the black still water, its cloth moves softly like something alive, small ripples around it. No person",
+   "refs": []
+  },
+  "5.8": {
+   "prompt": "Before dawn in a poor room, moonlight through a window. Exactly one person: Aarav in his black sweatshirt has just started up in bed, soaked in sweat, and stares in horror at his two closed fists in front of him; wet sand runs out between his fingers onto the white sheet",
+   "refs": [
+    "aarav"
+   ]
+  },
+  "6.1": {
+   "prompt": "Morning light in an old washroom with peeling walls. Exactly one person: Aarav in his black sweatshirt, water drops on his face, wipes an old foggy mirror with his palm. In the clear patch of the mirror, instead of his own face, a man with a thick upturned moustache and a maroon turban looks back at him",
+   "refs": [
+    "aarav",
+    "jaswant"
+   ]
+  },
+  "7.7": {
+   "prompt": "Bright day at the bottom of an ancient Rajasthani stepwell with long carved sandstone steps on all sides, green water. Exactly two people on the lowest dry step. Aarav in his black sweatshirt leans back with all his strength and holds a tight yellow rope that something pulls down into the green water. Riya in the olive jacket grips him by the waist, frightened",
+   "refs": [
+    "aarav",
+    "riya"
+   ]
   }
  },
  "aakhri-chitthi": {
@@ -539,6 +594,97 @@
    "refs": [
     "shanti",
     "harish",
+    "meera"
+   ]
+  },
+  "8.2": {
+   "prompt": "Night in front of a small burning post office, dark blue sky, orange firelight. Exactly one person: old Harish in his brown shawl and grey woollen cap has just smashed the window with his wooden walking stick, glass splinters fly, and reaches his hand through the broken window into the smoke, determined",
+   "refs": [
+    "harish"
+   ]
+  },
+  "10.2": {
+   "prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. In front politician Mahendra in his white kurta with the orange scarf walks towards us, a cold face. Beside him Shanti in her pale yellow saree, frightened, her hands tied in front of her with a rope; one tall man in a dark jacket holds her by the arm. Exactly three people",
+   "refs": [
+    "mahendra",
+    "shanti"
+   ]
+  },
+  "10.3": {
+   "prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. Exactly two people face each other. On the left Meera in her khaki jacket and red muffler, brave, holds a bundle of old letters against her chest. On the right Mahendra in his white kurta with the orange scarf stretches out his hand for the letters, threatening",
+   "refs": [
+    "meera",
+    "mahendra"
+   ]
+  },
+  "10.4": {
+   "prompt": "Midnight on an old iron bridge, black sky, mist, hard light of a car headlight from the side. Close portrait of exactly one person: Mahendra in his white kurta with the orange scarf laughs with contempt, cold proud eyes, half of his face in shadow",
+   "refs": [
+    "mahendra"
+   ]
+  },
+  "10.7": {
+   "prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. In front Meera in her khaki jacket and red muffler unties the rope from the hands of Shanti in her pale yellow saree, both in tears of relief. Behind them old Harish in his brown shawl, white bandages on both hands, runs towards them over the bridge. Exactly three people",
+   "refs": [
+    "meera",
+    "shanti",
+    "harish"
+   ]
+  },
+  "10.8": {
+   "prompt": "Night on an old iron bridge in the mountains, black sky full of stars, warm lamplight on their faces. Exactly three people hold each other in one close embrace: old Harish in his brown shawl, Shanti in her pale yellow saree, and Meera in her khaki jacket and red muffler between them; closed eyes, tears and happy smiles",
+   "refs": [
+    "harish",
+    "shanti",
+    "meera"
+   ]
+  },
+  "15.4": {
+   "prompt": "Grey morning on a rope bridge over a mountain river. Exactly three people. In front Meera in her khaki jacket and red muffler has sunk into the arms of her mother Kamla in the maroon kurta and grey shawl, her face at her mother's shoulder, both weep. A little behind them old Harish in his brown shawl stands with closed eyes, a tear on his cheek",
+   "refs": [
+    "meera",
+    "kamla",
+    "harish"
+   ]
+  },
+  "17.7": {
+   "prompt": "Night, a hard flash photo taken inside a burnt roofless stone mansion with black charred walls. Exactly one person: Shanti in her pale yellow saree sits on a wooden chair, a thick rope around her and the chair back, her hair loosened, without glasses, tired and frightened but proud, not smiling, she looks straight at us",
+   "refs": [
+    "shanti"
+   ]
+  },
+  "18.3": {
+   "prompt": "Night inside a moving jeep, black windows, warm light of the small cabin lamp from above. Exactly one person: Meera in her khaki jacket and red muffler has a thick old register open on her knees, her finger on the last page, and looks up, astonished",
+   "refs": [
+    "meera"
+   ]
+  },
+  "19.2": {
+   "prompt": "Night inside a burnt roofless stone mansion in a deodar forest, black sky, warm lantern light. Exactly one person: Meera in her khaki jacket and red muffler kneels and slowly lays a thick old brown register on the floor, her eyes secretly fixed on some broken old kitchen tiles beside it, tense",
+   "refs": [
+    "meera"
+   ]
+  },
+  "19.3": {
+   "prompt": "Night inside a burnt roofless stone mansion in a deodar forest, black sky, warm lantern light. Exactly two men. Vikram in his black leather jacket throws himself on thin Bhairav in his dark grey shawl and pulls him down; a lantern falls through the air to the ground, a tin can lies tipped over with oil running out of it, the first small flames",
+   "refs": [
+    "vikram",
+    "bhairav"
+   ]
+  },
+  "19.5": {
+   "prompt": "Night on the grass before a burning stone mansion, orange firelight, sparks in the black sky. Exactly two men. In front Vikram lies on his back in the grass, the sleeve of his black leather jacket scorched, presses a thick old register to his chest and laughs with tears in his eyes, exhausted and free. Behind him Bhairav in his grey shawl lies unconscious",
+   "refs": [
+    "vikram",
+    "bhairav"
+   ]
+  },
+  "20.7": {
+   "prompt": "Golden sunset behind blue mountains, on an old iron bridge. Exactly four people stand close together arm in arm and smile happily: old Harish in his brown coat and grey cap, Shanti in her pale yellow saree with a thin gold chain, Kamla in her maroon kurta and grey shawl, and Meera in her khaki jacket and red muffler with a brown post bag over her shoulder. Warm light on their faces",
+   "refs": [
+    "harish",
+    "shanti",
+    "kamla",
     "meera"
    ]
   }
