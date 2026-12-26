@@ -1082,12 +1082,13 @@
     },
     {
      "narration": "फिर रसोई में, माँ के कान में, उसने सब बताया। माँ ने उसका हाथ दबाया। 'मुझे कल रात ही शक हो गया था, बेटा। चाय की चीनी।'",
-     "image_prompt": "a son and mother whispering in a small kitchen, worried faces",
+     "image_prompt": "Bright morning in a small home kitchen with a gas stove and steel pots, daylight from a window. Exactly two people side by side at the stove, both facing the viewer. On the left Ishaan's mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, stirs a pot, her face serious and alarmed. On the right, one step behind her shoulder, Ishaan in his denim jacket speaks quietly with a tense face, one hand on her shoulder. There is clear space between their faces",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "maa"
-     ]
+     ],
+     "image_prompt_first": "a son and mother whispering in a small kitchen, worried faces"
     },
     {
      "narration": "ईशान ने शीशे में खुद को देखा। 'अगर राय को लगता है कि मैं उसके जाल में फँस गया हूँ, तो फँसने दो उसे। इस बार खेल मैं खेलूँगा।'",
@@ -1537,12 +1538,11 @@
     },
     {
      "narration": "पापा। तीस साल में पहली बार किसी ने उसे पापा कहा था। राय के हाथ काँपे। उसने माँ की कलाई छोड़ दी। माँ बेटे की तरफ़ दौड़ीं। और नीचे पुलिस की बत्तियों के बीच, राजीव राय घुटनों पर बैठ गया।",
-     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. In front Rajeev Rai has sunk to his knees, his head bowed, his glasses fallen; behind him Sudha in her cotton saree has run into the arms of Ishaan and holds her son tightly. Blue police lights far below. Exactly three people",
+     "image_prompt": "Rainy night high on the platform of a radio tower, a red warning lamp above, city lights far below. Exactly two people standing in the middle: Ishaan, a young man of 31 with black hair and a blue denim jacket, holds his mother Sudha, grey hair in a bun, glasses, cream cotton saree, tight in his arms, both crying with relief. Far behind them at the railing, small, seen from the back, an old man with silver hair in a black coat has sunk to his knees, his head bowed",
      "camera": "push-in",
      "refs": [
-      "rai",
-      "maa",
-      "ishaan"
+      "ishaan",
+      "maa"
      ],
      "mood": "dukh",
      "image_prompt_first": "a silver-haired man sinking to his knees on a tower platform, police lights below, the old mother running to her son"

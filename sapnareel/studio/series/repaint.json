@@ -107,13 +107,6 @@
     "ishaan"
    ]
   },
-  "14.2": {
-   "prompt": "Bright morning in a small home kitchen with a gas stove and steel pots, daylight from a window. Exactly two people side by side at the stove, both facing the viewer. On the left Ishaan's mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, stirs a pot, her face serious and alarmed. On the right, one step behind her shoulder, Ishaan in his denim jacket speaks quietly with a tense face, one hand on her shoulder. There is clear space between their faces",
-   "refs": [
-    "ishaan",
-    "maa"
-   ]
-  },
   "15.2": {
    "prompt": "Night in a dark office high above the city, city lights behind glass. Exactly two people. On the left Rajeev Rai in his black bandhgala, furious, his arm still stretched out after a throw. On the wall behind him a wet splash of whisky runs down, broken glass lies on the floor. On the right Meera in her black leather jacket flinches back, frightened",
    "refs": [
@@ -127,27 +120,14 @@
     "ishaan"
    ]
   },
-  "20.4": {
-   "prompt": "Rainy night high on the platform of a radio tower, a red warning lamp above, city lights far below. Exactly two people standing in the middle: Ishaan, a young man of 31 with black hair and a blue denim jacket, holds his mother Sudha, grey hair in a bun, glasses, cream cotton saree, tight in his arms, both crying with relief. Far behind them at the railing, small, seen from the back, an old man with silver hair in a black coat has sunk to his knees, his head bowed",
+  "14.3": {
+   "prompt": "Bright morning daylight in a simple bathroom with white tiles, a small window. Ishaan in his denim jacket stands at the washbasin, seen from behind over his shoulder, and looks at himself in the mirror on the wall. In the mirror we see his face clear and sharp from the front: determined, cold, a hard look in his eyes. Nobody else in the picture",
    "refs": [
-    "ishaan",
-    "maa"
+    "ishaan"
    ]
   }
  },
  "kali-gufa": {
-  "17.3": {
-   "prompt": "First light of the morning over a small stone hill temple, a pale pink and gold sky, no moon, soft mist. Sharda, the ghost woman, rises in the air above the temple roof in a soft silver glow, her bare feet off the ground, long loose hair, broken iron chains falling from her two wrists. Below, a small crowd of villagers seen from behind looks up in silence. Her face clear and sharp, sad and gentle",
-   "refs": [
-    "sharda"
-   ]
-  },
-  "15.5": {
-   "prompt": "Night in a dark mine tunnel, warm lantern light from below. Close portrait of exactly one person: Gauri looks straight at us, her lips closed, her face strangely calm; the iris of both her eyes glows like molten gold, a thin veil of black smoke drifts around her shoulders. Her hands are not in the picture",
-   "refs": [
-    "gauri"
-   ]
-  },
   "16.3": {
    "prompt": "Night in a misty deodar forest. In front Gauri walks towards us with her last strength, the arm with the burning kerosene lantern raised high, her hand firmly around its wire handle, her hair loose from sweat, one thin dark red line of a nosebleed runs from her nostril to her upper lip, the rest of her face is clean. Behind her a long line of village children follows the light",
    "refs": [
@@ -158,25 +138,6 @@
    "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps, its door stands open and dark, nobody in the doorway and nobody on the steps. In front Devendra Negi in his black puffer jacket, his face full of hate, mouth open in a shout, points with one outstretched arm at the temple door. Beside him an angry crowd of village men with torches and axes. No women in the picture",
    "refs": [
     "devendra"
-   ]
-  },
-  "17.1": {
-   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. On the steps in front of the open dark door of a small old stone temple. In front Munni, 7, in her green sweater stands with both arms spread wide, small and fearless. Behind her a row of seven village children between six and ten hold hands like a wall and close off the door. Only children, no grown-ups in the picture",
-   "refs": [
-    "munni"
-   ]
-  },
-  "17.2": {
-   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. Exactly two people in front. Munni, 7, in her green sweater points up at Devendra Negi with her outstretched finger and shouts bravely. Devendra Negi in his black puffer jacket steps back, caught, wide frightened eyes, not smiling. Behind them the crowd turns to look at him",
-   "refs": [
-    "munni",
-    "devendra"
-   ]
-  },
-  "17.7": {
-   "prompt": "Inside a dim stone temple, a big old brass bell. Exactly one woman and her reflection. Gauri, seen from behind, stands before the bell. In the polished brass we see her face darkly reflected: her mouth is closed in a thin cruel smile, both eyes glow golden",
-   "refs": [
-    "gauri"
    ]
   },
   "19.5": {
@@ -228,31 +189,32 @@
     "sharda"
    ]
   },
-  "14.7": {
-   "prompt": "Night on a foggy mountain village road. A black car stands across the road with both headlights on. Devendra in his black jacket over a white kurta stands beside the car and smiles coldly down at little Munni in her green sweater and an old shawl, who holds one lantern with both hands and looks up at him, frightened. Exactly two people, exactly one lantern",
-   "refs": [
-    "devendra",
-    "munni"
-   ]
+  "6.2": {
+   "prompt": "Night at the mouth of a dark cave in a pine forest, thin smoke from burnt-out torches lying dead on the ground, no fire. In the cave mouth stand five see-through little children between five and nine years old made of soft white light: two girls with plaits in long frocks and three small boys in shirts and shorts, smooth young faces, no beards, no caps, calm. In front of them, seen from behind, one grown man in a black cap and a brown waistcoat over a white kurta has fallen to his knees, his hands raised to his head in terror. Exactly five children and one man",
+   "refs": []
   },
-  "9.3": {
-   "prompt": "Night at the edge of a misty deodar forest. Exactly two people. On the left the little ghost boy Chhotu, 6, in his red sweater, a faint glow around him, stands with both arms hanging down at his sides and looks up, frightened, tears in his eyes. On the right Gauri kneels on the path in front of him, at the height of his eyes, and listens, shocked; a lit lantern stands on the ground beside her",
+  "8.7": {
+   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit. Close-up of the stiff frozen fist of an old man resting on his knee, the sleeve of a patched khaki coat, wrinkled skin covered with white frost. Between the fingers shows one small lump of raw gold with a few tiny dents in it. Behind it, out of focus, grey rock. Only the one hand in the picture",
+   "refs": []
+  },
+  "17.4": {
+   "prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of a small stone hill temple. In the middle the ghost woman Sharda with long loose black hair in a faded blue dress and an old shawl, and beside her the little ghost boy Chhotu, 6, in his red sweater, both in a soft silver glow. Behind them stand many small village children made of pale light. In front on the right an old village woman in a brown shawl weeps with both hands on her mouth, an axe lies on the ground before her feet",
    "refs": [
     "chhotu",
-    "gauri"
+    "sharda"
    ]
   },
-  "8.5": {
-   "prompt": "Night on a forest path in the mountains, moon behind pines, far behind the dark mouth of a cave. Exactly two people. Old Hari kaka in his woollen cap and patched khaki coat holds a lit kerosene lantern by its handle in his raised right hand and smiles gently, ready to go. Gauri in her maroon kurta with grey shawl holds him back by his left arm with both hands, begging, tears in her eyes",
+  "17.5": {
+   "prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of a small stone hill temple. The ghost woman Sharda with long loose black hair, a faded blue dress and an old woollen shawl stands on the temple steps in a soft silver glow, golden sunrise light behind her, one hand stretched out, and speaks to the crowd, her face sad and strong, clear and sharp. Before her many villagers kneel on the ground, seen from behind, their heads bowed in shame",
    "refs": [
-    "rehmat",
-    "gauri"
+    "sharda"
    ]
   },
-  "6.2": {
-   "prompt": "Night at the mouth of a dark cave in a pine forest, torches on the ground have just gone out, thin smoke. In the cave mouth stand five see-through children made of soft white light, boys and girls of different height and with different clothes, calm faces. In front of them the village headman, white beard, black cap, brown waistcoat over a white kurta, has fallen to his knees with his back half to us, terrified, his hands raised to shield his face",
+  "17.6": {
+   "prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of the open dark door of a small stone hill temple. Exactly two people. On the left Gauri in her maroon kurta and grey shawl, weak and pale, holds on to the stone door post and looks at us, her right eye brown, her left eye glowing golden. On the right behind her the ghost woman Sharda with long loose black hair, a faded blue dress and an old shawl, in a soft silver glow, looks at her daughter with fear and love",
    "refs": [
-    "gajendra"
+    "gauri",
+    "sharda"
    ]
   }
  },

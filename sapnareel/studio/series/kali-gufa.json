@@ -653,13 +653,14 @@
     },
     {
      "narration": "उस रात हरि काका ने अपनी पुरानी लालटेन उठाई। 'मैं खदान में जाकर देखूँगा, मूर्ति अब भी है या नहीं।' गौरी ने हाथ पकड़ा। 'काका, मत जाइए।' वो मुस्कुराए। 'बीस साल चुप रहा। अब और नहीं।'",
-     "image_prompt": "an old guard with a lantern walking toward a dark mine entrance in pine forest at night",
+     "image_prompt": "Night on a forest path in the mountains, moon behind pines, far behind the dark mouth of a cave. Exactly two people. Old Hari kaka in his woollen cap and patched khaki coat holds a lit kerosene lantern by its handle in his raised right hand and smiles gently, ready to go. Gauri in her maroon kurta with grey shawl holds him back by his left arm with both hands, begging, tears in her eyes",
      "camera": "push-in",
      "refs": [
-      "rehmat"
+      "rehmat",
+      "gauri"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "an old guard with a lantern walking toward a dark mine entrance in pine forest at night"
     },
     {
      "narration": "सुबह गाँव वालों ने उन्हें गुफा के मुहाने पर पाया। पत्थर पर बैठे हुए। बिल्कुल जमे हुए। भौंहों पर बर्फ़, जबकि रात भर बर्फ़ गिरी ही नहीं थी।",
@@ -708,13 +709,14 @@
     },
     {
      "narration": "छोटू की रोशनी काँप रही थी। 'दीदी, अम्मा नहीं आ सकतीं। काला भैरो जाग गया है। उसने अम्मा को ज़ंजीरों में बाँध दिया है।'",
-     "image_prompt": "a frightened glowing boy spirit whispering to a kneeling woman in dark woods",
+     "image_prompt": "Night at the edge of a misty deodar forest. Exactly two people. On the left the little ghost boy Chhotu, 6, in his red sweater, a faint glow around him, stands with both arms hanging down at his sides and looks up, frightened, tears in his eyes. On the right Gauri kneels on the path in front of him, at the height of his eyes, and listens, shocked; a lit lantern stands on the ground beside her",
      "camera": "push-in",
      "refs": [
       "chhotu",
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a frightened glowing boy spirit whispering to a kneeling woman in dark woods"
     },
     {
      "narration": "'अमावस से पहले मुन्नी को गाँव से दूर ले जाओ। वो उसे चाहता है, क्योंकि मुन्नी ने उसे अम्मा के साथ देखा था।' और गौरी के हाथ बढ़ाते ही, रोशनी बुझ गई।",
@@ -1127,13 +1129,14 @@
     },
     {
      "narration": "पर गाँव के आख़िरी मोड़ पर एक काली गाड़ी खड़ी थी। अचानक हेडलाइटें जलीं। अँधेरे से एक नरम, ठंडी आवाज़ आई। 'इतनी रात को कहाँ जा रही है, बिटिया?'",
-     "image_prompt": "headlights blazing on a little girl with a lantern on a foggy mountain road, a man's silhouette",
+     "image_prompt": "Night on a foggy mountain village road. A black car stands across the road with both headlights on. Devendra in his black jacket over a white kurta stands beside the car and smiles coldly down at little Munni in her green sweater and an old shawl, who holds one lantern with both hands and looks up at him, frightened. Exactly two people, exactly one lantern",
      "camera": "push-in",
      "refs": [
-      "munni",
-      "devendra"
+      "devendra",
+      "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "headlights blazing on a little girl with a lantern on a foggy mountain road, a man's silhouette"
     }
    ]
   },
@@ -1186,12 +1189,13 @@
     },
     {
      "narration": "भैरो ने मुन्नी को छोड़ दिया था। क्योंकि उसे इससे बेहतर बर्तन मिल गया था। शारदा का ख़ून। गौरी ने आँखें झपकाईं। एक पल के लिए, उनमें सोना चमका।",
-     "image_prompt": "the heroine's eyes turning gold for a moment, the little girl falling back in fear",
+     "image_prompt": "Night in a dark mine tunnel, warm lantern light from below. Close portrait of exactly one person: Gauri looks straight at us, her lips closed, her face strangely calm; the iris of both her eyes glows like molten gold, a thin veil of black smoke drifts around her shoulders. Her hands are not in the picture",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the heroine's eyes turning gold for a moment, the little girl falling back in fear"
     },
     {
      "narration": "गौरी उठी। उसकी चाल बदल गई थी। धीमी, भारी। उसने मुन्नी का हाथ पकड़ा। 'चल मुन्नी, घर चलते हैं।' मुन्नी जम गई। ये आवाज़, दीदी की नहीं थी।",
@@ -1292,32 +1296,34 @@
    "scenes": [
     {
      "narration": "भीड़ आगे बढ़ी। तभी मंदिर के अंदर से मुन्नी निकली, और बेहोश गौरी के सामने खड़ी हो गई। फिर एक और बच्चा। फिर एक और। देखते-देखते सारे बच्चे, एक दीवार बनकर खड़े थे।",
-     "image_prompt": "a little girl standing before the fallen heroine, then all the village children lining up behind her",
+     "image_prompt": "First pale light of dawn, clear grey-pink sky, no moon. On the steps in front of the open dark door of a small old stone temple. In front Munni, 7, in her green sweater stands with both arms spread wide, small and fearless. Behind her a row of seven village children between six and ten hold hands like a wall and close off the door. Only children, no grown-ups in the picture",
      "camera": "push-in",
      "refs": [
-      "munni",
-      "gauri"
+      "munni"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a little girl standing before the fallen heroine, then all the village children lining up behind her"
     },
     {
      "narration": "मुन्नी की छोटी आवाज़ पूरी पहाड़ी पर गूँजी। 'दीदी हमें बचाने लाई हैं! खदान में काला भैरो है! और उसका पुजारी,' उसने उँगली उठाई, 'ये है!'",
-     "image_prompt": "the little girl pointing at the slick man, the crowd hesitating, torches flickering",
+     "image_prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. Exactly two people in front. Munni, 7, in her green sweater points up at Devendra Negi with her outstretched finger and shouts bravely. Devendra Negi in his black puffer jacket steps back, caught, wide frightened eyes, not smiling. Behind them the crowd turns to look at him",
      "camera": "push-in",
      "refs": [
       "munni",
       "devendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the little girl pointing at the slick man, the crowd hesitating, torches flickering"
     },
     {
      "narration": "भीड़ रुक गई। कुल्हाड़ियाँ हवा में ठिठक गईं। और अचानक, हवा ठंडी हो गई। मंदिर के ऊपर, सुबह के आसमान में, एक रोशनी उठी। शारदा। टूटी ज़ंजीरें उसके हाथों से गिर रही थीं।",
-     "image_prompt": "a radiant ghost woman rising above a hill temple at dawn, broken chains falling, the crowd gasping",
+     "image_prompt": "First light of the morning over a small stone hill temple, a pale pink and gold sky, no moon, soft mist. Sharda, the ghost woman, rises in the air above the temple roof in a soft silver glow, her bare feet off the ground, long loose hair, broken iron chains falling from her two wrists. Below, a small crowd of villagers seen from behind looks up in silence. Her face clear and sharp, sad and gentle",
      "camera": "tilt-up",
      "refs": [
       "sharda"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a radiant ghost woman rising above a hill temple at dawn, broken chains falling, the crowd gasping"
     },
     {
      "narration": "उसके साथ छोटू था। और उनके पीछे, रोशनी के दर्जनों बच्चे। वो सारे बच्चे, जो बरसों में गायब हुए थे। एक बूढ़ी औरत ने कुल्हाड़ी गिरा दी। 'मेरा... मेरा रमेश।'",
@@ -1350,7 +1356,7 @@
     },
     {
      "narration": "और गौरी के अंदर, भैरो धीरे से हँसा। 'हाँ, आ जा। अंदर आ जा। तू भी अपनी माँ की तरह, वहीं मरेगी।'",
-     "image_prompt": "Close-up of a big old brass temple bell. In its curved shining metal the reflection of Gauri's face is stretched and distorted: it laughs with golden eyes. In front the real Gauri from behind, still. No forest, no moon",
+     "image_prompt": "Inside a dim stone temple, a big old brass bell. Exactly one woman and her reflection. Gauri, seen from behind, stands before the bell. In the polished brass we see her face darkly reflected: her mouth is closed in a thin cruel smile, both eyes glow golden",
      "camera": "push-in",
      "refs": [
       "gauri"
