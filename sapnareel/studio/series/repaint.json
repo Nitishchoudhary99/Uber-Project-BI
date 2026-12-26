@@ -23,7 +23,7 @@
    ]
   },
   "1.5": {
-   "prompt": "Evening at a small wooden tea stall on a misty mountain road, warm light of one hanging lamp, blue dusk behind. Exactly two people sit side by side on a wooden bench. On the left Meera, one long black braid, khaki postal jacket, red woollen scarf, holds one pale blue envelope in both hands and looks down at it. On the right the elderly man Harish, grey cap, round glasses, white beard, brown coat, stares at the envelope in shock, his mouth open. On the ground at his feet a small tea glass lies broken in spilled tea. No bicycle",
+   "prompt": "Evening at a small wooden tea stall on a misty mountain road, warm light of one hanging lamp, blue dusk behind. Exactly two people sit side by side on a wooden bench. On the left Meera, one long black braid, khaki postal jacket, red woollen scarf, holds one pale blue envelope in both hands and looks down at it. On the right the elderly man Harish, grey cap, round glasses, white beard, brown coat, leans towards her and stares at her envelope in shock, his mouth open. His own hands are empty, fingers spread open in the air, he has just dropped his tea. On the ground between his shoes one tea glass lies tipped over in spilled tea. Only one envelope in the whole picture",
    "refs": [
     "meera",
     "harish"
@@ -69,18 +69,6 @@
    "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no rain, no daylight, behind the open archway only darkness. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, walks slowly towards us with a brown paper file full of documents in his hand, his face serious and hurt",
    "refs": [
     "samar"
-   ]
-  },
-  "16.3": {
-   "prompt": "Misty morning on the stone steps of a lake, thin smoke rises between two people. Exactly two people, both in plain clean white clothes without any stains. On the left Vikram, silver hair and moustache, his face clean, his eyes wet. On the right Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery. She holds both his hands and looks at him, full of pain and forgiveness",
-   "refs": [
-    "vikram"
-   ]
-  },
-  "16.5": {
-   "prompt": "Night, one lamp. Close-up from above over Ananya's shoulder: in her two hands with red bangles lies one handwritten letter, thin blue unreadable lines; a tear has just fallen on it and the ink runs into a round blue stain. Her face in profile above it, eyes full of tears, lips pressed together, no smile. Exactly one person. Handwritten in Hindi: \"अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।\"",
-   "refs": [
-    "ananya"
    ]
   }
  },
@@ -148,23 +136,6 @@
    "prompt": "Close-up by warm lamp light: two old wrinkled brown hands with thin silver bangles tie a thin black thread into a knot around the wrist of a young man. The young man's single forearm in a black sweatshirt sleeve pushed up comes in from the right, his hand open, palm up; the black thread is around his wrist only. Exactly three hands: two old ones and one young one, all sharp",
    "refs": []
   },
-  "2.3": {
-   "prompt": "Night on the stone steps of an ancient stepwell. Kabir with full beard, round glasses and maroon checked shirt wears big black headphones, both hands pressing them to his ears, and listens, frozen with fear, his eyes looking sideways into the dark. A small audio recorder hangs from his neck. Soft greenish light on his face, everything sharp, nothing in front of him. Exactly one person",
-   "refs": [
-    "kabir"
-   ]
-  },
-  "2.7": {
-   "prompt": "Night at the edge of black water in an ancient stepwell, hard torch light. Exactly two people. Kabir with full beard, round glasses and maroon checked shirt lies on the wet stone steps, his legs in the black water, cries out in terror and looks back at the water. Above him Aarav in his black hooded sweatshirt leans down and pulls him up by one arm with both hands. Around Kabir's ankle in the water a pale grey hand grips tight. Water splashes",
-   "refs": [
-    "kabir",
-    "aarav"
-   ]
-  },
-  "2.8": {
-   "prompt": "Very close view of the round front glass of a black camera lens held in the dark. On the glass is the wet print of a woman's small right hand: a simple flat palm print with exactly five fingers, dark red henna flowers in the palm, water drops around it. Cold moonlight, the glass and the print completely sharp",
-   "refs": []
-  },
   "3.2": {
    "prompt": "Night vision video look, green tint. Kabir with beard and glasses sits on the stone steps of a stepwell and looks into the camera without knowing anything. Two steps above and behind him stands a bride in a red bridal dress, a long red veil with gold edge drawn completely over her head and face down to her chest, her face not visible, her hands hanging down with bangles. Exactly two people",
    "refs": [
@@ -188,26 +159,6 @@
   },
   "13.6": {
    "prompt": "1897, early morning fog in an old stone stepwell. On the wet stone steps just above dark green water lies one dead man in a rich golden silk coat and orange sash, straight on his stomach along one step, face turned away, both arms and both legs simply stretched out. Four villagers in white turbans and dhotis stand higher up on the steps and look down in horror. Whole body natural and complete",
-   "refs": []
-  }
- },
- "kali-gufa": {
-  "2.6": {
-   "prompt": "Cold blue early morning in a small old village classroom. Seen straight from the front: one large old blackboard in a wooden frame hangs on the wall and fills the upper half of the picture, the board is completely empty and dark, no writing, no chalk, no hand prints. On the narrow wooden ledge under it lies one dry deodar twig. At the right edge of the picture Gauri in her maroon kurta and grey shawl stands in front of the wall, seen from the side, one hand over her mouth, stares at the board in shock. Exactly one person",
-   "refs": [
-    "gauri"
-   ]
-  }
- },
- "raat-gyarah-baje": {
-  "2.2": {
-   "prompt": "Dusk in a narrow old lane. Seen straight from the front: the smooth pale plaster wall of an old house, completely empty and clean, no writing, no drawing, no cracks, above it the lower edge of a closed window. At the left edge of the picture Ishaan in his denim jacket stands beside the wall, seen from the side, one hand flat on the plaster, stares at the empty middle of the wall, eyes wide, deeply moved. Warm light of one street lamp on the wall. Exactly one person",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "9.7": {
-   "prompt": "Night in a bare prison cell, a hard beam of torch light falls from the left. Close view from above: one sheet of white writing paper with a fold down its middle lies flat on a thin grey prison pillow and fills the middle of the picture. The paper is completely empty, no writing, no letters, no lines. Around it dark grey blanket and the shadow of iron bars. Nobody, no hands, no torch in the picture. Paper completely sharp",
    "refs": []
   }
  }

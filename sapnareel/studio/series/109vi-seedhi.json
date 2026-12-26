@@ -293,7 +293,7 @@
     },
     {
      "narration": "कबीर ने हेडफ़ोन लगाए, आवाज़ रिकॉर्ड करने के लिए। और तभी उसने वो सुना। छन्न... छन्न... जैसे कोई पायल पहनकर धीरे-धीरे सीढ़ियाँ उतर रहा हो।",
-     "image_prompt": "Kabir crouching on stone steps at night with big headphones on and a microphone held out, eyes wide with fear, green night-vision glow on his face",
+     "image_prompt": "Night on the stone steps of an ancient stepwell. Kabir with full beard, round glasses and maroon checked shirt wears big black headphones, both hands pressing them to his ears, and listens, frozen with fear, his eyes looking sideways into the dark. A small audio recorder hangs from his neck. Soft greenish light on his face, everything sharp, nothing in front of him. Exactly one person",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -301,7 +301,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "Kabir slowly turns his head, pressing the headphones to his ears, eyes widening"
+     "motion": "Kabir slowly turns his head, pressing the headphones to his ears, eyes widening",
+     "image_prompt_first": "Kabir crouching on stone steps at night with big headphones on and a microphone held out, eyes wide with fear, green night-vision glow on his face"
     },
     {
      "narration": "आरव ने कैमरा घुमाया। ऊपर, सीढ़ियों के सिरे पर, एक लाल साया खड़ा था। पलक झपकी, और वहाँ कोई नहीं था।",
@@ -333,10 +334,10 @@
     },
     {
      "narration": "कबीर चीख़ा। किसी ने उसके टख़ने को पकड़ा था — ठंडा, गीला हाथ। आरव ने उसे ऊपर खींचा, और तीनों बदहवास होकर सीढ़ियाँ चढ़ने लगे।",
-     "image_prompt": "Night, wet stone steps of the stepwell, seen from above. In front Riya in her olive jacket, terrified, climbs up towards the camera with a phone light in her hand; right behind her Aarav in his black hoodie looks back down and reaches one arm into the dark. Splashing black water below. One woman and one man, two people in all",
+     "image_prompt": "Night at the edge of black water in an ancient stepwell, hard torch light. Exactly two people. Kabir with full beard, round glasses and maroon checked shirt lies on the wet stone steps, his legs in the black water, cries out in terror and looks back at the water. Above him Aarav in his black hooded sweatshirt leans down and pulls him up by one arm with both hands. Around Kabir's ankle in the water a pale grey hand grips tight. Water splashes",
      "camera": "pan-right",
      "refs": [
-      "riya",
+      "kabir",
       "aarav"
      ],
      "fx": [
@@ -347,11 +348,13 @@
     },
     {
      "narration": "ऊपर पहुँचकर रिया ने कैमरा देखा। लेंस पर एक गीले हाथ का निशान था। मेंहदी से रचा हुआ — एक दुल्हन का हाथ।",
-     "image_prompt": "Extreme close-up of a camera lens with a wet handprint on it, the handprint shows an intricate bridal henna pattern, water drops, moonlight",
+     "image_prompt": "Very close view of the round front glass of a black camera lens held in the dark. On the glass is the wet print of a woman's small right hand: a simple flat palm print with exactly five fingers, dark red henna flowers in the palm, water drops around it. Cold moonlight, the glass and the print completely sharp",
      "camera": "zoom-in",
      "fx": [
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Extreme close-up of a camera lens with a wet handprint on it, the handprint shows an intricate bridal henna pattern, water drops, moonlight",
+     "refs": []
     }
    ]
   },

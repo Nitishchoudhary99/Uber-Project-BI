@@ -156,7 +156,7 @@
     },
     {
      "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' ईशान का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
-     "image_prompt": "Dusk inside a narrow old Lucknow house. Exactly one person. Ishaan kneels at a bare old lime-washed wall below a window and lays his fingertips on it, his face close to the wall, shocked, eyes wide. On the wall only a few faint grey pencil scratches, too worn to read; the full moon shines through the clear window glass above him",
+     "image_prompt": "Dusk in a narrow old lane. Seen straight from the front: the smooth pale plaster wall of an old house, completely empty and clean, no writing, no drawing, no cracks, above it the lower edge of a closed window. At the left edge of the picture Ishaan in his denim jacket stands beside the wall, seen from the side, one hand flat on the plaster, stares at the empty middle of the wall, eyes wide, deeply moved. Warm light of one street lamp on the wall. Exactly one person. Handwritten in Hindi: \"चाँद मेरा, खिड़की तुम्हारी।\"",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -756,12 +756,11 @@
     },
     {
      "narration": "पर कुणाल के तकिए के नीचे से एक मुड़ा हुआ कागज़ मिला। उसकी आख़िरी लिखावट। 'ईशान, अपनी माँ से पूछना, राजीव राय कौन है।'",
-     "image_prompt": "A crumpled handwritten note under a prison pillow, with a guard's torch shining on it. Make sure the scene is inside a prison and the torch is visible.",
+     "image_prompt": "Night in a bare prison cell, a hard beam of torch light falls from the left. Close view from above: one sheet of white writing paper with a fold down its middle lies flat on a thin grey prison pillow and fills the middle of the picture. The paper is completely empty, no writing, no letters, no lines. Around it dark grey blanket and the shadow of iron bars. Nobody, no hands, no torch in the picture. Paper completely sharp. Handwritten in Hindi: \"ईशान, अपनी माँ से पूछना, राजीव राय कौन है।\"",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a crumpled handwritten note under a prison pillow, a guard's torch on it",
-     "qc_ok": true
+     "image_prompt_first": "a crumpled handwritten note under a prison pillow, a guard's torch on it"
     }
    ]
   },

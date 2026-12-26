@@ -6,7 +6,8 @@
 words.json: {"corners": [[x,y] top left, top right, bottom right, bottom left of the surface in the picture],
              "size": [w,h] of the flat surface the words are laid out on,
              "wipe": [{"area": [[x,y], ...] in the picture, "pen": thickness of the old strokes in px}],  (optional)
-             "lines": [{"text", "x", "y", "size", "color": [r,g,b], "strength": 0..1, "rough": 0..1, "drip": px, "turn": degrees}]}
+             "lines": [{"text", "x", "y", "size", "color": [r,g,b], "strength": 0..1, "rough": 0..1, "drip": px, "turn": degrees,
+                        "daub": px (thick wet paint or mud put on with a finger: uneven edges, a shine and a shadow)}]}
 
 The words are laid out flat, bent into the surface's perspective and mixed with its own light, shadow and grain. The
 picture is then judged like every other one; nothing here marks it as good. Font: Kalam (OFL, fonts/Kalam-OFL.txt).
@@ -85,13 +86,24 @@ def main(src, out, words):
             y -= step * np.tan(np.radians(line.get("turn", 0)))
         mask = flat.transform((W * UP, H * UP), Image.PERSPECTIVE, tuple(m), Image.BICUBIC)
         mask = np.asarray(mask.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(line.get("soft", .45))), float) / 255
+        daub, relief = line.get("daub", 0), 0
+        if daub:
+            soft = lambda a, s: np.asarray(Image.fromarray((np.clip(a, 0, 1) * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(s)), float) / 255
+            wave = np.random.default_rng(11).random((H, W))
+            wave = soft(wave, daub)
+            wave = (wave - wave.mean()) / max(1e-6, wave.std())
+            near = soft(mask, daub * .7)
+            mask = soft(((near + wave * .1 > .42) & (near > .12)) * 1.0, .8)
+            hill = soft(mask * (.75 + .13 * np.clip(wave, -2, 2)), daub * .6)
+            gy, gx = np.gradient(hill)
+            relief = np.clip(-(gx + gy) * daub * .55, -.5, .7)
         rough = line.get("rough", .25)
         noise = np.random.default_rng(3).random((H // 2 + 1, W // 2 + 1))
         noise = np.asarray(Image.fromarray((noise * 255).astype("uint8")).resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(1)), float) / 255
         mask *= np.clip(1 - rough * 2.2 * np.clip(noise - .42, 0, 1) * 2, 0, 1) * line.get("strength", .9)
         color = np.array(line["color"], float) / 255
         ref = max(.05, float(np.median(light[mask > .3]))) if (mask > .3).any() else 1
-        ink = np.clip(color[None, None] * np.clip(light / ref, .35, 1.6)[..., None] + fine[..., None] * .8, 0, 1)
+        ink = np.clip(color[None, None] * np.clip(light / ref, .35, 1.12 if daub else 1.6)[..., None] * (1 + (relief if daub else np.zeros((H, W))))[..., None] + fine[..., None] * .8, 0, 1)
         base = base * (1 - mask[..., None]) + ink * mask[..., None]
     Image.fromarray((np.clip(base, 0, 1) * 255 + .5).astype("uint8")).save(out, quality=95, subsampling=0)
 
