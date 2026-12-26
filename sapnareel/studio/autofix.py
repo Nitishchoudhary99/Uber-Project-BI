@@ -213,7 +213,8 @@ def main():
                 fixes.append(f"{p} -> film dobara")
                 drop(episode_mp4)
         if not fixes and os.path.exists(episode_mp4):
-            say(f"{slug} e{e} PASS (round {rnd})")
+            unseen = [s for s, sc in enumerate(json.load(open(file))["episodes"][e - 1]["scenes"], 1) if not sc.get("qc_ok")]
+            say(f"{slug} e{e} PASS (round {rnd})" + (f", but the picture AI has not looked at scene {', '.join(map(str, unseen))}" if unseen else ""))
             return 0
         if fixes:
             say(f"{slug} e{e} round {rnd} theek kar raha: " + "; ".join(fixes))
