@@ -7,7 +7,7 @@
    ]
   },
   "10.3": {
-   "prompt": "Bright morning in the lobby of a radio station, sunlight. His mother Sudha, an old woman with grey hair in a bun and one pair of thin glasses on her nose, in a plain cream cotton saree, stands frozen in shock, both arms hang down, mouth open, and stares past us. On the tiled floor at her feet lies an open round steel lunch box on its side, yellow lentil soup spilled around it. Exactly one woman, nobody else",
+   "prompt": "Bright morning in the lobby of a radio station, sunlight. An old Indian woman of 60, grey hair in a bun, thin metal glasses on her nose, her neck and chest bare of any jewellery or chain, in a plain cream cotton saree with a plain cream blouse, stands frozen in shock, both arms hang down, mouth open, and stares past us. On the tiled floor at her feet lies an open round steel lunch box on its side, yellow lentil soup spilled around it. Exactly one woman, nobody else",
    "refs": [
     "maa"
    ]
@@ -41,17 +41,6 @@
     "rehmat",
     "gauri"
    ]
-  },
-  "10.4": {
-   "prompt": "A prison visiting room, cold light. A wall of thick glass runs through the middle of the picture. On the left side of the glass old Gajendra in his black cap leans his face close to the glass and whispers. On the right side of the glass Gauri in her maroon kurta and grey shawl listens, tense. Exactly two people, each completely on their own side",
-   "refs": [
-    "gajendra",
-    "gauri"
-   ]
-  },
-  "10.5": {
-   "prompt": "A bare prison visiting room, cold tube light. Close view at floor level of the face and shoulders of one old man with a white beard and short grey hair in a brown waistcoat over a white kurta. He has collapsed and lies on his side, one cheek on the grey concrete floor, eyes wide open in terror, mouth open, gasping for his last breath. His arms and hands are outside the picture. Behind him, sharp, a wooden chair lies tipped over on the floor and the iron door stands open. Exactly one person",
-   "refs": []
   }
  },
  "aakhri-chitthi": {
@@ -137,19 +126,6 @@
     "vikram"
    ]
   },
-  "19.4": {
-   "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Exactly two people. On the left Kamini, 45, her hair in a tight bun, dark red lipstick, a heavy diamond necklace, in a dark red silk saree, sits proud on a carved wooden throne. On the right stands Ananya, 26, long loose black hair down to her waist, a small red bindi, no necklace, in a red saree with a pink blouse, the saree covering her waist completely, and looks at her calmly and full of pity",
-   "refs": [
-    "kamini",
-    "ananya"
-   ]
-  },
-  "19.5": {
-   "prompt": "Night, torch light. Very close view of Ananya's two hands holding one old faded colour photograph with a white border. Inside the photograph a young mother sits and holds a little five year old girl on her lap. Everything of the photograph is inside its white border. Behind it, softly lit, Ananya's serious face",
-   "refs": [
-    "ananya"
-   ]
-  },
   "16.2": {
    "prompt": "Misty morning on the stone steps of a lake, thin smoke of a burnt-down pyre behind. Exactly two people, both in plain white. Vikram, silver hair and moustache, sits broken at the feet of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, looks up at her with folded hands and tears. She stands and looks down at him, deeply hurt",
    "refs": [
@@ -170,53 +146,14 @@
    ]
   },
   "16.7": {
-   "prompt": "Night outside the iron gate of a haveli, almost everything black. Close view of one man's right hand that holds a burning lighter with a small warm flame. The flame lights the back of the hand, where two dark tattooed capital letters stand: SM. Behind it, in the shadow, only the lower half of the man's face with a cigarette. No second hand",
+   "prompt": "Night outside the iron gate of a haveli, almost everything black. Close view of one man's right fist that holds a closed metal lighter upright, one single small calm flame stands straight on top of the lighter, clear of his fingers. The flame lights the back of the hand, where two dark tattooed capital letters stand: SM. Behind it, in the shadow, only the lower half of the man's face with a cigarette between his lips. No second hand",
    "refs": []
-  },
-  "17.3": {
-   "prompt": "Bright morning in a room of a haveli with big sunny windows, no rain. Close view from the waist up of exactly one man and one woman. The man, Raghav in a white shirt, holds the woman, Ananya in a red saree, tight in his arms, she has both arms around his neck and a folded sheet of paper in one hand behind his back. Both laugh with joy with closed eyes, cheek beside cheek, happy tears on her face",
-   "refs": [
-    "raghu",
-    "ananya"
-   ]
-  },
-  "17.4": {
-   "prompt": "Night in the courtyard of a haveli full of hundreds of small clay lamps, warm golden light, dry, no rain. Exactly two people side by side in front of a small house temple. On the left Vikram, silver hair and moustache, in a cream silk kurta. On the right Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery. Together they hold one brass plate with a burning lamp, at peace",
-   "refs": [
-    "vikram"
-   ]
-  },
-  "17.6": {
-   "prompt": "Night in a kitchen of a haveli, one warm lamp, dark window, no rain. Close view: the hand of a veiled maid holds out a glass of milk; on one finger a pale old burn scar. Behind it, sharp, the face of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, who stares at the scar on the finger, her eyes wide with a terrible memory",
-   "refs": []
-  },
-  "19.3": {
-   "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Exactly one person: Kamini, her hair in a tight bun, dark red lipstick, a heavy diamond necklace, in a dark red silk saree, sits on a carved wooden throne, leans forward and holds out one sheet of paper and a pen towards us with a cold, threatening look",
-   "refs": [
-    "kamini"
-   ]
-  },
-  "19.6": {
-   "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Close view of exactly one person: Kamini, her hair in a tight bun, a heavy diamond necklace, in a dark red silk saree, sits on a carved wooden throne and weeps, her pride broken, tears run down her cheeks, one hand on her heart",
-   "refs": [
-    "kamini"
-   ]
-  },
-  "19.7": {
-   "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, steps out from behind a stone pillar into the torch light, tired and serious, behind him only darkness",
-   "refs": [
-    "samar"
-   ]
   },
   "20.1": {
    "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no rain, no daylight, behind the open archway only darkness. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, walks slowly towards us with a brown paper file full of documents in his hand, his face serious and hurt",
    "refs": [
     "samar"
    ]
-  },
-  "15.7": {
-   "prompt": "Night in a glass board room high above Mumbai, black sky, city lights far below. In front one empty big brown leather chair, turned away from the long table. Behind it one tall window stands wide open into the night, long white curtains blow into the room in the wind. Cool ceiling light. No person",
-   "refs": []
   }
  },
  "upar-wala-kamra": {

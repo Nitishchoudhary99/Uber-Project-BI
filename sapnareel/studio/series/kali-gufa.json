@@ -793,7 +793,7 @@
     },
     {
      "narration": "'उसे रोकें कैसे?' गजेंद्र शीशे के पास झुका। 'सोना। उसका सोना उसे लौटा दो। सारा। पर आज तक किसी ने नहीं लौटाया। लालच, भैरो से भी बड़ा देवता है।'",
-     "image_prompt": "Inside a bare prison, grey concrete walls, one cold tube light, no forest and no village outside. Through the iron bars the old Gajendra whispers a secret, his hand on the bar, eyes wide with fear; Gauri on the other side leans close to hear. Exactly two people, nobody smiles",
+     "image_prompt": "A prison visiting room, cold light. A wall of thick glass runs through the middle of the picture. On the left side of the glass old Gajendra in his black cap leans his face close to the glass and whispers. On the right side of the glass Gauri in her maroon kurta and grey shawl listens, tense. Exactly two people, each completely on their own side",
      "camera": "push-in",
      "refs": [
       "gajendra",
@@ -803,11 +803,9 @@
     },
     {
      "narration": "गौरी उठकर बाहर चली। तभी पीछे से कुर्सी गिरने की आवाज़। पहरेदारों की चीख़। गजेंद्र फ़र्श पर तड़प रहा था। साँस टूट रही थी।",
-     "image_prompt": "Inside a bare prison visiting room, grey concrete walls, one cold tube light. The old Gajendra lies on the concrete floor beside a fallen chair, writhing, one hand at his throat, his black cap rolled away; a young guard in khaki uniform kneels down beside him, alarmed. Two men in all",
+     "image_prompt": "A bare prison visiting room, cold tube light. Close view at floor level of the face and shoulders of one old man with a white beard and short grey hair in a brown waistcoat over a white kurta. He has collapsed and lies on his side, one cheek on the grey concrete floor, eyes wide open in terror, mouth open, gasping for his last breath. His arms and hands are outside the picture. Behind him, sharp, a wooden chair lies tipped over on the floor and the iron door stands open. Exactly one person",
      "camera": "push-in",
-     "refs": [
-      "gajendra"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "guards rushing to an old man collapsed on a prison floor, the heroine turning back"
     },
