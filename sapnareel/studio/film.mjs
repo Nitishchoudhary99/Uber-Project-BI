@@ -448,8 +448,12 @@ function musicGate(ranges, total) {
 }
 
 async function film(e, ep) {
-  const dir = path.join(WORK, `e${e}-open`); // scene clips from the crisp pictures, in the series' colours
+  const dir = path.join(WORK, `e${e}-open`); // scene clips from the crisp pictures, in the series' colours (autofix.py knows this name)
+  const look = crypto.createHash("sha1").update([GRADE, VIGNETTE, fs.readFileSync(path.join(HERE, "motion.py"))].join("|")).digest("hex");
+  const seen = path.join(dir, "look.txt"); // clips made in other colours or with another camera are never used again
+  if (!fs.existsSync(seen) || fs.readFileSync(seen, "utf8") !== look) fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(seen, look);
   sharpen([...(series.recap && e > 1 ? [pic(e - 1, series.episodes[e - 2].scenes.length)] : []), ...ep.scenes.map((_, i) => pic(e, i + 1))]);
   const clips = [];
   const events = [];
