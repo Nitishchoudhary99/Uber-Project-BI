@@ -1159,7 +1159,7 @@
    "scenes": [
     {
      "narration": "अगली सुबह ठाकुर का संदेसा रुक्मणी के बापू तक पहुँचा। 'तुम्हारी बेटी हवेली की शोभा बनेगी।' बापू के हाथ काँप गए।",
-     "image_prompt": "1897 sepia, a poor Rajasthani farmer in a mud courtyard receiving a message from a haveli servant, fear on his face, Rukmini watching from a doorway",
+     "image_prompt": "1897 sepia, a poor Rajasthani farmer in a mud courtyard receiving a message from a haveli servant, fear on his face, Rukmini watching from a doorway, ensure Rukmini has kohl-lined eyes, a gold nose ring, is wearing a red odhni with a gold border, and silver anklets. Make sure Rukmini's attire matches the description exactly.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive"
@@ -1167,28 +1167,31 @@
      "fx": [
       "dust"
      ],
-     "who": "jaswant"
+     "who": "jaswant",
+     "image_prompt_first": "1897 sepia, a poor Rajasthani farmer in a mud courtyard receiving a message from a haveli servant, fear on his face, Rukmini watching from a doorway"
     },
     {
      "narration": "बापू ने हाथ जोड़कर मना कर दिया। 'हुकुम, उसका रिश्ता तय है।' अगली ही रात, उनके खेत जला दिए गए।",
-     "image_prompt": "1897 sepia, a wheat field burning at night, villagers throwing water, flames and smoke, a farmer on his knees",
+     "image_prompt": "1897 sepia tone of a wheat field burning at night, villagers throwing water, flames and smoke, a farmer on his knees. Ensure the picture is in sepia tone.",
      "camera": "pan-right",
      "fx": [
       "embers"
      ],
      "motion": "Flames rise and sway, embers float into the night sky",
-     "who": "bapu"
+     "who": "bapu",
+     "image_prompt_first": "1897 sepia, a wheat field burning at night, villagers throwing water, flames and smoke, a farmer on his knees"
     },
     {
      "narration": "ठाकुर ने गाँव का लगान दुगना कर दिया। जो सिर उठाता, उसे कोड़े पड़ते। पूरा कालीसर डर के साये में जीने लगा।",
-     "image_prompt": "1897 sepia, Thakur Jaswant Singh on a raised stone platform watching his guards punish a villager in a dusty square, a frightened crowd",
+     "image_prompt": "1897 sepia, Thakur Jaswant Singh, who looks exactly like the man in the reference image, on a raised stone platform watching his guards punish a villager in a dusty square, include a frightened crowd watching the punishment.",
      "camera": "zoom-out",
      "refs": [
       "jaswant"
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "1897 sepia, Thakur Jaswant Singh on a raised stone platform watching his guards punish a villager in a dusty square, a frightened crowd"
     },
     {
      "narration": "रात को रुक्मणी चुपके से बावड़ी पहुँची। मोहन वहाँ उसका इंतज़ार कर रहा था। उसकी आँखों में आँसू थे, और ग़ुस्सा भी।",
@@ -1200,7 +1203,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मोहन बोला, 'पूनम की रात, यहीं, बावड़ी के मंदिर में, हम ब्याह करेंगे। फिर किसी की हिम्मत नहीं होगी तुझे छूने की।'",
@@ -1214,11 +1218,12 @@
       "flicker",
       "glow"
      ],
-     "who": "mohan"
+     "who": "mohan",
+     "qc_ok": true
     },
     {
      "narration": "रुक्मणी ने उसकी हथेली पर सिर रख दिया। 'सात फेरे, मोहन। सात जनम।' बावड़ी का पानी चुपचाप उनकी बातें सुन रहा था।",
-     "image_prompt": "1897, moonlit water at the bottom of the stepwell reflecting the two lovers sitting close on the steps, peaceful yet ominous",
+     "image_prompt": "1897, moonlit water at the bottom of the stepwell reflecting the two lovers sitting close on the steps, peaceful yet ominous. Mohan should have an orange safa turban.",
      "camera": "pan-left",
      "refs": [
       "rukmini_alive",
@@ -1228,7 +1233,9 @@
       "fog"
      ],
      "motion": "Moonlight shimmers on the water, gentle ripples",
-     "who": "rukmini_alive"
+     "who": "rukmini_alive",
+     "image_prompt_first": "1897, moonlit water at the bottom of the stepwell reflecting the two lovers sitting close on the steps, peaceful yet ominous",
+     "qc_ok": true
     },
     {
      "narration": "पर उस रात बावड़ी अकेली नहीं थी। ऊपर, एक खंभे के पीछे, ठाकुर का एक नौकर साँस रोके खड़ा था।",
@@ -1236,7 +1243,8 @@
      "camera": "zoom-in",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वो दबे पाँव पीछे हटा, और हवेली की ओर भागा। उसकी मशाल रेगिस्तान में एक लाल लकीर खींच रही थी।",
@@ -1245,7 +1253,8 @@
      "fx": [
       "embers"
      ],
-     "motion": "He runs into the distance, the torch flame streaming behind him"
+     "motion": "He runs into the distance, the torch flame streaming behind him",
+     "qc_ok": true
     }
    ]
   },
