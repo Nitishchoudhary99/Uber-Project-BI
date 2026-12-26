@@ -503,11 +503,11 @@
     },
     {
      "narration": "कॉल ट्रेस हुआ। पुलिस और ईशान चाँद वाली खिड़की वाले घर पहुँचे। कुणाल पकड़ा गया। और अंधेरे कमरे में, नैना ज़िंदा थी।",
-     "image_prompt": "A dark room in an old house, a window with one big round yellow moon painted on its glass. Ishaan kneels and unties a rope from the wrists of Naina, who sits on a wooden chair in her mustard kurta, weak but alive, tears of relief on her face; he looks up at her as if he had found his life again. One man and one woman, two people in all",
+     "image_prompt": "Night in a dark bare room, only cold moonlight, a big full moon in a black sky behind the window. Exactly two people. Ishaan in his denim jacket kneels and unties the ropes from the wrists of Naina in her mustard kurta, who sits on a wooden chair, exhausted, in tears of relief. In the doorway behind them the beam of one police torch",
      "camera": "push-in",
      "refs": [
-      "naina",
-      "ishaan"
+      "ishaan",
+      "naina"
      ],
      "mood": "dar",
      "image_prompt_first": "police arresting the villain in the old house, the man rushing to untie the woman in a dark room lit by the painted moon window"
@@ -713,7 +713,7 @@
     },
     {
      "narration": "अगले दिन ईशान जेल पहुँचा। शीशे के उस पार कुणाल। वही कुणाल, जो कभी उसका सबसे अच्छा दोस्त था। अब दुबला, डरा हुआ, आँखों के नीचे काले घेरे।",
-     "image_prompt": "A thin frightened man in a prison visiting room behind glass, wearing a grey blazer and black t-shirt, with a worried or scared expression on his face. The hero across from him in a dark blue kurta with a denim jacket and headphones around his neck.",
+     "image_prompt": "Prison visiting room, cold neon light, a thick glass wall with a telephone on each side. On the far side of the glass sits Kunal, thin, unshaven, dark circles under his frightened eyes, in a plain white prison kurta. On this side Ishaan in his denim jacket looks at him, sad and serious. Exactly two people",
      "camera": "push-in",
      "refs": [
       "kunal",
@@ -723,7 +723,7 @@
     },
     {
      "narration": "कुणाल ने फ़ोन उठाया, और चारों तरफ़ देखकर फुसफुसाया। 'मुझे पैसे किसी ने दिए थे, ईशान। स्टेशन मेरा होना था, पर असली मालिक कोई और बनता। मैं बस मोहरा था। और अब, मोहरे का काम ख़त्म हो चुका है।'",
-     "image_prompt": "A prisoner whispering urgently into a phone behind glass, looking over his shoulder. The person must be a 33-year-old Indian man with neatly gelled hair, clean-shaven, wearing a grey blazer over a black t-shirt, and an expensive watch. Ensure the person matches the reference photo of Kunal.",
+     "image_prompt": "Prison visiting room, cold neon light. Seen through a thick pane of glass, close: Kunal as a prisoner, thin, unshaven, dark circles under his eyes. He wears only a simple white cotton kurta, both sleeves white, no blazer, no jacket, no watch. With one hand he holds the receiver of the wall telephone to his ear and whispers, his eyes look sideways in fear. Exactly one person",
      "camera": "push-in",
      "refs": [
       "kunal"
@@ -1315,14 +1315,15 @@
     },
     {
      "narration": "स्टेशन में राय ने ख़ुद ईशान के लिए माइक ठीक किया। और बगल की कुर्सी पर माँ को बिठाया, मुँह पर टेप। 'बेटा, बस वही बोलना, जो कहा है।'",
-     "image_prompt": "a radio studio with a silver-haired man standing beside a gagged old woman, the hero at the mic",
+     "image_prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall. Exactly three people. In the middle a young man of 31 with wavy black hair, a light beard and a blue denim jacket, Ishaan, sits at the microphone, tense and pale. On the left stands an old man of 58 with silver hair, grey beard, gold-rimmed glasses and a black bandhgala, Rajeev Rai; he bends down and turns the microphone towards the young man with a cold look. On the right sits the mother Sudha in a cotton saree, a strip of tape over her mouth, her eyes full of fear",
      "camera": "push-in",
      "refs": [
+      "ishaan",
       "rai",
-      "maa",
-      "ishaan"
+      "maa"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a radio studio with a silver-haired man standing beside a gagged old woman, the hero at the mic"
     },
     {
      "narration": "कोने में मीरा खड़ी थी। उसने राय की आँखों में देखा, और पहली बार वो चीज़ दिखी, जो उसके पति ने तीन साल पहले देखी थी। मौत।",
@@ -1343,13 +1344,14 @@
     },
     {
      "narration": "ईशान माइक के पास झुका। उसकी आवाज़ पूरे लखनऊ में गूँजी। 'लखनऊ, आज रात मैं तुमसे एक भी झूठ नहीं बोलूँगा।' राय का चेहरा पत्थर हो गया।",
-     "image_prompt": "the hero leaning into the microphone, defiant, his father's face hardening",
+     "image_prompt": "Night in a small radio studio, red on-air light. Exactly two people. In front Ishaan leans close to the microphone and speaks, determined, clear brave eyes. Behind him Rajeev Rai in his black bandhgala stands frozen, his face like stone, eyes wide with anger, mouth closed, not smiling",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "rai"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the hero leaning into the microphone, defiant, his father's face hardening"
     }
    ]
   },
@@ -1485,13 +1487,13 @@
     },
     {
      "narration": "ईशान के फ़ोन पर एक आख़िरी मैसेज आया। 'आख़िरी शो, बेटा। टावर पर। अकेले। और इस बार, ऑन एयर कोई नहीं होगा।'",
-     "image_prompt": "a phone screen with a message, the hero's face lit by it, rain beginning",
+     "image_prompt": "Night in a dark radio studio, one red lamp. Exactly one person: Ishaan in his denim jacket looks down at the phone in his hand; we see only the dark back of the phone, its light falls on his face. Tears, clenched jaw, grim resolve, no smile",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a phone screen with a message, the hero's face lit by it, rain beginning"
     }
    ]
   },

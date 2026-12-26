@@ -1,18 +1,5 @@
 {
  "raat-gyarah-baje": {
-  "9.3": {
-   "prompt": "Prison visiting room, cold neon light, a thick glass wall with a telephone on each side. On the far side of the glass sits Kunal, thin, unshaven, dark circles under his frightened eyes, in a plain white prison kurta. On this side Ishaan in his denim jacket looks at him, sad and serious. Exactly two people",
-   "refs": [
-    "kunal",
-    "ishaan"
-   ]
-  },
-  "9.4": {
-   "prompt": "Prison visiting room, cold neon light. Seen through a thick pane of glass, close: Kunal as a prisoner, thin, unshaven, dark circles under his eyes. He wears only a simple white cotton kurta, both sleeves white, no blazer, no jacket, no watch. With one hand he holds the receiver of the wall telephone to his ear and whispers, his eyes look sideways in fear. Exactly one person",
-   "refs": [
-    "kunal"
-   ]
-  },
   "13.1": {
    "prompt": "Midnight at the open door of a flat, warm light. Exactly two people. Ishaan, seen from behind, holds the woman tightly in his arms, relieved. Over his shoulder we see her face: Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; her eyes are open and cold",
    "refs": [
@@ -54,21 +41,6 @@
     "naina"
    ]
   },
-  "17.4": {
-   "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall. Exactly three people. In the middle a young man of 31 with wavy black hair, a light beard and a blue denim jacket, Ishaan, sits at the microphone, tense and pale. On the left stands an old man of 58 with silver hair, grey beard, gold-rimmed glasses and a black bandhgala, Rajeev Rai; he bends down and turns the microphone towards the young man with a cold look. On the right sits the mother Sudha in a cotton saree, a strip of tape over her mouth, her eyes full of fear",
-   "refs": [
-    "ishaan",
-    "rai",
-    "maa"
-   ]
-  },
-  "17.7": {
-   "prompt": "Night in a small radio studio, red on-air light. Exactly two people. In front Ishaan leans close to the microphone and speaks, determined, clear brave eyes. Behind him Rajeev Rai in his black bandhgala stands frozen, his face like stone, eyes wide with anger, mouth closed, not smiling",
-   "refs": [
-    "ishaan",
-    "rai"
-   ]
-  },
   "18.2": {
    "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. Exactly two people. On the left Rajeev Rai in his black bandhgala shouts with rage and presses the muzzle of one pistol against the temple of Ishaan. On the right Ishaan in his denim jacket sits at the microphone, calm and unshaken, and keeps speaking into it",
    "refs": [
@@ -94,13 +66,6 @@
    "prompt": "Dusk in a narrow old Lucknow lane. Ishaan seen from behind and a little from the side at the bottom of the picture looks up at an old locked house. On the closed glass of one upstairs window somebody has painted a big pale yellow full moon. All windows and doors are shut, a rusty padlock on the front door, nobody inside, no other person. One street lamp, everything sharp",
    "refs": [
     "ishaan"
-   ]
-  },
-  "6.4": {
-   "prompt": "Night in a dark bare room, only cold moonlight, a big full moon in a black sky behind the window. Exactly two people. Ishaan in his denim jacket kneels and unties the ropes from the wrists of Naina in her mustard kurta, who sits on a wooden chair, exhausted, in tears of relief. In the doorway behind them the beam of one police torch",
-   "refs": [
-    "ishaan",
-    "naina"
    ]
   },
   "7.2": {
@@ -143,7 +108,7 @@
    ]
   },
   "14.2": {
-   "prompt": "Bright morning in a small home kitchen with a gas stove and steel pots, daylight from a window. Exactly two people. Ishaan in his denim jacket bends close and whispers into the ear of his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree. She listens with a serious face and presses his hand",
+   "prompt": "Bright morning in a small home kitchen with a gas stove and steel pots, daylight from a window. Exactly two people side by side at the stove, both facing the viewer. On the left Ishaan's mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, stirs a pot, her face serious and alarmed. On the right, one step behind her shoulder, Ishaan in his denim jacket speaks quietly with a tense face, one hand on her shoulder. There is clear space between their faces",
    "refs": [
     "ishaan",
     "maa"
@@ -162,30 +127,17 @@
     "ishaan"
    ]
   },
-  "19.7": {
-   "prompt": "Night in a dark radio studio, one red lamp. Exactly one person: Ishaan in his denim jacket looks down at the phone in his hand; we see only the dark back of the phone, its light falls on his face. Tears, clenched jaw, grim resolve, no smile",
-   "refs": [
-    "ishaan"
-   ]
-  },
   "20.4": {
-   "prompt": "Rainy night high on the platform of a radio tower, a red warning lamp above, city lights far below. Exactly three people. On the right his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, and Ishaan in his denim jacket hold each other tight, crying. On the left, apart from them, Rajeev Rai in his black bandhgala has sunk to his knees, broken, his head bowed. Faint blue police light from below",
+   "prompt": "Rainy night high on the platform of a radio tower, a red warning lamp above, city lights far below. Exactly two people standing in the middle: Ishaan, a young man of 31 with black hair and a blue denim jacket, holds his mother Sudha, grey hair in a bun, glasses, cream cotton saree, tight in his arms, both crying with relief. Far behind them at the railing, small, seen from the back, an old man with silver hair in a black coat has sunk to his knees, his head bowed",
    "refs": [
-    "maa",
     "ishaan",
-    "rai"
+    "maa"
    ]
   }
  },
  "kali-gufa": {
   "17.3": {
    "prompt": "First light of the morning over a small stone hill temple, a pale pink and gold sky, no moon, soft mist. Sharda, the ghost woman, rises in the air above the temple roof in a soft silver glow, her bare feet off the ground, long loose hair, broken iron chains falling from her two wrists. Below, a small crowd of villagers seen from behind looks up in silence. Her face clear and sharp, sad and gentle",
-   "refs": [
-    "sharda"
-   ]
-  },
-  "3.2": {
-   "prompt": "Night in a cave. View straight down on the still black water of a small pool that fills the whole picture. On the smooth water lies one reflection: the pale face of Sharda with long loose black hair and sad eyes, looking up, soft ripples around it. At the lower edge only the glow of a lantern on wet stones. Nobody else in the picture",
    "refs": [
     "sharda"
    ]

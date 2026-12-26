@@ -244,14 +244,12 @@
     },
     {
      "narration": "गुफा के अंदर एक छोटा सा तालाब था, बिल्कुल शांत। गौरी झुकी। पानी में उसका अपना चेहरा था... और फिर धीरे-धीरे, वो चेहरा बदल गया। खुले बाल, उदास आँखें। माँ का चेहरा।",
-     "image_prompt": "Inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose black hair and sad loving eyes, with a soft silver glow, faded blue Pahadi ghagra and an old woollen shawl, bare feet.",
+     "image_prompt": "Night in a cave. View straight down on the still black water of a small pool that fills the whole picture. On the smooth water lies one reflection: the pale face of Sharda with long loose black hair and sad eyes, looking up, soft ripples around it. At the lower edge only the glow of a lantern on wet stones. Nobody else in the picture",
      "camera": "push-in",
      "refs": [
-      "gauri",
       "sharda"
      ],
-     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow",
-     "qc_ok": true
+     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow"
     },
     {
      "narration": "अचानक अंधेरे से दो ठंडे हाथ निकले और गौरी की कलाई जकड़ ली। वो चीखी। कोई उसे गुफा के और अंदर खींच रहा था।",
