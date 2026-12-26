@@ -1,7 +1,7 @@
 {
  "raat-gyarah-baje": {
   "3.1": {
-   "prompt": "Night in a small radio studio. Exactly one person: Ishaan sits alone at the microphone, headphones on, one hand on the earpiece, and listens to a voice; a soft hopeful half smile, moist eyes. Rain on the dark window behind him. Nobody else in the room",
+   "prompt": "Night in a small radio studio. Exactly one person: Ishaan sits alone at the desk with the microphone, his headphones hang around his neck, nothing on his head; he holds the receiver of an old black telephone to his ear and listens; a soft hopeful half smile, moist eyes. Rain on the dark window behind him. Nobody else in the room",
    "refs": [
     "ishaan"
    ]
@@ -45,7 +45,7 @@
    ]
   },
   "9.4": {
-   "prompt": "Prison visiting room, cold neon light. Seen through the thick glass, close: Kunal, thin, unshaven, dark circles under his eyes, in a plain white prison kurta, holds the receiver of the wall telephone close to his mouth and whispers, his eyes look sideways in fear. Exactly one person",
+   "prompt": "Prison visiting room, cold neon light. Seen through a thick pane of glass, close: Kunal as a prisoner, thin, unshaven, dark circles under his eyes. He wears only a simple white cotton kurta, both sleeves white, no blazer, no jacket, no watch. With one hand he holds the receiver of the wall telephone to his ear and whispers, his eyes look sideways in fear. Exactly one person",
    "refs": [
     "kunal"
    ]
@@ -98,17 +98,17 @@
    ]
   },
   "13.2": {
-   "prompt": "Night in a small kitchen, warm lamp. Exactly two women. On the left Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she stirs a second spoon of sugar into a tea cup. On the right Sudha stands with the teapot in her hand and stares at the sugar spoon, suddenly suspicious",
+   "prompt": "Night in a small kitchen, warm lamp. Exactly two women. On the left Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she lets a second spoon of sugar fall into her tea cup and thinks of nothing. On the right Sudha, an old mother in a soft pale cotton saree with a cotton blouse and nothing over it, holds the teapot and stares at the sugar spoon, suddenly suspicious",
    "refs": [
-    "meera",
+    "naina",
     "maa"
    ]
   },
   "13.3": {
-   "prompt": "Night in a bedroom at a rain-wet window. Exactly two people. In front Ishaan hums with closed eyes, a gentle hopeful face, and waits for an answer. Behind him on the bed sits Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she looks away, blank and confused",
+   "prompt": "Night in a bedroom at a rain-wet window. Exactly two people. In front Ishaan hums with closed eyes, a gentle hopeful face, and waits for an answer. Behind him on the bed sits Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she looks away, blank and confused",
    "refs": [
     "ishaan",
-    "meera"
+    "naina"
    ]
   },
   "13.4": {
@@ -182,7 +182,7 @@
    ]
   },
   "17.4": {
-   "prompt": "Night in a small radio studio, red on-air light. Exactly three people. In the middle Ishaan sits at the microphone, tense and pale. On the left Rajeev Rai in his black bandhgala bends down and adjusts the microphone for him with a cold look. On the right Sudha sits on a chair with a strip of tape over her mouth, her eyes full of fear",
+   "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall. Exactly three people. In the middle a young man of 31 with wavy black hair, a light beard and a blue denim jacket, Ishaan, sits at the microphone, tense and pale. On the left stands an old man of 58 with silver hair, grey beard, gold-rimmed glasses and a black bandhgala, Rajeev Rai; he bends down and turns the microphone towards the young man with a cold look. On the right sits the mother Sudha in a cotton saree, a strip of tape over her mouth, her eyes full of fear",
    "refs": [
     "ishaan",
     "rai",
@@ -197,7 +197,7 @@
    ]
   },
   "18.2": {
-   "prompt": "Night in a small radio studio, red on-air light. Exactly two people. Rajeev Rai in his black bandhgala shouts, furious, not smiling, and holds a pistol to the side of Ishaan's head. Ishaan does not look at him, stays close to the microphone and keeps speaking, calm and brave",
+   "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. Exactly two people. On the left Rajeev Rai in his black bandhgala shouts with rage and presses the muzzle of one pistol against the temple of Ishaan. On the right Ishaan in his denim jacket sits at the microphone, calm and unshaken, and keeps speaking into it",
    "refs": [
     "rai",
     "ishaan"
@@ -211,7 +211,7 @@
    ]
   },
   "18.6": {
-   "prompt": "Night in a small radio studio, red on-air light, the glass behind the microphone is shattered. Exactly two people. Meera in her black leather jacket sinks to the floor, a hand on her stomach, eyes half closed. Ishaan rushes to her on his knees and catches her in his arms, horrified",
+   "prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall, no sign, no writing. The big studio window behind has a bullet hole with long cracks. Exactly two people on the floor: Meera in her black leather jacket sinks down with closed eyes, one hand pressed on her side; Ishaan in his denim jacket kneels and catches her in his arms, horrified",
    "refs": [
     "meera",
     "ishaan"
@@ -266,9 +266,8 @@
    ]
   },
   "3.2": {
-   "prompt": "Night in a cave, lantern light on still black water. Exactly one woman stands at the water: Gauri kneels at the edge of the small pool with a lantern and looks down, frozen. In the water, where her own reflection should be, we see the pale face of Sharda with loose long hair and sad eyes looking up at her",
+   "prompt": "Night in a cave. View straight down on the still black water of a small pool that fills the whole picture. On the smooth water lies one reflection: the pale face of Sharda with long loose black hair and sad eyes, looking up, soft ripples around it. At the lower edge only the glow of a lantern on wet stones. Nobody else in the picture",
    "refs": [
-    "gauri",
     "sharda"
    ]
   },
@@ -358,29 +357,27 @@
    ]
   },
   "15.5": {
-   "prompt": "Night in a dark mine tunnel, one lantern on the ground. Exactly one person: Gauri kneels and holds her throat, thin black smoke disappears between her lips; she looks up, and deep in her dark eyes a spark of gold begins to glow",
+   "prompt": "Night in a dark mine tunnel, warm lantern light from below. Close portrait of exactly one person: Gauri looks straight at us, her lips closed, her face strangely calm; the iris of both her eyes glows like molten gold, a thin veil of black smoke drifts around her shoulders. Her hands are not in the picture",
    "refs": [
     "gauri"
    ]
   },
   "16.3": {
-   "prompt": "Night in a deodar forest. In front Gauri staggers forward and holds a lantern high with a trembling arm, exhausted, one thin line of blood from her nose, brave eyes. Behind her a long row of village children in woollen clothes follows the light through the mist",
+   "prompt": "Night in a misty deodar forest. In front Gauri walks towards us with her last strength, the arm with the burning kerosene lantern raised high, her hand firmly around its wire handle, her hair loose from sweat, one thin dark red line of a nosebleed runs from her nostril to her upper lip, the rest of her face is clean. Behind her a long line of village children follows the light",
    "refs": [
     "gauri"
    ]
   },
   "16.7": {
-   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. In front Devendra Negi in his black puffer jacket stands before an angry crowd with torches and axes, shouts and points at the temple door, his face full of hate, not smiling. On the threshold behind him lies Gauri, unconscious",
+   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps, its door stands open and dark, nobody in the doorway and nobody on the steps. In front Devendra Negi in his black puffer jacket, his face full of hate, mouth open in a shout, points with one outstretched arm at the temple door. Beside him an angry crowd of village men with torches and axes. No women in the picture",
    "refs": [
-    "devendra",
-    "gauri"
+    "devendra"
    ]
   },
   "17.1": {
-   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In front of a small old stone temple on a hill, stone steps. In front Munni, 7, in her green sweater stands with both arms spread wide, small and fearless. Beside and behind her a row of other village children hold hands like a wall. On the threshold behind the children lies Gauri, unconscious, only once",
+   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. On the steps in front of the open dark door of a small old stone temple. In front Munni, 7, in her green sweater stands with both arms spread wide, small and fearless. Behind her a row of seven village children between six and ten hold hands like a wall and close off the door. Only children, no grown-ups in the picture",
    "refs": [
-    "munni",
-    "gauri"
+    "munni"
    ]
   },
   "17.2": {
@@ -409,7 +406,7 @@
    ]
   },
   "19.5": {
-   "prompt": "First golden light of sunrise at the edge of a deodar forest. Sharda with loose long hair, in her old woollen shawl, softly glowing, kisses the forehead of her grown daughter Gauri, who is as tall as she is and closes her eyes, tears and a smile. Beside them Chhotu, 6, in his red sweater, glowing, waves goodbye. Exactly three people",
+   "prompt": "Early dawn in a misty deodar forest, first golden light. Exactly three people. Sharda, a softly glowing ghost with long loose hair in a blue ghagra, holds the face of Gauri in both hands, their foreheads touch, both have their eyes closed and smile through tears. A step beside them the little ghost boy Chhotu in his red sweater smiles at us and waves goodbye with one hand",
    "refs": [
     "sharda",
     "gauri",
@@ -529,7 +526,7 @@
    ]
   },
   "19.3": {
-   "prompt": "Night inside a burnt roofless stone mansion in a deodar forest, black sky, warm lantern light. Exactly two men. Vikram in his black leather jacket throws himself on thin Bhairav in his dark grey shawl and pulls him down; a lantern falls through the air to the ground, a tin can lies tipped over with oil running out of it, the first small flames",
+   "prompt": "Night inside a burnt roofless stone mansion, black sky. On the stone floor in front a kerosene lantern has fallen on its side into a spilled pool of oil beside an overturned tin, and bright flames run across the oil. Behind the flames, standing, exactly two men wrestle and grip each other by the shoulders: Vikram in his black leather jacket and a man in a grey woollen shawl; both faces clearly visible in the firelight",
    "refs": [
     "vikram",
     "bhairav"
@@ -654,11 +651,9 @@
    ]
   },
   "11.7": {
-   "prompt": "Night on top of a wide fort wall, fire and smoke glowing behind. Exactly four people. On the left Samar in his white suit stretches out his arm and aims one pistol. On the right Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, stands frozen, the pistol points at her. Raghav in a white shirt and Ananya in a red saree stand beside her and reach out to pull her back",
+   "prompt": "Night on top of a wide fort wall, fire and smoke glowing far behind. Exactly two people. On the left, in profile, Samar in his white suit stretches out one arm and aims a single pistol, his face torn between hate and tears. On the right, some steps away, faces him Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, frozen, her empty hands hang down",
    "refs": [
-    "samar",
-    "raghu",
-    "ananya"
+    "samar"
    ]
   },
   "12.1": {
