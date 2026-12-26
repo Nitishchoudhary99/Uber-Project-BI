@@ -364,17 +364,19 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "नाइट विज़न की एक क्लिप पर रिया ने वीडियो रोका। कबीर सीढ़ियों पर बैठा था, और ठीक उसके पीछे, लाल जोड़े में, कोई खड़ा था।",
-     "image_prompt": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face hidden by hair",
+     "image_prompt": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face completely hidden by her long wet black hair. Make sure the ghost bride's face is not visible.",
      "camera": "zoom-in",
      "refs": [
       "kabir",
       "rukmini"
      ],
-     "motion": "The bride behind him slowly tilts her head"
+     "motion": "The bride behind him slowly tilts her head",
+     "image_prompt_first": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face hidden by hair"
     },
     {
      "narration": "कबीर ज़बरदस्ती हँसा, 'ये तो मिलियन व्यूज़ वाला शॉट है!' फिर उसने अपना टख़ना देखा। वहाँ उँगलियों के नीले निशान थे।",
@@ -387,7 +389,8 @@
       "flicker"
      ],
      "who": "kabir",
-     "image_prompt_first": "Close-up of Kabir pulling up his jeans to reveal dark blue finger-shaped bruises around his ankle, candlelight, his nervous face"
+     "image_prompt_first": "Close-up of Kabir pulling up his jeans to reveal dark blue finger-shaped bruises around his ankle, candlelight, his nervous face",
+     "qc_ok": true
     },
     {
      "narration": "रात के तीन बजकर सात मिनट। रिया की नींद खुली। गलियारे में कोई चल रहा था। छन्न... छन्न... छन्न।",
@@ -398,7 +401,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उसने धीरे से दरवाज़ा खोला। फ़र्श पर गीले पैरों के निशान थे — छोटे, नंगे पैर — जो सीधे कबीर के कमरे तक जा रहे थे।",
@@ -407,7 +411,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Water drips; the footprints glisten as the light moves along them"
+     "motion": "Water drips; the footprints glisten as the light moves along them",
+     "qc_ok": true
     },
     {
      "narration": "उसने आरव को जगाया। दोनों ने कबीर का दरवाज़ा खटखटाया। कोई जवाब नहीं। दरवाज़ा अंदर से बंद था।",
@@ -419,7 +424,8 @@
      ],
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव ने कंधे से धक्का मारकर दरवाज़ा तोड़ा। कमरा ख़ाली था। बिस्तर गीला था, और खिड़की खुली थी — बावड़ी की ओर।",
@@ -431,7 +437,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "Curtains billow in the wind, water drips from the bed"
+     "motion": "Curtains billow in the wind, water drips from the bed",
+     "qc_ok": true
     },
     {
      "narration": "दूर बावड़ी से किसी औरत के गाने की आवाज़ आ रही थी। एक पुराना ब्याह का गीत... 'बन्ना रे, बागां में झूला घाल्या...'",
@@ -441,7 +448,8 @@
       "fog",
       "glow"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "qc_ok": true
     }
    ]
   },
@@ -850,7 +858,8 @@
      "fx": [
       "dust"
      ],
-     "who": "sarpanch"
+     "who": "sarpanch",
+     "qc_ok": true
     },
     {
      "narration": "पहाड़ी पर एक विशाल, टूटी-फूटी हवेली खड़ी थी। झरोखे काले, छतरियाँ टूटी हुईं, और ऊपर गिद्ध मँडरा रहे थे।",
@@ -859,7 +868,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "Vultures circle slowly above the ruin, dust blows across the hill"
+     "motion": "Vultures circle slowly above the ruin, dust blows across the hill",
+     "qc_ok": true
     },
     {
      "narration": "मुख्य दरवाज़े पर एक भारी, ज़ंग लगा ताला था, और उस पर सिंदूर से कुछ लिखा था — 'मत खोलना'। आरव ने पत्थर से ताला तोड़ दिया।",
@@ -870,7 +880,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "अंदर सवा सौ साल की धूल थी। टूटे झूमर, फटे परदे, और दीवारों पर उल्टे लटके चमगादड़। हवा में किसी पुराने इत्र की महक थी।",
@@ -882,7 +893,8 @@
      "fx": [
       "dust",
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रिया फुसफुसाई, 'ये इत्र... गुलाब का है। ताज़ा।' और कहीं ऊपर, एक दरवाज़ा अपने आप बंद हो गया।",
@@ -894,7 +906,8 @@
      "fx": [
       "dust"
      ],
-     "who": "riya"
+     "who": "riya",
+     "qc_ok": true
     },
     {
      "narration": "एक लंबा गलियारा तस्वीरों से भरा था। ठाकुर ख़ानदान की पीढ़ियाँ — कठोर चेहरे, जड़ाऊ पगड़ियाँ, और सबकी आँखें जैसे उन्हें ही घूर रही थीं।",
@@ -904,7 +917,8 @@
       "dust",
       "flicker"
      ],
-     "motion": "The torch beam sweeps across the portraits, shadows shifting"
+     "motion": "The torch beam sweeps across the portraits, shadows shifting",
+     "qc_ok": true
     },
     {
      "narration": "गलियारे के आख़िर में सबसे बड़ी तस्वीर थी, सफ़ेद कपड़े से ढकी हुई। आरव ने कपड़ा खींच दिया।",
@@ -917,7 +931,8 @@
       "dust"
      ],
      "motion": "The sheet slides off and a cloud of dust bursts into the light",
-     "image_prompt_first": "Aarav pulling a dusty white sheet off a huge framed portrait at the end of a corridor, dust exploding in torch light"
+     "image_prompt_first": "Aarav pulling a dusty white sheet off a huge framed portrait at the end of a corridor, dust exploding in torch light",
+     "qc_ok": true
     },
     {
      "narration": "नीचे लिखा था, 'ठाकुर जसवंत सिंह, अठारह सौ सत्तानवे'। और वो चेहरा... बिल्कुल आरव का था। वही आँखें, वही नाक, वही ठोड़ी।",
@@ -931,7 +946,8 @@
       "flicker",
       "dust"
      ],
-     "image_prompt_first": "A large old oil portrait of Thakur Jaswant Singh, and Aarav standing in front of it in shock, the two faces identical, torch light"
+     "image_prompt_first": "A large old oil portrait of Thakur Jaswant Singh, and Aarav standing in front of it in shock, the two faces identical, torch light",
+     "qc_ok": true
     }
    ]
   },

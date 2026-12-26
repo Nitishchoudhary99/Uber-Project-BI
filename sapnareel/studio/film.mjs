@@ -234,7 +234,8 @@ function sharpen(files) {
 // balance frame by frame took half of the final pass), the corners in motion.py.
 // OPEN: contrast in the middle and the lights, while the shadows keep their drawing. The plain contrast used before turned up
 // to half of a dark picture into flat black, and corners at PI/5 took another quarter of the light: on a phone that looks blurred.
-const OPEN = "curves=all='0/0 0.04/0.032 0.12/0.125 0.3/0.33 0.55/0.61 0.8/0.87 1/1'";
+// The lift at 0.08-0.12 gives back what the corners take: a night picture whose own black sits at 20 of 255 went flat without it.
+const OPEN = "curves=all='0/0 0.04/0.036 0.08/0.092 0.12/0.137 0.3/0.335 0.55/0.61 0.8/0.87 1/1'";
 const GRADE = `${OPEN},${series.grade || "eq=saturation=1.05"}`;
 const VIGNETTE = "vignette=PI/8";
 
