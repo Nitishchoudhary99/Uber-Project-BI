@@ -109,7 +109,10 @@ if (cmd === "push") {
   const VOICES = [...new Set(scenes.flatMap((x) => x.parts.map((p) => p.ref)))];
   if (human && process.argv.includes("--local")) {
     const refs = Object.fromEntries(VOICES.map((v) => [v, path.join(HERE, "voices", `${v}.flac`)]));
-    execFileSync(process.env.HUMAN_PYTHON || "python3", [path.join(HERE, "human_voice.py")], { stdio: "inherit", env: { ...process.env,
+    execFileSync(process.env.HUMAN_PYTHON || "python3", [path.join(HERE, "human_voice.py")], { stdio: "inherit", env: {
+      // While films are made on the same machine, waiting threads must sleep, not spin: a step of the voice took 2.5 s with
+      // four spinning threads and 0.23 s with two that sleep (0.32 s with four). The sound is the same.
+      OMP_NUM_THREADS: "2", OMP_WAIT_POLICY: "PASSIVE", GOMP_SPINCOUNT: "0", ...process.env,
       VOICE_OUT: path.resolve(process.argv[process.argv.indexOf("--local") + 1]), KAHANITV_JOB: JSON.stringify({ scenes, refs, seed: opt("seed", 7), takes: opt("takes", 4) }) } });
     process.exit(0);
   }
