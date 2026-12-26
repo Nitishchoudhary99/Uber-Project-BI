@@ -35,18 +35,6 @@
   }
  },
  "kali-gufa": {
-  "16.3": {
-   "prompt": "Night in a misty deodar forest. In front Gauri in her maroon kurta and grey shawl walks towards us with her last strength, exhausted, sweat on her face, a small spot of blood under her nose. With her right hand she holds up by its wire handle one old kerosene lantern, a small flame burns inside its closed glass. Behind her a long line of village children in sweaters follows the light through the trees",
-   "refs": [
-    "gauri"
-   ]
-  },
-  "16.7": {
-   "prompt": "First pale light of dawn, clear grey-pink sky, no moon. In the background a small old stone temple on a hill, its door open and dark and empty. In front on the left Devendra Negi in his black puffer jacket over a white kurta, his face full of hate, mouth open in a shout, stretches one arm out and points up at the temple. Behind him, some steps away, a crowd of angry village men holds up torches and axes. There is empty space in front of his pointing hand",
-   "refs": [
-    "devendra"
-   ]
-  },
   "2.3": {
    "prompt": "Night in the dim stone corridor of an old village school. Old forest guard Hari kaka in his woollen cap and khaki coat holds an open old register in both hands and stares at the page, his face pale with fear. Gauri stands beside him in her maroon kurta and grey shawl and watches him. One closed glass lantern stands on a wooden bench in front of them and lights them from below. Exactly two people",
    "refs": [
@@ -62,7 +50,7 @@
    ]
   },
   "10.5": {
-   "prompt": "A bare prison visiting room, cold tube light. On the floor lies on his side one old man with a white beard and short grey hair in a brown waistcoat over a white kurta, his eyes pressed shut, one hand at his own throat, struggling for breath. A police guard in khaki kneels beside him, holds him by the shoulder and shouts for help towards the door. Behind them a wooden chair lies tipped over. Exactly two people",
+   "prompt": "A bare prison visiting room, cold tube light. Seen from slightly above: exactly one person, an old man with a white beard and short grey hair in a brown waistcoat over a white kurta, has fallen on his back on the grey concrete floor, both hands pressed flat on his chest, eyes wide open, mouth open, gasping for air. Beside him lies a wooden chair tipped over. The iron door behind stands open, the corridor behind it is empty",
    "refs": []
   },
   "17.4": {
@@ -79,11 +67,14 @@
    ]
   },
   "17.6": {
-   "prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of the open dark door of a small stone hill temple. Exactly two people. On the left Gauri in her maroon kurta and grey shawl, weak and pale, holds on to the stone door post and looks at us, her right eye brown, her left eye glowing golden. On the right behind her the ghost woman Sharda with long loose black hair, a faded blue dress and an old shawl, in a soft silver glow, looks at her daughter with fear and love",
+   "prompt": "First light of the morning, a pale pink sky, soft mist. Close portrait straight from the front of exactly one person: Gauri in her maroon kurta and grey shawl, weak and pale, leans with one shoulder on the stone door post of a small old temple and looks straight at us, determined. Her two eyes have different colours: the eye on the left side of the picture is a normal dark brown eye, the eye on the right side of the picture shines like molten gold",
    "refs": [
-    "gauri",
-    "sharda"
+    "gauri"
    ]
+  },
+  "16.5": {
+   "prompt": "Last dark blue hour before dawn, seen from inside a small old stone temple through its open door. A line of bright white light lies flat across the whole stone threshold from the left door post to the right door post and shines like a barrier. Outside, behind this line, stands the demon of the cave, a huge dark figure of thick black smoke with two glowing golden eyes, its lower body dissolves into smoke, it throws its head back and roars in pain, sparks fly where the smoke touches the light. No other person",
+   "refs": []
   }
  },
  "aakhri-chitthi": {
@@ -233,7 +224,7 @@
    "refs": []
   },
   "17.3": {
-   "prompt": "Bright morning in a room of a haveli with big sunny windows, no rain. Exactly two people. Raghav in a white shirt has lifted Ananya in a red saree up in both arms and carries her, laughing with joy; she has one arm around his neck and holds a folded paper in the other hand, laughs and cries at the same time",
+   "prompt": "Bright morning in a room of a haveli with big sunny windows, no rain. Exactly one man and one woman, seen from the side in full. The man, Raghav in a white shirt and dark trousers, carries the woman, Ananya in a red saree, in front of him in his arms like a bride, one arm under her knees and one arm behind her back. She holds a folded paper in one hand. Both laugh with joy and look at each other, happy tears on her cheeks",
    "refs": [
     "raghu",
     "ananya"
@@ -247,22 +238,6 @@
   },
   "17.6": {
    "prompt": "Night in a kitchen of a haveli, one warm lamp, dark window, no rain. Close view: the hand of a veiled maid holds out a glass of milk; on one finger a pale old burn scar. Behind it, sharp, the face of Savitri, a thin gentle Indian woman of 62 with white hair tied in a low bun, in a plain off-white cotton saree without jewellery, who stares at the scar on the finger, her eyes wide with a terrible memory",
-   "refs": []
-  },
-  "18.2": {
-   "prompt": "Night, black sky outside the windows, no rain, no daylight. Bedroom of a haveli, warm lamp light. Exactly one person: Ananya, pregnant, in a simple pink gown, sits on the edge of the bed, holds her round belly with both hands and stares down at the floor in horror, her face pale. No animal in the picture",
-   "refs": [
-    "ananya"
-   ]
-  },
-  "18.5": {
-   "prompt": "Night, black sky outside the windows, no rain, no daylight. Dark hall of a haveli, a few warm wall lamps. Exactly one person: Raghav in a white shirt with rolled up sleeves stands and turns his head to an empty wooden rocking chair beside him, a white shawl left on its seat, fear in his face",
-   "refs": [
-    "raghu"
-   ]
-  },
-  "18.6": {
-   "prompt": "Night, black sky outside the windows, no rain, no daylight. An empty bedroom in a haveli, one warm lamp, an empty bed with a thrown back blanket. The window stands wide open into the black night, a white curtain blows into the room, one small paper note is pinned to the curtain. No person",
    "refs": []
   },
   "19.3": {

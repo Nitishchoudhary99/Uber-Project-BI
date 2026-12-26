@@ -1241,12 +1241,13 @@
     },
     {
      "narration": "हर क़दम पर उसका शरीर काँपता। नाक से ख़ून बहता। घुटने लड़खड़ाते। पर उसने लालटेन नीचे नहीं की। बच्चों को रोशनी चाहिए थी।",
-     "image_prompt": "the heroine trembling with blood from her nose, still holding a lantern high, children behind her",
+     "image_prompt": "Night in a misty deodar forest. In front Gauri in her maroon kurta and grey shawl walks towards us with her last strength, exhausted, sweat on her face, a small spot of blood under her nose. With her right hand she holds up by its wire handle one old kerosene lantern, a small flame burns inside its closed glass. Behind her a long line of village children in sweaters follows the light through the trees",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the heroine trembling with blood from her nose, still holding a lantern high, children behind her"
     },
     {
      "narration": "पौ फटने से ठीक पहले, आख़िरी बच्चा मंदिर की देहरी के अंदर गया। और गौरी, देहरी पर, बेहोश होकर गिर पड़ी।",
@@ -1277,13 +1278,13 @@
     },
     {
      "narration": "देवेंद्र चिल्लाया, 'देख लो! ये बच्चों को मंदिर में बलि देने लाई है! बीस साल पहले इसकी माँ के साथ जो हुआ था, आज वही होगा!' भीड़ ने कुल्हाड़ियाँ उठा लीं।",
-     "image_prompt": "the slick man shouting and pointing at the collapsed heroine, the mob raising axes",
+     "image_prompt": "First pale light of dawn, clear grey-pink sky, no moon. In the background a small old stone temple on a hill, its door open and dark and empty. In front on the left Devendra Negi in his black puffer jacket over a white kurta, his face full of hate, mouth open in a shout, stretches one arm out and points up at the temple. Behind him, some steps away, a crowd of angry village men holds up torches and axes. There is empty space in front of his pointing hand",
      "camera": "push-in",
      "refs": [
-      "devendra",
-      "gauri"
+      "devendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the slick man shouting and pointing at the collapsed heroine, the mob raising axes"
     }
    ]
   },

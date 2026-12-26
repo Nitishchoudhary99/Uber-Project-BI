@@ -1345,13 +1345,13 @@
     },
     {
      "narration": "बिल्ली तड़पने लगी। दो पल। बस दो पल। अनन्या ने पेट पर हाथ रखा और काँप गई। ज़हर उसके बच्चे से बस एक घूँट दूर था।",
-     "image_prompt": "a frightened pregnant young woman holding her belly, staring at the floor in horror",
+     "image_prompt": "Night, black sky outside the windows, no rain, no daylight. Bedroom of a haveli, warm lamp light. Exactly one person: Ananya, pregnant, in a simple pink gown, sits on the edge of the bed, holds her round belly with both hands and stares down at the floor in horror, her face pale. No animal in the picture",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a frightened pregnant young woman holding her belly, staring at the floor in horror"
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
@@ -1377,18 +1377,17 @@
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
-     "image_prompt": "The scene should show Raghu, a 32-year-old tall handsome Indian man with a sharp jawline, short black hair, light stubble, and intense calm dark eyes, wearing a plain white shirt with sleeves rolled up, looking around a dark haveli hall in panic, with an empty rocking chair swaying.",
+     "image_prompt": "Night, black sky outside the windows, no rain, no daylight. Dark hall of a haveli, a few warm wall lamps. Exactly one person: Raghav in a white shirt with rolled up sleeves stands and turns his head to an empty wooden rocking chair beside him, a white shawl left on its seat, fear in his face",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying",
-     "qc_ok": true
+     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying"
     },
     {
      "narration": "सावित्री का कमरा ख़ाली था। खिड़की खुली थी। पर्दे पर एक नोट टँगा था, हवा में फड़फड़ाता। 'माँ चाहिए, तो वसीयत चाहिए। अकेले आना। जोधपुर।'",
-     "image_prompt": "An empty bedroom with an open window, a note pinned to the curtain and clearly fluttering in the wind. Ensure the note is visibly moving as if affected by the wind.",
+     "image_prompt": "Night, black sky outside the windows, no rain, no daylight. An empty bedroom in a haveli, one warm lamp, an empty bed with a thrown back blanket. The window stands wide open into the black night, a white curtain blows into the room, one small paper note is pinned to the curtain. No person",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
