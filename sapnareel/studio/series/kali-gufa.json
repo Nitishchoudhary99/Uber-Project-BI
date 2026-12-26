@@ -1261,7 +1261,7 @@
     },
     {
      "narration": "उसके अंदर भैरो चीख़ा। ग़ुस्से से, दर्द से। वो देहरी पार नहीं कर सकता था। मंदिर के फ़र्श पर रोशनी की एक लकीर थी, जो उसे जला रही थी।",
-     "image_prompt": "The stone threshold of an old hill temple at dawn, seen from inside. Outside a tall black shadow made of smoke with golden eyes rears up and screams, stopped by a glowing white line of light along the doorstep that it cannot cross. No people",
+     "image_prompt": "Last dark blue hour before dawn, seen from inside a small old stone temple through its open door. A line of bright white light lies flat across the whole stone threshold from the left door post to the right door post and shines like a barrier. Outside, behind this line, stands the demon of the cave, a huge dark figure of thick black smoke with two glowing golden eyes, its lower body dissolves into smoke, it throws its head back and roars in pain, sparks fly where the smoke touches the light. No other person",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1326,32 +1326,34 @@
     },
     {
      "narration": "उसके साथ छोटू था। और उनके पीछे, रोशनी के दर्जनों बच्चे। वो सारे बच्चे, जो बरसों में गायब हुए थे। एक बूढ़ी औरत ने कुल्हाड़ी गिरा दी। 'मेरा... मेरा रमेश।'",
-     "image_prompt": "glowing child spirits standing beside the ghost mother, villagers dropping their axes and weeping",
+     "image_prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of a small stone hill temple. In the middle the ghost woman Sharda with long loose black hair in a faded blue dress and an old shawl, and beside her the little ghost boy Chhotu, 6, in his red sweater, both in a soft silver glow. Behind them stand many small village children made of pale light. In front on the right an old village woman in a brown shawl weeps with both hands on her mouth, an axe lies on the ground before her feet",
      "camera": "push-in",
      "refs": [
       "chhotu",
       "sharda"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "glowing child spirits standing beside the ghost mother, villagers dropping their axes and weeping"
     },
     {
      "narration": "शारदा की आवाज़ हर दिल तक पहुँची। 'डायन मैं नहीं थी। डायन वो सोना था, जिसके लालच में तुमने अपने बच्चे गँवाए, और आँखें बंद रखीं।'",
-     "image_prompt": "the ghost mother speaking to the kneeling crowd, golden dawn light behind her",
+     "image_prompt": "First light of the morning, a pale pink and gold sky, no moon, soft mist, no lamp lit. In front of a small stone hill temple. The ghost woman Sharda with long loose black hair, a faded blue dress and an old woollen shawl stands on the temple steps in a soft silver glow, golden sunrise light behind her, one hand stretched out, and speaks to the crowd, her face sad and strong, clear and sharp. Before her many villagers kneel on the ground, seen from behind, their heads bowed in shame",
      "camera": "push-in",
      "refs": [
       "sharda"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "the ghost mother speaking to the kneeling crowd, golden dawn light behind her"
     },
     {
      "narration": "गौरी ने आँखें खोलीं। एक आँख भूरी। एक सोने की। वो लड़खड़ाकर उठी। 'माँ, उसे रोकने के लिए मुझे अंदर जाना होगा। सोने के कमरे में। अकेले।'",
-     "image_prompt": "the heroine rising weakly, one brown eye one golden eye, looking at her ghost mother",
+     "image_prompt": "First light of the morning, a pale pink sky, soft mist. Close portrait straight from the front of exactly one person: Gauri in her maroon kurta and grey shawl, weak and pale, leans with one shoulder on the stone door post of a small old temple and looks straight at us, determined. Her two eyes have different colours: the eye on the left side of the picture is a normal dark brown eye, the eye on the right side of the picture shines like molten gold",
      "camera": "push-in",
      "refs": [
-      "gauri",
-      "sharda"
+      "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the heroine rising weakly, one brown eye one golden eye, looking at her ghost mother"
     },
     {
      "narration": "और गौरी के अंदर, भैरो धीरे से हँसा। 'हाँ, आ जा। अंदर आ जा। तू भी अपनी माँ की तरह, वहीं मरेगी।'",
