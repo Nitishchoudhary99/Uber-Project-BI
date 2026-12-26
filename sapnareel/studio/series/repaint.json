@@ -509,6 +509,12 @@
    "refs": [
     "meera"
    ]
+  },
+  "3.1": {
+   "prompt": "Flashback, night in the 1980s on a dark mountain road, fog. Inside an old open army style jeep seen from the side: a middle-aged Indian postmaster with a moustache and a grey coat drives, both hands on the only steering wheel, eyes on the road. Beside him in the passenger seat sits a frightened young woman of twenty with a long braid, green salwar kameez and a cream shawl, a small cloth bundle in her lap, looking back over her shoulder. Far behind them on the hill glows a distant fire. Exactly two people, one steering wheel",
+   "refs": [
+    "young_shanti"
+   ]
   }
  },
  "malkin": {
@@ -696,6 +702,16 @@
   "22.8": {
    "prompt": "Close-up in cold morning light on wet old stone steps. A young man's closed fist has just opened: his flat palm seen from above, the fingers held close together, on the palm lies one small old bracelet of twisted red thread with a little green moss and drops of water. Black wet sweatshirt sleeve at the wrist. Nothing else, sharp and clear",
    "refs": []
+  },
+  "21.2": {
+   "prompt": "Under dark green water, the old mossy stone wall of a Rajasthani stepwell. Out of the stones, as if carved from them and yet alive, stand the grey stone faces of five drowned Rajasthani noblemen of different times, Indian features, thick moustaches, two of them with turbans, eyes closed, mouths open in a silent cry. A diver's white torch beam falls on them, particles float in the water. No other person",
+   "refs": []
+  },
+  "30.8": {
+   "prompt": "Night in a modern Delhi bedroom, cold blue moonlight. On the smooth floor a line of wet naked human footprints, clearly the prints of a woman's bare feet with five toes and a heel, shining with water, leads from the open bathroom door in the background to the bed in front. In the bathroom doorway stands a woman in a plain white saree, the end of the saree drawn low over her face, water drips from her. Aarav sleeps in the bed at the side and does not see her. Exactly two people",
+   "refs": [
+    "aarav"
+   ]
   }
  }
 }
