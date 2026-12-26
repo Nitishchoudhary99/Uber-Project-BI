@@ -70,23 +70,27 @@
    "scenes": [
     {
      "narration": "उदयपुर की मल्होत्रा हवेली। यहाँ हर चीज़ महँगी थी, सिवाय अनन्या के आँसुओं के। सौतेली माँ कामिनी के लिए वो बस एक बोझ थी।",
-     "image_prompt": "a grand white lakeside haveli in Udaipur at dusk, a young woman in a simple pink anarkali standing alone on a marble balcony, palace lights reflecting on the lake",
+     "image_prompt": "a grand white lakeside haveli in Udaipur at dusk, a young woman in a simple pink anarkali standing alone on a marble balcony, palace lights reflecting on the lake. The woman should not be wearing a saree.",
      "camera": "drone-in",
      "refs": [
       "ananya"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a grand white lakeside haveli in Udaipur at dusk, a young woman in a simple pink anarkali standing alone on a marble balcony, palace lights reflecting on the lake",
+     "qc_ok": true
     },
     {
      "narration": "उस रात अनन्या ने अमीर समर से शादी के लिए मना कर दिया। कामिनी मुस्कुराई। बोली, ठीक है, तो तेरी शादी इस घर के ड्राइवर से होगी।",
-     "image_prompt": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall",
+     "image_prompt": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall. The older woman must have a cold or cruel smile.",
      "camera": "push-in",
      "refs": [
       "kamini",
       "ananya"
      ],
      "mood": "gussa",
-     "motion": "The elegant woman in the red saree leans closer with a cold smile while the young woman steps back in shock, chandelier light flickering"
+     "motion": "The elegant woman in the red saree leans closer with a cold smile while the young woman steps back in shock, chandelier light flickering",
+     "image_prompt_first": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall",
+     "qc_ok": true
     },
     {
      "narration": "रघु। चुपचाप रहने वाला ड्राइवर, जिसकी आँखों में कुछ ऐसा था जो नौकरों की आँखों में नहीं होता। उसने सिर झुकाया, और हाँ कह दी।",
@@ -94,18 +98,21 @@
      "camera": "push-in",
      "refs": [
       "raghu"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मंडप में न बाजे थे, न बाराती। सात फेरों में हर फेरा अनन्या के लिए एक सज़ा था। और रघु, हर फेरे पर उसका आँचल सँभाले चलता रहा।",
-     "image_prompt": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta",
+     "image_prompt": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a plain white shirt with sleeves rolled up gently holding her dupatta",
      "camera": "push-in",
      "refs": [
       "ananya",
       "raghu"
      ],
      "mood": "dukh",
-     "motion": "The bride walks slowly around the sacred fire with tears in her eyes while the groom gently holds her dupatta, fire sparks rising in the night"
+     "motion": "The bride walks slowly around the sacred fire with tears in her eyes while the groom gently holds her dupatta, fire sparks rising in the night",
+     "image_prompt_first": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta",
+     "qc_ok": true
     },
     {
      "narration": "सर्वेंट क्वार्टर की पहली रात। अनन्या ने दरवाज़ा बंद कर लिया। बोली, मुझे छूना भी मत। रघु ने बस एक तकिया उठाया, और ज़मीन पर सो गया।",
@@ -115,17 +122,19 @@
       "ananya",
       "raghu"
      ],
-     "image_prompt_first": "a small servant quarter room lit by a single bulb, a bride sitting angrily on a bed, the man lying on a mat on the floor with his back to her"
+     "image_prompt_first": "a small servant quarter room lit by a single bulb, a bride sitting angrily on a bed, the man lying on a mat on the floor with his back to her",
+     "qc_ok": true
     },
     {
      "narration": "आधी रात, रघु चुपके से बाहर गया। फ़ोन पर किसी से बोला, बोर्ड मीटिंग कल सुबह होगी। और हाँ, मेरे पिता के कातिल का पता लग गया है। वो इसी हवेली में है।",
-     "image_prompt": "the man in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist",
+     "image_prompt": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair combed back, light stubble, intense calm dark eyes, wearing a plain white shirt with sleeves rolled up, in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist. Ensure the hairstyle matches the reference photo.",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
      "mood": "dar",
-     "motion": "The man turns his face from the shadow into the moonlight while speaking on the phone, his eyes sharp and powerful, wind moving the trees behind him"
+     "motion": "The man turns his face from the shadow into the moonlight while speaking on the phone, his eyes sharp and powerful, wind moving the trees behind him",
+     "image_prompt_first": "the man in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist"
     }
    ]
   },

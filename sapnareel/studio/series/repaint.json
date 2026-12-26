@@ -154,5 +154,172 @@
     "meera"
    ]
   }
+ },
+ "malkin": {
+  "1.2": {
+   "prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women. On the left Kamini in her red silk saree with heavy diamonds, one eyebrow raised, looks down at the other with a thin, cold, mocking smile, lips closed. On the right Ananya in a simple pink anarkali with long sleeves, not a saree, stares back at her in shock, eyes wet, lips parted. Medium shot, both faces clear",
+   "refs": [
+    "kamini",
+    "ananya"
+   ]
+  },
+  "1.4": {
+   "prompt": "Night, a small lonely wedding mandap with a few marigold strings and a low sacred fire, no guests, empty chairs in the dark. Exactly two people walk slowly around the fire. In front Ananya as a bride in a red lehenga, head bowed, tears on her cheeks, not smiling. One step behind her Raghav in a plain white shirt with sleeves rolled up carefully holds the end of her red dupatta so that it does not touch the fire, his face serious and gentle, not smiling",
+   "refs": [
+    "ananya",
+    "raghu"
+   ]
+  },
+  "6.1": {
+   "prompt": "Night on the open rooftop of a haveli, strong wind, the lake with palace lights far below. Exactly two women and one pistol. Kamini in her red silk saree stands on the left and points a small pistol at Ananya. Ananya in a soft pink saree is pushed back against the low marble railing at the edge, both her hands empty and raised, terrified, her hair flying in the wind",
+   "refs": [
+    "kamini",
+    "ananya"
+   ]
+  },
+  "7.6": {
+   "prompt": "Morning light in a bedroom. Exactly one person: Ananya in a soft pink anarkali sits alone on the bed and looks down, shocked, at an open red velvet box in front of her. In the box lie an old gold and black bead mangalsutra and one small yellowed photograph. Nobody else in the room",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "8.4": {
+   "prompt": "Sunset on the stone steps of the holy lake at Pushkar, orange sky on the water, small white ashram with a brass bell. Exactly three people. In front, seen from the side, the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, slowly rises from the steps with his hand on a walking stick and looks towards the couple. Further back Raghav in a white shirt and Ananya in a red saree walk towards him",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  },
+  "8.5": {
+   "prompt": "Dusk on the verandah of a simple white ashram, oil lamps, the lake behind. Exactly two people. On the left the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, no doctor's coat, weeps with folded hands. On the right Ananya in a red saree looks at him, stunned, a hand on her chest. Medium shot, both faces clear",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "8.7": {
+   "prompt": "Night, the stone steps of a white ashram. In front the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, has collapsed on his side on the steps, one hand on his chest, a small red stain on the white kurta, eyes closed. In the background a black car speeds away on the dark road, red tail lights, and the end of a red silk saree flutters out of its rear window. No other person can be seen",
+   "refs": []
+  },
+  "11.2": {
+   "prompt": "Night inside a bare stone room of an old fort, one lantern. Exactly two women. In the corner sits Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, empty lost eyes, hugging her knees. At the open door Ananya in a red saree stands with a lantern in her hand and looks at her, holding her breath",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "11.4": {
+   "prompt": "Night inside a bare stone room of an old fort, one lantern on the floor. Exactly two women. Ananya in a red saree kneels and embraces Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery; both weep. Behind them the heavy wooden door with iron studs is shut",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "11.5": {
+   "prompt": "Night inside a bare stone room of an old fort. Thick smoke and tongues of flame come in under the heavy wooden door at the back. In front exactly two women: Ananya in a red saree covers Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, with the end of her own saree and holds her close, brave and frightened, orange light on their faces",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "11.7": {
+   "prompt": "Night on top of a wide fort wall, fire and smoke glowing behind. Exactly four people. On the left Samar in his white suit stretches out his arm and aims one pistol. On the right Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, stands frozen, the pistol points at her. Raghav in a white shirt and Ananya in a red saree stand beside her and reach out to pull her back",
+   "refs": [
+    "samar",
+    "raghu",
+    "ananya"
+   ]
+  },
+  "12.1": {
+   "prompt": "Night on top of a fort wall, firelight. Exactly two people. Raghav in a white shirt has sunk to the ground, face twisted in pain, one hand pressed on his shoulder where a dark red stain spreads on the white shirt. Ananya in a red saree kneels beside him, holds him in her arms and cries out in despair. Nobody smiles",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  },
+  "12.2": {
+   "prompt": "Night on top of a fort wall, firelight. Exactly two people face each other. On the left Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, stretches her open hand out to him, pleading, tears on her face, like a mother. On the right Samar in his white suit holds one small pistol, half lowered, and stares at her, confused",
+   "refs": [
+    "samar"
+   ]
+  },
+  "12.4": {
+   "prompt": "Night on top of a fort wall, firelight. Exactly one person: Samar in his white suit has fallen on his knees, shoulders sunk, both hands empty and open on his thighs, tears on his face, broken. One pistol lies on the stones in front of him, far from his hands",
+   "refs": [
+    "samar"
+   ]
+  },
+  "13.2": {
+   "prompt": "Night in an elegant bedroom, one table lamp. Exactly one person: Ananya in a red saree sits on the floor beside a torn open designer handbag. In her right hand she holds up a tiny glass bottle against the lamp, in her left hand a folded legal paper, her face shocked. Two hands only",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "14.1": {
+   "prompt": "Night in a bedroom of a haveli, lamp light. Exactly two women face each other as enemies. On the left Kamini in her red silk saree has seized the wrist of the other woman hard, furious eyes. On the right Tara with short hair in a pastel saree pulls back, startled, and a tiny glass bottle falls from her hand towards the marble floor. Nobody smiles",
+   "refs": [
+    "kamini",
+    "tara"
+   ]
+  },
+  "14.4": {
+   "prompt": "Morning in a plain modern hospital room, white walls. Exactly two people. Raghav sits up in the hospital bed in a light blue patient gown, a clean white bandage over his shoulder, his face without any wound, eyes closed in grief. Ananya in a red saree sits at the edge of the bed and holds his hand, worried",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  },
+  "14.5": {
+   "prompt": "Evening in a small simple room, one lamp. Exactly two people. Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, sits on a low bed. Samar in a white shirt sits on the floor in front of her with his head in her lap, eyes closed, weeping; her hand strokes his hair",
+   "refs": [
+    "samar"
+   ]
+  },
+  "15.4": {
+   "prompt": "A glass board room high above Mumbai at night. Ananya in a rich gold and red silk saree stands beside a large screen and points at it. On the screen, and only there, the face of Samar speaks to the camera. Four board members in dark suits and grey hair, seen from behind, sit at the table and stare at the screen, shocked",
+   "refs": [
+    "ananya",
+    "samar"
+   ]
+  },
+  "15.5": {
+   "prompt": "A modern glass board room high above Mumbai at night. In the middle Tara in a pastel saree has fallen on her knees, hands folded, weeping and begging. Raghav in a black suit, one arm in a white sling, stands in front of her and looks away, hurt. Behind them two policemen in khaki and board members in dark suits stand by the table",
+   "refs": [
+    "tara",
+    "raghu"
+   ]
+  },
+  "16.1": {
+   "prompt": "Dawn on the stone ghat of the lake in Udaipur, thin mist. A Hindu funeral pyre of stacked logs with garlands of white flowers burns quietly with high flames. In front, seen from behind, a small family all in white stands still with bowed heads; Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, stretches one hand out towards the pyre. Solemn, nobody smiles, no body visible",
+   "refs": []
+  },
+  "16.3": {
+   "prompt": "Dawn on the stone ghat of the lake, smoke drifting. Exactly two people stand face to face. On the left Vikram in a white kurta, broken, tears on his face. On the right Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, holds his folded hands in hers and looks at him with deep sorrow. Nobody else",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "17.7": {
+   "prompt": "Night in a long corridor of a haveli, seen from behind Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, who runs towards an open bedroom door with one arm stretched out. Inside the bright room Ananya in a pink nightdress sits on the bed and lifts a glass of white milk to her lips, unaware. Exactly two women",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "18.1": {
+   "prompt": "Night in a bedroom of a haveli. Exactly two women and one cat. On the right Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, has just knocked the glass away, arm stretched out, horrified. On the left Ananya in a pink nightdress on the bed starts back. A broken glass and spilled white milk on the marble floor, a small cat bends down to the milk",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "18.4": {
+   "prompt": "Night in the hall of a haveli. Exactly two people, enemies. In front Tara with short hair in a plain dark maid's saree, her veil torn off, throws her head back and laughs like a mad woman. Behind her Raghav in a white shirt grips her arm hard, furious, not smiling. They do not embrace",
+   "refs": [
+    "tara",
+    "raghu"
+   ]
+  },
+  "20.6": {
+   "prompt": "Afternoon in the courtyard of a haveli with marigold garlands, warm light. Exactly three adults and one baby. In the middle Samar in his cream suit holds a baby girl in a pink frock and smiles at her with wet eyes. Beside him Vikram in a cream kurta and Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, stand close together and smile",
+   "refs": [
+    "samar",
+    "vikram"
+   ]
+  }
  }
 }
