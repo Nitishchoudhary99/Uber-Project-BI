@@ -409,14 +409,15 @@
    "scenes": [
     {
      "narration": "कामिनी अनन्या को छत पर ले आई। बोली, यहाँ से गिरेगी, तो सब कहेंगे, पति के ग़म में जान दे दी।",
-     "image_prompt": "the cruel woman forcing the young woman to the edge of a haveli rooftop at night at gunpoint, the lake and palace lights far below, wind",
+     "image_prompt": "Night on the open rooftop of a haveli, strong wind, the lake with palace lights far below. Exactly two women and one pistol. Kamini in her red silk saree stands on the left and points a small pistol at Ananya. Ananya in a soft pink saree is pushed back against the low marble railing at the edge, both her hands empty and raised, terrified, her hair flying in the wind",
      "camera": "push-in",
      "refs": [
       "kamini",
       "ananya"
      ],
      "mood": "dar",
-     "motion": "Strong wind whips the young woman's dupatta as the woman with the pistol pushes her toward the rooftop edge, palace lights glowing far below"
+     "motion": "Strong wind whips the young woman's dupatta as the woman with the pistol pushes her toward the rooftop edge, palace lights glowing far below",
+     "image_prompt_first": "the cruel woman forcing the young woman to the edge of a haveli rooftop at night at gunpoint, the lake and palace lights far below, wind"
     },
     {
      "narration": "तभी हवेली के बाहर गाड़ियों का काफ़िला रुका। पुलिस, वकील, और काले सूट में एक आदमी। राघव सिंघानिया। ज़मानत पर, पूरे शान से।",
@@ -428,13 +429,14 @@
     },
     {
      "narration": "राघव छत पर पहुँचा। बोला, कामिनी जी, जिस जायदाद के लिए आपने दो ख़ून किए, उसका हर क़र्ज़ा मैंने कल ख़रीद लिया। अब मल्होत्रा हवेली मेरी है।",
-     "image_prompt": "the man in the black suit on the rooftop facing the woman in red with the pistol, calm and commanding, police behind him",
+     "image_prompt": "Night on the open rooftop of a haveli, black sky, no rain, the lake with palace lights far below. Exactly two people face each other. On the left Raghav in a black suit with a white shirt, calm and commanding, hands at his sides. On the right Kamini in her red silk sari, tense, lowers one pistol, her face loses its colour. Blue and red police light flickers on the marble railing behind them",
      "camera": "push-in",
      "refs": [
       "raghu",
       "kamini"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the man in the black suit on the rooftop facing the woman in red with the pistol, calm and commanding, police behind him"
     },
     {
      "narration": "कामिनी काँपी। बंदूक गिरी। पुलिस ने उसे और समर को पकड़ लिया। उधर अस्पताल में, विक्रम मल्होत्रा ने आँखें खोलीं।",
@@ -572,32 +574,32 @@
     },
     {
      "narration": "रात को राघव पुराने अस्पताल के रिकॉर्ड रूम में था। धूल, पीले कागज़, एक जलता बल्ब। सावित्री मल्होत्रा की फ़ाइल में मौत की वजह का ख़ाना ख़ाली था। बस एक दस्तख़त था। डॉक्टर शेखावत।",
-     "image_prompt": "a man reading old hospital files in a dusty records room, a single lamp, yellowed papers",
+     "image_prompt": "Night in the dusty record room of an old hospital, tall metal shelves full of tied bundles of yellowed files on both sides, one bare bulb hangs above. Exactly one person: Raghav in a white shirt stands at a small table under the bulb and reads an open old file, his brow furrowed, dust in the light",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a man reading old hospital files in a dusty records room, a single lamp, yellowed papers"
     },
     {
      "narration": "पुष्कर की झील पर सूरज डूब रहा था। आश्रम की घंटियाँ बज रही थीं। सफ़ेद कपड़ों में एक बूढ़ा आदमी उन दोनों को आते देख, धीरे से खड़ा हो गया। जैसे बरसों से इसी दिन का इंतज़ार कर रहा हो।",
-     "image_prompt": "a quiet ashram by the Pushkar lake at sunset, a couple walking toward an old man in white clothes",
+     "image_prompt": "Sunset on the stone steps of the holy lake at Pushkar, orange sky on the water, small white ashram with a brass bell. Exactly three people. In front, seen from the side, the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, slowly rises from the steps with his hand on a walking stick and looks towards the couple. Further back Raghav in a white shirt and Ananya in a red saree walk towards him",
      "camera": "pan-right",
      "refs": [
       "raghu",
       "ananya"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a quiet ashram by the Pushkar lake at sunset, a couple walking toward an old man in white clothes"
     },
     {
      "narration": "डॉक्टर ने अनन्या का चेहरा देखा, और फूट-फूटकर रो पड़े। 'बेटी, उस रात तेरी माँ मरी नहीं थी। उन्हें ज़िंदा ले जाया गया था। मैंने झूठा सर्टिफ़िकेट लिखा।'",
-     "image_prompt": "a very old Indian doctor in white with tears in his eyes speaking to a stunned young woman, ashram lamps",
+     "image_prompt": "Dusk on the verandah of a simple white ashram, oil lamps, the lake behind. Exactly two people. On the left the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, no doctor's coat, weeps with folded hands. On the right Ananya in a red saree looks at him, stunned, a hand on her chest. Medium shot, both faces clear",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "a very old Indian doctor in white with tears in his eyes speaking to a stunned young woman, ashram lamps"
     },
     {
      "narration": "'किसके कहने पर?' डॉक्टर के होंठ काँपे। एक नाम निकला, जिसने अनन्या के पैरों तले ज़मीन खींच ली। 'विक्रम मल्होत्रा।'",
@@ -612,14 +614,11 @@
     },
     {
      "narration": "तभी एक धमाका। डॉक्टर सीढ़ियों पर गिर पड़े। सफ़ेद कुर्ता लाल होने लगा। और अँधेरे में भागती गाड़ी की खिड़की से, लाल साड़ी का एक पल्लू लहराया।",
-     "image_prompt": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps. Ensure the woman in the window matches the reference photo of Kamini: 45, glamorous cruel Indian woman, sharp eyebrows, dark red lipstick, hair in a tight bun, red silk saree with heavy diamond jewellery.",
+     "image_prompt": "Night, the stone steps of a white ashram. In front the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, has collapsed on his side on the steps, one hand on his chest, a small red stain on the white kurta, eyes closed. In the background a black car speeds away on the dark road, red tail lights, and the end of a red silk saree flutters out of its rear window. No other person can be seen",
      "camera": "pan-left",
-     "refs": [
-      "kamini"
-     ],
+     "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps",
-     "qc_ok": true
+     "image_prompt_first": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps"
     }
    ]
   },
@@ -803,13 +802,13 @@
     },
     {
      "narration": "क़िले का एक बंद कमरा। पत्थर की ठंडी दीवारें। कोने में एक बूढ़ी औरत। सफ़ेद बाल, ख़ाली आँखें। अनन्या ने साँस रोकी, और धीरे से पुकारा, 'माँ?'",
-     "image_prompt": "an old frail woman with white hair sitting in a dark stone room of a fort, a young woman in the doorway with a lantern",
+     "image_prompt": "Night inside a bare stone room of an old fort, one lantern. Exactly two women. In the corner sits Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, empty lost eyes, hugging her knees. At the open door Ananya in a red saree stands with a lantern in her hand and looks at her, holding her breath",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "an old frail woman with white hair sitting in a dark stone room of a fort, a young woman in the doorway with a lantern"
     },
     {
      "narration": "औरत ने सिर उठाया। कुछ नहीं बोली। फिर उसके होंठ हिले, और एक लोरी निकली। वही लोरी, जो अनन्या को बचपन में सपनों में सुनाई देती थी, और जिसे वो कभी समझ नहीं पाई।",
@@ -823,25 +822,23 @@
     },
     {
      "narration": "अनन्या माँ से लिपट गई। बीस साल। बीस साल का इंतज़ार। तभी पीछे भारी दरवाज़ा धड़ाम से बंद हुआ। बाहर से समर की आवाज़ आई। 'माँ-बेटी का मिलन मुबारक हो।'",
-     "image_prompt": "a vertical Indian film scene. The scene should show: a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside. Only the young woman and the old woman should be inside the fort.",
-     "camera": "push-in",
-     "refs": [
-      "ananya",
-      "samar"
-     ],
-     "mood": "dar",
-     "image_prompt_first": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside",
-     "qc_ok": true
-    },
-    {
-     "narration": "दरवाज़े के नीचे से धुआँ आने लगा। फिर आग की लपटें। अनन्या ने माँ को अपने आँचल में छुपा लिया। 'कुछ नहीं होगा माँ। इस बार मैं हूँ।'",
-     "image_prompt": "smoke and orange fire filling a stone room, a young woman shielding an old woman with her saree",
+     "image_prompt": "Night inside a bare stone room of an old fort, one lantern on the floor. Exactly two women. Ananya in a red saree kneels and embraces Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery; both weep. Behind them the heavy wooden door with iron studs is shut",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside"
+    },
+    {
+     "narration": "दरवाज़े के नीचे से धुआँ आने लगा। फिर आग की लपटें। अनन्या ने माँ को अपने आँचल में छुपा लिया। 'कुछ नहीं होगा माँ। इस बार मैं हूँ।'",
+     "image_prompt": "Night inside a bare stone room of an old fort. Thick smoke and tongues of flame come in under the heavy wooden door at the back. In front exactly two women: Ananya in a red saree covers Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, with the end of her own saree and holds her close, brave and frightened, orange light on their faces",
+     "camera": "push-in",
+     "refs": [
+      "ananya"
+     ],
+     "mood": "dar",
+     "image_prompt_first": "smoke and orange fire filling a stone room, a young woman shielding an old woman with her saree"
     },
     {
      "narration": "पत्थर की खिड़की चूर-चूर हुई। धुएँ को चीरता हुआ राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था। 'मुझसे छुपकर आई थी? बाद में बात करेंगे। पहले चलो।'",
@@ -855,15 +852,13 @@
     },
     {
      "narration": "तीनों बाहर निकले। पर क़िले की दीवार पर, आग की रोशनी में, समर खड़ा था। हाथ में बंदूक। और उसका निशाना अनन्या नहीं, राघव नहीं। बूढ़ी सावित्री थी।",
-     "image_prompt": "on a fort wall at night with fire behind, an arrogant man aiming a gun at an old woman, the couple shielding her",
+     "image_prompt": "Night on top of a wide fort wall, fire and smoke glowing far behind. Exactly two people. On the left, in profile, Samar in his white suit stretches out one arm and aims a single pistol, his face torn between hate and tears. On the right, some steps away, faces him Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, frozen, her empty hands hang down",
      "camera": "push-in",
      "refs": [
-      "samar",
-      "raghu",
-      "ananya"
+      "samar"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "on a fort wall at night with fire behind, an arrogant man aiming a gun at an old woman, the couple shielding her"
     }
    ]
   },
@@ -961,17 +956,17 @@
     },
     {
      "narration": "रात को अनन्या चुपके से तारा के कमरे में घुसी। डिज़ाइनर बैग की परत फाड़ी। अंदर एक छोटी शीशी थी, और एक कागज़। सिंघानिया ग्रुप की नई वसीयत। सब कुछ, तारा के नाम।",
-     "image_prompt": "a small glass vial and legal papers hidden in the lining of a designer bag, a woman's hand pulling them out",
+     "image_prompt": "Night in an elegant bedroom, one table lamp. Exactly one person: Ananya in a red saree sits on the floor beside a torn open designer handbag. In her right hand she holds up a tiny glass bottle against the lamp, in her left hand a folded legal paper, her face shocked. Two hands only",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a small glass vial and legal papers hidden in the lining of a designer bag, a woman's hand pulling them out"
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
-     "image_prompt": "An elegant woman with short hair standing in a doorway with a cold smile, a frightened woman holding a vial. Make sure the woman with short hair is smiling coldly.",
+     "image_prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window, no rain. Exactly two women. In the open doorway behind stands Tara with short hair and pearl earrings in a pastel saree with a pink blouse, leaning on the door frame with a cold, amused smile. In front, startled, Ananya in a red saree with a red blouse turns her head to her, a small glass vial in her hand",
      "camera": "push-in",
      "refs": [
       "tara",
@@ -1343,13 +1338,13 @@
    "scenes": [
     {
      "narration": "'नहीं!' सावित्री ने गिलास छीनकर फेंक दिया। संगमरमर पर दूध फैल गया। कोने में बैठी बिल्ली ने एक घूँट लिया।",
-     "image_prompt": "a glass shattering on a marble floor, spilled milk, a cat nearby, two women in shock",
+     "image_prompt": "Night in a bedroom of a haveli. Exactly two women and one cat. On the right Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, has just knocked the glass away, arm stretched out, horrified. On the left Ananya in a pink nightdress on the bed starts back. A broken glass and spilled white milk on the marble floor, a small cat bends down to the milk",
      "camera": "push-in",
      "refs": [
       "ananya"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a glass shattering on a marble floor, spilled milk, a cat nearby, two women in shock"
     },
     {
      "narration": "बिल्ली तड़पने लगी। दो पल। बस दो पल। अनन्या ने पेट पर हाथ रखा और काँप गई। ज़हर उसके बच्चे से बस एक घूँट दूर था।",
@@ -1363,7 +1358,7 @@
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
-     "image_prompt": "The scene should show: the hero pulling a veil off a woman, revealing Tara with short hair and a warm smile, shock. Ensure the woman has short hair and is wearing a pastel designer saree with pearl earrings. Avoid using a woman with long hair or a different saree. Avoid using a woman with long hair.",
+     "image_prompt": "Night in the lamp-lit hall of a haveli, dark windows, no rain. Exactly two people. On the left Raghav in a white shirt pulls a long black veil off the head of the fleeing maid with one hand, stunned. On the right the maid, now without the veil: Tara with short black hair and pearl earrings in a black saree with a narrow gold border, caught, turns her head back to him with a crooked grin",
      "camera": "push-in",
      "refs": [
       "raghu",
@@ -1374,15 +1369,14 @@
     },
     {
      "narration": "तारा पागलों की तरह हँसी। 'कामिनी ने भेजा है मुझे। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।'",
-     "image_prompt": "A vertical Indian film scene showing a woman with short stylish hair laughing madly as she is held by the hero in a dark corridor. Ensure the woman has short hair.",
+     "image_prompt": "Night in the hall of a haveli. Exactly two people, enemies. In front Tara with short hair in a plain dark maid's saree, her veil torn off, throws her head back and laughs like a mad woman. Behind her Raghav in a white shirt grips her arm hard, furious, not smiling. They do not embrace",
      "camera": "push-in",
      "refs": [
       "tara",
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
-     "qc_ok": true
+     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor"
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
@@ -1534,23 +1528,25 @@
     },
     {
      "narration": "कुछ महीने बाद, मल्होत्रा हवेली के आँगन में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
-     "image_prompt": "a happy couple holding a newborn baby girl in a sunlit haveli courtyard, family around them",
+     "image_prompt": "Bright sunny morning, blue sky, in the open courtyard of a haveli with marigold garlands, dry, no rain at all. Exactly two grown-ups and one baby. Raghav in a cream kurta and Ananya in a red saree sit close together on a carved wooden swing; Ananya holds their newborn daughter wrapped in a soft pink cloth, both look down at her with endless love",
      "camera": "drone-in",
      "refs": [
       "raghu",
       "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a happy couple holding a newborn baby girl in a sunlit haveli courtyard, family around them"
     },
     {
      "narration": "समर ने अपनी भांजी को गोद में लिया। बगल में विक्रम और सावित्री, एक साथ। बरसों बाद, ये हवेली सिर्फ़ महल नहीं, घर लगी।",
-     "image_prompt": "an uncle holding a baby with an old couple smiling beside him, marigold decorations",
+     "image_prompt": "Afternoon in the courtyard of a haveli with marigold garlands, warm light. Exactly three adults and one baby. In the middle Samar in his cream suit holds a baby girl in a pink frock and smiles at her with wet eyes. Beside him Vikram in a cream kurta and Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, stand close together and smile",
      "camera": "push-in",
      "refs": [
       "samar",
       "vikram"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "an uncle holding a baby with an old couple smiling beside him, marigold decorations"
     },
     {
      "narration": "रात को छत पर राघव ने अनन्या का हाथ थामा। 'नौकर बनकर आया था, बदला लेने। तुमने मुझे परिवार दे दिया, मालकिन।' अनन्या मुस्कुराई। 'और तुमने मुझे मेरी माँ लौटा दी, मेरे ड्राइवर साहब।' आसमान में आतिशबाज़ी फूटी।",

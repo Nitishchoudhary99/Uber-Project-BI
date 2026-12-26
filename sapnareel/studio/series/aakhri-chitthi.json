@@ -1640,7 +1640,7 @@
     },
     {
      "narration": "मीरा ने रजिस्टर ज़मीन पर रखा, और धीरे से पीछे हटी। उसकी नज़र फ़र्श पर थी। रसोई की वही टूटी टाइलें, जिनके नीचे हरीश नानाजी का बचपन वाला तहख़ाना था।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) slowly placing a ledger on a broken tiled floor in burnt ruins, her eyes on a cracked trapdoor in the floor, lantern light",
+     "image_prompt": "Night inside a burnt roofless stone mansion in a deodar forest, black sky, warm lantern light. Exactly one person: Meera in her khaki jacket and red muffler kneels and slowly lays a thick old brown register on the floor, her eyes secretly fixed on some broken old kitchen tiles beside it, tense",
      "camera": "zoom-in",
      "refs": [
       "meera"
@@ -1649,11 +1649,11 @@
      "fx": [
       "flicker"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) slowly placing a ledger on a broken tiled floor in burnt ruins, her eyes on a cracked trapdoor in the floor, lantern light"
     },
     {
      "narration": "भैरव ने रजिस्टर उठाया, और लालटेन की ओर बढ़ा। तभी विक्रम उस पर टूट पड़ा। दोनों गिरे। डिब्बा उलटा। और लालटेन तेल में जा गिरी।",
-     "image_prompt": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) tackling Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes) in burnt ruins, a kerosene can spilling, a lantern falling into the spilled oil, flames bursting up, chaos",
+     "image_prompt": "Night inside a burnt roofless stone mansion, black sky. On the stone floor in front a kerosene lantern has fallen on its side into a spilled pool of oil beside an overturned tin, and bright flames run across the oil. Behind the flames, standing, exactly two men wrestle and grip each other by the shoulders: Vikram in his black leather jacket and a man in a grey woollen shawl; both faces clearly visible in the firelight",
      "camera": "push-in",
      "refs": [
       "vikram",
@@ -1664,7 +1664,7 @@
       "embers"
      ],
      "motion": "The two men crash to the floor as the lantern falls and flames leap up from the spilled oil",
-     "qc_ok": true
+     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) tackling Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes) in burnt ruins, a kerosene can spilling, a lantern falling into the spilled oil, flames bursting up, chaos"
     },
     {
      "narration": "आग फिर उसी कोठी में थी। मीरा ने तहख़ाने का दरवाज़ा खोला। ‘नानी, नीचे।’ हरीश ने शांति जी की रस्सी काटी, और दोनों को सीढ़ियों से नीचे उतारा। ऊपर लपटें छत छू रही थीं।",
@@ -1684,7 +1684,7 @@
     },
     {
      "narration": "विक्रम ने रजिस्टर को अपनी जैकेट में दबाया, और भैरव को घसीटते हुए बाहर निकला। उसकी बाँह जल चुकी थी। भैरव बेहोश था। विक्रम घास पर गिरा, और हँसने लगा।",
-     "image_prompt": "Vikram (40, Indian man, heavy built, short beard matching the reference photo, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind. Ensure the actor for Vikram matches the provided reference photo.",
+     "image_prompt": "Night on the grass before a burning stone mansion, orange firelight, sparks in the black sky. Exactly two men. In front Vikram lies on his back in the grass, the sleeve of his black leather jacket scorched, presses a thick old register to his chest and laughs with tears in his eyes, exhausted and free. Behind him Bhairav in his grey shawl lies unconscious",
      "camera": "zoom-out",
      "refs": [
       "vikram",
@@ -1694,8 +1694,7 @@
      "fx": [
       "embers"
      ],
-     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind",
-     "qc_ok": true
+     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind"
     },
     {
      "narration": "तहख़ाने में धुएँ के बीच शांति जी ने कमला का चेहरा अपनी उँगलियों से छुआ, जैसे कोई अंधा पहली बार अपने बच्चे को देखता है। फिर बस इतना कहा, ‘मेरी बच्ची।’",

@@ -332,11 +332,13 @@
     },
     {
      "narration": "डॉक्टर ने उधर देखा। कुर्सी ख़ाली थी। उस पर बस एक छोटा सा पीला स्वेटर रखा था। पीहू का स्वेटर, जो एक साल से किसी ने नहीं पहना था।",
-     "image_prompt": "an empty armchair in the corner with a small yellow woollen cardigan lying on it, dim light",
+     "image_prompt": "An empty old armchair in the corner of a quiet room, dim cold daylight from a window. On its seat lies a child's small yellow knitted cardigan, spread open so that both little sleeves and the row of brown buttons can be clearly seen, a thin layer of dust on it. No person",
      "camera": "push-in",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "an empty armchair in the corner with a small yellow woollen cardigan lying on it, dim light",
+     "refs": []
     },
     {
      "narration": "पीहू दरवाज़े पर खड़ी थी, पापा को देख रही थी। पर डॉक्टर सेन की नज़र उसके आर-पार निकल गई। जैसे वहाँ कोई था ही नहीं।",
@@ -856,11 +858,11 @@
     },
     {
      "narration": "पर तारा की साँस उखड़ने लगी। उसका हाथ सीने पर गया। डॉक्टर सेन का फ़ोन मिला। ‘ठंड से दिल पर ज़ोर पड़ा है। चंडीगढ़ ले जाना होगा। अभी। पर सारी सड़कें बर्फ़ से बंद हैं।’",
-     "image_prompt": "An upstairs attic room under a sloping wooden roof, an old wooden plank swing hanging on two ropes from the roof beam, one small window, at night, candle light. Tara, wrapped in a maroon shawl, presses her hand to her chest and gasps for air, her face white; Meera holds her in one arm and presses a mobile phone to her ear with the other hand, terrified. Exactly two people",
+     "image_prompt": "Night in an attic room, warm candle light, snow on the dark window. Exactly two people. Tara lies weak across the lap of Meera, wrapped in a maroon shawl over a yellow cardigan, eyes half closed, lips pale, one hand pressed to her chest. Meera sits on the floor, holds her tight with one arm and one single phone to her ear with the other hand, desperate, tears in her eyes",
      "camera": "zoom-in",
      "refs": [
-      "tara",
-      "meera"
+      "meera",
+      "tara"
      ],
      "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding a gasping Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in the attic, phone pressed to her ear, panic, Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) rushing in, moonlight and snow"
     }
@@ -884,11 +886,11 @@
     },
     {
      "narration": "वही कुफ़री रोड। वही मोड़। वही धुंध। मोहन के हाथ काँप रहे थे। मीरा ने अपना हाथ उसके हाथ पर रखा। ‘इस बार रुकना मत, मोहन भैया। इस बार हम दोनों साथ हैं।’",
-     "image_prompt": "Inside an old Indian truck cab at night, fog and snow in the headlights. Mohan sits behind a big round steering wheel and holds it with both trembling hands, sweat on his face; Meera beside him lays her hand gently on his. Exactly two people, seen from the side, the steering wheel clearly visible",
+     "image_prompt": "Night in the cab of an old truck on a foggy mountain road, dim dashboard light, white fog behind the windscreen. Exactly two people side by side, seen from the front through the windscreen. On the right Mohan in his faded brown jacket and woollen cap holds the steering wheel, afraid, tears in his eyes. On the left Meera in her maroon shawl looks at him, calm and firm, and has laid one hand on his forearm",
      "camera": "push-in",
      "refs": [
-      "meera",
-      "mohan"
+      "mohan",
+      "meera"
      ],
      "image_prompt_first": "Inside an old Indian truck cab on a foggy snowy mountain road at night. Mohan (45, Indian truck driver, weathered face, thick moustache, short hair under a woollen cap, faded brown jacket) is the driver: he sits behind the large steering wheel and holds it with one hand, looking at the road, eyes wet and frightened. In the passenger seat, with no steering wheel in front of her, Meera (34, grown Indian woman, very long dark hair in one thick braid over her shoulder, maroon shawl over a cream kurta) lays her hand on his trembling hand on the gear stick and looks at him with strength. Fog lit by their own headlights ahead through the windscreen. Exactly two people. Nobody smiles, no text"
     },
