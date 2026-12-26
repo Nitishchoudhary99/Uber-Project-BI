@@ -204,6 +204,8 @@ if (cmd === "push") {
       continue;
     }
     if (!/^(e\d+-s\d+|cast-[\w-]+|poster-art)\.(mp4|wav|jpg|json)$/.test(name)) continue;
+    const to = process.argv.includes("--to") ? process.argv[process.argv.indexOf("--to") + 1] : null;
+    if (to && fs.existsSync(path.join(to, name))) continue; // a voice that is here (recorded on this machine meanwhile) stays
     const res = await patient(f.url);
     if (!res.ok) { console.log(`  ${name}: download failed (${res.status})`); continue; }
     if (name.endsWith(".jpg")) { // pictures go where film.mjs keeps them; one already there is not replaced
