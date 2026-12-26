@@ -1264,7 +1264,7 @@
    "scenes": [
     {
      "narration": "पूनम की रात आई। बावड़ी के मंदिर में दीये जले। रुक्मणी लाल जोड़े में थी, और मोहन के सिर पर केसरिया साफ़ा।",
-     "image_prompt": "1897, full moon night, the stepwell shrine lit by many oil lamps, Rukmini in a bright red bridal lehenga with gold, Mohan beside her, a small sacred fire",
+     "image_prompt": "1897, full moon night, the stepwell shrine lit by many oil lamps, Rukmini in a red odhni with a gold border, kohl-lined eyes, gold nose ring, and silver anklets, Mohan beside her in an orange safa turban, a small sacred fire. Ensure Mohan's turban is orange and Rukmini is wearing a red odhni with a gold border, not a bridal lehenga.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive",
@@ -1273,11 +1273,12 @@
      "fx": [
       "glow",
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "1897, full moon night, the stepwell shrine lit by many oil lamps, Rukmini in a bright red bridal lehenga with gold, Mohan beside her, a small sacred fire"
     },
     {
      "narration": "गाँव का बूढ़ा पंडित मंत्र पढ़ रहा था। मोहन की बहन ने गठबंधन बाँधा। पहला फेरा। दूसरा। तीसरा। चौथा।",
-     "image_prompt": "1897, Rukmini and Mohan circling a small sacred fire with their clothes tied in a knot, an old priest chanting, a young woman watching happily",
+     "image_prompt": "1897, Rukmini and Mohan circling a small sacred fire with their clothes tied in a knot, an old priest chanting, a young woman watching happily. Mohan must have an orange safa turban.",
      "camera": "pan-left",
      "refs": [
       "rukmini_alive",
@@ -1287,7 +1288,8 @@
       "embers",
       "glow"
      ],
-     "motion": "They walk slowly around the fire, the flames rising"
+     "motion": "They walk slowly around the fire, the flames rising",
+     "image_prompt_first": "1897, Rukmini and Mohan circling a small sacred fire with their clothes tied in a knot, an old priest chanting, a young woman watching happily"
     },
     {
      "narration": "तभी ऊपर मशालें चमकीं। ठाकुर जसवंत अपने लठैतों के साथ आ पहुँचा। उसकी आवाज़ बावड़ी में गूँजी, 'रोक दो ये तमाशा!'",
@@ -1300,7 +1302,8 @@
       "embers"
      ],
      "motion": "Torches flare as the men spread along the rim",
-     "who": "jaswant"
+     "who": "jaswant",
+     "qc_ok": true
     },
     {
      "narration": "मोहन ने रुक्मणी को पीछे किया और लठैतों से भिड़ गया। जो हाथ पत्थर को फूल बनाते थे, आज लहूलुहान थे।",
@@ -1314,11 +1317,12 @@
       "embers",
       "flicker"
      ],
-     "motion": "Mohan swings and struggles as the men close in"
+     "motion": "Mohan swings and struggles as the men close in",
+     "qc_ok": true
     },
     {
      "narration": "ठाकुर के आदमियों ने मोहन को पकड़कर पानी में धकेल दिया। और उसके सीने पर एक भारी पत्थर रख दिया।",
-     "image_prompt": "1897, night, the bottom of a stone stepwell lit by torches. Mohan, in his orange turban and white kurta, falls backwards into black water, both arms flung out, terror in his face, water splashing high; above him on the wet steps stand three rough guards with grey turbans, their faces in shadow, torches in their hands. No woman in the picture",
+     "image_prompt": "1897, night, the bottom of a stone stepwell lit by torches. Mohan, matching the reference photo, in his orange turban and white kurta, falls backwards into black water, both arms flung out, terror in his face, water splashing high; above him on the wet steps stand three rough guards with grey turbans, their faces in shadow, torches in their hands. No woman in the picture. Ensure the person falling into the water matches the reference photo of Mohan.",
      "camera": "zoom-in",
      "refs": [
       "mohan"
@@ -1331,12 +1335,13 @@
     },
     {
      "narration": "रुक्मणी चीख़ती रही। पानी में बुलबुले उठते रहे... और फिर रुक गए। बावड़ी शांत हो गई, जैसे कुछ हुआ ही न हो।",
-     "image_prompt": "1897, night, close-up of the stepwell water surface as the last bubbles rise and stop, torchlight reflections, a red thread floating",
+     "image_prompt": "1897, night, close-up of the stepwell water surface with the last bubbles rising and stopping, torchlight reflections, a red thread floating. Ensure the bubbles are visible rising and stopping.",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "motion": "The last bubbles rise and burst, ripples fade away"
+     "motion": "The last bubbles rise and burst, ripples fade away",
+     "image_prompt_first": "1897, night, close-up of the stepwell water surface as the last bubbles rise and stop, torchlight reflections, a red thread floating"
     },
     {
      "narration": "आग के पास टूटा हुआ गठबंधन पड़ा था। चार फेरे हुए थे। तीन बाक़ी थे। तीन फेरे, जो कभी पूरे नहीं होंगे।",
@@ -1344,11 +1349,12 @@
      "camera": "zoom-in",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "ठाकुर ने रुक्मणी की बाँह जकड़ी। 'तेरी शादी कभी पूरी नहीं होगी। न इस जनम में, न किसी और में।'",
-     "image_prompt": "1897, night, on the steps of the stepwell by torchlight. In front Rukmini in her red bridal dress, terrified, brows drawn together, mouth closed, tears on her cheeks, tries to pull her arm free; behind her Thakur Jaswant Singh in a maroon turban with an upturned moustache grips her arm with a cruel cold stare. Nobody smiles. One woman and one man, two people in all",
+     "image_prompt": "1897, night, on the steps of the stepwell by torchlight. In front Rukmini in her red bridal dress with a gold nose ring and silver anklets, terrified, brows drawn together, mouth closed, tears on her cheeks, tries to pull her arm free; behind her Thakur Jaswant Singh in a maroon turban with an upturned moustache grips her arm with a cruel cold stare. Nobody smiles. One woman and one man, two people in all.",
      "camera": "zoom-in",
      "refs": [
       "rukmini_alive",
