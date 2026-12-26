@@ -724,6 +724,20 @@
    "refs": [
     "aarav"
    ]
+  },
+  "5.1": {
+   "prompt": "Night inside a tiny old Rajasthani mud hut, pitch dark outside. The only light is one small clay oil lamp with a tiny flame on a stone ledge in front. On the cracked mud wall behind it, everything in sharp focus: a few old faded black and white photographs, a string with one dried lemon and green chillies, and beside it, hanging from a black thread, an old broken silver anklet with small bells. No electric light, no window, no person",
+   "refs": []
+  },
+  "5.3": {
+   "prompt": "Night in a mud hut. Close portrait of old Dadi Kesar, white cotton veil over her grey hair, nose ring, deeply wrinkled face, one eye clouded white with age. She leans forward towards the viewer and whispers a warning, one finger raised to her lips. Warm lamp light falls on her face from below left, the lamp itself is outside the picture, darkness behind her. No flame in the picture. Exactly one person, sharp face",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "5.4": {
+   "prompt": "Close-up by warm lamp light: two old wrinkled brown hands with thin silver bangles tie a thin black thread into a knot around the wrist of a young man. The young man's single forearm in a black sweatshirt sleeve pushed up comes in from the right, his hand open, palm up; the black thread is around his wrist only. Exactly three hands: two old ones and one young one, all sharp",
+   "refs": []
   }
  }
 }
