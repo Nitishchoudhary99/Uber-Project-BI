@@ -738,6 +738,44 @@
   "5.4": {
    "prompt": "Close-up by warm lamp light: two old wrinkled brown hands with thin silver bangles tie a thin black thread into a knot around the wrist of a young man. The young man's single forearm in a black sweatshirt sleeve pushed up comes in from the right, his hand open, palm up; the black thread is around his wrist only. Exactly three hands: two old ones and one young one, all sharp",
    "refs": []
+  },
+  "2.3": {
+   "prompt": "Night on the stone steps of an ancient stepwell. Kabir with full beard, round glasses and maroon checked shirt wears big black headphones, both hands pressing them to his ears, and listens, frozen with fear, his eyes looking sideways into the dark. A small audio recorder hangs from his neck. Soft greenish light on his face, everything sharp, nothing in front of him. Exactly one person",
+   "refs": [
+    "kabir"
+   ]
+  },
+  "2.7": {
+   "prompt": "Night at the edge of black water in an ancient stepwell, hard torch light. Kabir with beard and glasses has slipped on the wet stone steps and cries out, a pale wet hand coming out of the water holds his ankle. Aarav in his black hooded sweatshirt grabs Kabir under the arms from above and pulls him up. Water splashes. Exactly two people and the one hand from the water",
+   "refs": [
+    "aarav",
+    "kabir"
+   ]
+  },
+  "2.8": {
+   "prompt": "Very close view of the round front glass of a black camera lens held in the dark. On the glass is the wet print of a woman's small right hand: a simple flat palm print with exactly five fingers, dark red henna flowers in the palm, water drops around it. Cold moonlight, the glass and the print completely sharp",
+   "refs": []
+  },
+  "3.2": {
+   "prompt": "Night vision video look, green tint. Kabir with beard and glasses sits on the stone steps of a stepwell and looks into the camera without knowing anything. Two steps above and behind him stands a bride in a red bridal dress, a long red veil with gold edge drawn completely over her head and face down to her chest, her face not visible, her hands hanging down with bangles. Exactly two people",
+   "refs": [
+    "kabir"
+   ]
+  },
+  "3.5": {
+   "prompt": "Night in the long narrow corridor of an old Indian guest house, floor of smooth dark stone. A line of small wet human footprints, clearly the prints of a woman's bare feet with heel, arch and five toes, shining with water, leads away from the viewer to a closed old wooden door at the end. One weak yellow bulb far behind. No person, no phone",
+   "refs": []
+  },
+  "3.6": {
+   "prompt": "Night in the corridor of an old guest house. Aarav in his black hooded sweatshirt knocks with one fist on a closed old wooden door, his other arm hangs at his side. Riya in her olive jacket stands close behind him, holds up her phone as a light, frightened. Exactly two people, each with two arms",
+   "refs": [
+    "aarav",
+    "riya"
+   ]
+  },
+  "7.8": {
+   "prompt": "A mobile phone held in two hands in daylight, seen close. Its screen shows a live underwater picture: a swollen white dead woman's face pressed flat against the lens, filling the whole screen, black hair floating over it, one open eye. Dark green water around the face. The phone's screen is sharp and bright",
+   "refs": []
   }
  }
 }
