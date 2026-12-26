@@ -29,15 +29,17 @@ export function early(path) {
 
 /** Readies the start of a video at the server (2 bytes on the phone), so Play does not wait for Google Drive. */
 const warmed = new Set();
-export function warmVideo(key) {
-  if (!key || warmed.has(key) || navigator.connection?.saveData) return;
-  warmed.add(key);
-  fetch(mediaUrl(key), { headers: { range: "bytes=0-1" }, credentials: "same-origin" }).then((r) => r.arrayBuffer()).catch(() => {});
+export function warmVideo(story) {
+  if (!story?.video_key || warmed.has(videoUrl(story)) || navigator.connection?.saveData) return;
+  warmed.add(videoUrl(story));
+  fetch(videoUrl(story), { headers: { range: "bytes=0-1" }, credentials: "same-origin" }).then((r) => r.arrayBuffer()).catch(() => {});
 }
 
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const mediaUrl = (key) => `/media/${key.split("/").map(encodeURIComponent).join("/")}`;
+/** An episode's video. A film that is made again keeps its key, so its size is in the address: the browser then never plays the old copy it still holds. */
+export const videoUrl = (s) => mediaUrl(s.video_key) + (s.video_size ? `?v=${s.video_size}` : "");
 /** A small copy of a cover for posters and lists (about 25 KB instead of 120 KB); the server falls back to the full one. */
 export const thumbUrl = (key) => mediaUrl(/\.webp$/.test(key) ? key.replace(/\.webp$/, "-s.webp") : key);
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

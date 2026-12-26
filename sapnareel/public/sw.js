@@ -1,6 +1,6 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v37";
+const SHELL_CACHE = "sapnareel-shell-v38";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const OFFLINE_CACHE = "kahanitv-offline-v1"; // episodes saved for offline watching (public/offline.js)
@@ -65,6 +65,12 @@ async function offlineVideo(req, url) {
   if (!hit) return fetch(req);
   const blob = await hit.blob();
   const size = blob.size;
+  // The film was made again since the download: play the new one, and the saved one only without internet or a pass.
+  const now = Number(url.searchParams.get("v"));
+  if (now && now !== size) {
+    const res = await fetch(req).catch(() => null);
+    if (res?.ok) return res;
+  }
   const type = hit.headers.get("content-type") || "video/mp4";
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get("range") || "");
   if (!m) return new Response(blob, { headers: { "content-type": type, "content-length": String(size), "accept-ranges": "bytes" } });

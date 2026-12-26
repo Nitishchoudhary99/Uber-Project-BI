@@ -1,7 +1,7 @@
 // Quality Check (#/admin/quality): the AI script editor, audio / video checks, and fixes for the studio.
 // The audio and video of each episode are measured right here in the admin's browser (no server cost).
 
-import { LOADING, api, app, esc, mediaUrl, sleep } from "/lib.js";
+import { LOADING, api, app, esc, videoUrl, sleep } from "/lib.js";
 
 const SEV = { high: "Must fix", medium: "Should fix", low: "Nice to fix" };
 const KIND = {
@@ -253,7 +253,7 @@ async function reviewEpisodes(d, episodes, provider, status) {
 // ---------- Sound & picture, measured in the browser ----------
 
 async function checkEpisode(e) {
-  const res = await fetch(mediaUrl(e.video_key), { credentials: "same-origin" });
+  const res = await fetch(videoUrl(e), { credentials: "same-origin" });
   if (!res.ok) throw new Error(`Episode ${e.episode}: the video could not be loaded (${res.status}).`);
   const bytes = await res.arrayBuffer();
   const issues = [];

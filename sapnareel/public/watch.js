@@ -4,7 +4,7 @@
 //   - speed 0.75x-2x · seek bar you can drag · picture-in-picture · full screen · lock-screen controls
 //   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
-import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view, waitSign, warmVideo } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, videoUrl, thumbUrl, view, waitSign, warmVideo } from "/lib.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
@@ -108,7 +108,7 @@ function context(story) {
     // Episodes past the free ones need a pass, unless they were downloaded earlier.
     locked: (e) => !pass && (e.episode || 1) > free && !isDownloaded(e.id),
     vertical: story.format === "vertical",
-    video: story.video_key ? mediaUrl(story.video_key) : null,
+    video: story.video_key ? videoUrl(story) : null,
     hasVoiceAudio: story.scenes.every((s) => s.audio_key),
     epLabel: eps.length > 1 || story.episode > 1 ? `EP ${story.episode}` : "",
     cover: story.cover_key ? mediaUrl(story.cover_key) : "",
@@ -188,7 +188,7 @@ function playerHtml(story, c, { feed = false } = {}) {
 }
 
 // A downloaded episode plays from its own address, so the browser never mixes it with streamed parts.
-const offlineSrc = (story, video) => (isDownloaded(story.id) ? `${video}?offline=1` : video);
+const offlineSrc = (story, video) => (isDownloaded(story.id) ? `${video}${video.includes("?") ? "&" : "?"}offline=1` : video);
 
 const synopsis = (story) => (story.idea.length > 60 || !story.scenes[0]?.narration ? story.idea : story.scenes[0].narration);
 const autoNextHtml = () => `<label class="switch"><span>Play the next episode automatically</span><input type="checkbox" id="autonext" ${autoNextOn() ? "checked" : ""}></label>`;
@@ -429,8 +429,8 @@ function lockCard(e, c) {
 /** Fetches the first part of the next video so it starts at once (it also warms the server cache). */
 function loadStart(story) {
   if (!story?.video_key) return;
-  if (navigator.connection?.saveData) return warmVideo(story.video_key);
-  fetch(mediaUrl(story.video_key), { headers: { range: "bytes=0-1048575" }, credentials: "same-origin" })
+  if (navigator.connection?.saveData) return warmVideo(story);
+  fetch(videoUrl(story), { headers: { range: "bytes=0-1048575" }, credentials: "same-origin" })
     .then((r) => r.arrayBuffer()).catch(() => {});
 }
 
@@ -829,7 +829,7 @@ function videoControls(story, pl) {
   const reload = () => {
     pl.querySelector(".pl-fail")?.remove();
     v.dataset.resumeAt = String(v.currentTime || Number(v.dataset.resumeAt) || 0);
-    v.src = offlineSrc(story, mediaUrl(story.video_key));
+    v.src = offlineSrc(story, videoUrl(story));
     v.load();
   };
   v.addEventListener("error", async () => {

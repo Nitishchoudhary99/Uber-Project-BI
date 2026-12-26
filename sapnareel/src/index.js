@@ -264,7 +264,7 @@ async function listStories(env, request) {
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.idea, s.lang, s.mood, s.cover_key, s.created_at,
             (SELECT substr(narration, 1, 160) FROM scenes WHERE story_id = s.id AND idx = 0) AS teaser,
-            s.video_key, s.format, s.episode, ${SERIES} AS series_id, s.views, (s.user_id = ?1) AS mine,
+            s.video_key, s.video_size, s.format, s.episode, ${SERIES} AS series_id, s.views, (s.user_id = ?1) AS mine,
             (SELECT COUNT(*) FROM story_likes l WHERE l.series_id = ${SERIES}) AS likes,
             EXISTS (SELECT 1 FROM story_likes l WHERE l.series_id = ${SERIES} AND l.user_id = ?1) AS liked,
             EXISTS (SELECT 1 FROM story_saves v WHERE v.series_id = ${SERIES} AND v.user_id = ?1) AS saved,
@@ -310,7 +310,7 @@ async function getStory(env, id, user = null) {
   const [scenes, episodes, marks, progress] = await env.DB.batch([
     env.DB.prepare("SELECT idx, narration, image_prompt, camera, image_key, audio_key FROM scenes WHERE story_id = ? ORDER BY idx").bind(id),
     env.DB.prepare(
-      `SELECT s.id, s.episode, s.title, s.cover_key, s.video_key, s.status,
+      `SELECT s.id, s.episode, s.title, s.cover_key, s.video_key, s.video_size, s.status,
               (SELECT position FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS position,
               (SELECT duration FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS duration,
               (SELECT updated_at FROM watch_progress p WHERE p.story_id = s.id AND p.user_id = ?2) AS watched_at
