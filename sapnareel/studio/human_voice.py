@@ -67,6 +67,7 @@ def load_ears():
     # The story is written in Devanagari, so the listener writes in it too: "content" against कंटेंट counted as half a line wrong.
     latin = [i for i in range(asr.tokenizer.vocab_size) if re.search("[A-Za-z]", asr.tokenizer.decode([i]))]
     asr.hindi_only = list(asr.model.generation_config.suppress_tokens or []) + latin
+    asr.in_words = asr.hindi_only + [i for i in range(asr.tokenizer.vocab_size) if re.search("[0-9०-९]", asr.tokenizer.decode([i]))]
     mos = torch.jit.load(hf_hub_download("balacoon/utmos", "utmos.jit"), map_location="cpu").eval()
     for m in [mos] + list(mos.modules()):  # traced on a graphics card: point it at the processor
         for name in m._c._method_names():
@@ -135,11 +136,21 @@ def apart(said, heard):
 def judge(a, text, ears):
     asr, mos = ears
     x = torchaudio.functional.resample(torch.from_numpy(a), SR, 16000)
-    heard = asr({"raw": x.numpy(), "sampling_rate": 16000}, generate_kwargs={"language": "hi", "task": "transcribe", "suppress_tokens": asr.hindi_only})["text"]
+    listen = lambda off: asr({"raw": x.numpy(), "sampling_rate": 16000}, generate_kwargs={"language": "hi", "task": "transcribe", "suppress_tokens": off})["text"]
+    heard = listen(asr.hindi_only)
+    w = wrong(text, heard)
+    if w > 0.2 and re.search("[0-9०-९]", heard):
+        # Whisper turns a clear उनतालीस (39) into "49". So it listens once more and writes the number the way it was spoken:
+        # a number that is not heard word for word is still a different number, and the line still fails.
+        words = listen(asr.in_words)
+        said = [n for n in re.findall(r"[\u0900-\u0963\u0970-\u097f]+", text) if n in NUM[11:]]
+        w2 = wrong(text, words) + 0.35 * sum(sounds(n) not in sounds(words) for n in said)
+        if w2 < w:
+            w, heard = w2, words
     y = x / x.abs().max().clamp(min=1e-4) * 0.7
     with torch.inference_mode():
         nat = float(mos((y * 32767).to(torch.int16)[None]).reshape(-1)[0])
-    return wrong(text, heard), nat, heard.strip()
+    return w, nat, heard.strip()
 
 
 # ---------- reading ----------
