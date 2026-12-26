@@ -745,7 +745,7 @@
      "image_prompt_first": "Grainy night-vision footage, Kabir on the stepwell stairs turning towards the camera, his face in shadow"
     },
     {
-     "narration": "उसकी आँखें पूरी सफ़ेद थीं। और उसके होंठों पर एक मुस्कान थी, जो कबीर की नहीं थी।",
+     "narration": "आरव के हाथ से कैमरा गिरते-गिरते बचा। कबीर की आँखें पूरी सफ़ेद थीं। और उसके होंठों पर एक मुस्कान थी, जो कबीर की नहीं थी।",
      "image_prompt": "Extreme close-up of Kabir's face filling the frame, grainy night vision horror film look. Exactly one person. His glasses are gone, both eyes are completely white with no iris and no pupil, his soaked black hair sticks to his forehead, water runs down his grey pale skin and beard, and his mouth is stretched in a much too wide, unnatural smile",
      "camera": "zoom-in",
      "refs": [
@@ -2925,7 +2925,7 @@
      "qc_ok": true
     },
     {
-     "narration": "'मैं लड़ने नहीं आया। तुम्हारा मोहन लौटाने आया हूँ। और अगर इसकी क़ीमत मैं हूँ... तो मैं तैयार हूँ।'",
+     "narration": "उसने मोहन की अस्थियाँ, दोनों हाथों से, उसकी ओर बढ़ा दीं। 'मैं लड़ने नहीं आया। तुम्हारा मोहन लौटाने आया हूँ। और अगर इसकी क़ीमत मेरी साँसें हैं, तो मैं तैयार हूँ।'",
      "image_prompt": "Underwater, Aarav holding out a cloth bundle to the ghost bride, red light streaming through the water",
      "camera": "pan-right",
      "refs": [
@@ -3053,7 +3053,7 @@
      "refs": []
     },
     {
-     "narration": "तभी बावड़ी से धुंध उठी। सीढ़ियों पर गीले पैरों के निशान बनने लगे, ऊपर की ओर आते हुए। छन्न... छन्न...।",
+     "narration": "तभी बावड़ी से धुंध उठी। सीढ़ियों पर गीले पैरों के निशान बनने लगे, ऊपर की ओर आते हुए। और हर निशान के साथ वही आवाज़ पास आती गई, छन्न, छन्न, छन्न।",
      "image_prompt": "A vertical Indian film scene showing a mist rising from the stepwell at night, wet bare footprints appearing on the stone steps one by one, climbing upward, lamps.",
      "camera": "zoom-in",
      "fx": [
