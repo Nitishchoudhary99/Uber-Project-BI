@@ -374,7 +374,7 @@
     },
     {
      "narration": "मीरा ने वो चिट्ठी खोलने के लिए उँगली लगाई ही थी, कि बाहर से किसी गाड़ी की तेज़ रोशनी खिड़की पर पड़ी। और फिर बुझ गई।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) at the post office window at night shielding her eyes from bright car headlights shining through the glass, shadows across her face",
+     "image_prompt": "Night inside a small old mountain post office with wooden shelves. Exactly one person: Meera in her khaki jacket and red muffler holds a sealed old envelope in both hands in front of her chest and turns her head, startled, to the window. A strong white beam of car headlights falls through the window on her face from the side, dark hills outside, no city lights. Clean clear face, no shadow of a hand on it",
      "camera": "push-in",
      "refs": [
       "meera"
@@ -383,7 +383,8 @@
      "motion": "Bright car headlights sweep across the post office window and the young woman's face, then suddenly switch off leaving darkness",
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) at the post office window at night shielding her eyes from bright car headlights shining through the glass, shadows across her face"
     },
     {
      "narration": "बाहर एक काली गाड़ी खड़ी थी। इंजन चालू था। अंदर कोई बैठा था, जो बस डाकघर को देख रहा था।",
@@ -862,33 +863,36 @@
     },
     {
      "narration": "दूसरे छोर पर गाड़ी की रोशनी जली। महेंद्र उतरा। साथ में दो आदमी, और बीच में, बँधे हाथों से, शांति जी।",
-     "image_prompt": "car headlights at the far end of the foggy bridge, Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) walking forward with two henchmen holding Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) with tied hands",
+     "image_prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. In front politician Mahendra in his white kurta with the orange scarf walks towards us, a cold face. Beside him Shanti in her pale yellow saree, frightened, her hands tied in front of her with a rope; one tall man in a dark jacket holds her by the arm. Exactly three people",
      "camera": "push-in",
      "refs": [
       "mahendra",
       "shanti"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "car headlights at the far end of the foggy bridge, Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) walking forward with two henchmen holding Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) with tied hands"
     },
     {
      "narration": "महेंद्र बोला, चिट्ठियाँ इधर फेंक। मीरा ने पूछा, एक बात बताओ। भोला को क्यों मरने दिया? वो तो सिर्फ़ रसोइया था।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) on the bridge facing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) in the fog, lantern between them, tense standoff",
+     "image_prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. Exactly two people face each other. On the left Meera in her khaki jacket and red muffler, brave, holds a bundle of old letters against her chest. On the right Mahendra in his white kurta with the orange scarf stretches out his hand for the letters, threatening",
      "camera": "push-in",
      "refs": [
       "meera",
       "mahendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) on the bridge facing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) in the fog, lantern between them, tense standoff"
     },
     {
      "narration": "महेंद्र हँसा। बोला, वो देख चुका था कि मैंने तेल छिड़का। और शांति, वो उस हरीश के साथ भाग रही थी। हमारी इज़्ज़त का क्या होता? मैंने आग लगाई, और मुझे कोई अफ़सोस नहीं।",
-     "image_prompt": "close-up of Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) laughing cruelly in the fog, lantern light on his face, eyes full of arrogance",
+     "image_prompt": "Midnight on an old iron bridge, black sky, mist, hard light of a car headlight from the side. Close portrait of exactly one person: Mahendra in his white kurta with the orange scarf laughs with contempt, cold proud eyes, half of his face in shadow",
      "camera": "push-in",
      "refs": [
       "mahendra"
      ],
      "mood": "gussa",
-     "motion": "The heavy man throws his head back laughing cruelly as the lantern light flickers across his face in the fog"
+     "motion": "The heavy man throws his head back laughing cruelly as the lantern light flickers across his face in the fog",
+     "image_prompt_first": "close-up of Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) laughing cruelly in the fog, lantern light on his face, eyes full of arrogance"
     },
     {
      "narration": "तभी मीरा ने जेब से फ़ोन निकाला। रिकॉर्डिंग चल रही थी। और पुल के नीचे से टॉर्च की रोशनियाँ जलीं। पुलिस। सबसे आगे, छड़ी के सहारे, इंस्पेक्टर जोशी।",
@@ -915,7 +919,7 @@
     },
     {
      "narration": "मीरा दौड़कर शांति जी के पास पहुँची, और उनके हाथ खोल दिए। उसी पल पुल के दूसरे छोर से, पट्टी बँधे हाथों के साथ, हरीश दौड़ते हुए आए।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) untying the hands of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) on the bridge, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) with bandaged hands running toward them from the far end through the fog",
+     "image_prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. In front Meera in her khaki jacket and red muffler unties the rope from the hands of Shanti in her pale yellow saree, both in tears of relief. Behind them old Harish in his brown shawl, white bandages on both hands, runs towards them over the bridge. Exactly three people",
      "camera": "push-in",
      "refs": [
       "meera",
@@ -923,11 +927,12 @@
       "harish"
      ],
      "mood": "pyaar",
-     "motion": "The young woman unties the old woman's hands as the old man with bandaged hands runs toward them out of the fog"
+     "motion": "The young woman unties the old woman's hands as the old man with bandaged hands runs toward them out of the fog",
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) untying the hands of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) on the bridge, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) with bandaged hands running toward them from the far end through the fog"
     },
     {
      "narration": "उनतालीस साल पहले इसी पुल पर एक इंतज़ार अधूरा रह गया था। आज रात वो पूरा हुआ। तीनों, एक परिवार की तरह, एक दूसरे से लिपट गए।",
-     "image_prompt": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Meera (26, long black braid, khaki postal jacket, red woollen scarf) embracing in the middle of the old iron bridge as dawn breaks over the mountains, fog lifting, golden light",
+     "image_prompt": "Night on an old iron bridge in the mountains, black sky full of stars, warm lamplight on their faces. Exactly three people hold each other in one close embrace: old Harish in his brown shawl, Shanti in her pale yellow saree, and Meera in her khaki jacket and red muffler between them; closed eyes, tears and happy smiles",
      "camera": "drone-in",
      "refs": [
       "harish",
@@ -937,7 +942,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Meera (26, long black braid, khaki postal jacket, red woollen scarf) embracing in the middle of the old iron bridge as dawn breaks over the mountains, fog lifting, golden light"
     }
    ]
   },
@@ -1310,7 +1316,7 @@
     },
     {
      "narration": "मीरा कुछ बोल नहीं पाई। बस इतना कहा, ‘माँ।’ और माँ की गोद में ऐसे गिरी, जैसे बारह बरस की बच्ची हो। पीछे खड़े हरीश ने आँखें मूँद लीं। उनकी बेटी। पहली बार।",
-     "image_prompt": "This picture is for a vertical Indian film scene. The scene should show: Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) collapsing into Kamla (appears older than 50, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s embrace on a bridge, mother holding daughter's head to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing a few steps behind with closed eyes and folded hands. Ensure Kamla appears to be an older woman.",
+     "image_prompt": "Grey morning on a rope bridge over a mountain river. Exactly three people. In front Meera in her khaki jacket and red muffler has sunk into the arms of her mother Kamla in the maroon kurta and grey shawl, her face at her mother's shoulder, both weep. A little behind them old Harish in his brown shawl stands with closed eyes, a tear on his cheek",
      "camera": "zoom-out",
      "refs": [
       "meera",
@@ -1517,13 +1523,13 @@
     },
     {
      "narration": "फ़ोन पर एक तस्वीर आई। शांति जी, एक कुर्सी से बँधी, पीछे जली हुई दीवारें। मीरा ने तुरंत पहचाना। देवदार कोठी। वही जगह, जहाँ उनतालीस साल पहले आग लगी थी।",
-     "image_prompt": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls",
+     "image_prompt": "Night, a hard flash photo taken inside a burnt roofless stone mansion with black charred walls. Exactly one person: Shanti in her pale yellow saree sits on a wooden chair, a thick rope around her and the chair back, her hair loosened, without glasses, tired and frightened but proud, not smiling, she looks straight at us",
      "camera": "zoom-in",
      "refs": [
       "shanti"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls"
     }
    ]
   },
@@ -1554,13 +1560,13 @@
     },
     {
      "narration": "रास्ते में मीरा ने रजिस्टर का आख़िरी पन्ना खोला। वहाँ महेंद्र की लिखावट नहीं थी। वहाँ नानाजी दयाराम की लिखावट थी। ‘पहाड़ बैंक, लॉकर नंबर नौ। चाबी, शांति के गले में।’",
-     "image_prompt": "close-up of an old ledger's last page under a torch light in a moving jeep, an old man's neat handwriting in Hindi, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s finger on the words",
+     "image_prompt": "Night inside a moving jeep, black windows, warm light of the small cabin lamp from above. Exactly one person: Meera in her khaki jacket and red muffler has a thick old register open on her knees, her finger on the last page, and looks up, astonished",
      "camera": "zoom-in",
      "refs": [
       "meera"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "close-up of an old ledger's last page under a torch light in a moving jeep, an old man's neat handwriting in Hindi, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s finger on the words"
     },
     {
      "narration": "मीरा को याद आया। शांति नानी के गले में सोने की एक पतली चेन, जिसमें एक छोटी सी घंटी। हरीश ने उन्नीस सौ सत्तासी में दी थी। नानी उसे कभी नहीं उतारती थीं।",
@@ -1796,7 +1802,7 @@
     },
     {
      "narration": "पुराने पुल पर चार पीढ़ियाँ खड़ी थीं। हरीश, शांति, कमला, और मीरा। सूरज पहाड़ों के पीछे ढल रहा था। मीरा ने थैला कंधे पर डाला। कुछ चिट्ठियाँ देर से पहुँचती हैं। पर पहुँचती ज़रूर हैं।",
-     "image_prompt": "This picture is for a vertical Indian film scene. The scene should show: golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) - ensure Shanti has the exact same face as the reference photo, Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky. Avoid changing Shanti's facial features.",
+     "image_prompt": "Golden sunset behind blue mountains, on an old iron bridge. Exactly four people stand close together arm in arm and smile happily: old Harish in his brown coat and grey cap, Shanti in her pale yellow saree with a thin gold chain, Kamla in her maroon kurta and grey shawl, and Meera in her khaki jacket and red muffler with a brown post bag over her shoulder. Warm light on their faces",
      "camera": "drone-in",
      "refs": [
       "harish",
@@ -1809,8 +1815,7 @@
       "glow"
      ],
      "motion": "The family stands together on the bridge as the sun sinks behind the mountains and the light turns gold",
-     "image_prompt_first": "golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell), Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky",
-     "qc_ok": true
+     "image_prompt_first": "golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell), Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky"
     }
    ]
   }

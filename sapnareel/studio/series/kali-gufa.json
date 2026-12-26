@@ -116,15 +116,14 @@
     },
     {
      "narration": "स्कूल के पहले दिन, सबसे पीछे बैठी सात साल की मुन्नी ने उसका शॉल खींचा। 'दीदी, रात को जंगल से कोई लोरी गाता है। अम्मा कहती हैं, वो डायन है।'",
-     "image_prompt": "a tiny Pahadi girl with rosy cheeks, messy hair with a red woollen ribbon, and big dark eyes in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
+     "image_prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a simple village classroom with wooden benches, a blackboard and a sunny window. In front Munni, 7, in her oversized green sweater pulls at the grey shawl of Gauri and looks up at her, whispering, frightened. Gauri bends down to her and listens. Three other village children sit on benches in the background",
      "camera": "pan-right",
      "refs": [
       "munni",
       "gauri"
      ],
      "who": "munni",
-     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
-     "qc_ok": true
+     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light"
     },
     {
      "narration": "उस रात गौरी की नींद एक आवाज़ से टूटी। बाहर, बहुत दूर, कोई औरत वही लोरी गा रही थी, जो माँ उसे सुलाते हुए गाती थी।",
@@ -350,12 +349,12 @@
     },
     {
      "narration": "पर सुबह प्रधान के आदमी आए और मुन्नी को ले गए। 'बच्ची को हमारे घर रखेंगे, सुरक्षित।' जाते हुए मुन्नी ने पीछे मुड़कर गौरी को देखा। उसकी आँखों में डर था।",
-     "image_prompt": "Men in Pahadi caps taking the little girl with messy hair and a red woollen ribbon by the hand toward a big old stone house, she looks back with fear at the teacher.",
+     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. A village path in front of a big old stone house in the hills, morning mist between the deodar trees. Exactly three people. Gajendra walks away to the left and holds little Munni by the hand; Munni, a small girl half his size, turns her head back and looks with frightened eyes at Gauri, who stands on the right and stretches out one hand towards her. All faces clear and sharp",
      "camera": "pan-left",
      "refs": [
+      "gajendra",
       "munni",
-      "gauri",
-      "gajendra"
+      "gauri"
      ],
      "who": "gajendra",
      "image_prompt_first": "men in Pahadi caps taking the little girl away by the hand toward a big old stone house, she looks back with fear at the teacher"
@@ -438,12 +437,13 @@
     },
     {
      "narration": "नीचे घुप अंधेरा था। फिर दूर, छोटी-छोटी रोशनियाँ दिखीं, जुगनुओं जैसी। एक के बाद एक। और उनमें से एक रोशनी मुड़ी... वो छोटू था।",
-     "image_prompt": "deep underground cave darkness, many small glowing lights like fireflies floating, one turning into the soft glowing face of a small boy",
+     "image_prompt": "Complete darkness at the bottom of a deep rock pit, no sky, no moon, no houses. Dozens of tiny warm lights float in the dark like fireflies. In the middle one light is Chhotu, 6, a boy in an oversized red sweater, softly glowing; he turns his head and smiles gently, normal kind dark eyes",
      "camera": "push-in",
      "refs": [
       "chhotu"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "deep underground cave darkness, many small glowing lights like fireflies floating, one turning into the soft glowing face of a small boy"
     }
    ]
   },
@@ -466,7 +466,7 @@
     },
     {
      "narration": "गुफा से ठंडी हवा का एक तूफ़ान उठा। मशालें बुझ गईं। और भीड़ ने देखा, गुफा के मुहाने पर रोशनी के छोटे-छोटे बच्चे खड़े थे। प्रधान घुटनों पर गिर पड़ा।",
-     "image_prompt": "Many small ghostly glowing children standing at a cave mouth, torches blown out, the village head Pradhan Gajendra Negi fallen on his knees in terror, fog. Ensure the village head matches the reference photo, is clearly on his knees, and the children appear ghostly and glowing.",
+     "image_prompt": "Night in front of a big cave mouth, all torches have gone out, blue smoke. In the cave mouth stand six small village children in woollen sweaters and frocks, softly glowing with warm golden light, calm faces, hand in hand. In front, seen from the side, the village head Gajendra Negi in his black cap falls on his knees before them in terror, not smiling",
      "camera": "pan-right",
      "refs": [
       "gajendra"
@@ -475,12 +475,11 @@
       "fog"
      ],
      "mood": "dar",
-     "image_prompt_first": "many small ghostly glowing children standing at a cave mouth, torches blown out, the village head fallen on his knees in terror, fog",
-     "qc_ok": true
+     "image_prompt_first": "many small ghostly glowing children standing at a cave mouth, torches blown out, the village head fallen on his knees in terror, fog"
     },
     {
      "narration": "काँपते हुए उसने सबके सामने सब कबूल कर लिया। हरि काका ने भी बीस साल बाद गवाही दी। सुबह होने से पहले, पुलिस गजेंद्र नेगी को ले जा चुकी थी।",
-     "image_prompt": "dawn in the mountain village, a police jeep, the village head led away in handcuffs, the old forest guard and villagers watching",
+     "image_prompt": "Before dawn on a village path, blue police light. Exactly three people in front. Gajendra Negi in his black cap and brown waistcoat, head bowed in shame, not smiling, his hands in handcuffs, is led away by two policemen in khaki. Villagers with lanterns watch in silence in the background",
      "camera": "pan-left",
      "refs": [
       "gajendra"
@@ -488,7 +487,7 @@
      "fx": [
       "fog"
      ],
-     "qc_ok": true
+     "image_prompt_first": "dawn in the mountain village, a police jeep, the village head led away in handcuffs, the old forest guard and villagers watching"
     },
     {
      "narration": "गुफा के बाहर बैठी गौरी के पास छोटू आया। 'दीदी, मैं डरा नहीं था। अम्मा हमेशा साथ थीं।' गौरी ने उसे छूना चाहा। उसका हाथ रोशनी के पार निकल गया।",
@@ -548,42 +547,43 @@
     },
     {
      "narration": "फिर एक सुबह, पहाड़ी सड़क पर धूल उड़ी। काली गाड़ियों का काफ़िला। सबसे आगे वाली से उतरा एक आदमी। सफ़ेद कुर्ता, गले में मोटी सोने की चेन, होंठों पर मुस्कान। देवेंद्र नेगी। प्रधान गजेंद्र का बेटा।",
-     "image_prompt": "black SUVs on a mountain village road, a slick man in a white kurta and black puffer jacket stepping out",
+     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. A dusty mountain road at the edge of a small stone village, green deodar slopes, dust in the air behind a row of three black SUVs with their headlights off. Exactly one person in front: Devendra has just stepped out of the first black car, one hand still on its open door, in a white kurta and a black puffer jacket, a thick gold chain around his neck, a sly smile. His face clear and sharp",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "black SUVs on a mountain village road, a slick man in a white kurta and black puffer jacket stepping out"
     },
     {
      "narration": "देवेंद्र ने चौक पर सबके सामने हाथ जोड़े। आँखें झुकी हुईं। 'मेरे पिता ने पाप किया। मैं उसका प्रायश्चित करने आया हूँ। खदान फिर खुलेगी, और उसकी कमाई का आधा हिस्सा, इस गाँव का होगा।'",
-     "image_prompt": "the slick man with folded hands addressing villagers in a square, smiling, a temple behind",
+     "image_prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. On a village square with stone houses. In front Devendra Negi in his black puffer jacket over a white kurta stands with folded hands and lowered eyes, humble. Around him villagers in woollen clothes listen",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
-     "qc_ok": true
+     "image_prompt_first": "the slick man with folded hands addressing villagers in a square, smiling, a temple behind"
     },
     {
      "narration": "तालियाँ बजीं। ग़रीब गाँव को बरसों बाद उम्मीद दिखी थी। सिर्फ़ दो लोग चुप थे। गौरी। और बूढ़े हरि काका, जिनकी लाठी उनके हाथ में धीरे-धीरे काँप रही थी।",
-     "image_prompt": "a young woman and an old forest guard standing apart from a clapping crowd, uneasy",
+     "image_prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. On a village square with stone houses. Villagers in the background clap and laugh. In front exactly two people who do not clap: Gauri with a worried serious face, and beside her old Hari kaka in his khaki coat, both hands on his wooden staff, afraid",
      "camera": "push-in",
      "refs": [
       "gauri",
       "rehmat"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a young woman and an old forest guard standing apart from a clapping crowd, uneasy"
     },
     {
      "narration": "उस शाम, ख़ाली क्लास में, मुन्नी अपनी कॉपी पर कुछ बना रही थी। गौरी ने झाँका। एक काला आदमी, पत्थर का। और उसकी आँखों में, मुन्नी ने पीला रंग भरा था। सोने जैसा।",
-     "image_prompt": "a child's crayon drawing of a black stone figure with golden eyes, a little girl's hands",
+     "image_prompt": "Evening in an empty village classroom, warm low light through the window. Munni, 7, in her green sweater sits alone at a wooden bench and draws in a notebook with crayons. On the page we see a big black stone figure with two yellow golden eyes. Behind her Gauri bends over her shoulder and looks at the drawing, uneasy",
      "camera": "push-in",
      "refs": [
-      "munni"
+      "munni",
+      "gauri"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a child's crayon drawing of a black stone figure with golden eyes, a little girl's hands"
     },
     {
      "narration": "'ये कौन है, मुन्नी?' मुन्नी ने धीरे से सिर उठाया। उसकी आँखें ख़ाली थीं। जैसे उनमें कोई रहता ही न हो।",
@@ -615,23 +615,24 @@
    "scenes": [
     {
      "narration": "सुबह मुन्नी को कुछ याद नहीं था। उसने हँसकर दूध पिया, और स्कूल चली गई। पर गौरी के हाथ में अब भी वो चित्र था। काला पत्थर, सोने की आँखें। वो सीधे हरि काका की झोपड़ी पहुँची।",
-     "image_prompt": "a young woman showing a child's drawing to an old forest guard outside his wooden hut",
+     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. Outside an old forest guard's wooden hut, deodar trees and pale morning mist behind. Exactly two people. Gauri on the left holds up a sheet of paper with a child's crayon drawing of a black stone with two golden eyes; Hari kaka on the right, his wooden staff in one hand, stares at the drawing in fear. Both faces clear and sharp",
      "camera": "push-in",
      "refs": [
       "gauri",
       "rehmat"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a young woman showing a child's drawing to an old forest guard outside his wooden hut"
     },
     {
      "narration": "चित्र देखते ही हरि काका की लाठी हाथ से छूट गई। 'ये काला भैरो है, बेटी। खदान का देवता। सौ साल पहले अंग्रेज़ों ने इसे खदान की सबसे गहरी सुरंग में पाया था।'",
-     "image_prompt": "an old guard sitting down in shock, a faded colonial-era photograph of a mine on his wall",
+     "image_prompt": "Morning inside a small wooden hut, soft daylight through one window. Exactly two people. Old Hari kaka holds a child's crayon drawing of a black stone with golden eyes, his face full of terror; his wooden staff has just fallen to the floor. Gauri looks at him, alarmed",
      "camera": "push-in",
      "refs": [
-      "rehmat"
+      "rehmat",
+      "gauri"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "an old guard sitting down in shock, a faded colonial-era photograph of a mine on his wall"
     },
     {
      "narration": "'जिस दिन मूर्ति बाहर निकली, उसी रात गाँव का पहला बच्चा गायब हुआ। फिर हर सात साल, अमावस को। प्रधान ने बलि शुरू नहीं की थी, बेटी। उसके दादा ने की थी।'",
@@ -643,14 +644,14 @@
     },
     {
      "narration": "गौरी की आवाज़ धीमी थी। 'तो प्रधान बस उसका नौकर था?' दीये की लौ काँपी। हरि काका ने सिर हिलाया। 'हाँ। और अब, उसका बेटा है।'",
-     "image_prompt": "the young woman and the old guard in a dark hut, a single oil lamp between them",
+     "image_prompt": "Dim inside a small wooden hut, one small clay oil lamp on the floor. Exactly two people sit on the floor on both sides of the lamp. Old Hari kaka nods slowly, ashamed. Gauri leans forward and asks him in a low voice, tense",
      "camera": "push-in",
      "refs": [
-      "gauri",
-      "rehmat"
+      "rehmat",
+      "gauri"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "the young woman and the old guard in a dark hut, a single oil lamp between them"
     },
     {
      "narration": "उस रात हरि काका ने अपनी पुरानी लालटेन उठाई। 'मैं खदान में जाकर देखूँगा, मूर्ति अब भी है या नहीं।' गौरी ने हाथ पकड़ा। 'काका, मत जाइए।' वो मुस्कुराए। 'बीस साल चुप रहा। अब और नहीं।'",
@@ -664,7 +665,7 @@
     },
     {
      "narration": "सुबह गाँव वालों ने उन्हें गुफा के मुहाने पर पाया। पत्थर पर बैठे हुए। बिल्कुल जमे हुए। भौंहों पर बर्फ़, जबकि रात भर बर्फ़ गिरी ही नहीं थी।",
-     "image_prompt": "an old man frozen sitting at a cave mouth at dawn, frost on his eyebrows, villagers gathering. The man must have white stubble and a face matching the reference photo of Hari kaka.",
+     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. The mouth of a dark rock cave on a hillside, early morning. In front Hari kaka sits upright on a flat stone, stiff and motionless, his open eyes staring ahead, white frost on his eyebrows, stubble and cap, his face pale. Behind him, some steps away, four villagers in shawls stand in the daylight and look at him in shock. His face clear and sharp",
      "camera": "push-in",
      "refs": [
       "rehmat"
@@ -689,12 +690,13 @@
    "scenes": [
     {
      "narration": "हरि काका की चिता जली। पूरा गाँव रोया। सिर्फ़ गौरी नहीं रोई। उसकी आँखों में आँसू नहीं, आग थी।",
-     "image_prompt": "a cremation pyre on a hillside at dusk, a young woman standing still with burning eyes",
+     "image_prompt": "Grey early evening at the edge of a deodar forest. A funeral pyre of stacked logs with marigold garlands burns with high flames, no body visible. Villagers in shawls stand around it with bowed heads and weep. In front Gauri stands upright without tears, the fire reflected in her determined eyes",
      "camera": "push-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a cremation pyre on a hillside at dusk, a young woman standing still with burning eyes"
     },
     {
      "narration": "उस रात जंगल के किनारे, देवदार के बीच, एक छोटी सी रोशनी टिमटिमाई। जुगनू जैसी। फिर वो मुड़ी, और गौरी ने लाल स्वेटर देखा। 'छोटू?'",
@@ -718,12 +720,14 @@
     },
     {
      "narration": "'अमावस से पहले मुन्नी को गाँव से दूर ले जाओ। वो उसे चाहता है, क्योंकि मुन्नी ने उसे अम्मा के साथ देखा था।' और गौरी के हाथ बढ़ाते ही, रोशनी बुझ गई।",
-     "image_prompt": "a glowing child fading into darkness among pine trees, a woman reaching out",
+     "image_prompt": "Night at the edge of a deodar forest, mist. Exactly two people. On the left Chhotu, 6, in his oversized red sweater, only half visible, his light flickers and breaks up into sparks, his face worried, not smiling. On the right Gauri stretches out her hand to him, desperate, her fingers reach only light",
      "camera": "push-in",
      "refs": [
-      "chhotu"
+      "chhotu",
+      "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a glowing child fading into darkness among pine trees, a woman reaching out"
     },
     {
      "narration": "घर लौटकर गौरी ने ठंडे पानी से मुँह धोया। लालटेन की पीली रोशनी में शीशे में देखा। थका हुआ चेहरा। लाल आँखें।",
@@ -856,13 +860,14 @@
     },
     {
      "narration": "चौक पर गाँव इकट्ठा हुआ। मशालें, ग़ुस्सा, आँसू। देवेंद्र ने भीड़ के बीच से उँगली उठाई। 'ये मास्टरनी रात को गुफा में जाती है। इसकी माँ डायन थी। बच्चे, इसने लिए हैं!'",
-     "image_prompt": "an angry village crowd with torches, the slick man pointing at the young teacher",
+     "image_prompt": "Night on a village square, torches. In front Devendra Negi in his black puffer jacket over a white kurta points his finger at Gauri and shouts, his face full of false anger, not smiling. Gauri stands alone before him, shocked. Behind them an angry crowd with torches",
      "camera": "push-in",
      "refs": [
       "devendra",
       "gauri"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "an angry village crowd with torches, the slick man pointing at the young teacher"
     },
     {
      "narration": "भीड़ गौरी की तरफ़ बढ़ी। तभी एक छोटी सी लड़की बीच में आकर खड़ी हो गई। लाल रिबन, फैले हुए हाथ। 'दीदी ने नहीं लिए! मैंने देखा था, वो लोग खदान की तरफ़ गए।'",
@@ -876,22 +881,24 @@
     },
     {
      "narration": "'कौन लोग, मुन्नी?' मुन्नी धीरे से देवेंद्र की तरफ़ मुड़ी। और मुस्कुराई। वो मुस्कान, किसी सात साल की बच्ची की नहीं थी।",
-     "image_prompt": "the little girl smiling eerily at the slick man, torchlight, villagers stepping back",
+     "image_prompt": "Night on a village square, torchlight from the side. Exactly two people. In front Munni, 7, in her green sweater has slowly turned her head and looks up with a cold, knowing, much too old smile. Behind her Devendra Negi in his black puffer jacket stares at her, pale with fear, not smiling",
      "camera": "push-in",
      "refs": [
       "munni",
       "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the little girl smiling eerily at the slick man, torchlight, villagers stepping back"
     },
     {
      "narration": "देवेंद्र का चेहरा पीला पड़ गया। वो दो क़दम पीछे हटा, अपनी काली गाड़ी में बैठा, और धुंध को चीरता हुआ खदान की तरफ़ निकल गया।",
-     "image_prompt": "the slick man retreating to a black SUV, headlights cutting through fog toward the mine",
+     "image_prompt": "Night on a village road in the mist, headlights. Exactly one person: Devendra Negi in his black puffer jacket, pale and terrified, sweating, not smiling, tears open the door of his black car and looks back over his shoulder",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the slick man retreating to a black SUV, headlights cutting through fog toward the mine"
     },
     {
      "narration": "गौरी ने मुन्नी का हाथ पकड़ा। हाथ बर्फ़ जैसा ठंडा था। उसकी अपनी उँगलियों पर पाला जमने लगा। और मुन्नी धीरे-धीरे गुनगुना रही थी। वही लोरी। पर उल्टी।",
@@ -1362,20 +1369,22 @@
    "scenes": [
     {
      "narration": "अमावस की रात। गौरी के पीछे पूरा गाँव था, मशालें लिए। और हर हाथ में एक पोटली। गहने, सिक्के, सोने की ईंटें, दहेज़ की चूड़ियाँ। सौ साल का सोना।",
-     "image_prompt": "villagers carrying bundles of gold jewellery and coins in a torchlit line toward a mine at night",
+     "image_prompt": "Dark moonless night on a forest path, many torches. In front Gauri walks ahead with a torch, determined. Behind her the whole village follows in a long line, men and women in woollen shawls, each carries a small tied cloth bundle; from some bundles gold bangles and coins shine",
      "camera": "drone-in",
      "refs": [
       "gauri"
-     ]
+     ],
+     "image_prompt_first": "villagers carrying bundles of gold jewellery and coins in a torchlit line toward a mine at night"
     },
     {
      "narration": "एक-एक करके सबने अपनी पोटली खदान के मुहाने पर रख दी। ढेर ऊँचा होता गया। सिर्फ़ एक आदमी पीछे खड़ा था। अकेला। अपने गले की मोटी सोने की चेन, मुट्ठी में भींचे। देवेंद्र।",
-     "image_prompt": "a pile of gold at a mine entrance, the slick man alone in the background clutching his gold chain",
+     "image_prompt": "Night at the mouth of a mine, torchlight. A high heap of cloth bundles, gold bangles, necklaces and coins lies on the ground, villagers stand around it. Apart from all, in front, Devendra Negi in his black puffer jacket clutches the thick gold chain on his neck with his fist, greedy and afraid, not smiling",
      "camera": "push-in",
      "refs": [
       "devendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a pile of gold at a mine entrance, the slick man alone in the background clutching his gold chain"
     },
     {
      "narration": "गौरी सोने से भरी गाड़ी धकेलती हुई अंदर गई। गुफा हिल रही थी। छत से पत्थर गिर रहे थे। और भैरो की आँखें, सूरज की तरह धधक रही थीं।",

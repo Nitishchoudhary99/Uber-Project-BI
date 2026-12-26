@@ -12,31 +12,6 @@
     "ishaan"
    ]
   },
-  "7.7": {
-   "prompt": "Night in a living room, warm lamp. Close view from above over two pairs of hands: they hold one old colour wedding photograph; in the photograph a smiling bride in a red saree with Naina's face stands beside a bearded young groom in a cream sherwani. Behind the photograph, clearly visible, Naina looks at it with tears in her eyes",
-   "refs": [
-    "naina"
-   ]
-  },
-  "8.1": {
-   "prompt": "Night in a living room, one lamp. Exactly two people sit at opposite ends of a table and do not touch. Ishaan looks at Naina, hurt and silent. Naina looks down. Between them on the table lies flat one photograph of a bride in a red saree and a groom",
-   "refs": [
-    "ishaan",
-    "naina"
-   ]
-  },
-  "8.2": {
-   "prompt": "Night in a living room, one lamp. Exactly one person: Naina, tears on her cheeks, holds up an old childhood photograph with both hands. In the photograph two identical little twin girls of eight in the same frock stand hand in hand",
-   "refs": [
-    "naina"
-   ]
-  },
-  "8.6": {
-   "prompt": "Night in a dark room, cold light. Exactly one woman: Meera crouches in a corner on the floor, presses a phone to her ear with both hands and screams in fear, her hair in her face. Behind her a wooden door bursts open, splinters fly, light from outside, the dark shape of a man in the doorway",
-   "refs": [
-    "meera"
-   ]
-  },
   "9.3": {
    "prompt": "Prison visiting room, cold neon light, a thick glass wall with a telephone on each side. On the far side of the glass sits Kunal, thin, unshaven, dark circles under his frightened eyes, in a plain white prison kurta. On this side Ishaan in his denim jacket looks at him, sad and serious. Exactly two people",
    "refs": [
@@ -48,46 +23,6 @@
    "prompt": "Prison visiting room, cold neon light. Seen through a thick pane of glass, close: Kunal as a prisoner, thin, unshaven, dark circles under his eyes. He wears only a simple white cotton kurta, both sleeves white, no blazer, no jacket, no watch. With one hand he holds the receiver of the wall telephone to his ear and whispers, his eyes look sideways in fear. Exactly one person",
    "refs": [
     "kunal"
-   ]
-  },
-  "10.4": {
-   "prompt": "Evening in the lobby of a radio station. In front Sudha in her cotton saree hurries away towards us, frightened, tears in her eyes, one hand holds the end of her saree. Behind her Rajeev Rai in his black bandhgala stands still with folded hands behind his back and looks after her with a thin cold smile. A steel tiffin box lies on the floor. Exactly two people",
-   "refs": [
-    "maa",
-    "rai"
-   ]
-  },
-  "11.1": {
-   "prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp. Exactly two people. Far away at the glass wall Rajeev Rai in his black bandhgala stands with his back to us, hands behind his back, and looks at the city. In front, seen from behind over his shoulder, Ishaan in his denim jacket has just come in and stands still",
-   "refs": [
-    "rai",
-    "ishaan"
-   ]
-  },
-  "11.3": {
-   "prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp. Exactly two people. Rajeev Rai in his black bandhgala calmly pours whisky from a crystal bottle into a glass with ice and does not look up. On the other side of the desk Ishaan in his denim jacket stares at him, shocked and angry",
-   "refs": [
-    "rai",
-    "ishaan"
-   ]
-  },
-  "11.4": {
-   "prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp. Exactly two people. In front Ishaan in his denim jacket walks towards us to the door, his face tense, and has stopped. Behind him at the desk Rajeev Rai in his black bandhgala, a glass in his hand, speaks to his back with a cold look",
-   "refs": [
-    "ishaan",
-    "rai"
-   ]
-  },
-  "12.2": {
-   "prompt": "Night outside a lonely farmhouse, a high brick wall, moonlight. Exactly one person: Naina, her yellow dupatta tied around her waist, climbs over the top of the wall, one leg already over it, both hands on the bricks, determined and tense. Far behind the wall a house with one lit window",
-   "refs": [
-    "naina"
-   ]
-  },
-  "12.7": {
-   "prompt": "Night in an elegant room. Exactly one woman and her reflection in a tall mirror. Meera, seen from behind in her black leather jacket, winds a mustard yellow dupatta around her neck; in the mirror we see her face clearly, a slow triumphant cruel smile, red lipstick",
-   "refs": [
-    "meera"
    ]
   },
   "13.1": {
@@ -127,56 +62,6 @@
   },
   "13.7": {
    "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people. In front Naina in her yellow kurta sits on the floor, wrists and ankles tied with rope, just awake, dazed and frightened. In the dark corner behind her sits a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, chained by the wrists to the wall, and looks at her",
-   "refs": [
-    "naina"
-   ]
-  },
-  "14.1": {
-   "prompt": "Bright morning in a small kitchen, sunlight. Exactly two people sit at breakfast with parathas and tea and laugh together. On the left Ishaan laughs, but his eyes watch her carefully. On the right Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away",
-   "refs": [
-    "ishaan",
-    "meera"
-   ]
-  },
-  "14.4": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit on the floor side by side against the wall. a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, chained by the wrists, leans over and whispers. Naina in her yellow kurta, wrists tied with rope, listens with wide eyes",
-   "refs": [
-    "naina"
-   ]
-  },
-  "14.5": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Close portrait of exactly one person: a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, a chain around his wrist, tears in his tired eyes, bitter and hopeless, half his face in shadow",
-   "refs": []
-  },
-  "14.6": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Exactly one person: Naina in her yellow kurta sits on the floor, her wrists tied together with rope. Between her fingers she holds a curved piece of a broken red glass bangle and rubs it against the rope at her wrists, teeth clenched, sweat on her face, small scratches on her fingers",
-   "refs": [
-    "naina"
-   ]
-  },
-  "14.7": {
-   "prompt": "Evening in a living room, warm lamp. Exactly two people at a table. On the left Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she pushes a legal paper across the table with a sweet smile. On the right Ishaan holds a pen over the paper and looks straight into her eyes, calm",
-   "refs": [
-    "meera",
-    "ishaan"
-   ]
-  },
-  "15.1": {
-   "prompt": "Evening in a living room, warm lamp. Exactly two people. In front Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she walks away with the signed papers in her hand and smiles, pleased, without looking at them. Behind her at the table Ishaan sits with the pen in his hand and watches her go with a small knowing smile",
-   "refs": [
-    "meera",
-    "ishaan"
-   ]
-  },
-  "15.3": {
-   "prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp, broken glass on the floor. Exactly two people. Rajeev Rai in his black bandhgala stands very close to Meera and looks down at her, cold and threatening, not smiling. Meera in her black leather jacket leans back against the desk, for the first time afraid",
-   "refs": [
-    "rai",
-    "meera"
-   ]
-  },
-  "16.1": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people. Naina in her yellow kurta, cut rope on the floor beside her, scratched hands, kneels and opens the padlock on the chain with an old iron nail. a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, sits against the wall with chained wrists and looks at her with new hope",
    "refs": [
     "naina"
    ]
@@ -225,135 +110,16 @@
   }
  },
  "kali-gufa": {
-  "4.5": {
-   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. A village path in front of a big old stone house in the hills, morning mist between the deodar trees. Exactly three people. Gajendra walks away to the left and holds little Munni by the hand; Munni, a small girl half his size, turns her head back and looks with frightened eyes at Gauri, who stands on the right and stretches out one hand towards her. All faces clear and sharp",
-   "refs": [
-    "gajendra",
-    "munni",
-    "gauri"
-   ]
-  },
-  "7.2": {
-   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. A dusty mountain road at the edge of a small stone village, green deodar slopes, dust in the air behind a row of three black SUVs with their headlights off. Exactly one person in front: Devendra has just stepped out of the first black car, one hand still on its open door, in a white kurta and a black puffer jacket, a thick gold chain around his neck, a sly smile. His face clear and sharp",
-   "refs": [
-    "devendra"
-   ]
-  },
-  "8.1": {
-   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. Outside an old forest guard's wooden hut, deodar trees and pale morning mist behind. Exactly two people. Gauri on the left holds up a sheet of paper with a child's crayon drawing of a black stone with two golden eyes; Hari kaka on the right, his wooden staff in one hand, stares at the drawing in fear. Both faces clear and sharp",
-   "refs": [
-    "gauri",
-    "rehmat"
-   ]
-  },
-  "8.6": {
-   "prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. The mouth of a dark rock cave on a hillside, early morning. In front Hari kaka sits upright on a flat stone, stiff and motionless, his open eyes staring ahead, white frost on his eyebrows, stubble and cap, his face pale. Behind him, some steps away, four villagers in shawls stand in the daylight and look at him in shock. His face clear and sharp",
-   "refs": [
-    "rehmat"
-   ]
-  },
   "17.3": {
    "prompt": "First light of the morning over a small stone hill temple, a pale pink and gold sky, no moon, soft mist. Sharda, the ghost woman, rises in the air above the temple roof in a soft silver glow, her bare feet off the ground, long loose hair, broken iron chains falling from her two wrists. Below, a small crowd of villagers seen from behind looks up in silence. Her face clear and sharp, sad and gentle",
    "refs": [
     "sharda"
    ]
   },
-  "1.4": {
-   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a simple village classroom with wooden benches, a blackboard and a sunny window. In front Munni, 7, in her oversized green sweater pulls at the grey shawl of Gauri and looks up at her, whispering, frightened. Gauri bends down to her and listens. Three other village children sit on benches in the background",
-   "refs": [
-    "munni",
-    "gauri"
-   ]
-  },
   "3.2": {
    "prompt": "Night in a cave. View straight down on the still black water of a small pool that fills the whole picture. On the smooth water lies one reflection: the pale face of Sharda with long loose black hair and sad eyes, looking up, soft ripples around it. At the lower edge only the glow of a lantern on wet stones. Nobody else in the picture",
    "refs": [
     "sharda"
-   ]
-  },
-  "5.6": {
-   "prompt": "Complete darkness at the bottom of a deep rock pit, no sky, no moon, no houses. Dozens of tiny warm lights float in the dark like fireflies. In the middle one light is Chhotu, 6, a boy in an oversized red sweater, softly glowing; he turns his head and smiles gently, normal kind dark eyes",
-   "refs": [
-    "chhotu"
-   ]
-  },
-  "6.2": {
-   "prompt": "Night in front of a big cave mouth, all torches have gone out, blue smoke. In the cave mouth stand six small village children in woollen sweaters and frocks, softly glowing with warm golden light, calm faces, hand in hand. In front, seen from the side, the village head Gajendra Negi in his black cap falls on his knees before them in terror, not smiling",
-   "refs": [
-    "gajendra"
-   ]
-  },
-  "6.3": {
-   "prompt": "Before dawn on a village path, blue police light. Exactly three people in front. Gajendra Negi in his black cap and brown waistcoat, head bowed in shame, not smiling, his hands in handcuffs, is led away by two policemen in khaki. Villagers with lanterns watch in silence in the background",
-   "refs": [
-    "gajendra"
-   ]
-  },
-  "7.3": {
-   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. On a village square with stone houses. In front Devendra Negi in his black puffer jacket over a white kurta stands with folded hands and lowered eyes, humble. Around him villagers in woollen clothes listen",
-   "refs": [
-    "devendra"
-   ]
-  },
-  "7.4": {
-   "prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. On a village square with stone houses. Villagers in the background clap and laugh. In front exactly two people who do not clap: Gauri with a worried serious face, and beside her old Hari kaka in his khaki coat, both hands on his wooden staff, afraid",
-   "refs": [
-    "gauri",
-    "rehmat"
-   ]
-  },
-  "7.5": {
-   "prompt": "Evening in an empty village classroom, warm low light through the window. Munni, 7, in her green sweater sits alone at a wooden bench and draws in a notebook with crayons. On the page we see a big black stone figure with two yellow golden eyes. Behind her Gauri bends over her shoulder and looks at the drawing, uneasy",
-   "refs": [
-    "munni",
-    "gauri"
-   ]
-  },
-  "8.2": {
-   "prompt": "Morning inside a small wooden hut, soft daylight through one window. Exactly two people. Old Hari kaka holds a child's crayon drawing of a black stone with golden eyes, his face full of terror; his wooden staff has just fallen to the floor. Gauri looks at him, alarmed",
-   "refs": [
-    "rehmat",
-    "gauri"
-   ]
-  },
-  "8.4": {
-   "prompt": "Dim inside a small wooden hut, one small clay oil lamp on the floor. Exactly two people sit on the floor on both sides of the lamp. Old Hari kaka nods slowly, ashamed. Gauri leans forward and asks him in a low voice, tense",
-   "refs": [
-    "rehmat",
-    "gauri"
-   ]
-  },
-  "9.1": {
-   "prompt": "Grey early evening at the edge of a deodar forest. A funeral pyre of stacked logs with marigold garlands burns with high flames, no body visible. Villagers in shawls stand around it with bowed heads and weep. In front Gauri stands upright without tears, the fire reflected in her determined eyes",
-   "refs": [
-    "gauri"
-   ]
-  },
-  "9.4": {
-   "prompt": "Night at the edge of a deodar forest, mist. Exactly two people. On the left Chhotu, 6, in his oversized red sweater, only half visible, his light flickers and breaks up into sparks, his face worried, not smiling. On the right Gauri stretches out her hand to him, desperate, her fingers reach only light",
-   "refs": [
-    "chhotu",
-    "gauri"
-   ]
-  },
-  "11.3": {
-   "prompt": "Night on a village square, torches. In front Devendra Negi in his black puffer jacket over a white kurta points his finger at Gauri and shouts, his face full of false anger, not smiling. Gauri stands alone before him, shocked. Behind them an angry crowd with torches",
-   "refs": [
-    "devendra",
-    "gauri"
-   ]
-  },
-  "11.5": {
-   "prompt": "Night on a village square, torchlight from the side. Exactly two people. In front Munni, 7, in her green sweater has slowly turned her head and looks up with a cold, knowing, much too old smile. Behind her Devendra Negi in his black puffer jacket stares at her, pale with fear, not smiling",
-   "refs": [
-    "munni",
-    "devendra"
-   ]
-  },
-  "11.6": {
-   "prompt": "Night on a village road in the mist, headlights. Exactly one person: Devendra Negi in his black puffer jacket, pale and terrified, sweating, not smiling, tears open the door of his black car and looks back over his shoulder",
-   "refs": [
-    "devendra"
    ]
   },
   "15.5": {
@@ -391,18 +157,6 @@
    "prompt": "Inside a dim stone temple, a big old brass bell. Exactly one woman and her reflection. Gauri, seen from behind, stands before the bell. In the polished brass we see her face darkly reflected: her mouth is closed in a thin cruel smile, both eyes glow golden",
    "refs": [
     "gauri"
-   ]
-  },
-  "18.1": {
-   "prompt": "Dark moonless night on a forest path, many torches. In front Gauri walks ahead with a torch, determined. Behind her the whole village follows in a long line, men and women in woollen shawls, each carries a small tied cloth bundle; from some bundles gold bangles and coins shine",
-   "refs": [
-    "gauri"
-   ]
-  },
-  "18.2": {
-   "prompt": "Night at the mouth of a mine, torchlight. A high heap of cloth bundles, gold bangles, necklaces and coins lies on the ground, villagers stand around it. Apart from all, in front, Devendra Negi in his black puffer jacket clutches the thick gold chain on his neck with his fist, greedy and afraid, not smiling",
-   "refs": [
-    "devendra"
    ]
   },
   "19.5": {
@@ -460,65 +214,16 @@
     "devendra",
     "munni"
    ]
+  },
+  "9.3": {
+   "prompt": "Night at the edge of a misty deodar forest. Exactly two people. On the left the little ghost boy Chhotu, 6, in his red sweater, a faint glow around him, stands with both arms hanging down at his sides and looks up, frightened, tears in his eyes. On the right Gauri kneels on the path in front of him, at the height of his eyes, and listens, shocked; a lit lantern stands on the ground beside her",
+   "refs": [
+    "chhotu",
+    "gauri"
+   ]
   }
  },
  "aakhri-chitthi": {
-  "10.2": {
-   "prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. In front politician Mahendra in his white kurta with the orange scarf walks towards us, a cold face. Beside him Shanti in her pale yellow saree, frightened, her hands tied in front of her with a rope; one tall man in a dark jacket holds her by the arm. Exactly three people",
-   "refs": [
-    "mahendra",
-    "shanti"
-   ]
-  },
-  "10.3": {
-   "prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. Exactly two people face each other. On the left Meera in her khaki jacket and red muffler, brave, holds a bundle of old letters against her chest. On the right Mahendra in his white kurta with the orange scarf stretches out his hand for the letters, threatening",
-   "refs": [
-    "meera",
-    "mahendra"
-   ]
-  },
-  "10.4": {
-   "prompt": "Midnight on an old iron bridge, black sky, mist, hard light of a car headlight from the side. Close portrait of exactly one person: Mahendra in his white kurta with the orange scarf laughs with contempt, cold proud eyes, half of his face in shadow",
-   "refs": [
-    "mahendra"
-   ]
-  },
-  "10.7": {
-   "prompt": "Midnight on an old iron bridge in the mountains, black sky, light mist over the river, the headlights of a car behind. In front Meera in her khaki jacket and red muffler unties the rope from the hands of Shanti in her pale yellow saree, both in tears of relief. Behind them old Harish in his brown shawl, white bandages on both hands, runs towards them over the bridge. Exactly three people",
-   "refs": [
-    "meera",
-    "shanti",
-    "harish"
-   ]
-  },
-  "10.8": {
-   "prompt": "Night on an old iron bridge in the mountains, black sky full of stars, warm lamplight on their faces. Exactly three people hold each other in one close embrace: old Harish in his brown shawl, Shanti in her pale yellow saree, and Meera in her khaki jacket and red muffler between them; closed eyes, tears and happy smiles",
-   "refs": [
-    "harish",
-    "shanti",
-    "meera"
-   ]
-  },
-  "15.4": {
-   "prompt": "Grey morning on a rope bridge over a mountain river. Exactly three people. In front Meera in her khaki jacket and red muffler has sunk into the arms of her mother Kamla in the maroon kurta and grey shawl, her face at her mother's shoulder, both weep. A little behind them old Harish in his brown shawl stands with closed eyes, a tear on his cheek",
-   "refs": [
-    "meera",
-    "kamla",
-    "harish"
-   ]
-  },
-  "17.7": {
-   "prompt": "Night, a hard flash photo taken inside a burnt roofless stone mansion with black charred walls. Exactly one person: Shanti in her pale yellow saree sits on a wooden chair, a thick rope around her and the chair back, her hair loosened, without glasses, tired and frightened but proud, not smiling, she looks straight at us",
-   "refs": [
-    "shanti"
-   ]
-  },
-  "18.3": {
-   "prompt": "Night inside a moving jeep, black windows, warm light of the small cabin lamp from above. Exactly one person: Meera in her khaki jacket and red muffler has a thick old register open on her knees, her finger on the last page, and looks up, astonished",
-   "refs": [
-    "meera"
-   ]
-  },
   "19.2": {
    "prompt": "Night inside a burnt roofless stone mansion in a deodar forest, black sky, warm lantern light. Exactly one person: Meera in her khaki jacket and red muffler kneels and slowly lays a thick old brown register on the floor, her eyes secretly fixed on some broken old kitchen tiles beside it, tense",
    "refs": [
@@ -537,21 +242,6 @@
    "refs": [
     "vikram",
     "bhairav"
-   ]
-  },
-  "20.7": {
-   "prompt": "Golden sunset behind blue mountains, on an old iron bridge. Exactly four people stand close together arm in arm and smile happily: old Harish in his brown coat and grey cap, Shanti in her pale yellow saree with a thin gold chain, Kamla in her maroon kurta and grey shawl, and Meera in her khaki jacket and red muffler with a brown post bag over her shoulder. Warm light on their faces",
-   "refs": [
-    "harish",
-    "shanti",
-    "kamla",
-    "meera"
-   ]
-  },
-  "4.6": {
-   "prompt": "Night inside a small old mountain post office with wooden shelves. Exactly one person: Meera in her khaki jacket and red muffler holds a sealed old envelope in both hands in front of her chest and turns her head, startled, to the window. A strong white beam of car headlights falls through the window on her face from the side, dark hills outside, no city lights. Clean clear face, no shadow of a hand on it",
-   "refs": [
-    "meera"
    ]
   },
   "3.1": {
@@ -584,6 +274,13 @@
    "prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids lies in a white hospital bed under a blanket, tired, a faint brave smile, and hugs an old rag doll with one torn arm. Exactly one hand, screen completely sharp",
    "refs": [
     "gudiya"
+   ]
+  },
+  "17.6": {
+   "prompt": "Evening in the small courtyard of an old mountain house, a tulsi plant in a stone pot. Exactly two people. Kamla in her maroon kurta with the grey shawl kneels on the ground and presses a pair of old glasses with both hands against her heart, crying with closed eyes. Behind her stands old Harish with white beard, grey woollen cap and brown shawl and lays one hand on her shoulder",
+   "refs": [
+    "kamla",
+    "harish"
    ]
   }
  },
@@ -811,15 +508,61 @@
    "refs": [
     "ananya"
    ]
+  },
+  "12.3": {
+   "prompt": "Night on top of a fort wall, dry clear black sky, firelight behind. Exactly one person, close: Samar in his white suit stands frozen, his lips open, eyes wide and wet, the pistol in his right hand sinks down and trembles; the warm glow of the fire on his face. No rain, no palace hall",
+   "refs": [
+    "samar"
+   ]
+  },
+  "13.3": {
+   "prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window, no rain. Exactly two women. In the open doorway behind stands Tara with short hair and pearl earrings in a pastel saree with a pink blouse, leaning on the door frame with a cold, amused smile. In front, startled, Ananya in a red saree with a red blouse turns her head to her, a small glass vial in her hand",
+   "refs": [
+    "tara",
+    "ananya"
+   ]
+  },
+  "14.2": {
+   "prompt": "Night in a bedroom of a haveli, warm lamp light, dark window, no rain. Exactly one person, close: Kamini in her red silk saree with heavy diamond jewellery growls with rage at someone beside the camera, one hand clenched into a fist at her side, tears of anger in her eyes, the other arm not visible",
+   "refs": [
+    "kamini"
+   ]
+  },
+  "14.3": {
+   "prompt": "Night in the stone courtyard of a haveli, lanterns at the walls, dry ground, no rain. Exactly one person: Ananya runs towards us for her life, her red saree and long black hair fly behind her, her face full of fear, mouth open, out of breath, not smiling. Behind her the lit staircase she came down",
+   "refs": [
+    "ananya"
+   ]
+  },
+  "18.3": {
+   "prompt": "Night in the lamp-lit hall of a haveli, dark windows, no rain. Exactly two people. On the left Raghav in a white shirt pulls a long black veil off the head of the fleeing maid with one hand, stunned. On the right the maid, now without the veil: Tara with short black hair and pearl earrings in a black saree with a narrow gold border, caught, turns her head back to him with a crooked grin",
+   "refs": [
+    "raghu",
+    "tara"
+   ]
+  },
+  "20.5": {
+   "prompt": "Bright sunny morning, blue sky, in the open courtyard of a haveli with marigold garlands, dry, no rain at all. Exactly two grown-ups and one baby. Raghav in a cream kurta and Ananya in a red saree sit close together on a carved wooden swing; Ananya holds their newborn daughter wrapped in a soft pink cloth, both look down at her with endless love",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  },
+  "6.3": {
+   "prompt": "Night on the open rooftop of a haveli, black sky, no rain, the lake with palace lights far below. Exactly two people face each other. On the left Raghav in a black suit with a white shirt, calm and commanding, hands at his sides. On the right Kamini in her red silk sari, tense, lowers one pistol, her face loses its colour. Blue and red police light flickers on the marble railing behind them",
+   "refs": [
+    "raghu",
+    "kamini"
+   ]
+  },
+  "8.3": {
+   "prompt": "Night in the dusty record room of an old hospital, tall metal shelves full of tied bundles of yellowed files on both sides, one bare bulb hangs above. Exactly one person: Raghav in a white shirt stands at a small table under the bulb and reads an open old file, his brow furrowed, dust in the light",
+   "refs": [
+    "raghu"
+   ]
   }
  },
  "upar-wala-kamra": {
-  "9.4": {
-   "prompt": "Overcast afternoon in front of a small hill hut. Exactly one person: Meera, her long braid over her maroon shawl, holds two children's crayon drawings side by side and compares them; both show the same house with a woman with a long braid in the upper window. Her eyes are wide with shock, lips parted, not smiling",
-   "refs": [
-    "meera"
-   ]
-  },
   "1.3": {
    "prompt": "Vikram stands alone at a rain-streaked window and looks out at the fog with guilt in his face. On the window sill beside him stands a small wooden frame with a photograph of one smiling woman with a long braid. Cold grey daylight. Exactly one person in the room",
    "refs": [

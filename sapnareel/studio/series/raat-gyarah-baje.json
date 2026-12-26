@@ -600,10 +600,9 @@
     },
     {
      "narration": "तस्वीर के कोने पर तारीख़ छपी थी। तीन साल पहले की। उनकी अपनी शादी से भी एक साल पहले की। ईशान ने नैना की तरफ़ देखा। और नैना की आँखों में, जवाब से पहले, आँसू आ गए।",
-     "image_prompt": "Night at the door of a small warm flat, a lamp on the wall. Close to each other, Ishaan holds an old wedding photograph seen only from the back and looks up from it at Naina, hurt and full of questions; Naina in her mustard yellow kurta looks back at him, tears filling her kohl-lined eyes. Exactly two people",
+     "image_prompt": "Night in a living room, warm lamp. Close view from above over two pairs of hands: they hold one old colour wedding photograph; in the photograph a smiling bride in a red saree with Naina's face stands beside a bearded young groom in a cream sherwani. Behind the photograph, clearly visible, Naina looks at it with tears in her eyes",
      "camera": "push-in",
      "refs": [
-      "ishaan",
       "naina"
      ],
      "mood": "dar",
@@ -618,22 +617,23 @@
    "scenes": [
     {
      "narration": "तस्वीर मेज़ पर पड़ी थी, और दोनों के बीच की चुप्पी उससे भी भारी। ईशान ने कुछ नहीं पूछा। बस नैना को देखता रहा, जैसे पहली बार देख रहा हो।",
-     "image_prompt": "a man silently staring at his wife across a small kitchen table, a photograph between them",
+     "image_prompt": "Night in a living room, one lamp. Exactly two people sit at opposite ends of a table and do not touch. Ishaan looks at Naina, hurt and silent. Naina looks down. Between them on the table lies flat one photograph of a bride in a red saree and a groom",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "naina"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a man silently staring at his wife across a small kitchen table, a photograph between them"
     },
     {
      "narration": "नैना की आवाज़ काँपी। 'ये मैं नहीं हूँ, ईशान। ये मीरा है। मेरी जुड़वाँ बहन। हम एक ही दिन पैदा हुए थे, पर कभी एक जैसे नहीं थे।'",
-     "image_prompt": "a woman crying as she speaks, holding the photograph, warm lamp light",
+     "image_prompt": "Night in a living room, one lamp. Exactly one person: Naina, tears on her cheeks, holds up an old childhood photograph with both hands. In the photograph two identical little twin girls of eight in the same frock stand hand in hand",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "a woman crying as she speaks, holding the photograph, warm lamp light"
     },
     {
      "narration": "'मीरा ने घर के ख़िलाफ़ जाकर शादी की। एक रात बैग उठाया, और बारिश में चली गई। फिर कभी फ़ोन नहीं किया। पुलिस ने कहा, शायद विदेश भाग गई।'",
@@ -666,7 +666,7 @@
     },
     {
      "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' पीछे दरवाज़ा टूटने की आवाज़। एक चीख़। और फिर, सन्नाटा।",
-     "image_prompt": "A dark room with Meera, 29, Indian woman, identical twin of Naina, expressive kohl-lined eyes, long straight hair with a side parting, no bindi, red lipstick, black leather jacket over a maroon top, holding a phone, with a door visibly bursting open behind her. Avoid including text or unrelated elements. Make sure the door is visibly bursting open and appears to be in motion.",
+     "image_prompt": "Night in a dark room, cold light. Exactly one woman: Meera crouches in a corner on the floor, presses a phone to her ear with both hands and screams in fear, her hair in her face. Behind her a wooden door bursts open, splinters fly, light from outside, the dark shape of a man in the doorway",
      "camera": "push-in",
      "refs": [
       "meera"
@@ -799,13 +799,14 @@
     },
     {
      "narration": "राय मुस्कुराए, बहुत धीरे। 'सुधा जी। तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ ने कोई जवाब नहीं दिया। बस मुड़ीं, और लगभग भागती हुई बाहर चली गईं।",
-     "image_prompt": "an old mother walking away fast, a silver-haired man smiling behind her",
+     "image_prompt": "Evening in the lobby of a radio station. In front Sudha in her cotton saree hurries away towards us, frightened, tears in her eyes, one hand holds the end of her saree. Behind her Rajeev Rai in his black bandhgala stands still with folded hands behind his back and looks after her with a thin cold smile. A steel tiffin box lies on the floor. Exactly two people",
      "camera": "push-in",
      "refs": [
       "maa",
       "rai"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "an old mother walking away fast, a silver-haired man smiling behind her"
     },
     {
      "narration": "घर पर ईशान ने माँ के कंधे पकड़ लिए। 'माँ, कुणाल की आख़िरी चिट्ठी में इन्हीं का नाम था। कौन हैं ये? सच बताओ।'",
@@ -843,12 +844,13 @@
    "scenes": [
     {
      "narration": "राय टावर, बीसवीं मंज़िल। पूरा लखनऊ शीशे के पार चमक रहा था। और खिड़की के पास, पीठ किए, एक आदमी खड़ा था, जिसका ख़ून ईशान की रगों में दौड़ रहा था।",
-     "image_prompt": "a glass penthouse office at night over Lucknow, a silver-haired man at the window, the hero entering",
+     "image_prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp. Exactly two people. Far away at the glass wall Rajeev Rai in his black bandhgala stands with his back to us, hands behind his back, and looks at the city. In front, seen from behind over his shoulder, Ishaan in his denim jacket has just come in and stands still",
      "camera": "drone-in",
      "refs": [
       "rai",
       "ishaan"
-     ]
+     ],
+     "image_prompt_first": "a glass penthouse office at night over Lucknow, a silver-haired man at the window, the hero entering"
     },
     {
      "narration": "'आपको पता था कि मैं आपका बेटा हूँ?' राय मुड़े। मुस्कुराए। 'हमेशा से, बेटा। हर रात तुम्हारा शो सुनता था। इसीलिए तो स्टेशन ख़रीदा। अब ये शहर, सब तुम्हारा होगा।'",
@@ -861,7 +863,7 @@
     },
     {
      "narration": "'और कुणाल? उसे पैसे आपने दिए थे?' राय ने आराम से व्हिस्की डाली। बर्फ़ के टुकड़े खनके। 'कुणाल लालची था। मैंने बस उसकी लालच की क़ीमत लगाई।'",
-     "image_prompt": "A vertical Indian film scene showing a powerful man pouring whisky calmly while the hero stands tense. Ensure the older man is actively pouring whisky.",
+     "image_prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp. Exactly two people. Rajeev Rai in his black bandhgala calmly pours whisky from a crystal bottle into a glass with ice and does not look up. On the other side of the desk Ishaan in his denim jacket stares at him, shocked and angry",
      "camera": "push-in",
      "refs": [
       "rai",
@@ -872,13 +874,14 @@
     },
     {
      "narration": "ईशान बिना कुछ बोले दरवाज़े की तरफ़ मुड़ा। तभी पीछे से राय की आवाज़ आई, नरम, पर ज़हर में डूबी। 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
-     "image_prompt": "the hero stopping at the office door, looking back at his father",
+     "image_prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp. Exactly two people. In front Ishaan in his denim jacket walks towards us to the door, his face tense, and has stopped. Behind him at the desk Rajeev Rai in his black bandhgala, a glass in his hand, speaks to his back with a cold look",
      "camera": "push-in",
      "refs": [
       "ishaan",
       "rai"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "the hero stopping at the office door, looking back at his father"
     },
     {
      "narration": "लिफ़्ट नीचे उतर रही थी, जब ईशान के सिर में बिजली कौंधी। दर्द। और एक याद। उस रात की। हेडलाइटें। टूटता हुआ शीशा। नैना की चीख़।",
@@ -925,12 +928,13 @@
     },
     {
      "narration": "शहर के बाहर राय का पुराना फ़ार्महाउस। ऊँची दीवारें, दूर भौंकते कुत्ते। नैना ने दुपट्टा कमर में बाँधा, और दीवार फाँद गई।",
-     "image_prompt": "a woman climbing over a high wall into a dark farmhouse compound at night, dogs in the distance",
+     "image_prompt": "Night outside a lonely farmhouse, a high brick wall, moonlight. Exactly one person: Naina, her yellow dupatta tied around her waist, climbs over the top of the wall, one leg already over it, both hands on the bricks, determined and tense. Far behind the wall a house with one lit window",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman climbing over a high wall into a dark farmhouse compound at night, dogs in the distance"
     },
     {
      "narration": "अंदर एक कमरे से धीमा संगीत आ रहा था। नैना ने धीरे से दरवाज़ा धकेला। सोफ़े पर, लेदर जैकेट में, हाथ में वाइन का गिलास लिए, आराम से बैठी थी, मीरा।",
@@ -974,12 +978,13 @@
     },
     {
      "narration": "आख़िरी चीज़ जो नैना ने देखी, वो थी मीरा, शीशे के सामने, नैना का पीला दुपट्टा अपने गले में लपेटते हुए। 'आज से नैना मैं हूँ, दीदी। और तेरा ईशान भी।'",
-     "image_prompt": "a woman wrapping a yellow dupatta around her neck in front of a mirror, smiling, her twin unconscious behind",
+     "image_prompt": "Night in an elegant room. Exactly one woman and her reflection in a tall mirror. Meera, seen from behind in her black leather jacket, winds a mustard yellow dupatta around her neck; in the mirror we see her face clearly, a slow triumphant cruel smile, red lipstick",
      "camera": "push-in",
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman wrapping a yellow dupatta around her neck in front of a mirror, smiling, her twin unconscious behind"
     }
    ]
   },
@@ -1066,7 +1071,7 @@
    "scenes": [
     {
      "narration": "सुबह ईशान ने 'नैना' को नाश्ते पर बुलाया। पराठे, हँसी, पुरानी बातें। जैसे कल रात कुछ हुआ ही न हो। अच्छा रेडियो होस्ट, अच्छा एक्टर भी होता है।",
-     "image_prompt": "Morning sun in a small Indian kitchen, a breakfast table with parathas, curd and steaming tea. Ishaan laughs across the table, but his eyes watch closely; opposite sits Meera in a mustard yellow dupatta, smiling back. Exactly two people, daylight",
+     "image_prompt": "Bright morning in a small kitchen, sunlight. Exactly two people sit at breakfast with parathas and tea and laugh together. On the left Ishaan laughs, but his eyes watch her carefully. On the right Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away",
      "camera": "push-in",
      "refs": [
       "ishaan",
@@ -1093,23 +1098,25 @@
     },
     {
      "narration": "तहख़ाने में, ज़ंजीरों वाले आदमी ने नैना को फुसफुसाकर बताया। 'राय को गोमती किनारे की सारी ज़मीन चाहिए। तुम्हारा स्टेशन, पुराना पुल, पूरा किनारा। वहाँ सबसे बड़ा मॉल बनेगा।'",
-     "image_prompt": "a gaunt chained man whispering to a tied woman in a basement, a single bulb",
+     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit on the floor side by side against the wall. a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, chained by the wrists, leans over and whispers. Naina in her yellow kurta, wrists tied with rope, listens with wide eyes",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a gaunt chained man whispering to a tied woman in a basement, a single bulb"
     },
     {
      "narration": "'मैंने मना किया था, तो मुझे यहाँ डाल दिया। तीन साल। और मीरा? उसे लगता है, राय उसे रानी बनाएगा। वो नहीं जानती, राय किसी को रानी नहीं बनाता। सिर्फ़ मोहरा।'",
-     "image_prompt": "close-up of the gaunt man's haunted eyes in the basement",
+     "image_prompt": "Night in a bare brick cellar, one weak bulb. Close portrait of exactly one person: a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, a chain around his wrist, tears in his tired eyes, bitter and hopeless, half his face in shadow",
      "camera": "push-in",
      "refs": [],
-     "mood": "dukh"
+     "mood": "dukh",
+     "image_prompt_first": "close-up of the gaunt man's haunted eyes in the basement"
     },
     {
      "narration": "नैना ने ज़मीन पर पड़ी अपनी टूटी चूड़ी उठाई। काँच का एक तीखा किनारा। और अँधेरे में, रस्सी पर रगड़ना शुरू किया। धीरे। बहुत धीरे। उँगलियों से ख़ून बहता रहा।",
-     "image_prompt": "Inside a dark windowless basement, damp brick walls, one bare bulb, no street, no water. Close-up of the tied hands of Naina, yellow sleeves: between her fingers a sharp piece of a broken red glass bangle saws through a thick rope, a few drops of blood on her fingers; her determined face half in the dark behind",
+     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly one person: Naina in her yellow kurta sits on the floor, her wrists tied together with rope. Between her fingers she holds a curved piece of a broken red glass bangle and rubs it against the rope at her wrists, teeth clenched, sweat on her face, small scratches on her fingers",
      "camera": "push-in",
      "refs": [
       "naina"
@@ -1119,13 +1126,14 @@
     },
     {
      "narration": "उसी शाम 'नैना' ने मेज़ पर कागज़ रखे। आवाज़ में शहद। 'स्टेशन राय साहब को दे दो, ईशान। हम कहीं दूर चलें। सिर्फ़ हम दोनों।' ईशान ने उसकी आँखों में देखा, और पेन उठा लिया।",
-     "image_prompt": "a woman sliding documents across a table, the hero lifting a pen, tense",
+     "image_prompt": "Evening in a living room, warm lamp. Exactly two people at a table. On the left Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she pushes a legal paper across the table with a sweet smile. On the right Ishaan holds a pen over the paper and looks straight into her eyes, calm",
      "camera": "push-in",
      "refs": [
       "meera",
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman sliding documents across a table, the hero lifting a pen, tense"
     }
    ]
   },
@@ -1136,11 +1144,13 @@
    "scenes": [
     {
      "narration": "ईशान ने दस्तख़त किए। लंबा, घुमावदार। 'नैना' ने कागज़ उठाया, मुस्कुराई, और निकल गई। उसने दस्तख़त ग़ौर से नहीं देखे। वहाँ ईशान का नाम नहीं था। लिखा था, 'चाँदनी'।",
-     "image_prompt": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them",
+     "image_prompt": "Evening in a living room, warm lamp. Exactly two people. In front Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she walks away with the signed papers in her hand and smiles, pleased, without looking at them. Behind her at the table Ishaan sits with the pen in his hand and watches her go with a small knowing smile",
      "camera": "push-in",
      "refs": [
-      "meera"
-     ]
+      "meera",
+      "ishaan"
+     ],
+     "image_prompt_first": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them"
     },
     {
      "narration": "राय टावर। राय ने कागज़ खोले, दस्तख़त देखा, और व्हिस्की का गिलास दीवार पर दे मारा। काँच के टुकड़े मीरा के पैरों के पास आकर गिरे।",
@@ -1155,13 +1165,14 @@
     },
     {
      "narration": "राय ने धीरे से मीरा की तरफ़ देखा। 'उसे पता है।' फिर उसकी आवाज़ और धीमी हुई, और और ख़तरनाक। 'और तू, किसी काम की नहीं निकली।' मीरा पहली बार डरी।",
-     "image_prompt": "a silver-haired man glaring at a frightened woman in a leather jacket",
+     "image_prompt": "Inside a luxurious office on the twentieth floor at night, a glass wall with the lights of Lucknow far below, dark wood, one desk lamp, broken glass on the floor. Exactly two people. Rajeev Rai in his black bandhgala stands very close to Meera and looks down at her, cold and threatening, not smiling. Meera in her black leather jacket leans back against the desk, for the first time afraid",
      "camera": "push-in",
      "refs": [
       "rai",
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a silver-haired man glaring at a frightened woman in a leather jacket"
     },
     {
      "narration": "उस रात ईशान शो से लौटा। घर का दरवाज़ा खुला था। बत्ती बुझी। और फ़र्श पर माँ का चाय का कप, टूटा पड़ा था।",
@@ -1209,12 +1220,13 @@
    "scenes": [
     {
      "narration": "तहख़ाने में आख़िरी रेशा कटा। रस्सी गिरी। नैना के हाथ लहूलुहान थे, पर आज़ाद। उसने ज़ंजीरों वाले आदमी का ताला एक पुरानी कील से खोला। 'चलो। अभी नहीं, तो कभी नहीं।'",
-     "image_prompt": "a woman freeing a chained bearded man in a dark basement, rope falling",
+     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people. Naina in her yellow kurta, cut rope on the floor beside her, scratched hands, kneels and opens the padlock on the chain with an old iron nail. a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, sits against the wall with chained wrists and looks at her with new hope",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman freeing a chained bearded man in a dark basement, rope falling"
     },
     {
      "narration": "दोनों अँधेरे में भागे। पीछे कुत्ते, टॉर्चें, चिल्लाते आदमी। सामने गन्ने का खेत। नैना ने एक पल नहीं सोचा, और लंबे पत्तों के बीच कूद गई।",
