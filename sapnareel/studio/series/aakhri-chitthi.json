@@ -1006,13 +1006,14 @@
     },
     {
      "narration": "अगले कुछ हफ़्ते, मीरा हर गाँव गई। किसी को माँ की आख़िरी चिट्ठी मिली, किसी को बिछड़े भाई का पता। किसी को एक पुराना माफ़ीनामा।",
-     "image_prompt": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) on her bicycle delivering letters to different mountain homes, an old man crying with joy reading a letter, a woman hugging Meera",
+     "image_prompt": "Bright morning in a small Himalayan village, stone houses, snow peaks behind. On the left Meera, bare head with one long black braid, khaki postal jacket, red woollen scarf, a brown leather mail bag over her shoulder, smiles warmly with moist eyes at the man beside her. On the right an old Indian villager, white hair and white moustache, grey woollen shawl over a cream kurta, holds one open letter in both hands, reads it and weeps with joy. Her old postal bicycle leans against a low stone wall. Exactly two people, different clothes",
      "camera": "pan-right",
      "refs": [
       "meera"
      ],
      "mood": "pyaar",
-     "motion": "The young woman hands an old letter to a man at his door and he begins to cry and laugh as he reads it"
+     "motion": "The young woman hands an old letter to a man at his door and he begins to cry and laugh as he reads it",
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) on her bicycle delivering letters to different mountain homes, an old man crying with joy reading a letter, a woman hugging Meera"
     },
     {
      "narration": "पोस्टमास्टर काका ने भी हिम्मत दिखाई। अदालत में सच बोला। फिर मीरा के पैरों में गिरकर माफ़ी माँगी। मीरा ने उन्हें उठाकर गले लगा लिया।",
@@ -1026,8 +1027,10 @@
     },
     {
      "narration": "रानीखेत में नया डाकघर बना। दरवाज़े पर एक छोटी सी तख़्ती लगी। स्वर्गीय पोस्टमास्टर, दयाराम जी की याद में। जिन्होंने देर से ही सही, सच बोलने की हिम्मत दिखाई।",
-     "image_prompt": "a new small stone post office in a Himalayan town with a red post box, a small memorial plaque by the door, morning sun, flowers",
-     "camera": "push-in"
+     "image_prompt": "a new small stone post office in a Himalayan town with a red post box, a small memorial plaque by the door, morning sun, flowers. Handwritten in Hindi: \"स्वर्गीय पोस्टमास्टर दयाराम जी की याद में\"",
+     "camera": "push-in",
+     "image_prompt_first": "a new small stone post office in a Himalayan town with a red post box, a small memorial plaque by the door, morning sun, flowers",
+     "refs": []
     }
    ]
   },
@@ -1401,13 +1404,11 @@
     },
     {
      "narration": "उसने फ़ोन पर एक तस्वीर दिखाई। अस्पताल के बिस्तर पर सात साल की बच्ची, दो छोटी चोटियाँ, हाथ में टूटी हुई गुड़िया। ‘दिल्ली में ऑपरेशन होगा। बारह लाख। तीस दिन में।’",
-     "image_prompt": "a phone screen showing Gudiya (7, thin pale Indian girl, two small plaits, pink sweater, hospital wristband) lying in a hospital bed holding a broken cloth doll, a father's thick finger with a gold ring on the screen",
+     "image_prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids, in a light blue long-sleeved hospital gown closed at the neck, lies in a white hospital bed under a blanket up to her chest, pale and tired, open eyes, a faint brave smile. In her arm an old hand-sewn cloth doll in a red dress with one arm torn off. Exactly one hand, screen completely sharp",
      "camera": "zoom-in",
-     "refs": [
-      "gudiya"
-     ],
+     "refs": [],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "a phone screen showing Gudiya (7, thin pale Indian girl, two small plaits, pink sweater, hospital wristband) lying in a hospital bed holding a broken cloth doll, a father's thick finger with a gold ring on the screen"
     },
     {
      "narration": "‘वो रजिस्टर बताता है, पापा ने गाँवों का पैसा कहाँ छुपाया है। मुझे बस मेरी बेटी की जान जितना चाहिए। बाक़ी सब गाँव वालों को दे देना। क़सम से।’",

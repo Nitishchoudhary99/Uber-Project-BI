@@ -352,14 +352,15 @@
    "scenes": [
     {
      "narration": "अनन्या जेल पहुँची। सलाखों के पार रघु। उसने पूछा, सच बताओ, मुझसे शादी बदले के लिए की थी?",
-     "image_prompt": "a dim prison visiting room, the young woman facing the man through iron bars, both lit by a harsh single light, emotional confrontation",
+     "image_prompt": "A bare prison visiting room, grey walls, cold light. A row of black iron bars runs down the middle of the picture and parts two people who face each other, both seen from the side from the waist up. On the left, behind the bars, one man: Raghu in his white shirt, his hands around two bars. On the right, in front of the bars, one woman: Ananya in a red saree, looks him straight in the eye, hurt and serious, lips closed, tears in her eyes. Nobody else, exactly one man and one woman",
      "camera": "push-in",
      "refs": [
-      "ananya",
-      "raghu"
+      "raghu",
+      "ananya"
      ],
      "mood": "dukh",
-     "motion": "Through the iron bars the man slowly reaches his hand toward the woman's hand, both with tears in their eyes, harsh light flickering"
+     "motion": "Through the iron bars the man slowly reaches his hand toward the woman's hand, both with tears in their eyes, harsh light flickering",
+     "image_prompt_first": "a dim prison visiting room, the young woman facing the man through iron bars, both lit by a harsh single light, emotional confrontation"
     },
     {
      "narration": "रघु की आँखें भर आईं। बोला, हवेली में आया था बदले के लिए। पर उस मंडप में, तुम्हारे आँसू देखकर, मैं बदला भूल गया। हर फेरा सच था अनन्या।",
@@ -395,14 +396,15 @@
     },
     {
      "narration": "तभी पीछे से आवाज़ आई। बहुत होशियार हो गई है तू। अनन्या पलटी। कामिनी के हाथ में बंदूक थी।",
-     "image_prompt": "the cruel woman in a red saree pointing a pistol in a dark bedroom doorway, the young woman turning around in terror holding the diary",
+     "image_prompt": "Midnight in a dark bedroom of a haveli, one weak lamp. At the left Ananya in her red saree with a pink blouse has turned round from an open cupboard, frightened, an old diary held against her chest. At the right Kamini with her hair in a bun, dark red saree and white pearl necklace stands in the doorway, cold smile, a small pistol in her hand pointed to the floor. Exactly two people, dark windows",
      "camera": "push-in",
      "refs": [
-      "kamini",
-      "ananya"
+      "ananya",
+      "kamini"
      ],
      "mood": "dar",
-     "motion": "The woman in the red saree steps out of the dark doorway raising a pistol while the young woman slowly turns around in terror clutching the diary"
+     "motion": "The woman in the red saree steps out of the dark doorway raising a pistol while the young woman slowly turns around in terror clutching the diary",
+     "image_prompt_first": "the cruel woman in a red saree pointing a pistol in a dark bedroom doorway, the young woman turning around in terror holding the diary"
     }
    ]
   },
@@ -633,14 +635,14 @@
    "scenes": [
     {
      "narration": "हवेली का बड़ा हॉल। नौकर दीवारों से चिपके खड़े थे। और पहली बार, अनन्या की आवाज़ पूरे घर में गूँजी। 'मेरी माँ कहाँ हैं, पापा? सच बताइए!'",
-     "image_prompt": "a young woman confronting her old father in a grand hall, servants watching from the shadows",
+     "image_prompt": "The great hall of a haveli in the evening, lamps burning. Ananya in a red saree stands face to face with her father Vikram in a cream kurta and shouts at him in pain, eyes full of tears, one hand stretched out, no smile. Vikram looks down, ashamed. A few servants stand far back against the wall",
      "camera": "push-in",
      "refs": [
       "ananya",
       "vikram"
      ],
      "mood": "gussa",
-     "qc_ok": true
+     "image_prompt_first": "a young woman confronting her old father in a grand hall, servants watching from the shadows"
     },
     {
      "narration": "विक्रम कुर्सी पर बैठ गए। पीछे दीवार पर सावित्री की पुरानी तस्वीर टँगी थी। धीरे से बोले, 'कुछ सच ऐसे होते हैं बेटा, जो जान लो, तो फिर कभी नींद नहीं आती।'",
@@ -1490,12 +1492,13 @@
    "scenes": [
     {
      "narration": "समर ज़िंदा था। झील वाली गाड़ी में तारा का भेजा हुआ आदमी था, जो उसे मारने आया था। उस रात समर बच निकला, और तब से छुपकर, एक-एक सबूत जोड़ता रहा।",
-     "image_prompt": "a man walking forward in a ruined palace hall, a file of evidence in his hand, torches",
+     "image_prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no rain, no daylight, behind the open archway only darkness. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, walks slowly towards us with a brown paper file full of documents in his hand, his face serious and hurt",
      "camera": "push-in",
      "refs": [
       "samar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a man walking forward in a ruined palace hall, a file of evidence in his hand, torches"
     },
     {
      "narration": "उसने कामिनी के सामने एक पुराना बैंक का कागज़ रखा। 'पापा ने पैसे भेजे थे, माँ। हर महीने। पर बीच में तारा के बाप ने सब खा लिया।'",

@@ -1,45 +1,4 @@
 {
- "aakhri-chitthi": {
-  "11.6": {
-   "prompt": "Bright morning in a small Himalayan village, stone houses, snow peaks behind. On the left Meera, bare head with one long black braid, khaki postal jacket, red woollen scarf, a brown leather mail bag over her shoulder, smiles warmly with moist eyes at the man beside her. On the right an old Indian villager, white hair and white moustache, grey woollen shawl over a cream kurta, holds one open letter in both hands, reads it and weeps with joy. Her old postal bicycle leans against a low stone wall. Exactly two people, different clothes",
-   "refs": [
-    "meera"
-   ]
-  },
-  "16.3": {
-   "prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids, in a light blue long-sleeved hospital gown closed at the neck, lies in a white hospital bed under a blanket up to her chest, pale and tired, open eyes, a faint brave smile. In her arm an old hand-sewn cloth doll in a red dress with one arm torn off. Exactly one hand, screen completely sharp",
-   "refs": []
-  }
- },
- "malkin": {
-  "5.1": {
-   "prompt": "A bare prison visiting room, grey walls, cold light. A row of black iron bars runs down the middle of the picture and parts two people who face each other, both seen from the side from the waist up. On the left, behind the bars, one man: Raghu in his white shirt, his hands around two bars. On the right, in front of the bars, one woman: Ananya in a red saree, looks him straight in the eye, hurt and serious, lips closed, tears in her eyes. Nobody else, exactly one man and one woman",
-   "refs": [
-    "raghu",
-    "ananya"
-   ]
-  },
-  "5.6": {
-   "prompt": "Midnight in a dark bedroom of a haveli, one weak lamp. At the left Ananya in her red saree with a pink blouse has turned round from an open cupboard, frightened, an old diary held against her chest. At the right Kamini with her hair in a bun, dark red saree and white pearl necklace stands in the doorway, cold smile, a small pistol in her hand pointed to the floor. Exactly two people, dark windows",
-   "refs": [
-    "ananya",
-    "kamini"
-   ]
-  },
-  "9.1": {
-   "prompt": "The great hall of a haveli in the evening, lamps burning. Ananya in a red saree stands face to face with her father Vikram in a cream kurta and shouts at him in pain, eyes full of tears, one hand stretched out, no smile. Vikram looks down, ashamed. A few servants stand far back against the wall",
-   "refs": [
-    "ananya",
-    "vikram"
-   ]
-  },
-  "20.1": {
-   "prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no rain, no daylight, behind the open archway only darkness. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, walks slowly towards us with a brown paper file full of documents in his hand, his face serious and hurt",
-   "refs": [
-    "samar"
-   ]
-  }
- },
  "upar-wala-kamra": {
   "3.1": {
    "prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, her long black hair in exactly one loose braid over her left shoulder, maroon shawl over a cream kurta, one hand on the door frame, her eyes wet, a small trembling smile of longing, black darkness behind her",
