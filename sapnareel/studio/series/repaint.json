@@ -548,6 +548,12 @@
   "2.8": {
    "prompt": "Warm lamp light at night. Very close view of the lower half of an old diary page, yellowed paper with rows of faded blue handwriting too small to read. Under the last row three short words are written by hand in bright red ink, underlined once. The tip of a young woman's finger rests on the paper just beside the red words. No stains, no drops, paper and finger completely sharp",
    "refs": []
+  },
+  "16.3": {
+   "prompt": "Very close view: one man's hand with a gold ring holds a mobile phone upright, its bright screen fills the picture. On the screen a seven year old Indian girl with two small braids lies in a white hospital bed under a blanket, tired, a faint brave smile, and hugs an old rag doll with one torn arm. Exactly one hand, screen completely sharp",
+   "refs": [
+    "gudiya"
+   ]
   }
  },
  "malkin": {
@@ -729,6 +735,33 @@
     "samar",
     "raghu"
    ]
+  },
+  "3.1": {
+   "prompt": "Morning in an old Udaipur market street. Ananya in a plain red saree hides behind a stone pillar at the left and watches with worry. Further down the street Raghu in his white shirt and black trousers walks away, seen from behind, the only man in white. A few other people far in the background. No rain",
+   "refs": [
+    "ananya",
+    "raghu"
+   ]
+  },
+  "3.2": {
+   "prompt": "Bright marble lobby of a five star hotel. Raghu in a plain white shirt walks in quietly, looking straight ahead. One doorman in a red uniform and turban stands beside the glass door and bows his head slightly, both arms at his sides. A hotel manager in a black suit hurries towards Raghu with folded hands. Exactly three people",
+   "refs": [
+    "raghu"
+   ]
+  },
+  "5.1": {
+   "prompt": "A bare prison visiting room, grey walls, cold light. Raghu in his white shirt stands behind black iron bars. Ananya in a red saree stands in front of the bars, looks him straight in the eye, hurt and serious, lips closed, tears in her eyes, no smile. Exactly two people",
+   "refs": [
+    "ananya",
+    "raghu"
+   ]
+  },
+  "5.6": {
+   "prompt": "Midnight in a dark bedroom of a haveli, one weak lamp. At the left Ananya in her red saree with a pink blouse has turned round from an open cupboard, frightened, an old diary held against her chest. At the right Kamini with her hair in a bun, dark red saree and white pearl necklace stands in the doorway, cold smile, a small pistol in her hand pointed to the floor. Exactly two people, dark windows",
+   "refs": [
+    "ananya",
+    "kamini"
+   ]
   }
  },
  "upar-wala-kamra": {
@@ -760,6 +793,19 @@
     "kamla",
     "meera",
     "vikram"
+   ]
+  },
+  "6.2": {
+   "prompt": "The attic room in the grey light before dawn. Vikram and Meera sit facing each other on the wooden floor. Vikram holds both of Meera's hands in his hands, his head bowed, asking for forgiveness; Meera looks at him with wet eyes, her long hair in one braid, maroon shawl over a cream kurta. Nobody touches a face. Exactly two people",
+   "refs": [
+    "vikram",
+    "meera"
+   ]
+  },
+  "6.6": {
+   "prompt": "Soft morning sun on the wooden verandah of an old hill house. Meera sits on a low wooden chair, her long hair in exactly one loose braid, maroon shawl over a cream kurta. A child's small yellow knitted cardigan with brown buttons lies in her lap, both her hands rest on it. A quiet, peaceful, slightly sad smile, dry eyes, looking at the hills. Exactly one person",
+   "refs": [
+    "meera"
    ]
   }
  },
