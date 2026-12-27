@@ -1268,23 +1268,29 @@
    "scenes": [
     {
      "narration": "जोधपुर का एक टूटा-फूटा महल। चमगादड़, जाले, और एक टूटी खिड़की पर खड़ी कामिनी। न पैसा, न लोग, न नाम। बस एक चीज़ बची थी। नफ़रत।",
-     "image_prompt": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
+     "image_prompt": "Dusk in a ruined empty palace room in Jodhpur, broken plaster, cobwebs in the corners, dust and rubble on the floor. Exactly one person, large in the picture, seen from the waist up: Kamini, 45, sharp eyebrows, grey strands in her untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red blouse with long sleeves, no necklace, no earrings, no bracelets. She stands at a broken wooden window, one hand on the frame, and stares out with cold burning hate. Clear blue evening light from the window falls on her face, everything sharp. Bare walls, no animals, no lamps",
      "camera": "drone-in",
      "refs": [
       "kamini"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
+     "looks": {
+      "kamini": "Kamini, 45, sharp eyebrows, grey strands in her loosely tied untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red cotton blouse with long sleeves, no jewellery at all"
+     }
     },
     {
      "narration": "उसने पुराना फ़ोन घुमाया। 'विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी, मैं हूँ।'",
-     "image_prompt": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
+     "image_prompt": "Night in the same ruined empty palace room in Jodhpur, broken plaster, cobwebs, dust. One single candle on an old scratched wooden table is the only light. Exactly one person, large in the picture, seen from the chest up: Kamini, 45, sharp eyebrows, grey strands in her untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red blouse with long sleeves, no necklace, no earrings, no bracelets. She holds the heavy black receiver of an old telephone to her ear, its curly cord hangs down out of the picture; the telephone itself is not in the picture. She speaks with a thin cruel smile, her eyes hard. Her face is clearly lit by the candle, everything sharp",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
      "mood": "dar",
-     "qc_ok": true
+     "image_prompt_first": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
+     "looks": {
+      "kamini": "Kamini, 45, sharp eyebrows, grey strands in her loosely tied untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red cotton blouse with long sleeves, no jewellery at all"
+     }
     },
     {
      "narration": "उधर उदयपुर में अनन्या रिपोर्ट हाथ में लिए खड़ी थी। आँखों से आँसू, होंठों पर हँसी। 'राघव, तुम पापा बनने वाले हो।' राघव ने उसे गोद में उठा लिया।",
