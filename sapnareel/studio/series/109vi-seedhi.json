@@ -378,11 +378,10 @@
     },
     {
      "narration": "नाइट विज़न की एक क्लिप पर रिया ने वीडियो रोका। कबीर सीढ़ियों पर बैठा था, और ठीक उसके पीछे, लाल जोड़े में, कोई खड़ा था।",
-     "image_prompt": "Green tinted night vision video of old stone steps at night, sharp and clear. Exactly two people. In front Kabir with full beard and glasses in his maroon shirt sits on a step and looks down at his hands, he has noticed nothing. Four steps above him stands a woman in a torn red Rajasthani bridal lehenga and long red odhni, her head bowed low, long wet black hair hangs forward like a curtain and covers her whole face down to the chest, no part of the face can be seen",
+     "image_prompt": "Night vision video look, green tint. Kabir with beard and glasses sits on the stone steps of a stepwell and looks into the camera without knowing anything. Two steps above and behind him stands a bride in a red bridal dress, a long red veil with gold edge drawn completely over her head and face down to her chest, her face not visible, her hands hanging down with bangles. Exactly two people",
      "camera": "zoom-in",
      "refs": [
-      "kabir",
-      "rukmini"
+      "kabir"
      ],
      "motion": "The bride behind him slowly tilts her head",
      "image_prompt_first": "Grainy green night-vision frame: Kabir sitting on stepwell stairs, and right behind him the ghost bride standing, her face hidden by hair"
@@ -415,17 +414,18 @@
     },
     {
      "narration": "उसने धीरे से दरवाज़ा खोला। फ़र्श पर गीले पैरों के निशान थे — छोटे, नंगे पैर — जो सीधे कबीर के कमरे तक जा रहे थे।",
-     "image_prompt": "A long dark corridor of an old rest house, small wet bare footprints on the stone floor leading to a closed door, phone light, shining puddles",
+     "image_prompt": "Night, an old Indian guest house, looking down at an angle on a floor of dry, smooth, dark grey stone in front of a closed old wooden door. Four small wet prints of a woman's bare feet, left, right, left, right, one after the other in a line towards the door, well apart from each other. Each print is flat and thin like a stamp made with water: one round heel, a narrow arch, a ball and five small toes, all toes point to the door. A weak yellow light falls through the gap under the door. No person, no puddle, no phone",
      "camera": "pan-left",
      "fx": [
       "fog"
      ],
      "motion": "Water drips; the footprints glisten as the light moves along them",
-     "qc_ok": true
+     "image_prompt_first": "A long dark corridor of an old rest house, small wet bare footprints on the stone floor leading to a closed door, phone light, shining puddles",
+     "refs": []
     },
     {
      "narration": "उसने आरव को जगाया। दोनों ने कबीर का दरवाज़ा खटखटाया। कोई जवाब नहीं। दरवाज़ा अंदर से बंद था।",
-     "image_prompt": "Aarav and Riya at an old wooden door at night, Aarav pounding on it, Riya holding a lantern, tense faces",
+     "image_prompt": "Night in the corridor of an old guest house. Aarav in his black hooded sweatshirt knocks with one fist on a closed old wooden door, his other arm hangs at his side. Riya in her olive jacket stands close behind him, holds up her phone as a light, frightened. Exactly two people, each with two arms",
      "camera": "zoom-in",
      "refs": [
       "aarav",
@@ -434,7 +434,7 @@
      "fx": [
       "flicker"
      ],
-     "qc_ok": true
+     "image_prompt_first": "Aarav and Riya at an old wooden door at night, Aarav pounding on it, Riya holding a lantern, tense faces"
     },
     {
      "narration": "आरव ने कंधे से धक्का मारकर दरवाज़ा तोड़ा। कमरा ख़ाली था। बिस्तर गीला था, और खिड़की खुली थी — बावड़ी की ओर।",
@@ -848,14 +848,13 @@
     },
     {
      "narration": "फ़ोन की स्क्रीन पर एक चेहरा लेंस से चिपक गया था। सफ़ेद, फूला हुआ, बालों से ढका। फिर स्क्रीन काली हो गई।",
-     "image_prompt": "A phone screen showing a pale ghostly woman's face covered with floating black hair pressed against an underwater lens, green murk",
+     "image_prompt": "A mobile phone held in two hands in daylight, seen close. Its screen shows a live underwater picture: a swollen white dead woman's face pressed flat against the lens, filling the whole screen, black hair floating over it, one open eye. Dark green water around the face. The phone's screen is sharp and bright",
      "camera": "zoom-in",
-     "refs": [
-      "rukmini"
-     ],
+     "refs": [],
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "A phone screen showing a pale ghostly woman's face covered with floating black hair pressed against an underwater lens, green murk"
     }
    ]
   },
