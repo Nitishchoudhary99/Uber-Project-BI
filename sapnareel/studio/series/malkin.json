@@ -1155,7 +1155,7 @@
    "scenes": [
     {
      "narration": "मुंबई, सिंघानिया टावर, पचपनवीं मंज़िल। शीशे का बोर्ड रूम। बारह लोग। सबसे ऊपर तारा। बगल में कामिनी। और एक कुर्सी ख़ाली। चेयरमैन की।",
-     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. A long table with men in dark suits on both sides. At the head stands one big empty leather chair. To the left of it sits Tara with short hair in a pastel saree, sure of victory; to the right of it Kamini in a red silk saree with heavy diamonds. Exactly two women",
+     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. At the head of a long dark table stands one big empty leather chair in the middle. Exactly two women, large, both faces turned to us. On the left of the chair sits Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, sure of victory, a small cold smile. On the right of the chair sits Kamini, 45, sharp arched eyebrows, dark red lips, black hair in a tight bun, red silk saree, heavy diamond necklace, proud. Along both sides of the table in front the dark backs of men in suits",
      "camera": "drone-in",
      "refs": [
       "tara",
@@ -1165,7 +1165,7 @@
     },
     {
      "narration": "तारा खड़ी हुई। 'राघव ज़ख़्मी है। और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी? वोट कीजिए।'",
-     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Tara with short hair in a pastel saree has risen at the long table, leans on it with both hands and speaks with cold contempt. Men in dark suits sit on both sides and look up at her. Exactly one woman",
+     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly one woman, large, her face turned to us: Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse. She has risen at the head of a long dark table, leans on it with both hands and speaks with cold contempt. On both sides sit men in dark suits and look up at her",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -1174,14 +1174,17 @@
     },
     {
      "narration": "तभी दरवाज़ा खुला। काला सूट, कंधे पर पट्टी, पर चाल वही। राघव सिंघानिया। और उसके साथ, राजसी साड़ी में, अनन्या। पूरे कमरे में सन्नाटा छा गया।",
-     "image_prompt": "A modern boardroom of a Mumbai office tower, plain wooden inner wall with an open double door, a bright office corridor behind it. Through the door walk Raghav in a black suit, a white bandage over his left shoulder and his left arm in a white sling, calm and dangerous, and at his side Ananya in a royal red saree, head high; in front, seen from behind, men in dark suits at a long table turn round to them. Exactly one woman in the picture",
+     "image_prompt": "A modern board room of an office tower, a wooden wall with an open double door, a bright corridor behind it. Exactly two people walk in through the door side by side, large, from the waist up, faces turned to us. On the left Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, the edge of a thick white gauze bandage on his left shoulder shows inside the open collar of his shirt, calm and dangerous, one hand in the pocket of his trousers, the other arm hangs down. On the right Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse with a gold border, head high, proud, both her arms hang down relaxed at her sides",
      "camera": "push-in",
      "refs": [
       "raghu",
       "ananya"
      ],
      "mood": "gussa",
-     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree"
+     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree",
+     "looks": {
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
+     }
     },
     {
      "narration": "अनन्या ने एक पेन-ड्राइव लगाई। स्क्रीन पर समर का चेहरा आया। मरने से एक रात पहले रिकॉर्ड किया हुआ। और उसकी ज़ुबानी, तारा और कामिनी की पूरी साज़िश।",
@@ -1197,25 +1200,31 @@
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
-     "image_prompt": "A modern glass board room high above Mumbai at night. In the middle Tara in a pastel saree has fallen on her knees, hands folded, weeping and begging. Raghav in a black suit, one arm in a white sling, stands in front of her and looks away, hurt. Behind them two policemen in khaki and board members in dark suits stand by the table",
+     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly two people, large in the picture. In front Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, kneels on the floor, her folded hands lifted, her face toward us, twisted with crying, brows drawn up, the corners of her mouth pulled down, eyes red, cheeks wet. Behind her stands Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, his arms hang down, he has turned his face away from her, hurt",
      "camera": "push-in",
      "refs": [
       "tara",
       "raghu"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom"
+     "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
+     "looks": {
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar"
+     }
     },
     {
      "narration": "राघव ने नज़रें फेर लीं। आँखें गीली थीं, पर आवाज़ पत्थर। 'सौगंध तूने तोड़ी थी, तारा। उस दिन, जब पापा के गिलास तक ज़हर पहुँचाया।'",
-     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows. In front, close, Raghav in a black suit with an open white shirt and a white arm sling turns his face away, wet eyes, a face like stone. Behind him two policemen in khaki lead away Tara with short hair in a pastel saree, she looks back at him, crying. Exactly four people",
+     "image_prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly three people. In front on the left, large, from the chest up, Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt; he has turned his back on the others, tears stand in his eyes, his jaw is hard as stone. Behind him on the right a policeman in a khaki uniform and cap holds Tara by the arm: Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, weeps bitterly, her mouth open in a sob, her face wet with tears, and stretches one hand toward Raghav",
      "camera": "push-in",
      "refs": [
       "raghu",
       "tara"
      ],
      "mood": "dukh",
-     "image_prompt_first": "the hero turning away from his sister, tears in his eyes, police leading her away"
+     "image_prompt_first": "the hero turning away from his sister, tears in his eyes, police leading her away",
+     "looks": {
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
+     }
     },
     {
      "narration": "पुलिस कामिनी की तरफ़ मुड़ी। कुर्सी ख़ाली थी। पचपनवीं मंज़िल की खिड़की खुली थी, और पर्दे हवा में फड़फड़ा रहे थे। नीचे सड़क पर, कोई नहीं था।",

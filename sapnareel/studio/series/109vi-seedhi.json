@@ -173,12 +173,12 @@
     },
     {
      "narration": "रिया, उनकी कैमरा-वुमन, ने मना किया। पर अगली सुबह तीनों एक पुरानी जीप में थार के रेगिस्तान की ओर निकल पड़े।",
-     "image_prompt": "Morning in the Thar desert, golden sand dunes. An open old white jeep without roof and without doors drives along an empty road, seen from the side. Exactly three people sit in it one behind the other. In front at the only steering wheel Aarav, 28, short messy black hair, light stubble, black hooded sweatshirt, drives and looks ahead. Next to him Riya, 25, wavy shoulder-length hair blown by the wind, olive-green jacket, arms folded, looks worried. On the back seat Kabir, 27, full black beard, black-framed glasses, maroon shirt, holds a big video camera on his lap with both hands. Plain white jeep, no letters",
+     "image_prompt": "Morning in the Thar desert, golden sand dunes, blue sky. An old white jeep stands seen from the front. Exactly three people sit in it, all faces turned to us, large and sharp. In front at the steering wheel Aarav, short messy black hair, light stubble, black hooded sweatshirt. Next to him Riya, wavy shoulder-length dark hair, olive-green field jacket over a white T-shirt, arms folded, worried. Between them on the back seat Kabir, black hair, full black beard, thick black-framed glasses, maroon flannel shirt, grinning",
      "camera": "pan-left",
      "refs": [
+      "kabir",
       "aarav",
-      "riya",
-      "kabir"
+      "riya"
      ],
      "fx": [
       "dust"
@@ -225,7 +225,7 @@
     },
     {
      "narration": "तभी पीछे से एक काँपती आवाज़ आई। 'सूरज ढलने के बाद बावड़ी मत जाना।' मुड़कर देखा, तो एक बहुत बूढ़ी औरत खड़ी थी — केसर दादी।",
-     "image_prompt": "Dusk at the edge of a desert village, last orange light on the horizon, a few mud houses far behind. Exactly one person, seen from the waist up: Dadi Kesar, 78, a very old village woman with a deeply wrinkled dark face, a small silver nose pin, a faded white odhni over her grey hair, silver bangles. One of her eyes is dull and pale grey like the eye of a blind old woman, both eyes lie deep and natural in her face. She holds one lantern with a small flame behind its glass at shoulder height, its warm light falls on her face, and she raises her other open hand in warning",
+     "image_prompt": "Dusk at the edge of a desert village, last orange light on the horizon, a few mud houses far behind. Exactly one person, seen from the waist up, large in the picture, her face turned to us: Dadi Kesar, 78, the same face as in the reference photo, deeply wrinkled dark face, a small round silver nose ring, faded white odhni over her grey hair, thick silver bangles. One of her eyes is cloudy white and blind, the other eye is dark brown and sharp. She holds an old lit lantern before her chest, both hands together around its bottom, the light shines up on her face. She looks at us with a grave warning",
      "camera": "pan-right",
      "refs": [
       "kesar"

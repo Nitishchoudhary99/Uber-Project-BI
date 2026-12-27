@@ -628,12 +628,14 @@
     },
     {
      "narration": "नानाजी ने लिखा था, इंस्पेक्टर साहब, आग वाली रात मैंने महेंद्र रावत को कोठी के पीछे से भागते देखा था। उसके हाथ में मिट्टी के तेल का डिब्बा था। मैं गवाही दूँगा।",
-     "image_prompt": "flashback 1987 at night: a young man running from behind a burning wooden mansion carrying a kerosene can, seen from far away through deodar trees, faded film colours",
+     "image_prompt": "Night in 1987, faded old film colours. Exactly one person, large in the front, seen from the front, his face and chest toward us: a young Indian man of 25 with a black moustache and a dark jacket runs on a forest path straight toward the camera, breathless, his eyes wide with fear, one old metal oil can in his hand. Far behind his back a big old wooden mansion stands in flames between tall deodar trees, orange firelight and smoke, the path behind him empty",
      "camera": "push-in",
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "image_prompt_first": "flashback 1987 at night: a young man running from behind a burning wooden mansion carrying a kerosene can, seen from far away through deodar trees, faded film colours",
+     "refs": []
     },
     {
      "narration": "पर ये चिट्ठी कभी थाने नहीं पहुँची। डायरी के आख़िरी पन्ने पर नानाजी ने लिखा था, उन्होंने मेरी बेटी को उठा लेने की धमकी दी। मैं डर गया।",
@@ -1145,14 +1147,14 @@
     },
     {
      "narration": "मीरा चिट्ठी लेकर पुल पर पहुँची। वहाँ हरीश और शांति, हाथों में हाथ डाले, सूरज ढलते देख रहे थे।",
-     "image_prompt": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) and Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) sitting on a bench on the old iron bridge at golden sunset holding hands, Meera (26, long black braid, khaki postal jacket, red woollen scarf) walking toward them with a letter",
+     "image_prompt": "Golden sunset on an old iron bridge over a mountain river, iron girders on both sides. Exactly two old people stand close side by side at the iron railing, large, from the waist up, holding hands, their faces turned to us in the warm light, quietly happy. On the left Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl, dark trousers. On the right Shanti, 60, silver hair in a neat round bun, thin round reading glasses, pale yellow cotton saree, cream woollen shawl",
      "camera": "push-in",
      "refs": [
       "harish",
-      "shanti",
-      "meera"
+      "shanti"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) and Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) sitting on a bench on the old iron bridge at golden sunset holding hands, Meera (26, long black braid, khaki postal jacket, red woollen scarf) walking toward them with a letter"
     },
     {
      "narration": "मीरा ने चिट्ठी उन्हें पढ़ने दी। शांति जी ने आसमान की ओर देखा, और धीरे से कहा, माफ़ किया, दयाराम भैया। तुमने मेरी बेटी को बचाया था।",
@@ -1167,14 +1169,14 @@
     },
     {
      "narration": "हरीश ने मीरा के सिर पर हाथ रखा। बोले, अब ये डाक का थैला तेरा है। इस पहाड़ में बहुत सी चिट्ठियाँ अब भी किसी का इंतज़ार कर रही हैं।",
-     "image_prompt": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) placing his hand on Meera (26, long black braid, khaki postal jacket, red woollen scarf)'s head in blessing on the bridge at sunset, Shanti smiling beside them",
+     "image_prompt": "Golden sunset on an old iron bridge over a mountain river, snow peaks behind. Exactly two people, large, from the waist up. On the left Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl, dark trousers, lays one hand on the head of the young woman in blessing and smiles. On the right Meera, 26, one single long black braid over her shoulder, khaki jacket, red woollen scarf, an old canvas mail bag over her shoulder, smiles with wet eyes, her face turned to us",
      "camera": "push-in",
      "refs": [
       "harish",
-      "meera",
-      "shanti"
+      "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) placing his hand on Meera (26, long black braid, khaki postal jacket, red woollen scarf)'s head in blessing on the bridge at sunset, Shanti smiling beside them"
     },
     {
      "narration": "अगली सुबह, कोहरे में, मीरा फिर अपनी साइकिल पर निकली। थैले में चिट्ठियाँ थीं, और दिल में एक वादा। कुछ चिट्ठियाँ देर से पहुँचती हैं। पर जब पहुँचती हैं, तो पूरी ज़िंदगी बदल देती हैं।",
