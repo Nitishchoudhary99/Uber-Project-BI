@@ -390,7 +390,7 @@
     },
     {
      "narration": "उसने चिट्ठियाँ एक एक करके देखीं। एक पर लिखा था, ज़रूरी, थाना रानीखेत, इंस्पेक्टर साहब के नाम। लिफ़ाफ़ा अब भी बंद था।",
-     "image_prompt": "Close-up on a wooden post office table under a warm lamp: a young woman's hands with a thin silver ring hold one old yellowed Indian envelope marked with a single thick red ink stripe and a dark round postmark, a red scarf edge at her wrist; other old letters are fanned out below, their handwriting soft and out of focus. No readable words anywhere",
+     "image_prompt": "Close-up from above on a dark wooden post office table under a warm lamp. In the middle, large and sharp, lies one old yellowed envelope that was never opened: closed flap, a round dark red wax seal, one thick red ink stripe across a corner. One young woman's hand from a khaki sleeve rests with two fingers on the edge of the envelope. Around it lie more old closed envelopes, all turned over so that only their plain blank backs show. Bare paper everywhere, the end of a red woollen scarf at the edge of the table",
      "camera": "push-in",
      "mood": "dar",
      "image_prompt_first": "a woman's hands holding an old envelope marked urgent in red ink addressed to a police station, other old letters fanned out on the table, lamp light",
@@ -412,12 +412,14 @@
     },
     {
      "narration": "बाहर एक काली गाड़ी खड़ी थी। इंजन चालू था। अंदर कोई बैठा था, जो बस डाकघर को देख रहा था।",
-     "image_prompt": "a black SUV parked on a foggy mountain road at night outside a small old post office, engine running, a dark silhouette inside, menacing",
+     "image_prompt": "Night, thick fog on a mountain road. In the front, large and sharp, a big black SUV stands with its headlights on, seen from the front corner, high body, roof rails, mud all over its bumper. Through the windscreen the dark shape of one man behind the steering wheel. Behind it in the fog a small old stone post office with one warm lit window",
      "camera": "push-in",
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "a black SUV parked on a foggy mountain road at night outside a small old post office, engine running, a dark silhouette inside, menacing",
+     "refs": []
     },
     {
      "narration": "मीरा ने चिट्ठियाँ थैले में भरीं, लाइट बुझाई, और पिछले दरवाज़े से निकल गई। पर उसे पता नहीं था, कि पोस्टमास्टर काका, अँधेरे में खड़े, सब देख रहे थे।",

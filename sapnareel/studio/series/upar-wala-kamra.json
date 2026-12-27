@@ -232,7 +232,7 @@
     },
     {
      "narration": "विक्रम घुटनों पर गिर पड़ा। एक साल का सारा दर्द एक साथ बह निकला। 'उस रात गाड़ी मैं चला रहा था, मीरा... मेरी ग़लती थी।'",
-     "image_prompt": "Night inside a small wooden attic room, sloping roof beams, an old wooden plank swing hanging on two ropes from the roof beam, several candles on the floor. Exactly two people. Vikram kneels on the wooden floor and cries, face in his hands; Meera in her cream kurta and maroon shawl bends over him, her hand on his shoulder, and weeps too: her face full of grief, tears on her cheeks, lips pressed together, no smile",
+     "image_prompt": "Night in an attic room under a sloping wooden roof, several candles on the floor, an old wooden plank swing hangs still behind. Exactly two people. Vikram, 38, short black hair with grey at the temples, light stubble, brown wool sweater over a checked shirt, kneels on the wooden floor, his face turned to us and wet with tears, his mouth twisted with grief, his hands lying open on his knees. Meera, 34, long dark hair in exactly one loose braid over her shoulder, cream kurta, maroon shawl, kneels beside him, one hand on his shoulder, and looks at him with deep sorrow, tears on her cheeks, no smile",
      "camera": "still",
      "refs": [
       "vikram",
@@ -274,7 +274,7 @@
     },
     {
      "narration": "फिर वो बिना कुछ कहे मंदिर की ओर चली गईं। घंटी की आवाज़ धुंध में देर तक गूँजती रही। विक्रम को लगा, आज भी उन्होंने उसकी तरफ़ देखा तक नहीं।",
-     "image_prompt": "Kamla Devi walking away down a foggy path toward a small hill temple, ringing its bell, Vikram watching from the porch",
+     "image_prompt": "Foggy grey morning in the hills. Exactly two people. In the front, large and sharp, Kamla Devi, 65, silver hair in a bun, round glasses, grey shawl, brown prayer beads in her hand, walks towards us along a stony path, her eyes lowered, her face closed and sad. A big old brass temple bell hangs in the front at the upper edge. Far behind her, small, on the porch of a stone cottage, Vikram, 38, in a brown sweater stands alone and looks after her",
      "camera": "pull-out",
      "refs": [
       "kamla",
@@ -282,7 +282,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Kamla Devi walking away down a foggy path toward a small hill temple, ringing its bell, Vikram watching from the porch"
     }
    ],
    "music": "emotional reunion film score, warm strings and sarangi, slow, bittersweet longing, gentle piano, no drums"

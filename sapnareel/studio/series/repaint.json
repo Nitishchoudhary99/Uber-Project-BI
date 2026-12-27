@@ -1,15 +1,5 @@
 {
  "malkin": {
-  "17.6": {
-   "prompt": "Extreme close-up at night in the warm lamp light of an old haveli kitchen. One single hand of a woman, coming in from the right out of a long maroon sleeve, holds one clear glass of white milk in the middle of the picture. The whole forefinger lies across the front of the glass, large, sharp and turned to us: its skin is an old healed burn scar, pale pink, shiny and wrinkled like melted wax, from the knuckle to the nail. Behind, in the dark, the maid's body in a deep maroon veil that hides her face",
-   "refs": []
-  },
-  "17.7": {
-   "prompt": "Night in a haveli bedroom, warm lamp light. Exactly two women. In the front, large, Ananya, 26, long silky black hair, small red bindi, red saree, sits on the edge of a bed, her face turned to us, and lifts a glass of white milk to her lips, calm and unaware. Behind her, in the open door to the dark corridor, Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, a plain off-white cotton saree over a white blouse with long sleeves, no jewellery. She rushes in with one arm stretched out, her mouth open in a cry of warning",
-   "refs": [
-    "ananya"
-   ]
-  },
   "9.4": {
    "prompt": "Night in a modern glass office, city lights outside. On the big screens behind, plain red curves fall steeply on black. Exactly one person, large and sharp: Tara, 28, short black hair that ends at her chin, pearl earrings, pale pink saree with small flowers and a dark red blouse, holds a black phone to her ear, her eyes wide with fear, brows drawn together, lips parted",
    "refs": [
@@ -63,14 +53,6 @@
     "harish"
    ]
   },
-  "4.5": {
-   "prompt": "Close-up from above on a dark wooden post office table under a warm lamp. In the middle, large and sharp, lies one old yellowed envelope that was never opened: closed flap, a round dark red wax seal, one thick red ink stripe across a corner. One young woman's hand from a khaki sleeve rests with two fingers on the edge of the envelope. Around it lie more old closed envelopes, all turned over so that only their plain blank backs show. Bare paper everywhere, the end of a red woollen scarf at the edge of the table",
-   "refs": []
-  },
-  "4.7": {
-   "prompt": "Night, thick fog on a mountain road. In the front, large and sharp, a big black SUV stands with its headlights on, seen from the front corner, high body, roof rails, mud all over its bumper. Through the windscreen the dark shape of one man behind the steering wheel. Behind it in the fog a small old stone post office with one warm lit window",
-   "refs": []
-  },
   "11.2": {
    "prompt": "Sunny day in a small wedding mandap with marigold garlands, green hills behind. Exactly two elderly people sit close side by side, large in the picture, both faces turned to us. On the left the bride Shanti, 60, silver hair in a neat bun on top of her head with a few marigolds in it, thin reading glasses, red silk saree with a gold border. On the right the groom Harish, 62, grey beard, round metal glasses, grey woollen cap, cream sherwani. They glance at each other and smile shyly like two children",
    "refs": [
@@ -99,22 +81,6 @@
    "refs": [
     "kaka",
     "meera"
-   ]
-  }
- },
- "upar-wala-kamra": {
-  "3.2": {
-   "prompt": "Night in an attic room under a sloping wooden roof, several candles on the floor, an old wooden plank swing hangs still behind. Exactly two people. Vikram, 38, short black hair with grey at the temples, light stubble, brown wool sweater over a checked shirt, kneels on the wooden floor, his face turned to us and wet with tears, his mouth twisted with grief, his hands lying open on his knees. Meera, 34, long dark hair in exactly one loose braid over her shoulder, cream kurta, maroon shawl, kneels beside him, one hand on his shoulder, and looks at him with deep sorrow, tears on her cheeks, no smile",
-   "refs": [
-    "vikram",
-    "meera"
-   ]
-  },
-  "3.6": {
-   "prompt": "Foggy grey morning in the hills. Exactly two people. In the front, large and sharp, Kamla Devi, 65, silver hair in a bun, round glasses, grey shawl, brown prayer beads in her hand, walks towards us along a stony path, her eyes lowered, her face closed and sad. A big old brass temple bell hangs in the front at the upper edge. Far behind her, small, on the porch of a stone cottage, Vikram, 38, in a brown sweater stands alone and looks after her",
-   "refs": [
-    "kamla",
-    "vikram"
    ]
   }
  }
