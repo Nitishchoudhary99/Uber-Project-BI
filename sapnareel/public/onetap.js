@@ -2,6 +2,7 @@
 // The ID token goes to /api/auth/google/one-tap, which checks it against Google's public keys.
 // Needs this site under "Authorized JavaScript origins" of the Google OAuth client.
 import { state, api } from "/lib.js";
+import { whenAhead } from "/stream.js";
 
 let loaded = false;
 
@@ -37,5 +38,12 @@ export function startOneTap(onLogin) {
     });
     g.prompt();
   };
-  document.head.appendChild(script);
+  const add = () => { if (!state.me) document.head.appendChild(script); };
+  if (!/^#\/(watch|reels)/.test(location.hash)) return add();
+  // A film is opening: it gets the internet first, the prompt comes when it has enough ahead.
+  setTimeout(() => {
+    const v = document.querySelector(".reel.live video") || document.getElementById("video");
+    if (v) whenAhead(v, 15, add);
+    else add();
+  }, 2500);
 }
