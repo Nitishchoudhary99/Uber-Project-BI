@@ -1,27 +1,5 @@
 {
  "malkin": {
-  "17.1": {
-   "prompt": "Blue dusk in a ruined empty palace room, broken plaster, cobwebs in the corners, rubble on the floor. Exactly one person, large in the picture, seen from the waist up, her face turned to us: Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a tight bun, dark red lips, small red bindi, a faded dark red cotton saree with a torn edge over a dark red blouse with long sleeves, bare neck, bare ears. She stands beside a broken wooden window, one hand on its frame, and stares past us with cold burning hate. Soft evening light on her face, everything sharp",
-   "refs": [
-    "kamini"
-   ],
-   "looks": {
-    "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a tight bun, dark red lips, small red bindi, faded dark red cotton saree over a dark red blouse with long sleeves, bare neck and bare ears"
-   }
-  },
-  "17.2": {
-   "prompt": "Night in a ruined empty palace room, broken plaster, cobwebs. One candle on an old wooden table lights the room. Exactly one person, large in the picture, seen from the chest up, her face turned to us: Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a tight bun, dark red lips, small red bindi, a faded dark red cotton saree over a dark red blouse with long sleeves, bare neck, bare ears. With one hand she holds the black receiver of an old telephone to her ear and speaks into it with a thin cruel smile, her eyes hard. Warm candle light on her face, everything sharp",
-   "refs": [
-    "kamini"
-   ],
-   "looks": {
-    "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a tight bun, dark red lips, small red bindi, faded dark red cotton saree over a dark red blouse with long sleeves, bare neck and bare ears"
-   }
-  },
-  "17.6": {
-   "prompt": "Close-up in warm lamp light, a dark old kitchen behind. A slim hand of a woman, coming out of a long dark maroon sleeve from the right, holds one clear glass of white milk upright, large and sharp in the middle of the picture. Four fingers lie across the front of the glass. The skin of three fingers is smooth and brown. The uppermost finger alone is scarred by a very old burn: its skin is pale, light pink, rough and wrinkled from the knuckle to the nail, dry and long healed",
-   "refs": []
-  },
   "1.2": {
    "prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen from the waist up, large in the picture. In front on the right Ananya, 26, long open black hair, small red bindi, soft pink dress with long sleeves and a pink dupatta, her face turned to us, in deep shock: eyes wide open and full of tears, one tear on her cheek, mouth open. Behind her on the left Kamini, 45, hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, watches her with a thin cold smile, lips closed",
    "refs": [
@@ -137,36 +115,6 @@
   }
  },
  "aakhri-chitthi": {
-  "11.2": {
-   "prompt": "Sunny day in a small wedding mandap with marigold garlands, green hills behind. Exactly two elderly people sit close side by side, large in the picture, both faces turned to us. On the left the bride Shanti, 60, silver hair in a neat bun on top of her head with a few marigolds in it, thin reading glasses, red silk saree with a gold border. On the right the groom Harish, 62, grey beard, round metal glasses, grey woollen cap, cream sherwani. They glance at each other and smile shyly like two children",
-   "refs": [
-    "shanti",
-    "harish"
-   ],
-   "looks": {
-    "shanti": "Shanti, 60, kind face, silver hair in a neat bun on top of her head, thin reading glasses, red silk saree with a gold border",
-    "harish": "Harish, 62, grey beard, round metal glasses, grey woollen Pahadi cap, cream sherwani"
-   }
-  },
-  "11.3": {
-   "prompt": "Warm afternoon in an old school courtyard with marigold garlands. Exactly three people, large in the picture, a small sacred fire in a brick fire pit in front of them. On the left the groom Harish, 62, grey beard, round metal glasses, grey woollen cap, cream sherwani. In the middle the bride Shanti, 60, silver hair in a neat bun, thin reading glasses, red silk saree with a gold border. On the right, one step behind the bride, Meera, 26, one single long black braid, khaki jacket, red woollen scarf and blue jeans, holds the loose end of the bride's saree in both hands like a daughter, happy tears in her eyes. All three faces are turned to us and smile",
-   "refs": [
-    "shanti",
-    "harish",
-    "meera"
-   ],
-   "looks": {
-    "shanti": "Shanti, 60, kind face, silver hair in a neat bun on top of her head, thin reading glasses, red silk saree with a gold border",
-    "harish": "Harish, 62, grey beard, round metal glasses, grey woollen Pahadi cap, cream sherwani"
-   }
-  },
-  "11.7": {
-   "prompt": "Daylight outside a small old stone courthouse in the hills. Exactly two people stand face to face at arm's length, seen from the waist up, large in the picture. On the left the postmaster, 58, thin, balding, thin grey moustache, brown sweater over a striped shirt, his head bowed low in shame, his two hands folded before his chest, tears on his cheeks. On the right Meera, 26, one single long black braid, khaki jacket, red woollen scarf, holds his folded hands in both her hands and looks at him with a soft forgiving smile and wet eyes",
-   "refs": [
-    "kaka",
-    "meera"
-   ]
-  },
   "7.2": {
    "prompt": "Night in 1987, faded old film colours. A big old wooden mansion burns behind tall deodar trees, orange firelight and smoke. Exactly one person, large in the front: a young Indian man of 25 with a black moustache and a dark jacket runs fast towards us, away from the burning house, one leg high in the air, breathless, looking back over his shoulder in fear; one old metal oil can swings in his hand",
    "refs": []
@@ -257,16 +205,6 @@
    "looks": {
     "aarav": "Aarav, 28, Indian man, short messy black hair, light stubble, black wetsuit and black diving mask"
    }
-  },
-  "30.2": {
-   "prompt": "A Rajasthani village lane on a bright sunny morning, clear blue sky, strong golden sunlight on yellow mud houses, all wooden doors wide open. Four laughing village children run towards us through the lane, large in the picture. Behind them three women in bright red, yellow and pink odhnis walk with brass water pots on their heads. Happy, light, colourful, everything sharp",
-   "refs": []
-  },
-  "30.3": {
-   "prompt": "Bright golden morning at a wide calm river, marigold flowers and small leaf lamps float on the water. Exactly one person, seen from the chest up, large in the picture, her face turned to us: Dadi Kesar, 78, the same face as in the reference photo, deeply wrinkled dark face, silver nose ring, faded white odhni over her grey hair, thick silver bangles. Her right eye is dark and wet, her left eye is cloudy white. She holds her two hands folded in prayer before her chest and smiles softly, at peace, one tear on her cheek. Warm sunlight on her face",
-   "refs": [
-    "kesar"
-   ]
   },
   "1.4": {
    "prompt": "Morning in the Thar desert, golden sand dunes, blue sky. An open old white jeep without a roof stands seen from the front. Exactly three people sit in it, all faces turned to us, large and sharp. In front at the steering wheel Aarav, short messy black hair, light stubble, black hooded sweatshirt. Next to him Riya, wavy shoulder-length dark hair, olive-green field jacket over a white T-shirt, arms folded, worried. Between them on the back seat Kabir, black hair, full black beard, thick black-framed glasses, maroon flannel shirt, grinning",

@@ -3217,18 +3217,19 @@
     },
     {
      "narration": "कालीसर में सवा सौ साल बाद दरवाज़े खुले। बच्चे गलियों में दौड़ने लगे, और औरतें मटके लेकर बावड़ी की ओर चल पड़ीं।",
-     "image_prompt": "A Rajasthani village in bright morning light, doors open, children running in the lanes, women in colorful odhnis carrying water pots towards the stepwell. Ensure the scene is brightly lit to reflect morning light and includes children running in the lanes.",
+     "image_prompt": "A Rajasthani village lane on a bright sunny morning, clear blue sky, strong golden sunlight on yellow mud houses, all wooden doors wide open. Two laughing village children run towards us through the lane, large in the picture. Behind them three women in bright red, yellow and pink odhnis walk with brass water pots on their heads. Happy, light, colourful, everything sharp",
      "camera": "pan-right",
      "fx": [
       "dust",
       "glow"
      ],
      "motion": "Children run through the lanes, colourful fabrics flutter",
-     "image_prompt_first": "A Rajasthani village in bright morning, doors open, children running in the lanes, women in colourful odhnis carrying water pots towards the stepwell"
+     "image_prompt_first": "A Rajasthani village in bright morning, doors open, children running in the lanes, women in colourful odhnis carrying water pots towards the stepwell",
+     "refs": []
     },
     {
      "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
-     "image_prompt": "A river ghat in golden morning light, marigold flowers and small leaf lamps floating on the wide calm water. Exactly one person, seen in profile from her right side: Dadi Kesar stands on the last step at the water, looks out over the river, her two hands folded in prayer before her chest, both eyes gently closed, one tear on her cheek, a peaceful smile. Warm sunlight on her face, clear and sharp",
+     "image_prompt": "Bright golden morning at a wide calm river, marigold flowers and small leaf lamps float on the water. Exactly one person, seen from the chest up, large in the picture, her face turned to us: Dadi Kesar, 78, the same face as in the reference photo, deeply wrinkled dark face, silver nose ring, faded white odhni over her grey hair, thick silver bangles. Her right eye is dark and wet, her left eye is cloudy white. She holds her two hands folded in prayer before her chest and smiles softly, at peace, one tear on her cheek. Warm sunlight on her face",
      "camera": "zoom-out",
      "refs": [
       "kesar"
@@ -3236,10 +3237,7 @@
      "fx": [
       "glow"
      ],
-     "image_prompt_first": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water",
-     "looks": {
-      "kesar": "Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, eyelids closed, silver nose ring, faded white odhni over her head, thick silver bangles"
-     }
+     "image_prompt_first": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water"
     },
     {
      "narration": "कबीर पूरी तरह ठीक था। बस अब वो कभी अकेले पानी के पास नहीं जाता। और ब्याह के गानों से उसे चिढ़ हो गई थी।",

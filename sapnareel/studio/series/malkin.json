@@ -1314,7 +1314,7 @@
    "scenes": [
     {
      "narration": "जोधपुर का एक टूटा-फूटा महल। चमगादड़, जाले, और एक टूटी खिड़की पर खड़ी कामिनी। न पैसा, न लोग, न नाम। बस एक चीज़ बची थी। नफ़रत।",
-     "image_prompt": "Dusk in a ruined empty palace room in Jodhpur, broken plaster, cobwebs in the corners, dust and rubble on the floor. Exactly one person, large in the picture, seen from the waist up: Kamini, 45, sharp eyebrows, grey strands in her untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red blouse with long sleeves, no necklace, no earrings, no bracelets. She stands at a broken wooden window, one hand on the frame, and stares out with cold burning hate. Clear blue evening light from the window falls on her face, everything sharp. Bare walls, no animals, no lamps",
+     "image_prompt": "Blue dusk in a ruined empty palace room, broken plaster, cobwebs in the corners, rubble on the floor. Exactly one person, large in the picture, seen from the waist up, her face turned to us: Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a tight bun, dark red lips, small red bindi, a faded dark red cotton saree with a torn edge over a dark red blouse with long sleeves, bare neck, bare ears. She stands beside a broken wooden window, one hand on its frame, and stares past us with cold burning hate. Soft evening light on her face, everything sharp",
      "camera": "drone-in",
      "refs": [
       "kamini"
@@ -1322,12 +1322,12 @@
      "mood": "dar",
      "image_prompt_first": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
      "looks": {
-      "kamini": "Kamini, 45, sharp eyebrows, grey strands in her loosely tied untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red cotton blouse with long sleeves, no jewellery at all"
+      "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a tight bun, dark red lips, small red bindi, faded dark red cotton saree over a dark red blouse with long sleeves, bare neck and bare ears"
      }
     },
     {
      "narration": "उसने पुराना फ़ोन घुमाया। 'विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी, मैं हूँ।'",
-     "image_prompt": "Night in the same ruined empty palace room in Jodhpur, broken plaster, cobwebs, dust. One single candle on an old scratched wooden table is the only light. Exactly one person, large in the picture, seen from the chest up: Kamini, 45, sharp eyebrows, grey strands in her untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red blouse with long sleeves, no necklace, no earrings, no bracelets. She holds the heavy black receiver of an old telephone to her ear, its curly cord hangs down out of the picture; the telephone itself is not in the picture. She speaks with a thin cruel smile, her eyes hard. Her face is clearly lit by the candle, everything sharp",
+     "image_prompt": "Night in a ruined empty palace room, broken plaster, cobwebs. One candle on an old wooden table lights the room. Exactly one person, large in the picture, seen from the chest up, her face turned to us: Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a tight bun, dark red lips, small red bindi, a faded dark red cotton saree over a dark red blouse with long sleeves, bare neck, bare ears. With one hand she holds the black receiver of an old telephone to her ear and speaks into it with a thin cruel smile, her eyes hard. Warm candle light on her face, everything sharp",
      "camera": "push-in",
      "refs": [
       "kamini"
@@ -1335,7 +1335,7 @@
      "mood": "dar",
      "image_prompt_first": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
      "looks": {
-      "kamini": "Kamini, 45, sharp eyebrows, grey strands in her loosely tied untidy black hair, tired face without make-up, an old faded red cotton saree with torn edges over a plain dark red cotton blouse with long sleeves, no jewellery at all"
+      "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a tight bun, dark red lips, small red bindi, faded dark red cotton saree over a dark red blouse with long sleeves, bare neck and bare ears"
      }
     },
     {
@@ -1371,7 +1371,7 @@
     },
     {
      "narration": "सावित्री पानी पीने आई थीं। उनकी नज़र नौकरानी के हाथ पर पड़ी। उँगली पर एक पुराना जला हुआ निशान। बिल्कुल वैसा, जैसा बीस साल पहले कामिनी के हाथ पर था।",
-     "image_prompt": "Extreme close-up at night in the warm lamp light of an old haveli kitchen. One single hand of a woman, coming in from the right out of a long maroon sleeve, holds one clear glass of white milk in the middle of the picture. The whole forefinger lies across the front of the glass, large, sharp and turned to us: its skin is an old healed burn scar, pale pink, shiny and wrinkled like melted wax, from the knuckle to the nail. Behind, in the dark, the maid's body in a deep maroon veil that hides her face",
+     "image_prompt": "Close-up in warm lamp light, a dark old kitchen behind. A slim hand of a woman, coming out of a long dark maroon sleeve from the right, holds one clear glass of white milk upright, large and sharp in the middle of the picture. The fingers lie across the front of the glass, their skin is brown. The uppermost finger alone is scarred by a very old burn: its skin is pale, light pink, rough and wrinkled from the knuckle to the nail, dry and long healed",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
