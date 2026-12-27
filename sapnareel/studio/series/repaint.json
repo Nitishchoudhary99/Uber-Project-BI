@@ -1,61 +1,5 @@
 {
  "raat-gyarah-baje": {
-  "14.4": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit side by side on the floor against the wall. On the left a thin man with a long black beard and long hair, torn grey shirt, an iron chain around his wrists, leans over and whispers. On the right Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta, thick brown rope is wound many times around both her wrists and ties them together in her lap; she listens, frightened, and looks at him",
-   "refs": [
-    "naina"
-   ]
-  },
-  "14.6": {
-   "prompt": "Close-up from above at night on a dusty stone floor, light of one weak bulb. The two hands of a woman in mustard yellow embroidered sleeves, both wrists tied close together with one thick brown rope. Her fingers pick up one half of a broken red glass bangle, a curved piece with a sharp end, from the floor; more small red splinters lie around it. A few scratches on the fingers. Only two hands, no face, everything is sharp",
-   "refs": []
-  },
-  "20.1": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain and storm, a steel railing, the lights of the city tiny far below, a red warning lamp above. Exactly two people, one arm's length between them. On the right Rajeev Rai, 58, silver hair stuck to his forehead by the rain, trimmed grey beard, gold-rimmed glasses, short black jacket and black trousers, stands with his back against the railing, desperate, crying, mouth open in a scream; his stretched arm holds the left wrist of Sudha. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, leans away from him with all her strength and is afraid",
-   "refs": [
-    "maa",
-    "rai"
-   ]
-  },
-  "20.2": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, a steel railing, the lights of the city tiny far below, a red warning lamp above. In front, seen from behind, Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, soaked, has just come up the steel stairs, one hand on the railing. Opposite him Rajeev Rai, 58, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala, soaked, shouts at him in despair with wide open mouth and both arms spread. Exactly two people",
-   "refs": [
-    "ishaan",
-    "rai"
-   ]
-  },
-  "20.3": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, a steel railing, the lights of the city tiny far below, a red warning lamp above. Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, soaked by the rain, stands facing the viewer, waist-up, and stretches out one open hand towards the viewer. Rain and tears run down his face, his eyes are soft and pleading. Exactly one person",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "20.5": {
-   "prompt": "Bright sunny morning at the open front door of an old Indian house with flower pots. Exactly two twin sisters embrace tightly on the doorstep, cheek to cheek, tears on their faces, both begin to laugh. On the left Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta. On the right Meera, 29, long completely straight black hair, no bindi, red lipstick, plain maroon kurta and a light grey shawl, a small bag at her feet",
-   "refs": [
-    "naina",
-    "meera"
-   ]
-  },
-  "20.7": {
-   "prompt": "Night on an old stone bridge over a river, one huge bright full moon behind them, strings of golden lights, small lamps float on the water, clear sky, no rain. Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck, and Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta with a dupatta stand close together, hold hands and look into each other's eyes; she laughs, he smiles warmly. Exactly two people",
-   "refs": [
-    "ishaan",
-    "naina"
-   ]
-  },
-  "1.3": {
-   "prompt": "Rainy night in a small radio studio. Exactly one man at the console: Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck. He holds the receiver of an old black telephone to his ear with his right hand and has stopped moving, eyes wide, surprised. On the console in front of him one small red light glows. Behind him the wet window and a soft yellow street lamp",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "1.6": {
-   "prompt": "Night in a dark radio studio. Exactly one person, very close: Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck. With one hand he presses the receiver of an old black telephone to his ear, his eyes are closed, one tear on his cheek, his lips slightly open as if he hums a tune he has always known. One small red light glows softly beside him, rain and a yellow street lamp behind the window",
-   "refs": [
-    "ishaan"
-   ]
-  },
   "2.3": {
    "prompt": "Night in the kitchen of a modest Lucknow home, warm yellow bulb light, brass pots, plain empty walls. Exactly two people. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, both empty hands trembling in the air, her face pale with shock. On the stone floor at her feet a broken white tea cup in a puddle of tea. On the right in the doorway her son Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck, looks at her, puzzled",
    "refs": [
@@ -64,7 +8,7 @@
    ]
   },
   "2.5": {
-   "prompt": "Sunny morning in an old Lucknow street, clear blue sky, warm daylight. In front, seen from the side, Naina, 29, long wavy black hair, small black bindi, mustard yellow kurta, sits at the open window of a small cafe with a white cup of tea and looks out with sad eyes. Behind, on the other side of the street and clearly smaller, stands Ishaan, 31, wavy black hair, light beard, blue denim jacket over a dark blue kurta, headphones around his neck, and stares at her. Exactly two people, no signs",
+   "prompt": "Sunny morning in an old Lucknow street, clear blue sky, warm daylight. The camera stands inside a small dim cafe and looks out through its big open wooden window. In front at the window, seen from the side, sits Naina, 29, long wavy black hair, small black bindi, mustard yellow kurta with a yellow dupatta, a white cup of tea before her on the sill, and looks out with sad eyes. Outside, far away on the other side of the empty street and small, stands one man, Ishaan, 31, wavy black hair, light beard, blue denim jacket over a dark blue kurta, and stares at her. The street is empty, nobody else",
    "refs": [
     "naina",
     "ishaan"
@@ -73,20 +17,16 @@
  },
  "aakhri-chitthi": {
   "1.4": {
-   "prompt": "Dim warm morning light in a small old mountain post office. Exactly two people, a worn wooden counter between them. Behind the counter sits an elderly Indian postmaster with thick glasses, grey sweater and round brown woollen Pahadi cap, looks down, shocked and troubled. In front of the counter, seen from the side, stands Meera, 26, one long black braid over her shoulder, khaki postal jacket, red woollen scarf, holds one pale blue envelope out to him and looks at him with a question in her eyes. Old brass scales and rubber stamps on the counter. Plain walls without posters or papers",
+   "prompt": "Dim warm morning light in a small old mountain post office. Exactly two grown-up people of the same height stand face to face, a worn wooden counter between them. On the left behind the counter an elderly Indian postmaster with thick glasses, grey sweater and a round flat brown woollen Himachali cap, looks down at a letter, shocked and troubled. On the right in front of the counter a young woman of 26, Meera, adult face, one long black braid, khaki postal jacket, red woollen scarf, a brown leather postbag over her shoulder, holds a pale blue envelope out to him and looks at him with a question in her eyes. Both faces clear. Old brass scales on the counter. Plain empty walls",
    "refs": [
     "meera"
    ]
   },
   "1.7": {
-   "prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person: Meera, 26, one long black braid over her shoulder, khaki postal jacket, red woollen scarf kneels beside an open old tin trunk with yellowed letters and black and white photographs and holds a small brown leather diary up in both hands. The diary is closed with a leather strap and a shiny brass padlock on its front, clearly visible in the middle of the picture. She looks at the lock, curious",
+   "prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person, seen from the front and close, down to the waist: Meera, a grown woman of 26, adult face, one long black braid over her shoulder, khaki postal jacket, red woollen scarf. She holds a small brown leather diary in both hands in front of her chest; the diary is closed with a leather strap and a small brass padlock, clearly visible. She looks down at the lock, curious. In front of her the open edge of a plain dark wooden trunk with yellowed letters and black and white photographs. The trunk is plain and unpainted",
    "refs": [
     "meera"
    ]
-  },
-  "2.1": {
-   "prompt": "Early morning, soft light rays through mist. The burnt ruin of an old stone mansion stands in the middle of a deodar forest, roof gone, walls black with soot, empty arched windows, moss and ivy. A narrow path of brown earth leads to it. Small in the picture, seen from behind, exactly one woman walks on foot along the path towards the ruin: one long black braid down her back, khaki postal jacket, red woollen scarf. No road, no vehicle",
-   "refs": []
   }
  },
  "malkin": {

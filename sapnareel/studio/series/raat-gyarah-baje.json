@@ -93,7 +93,7 @@
     },
     {
      "narration": "उस रात एक कॉल आया। एक लड़की की धीमी आवाज़। 'ईशान, आज गोमती पुल से चाँद कैसा दिख रहा है? तुमने वादा किया था, हर रात मुझे बताओगे।'",
-     "image_prompt": "Exactly one man. Ishaan at a radio console at night, frozen in surprise, one pair of black headphones on his ears and nothing around his neck, a single small red telephone light glowing on the console in front of him, rain on the window behind, soft yellow street lamps out of focus. No sign, no letters, no second pair of headphones",
+     "image_prompt": "Rainy night in a small radio studio. Exactly one man at the console: Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck. He holds the receiver of an old black telephone to his ear with his right hand and has stopped moving, eyes wide, surprised. On the console in front of him one small red light glows. Behind him the wet window and a soft yellow street lamp",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -128,16 +128,13 @@
     },
     {
      "narration": "अगली रात, ठीक ग्यारह बजे, फिर कॉल आया। इस बार चाँदनी ने कुछ नहीं कहा। बस एक धुन गुनगुनाई। वही धुन, जो ईशान हर रात नींद में गुनगुनाता था, बिना जाने कि वो कहाँ से आई।",
-     "image_prompt": "A dark radio studio at night. Exactly one person. Ishaan sits frozen at the microphone in close-up, the receiver of an old black telephone pressed to his ear, eyes wet, his lips slightly open as if he knows the tune he is hearing, one small red light glowing softly on the console, rain and yellow street lamps behind the window",
+     "image_prompt": "Night in a dark radio studio. Exactly one person, very close: Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck. With one hand he presses the receiver of an old black telephone to his ear, his eyes are closed, one tear on his cheek, his lips slightly open as if he hums a tune he has always known. One small red light glows softly beside him, rain and a yellow street lamp behind the window",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window",
-     "looks": {
-      "ishaan": "Ishaan, 31, Indian man, warm eyes, wavy black hair, light beard, thin scar above the left eyebrow, dark blue kurta with a denim jacket"
-     }
+     "image_prompt_first": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window"
     }
    ]
   },
@@ -1115,7 +1112,7 @@
     },
     {
      "narration": "तहख़ाने में, ज़ंजीरों वाले आदमी ने नैना को फुसफुसाकर बताया। 'राय को गोमती किनारे की सारी ज़मीन चाहिए। तुम्हारा स्टेशन, पुराना पुल, पूरा किनारा। वहाँ सबसे बड़ा मॉल बनेगा।'",
-     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit on the floor side by side against the wall. a thin exhausted Indian man of 35 with a long dark beard, in a torn grey shirt, chained by the wrists, leans over and whispers. Naina in her yellow kurta, wrists tied with rope, listens with wide eyes",
+     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit side by side on the floor against the wall. On the left a thin man with a long black beard and long hair, torn grey shirt, an iron chain around his wrists, leans over and whispers. On the right Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta, thick brown rope is wound many times around both her wrists and ties them together in her lap; she listens, frightened, and looks at him",
      "camera": "push-in",
      "refs": [
       "naina"
@@ -1133,11 +1130,9 @@
     },
     {
      "narration": "नैना ने ज़मीन पर पड़ी अपनी टूटी चूड़ी उठाई। काँच का एक तीखा किनारा। और अँधेरे में, रस्सी पर रगड़ना शुरू किया। धीरे। बहुत धीरे। उँगलियों से ख़ून बहता रहा।",
-     "image_prompt": "Night in a bare brick cellar, one weak bulb. Exactly one person: Naina in her yellow kurta sits on the floor, her wrists tied together with rope. Between her fingers she holds a curved piece of a broken red glass bangle and rubs it against the rope at her wrists, teeth clenched, sweat on her face, small scratches on her fingers",
+     "image_prompt": "Close-up from above at night on a dusty stone floor, light of one weak bulb. The two hands of a woman in mustard yellow embroidered sleeves, both wrists tied close together with one thick brown rope. Her fingers pick up one half of a broken red glass bangle, a curved piece with a sharp end, from the floor; more small red splinters lie around it. A few scratches on the fingers. Only two hands, no face, everything is sharp",
      "camera": "push-in",
-     "refs": [
-      "naina"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a woman's hands cutting a rope with a broken glass bangle, blood on her fingers"
     },
@@ -1532,18 +1527,18 @@
    "scenes": [
     {
      "narration": "रेडियो टावर। ज़मीन से दो सौ फ़ुट ऊपर। बारिश, और ऐसी हवा जो इंसान को उड़ा ले जाए। राय सबसे ऊपर, किनारे पर खड़ा था, माँ की कलाई पकड़े।",
-     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Rajeev Rai, wet silver hair, black bandhgala, holds Sudha by the arm close to the edge, a wild lost look in his eyes; she is frightened, her saree blowing in the wind. Exactly two people, nobody smiles",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain and storm, a steel railing, the lights of the city tiny far below, a red warning lamp above. Exactly two people, one arm's length between them. On the right Rajeev Rai, 58, silver hair stuck to his forehead by the rain, trimmed grey beard, gold-rimmed glasses, short black jacket and black trousers, stands with his back against the railing, desperate, crying, mouth open in a scream; his stretched arm holds the left wrist of Sudha. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, leans away from him with all her strength and is afraid",
      "camera": "tilt-up",
      "refs": [
-      "rai",
-      "maa"
+      "maa",
+      "rai"
      ],
      "mood": "dar",
      "image_prompt_first": "the top of a tall radio tower in rain at night, a silver-haired man holding an old woman near the edge"
     },
     {
      "narration": "ईशान भीगी सीढ़ियाँ चढ़कर ऊपर पहुँचा। राय चिल्लाया, 'मैंने सब तेरे लिए किया! ये शहर, ये ताक़त, सब तेरा होता!'",
-     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Ishaan, soaked, out of breath, has just climbed up through the hatch and stands up; across the platform Rajeev Rai in his black bandhgala turns towards him. Exactly two people, tense",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, a steel railing, the lights of the city tiny far below, a red warning lamp above. In front, seen from behind, Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, soaked, has just come up the steel stairs, one hand on the railing. Opposite him Rajeev Rai, 58, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala, soaked, shouts at him in despair with wide open mouth and both arms spread. Exactly two people",
      "camera": "push-in",
      "refs": [
       "ishaan",
@@ -1554,11 +1549,10 @@
     },
     {
      "narration": "ईशान ने हाथ आगे बढ़ाया। 'मुझे ताक़त नहीं चाहिए थी, पापा। मुझे बस एक बाप चाहिए था। आज भी देर नहीं हुई। माँ को छोड़ दीजिए।'",
-     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, the lights of the city tiny far below, red warning lamp above. Ishaan, tears and rain on his face, stretches his open hand out towards Rajeev Rai, who stands with his back to the edge and looks at the hand, his cold face breaking. Exactly two people, their hands do not touch",
+     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, a steel railing, the lights of the city tiny far below, a red warning lamp above. Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, soaked by the rain, stands facing the viewer, waist-up, and stretches out one open hand towards the viewer. Rain and tears run down his face, his eyes are soft and pleading. Exactly one person",
      "camera": "push-in",
      "refs": [
-      "ishaan",
-      "rai"
+      "ishaan"
      ],
      "mood": "dukh",
      "image_prompt_first": "the hero reaching out his hand to his father in the rain, pleading"
@@ -1576,13 +1570,14 @@
     },
     {
      "narration": "कुछ हफ़्ते बाद मीरा अस्पताल से घर आई। दरवाज़े पर नैना खड़ी थी। दोनों बहनें कुछ नहीं बोलीं। बस लिपट गईं। बरसों बाद, एक साथ रोईं, और फिर एक साथ हँसीं।",
-     "image_prompt": "two identical twin sisters hugging and crying in a sunlit hospital room",
+     "image_prompt": "Bright sunny morning at the open front door of an old Indian house with flower pots. Exactly two twin sisters embrace tightly on the doorstep, cheek to cheek, tears on their faces, both begin to laugh. On the left Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta. On the right Meera, 29, long completely straight black hair, no bindi, red lipstick, plain maroon kurta and a light grey shawl, a small bag at her feet",
      "camera": "push-in",
      "refs": [
       "naina",
       "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "two identical twin sisters hugging and crying in a sunlit hospital room"
     },
     {
      "narration": "अगले साल शरद पूर्णिमा पर गोमती पुल फिर दीयों से सजा। और चाय की हर टपरी के रेडियो पर एक नया शो बज रहा था। 'चाँदनी की रात, लखनऊ के साथ'।",
@@ -1593,13 +1588,14 @@
     },
     {
      "narration": "उस रात पुल पर ईशान ने नैना का हाथ थामा। 'चाँदनी, आज चाँद बहुत सुंदर है।' नैना हँसी। 'ये तुमने सौवीं बार कहा है।' ईशान मुस्कुराया। 'तो हज़ारवीं बार भी कहूँगा। हर रात। वादा।'",
-     "image_prompt": "a romantic couple on a lamp-lit bridge under a giant full moon over the Gomti river",
+     "image_prompt": "Night on an old stone bridge over a river, one huge bright full moon behind them, strings of golden lights, small lamps float on the water, clear sky, no rain. Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck, and Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta with a dupatta stand close together, hold hands and look into each other's eyes; she laughs, he smiles warmly. Exactly two people",
      "camera": "zoom-out",
      "refs": [
       "ishaan",
       "naina"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a romantic couple on a lamp-lit bridge under a giant full moon over the Gomti river"
     }
    ]
   }

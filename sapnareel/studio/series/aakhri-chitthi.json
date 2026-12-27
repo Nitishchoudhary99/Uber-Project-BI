@@ -120,16 +120,15 @@
    "scenes": [
     {
      "narration": "अगली सुबह मीरा देवदार कोठी पहुँची। जंगल के बीच, जली हुई दीवारें आज भी खड़ी थीं, जैसे उनतालीस साल से किसी का इंतज़ार कर रही हों।",
-     "image_prompt": "The burnt ruins of an old colonial stone mansion deep in a misty deodar forest, blackened walls, empty arched windows, ivy and moss, morning light rays through tall trees, Meera (26, long black braid, khaki postal jacket, red woollen scarf) walking towards it, small in the frame",
+     "image_prompt": "Early morning, soft light rays through mist. The burnt ruin of an old stone mansion stands in the middle of a deodar forest, roof gone, walls black with soot, empty arched windows, moss and ivy. A narrow path of brown earth leads to it. Small in the picture, seen from behind, exactly one woman walks on foot along the path towards the ruin: one long black braid down her back, khaki postal jacket, red woollen scarf. No road, no vehicle",
      "camera": "zoom-in",
-     "refs": [
-      "1.1"
-     ],
+     "refs": [],
      "fx": [
       "fog",
       "glow"
      ],
-     "motion": "The young woman rides her bicycle slowly past the burnt mansion ruins in the misty forest, sunlight rays moving through the tall trees"
+     "motion": "The young woman rides her bicycle slowly past the burnt mansion ruins in the misty forest, sunlight rays moving through the tall trees",
+     "image_prompt_first": "The burnt ruins of an old colonial stone mansion deep in a misty deodar forest, blackened walls, empty arched windows, ivy and moss, morning light rays through tall trees, Meera (26, long black braid, khaki postal jacket, red woollen scarf) walking towards it, small in the frame"
     },
     {
      "narration": "राख और टूटी ईंटों के बीच, उसे एक अधजली तस्वीर मिली। एक लड़का और एक लड़की, किसी पुल पर खड़े, खिलखिलाकर हँसते हुए।",
