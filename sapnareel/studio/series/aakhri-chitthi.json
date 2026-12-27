@@ -1116,8 +1116,7 @@
       "meera"
      ],
      "mood": "dar",
-     "motion": "The young woman pulls the last thread and a hidden envelope slides out of the old mail sack lining into her hands",
-     "qc_ok": true
+     "motion": "The young woman pulls the last thread and a hidden envelope slides out of the old mail sack lining into her hands"
     },
     {
      "narration": "नानाजी ने ये चिट्ठी अपनी मौत से कुछ दिन पहले लिखी थी। मीरा बेटी, अगर तू ये पढ़ रही है, तो तूने वो कर दिखाया, जो मैं सारी ज़िंदगी नहीं कर पाया।",
@@ -1163,8 +1162,7 @@
       "shanti"
      ],
      "mood": "pyaar",
-     "motion": "The old woman slowly looks up at the glowing sunset sky with tears and a peaceful smile as the wind moves her silver hair",
-     "qc_ok": true
+     "motion": "The old woman slowly looks up at the glowing sunset sky with tears and a peaceful smile as the wind moves her silver hair"
     },
     {
      "narration": "हरीश ने मीरा के सिर पर हाथ रखा। बोले, अब ये डाक का थैला तेरा है। इस पहाड़ में बहुत सी चिट्ठियाँ अब भी किसी का इंतज़ार कर रही हैं।",
@@ -1615,13 +1613,16 @@
     },
     {
      "narration": "फ़ोन पर एक तस्वीर आई। शांति जी, एक कुर्सी से बँधी, पीछे जली हुई दीवारें। मीरा ने तुरंत पहचाना। देवदार कोठी। वही जगह, जहाँ उनतालीस साल पहले आग लगी थी।",
-     "image_prompt": "Night, a hard flash photo taken inside a burnt roofless stone mansion with black charred walls. Exactly one person: Shanti in her pale yellow saree sits on a wooden chair, a thick rope around her and the chair back, her hair loosened, without glasses, tired and frightened but proud, not smiling, she looks straight at us",
+     "image_prompt": "Night, a hard flash photo taken inside a burnt roofless stone mansion with black charred walls. Exactly one person, large, from the knees up, her face turned to us: Shanti, 60, the same face as in the reference photo, all her hair silver, tied in a bun with a few loose silver strands, no glasses, pale yellow cotton saree, sits on a wooden chair, a thick rope wound around her arms and the back of the chair, tired and frightened but proud",
      "camera": "zoom-in",
      "refs": [
       "shanti"
      ],
      "mood": "dar",
-     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls"
+     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls",
+     "looks": {
+      "shanti": "Shanti, 60, kind face, silver hair in a bun with a few loose strands, pale yellow cotton saree"
+     }
     }
    ]
   },
