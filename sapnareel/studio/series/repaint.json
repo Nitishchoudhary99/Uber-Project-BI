@@ -19,13 +19,6 @@
     "rai"
    ]
   },
-  "13.2": {
-   "prompt": "Night in a small Indian kitchen, warm lamp. Exactly two women at a wooden table. On the left a young woman, 29, long completely straight black hair, red lipstick, no bindi, mustard yellow embroidered kurta with a yellow dupatta, lets a spoon of white sugar fall into her tea cup and smiles carelessly. On the right Sudha, an old woman of 58, grey hair in a bun, glasses, wrapped in a plain cream white cotton saree, under it a cream white blouse with short sleeves, bare lower arms, no jacket, nothing yellow; she holds a steel tea pot, has stopped moving and stares at the sugar spoon, suspicious",
-   "refs": [
-    "naina",
-    "maa"
-   ]
-  },
   "14.4": {
    "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit side by side on the floor against the wall. On the left a thin man with a long black beard and long hair, torn grey shirt, an iron chain around his wrists, leans over and whispers. On the right Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta, thick brown rope is wound many times around both her wrists and ties them together in her lap; she listens, frightened, and looks at him",
    "refs": [
@@ -41,7 +34,7 @@
    "refs": []
   },
   "18.4": {
-   "prompt": "Night in the mud under an old stone river bridge, huge pillars, dark water behind. Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta, stained with mud, and a thin bearded man in torn grey clothes stand left and right of a pillar. Each holds an ordinary black electric torch whose light beam falls on a grey metal box strapped to the pillar, with red and blue wires and a small dark rectangular display. Exactly two people, seen waist-up, horror on their faces",
+   "prompt": "Night in the mud under an old stone river bridge, dark water behind. In the middle a huge stone pillar with a grey metal box strapped to it at chest height, red and blue wires hang from it, a small dark rectangular display on its front. To the left of the pillar only Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta stained with mud. To the right of the pillar one thin man with a long black beard and torn grey clothes, who shines a black electric torch at the box. Both stare at the box in horror, seen waist-up. One woman and one man, nobody else",
    "refs": [
     "naina"
    ]
