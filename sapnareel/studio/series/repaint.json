@@ -1,13 +1,7 @@
 {
- "109vi-seedhi": {
-  "3.5": {
-   "prompt": "Night in an old Indian guest house, a long narrow corridor seen from the floor, very low camera. In the front, large and sharp, one dark wet print of a small bare foot shines on the smooth grey stone floor. Behind it more wet footprints of the same bare feet lead away along the middle of the corridor to a closed old wooden door at the far end. Warm yellow light comes through the gap under that door and glitters on the wet prints. Cold blue moonlight on the walls. An empty corridor, nobody there",
-   "refs": []
-  }
- },
  "malkin": {
   "17.6": {
-   "prompt": "Night in the kitchen of an old haveli, one warm lamp. Exactly two women. In the front, large and sharp, a maid's hand reaches in from the left and holds out a glass of white milk; along her forefinger on the glass runs one long pale old burn scar, turned to us. The maid herself stands at the left edge with a deep maroon veil over her whole face. Behind the glass, sharp, Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, a plain off-white cotton saree over a white blouse with long sleeves, no jewellery. She stares down at the burned finger, eyes wide with terror, lips parted. Dark window",
+   "prompt": "Night in the kitchen of an old haveli, one warm lamp, dark window. In the front, very large and sharp, one single hand of a maid in a long maroon sleeve holds a small round brass tray with one glass of white milk on it; the back of her forefinger, turned to us, has one long old burn scar of pale shiny wrinkled skin. Behind the tray, sharp, the head and shoulders of Savitri, a thin gentle Indian woman of 62 with white hair in a low bun and an off-white cotton saree over a white blouse, no jewellery. She looks down at the burned finger, her eyes wide with terror, her lips parted. Only her face is seen, not her hands",
    "refs": []
   },
   "17.7": {
@@ -17,7 +11,7 @@
    ]
   },
   "3.3": {
-   "prompt": "Daytime in the marble lounge of a five star hotel. Exactly two people, large in the picture. Tara, 28, short black hair that ends at her chin, pearl earrings, pale pink saree with small flowers and a dark red blouse, hugs Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, and kisses him on the cheek with a happy smile; both faces are seen clearly. In the front at the bottom a bouquet of red and white roses lies fallen on the shining marble floor, loose petals around it",
+   "prompt": "Daytime in the marble lounge of a five star hotel. Exactly two people, large in the picture, both faces turned to us. Tara, 28, short black hair that ends at her chin, pearl earrings, pale pink saree with small flowers and a dark red blouse, throws both arms around the neck of Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, and leans her cheek against his cheek; both laugh with joy like old friends who meet again. In the front at the bottom a bouquet of red and white roses lies fallen on the shining marble floor, loose petals around it",
    "refs": [
     "tara",
     "raghu"
@@ -30,7 +24,7 @@
    ]
   },
   "7.3": {
-   "prompt": "Night in the corridor of an old Indian prison after a power cut. In the front on the right, large and sharp, the iron barred door of a cell stands wide open; the cell behind it is dark and empty, only a bare stone bed and a crumpled grey blanket. A red alarm lamp on the wall glows and paints the bars and the stone walls red. An empty corridor, nobody there, bare walls without signs or numbers",
+   "prompt": "Night in the corridor of an old Indian prison, seen straight from the front. In the middle a big empty doorway in a thick stone wall leads into a dark prison cell. Its heavy door of iron bars has been swung all the way out to the right and stands against the wall, so the doorway is completely free. Inside the cell a bare stone bed and a crumpled grey blanket on the floor. A red alarm lamp above the doorway glows and paints the stone and the bars red. Everything sharp, nobody there, bare walls",
    "refs": []
   },
   "9.4": {
@@ -81,7 +75,7 @@
  },
  "aakhri-chitthi": {
   "3.6": {
-   "prompt": "Golden evening on a long old narrow iron footbridge with a wooden plank floor over a mountain river, deodar trees and snow peaks behind. In the front, large, his face turned to us, stands Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl; he leans with one hand on a wooden walking stick, his eyes full of tears and hope. Far behind him, at the other end of the long bridge, two small women have just arrived side by side: one in a pale yellow saree with a cream shawl, one in a khaki jacket with a red scarf",
+   "prompt": "Golden evening on a long old narrow iron footbridge with a wooden plank floor over a mountain river, deodar trees and snow peaks behind. In the front, large, his face turned to us, stands Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl; he leans with one hand on a wooden walking stick, his eyes full of tears and hope. Very far behind him, tiny at the other end of the long bridge, two women stand arm in arm: an old woman with silver hair, yellow saree and cream shawl, and a young woman with a long black braid, khaki jacket and red scarf",
    "refs": [
     "harish"
    ]
@@ -93,13 +87,6 @@
   "4.7": {
    "prompt": "Night, thick fog on a mountain road. In the front, large and sharp, a big black SUV stands with its headlights on, seen from the front corner, high body, roof rails, mud all over its bumper. Through the windscreen the dark shape of one man behind the steering wheel. Behind it in the fog a small old stone post office with one warm lit window",
    "refs": []
-  },
-  "6.3": {
-   "prompt": "Night at the open door of a small cottage, warm lamp light. Exactly two people face to face, both seen from the side, large in the picture. On the left Shanti, 60, silver hair in a neat bun on top of her head, thin reading glasses, pale yellow saree, cream woollen shawl, pushes a closed red cardboard box away from her with one steady hand, her eyes fierce and proud. On the right Mahendra, 66, heavy built, grey moustache, white kurta, saffron and white stole, holds the box; his smile is dying, his eyes turn cold",
-   "refs": [
-    "shanti",
-    "mahendra"
-   ]
   },
   "11.2": {
    "prompt": "Sunny day in a small wedding mandap with marigold garlands, green hills behind. Exactly two elderly people sit close side by side, large in the picture, both faces turned to us. On the left the bride Shanti, 60, silver hair in a neat bun on top of her head with a few marigolds in it, thin reading glasses, red silk saree with a gold border. On the right the groom Harish, 62, grey beard, round metal glasses, grey woollen cap, cream sherwani. They glance at each other and smile shyly like two children",

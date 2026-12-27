@@ -427,15 +427,14 @@
     },
     {
      "narration": "उसने धीरे से दरवाज़ा खोला। फ़र्श पर गीले पैरों के निशान थे — छोटे, नंगे पैर — जो सीधे कबीर के कमरे तक जा रहे थे।",
-     "image_prompt": "Night, an old Indian guest house, looking down at an angle on a floor of dry, smooth, dark grey stone in front of a closed old wooden door. Four small wet prints of a woman's bare feet, left, right, left, right, one after the other in a line towards the door, well apart from each other. Each print is flat and thin like a stamp made with water: one round heel, a narrow arch, a ball and five small toes, all toes point to the door. Avoid thick or blurred footprints. A weak yellow light falls through the gap under the door. No person, no puddle, no phone.",
+     "image_prompt": "Night in an old Indian guest house, a long narrow corridor seen from the floor, very low camera. In the front, large and sharp, one dark wet print of a small bare foot shines on the smooth grey stone floor. Behind it more wet footprints of the same bare feet lead away along the middle of the corridor to a closed old wooden door at the far end. Warm yellow light comes through the gap under that door and glitters on the wet prints. Cold blue moonlight on the walls. An empty corridor, nobody there",
      "camera": "pan-left",
      "fx": [
       "fog"
      ],
      "motion": "Water drips; the footprints glisten as the light moves along them",
      "image_prompt_first": "A long dark corridor of an old rest house, small wet bare footprints on the stone floor leading to a closed door, phone light, shining puddles",
-     "refs": [],
-     "qc_ok": true
+     "refs": []
     },
     {
      "narration": "उसने आरव को जगाया। दोनों ने कबीर का दरवाज़ा खटखटाया। कोई जवाब नहीं। दरवाज़ा अंदर से बंद था।",
