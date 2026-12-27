@@ -13,13 +13,16 @@
    "scenes": [
     {
      "narration": "पहाड़ों के बीच बसा छोटा सा शहर, रानीखेत। सुबह का कोहरा अभी छँटा भी नहीं था, और मीरा अपनी साइकिल पर डाक का थैला लटकाए, पुराने डाकघर की ओर चल पड़ी थी।",
-     "image_prompt": "Wide shot of a small Himalayan hill town at dawn, pine and deodar forests, thick morning fog in the valley, a young Indian woman (Meera, 26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) riding an old black bicycle with a brown canvas mail bag on a winding mountain road",
+     "image_prompt": "Early morning in the Himalayan hills of Ranikhet, soft golden sunlight through white mist, deodar trees, small village roofs far below. Exactly one person: Meera, a grown woman of 26, one single long black braid that lies over her right shoulder in front, khaki postal jacket, red woollen scarf, rides an old black bicycle towards us down an empty mountain road, a brown leather postbag at its side. Both hands on the handlebar, a small hopeful smile, her face clear and sharp",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
      "motion": "The young woman pedals the bicycle steadily along the mountain road towards the camera, her braids and red scarf moving in the wind, morning fog drifting slowly in the valley behind her",
-     "qc_ok": true
+     "image_prompt_first": "Wide shot of a small Himalayan hill town at dawn, pine and deodar forests, thick morning fog in the valley, a young Indian woman (Meera, 26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) riding an old black bicycle with a brown canvas mail bag on a winding mountain road",
+     "refs": [
+      "meera"
+     ]
     },
     {
      "narration": "आज डाकघर की सफ़ाई का दिन था। बरसों से बंद पड़ी लकड़ी की अलमारी खोली, तो धूल के बीच से एक नीला लिफ़ाफ़ा नीचे गिर पड़ा।",
@@ -77,17 +80,16 @@
     },
     {
      "narration": "मीरा कुछ पूछ पाती, उससे पहले ही वो बुज़ुर्ग उठे, और बिना एक शब्द कहे, धुंध भरी गली में कहीं ग़ायब हो गए।",
-     "image_prompt": "A narrow stone lane of an old hill town at dusk, blue fog and warm lamp light, the back of an older man in a brown woollen shawl and grey Pahadi cap walking away into the mist, Meera (long black braid, red woollen scarf) standing in the foreground watching him, moody and mysterious",
+     "image_prompt": "Evening blue hour in a misty old hill lane of stone houses, wet cobblestones, one warm street lamp. Exactly two people. In front, seen from behind over the shoulder and turned a little to us, Meera, a grown woman of 26, one single long black braid down her back, khaki postal jacket, red woollen scarf, looks after an old man, confused. Far ahead the old man in a long brown coat and grey cap hurries away into the mist, seen from behind",
      "camera": "zoom-out",
      "refs": [
-      "1.1",
-      "1.5"
+      "meera"
      ],
      "fx": [
       "fog"
      ],
      "motion": "The old man in the brown shawl walks away slowly into the misty lane, the young woman turns her head to watch him go, lamp light flickering in the fog",
-     "qc_ok": true
+     "image_prompt_first": "A narrow stone lane of an old hill town at dusk, blue fog and warm lamp light, the back of an older man in a brown woollen shawl and grey Pahadi cap walking away into the mist, Meera (long black braid, red woollen scarf) standing in the foreground watching him, moody and mysterious"
     },
     {
      "narration": "रात को मीरा ने अपने नानाजी का पुराना संदूक खोला। नानाजी भी कभी इसी डाकघर के पोस्टमास्टर थे। संदूक में चिट्ठियाँ थीं, तस्वीरें थीं, और एक ताले वाली डायरी।",

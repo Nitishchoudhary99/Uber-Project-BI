@@ -4,60 +4,19 @@
    "prompt": "Dusk in a ruined empty palace room in Jodhpur, broken plaster, cobwebs in the corners, dust and rubble on the floor. Exactly one person, large in the picture, seen from the waist up: Kamini, 45, sharp eyebrows, grey strands in her untidy black hair, tired face without make-up, an old faded torn plain red cotton saree without gold, bare neck and bare ears. She stands at a broken wooden window, one hand on the frame, and stares out with cold burning hate. Clear blue evening light from the window falls on her face, everything sharp. Bare walls, no animals, no lamps",
    "refs": [
     "kamini"
-   ]
+   ],
+   "looks": {
+    "kamini": "Kamini, 45, sharp eyebrows, grey strands in her loosely tied untidy black hair, tired face without make-up, an old faded torn plain red cotton saree, bare neck, bare ears, bare wrists, she owns no jewellery any more"
+   }
   },
   "17.2": {
    "prompt": "Night in the same ruined empty palace room in Jodhpur, broken plaster, cobwebs, dust. One single candle on an old scratched wooden table is the only light. Exactly one person, large in the picture, seen from the chest up: Kamini, 45, sharp eyebrows, grey strands in her untidy black hair, tired face without make-up, an old faded torn plain red cotton saree without gold, bare neck and bare ears. She holds the heavy black receiver of an old telephone to her ear, its curly cord hangs down out of the picture; the telephone itself is not in the picture. She speaks with a thin cruel smile, her eyes hard. Her face is clearly lit by the candle, everything sharp",
    "refs": [
     "kamini"
-   ]
-  }
- },
- "109vi-seedhi": {
-  "1.4": {
-   "prompt": "Morning in the Thar desert, golden sand dunes. An open old white jeep without roof and without doors drives along an empty road, seen from the side. Exactly three people sit in it one behind the other. In front at the only steering wheel Aarav, 28, short messy black hair, light stubble, black hooded sweatshirt, drives and looks ahead. Next to him Riya, 25, wavy shoulder-length hair blown by the wind, olive-green jacket, arms folded, looks worried. On the back seat Kabir, 27, full black beard, black-framed glasses, maroon shirt, holds a big video camera on his lap with both hands. Plain white jeep, no letters",
-   "refs": [
-    "aarav",
-    "riya",
-    "kabir"
-   ]
-  },
-  "1.7": {
-   "prompt": "Dusk at the edge of a desert village, last orange light on the horizon, a few mud houses far behind. Exactly one person, seen from the waist up: Dadi Kesar, 78, a very old village woman with a deeply wrinkled dark face, a small silver nose pin, a faded white odhni over her grey hair, silver bangles. One of her eyes is dull and pale grey like the eye of a blind old woman, both eyes lie deep and natural in her face. She holds one lantern with a small flame behind its glass at shoulder height, its warm light falls on her face, and she raises her other open hand in warning",
-   "refs": [
-    "kesar"
-   ]
-  },
-  "1.8": {
-   "prompt": "Dusk on the sandy path of a desert village, mud houses behind. Exactly two people, seen from the side, face to face, down to the waist. On the left Dadi Kesar, 78, deeply wrinkled dark face, faded white odhni over her grey hair, a small silver nose pin, holds up one closed iron lantern with a small calm flame inside its glass and stares up at the young man in shock, her lips trembling. On the right Aarav, 28, short messy black hair, light stubble, black hooded sweatshirt, looks at her, confused. The warm light of the lantern falls on both faces",
-   "refs": [
-    "kesar",
-    "aarav"
-   ]
-  },
-  "2.2": {
-   "prompt": "Night in an ancient Rajasthani stepwell, high carved sandstone walls and long stone steps, cold blue moonlight. Exactly one person comes down the steps towards us, seen down to the knees: Riya, 25, wavy shoulder-length hair, small gold hoops, olive-green jacket over a white T-shirt. In her right hand she holds a small black electric flashlight, its bright white beam falls on the steps in front of her. She counts the steps, lips slightly parted, shoulders pulled up from the cold, afraid. Her whole face is clearly lit",
-   "refs": [
-    "riya"
-   ]
-  },
-  "2.8": {
-   "prompt": "Night. A black video camera stands on a tripod and its big round front lens fills the middle of the picture. On the outside of the lens glass someone has left a wet hand print in dark red henna: the flat print of one small slim hand, five fingers, with fine flower patterns, thin water drops running down from it. It is only a print on the glass, no real hand and no person in the picture. Cold moonlight, everything sharp",
-   "refs": []
-  }
- },
- "aakhri-chitthi": {
-  "1.1": {
-   "prompt": "Early morning in the Himalayan hills of Ranikhet, soft golden sunlight through white mist, deodar trees, small village roofs far below. Exactly one person: Meera, a grown woman of 26, one single long black braid that lies over her right shoulder in front, khaki postal jacket, red woollen scarf, rides an old black bicycle towards us down an empty mountain road, a brown leather postbag at its side. Both hands on the handlebar, a small hopeful smile, her face clear and sharp",
-   "refs": [
-    "meera"
-   ]
-  },
-  "1.6": {
-   "prompt": "Evening blue hour in a misty old hill lane of stone houses, wet cobblestones, one warm street lamp. Exactly two people. In front, seen from behind over the shoulder and turned a little to us, Meera, a grown woman of 26, one single long black braid down her back, khaki postal jacket, red woollen scarf, looks after an old man, confused. Far ahead the old man in a long brown coat and grey cap hurries away into the mist, seen from behind",
-   "refs": [
-    "meera"
-   ]
+   ],
+   "looks": {
+    "kamini": "Kamini, 45, sharp eyebrows, grey strands in her loosely tied untidy black hair, tired face without make-up, an old faded torn plain red cotton saree, bare neck, bare ears, bare wrists, she owns no jewellery any more"
+   }
   }
  }
 }
