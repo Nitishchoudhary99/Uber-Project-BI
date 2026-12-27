@@ -48,15 +48,16 @@
     },
     {
      "narration": "मीरा ने पोस्टमास्टर काका से पूछा। काका का चेहरा उतर गया। बोले, देवदार कोठी तो उनतालीस साल पहले एक रात आग में जल गई थी। और शांति, उस रात के बाद किसी ने उसे दोबारा नहीं देखा।",
-     "image_prompt": "An elderly Indian postmaster with thick glasses, grey sweater and woollen Pahadi cap, sitting behind a worn wooden counter with old brass scales and rubber stamps, looking troubled, Meera (26, long black braid, khaki postal jacket, red woollen scarf) standing in front holding a blue envelope, dim warm light",
+     "image_prompt": "Dim warm morning light in a small old mountain post office. Exactly two grown-up people of the same height stand face to face, a worn wooden counter between them. On the left behind the counter an elderly Indian postmaster with thick glasses, grey sweater and a round flat brown woollen Himachali cap, looks down at a letter, shocked and troubled. On the right in front of the counter a young woman of 26, Meera, adult face, one long black braid, khaki postal jacket, red woollen scarf, a brown leather postbag over her shoulder, holds a pale blue envelope out to him and looks at him with a question in her eyes. Both faces clear. Old brass scales on the counter. Plain empty walls",
      "camera": "pan-left",
      "refs": [
-      "1.1"
+      "meera"
      ],
      "fx": [
       "dust"
      ],
-     "motion": "The old postmaster looks up from his counter, his face falling with worry as he slowly shakes his head, the young woman in the red scarf listens anxiously"
+     "motion": "The old postmaster looks up from his counter, his face falling with worry as he slowly shakes his head, the young woman in the red scarf listens anxiously",
+     "image_prompt_first": "An elderly Indian postmaster with thick glasses, grey sweater and woollen Pahadi cap, sitting behind a worn wooden counter with old brass scales and rubber stamps, looking troubled, Meera (26, long black braid, khaki postal jacket, red woollen scarf) standing in front holding a blue envelope, dim warm light"
     },
     {
      "narration": "शाम को मीरा चाय की दुकान पर बैठी लिफ़ाफ़े को देख रही थी। तभी पास बैठे एक बुज़ुर्ग की नज़र उस लिखावट पर पड़ी, और उनके हाथ से चाय का गिलास छूट गया।",
@@ -90,16 +91,17 @@
     },
     {
      "narration": "रात को मीरा ने अपने नानाजी का पुराना संदूक खोला। नानाजी भी कभी इसी डाकघर के पोस्टमास्टर थे। संदूक में चिट्ठियाँ थीं, तस्वीरें थीं, और एक ताले वाली डायरी।",
-     "image_prompt": "A cosy small room in a wooden mountain house at night, a single oil lamp, Meera (26, long black braid, khaki postal jacket, red woollen scarf) kneeling beside an old tin trunk full of yellowed letters and black and white photographs, holding a small leather diary with a tiny brass lock",
+     "image_prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person, seen from the front and close, down to the waist: Meera, a grown woman of 26, adult face, one long black braid over her shoulder, khaki postal jacket without badges, red woollen scarf. She sits on the floor and holds a small brown leather diary in both hands in front of her chest; the diary is closed with a leather strap and a small brass padlock, clearly visible. She looks down at the lock, curious. In her lap and in front of her lie many old black and white photographs and yellowed folded papers. Behind her the raised lid of an old brown leather trunk",
      "camera": "pan-right",
      "refs": [
-      "1.1"
+      "meera"
      ],
      "fx": [
       "flicker",
       "dust"
      ],
-     "motion": "The young woman lifts a small leather diary out of the old trunk and turns it over in her hands, the oil lamp flame flickering softly"
+     "motion": "The young woman lifts a small leather diary out of the old trunk and turns it over in her hands, the oil lamp flame flickering softly",
+     "image_prompt_first": "A cosy small room in a wooden mountain house at night, a single oil lamp, Meera (26, long black braid, khaki postal jacket, red woollen scarf) kneeling beside an old tin trunk full of yellowed letters and black and white photographs, holding a small leather diary with a tiny brass lock"
     },
     {
      "narration": "तभी दरवाज़े के नीचे से सरसराता हुआ एक काग़ज़ अंदर आया। उस पर काँपते हाथों से लिखा था, इस चिट्ठी को जला दो। मीरा ने दरवाज़ा खोला, बाहर सिर्फ़ अँधेरा था।",

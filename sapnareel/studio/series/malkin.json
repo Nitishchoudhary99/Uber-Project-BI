@@ -152,11 +152,11 @@
     },
     {
      "narration": "पर अनन्या को कुछ पता नहीं था। वो हर सुबह उसके लिए चाय रखती, बिना कुछ बोले। और रघु हर सुबह मुस्कुराता, जैसे उसे दुनिया का सबसे बड़ा तोहफ़ा मिला हो।",
-     "image_prompt": "Early morning in a tiny plain servant quarter kitchen, soft window light, steel utensils on a shelf. Exactly two people. Ananya in front sets a steel cup of chai on the shelf, her face turned away. A few steps behind her Raghav, the only man in the picture, stands in the doorway in his plain white shirt with a soft grateful smile. There is no second man and no one else",
+     "image_prompt": "Early morning in a tiny plain kitchen, soft window light, steel utensils on a shelf. Exactly two people. In front on the left Ananya in a simple red saree puts a steel cup of tea down on a wooden table, her face turned away, sad. Behind her on the right in the open doorway stands Raghav, 32, short black hair, light stubble, sharp jawline, plain white shirt with rolled-up sleeves, looks at the cup with a soft grateful smile. Both faces clear",
      "camera": "pan-right",
      "refs": [
-      "ananya",
-      "raghu"
+      "raghu",
+      "ananya"
      ],
      "mood": "pyaar",
      "image_prompt_first": "morning light in a tiny servant quarter kitchen, the young woman placing a cup of chai on a shelf without looking, the man smiling softly behind her"

@@ -1,24 +1,15 @@
 {
- "aakhri-chitthi": {
-  "1.4": {
-   "prompt": "Dim warm morning light in a small old mountain post office. Exactly two grown-up people of the same height stand face to face, a worn wooden counter between them. On the left behind the counter an elderly Indian postmaster with thick glasses, grey sweater and a round flat brown woollen Himachali cap, looks down at a letter, shocked and troubled. On the right in front of the counter a young woman of 26, Meera, adult face, one long black braid, khaki postal jacket, red woollen scarf, a brown leather postbag over her shoulder, holds a pale blue envelope out to him and looks at him with a question in her eyes. Both faces clear. Old brass scales on the counter. Plain empty walls",
+ "malkin": {
+  "17.1": {
+   "prompt": "Dusk in a ruined empty palace room in Jodhpur, broken plaster, cobwebs in the corners, dust and rubble on the floor, a few bats fly high under the ceiling. Exactly one person, large in the picture, seen from the waist up: Kamini, 45, sharp eyebrows, grey strands in her loose untidy black hair, tired face without make-up, an old faded torn red cotton saree, bare neck and bare ears without any jewellery. She stands at a broken wooden window, one hand on the frame, and stares out with cold burning hate. Clear blue evening light from the window falls on her face, everything sharp. No lamps",
    "refs": [
-    "meera"
+    "kamini"
    ]
   },
-  "1.7": {
-   "prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person, seen from the front and close, down to the waist: Meera, a grown woman of 26, adult face, one long black braid over her shoulder, khaki postal jacket without badges, red woollen scarf. She sits on the floor and holds a small brown leather diary in both hands in front of her chest; the diary is closed with a leather strap and a small brass padlock, clearly visible. She looks down at the lock, curious. In her lap and in front of her lie many old black and white photographs and yellowed folded papers. Behind her the raised lid of an old brown leather trunk",
+  "17.2": {
+   "prompt": "Night in the same ruined empty palace room in Jodhpur, broken plaster, cobwebs, dust. One single candle burns on an old scratched wooden table and is the only light. Exactly one person, large in the picture, seen from the waist up: Kamini, 45, sharp eyebrows, grey strands in her loose untidy black hair, tired face without make-up, an old faded torn red cotton saree, bare neck and bare ears without any jewellery. She sits at the table, an old black rotary dial telephone stands before her and she holds its receiver to her ear, and speaks with a thin cruel smile, her eyes hard. Her face is clearly lit by the candle, everything sharp",
    "refs": [
-    "meera"
-   ]
-  }
- },
- "malkin": {
-  "2.2": {
-   "prompt": "Early morning in a tiny plain kitchen, soft window light, steel utensils on a shelf. Exactly two people. In front on the left Ananya in a simple red saree puts a steel cup of tea down on a wooden table, her face turned away, sad. Behind her on the right in the open doorway stands Raghav, 32, short black hair, light stubble, sharp jawline, plain white shirt with rolled-up sleeves, looks at the cup with a soft grateful smile. Both faces clear",
-   "refs": [
-    "raghu",
-    "ananya"
+    "kamini"
    ]
   }
  },
@@ -80,6 +71,20 @@
   "2.8": {
    "prompt": "Night. A black video camera stands on a tripod and its big round front lens fills the middle of the picture. On the outside of the lens glass someone has left a wet hand print in dark red henna: the flat print of one small slim hand, five fingers, with fine flower patterns, thin water drops running down from it. It is only a print on the glass, no real hand and no person in the picture. Cold moonlight, everything sharp",
    "refs": []
+  }
+ },
+ "aakhri-chitthi": {
+  "1.1": {
+   "prompt": "Early morning in the Himalayan hills of Ranikhet, soft golden sunlight through white mist, deodar trees, small village roofs far below. Exactly one person: Meera, a grown woman of 26, one single long black braid that lies over her right shoulder in front, khaki postal jacket, red woollen scarf, rides an old black bicycle towards us down an empty mountain road, a brown leather postbag at its side. Both hands on the handlebar, a small hopeful smile, her face clear and sharp",
+   "refs": [
+    "meera"
+   ]
+  },
+  "1.6": {
+   "prompt": "Evening blue hour in a misty old hill lane of stone houses, wet cobblestones, one warm street lamp. Exactly two people. In front, seen from behind over the shoulder and turned a little to us, Meera, a grown woman of 26, one single long black braid down her back, khaki postal jacket, red woollen scarf, looks after an old man, confused. Far ahead the old man in a long brown coat and grey cap hurries away into the mist, seen from behind",
+   "refs": [
+    "meera"
+   ]
   }
  }
 }
