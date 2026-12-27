@@ -24,13 +24,13 @@
    }
   },
   "15.5": {
-   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly two people, large in the picture. In front Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, has fallen on her knees, her hands folded, weeps and begs with her face turned up. Before her stands Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, the edge of a thick white gauze bandage on his left shoulder shows inside the open collar of his shirt, his arms hang down at his sides, he turns his face away from her, hurt, his eyes wet",
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly two people, large in the picture. In front Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, kneels on the floor, her folded hands lifted, her face toward us, twisted with crying, brows drawn up, the corners of her mouth pulled down, eyes red, cheeks wet. Behind her stands Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, his arms hang down, he has turned his face away from her, hurt",
    "refs": [
     "tara",
     "raghu"
    ],
    "looks": {
-    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar"
    }
   },
   "15.6": {
@@ -42,31 +42,11 @@
    "looks": {
     "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
    }
-  },
-  "18.3": {
-   "prompt": "Night in the lamp-lit hall of a haveli, dark windows. Exactly two people, large in the picture. On the right Tara, 28, short black hair that ends at her chin, pearl earrings, a plain black cotton saree over a black blouse, caught, turns her face to us with a crooked bitter grin. On the left behind her Raghav, 32, sharp jawline, short black hair, light stubble, white shirt with rolled-up sleeves, stunned, holds in one hand the long black veil that he has just pulled off her head",
-   "refs": [
-    "tara",
-    "raghu"
-   ],
-   "looks": {
-    "tara": "Tara, 28, short black hair that ends at her chin, pearl earrings, plain black cotton saree, black blouse"
-   }
-  },
-  "18.4": {
-   "prompt": "Night in the lamp-lit hall of a haveli, dark windows. Exactly two people. In front, large, from the chest up, Tara, 28, short black hair that ends at her chin, pearl earrings, a plain black cotton saree over a black blouse, laughs like a mad woman, her eyes wide open and wet, her face turned to us. Some steps behind her Raghav, 32, sharp jawline, short black hair, light stubble, white shirt with rolled-up sleeves, stares at her with fury, fists clenched",
-   "refs": [
-    "tara",
-    "raghu"
-   ],
-   "looks": {
-    "tara": "Tara, 28, short black hair that ends at her chin, pearl earrings, plain black cotton saree, black blouse"
-   }
   }
  },
  "aakhri-chitthi": {
   "7.2": {
-   "prompt": "Night in 1987, faded old film colours. A big old wooden mansion burns behind tall deodar trees, orange firelight and smoke. Exactly one person, large in the front: a young Indian man of 25 with a black moustache and a dark jacket runs fast towards us, away from the burning house, one leg high in the air, breathless, looking back over his shoulder in fear; one old metal oil can swings in his hand",
+   "prompt": "Night in 1987, faded old film colours. Exactly one person, large in the front, seen from the front, his face and chest toward us: a young Indian man of 25 with a black moustache and a dark jacket runs on a forest path straight toward the camera, breathless, his eyes wide with fear, one old metal oil can in his hand. Far behind his back a big old wooden mansion stands in flames between tall deodar trees, orange firelight and smoke, the path behind him empty",
    "refs": []
   },
   "8.2": {
@@ -76,7 +56,7 @@
    ]
   },
   "8.5": {
-   "prompt": "A plain hospital room, soft daylight. Exactly three people, large in the picture, faces seen clearly. In the middle Shanti, 60, silver hair in a neat round bun, thin round reading glasses, pale yellow cotton saree, cream woollen shawl, holds Meera, 26, one single long black braid over her shoulder, khaki jacket, red woollen scarf, in her arms like a daughter, tears on her cheeks; Meera's face is turned to us, her eyes closed. Behind them Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl, dark trousers, looks at them, moved",
+   "prompt": "A plain hospital room, soft daylight. Exactly three grown-up people, seen from the chest up, large in the picture. Two women of the same height stand and embrace, cheek to cheek. On the left Shanti, 60, silver hair in a neat round bun, thin round reading glasses, pale yellow cotton saree, cream woollen shawl, tears on her cheeks. On the right Meera, a grown young woman of 26, one single long black braid over her shoulder, khaki jacket, red woollen scarf, her eyes closed, her chin on Shanti's shoulder. Behind them stands Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl, looks at them, moved",
    "refs": [
     "shanti",
     "meera",
@@ -136,7 +116,7 @@
    ]
   },
   "1.7": {
-   "prompt": "Dusk at the edge of a desert village, last orange light on the horizon, a few mud houses far behind. Exactly one person, seen from the chest up, large in the picture, her face turned to us: Dadi Kesar, 78, the same face as in the reference photo, deeply wrinkled dark face, one large round silver nose ring in the side of her nose, faded white odhni over her grey hair and wrapped around her shoulders and arms, her left eye cloudy white. An old lit lantern hangs from her one raised fist beside her face, the thin wire handle in her closed fist at the top, the glowing glass below it; its warm light falls on her face. She looks at us with a grave warning",
+   "prompt": "Dusk at the edge of a desert village, last orange light on the horizon, a few mud houses far behind. Exactly one person, seen from the waist up, large in the picture, her face turned to us: Dadi Kesar, 78, the same face as in the reference photo, deeply wrinkled dark face, a small round silver nose ring, faded white odhni over her grey hair, thick silver bangles. One of her eyes is cloudy white and blind, the other eye is dark brown and sharp. She holds an old lit lantern before her chest, both hands together around its bottom, the light shines up on her face. She looks at us with a grave warning",
    "refs": [
     "kesar"
    ]
