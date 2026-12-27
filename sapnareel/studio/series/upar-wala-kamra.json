@@ -477,12 +477,12 @@
     },
     {
      "narration": "मीरा ने आख़िरी बार वो लोरी गाई। पीहू पापा की गोद में मुस्कुराते हुए सो गई।",
-     "image_prompt": "An upstairs attic room under a sloping wooden roof, one small window, soft golden dawn light. Vikram, a man with short black hair, grey at the temples, in his brown sweater, sits on the floor and holds little Pihu in her yellow cardigan asleep in his lap, her head on his chest, a peaceful smile on her face. Beside them Meera, one long braid, maroon shawl, strokes the child's hair and sings softly with tears in her eyes. Exactly three people: one man, one woman, one small girl",
+     "image_prompt": "An upstairs attic room under a sloping wooden roof, soft golden dawn light from one small window. Exactly three people: one man, one woman, one small girl. Vikram, short black hair with grey at the temples, light stubble, brown sweater over a checked shirt, sits on the floor and holds Pihu, two short braids with red ribbons, yellow woollen cardigan, asleep in his lap, her head on his chest, a peaceful smile. Beside them Meera, her long dark hair in exactly one loose braid over her shoulder, maroon shawl over a cream kurta, her face turned to us, bends to the child, strokes her hair and sings softly with tears in her eyes",
      "camera": "push-in",
      "refs": [
-      "vikram",
+      "meera",
       "pihu",
-      "meera"
+      "vikram"
      ],
      "fx": [
       "dust"
@@ -491,7 +491,7 @@
     },
     {
      "narration": "सुबह की पहली धूप में, धुंध के बीच, दो परछाइयाँ धीरे-धीरे घुल गईं। एक बड़ी... और एक छोटी।",
-     "image_prompt": "Sunrise over a misty Himachal hillside with pine trees. Far away in the mist exactly two faint shadows walk away hand in hand, one tall man and one small girl with two braids, already half dissolved into the golden light. Nobody else",
+     "image_prompt": "Sunrise over a misty Himachal hillside with pine trees. In the golden mist exactly two dark silhouettes walk away from us side by side, hand in hand: one tall man in a sweater, and one small girl with two short braids. They are already half dissolved into the light. Plain bright mist all around them, soft grass under their feet",
      "camera": "pull-out",
      "fx": [
       "fog"
