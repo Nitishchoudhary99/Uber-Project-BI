@@ -131,7 +131,8 @@
       "He scrolls slowly, the falling graph reflected in his eyes, he sighs and leans back",
       "A fan turns overhead, papers stir, Aarav drops his head into his hands",
       "He lifts his head and looks out at the dark city, lights blinking far away"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तभी कबीर एक पीली पड़ चुकी अख़बार की कतरन लेकर आया। उन्नीस सौ इकतीस की ख़बर — राजस्थान के कालीसर गाँव की एक बावड़ी। दिन में उसकी एक सौ आठ सीढ़ियाँ हैं। रात को... एक सौ नौ।",
@@ -149,7 +150,8 @@
       "Aarav leans closer, his eyes move across the faded photo of the stepwell",
       "Kabir taps the photo with his finger and grins, the lamp flickers",
       "Both men look at each other in silence, shadows sway on the wall"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "ख़बर की आख़िरी लाइन थी, 'जो भी एक सौ नौवीं सीढ़ी पर पैर रखता है, वो कभी लौटकर नहीं आता।' आरव की आँखें चमक उठीं। उसे अपना अगला वीडियो मिल गया था।",
@@ -166,7 +168,8 @@
       "His pupils widen, a faint smile forms at the corner of his mouth",
       "He breathes in slowly, the light in his eyes grows brighter",
       "He blinks once and his face turns determined, shadows deepen"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रिया, उनकी कैमरा-वुमन, ने मना किया। पर अगली सुबह तीनों एक पुरानी जीप में थार के रेगिस्तान की ओर निकल पड़े।",
@@ -200,7 +203,8 @@
       "A wooden door creaks slightly shut, dust drifts in the red light",
       "A crow takes off from a rooftop, the blood-red sky darkens",
       "The lane stays silent and empty, the black cloths sway in the wind"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "गाँव के बाहर, कीकर के पेड़ों के पीछे, वो बावड़ी थी। पत्थर की सीढ़ियाँ नीचे अँधेरे पानी तक उतरती थीं, जैसे धरती का कोई गहरा घाव हो।",
@@ -215,7 +219,8 @@
       "Mist rolls down the stone steps, the dead thorn trees sway",
       "A slow ripple spreads from the centre of the green water as if something moved below",
       "The camera hangs over the dark water, the mist thickens, light fades"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तभी पीछे से एक काँपती आवाज़ आई। 'सूरज ढलने के बाद बावड़ी मत जाना।' मुड़कर देखा, तो एक बहुत बूढ़ी औरत खड़ी थी — केसर दादी।",
@@ -277,7 +282,8 @@
       "fog"
      ],
      "who": "kabir",
-     "image_prompt_first": "Night, Aarav, Riya and Kabir with headlamps and cameras walking through thorny bushes towards the stepwell entrance, beams of light cutting through mist"
+     "image_prompt_first": "Night, Aarav, Riya and Kabir with headlamps and cameras walking through thorny bushes towards the stepwell entrance, beams of light cutting through mist",
+     "qc_ok": true
     },
     {
      "narration": "शाम की आख़िरी रोशनी में रिया ने सीढ़ियाँ गिनी थीं — पूरी एक सौ आठ। अब वो फिर गिनती करती हुई नीचे उतर रही थी। एक, दो, तीन... और ठंड हर क़दम पर बढ़ती जा रही थी।",
@@ -302,7 +308,8 @@
       "flicker"
      ],
      "motion": "Kabir slowly turns his head, pressing the headphones to his ears, eyes widening",
-     "image_prompt_first": "Kabir crouching on stone steps at night with big headphones on and a microphone held out, eyes wide with fear, green night-vision glow on his face"
+     "image_prompt_first": "Kabir crouching on stone steps at night with big headphones on and a microphone held out, eyes wide with fear, green night-vision glow on his face",
+     "qc_ok": true
     },
     {
      "narration": "आरव ने कैमरा घुमाया। ऊपर, सीढ़ियों के सिरे पर, एक लाल साया खड़ा था। पलक झपकी, और वहाँ कोई नहीं था।",
@@ -310,7 +317,8 @@
      "camera": "zoom-in",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रिया की गिनती जारी थी। एक सौ छह, एक सौ सात, एक सौ आठ। वो पानी के किनारे पहुँच गई थी। पर उसके पैर के नीचे, काले पानी के अंदर, एक और सीढ़ी थी।",
@@ -321,7 +329,8 @@
      ],
      "motion": "Dark water ripples gently around the shoe, a faint glow appears under the surface",
      "image_prompt_first": "Close-up of a sneaker at the edge of black water at night, just under the surface one more carved stone step faintly visible, headlamp reflection on the water",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "'एक सौ नौ,' उसके होंठों से निकला। उसी पल तीनों की टॉर्चें एक साथ बुझ गईं। अँधेरे में सिर्फ़ पानी की आवाज़ थी... और पायल की।",
@@ -330,7 +339,8 @@
      "fx": [
       "fog"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "कबीर चीख़ा। किसी ने उसके टख़ने को पकड़ा था — ठंडा, गीला हाथ। आरव ने उसे ऊपर खींचा, और तीनों बदहवास होकर सीढ़ियाँ चढ़ने लगे।",
@@ -344,7 +354,8 @@
       "flicker"
      ],
      "motion": "They scramble up the steps, the phone light swinging wildly",
-     "image_prompt_first": "Aarav pulling Kabir up the stone steps in panic at night, Riya ahead with a flickering phone light, water splashing, terror on their faces"
+     "image_prompt_first": "Aarav pulling Kabir up the stone steps in panic at night, Riya ahead with a flickering phone light, water splashing, terror on their faces",
+     "qc_ok": true
     },
     {
      "narration": "ऊपर पहुँचकर रिया ने कैमरा देखा। लेंस पर एक गीले हाथ का निशान था। मेंहदी से रचा हुआ — एक दुल्हन का हाथ।",

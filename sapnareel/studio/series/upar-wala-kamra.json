@@ -673,16 +673,16 @@
     },
     {
      "narration": "मीरा की साँस रुक गई। ये ड्रॉइंग उसने पहले भी देखी थी। एक साल पहले, पीहू ने बिल्कुल ऐसी ही बनाई थी। वही घर, वही खिड़की, वही चोटी।",
-     "image_prompt": "Overcast afternoon in front of a small hill hut. Exactly one person: Meera, her long braid over her maroon shawl, holds two children's crayon drawings side by side and compares them; both show the same house with a woman with a long braid in the upper window. Her eyes are wide with shock, lips parted, not smiling",
+     "image_prompt": "A warm memory from a year ago, soft golden afternoon light in an attic room with a wooden swing in the background. Exactly one child: Pihu, 8, Indian girl, two short braids with red ribbons, yellow woollen cardigan, lies on her stomach on the wooden floor and draws with a crayon, a happy little smile. In front of her, turned to the viewer, lies one sheet of paper with her crayon drawing: a red house, and in its upper window a woman with one long braid. A few crayons lie around it",
      "camera": "push-in",
      "refs": [
-      "meera"
+      "pihu"
      ],
      "image_prompt_first": "split image: two nearly identical children's crayon drawings side by side, one older and creased with a red ribbon on it, one new, both showing a woman with a long braid in an upper window"
     },
     {
      "narration": "दरवाज़ा खुला। मोहन खड़ा था, हाथ में तारा की दवाइयों की थैली। उसने मीरा को देखा, और थैली उसके हाथ से गिर गई। गोलियाँ फ़र्श पर बिखर गईं।",
-     "image_prompt": "The open door of a poor hut, dim light inside. Mohan stands in the doorway, frozen with terror; a paper bag has just slipped from his hand and white pills scatter over the stone floor. Meera faces him, seen from the side, serious, her eyes searching his face, no smile. Exactly two people",
+     "image_prompt": "The open door of a poor hill hut, dim light inside. In the doorway stands Mohan, 45, thick moustache, woollen cap, faded brown jacket, frozen with terror, both hands open and empty in front of him. On the stone step at his feet lies one torn paper bag, white pills are scattered around it. Opposite him Meera, one long dark braid, maroon shawl over a cream kurta, seen from the side, serious, looks into his face. Exactly two people",
      "camera": "push-in",
      "refs": [
       "mohan",

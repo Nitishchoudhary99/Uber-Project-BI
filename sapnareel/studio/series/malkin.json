@@ -147,7 +147,8 @@
      "camera": "push-in",
      "refs": [
       "raghu"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "पर अनन्या को कुछ पता नहीं था। वो हर सुबह उसके लिए चाय रखती, बिना कुछ बोले। और रघु हर सुबह मुस्कुराता, जैसे उसे दुनिया का सबसे बड़ा तोहफ़ा मिला हो।",
@@ -173,7 +174,8 @@
      "fx": [
       "rain"
      ],
-     "image_prompt_first": "heavy monsoon rain on a haveli rooftop at dusk, the man catching the young woman in his arms as she slips, both drenched, faces very close, intense eye contact"
+     "image_prompt_first": "heavy monsoon rain on a haveli rooftop at dusk, the man catching the young woman in his arms as she slips, both drenched, faces very close, intense eye contact",
+     "qc_ok": true
     },
     {
      "narration": "अनन्या ने नज़रें फेर लीं। पर उस रात, पहली बार, उसने दरवाज़ा बंद नहीं किया।",
@@ -182,7 +184,8 @@
      "refs": [
       "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "अगले दिन समर आया। सबके सामने रघु के मुँह पर पानी फेंका। बोला, नौकर की औक़ात नौकर जैसी। रघु ने बस चेहरा पोंछा, और हल्का सा मुस्कुरा दिया।",
@@ -193,7 +196,8 @@
       "raghu"
      ],
      "mood": "gussa",
-     "image_prompt_first": "a rich arrogant young man in a white designer suit throwing a glass of water on the calm man's face in a luxurious garden party, guests laughing"
+     "image_prompt_first": "a rich arrogant young man in a white designer suit throwing a glass of water on the calm man's face in a luxurious garden party, guests laughing",
+     "qc_ok": true
     },
     {
      "narration": "रात को अनन्या ने रघु की कमीज़ धोने को उठाई। जेब से एक काला कार्ड गिरा। उस पर सुनहरे अक्षरों में लिखा था, सिंघानिया ग्रुप, चेयरमैन।",
@@ -204,7 +208,8 @@
      ],
      "mood": "dar",
      "motion": "The woman's trembling hand slowly turns the black card with gold letters, the lamp light glinting on it, her shocked eyes in the background",
-     "image_prompt_first": "close-up of a woman's hand holding a matte black metal card with gold lettering that fell from a white shirt pocket, dim lamp light, shocked eyes reflected"
+     "image_prompt_first": "close-up of a woman's hand holding a matte black metal card with gold lettering that fell from a white shirt pocket, dim lamp light, shocked eyes reflected",
+     "qc_ok": true
     }
    ]
   },

@@ -1,24 +1,5 @@
 {
  "raat-gyarah-baje": {
-  "10.1": {
-   "prompt": "Close-up of a pile of fresh folded newspapers on a wooden stall in early morning light, a cup of tea beside it. The front page of the top one is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, gold-rimmed glasses, black bandhgala, a cold smile; around it only thin grey lines instead of print. No people in the street. Handwritten in Hindi: \"राय ग्रुप ने ख़रीदा रेडियो चाँदनी\"",
-   "refs": [
-    "rai"
-   ]
-  },
-  "10.3": {
-   "prompt": "Bright morning in the lobby of a radio station, sunlight through big windows, polished stone floor. Exactly one person: Sudha, 58, grey hair in a bun, one pair of glasses on her nose, nothing hangs on her chest, plain cream cotton saree with a white cotton blouse, stands frozen with shock, wide eyes, one hand over her mouth, the other hand open and empty. At her feet an Indian three-tier steel tiffin carrier has fallen open on its side, thin yellow cooked lentil soup runs out of it over the floor in a big flat puddle",
-   "refs": [
-    "maa"
-   ]
-  },
-  "10.4": {
-   "prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front, close to the viewer, Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree with a white cotton blouse, runs towards the viewer to get away, body leaning forward, tears on her pale face, she looks down. Far behind her in the middle of the lobby stands Rajeev Rai, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, short black bandhgala jacket and straight black trousers, hands behind his back, and looks after her with a thin cold smile",
-   "refs": [
-    "maa",
-    "rai"
-   ]
-  },
   "14.4": {
    "prompt": "Night in a bare brick cellar, one weak bulb. Exactly two people sit side by side on the floor against the wall. On the left a thin man with a long black beard and long hair, torn grey shirt, an iron chain around his wrists, leans over and whispers. On the right Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta, thick brown rope is wound many times around both her wrists and ties them together in her lap; she listens, frightened, and looks at him",
    "refs": [
@@ -26,40 +7,14 @@
    ]
   },
   "14.6": {
-   "prompt": "Close-up at night in a dark brick cellar, light of one weak bulb. The two hands of a woman in mustard yellow embroidered sleeves; thick brown rope is wound many times around both wrists and ties them tightly together, wrist on wrist. Between thumb and forefinger of the right hand she holds one small curved piece of a broken red glass bangle and rubs its edge over the rope; the rope is half cut and its fibres stand out. Small scratches on her fingers. Only two hands, no face, everything is sharp",
+   "prompt": "Close-up from above at night on a dusty stone floor, light of one weak bulb. The two hands of a woman in mustard yellow embroidered sleeves, both wrists tied close together with one thick brown rope. Her fingers pick up one half of a broken red glass bangle, a curved piece with a sharp end, from the floor; more small red splinters lie around it. A few scratches on the fingers. Only two hands, no face, everything is sharp",
    "refs": []
-  },
-  "18.1": {
-   "prompt": "Night, a crowded old stone bridge during a festival, strings of golden lights, full moon, no rain. Families stand close together, men, women in sarees, children; all have stopped, all faces are turned up to a big grey loudspeaker on a lamp post, eyes wide with fear, mouths shut, a mother pulls her child close. Nobody smiles, nobody holds a loudspeaker",
-   "refs": []
-  },
-  "18.4": {
-   "prompt": "Night in the mud under an old stone river bridge, dark water behind. In the middle a huge stone pillar with a grey metal box strapped to it at chest height, red and blue wires hang from it, a small dark rectangular display on its front. To the left of the pillar only Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta stained with mud. To the right of the pillar one thin man with a long black beard and torn grey clothes, who shines a black electric torch at the box. Both stare at the box in horror, seen waist-up. One woman and one man, nobody else",
-   "refs": [
-    "naina"
-   ]
-  },
-  "19.1": {
-   "prompt": "Night in the mud under an old stone river bridge, huge pillar, dark water behind. Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta, stained with mud, sweat on her face, kneels beside a grey metal box with one red wire and one blue wire. Her right hand holds one mobile phone to her right ear, her left hand holds a pair of pliers low over the box. Desperate, she listens. Exactly one person, only one phone",
-   "refs": [
-    "naina"
-   ]
-  },
-  "19.2": {
-   "prompt": "Close-up at night, torch light. One woman's hand with mud on the fingers holds an ordinary pair of pliers with two red handles that has just cut through a single blue wire; the two ends of the blue wire stand apart. Behind the wire a grey metal box with one flat dark rectangular display, seen straight from the front, switched off, empty. Only one hand in the picture, everything is sharp",
-   "refs": []
-  },
-  "19.3": {
-   "prompt": "Night under an old stone river bridge. In front Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta, stained with mud, sits alone in the mud against the huge pillar, knees drawn up, both hands in her lap, and cries like a child with relief, face lifted. Far above her on the bridge small figures of people wave and embrace under strings of golden lights and the full moon. No rain",
-   "refs": [
-    "naina"
-   ]
   },
   "20.1": {
-   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, a steel railing, the lights of the city tiny far below, a red warning lamp above. Rajeev Rai, 58, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala, soaked, his hair stuck to his forehead, holds Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree without a border by the wrist close to the railing, a wild lost look in his eyes, mouth tight. She is frightened and pulls away, her wet saree blows in the storm. Exactly two people, nobody smiles",
+   "prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain and storm, a steel railing, the lights of the city tiny far below, a red warning lamp above. Exactly two people, one arm's length between them. On the right Rajeev Rai, 58, silver hair stuck to his forehead by the rain, trimmed grey beard, gold-rimmed glasses, short black jacket and black trousers, stands with his back against the railing, desperate, crying, mouth open in a scream; his stretched arm holds the left wrist of Sudha. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, leans away from him with all her strength and is afraid",
    "refs": [
-    "rai",
-    "maa"
+    "maa",
+    "rai"
    ]
   },
   "20.2": {
@@ -87,27 +42,6 @@
    "refs": [
     "ishaan",
     "naina"
-   ]
-  },
-  "18.7": {
-   "prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person. Handwritten in Hindi: \"01:00\"",
-   "refs": [
-    "naina"
-   ]
-  }
- },
- "upar-wala-kamra": {
-  "9.4": {
-   "prompt": "A warm memory from a year ago, soft golden afternoon light in an attic room with a wooden swing in the background. Exactly one child: Pihu, 8, Indian girl, two short braids with red ribbons, yellow woollen cardigan, lies on her stomach on the wooden floor and draws with a crayon, a happy little smile. In front of her, turned to the viewer, lies one sheet of paper with her crayon drawing: a red house, and in its upper window a woman with one long braid. A few crayons lie around it",
-   "refs": [
-    "pihu"
-   ]
-  },
-  "9.5": {
-   "prompt": "The open door of a poor hill hut, dim light inside. In the doorway stands Mohan, 45, thick moustache, woollen cap, faded brown jacket, frozen with terror, both hands open and empty in front of him. On the stone step at his feet lies one torn paper bag, white pills are scattered around it. Opposite him Meera, one long dark braid, maroon shawl over a cream kurta, seen from the side, serious, looks into his face. Exactly two people",
-   "refs": [
-    "mohan",
-    "meera"
    ]
   }
  }

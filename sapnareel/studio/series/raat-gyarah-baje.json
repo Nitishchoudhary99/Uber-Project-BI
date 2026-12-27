@@ -77,7 +77,8 @@
      ],
      "fx": [
       "rain"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "एक हादसे ने उसकी ज़िंदगी का पूरा एक साल मिटा दिया था। डॉक्टर कहते थे, यादें शायद कभी नहीं लौटेंगी।",
@@ -87,7 +88,8 @@
       "ishaan"
      ],
      "mood": "dukh",
-     "image_prompt_first": "the man touching a thin scar above his eyebrow, looking at his reflection in the dark studio glass, melancholy"
+     "image_prompt_first": "the man touching a thin scar above his eyebrow, looking at his reflection in the dark studio glass, melancholy",
+     "qc_ok": true
     },
     {
      "narration": "उस रात एक कॉल आया। एक लड़की की धीमी आवाज़। 'ईशान, आज गोमती पुल से चाँद कैसा दिख रहा है? तुमने वादा किया था, हर रात मुझे बताओगे।'",
@@ -110,7 +112,8 @@
      "who": [
       "ishaan",
       "naina"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "शो के बाद उसके दोस्त और स्टेशन के पार्टनर कुणाल ने नंबर ट्रेस करवाया। 'यार, ये नंबर हज़रतगंज के एक बंद मकान का है। दो साल से वहाँ कोई नहीं रहता।'",
@@ -120,7 +123,8 @@
       "kunal",
       "ishaan"
      ],
-     "who": "kunal"
+     "who": "kunal",
+     "qc_ok": true
     },
     {
      "narration": "अगली रात, ठीक ग्यारह बजे, फिर कॉल आया। इस बार चाँदनी ने कुछ नहीं कहा। बस एक धुन गुनगुनाई। वही धुन, जो ईशान हर रात नींद में गुनगुनाता था, बिना जाने कि वो कहाँ से आई।",
@@ -152,7 +156,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "an old shut Lucknow house in a narrow lane at dusk, a man looking up at an upstairs window with a big painted moon, warm street lamp"
+     "image_prompt_first": "an old shut Lucknow house in a narrow lane at dusk, a man looking up at an upstairs window with a big painted moon, warm street lamp",
+     "qc_ok": true
     },
     {
      "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' ईशान का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
@@ -184,7 +189,8 @@
       "ishaan"
      ],
      "who": "kunal",
-     "image_prompt_first": "the friend in a blazer gripping the host's shoulder in a living room, concerned voice, cold calculating eyes in lamp light"
+     "image_prompt_first": "the friend in a blazer gripping the host's shoulder in a living room, concerned voice, cold calculating eyes in lamp light",
+     "qc_ok": true
     },
     {
      "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। ईशान सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
@@ -771,7 +777,7 @@
    "scenes": [
     {
      "narration": "अगली सुबह हर अख़बार के पहले पन्ने पर एक ही चेहरा था। चाँदी जैसे बाल, सुनहरा चश्मा, काला बंदगला। मीडिया किंग राजीव राय। हेडलाइन, 'राय ग्रुप ने ख़रीदा रेडियो चाँदनी'।",
-     "image_prompt": "Close-up of a pile of fresh folded newspapers on a wooden stall in early morning light, a cup of tea beside it. The front page of the top one is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, gold-rimmed glasses, black bandhgala, a cold smile; around it only thin grey lines instead of print. No people in the street",
+     "image_prompt": "Close-up of a pile of fresh folded newspapers on a wooden stall in early morning light, a cup of tea beside it. The front page of the top one is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, gold-rimmed glasses, black bandhgala, a cold smile; around it only thin grey lines instead of print. No people in the street. Handwritten in Hindi: \"राय ग्रुप ने ख़रीदा रेडियो चाँदनी\"",
      "camera": "push-in",
      "refs": [
       "rai"
@@ -790,7 +796,7 @@
     },
     {
      "narration": "उसी वक़्त माँ टिफ़िन लेकर अंदर आईं। राय पर नज़र पड़ी, और स्टील का डिब्बा उनके हाथ से छूटकर फ़र्श पर लुढ़क गया। दाल पूरे फ़र्श पर फैल गई।",
-     "image_prompt": "Bright morning in the lobby of a radio station, sunlight. An old Indian woman of 60, grey hair in a bun, thin metal glasses on her nose, her neck and chest bare of any jewellery or chain, in a plain cream cotton saree with a plain cream blouse, stands frozen in shock, both arms hang down, mouth open, and stares past us. On the tiled floor at her feet lies an open round steel lunch box on its side, yellow lentil soup spilled around it. Exactly one woman, nobody else",
+     "image_prompt": "Bright morning in the lobby of a radio station, sunlight through big windows, polished stone floor. Exactly one person: Sudha, 58, grey hair in a bun, one pair of glasses on her nose, nothing hangs on her chest, plain cream cotton saree with a white cotton blouse, stands frozen with shock, wide eyes, one hand over her mouth, the other hand open and empty. At her feet an Indian three-tier steel tiffin carrier has fallen open on its side, thin yellow cooked lentil soup runs out of it over the floor in a big flat puddle",
      "camera": "push-in",
      "refs": [
       "maa"
@@ -800,7 +806,7 @@
     },
     {
      "narration": "राय मुस्कुराए, बहुत धीरे। 'सुधा जी। तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ ने कोई जवाब नहीं दिया। बस मुड़ीं, और लगभग भागती हुई बाहर चली गईं।",
-     "image_prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front his mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, hurries away towards the viewer, pale, in tears. Behind her stands Rajeev Rai in his black bandhgala, hands behind his back, and smiles coldly after her. A spilled steel lunch box lies on the floor between them",
+     "image_prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front, close to the viewer, Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree with a white cotton blouse, runs towards the viewer to get away, body leaning forward, tears on her pale face, she looks down. Far behind her in the middle of the lobby stands Rajeev Rai, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, short black bandhgala jacket and straight black trousers, hands behind his back, and looks after her with a thin cold smile",
      "camera": "push-in",
      "refs": [
       "maa",
@@ -1160,11 +1166,12 @@
      "refs": [
       "ishaan"
      ],
-     "image_prompt_first": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them"
+     "image_prompt_first": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them",
+     "qc_ok": true
     },
     {
      "narration": "राय टावर। राय ने कागज़ खोले, दस्तख़त देखा, और व्हिस्की का गिलास दीवार पर दे मारा। काँच के टुकड़े मीरा के पैरों के पास आकर गिरे।",
-     "image_prompt": "Night in a dark elegant office high above the city, city lights behind the glass front. Exactly two people. On the left behind a heavy desk with papers stands Rajeev Rai in his black bandhgala, shouting with rage, brows drawn together, mouth open, his fist on the desk. On the right Meera in her black leather jacket flinches back, frightened, both hands raised in front of her. On the floor at her feet lie the shards of a broken whisky glass in a small wet puddle",
+     "image_prompt": "Night in a dark elegant office high above the city, city lights behind the glass front. Exactly two people. On the left behind a heavy desk with papers stands Rajeev Rai in his black bandhgala, shouting with rage, brows drawn together, mouth open, his fist on the desk. On the right Meera in her black leather jacket flinches back, frightened, both hands raised in front of her. Ensure Meera does not wear a bindi. On the floor at her feet lie the shards of a broken whisky glass in a small wet puddle.",
      "camera": "push-in",
      "refs": [
       "rai",
@@ -1182,7 +1189,8 @@
       "meera"
      ],
      "mood": "dar",
-     "image_prompt_first": "a silver-haired man glaring at a frightened woman in a leather jacket"
+     "image_prompt_first": "a silver-haired man glaring at a frightened woman in a leather jacket",
+     "qc_ok": true
     },
     {
      "narration": "उस रात ईशान शो से लौटा। घर का दरवाज़ा खुला था। बत्ती बुझी। और फ़र्श पर माँ का चाय का कप, टूटा पड़ा था।",
@@ -1192,7 +1200,8 @@
       "ishaan"
      ],
      "mood": "dar",
-     "image_prompt_first": "an open front door at night, a broken teacup on the floor, a man rushing in"
+     "image_prompt_first": "an open front door at night, a broken teacup on the floor, a man rushing in",
+     "qc_ok": true
     },
     {
      "narration": "माँ कहीं नहीं थीं। सिर्फ़ ड्रॉइंग रूम में पुराना रेडियो बज रहा था, जिसे कोई चालू करके गया था। उसमें से एक जानी-पहचानी, ठंडी आवाज़ आई।",
@@ -1202,7 +1211,8 @@
       "ishaan"
      ],
      "mood": "dar",
-     "image_prompt_first": "an old radio set playing in an empty living room, the hero staring at it"
+     "image_prompt_first": "an old radio set playing in an empty living room, the hero staring at it",
+     "qc_ok": true
     },
     {
      "narration": "'बेटा, तुमने बाप से चालाकी की। अब माँ की क़ीमत चुकाओ। कल रात ग्यारह बजे, अपने शो पर, पूरे शहर के सामने कहोगे, स्टेशन राजीव राय का है।'",
@@ -1212,7 +1222,8 @@
       "rai",
       "maa"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "ईशान ख़ाली घर के फ़र्श पर बैठ गया। माँ, और नैना। उसकी ज़िंदगी की दोनों औरतें, उसके अपने पिता के क़ब्ज़े में थीं।",
@@ -1221,7 +1232,8 @@
      "refs": [
       "ishaan"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     }
    ]
   },
@@ -1374,10 +1386,11 @@
    "scenes": [
     {
      "narration": "'गोमती पुल पर जो भी है, अभी वहाँ से हट जाओ। पुल के नीचे बम है। मैं दोहराता हूँ, पुल के नीचे बम है।' मेले के लाउडस्पीकरों से आवाज़ गूँजी, और हज़ारों चेहरे एक साथ मुड़े।",
-     "image_prompt": "people on a festival bridge hearing a radio announcement from loudspeakers, turning in panic",
+     "image_prompt": "Night, a crowded old stone bridge during a festival, strings of golden lights, full moon, no rain. Families stand close together, men, women in sarees, children; all have stopped, all faces are turned up to a big grey loudspeaker on a lamp post, eyes wide with fear, mouths shut, a mother pulls her child close. Nobody smiles, nobody holds a loudspeaker",
      "camera": "pan-right",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "people on a festival bridge hearing a radio announcement from loudspeakers, turning in panic"
     },
     {
      "narration": "राय ने बंदूक निकाली, और ईशान की कनपटी पर रख दी। 'बंद करो शो!' ईशान की आवाज़ नहीं काँपी। 'सब पुल से उतरो। बच्चों को पहले। घबराओ मत। एक-दूसरे का हाथ पकड़ो।'",
@@ -1398,7 +1411,7 @@
     },
     {
      "narration": "पुल के नीचे, कीचड़ में, नैना और मीरा का पति टॉर्च लिए खड़े थे। खंभे से एक बक्सा बँधा था, जिसमें लाल और नीले तार उलझे थे, और उसके टाइमर पर सिर्फ़ चार मिनट बचे थे।",
-     "image_prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Naina in her mud-stained yellow kurta and a thin bearded man in torn grey clothes shine electric torches at a grey metal box strapped to the pillar, with wires in many colours and a small glowing red display. Exactly two people, horror on their faces",
+     "image_prompt": "Night in the mud under an old stone river bridge, dark water behind. In the middle a huge stone pillar with a grey metal box strapped to it at chest height, red and blue wires hang from it, a small dark rectangular display on its front. To the left of the pillar only Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta stained with mud. To the right of the pillar one thin man with a long black beard and torn grey clothes, who shines a black electric torch at the box. Both stare at the box in horror, seen waist-up. One woman and one man, nobody else. Handwritten in Hindi: \"04:00\"",
      "camera": "push-in",
      "refs": [
       "naina"
@@ -1430,7 +1443,7 @@
     },
     {
      "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, नैना की टॉर्च की रोशनी में, टाइमर पर लाल अंक चमके। एक मिनट।",
-     "image_prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person",
+     "image_prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person. Handwritten in Hindi: \"01:00\"",
      "camera": "push-in",
      "refs": [
       "naina"
@@ -1447,31 +1460,31 @@
    "scenes": [
     {
      "narration": "नैना ने फ़ोन कान से लगाया। 'ईशान, कौन सा तार?' ईशान ने आँखें बंद कीं। कुणाल की एक पुरानी बात याद आई। 'राय हमेशा कहता था, असली खेल नीले में छुपा होता है।'",
-     "image_prompt": "a woman under a bridge holding a phone to her ear, wires in her other hand",
-     "camera": "push-in",
-     "refs": [
-      "naina"
-     ],
-     "mood": "dar"
-    },
-    {
-     "narration": "नैना ने पिलास नीले तार पर रखा। दस सेकंड। हाथ काँपे। पाँच। उसने साँस रोकी। काटा। टाइमर रुक गया। तीन पर।",
-     "image_prompt": "A vertical Indian film scene showing a close-up of pliers cutting a blue wire, with a timer frozen at a few seconds visible in the frame. Ensure the timer is clearly seen and the character matches the reference photo of Naina.",
+     "image_prompt": "Night in the mud under an old stone river bridge, huge pillar, dark water behind. Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta, stained with mud, sweat on her face, kneels beside a grey metal box with one red wire and one blue wire. Her right hand holds one mobile phone to her right ear, her left hand holds a pair of pliers low over the box. Desperate, she listens. Exactly one person, only one phone",
      "camera": "push-in",
      "refs": [
       "naina"
      ],
      "mood": "dar",
+     "image_prompt_first": "a woman under a bridge holding a phone to her ear, wires in her other hand"
+    },
+    {
+     "narration": "नैना ने पिलास नीले तार पर रखा। दस सेकंड। हाथ काँपे। पाँच। उसने साँस रोकी। काटा। टाइमर रुक गया। तीन पर।",
+     "image_prompt": "Close-up at night, torch light. One woman's hand with mud on the fingers holds an ordinary pair of pliers with two red handles that has just cut through a single blue wire; the two ends of the blue wire stand apart. Behind the wire a grey metal box with one flat dark rectangular display, seen straight from the front, switched off, empty. Only one hand in the picture, everything is sharp. Handwritten in Hindi: \"00:03\"",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
      "image_prompt_first": "close-up of pliers cutting a blue wire, a timer frozen at a few seconds"
     },
     {
      "narration": "ऊपर किनारे पर लोग तालियाँ बजा रहे थे, गले मिल रहे थे। किसी को नहीं पता था कि पुल के नीचे, कीचड़ में बैठी एक औरत, बच्चों की तरह रो रही थी।",
-     "image_prompt": "a cheering crowd on the riverbank and a woman crying alone under the bridge",
+     "image_prompt": "Night under an old stone river bridge. In front Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta, stained with mud, sits alone in the mud against the huge pillar, knees drawn up, both hands in her lap, and cries like a child with relief, face lifted. Far above her on the bridge small figures of people wave and embrace under strings of golden lights and the full moon. No rain",
      "camera": "zoom-out",
      "refs": [
       "naina"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a cheering crowd on the riverbank and a woman crying alone under the bridge"
     },
     {
      "narration": "स्टेशन के फ़र्श पर ईशान ने मीरा का सिर अपनी गोद में रखा। मीरा मुस्कुराई, होंठों पर ख़ून। 'दीदी से कहना, मैं हमेशा उसके जैसी बनना चाहती थी। बस, कभी कह नहीं पाई।'",

@@ -191,7 +191,8 @@
       "gauri"
      ],
      "who": "rehmat",
-     "image_prompt_first": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor"
+     "image_prompt_first": "old Pahadi forest guard with a lantern and woollen cap looking at a register in fear, the teacher beside him, dim school corridor",
+     "qc_ok": true
     },
     {
      "narration": "गौरी ने गिनती की। आज से ठीक नौ दिन बाद अमावस थी। और सात साल पूरे हो रहे थे।",
@@ -200,7 +201,8 @@
      "refs": [
       "gauri"
      ],
-     "image_prompt_first": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker"
+     "image_prompt_first": "a wall calendar with a black new moon circled in red, a woman's shadow over it, kerosene lamp flicker",
+     "qc_ok": true
     },
     {
      "narration": "उस दोपहर मुन्नी बहुत चुप थी। उसने धीरे से बताया, 'जंगल वाली अम्मा सपने में आती हैं। कहती हैं, मुन्नी, अमावस से पहले गाँव छोड़ दे।'",
@@ -211,7 +213,8 @@
       "gauri"
      ],
      "who": "munni",
-     "image_prompt_first": "the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling to listen, foggy pine trees behind"
+     "image_prompt_first": "the little girl sitting alone on stone school steps hugging her knees, the teacher kneeling to listen, foggy pine trees behind",
+     "qc_ok": true
     },
     {
      "narration": "अगली सुबह गौरी ने क्लास का दरवाज़ा खोला, और उसकी साँस रुक गई। ब्लैकबोर्ड पर गीली मिट्टी से लिखा था, 'मुन्नी'। और उसके नीचे देवदार की एक सूखी टहनी रखी थी।",

@@ -18,7 +18,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The young woman pedals the bicycle steadily along the mountain road towards the camera, her braids and red scarf moving in the wind, morning fog drifting slowly in the valley behind her"
+     "motion": "The young woman pedals the bicycle steadily along the mountain road towards the camera, her braids and red scarf moving in the wind, morning fog drifting slowly in the valley behind her",
+     "qc_ok": true
     },
     {
      "narration": "आज डाकघर की सफ़ाई का दिन था। बरसों से बंद पड़ी लकड़ी की अलमारी खोली, तो धूल के बीच से एक नीला लिफ़ाफ़ा नीचे गिर पड़ा।",
@@ -30,7 +31,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "The woman pulls the cupboard door open and a pale blue envelope slips out and falls, dust swirling in the sunbeam from the window"
+     "motion": "The woman pulls the cupboard door open and a pale blue envelope slips out and falls, dust swirling in the sunbeam from the window",
+     "qc_ok": true
     },
     {
      "narration": "लिफ़ाफ़े पर मोहर थी, मार्च, उन्नीस सौ सत्तासी। पता लिखा था, शांति, देवदार कोठी, रानीखेत। और भेजने वाले की जगह, बस एक अक्षर, ह।",
@@ -41,7 +43,8 @@
      ],
      "motion": "Hands slowly turn the old blue envelope towards the light, fingers brushing over the faded postmark, dust floating in the warm light",
      "image_prompt_first": "Extreme close-up of a weathered pale blue airmail envelope with an old faded postage stamp and a round ink postmark, elegant blurred handwriting that cannot be read, held in a young woman's hands with a silver ring, warm window light, dust in the air",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने पोस्टमास्टर काका से पूछा। काका का चेहरा उतर गया। बोले, देवदार कोठी तो उनतालीस साल पहले एक रात आग में जल गई थी। और शांति, उस रात के बाद किसी ने उसे दोबारा नहीं देखा।",
@@ -68,7 +71,8 @@
       "fog"
      ],
      "motion": "The bearded old man stares at the envelope in his hands, his expression turning to shock, steam rising from the tea stall kettle behind him",
-     "image_prompt_first": "A small roadside tea stall in the Himalayan hills at golden sunset, steam rising from a kettle, Meera (26, long black braid, khaki postal jacket, red woollen scarf) sitting on a wooden bench with a blue envelope, beside her a 62-year-old Indian man (Harish, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) staring at the envelope in shock, a glass of tea falling from his hand"
+     "image_prompt_first": "A small roadside tea stall in the Himalayan hills at golden sunset, steam rising from a kettle, Meera (26, long black braid, khaki postal jacket, red woollen scarf) sitting on a wooden bench with a blue envelope, beside her a 62-year-old Indian man (Harish, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) staring at the envelope in shock, a glass of tea falling from his hand",
+     "qc_ok": true
     },
     {
      "narration": "मीरा कुछ पूछ पाती, उससे पहले ही वो बुज़ुर्ग उठे, और बिना एक शब्द कहे, धुंध भरी गली में कहीं ग़ायब हो गए।",
@@ -81,7 +85,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The old man in the brown shawl walks away slowly into the misty lane, the young woman turns her head to watch him go, lamp light flickering in the fog"
+     "motion": "The old man in the brown shawl walks away slowly into the misty lane, the young woman turns her head to watch him go, lamp light flickering in the fog",
+     "qc_ok": true
     },
     {
      "narration": "रात को मीरा ने अपने नानाजी का पुराना संदूक खोला। नानाजी भी कभी इसी डाकघर के पोस्टमास्टर थे। संदूक में चिट्ठियाँ थीं, तस्वीरें थीं, और एक ताले वाली डायरी।",
@@ -135,7 +140,8 @@
      ],
      "motion": "A hand lifts the half-burnt photograph out of the ashes and brushes off the soot, small flakes of ash floating away",
      "image_prompt_first": "Close-up of a young woman's hand lifting a half-burnt old black and white photograph from ashes and broken bricks, the photo shows a smiling young Indian couple standing on an old iron bridge in the 1980s, burnt edges, soft morning light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "पीछे से सूखे पत्तों के चरमराने की आवाज़ आई। मीरा पलटी। वही बुज़ुर्ग थे, चाय की दुकान वाले। इस बार वो भागे नहीं।",
@@ -148,7 +154,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "The young woman turns around startled, the old man with a walking stick steps forward through the broken doorway of the ruins"
+     "motion": "The young woman turns around startled, the old man with a walking stick steps forward through the broken doorway of the ruins",
+     "qc_ok": true
     },
     {
      "narration": "उन्होंने धीमे से कहा, मेरा नाम हरीश बिष्ट है। वो चिट्ठी मैंने लिखी थी। और दरवाज़े के नीचे वो काग़ज़ भी मैंने ही डाला था, क्योंकि कुछ यादें जलाकर ही चैन मिलता है।",
@@ -160,7 +167,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "The old man slowly raises his eyes, tears welling up, his lips trembling as he begins to speak, soft forest light on his face"
+     "motion": "The old man slowly raises his eyes, tears welling up, his lips trembling as he begins to speak, soft forest light on his face",
+     "qc_ok": true
     },
     {
      "narration": "उन्नीस सौ सत्तासी में हरीश और शांति एक दूसरे से प्यार करते थे। शांति का परिवार इस रिश्ते के ख़िलाफ़ था। इस चिट्ठी में हरीश ने लिखा था, आधी रात को पुराने पुल पर मिलना, हम हमेशा के लिए चले जाएँगे।",
@@ -170,7 +178,8 @@
       "glow",
       "dust"
      ],
-     "motion": "The young couple laugh and turn to face each other on the iron bridge, her cream shawl fluttering in the breeze, the river flowing fast below"
+     "motion": "The young couple laugh and turn to face each other on the iron bridge, her cream shawl fluttering in the breeze, the river flowing fast below",
+     "qc_ok": true
     },
     {
      "narration": "उस रात हरीश पूरी रात पुल पर खड़ा रहा। शांति नहीं आई। और सुबह ख़बर आई, कि देवदार कोठी जल गई है।",
@@ -183,7 +192,8 @@
       "embers",
       "fog"
      ],
-     "motion": "The young man stands alone on the bridge at night, slowly turning his head towards the distant fire on the hill, smoke rising, river flowing below"
+     "motion": "The young man stands alone on the bridge at night, slowly turning his head towards the distant fire on the hill, smoke rising, river flowing below",
+     "qc_ok": true
     },
     {
      "narration": "मीरा घर लौटी, और हिम्मत करके नानाजी की डायरी का ताला तोड़ा। पन्ने पलटते पलटते, एक तारीख़ पर उसकी उँगलियाँ रुक गईं। सत्रह मार्च, उन्नीस सौ सत्तासी।",
@@ -196,7 +206,8 @@
       "flicker",
       "dust"
      ],
-     "motion": "The young woman turns a page of the old diary by lamp light, her eyes widening as she reads, the lamp flame flickering"
+     "motion": "The young woman turns a page of the old diary by lamp light, her eyes widening as she reads, the lamp flame flickering",
+     "qc_ok": true
     },
     {
      "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
