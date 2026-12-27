@@ -1982,7 +1982,7 @@
     },
     {
      "narration": "अचानक चारों दीये एक साथ बुझ गए। हवा का एक ज़ोरदार झोंका आया, और बाबा दस फ़ुट दूर जा गिरे।",
-     "image_prompt": "Night ritual ground in the desert. Exactly one person. Baba Bhairavnath, the ash-smeared holy man with long matted grey hair, is thrown backwards through the air by a violent gust, body flung back, arms and legs out, robe and hair whipping forward; below him four small clay lamps have just gone out, thin smoke rising, a cloud of ash bursting from the broken circle on the ground",
+     "image_prompt": "Midnight in the desert, cold blue moonlight, sand and smoke in the wind. Old Baba Bhairavnath, long grey matted hair, long grey beard, black robe down to his feet, rosary around his neck, has fallen and sits on the sand, leaning back on both hands, looking into the dark with wide frightened eyes. In front of him stand four small black clay bowls, burnt out and dark, a thin thread of grey smoke rises from each. No fire, no flame, no warm light anywhere. Exactly one person",
      "camera": "zoom-out",
      "refs": [
       "bhairav"
@@ -2230,11 +2230,13 @@
     },
     {
      "narration": "दीवारों पर चेहरे उभर आए। डूबे हुए चेहरे। ठाकुर ख़ानदान के बेटे, जो पीढ़ियों से इसी पानी में उतरे थे।",
-     "image_prompt": "Underwater stone walls with pale drowned men's faces emerging from the stone, eyes closed, mouths open, eerie green light",
+     "image_prompt": "A picture taken deep under water, no water surface to be seen: an old wall of mossy stone blocks fills the whole picture from edge to edge, murky green water, floating particles. Five men's faces push out of the stones of this wall like a carved relief, grey stone skin, thick moustaches, two of them with stone turbans, eyes closed, mouths open in a silent cry. A white torch beam from the left falls across the faces, the rest is in green darkness. No other person",
      "camera": "pan-right",
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Underwater stone walls with pale drowned men's faces emerging from the stone, eyes closed, mouths open, eerie green light",
+     "refs": []
     },
     {
      "narration": "उनमें से एक चेहरा आरव पहचानता था। बचपन की तस्वीरों से। उसके पापा।",
