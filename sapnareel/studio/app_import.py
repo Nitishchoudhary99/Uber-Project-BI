@@ -20,6 +20,7 @@ import urllib.error
 import urllib.request
 import uuid
 
+import light
 import qc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -200,7 +201,8 @@ def main():
             for crf in ("22", "20"):
                 ff("-i", os.path.join(state, f"{slug}-episode-{e}.mp4"), "-c:v", "libx264", "-preset", "slow", "-tune", "film", "-crf", crf,
                    "-x264-params", "no-dct-decimate=1:deadzone-inter=10:deadzone-intra=6", "-maxrate", "4000k", "-bufsize", "8000k",
-                   "-g", "60", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
+                   "-refs", "4", "-g", "60",  # 4 refs: H.264 level 4.0, which every phone's decoder takes
+                   "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "128k", f"{tmp}/v.mp4")
                 soft = [] if no_qc else qc.sharp_checks(slug, e, len(ep["scenes"]), f"{tmp}/v.mp4")  # the very file the viewer gets
                 if not soft:
                     break
@@ -209,6 +211,12 @@ def main():
             print(f"episode {e}: the app's copy is crisp, {os.path.getsize(f'{tmp}/v.mp4') / 1e6:.0f} MB")
             data = open(f"{tmp}/v.mp4", "rb").read()
             if os.environ.get("STUDIO_KEY"):  # straight to Drive: no video byte through the Worker or the database
+                for level in light.LEVELS:  # the copies for slow connections first: the new film then has them from its first viewer on
+                    try:
+                        small = light.make(f"{tmp}/v.mp4", level, f"{tmp}/v{level}.mp4", os.path.join(state, f"{slug}-episode-{e}.mp4"))
+                        direct_upload(sid, open(small, "rb").read(), {"level": level, "of": len(data)})
+                    except (Exception, SystemExit) as err:  # light.py makes it later; the film itself must not wait for it
+                        print(f"episode {e}: no {level}p copy yet: {err}")
                 direct_upload(sid, data)
                 json.dump(ids, open(ids_file, "w"), indent=1)
                 print(f"episode {e}: story {sid}")
@@ -228,11 +236,13 @@ def main():
 APP = os.environ.get("APP_URL", "https://kahanitv.docbrisk.com")
 
 
-def direct_upload(sid, data):
-    """Uploads the episode film to Google Drive itself, through a session the app opens; the app then links it."""
+def direct_upload(sid, data, light=None):
+    """Uploads the episode film to Google Drive itself, through a session the app opens; the app then links it.
+    light: {"level": 720, "of": size of the Full HD film} for that film's lighter copy."""
     import urllib.request
 
     def app(body):
+        body = {**body, "light": light} if light else body
         req = urllib.request.Request(f"{APP}/api/studio/direct-upload", data=json.dumps(body).encode(), method="POST",
                                      headers={"content-type": "application/json", "user-agent": "KahaniTV-Studio/1.0",
                                               "x-studio-key": os.environ["STUDIO_KEY"]})

@@ -21,6 +21,7 @@ import { firebaseConfig } from "./phone.js";
 import { routeBilling, paymentsMode } from "./billing.js";
 import { routeQuality, routeStudioFixes } from "./quality.js";
 import { putMedia, deleteMediaPrefix, serveMedia } from "./media.js";
+import { isHls, serveHls } from "./hls.js";
 import { routeDrive, backup, moveMediaToDrive, driveReady } from "./drive.js";
 import { startVideo, videoChunk } from "./video.js";
 
@@ -67,13 +68,16 @@ export default {
       if (url.pathname.startsWith("/media/")) {
         const key = decodeURIComponent(url.pathname.slice("/media/".length));
         let req = request;
-        if (/\/video\.(mp4|webm|mov)$/.test(key)) {
+        if (/\/v\d+-\d+\.mp4$/.test(key)) throw httpError(404, "Not found"); // the light copies are sent in pieces only
+        const pieces = isHls(key);
+        if (pieces || /\/video\.(mp4|webm|mov)$/.test(key)) {
           // Episode videos past the free ones play only with a pass, like the story itself. A player asks
           // for many byte ranges in a row: a check that passed is remembered for 5 minutes in this isolate,
           // so the later ranges skip the database.
-          const dl = url.searchParams.has("download");
+          const dl = !pieces && url.searchParams.has("download");
           const memo = `${key.split("/")[0]}|${request.headers.get("cookie") || ""}`;
-          if (dl || !(accessMemo.get(memo) > Date.now())) {
+          // The studio reads the films it makes the lighter copies from with its key.
+          if (!(request.headers.has("x-studio-key") && isStudio(request, env)) && (dl || !(accessMemo.get(memo) > Date.now()))) {
             const user = await videoAccess(env, request, key.split("/")[0], dl);
             // A saved video file (?download) is for the team only; viewers save episodes inside the app.
             if (dl && !isAdmin(env, user)) {
@@ -84,7 +88,7 @@ export default {
             accessMemo.set(memo, Date.now() + 5 * 60e3);
           }
         }
-        return await serveMedia(req, env, key, ctx);
+        return pieces ? await serveHls(env, key, ctx, Number(url.searchParams.get("start"))) : await serveMedia(req, env, key, ctx);
       }
       if (url.pathname.startsWith("/api/auth/google") || url.pathname.startsWith("/api/auth/otp/")) {
         return await routeLogin(request, env, url.pathname);
@@ -97,6 +101,7 @@ export default {
       if (url.pathname === "/api/studio/gemini" && request.method === "POST") return await studioGemini(request, env);
       if (url.pathname === "/api/studio/import-step" && request.method === "POST") return await studioImportStep(request, env);
       if (url.pathname === "/api/studio/direct-upload" && request.method === "POST") return await studioDirectUpload(request, env);
+      if (url.pathname === "/api/studio/films" && request.method === "POST") return await studioFilms(request, env);
       if (url.pathname === "/api/admin/heavy-images" && request.method === "GET") {
         await requireCreator(env, request);
         // Scene pictures still in the AI's big format; the admin's browser makes light WebP copies (lightImage).
@@ -615,14 +620,23 @@ async function studioImportStep(request, env) {
 /**
  * POST /api/studio/direct-upload { story_id, size } -> { session_url }: a Drive upload session the studio fills itself;
  * then { story_id, size, file_id } -> { done }: the uploaded file becomes the story's video. No video byte comes here.
+ * With light: { level: 720 | 480, of: <size of the Full HD film> } the file is that film's lighter copy (src/hls.js).
  */
 async function studioDirectUpload(request, env) {
   const given = request.headers.get("x-studio-key") || "";
   if (!env.STUDIO_KEY || !sameText(given, env.STUDIO_KEY)) throw httpError(403, "Not allowed.");
-  const { story_id: id, size, file_id: fileId } = await readJson(request);
+  const { story_id: id, size, file_id: fileId, light } = await readJson(request);
   const { directUploadStart, directUploadDone } = await import("./video.js");
-  return json(fileId ? await directUploadDone(env, id, fileId, Number(size)) : await directUploadStart(env, id, Number(size)));
+  return json(fileId ? await directUploadDone(env, id, fileId, Number(size), light) : await directUploadStart(env, id, Number(size), light));
 }
+
+/** POST /api/studio/films -> every film's size and light copies, and the room left in Google Drive (studio/light.py). */
+async function studioFilms(request, env) {
+  if (!isStudio(request, env)) throw httpError(403, "Not allowed.");
+  const { films } = await import("./video.js");
+  return json(await films(env));
+}
+const isStudio = (request, env) => !!env.STUDIO_KEY && sameText(request.headers.get("x-studio-key") || "", env.STUDIO_KEY);
 
 async function studioGemini(request, env) {
   const given = request.headers.get("x-studio-key") || "";
