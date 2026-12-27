@@ -2381,7 +2381,7 @@
     },
     {
      "narration": "रिया रोते-रोते हँस पड़ी। 'तुम ख़ुद पानी के ऊपर आ गए। जैसे किसी ने नीचे से धकेला हो।'",
-     "image_prompt": "Riya crying and laughing with relief, holding Aarav's face, both wet on the steps, golden light",
+     "image_prompt": "Early morning golden light on the wet stone steps of an old stepwell. Riya, soaked shoulder-length wavy dark hair, olive-green field jacket over a white T-shirt, dark blue jeans, sits close beside Aarav, short messy wet black hair, light stubble, wet black hooded sweatshirt. She laughs and cries at the same time with relief, a natural warm laugh, tears on her cheeks, one hand lies on his shoulder. Aarav, exhausted, smiles weakly at her. Exactly two people, waist-up, natural faces",
      "camera": "zoom-in",
      "refs": [
       "riya",
@@ -2390,7 +2390,8 @@
      "fx": [
       "glow"
      ],
-     "who": "riya"
+     "who": "riya",
+     "image_prompt_first": "Riya crying and laughing with relief, holding Aarav's face, both wet on the steps, golden light"
     },
     {
      "narration": "केसर दादी सीढ़ियों पर खड़ी थी। 'उसने तुझे लौटाया है, आरव। मारा नहीं। किसी मक़सद से।'",
@@ -3256,7 +3257,7 @@
     },
     {
      "narration": "फ़र्श पर गीले पैरों के निशान थे, बाथरूम से उसके बिस्तर तक। दरवाज़े पर सफ़ेद साड़ी में कोई खड़ी थी। ये रुक्मणी नहीं थी। ठाकुर जसवंत की डायरी में एक नाम और था... वो पन्ना किसी ने पलटा ही नहीं था।",
-     "image_prompt": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, with a faint figure in a white saree standing in the bathroom doorway.",
+     "image_prompt": "Night in a modern Delhi bedroom, cold blue moonlight. On the smooth floor a line of wet naked human footprints, clearly the prints of a woman's bare feet with five toes and a heel, shining with water, leads from the open bathroom door in the background to the bed in front. In the bathroom doorway stands a woman in a plain white saree, the end of the saree drawn low over her face, water drips from her. Aarav sleeps in the bed at the side and does not see her. Exactly two people",
      "camera": "zoom-in",
      "fx": [
       "fog",
@@ -3264,7 +3265,9 @@
      ],
      "motion": "The footprints glisten and a faint figure shifts in the doorway",
      "image_prompt_first": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, a faint figure in a white saree in the bathroom doorway",
-     "qc_ok": true
+     "refs": [
+      "aarav"
+     ]
     }
    ]
   }

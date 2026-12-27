@@ -243,16 +243,16 @@
     },
     {
      "narration": "अल्मोड़ा के एक पुराने स्कूल में, लोगों ने बताया, शांति दीदी यहाँ तीस साल तक बच्चों को पढ़ाती रहीं। अब वो स्कूल के पीछे वाले छोटे से घर में रहती हैं, अकेली।",
-     "image_prompt": "An old stone school building in Almora in the Himalayas, children in blue school uniforms playing in the courtyard, a big old banyan tree, Meera (26, long black braid, khaki postal jacket, red woollen scarf) talking to a smiling school peon near the iron gate, bright morning light",
+     "image_prompt": "Bright morning, courtyard of an old stone school in the Himalayan hills, a big old banyan tree, children in blue school uniforms play in the background. In front, at the open iron gate, stands Meera (26, exactly one long black braid, khaki postal jacket, red woollen scarf) with a pale blue envelope in her hand. Opposite her stands the old school peon in different clothes: white cotton kurta pyjama, a grey sleeveless wool vest, a white moustache, no scarf; he smiles and points with one arm to a small house behind the school. No bicycle. Exactly two people in front",
      "camera": "zoom-out",
      "refs": [
-      "1.1"
+      "meera"
      ],
      "fx": [
       "glow"
      ],
      "motion": "School children run and play around the courtyard under the big tree, the young woman in the red scarf talks with the old man at the gate",
-     "qc_ok": true
+     "image_prompt_first": "An old stone school building in Almora in the Himalayas, children in blue school uniforms playing in the courtyard, a big old banyan tree, Meera (26, long black braid, khaki postal jacket, red woollen scarf) talking to a smiling school peon near the iron gate, bright morning light"
     },
     {
      "narration": "आँगन में धूप सेंकती एक बुज़ुर्ग महिला ने चश्मा ठीक किया। मीरा ने काँपते हाथों से लिफ़ाफ़ा आगे बढ़ाया, और कहा, आपकी चिट्ठी है, शांति जी। थोड़ी देर से आई है।",
