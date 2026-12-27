@@ -1587,17 +1587,20 @@
     },
     {
      "narration": "सुबह की पहली रोशनी में कामिनी ने खुद पुलिस को बुलाया। 'इस बार भागूँगी नहीं। मेरी मीनू से माफ़ी माँगने का, यही एक रास्ता है।'",
-     "image_prompt": "First light of dawn at the gate of a ruined palace. Kamini in her red saree, hair loose, no jewellery, calm for the first time, holds out both her wrists to two women police officers in khaki; a police jeep behind. No letters",
+     "image_prompt": "First golden light of dawn before the gate of a ruined palace. Exactly three women, seen from the waist up. In the middle, large in the picture, her face turned to us, Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a bun with a few loose strands at her temples, small red bindi, plain dark red saree over a dark red blouse, bare neck, bare ears. She holds up both her hands close together before her chest with crossed wrists, ready for the handcuffs, tears on her cheeks, her face calm and at peace. Behind her on both sides stand two young policewomen in khaki uniforms and caps",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn"
+     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn",
+     "looks": {
+      "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a bun, small red bindi, plain dark red saree over a dark red blouse, bare neck and bare ears"
+     }
     },
     {
      "narration": "कुछ महीने बाद, मल्होत्रा हवेली के आँगन में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
-     "image_prompt": "Bright sunny morning, blue sky, in the open courtyard of a haveli with marigold garlands, dry, no rain at all. Exactly two grown-ups and one baby. Raghav in a cream kurta and Ananya in a red saree sit close together on a carved wooden swing; Ananya holds their newborn daughter wrapped in a soft pink cloth, both look down at her with endless love",
+     "image_prompt": "Bright sunny morning, blue sky, the open courtyard of a haveli with marigold garlands. Exactly two grown-ups and one baby. Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, and Ananya, 26, long silky black hair, small red bindi, red saree, sit close together on a carved wooden swing, their faces seen clearly. Ananya holds their newborn daughter wrapped in a soft pink cloth; both smile down at her with endless love",
      "camera": "drone-in",
      "refs": [
       "raghu",
@@ -1608,7 +1611,7 @@
     },
     {
      "narration": "समर ने अपनी भांजी को गोद में लिया। बगल में विक्रम और सावित्री, एक साथ। बरसों बाद, ये हवेली सिर्फ़ महल नहीं, घर लगी।",
-     "image_prompt": "Afternoon in the courtyard of a haveli with marigold garlands, warm light. Exactly three adults and one baby. In the middle Samar in his cream suit holds a baby girl in a pink frock and smiles at her with wet eyes. Beside him Vikram in a cream kurta and Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, in a plain white cotton saree, stand close together and smile",
+     "image_prompt": "Afternoon in the courtyard of a haveli with marigold garlands, warm light. Exactly three grown-ups and one baby girl. In the front, large, his face turned to us, Samar, 30, slicked-back black hair, designer stubble, white designer suit, holds the baby in a pink frock on his arm and smiles at her with wet eyes. Close behind his shoulder stand Vikram, 60, silver hair, silver moustache, cream silk kurta, and Savitri, a thin gentle Indian woman of 62 with white hair in a low bun, a plain off-white cotton saree over a white blouse with long sleeves, no jewellery. They lean together and smile at the baby",
      "camera": "push-in",
      "refs": [
       "samar",
