@@ -7,6 +7,7 @@ words.json: {"corners": [[x,y] top left, top right, bottom right, bottom left of
              "size": [w,h] of the flat surface the words are laid out on,
              "wipe": [{"area": [[x,y], ...] in the picture, "pen": thickness of the old strokes in px}],  (optional)
              "lines": [{"text", "x", "y", "size", "color": [r,g,b], "strength": 0..1, "rough": 0..1, "drip": px, "turn": degrees,
+                        "print": true (a newspaper's printed letters: Noto Serif Devanagari Bold, straight and even),
                         "daub": px (thick wet paint or mud put on with a finger: uneven edges, a shine and a shadow)}]}
 
 The words are laid out flat, bent into the surface's perspective and mixed with its own light, shadow and grain. The
@@ -21,6 +22,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "Kalam-Regular.ttf")
+PRINT = "/usr/share/fonts/truetype/noto/NotoSerifDevanagari-Bold.ttf"
 UP = 3  # laid out three times as large, so the letters stay sharp after bending
 
 
@@ -65,7 +67,8 @@ def main(src, out, words):
     for line in spec["lines"]:
         flat = Image.new("L", (w, h), 0)
         size = int(line["size"] * UP)
-        font = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.RAQM)
+        printed = line.get("print")
+        font = ImageFont.truetype(PRINT if printed else FONT, size, layout_engine=ImageFont.Layout.RAQM)
         x, y = line["x"] * UP, line["y"] * UP
         for word in line["text"].split(" "):  # a hand never keeps the line or the size exactly
             one = Image.new("L", (int(font.getlength(word, language="hi")) + size, size * 3), 0)
@@ -79,9 +82,9 @@ def main(src, out, words):
                     foot = int(np.nonzero(a[:, c] > 200)[0].max())
                     t = max(2, size // 26)
                     d.line([(c, foot), (c, foot + int(drip * rnd.uniform(.35, 1)))], fill=235, width=t)
-            one = one.rotate(line.get("turn", 0) + rnd.uniform(-1.1, 1.1), resample=Image.BICUBIC, center=(size // 2, size))
-            flat.paste(255, (int(x) - size // 2, int(y + rnd.uniform(-.03, .03) * size) - size // 2), one)
-            step = font.getlength(word + " ", language="hi") * rnd.uniform(.97, 1.05)
+            one = one.rotate(line.get("turn", 0) + (0 if printed else rnd.uniform(-1.1, 1.1)), resample=Image.BICUBIC, center=(size // 2, size))
+            flat.paste(255, (int(x) - size // 2, int(y + (0 if printed else rnd.uniform(-.03, .03)) * size) - size // 2), one)
+            step = font.getlength(word + " ", language="hi") * (1 if printed else rnd.uniform(.97, 1.05))
             x += step
             y -= step * np.tan(np.radians(line.get("turn", 0)))
         mask = flat.transform((W * UP, H * UP), Image.PERSPECTIVE, tuple(m), Image.BICUBIC)
