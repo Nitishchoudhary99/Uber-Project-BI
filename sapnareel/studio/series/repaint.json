@@ -43,6 +43,139 @@
     "ishaan",
     "naina"
    ]
+  },
+  "1.3": {
+   "prompt": "Rainy night in a small radio studio. Exactly one man at the console: Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck. He holds the receiver of an old black telephone to his ear with his right hand and has stopped moving, eyes wide, surprised. On the console in front of him one small red light glows. Behind him the wet window and a soft yellow street lamp",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "1.6": {
+   "prompt": "Night in a dark radio studio. Exactly one person, very close: Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck. With one hand he presses the receiver of an old black telephone to his ear, his eyes are closed, one tear on his cheek, his lips slightly open as if he hums a tune he has always known. One small red light glows softly beside him, rain and a yellow street lamp behind the window",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "2.3": {
+   "prompt": "Night in the kitchen of a modest Lucknow home, warm yellow bulb light, brass pots, plain empty walls. Exactly two people. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, both empty hands trembling in the air, her face pale with shock. On the stone floor at her feet a broken white tea cup in a puddle of tea. On the right in the doorway her son Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck, looks at her, puzzled",
+   "refs": [
+    "maa",
+    "ishaan"
+   ]
+  },
+  "2.5": {
+   "prompt": "Sunny morning in an old Lucknow street, clear blue sky, warm daylight. In front, seen from the side, Naina, 29, long wavy black hair, small black bindi, mustard yellow kurta, sits at the open window of a small cafe with a white cup of tea and looks out with sad eyes. Behind, on the other side of the street and clearly smaller, stands Ishaan, 31, wavy black hair, light beard, blue denim jacket over a dark blue kurta, headphones around his neck, and stares at her. Exactly two people, no signs",
+   "refs": [
+    "naina",
+    "ishaan"
+   ]
+  }
+ },
+ "aakhri-chitthi": {
+  "1.4": {
+   "prompt": "Dim warm morning light in a small old mountain post office. Exactly two people, a worn wooden counter between them. Behind the counter sits an elderly Indian postmaster with thick glasses, grey sweater and round brown woollen Pahadi cap, looks down, shocked and troubled. In front of the counter, seen from the side, stands Meera, 26, one long black braid over her shoulder, khaki postal jacket, red woollen scarf, holds one pale blue envelope out to him and looks at him with a question in her eyes. Old brass scales and rubber stamps on the counter. Plain walls without posters or papers",
+   "refs": [
+    "meera"
+   ]
+  },
+  "1.7": {
+   "prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person: Meera, 26, one long black braid over her shoulder, khaki postal jacket, red woollen scarf kneels beside an open old tin trunk with yellowed letters and black and white photographs and holds a small brown leather diary up in both hands. The diary is closed with a leather strap and a shiny brass padlock on its front, clearly visible in the middle of the picture. She looks at the lock, curious",
+   "refs": [
+    "meera"
+   ]
+  },
+  "2.1": {
+   "prompt": "Early morning, soft light rays through mist. The burnt ruin of an old stone mansion stands in the middle of a deodar forest, roof gone, walls black with soot, empty arched windows, moss and ivy. A narrow path of brown earth leads to it. Small in the picture, seen from behind, exactly one woman walks on foot along the path towards the ruin: one long black braid down her back, khaki postal jacket, red woollen scarf. No road, no vehicle",
+   "refs": []
+  }
+ },
+ "malkin": {
+  "1.2": {
+   "prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen down to the knees. On the left Kamini, 45, hair in a tight bun, red silk saree, heavy diamond necklace, looks at the other with a thin cold mocking smile, lips closed. On the right Ananya, 26, long open black hair, in a soft pink long-sleeved anarkali dress with a wide flared skirt and a pink dupatta over one shoulder, stares back in shock, wet eyes, lips parted. Both faces clear",
+   "refs": [
+    "kamini",
+    "ananya"
+   ]
+  },
+  "1.4": {
+   "prompt": "Night, a small lonely wedding mandap with a few marigold strings, a low sacred fire in a square brick fire pit, empty chairs in the dark, no guests. Exactly two people walk one behind the other around the fire. In front Ananya, a bride in a red lehenga with a long red veil on her hair, head bowed, tears on her cheeks. One step behind her Raghav in a plain white shirt with rolled-up sleeves lifts the long trailing end of her veil with one hand, away from the flames, and looks at her with care. He wears nothing red",
+   "refs": [
+    "ananya",
+    "raghu"
+   ]
+  },
+  "1.6": {
+   "prompt": "Midnight in the dark courtyard of an old haveli, cold moonlight. Exactly one person, seen from the chest up: Raghav, 32, short black hair, light stubble, plain white shirt, holds a black mobile phone to his ear with his right hand, his left arm hangs down. His calm dark eyes look straight ahead, his face hard and powerful",
+   "refs": [
+    "raghu"
+   ]
+  },
+  "2.2": {
+   "prompt": "Early morning in a tiny plain kitchen, soft window light, steel utensils on a shelf. Exactly two people. In front on the left Ananya in a simple red saree puts a steel cup of tea down on a wooden table, her face turned away, sad. Behind her on the right in the open doorway stands Raghav, 32, short black hair, light stubble, sharp jawline, plain white shirt with rolled-up sleeves, looks at the cup with a soft grateful smile. Both faces clear",
+   "refs": [
+    "raghu",
+    "ananya"
+   ]
+  }
+ },
+ "kali-gufa": {
+  "1.3": {
+   "prompt": "Late afternoon at the edge of a foggy deodar forest. In front, large and sharp, Gauri, 27, small nose stud, long black plait, maroon woollen kurta, grey shawl, stands turned to the forest and looks back over her shoulder, eyes full of tears. Behind her, small between the tree trunks in the white fog, a little boy of 6 in a red sweater runs away into the forest, seen from behind. Exactly these two people",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "1.4": {
+   "prompt": "Bright sunny morning in a simple village classroom, the white walls full of daylight, two big windows with blue sky and green hills behind. In front little Munni, 7, messy hair with a red ribbon, oversized green sweater, stands beside her bench, pulls at the grey shawl of her teacher and whispers, frightened. The teacher Gauri, 27, black plait, small nose stud, maroon kurta, grey shawl, bends down to her and listens. Three village children on benches behind them. An empty clean blackboard, no writing",
+   "refs": [
+    "gauri",
+    "munni"
+   ]
+  },
+  "2.1": {
+   "prompt": "Bright daylight, eight o'clock in the morning, white sky, light mist, green grass. A stone house with a wooden window. Under the window on the light brown wet earth a clear line of small bare child's footprints leads away to the deodar trees in the background. Exactly one person: Gauri, 27, black plait, small nose stud, maroon kurta, grey shawl, crouches beside the first footprint, touches it with one finger and looks along the line towards the forest, worried. Her face is well lit",
+   "refs": [
+    "gauri"
+   ]
+  },
+  "2.2": {
+   "prompt": "Bright morning sunlight in a village school office, an open wooden cupboard full of old files. Exactly one person, seen from the front down to the waist: Gauri, 27, young, black plait over her shoulder, small nose stud, maroon kurta, grey shawl, holds one thick old register open on her arm, one finger on the page, eyes wide, shocked. We see only the brown cover of the register, not its pages",
+   "refs": [
+    "gauri"
+   ]
+  }
+ },
+ "109vi-seedhi": {
+  "1.4": {
+   "prompt": "Morning in the Thar desert, golden dunes, an empty road. An open old white jeep without a roof drives towards us, seen from the front left. Exactly three people. At the steering wheel Aarav, 28, short messy black hair, light stubble, black hooded sweatshirt, both hands on the wheel. Beside him Riya, 25, wavy shoulder-length hair, olive-green jacket, looks worried. On the back seat between them Kabir, 27, full black beard, black-framed glasses, maroon shirt, holds a camera bag. The front of the jeep is plain, no letters, no number plate",
+   "refs": [
+    "aarav",
+    "riya",
+    "kabir"
+   ]
+  },
+  "1.7": {
+   "prompt": "Dusk on the edge of a desert village, last orange light on the horizon. Exactly one person, seen from the waist up and close: Dadi Kesar, 78, deeply wrinkled dark face, a round silver ring in the side of her nose, faded white odhni over her head, thick silver bangles. Her left eye is blind and milky white, her right eye dark. She holds one burning lantern beside her face and lifts the other open hand in warning, her mouth open as she speaks",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "1.8": {
+   "prompt": "Dusk on the sandy path of a desert village, mud houses behind. Exactly two people, seen from the side, face to face, down to the waist. On the left Dadi Kesar, 78, deeply wrinkled dark face, faded white odhni, silver nose ring, holds a burning lantern between them and stares up at the young man, trembling, as if she had seen a dead man. On the right Aarav, 28, short messy black hair, light stubble, black sweatshirt whose hood lies on his back, looks at her, confused. Both faces are clearly lit by the lantern",
+   "refs": [
+    "kesar",
+    "aarav"
+   ]
+  },
+  "2.2": {
+   "prompt": "Night in an ancient Rajasthani stepwell, carved sandstone walls and long stone steps, cold blue moonlight. Exactly one person comes down the steps towards us, seen down to the knees: Riya, 25, wavy shoulder-length hair, small gold hoops, olive-green jacket over a white T-shirt. She holds a burning torch in her right hand, its bright beam falls on the steps in front of her. Her lips are parted, a small white cloud of cold breath directly in front of her mouth. Her face is clearly lit, she is freezing",
+   "refs": [
+    "riya"
+   ]
+  },
+  "2.8": {
+   "prompt": "Night. A black video camera stands on a tripod and its big round front lens fills the middle of the picture. On the outside of the lens glass someone has left a wet hand print in dark red henna: the flat print of one small slim hand, five fingers, with fine flower patterns, thin water drops running down from it. It is only a print on the glass, no real hand and no person in the picture. Cold moonlight, everything sharp",
+   "refs": []
   }
  }
 }
