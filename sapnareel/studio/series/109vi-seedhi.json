@@ -2249,7 +2249,7 @@
    "scenes": [
     {
      "narration": "पानी के नीचे, आरव के चारों ओर बाल फैलने लगे। लंबे, काले बाल, जो हर तरफ़ से उसे लपेट रहे थे।",
-     "image_prompt": "Fully underwater, murky green water. Exactly one diver: Aarav in a black wetsuit, diving mask, breathing regulator and oxygen tank, thrashing as masses of long black hair drift in from every side and wind around his arms, chest and neck; the white beam of his waterproof torch cuts through the hair, bubbles bursting upward. No flame",
+     "image_prompt": "Fully underwater, murky green water. Exactly one diver, seen from the chest up, large in the picture: Aarav, short messy black hair, light stubble, black wetsuit, clear diving mask through which his wide frightened eyes are seen, a breathing regulator in his mouth. From below and from both sides masses of very long loose black hair of a woman stream through the water like black smoke; thick wavy strands of this hair lie across his chest, his shoulders and his neck and wrap around his raised arm. Bubbles rise",
      "camera": "zoom-in",
      "refs": [
       "aarav"
@@ -2258,11 +2258,14 @@
       "fog"
      ],
      "motion": "The black hair slowly wraps around the diver",
-     "image_prompt_first": "Underwater, a diver surrounded and entangled by masses of long black hair drifting in murky green water, torch beam, terrifying"
+     "image_prompt_first": "Underwater, a diver surrounded and entangled by masses of long black hair drifting in murky green water, torch beam, terrifying",
+     "looks": {
+      "aarav": "Aarav, 28, Indian man, short messy black hair, light stubble, black wetsuit and diving mask"
+     }
     },
     {
      "narration": "दीवारों पर चेहरे उभर आए। डूबे हुए चेहरे। ठाकुर ख़ानदान के बेटे, जो पीढ़ियों से इसी पानी में उतरे थे।",
-     "image_prompt": "A picture taken deep under water, no water surface to be seen: an old wall of mossy stone blocks fills the whole picture from edge to edge, murky green water, floating particles. Five men's faces push out of the stones of this wall like a carved relief, grey stone skin, thick moustaches, two of them with stone turbans, eyes closed, mouths open in a silent cry. A white torch beam from the left falls across the faces, the rest is in green darkness. No other person",
+     "image_prompt": "Deep under water, murky green water with floating particles. An old wall of mossy stone blocks fills the whole picture. Exactly three men's faces of grey stone push out of the wall side by side like a carved relief, very large and sharp, with thick moustaches and stone turbans, eyes closed, mouths open in a silent cry. A white beam of light from the left falls across them",
      "camera": "pan-right",
      "fx": [
       "fog"
@@ -2304,7 +2307,7 @@
     },
     {
      "narration": "फिर रिया ने कबीर की आँखें देखीं। पूरी सफ़ेद। और उसके हाथ में एक चाकू चमक रहा था।",
-     "image_prompt": "Dusk on the steps of the stepwell. Exactly two people. In front Kabir in glasses and a maroon shirt holds the taut rope in one hand and a shining knife in the other, his eyes completely white without pupils, a faint smile; a few steps behind him Riya, the only woman, in her olive jacket, has just seen his eyes and freezes in horror",
+     "image_prompt": "Dusk on the stone steps of an old stepwell. Exactly two people. In front, large, from the chest up, his face turned to us: Kabir, black hair, full black beard, maroon flannel shirt, without glasses, both his eyes are plain white all over like two white marbles, a faint smile; he holds one shining knife upright in one hand before his chest. Some steps behind him Riya, shoulder-length wavy dark hair, olive-green field jacket over a white T-shirt, stares at him in horror, one hand before her mouth",
      "camera": "zoom-in",
      "refs": [
       "kabir",
@@ -2313,7 +2316,10 @@
      "fx": [
       "flicker"
      ],
-     "image_prompt_first": "Close-up of Kabir with fully white eyes holding the rope, a knife blade glinting in his other hand, Riya behind him realising"
+     "image_prompt_first": "Close-up of Kabir with fully white eyes holding the rope, a knife blade glinting in his other hand, Riya behind him realising",
+     "looks": {
+      "kabir": "Kabir, 27, Indian man, full black beard, maroon flannel shirt, plain white eyes"
+     }
     },
     {
      "narration": "रिया के चीख़ने से पहले कबीर ने रस्सी काट दी। कटा हुआ सिरा साँप की तरह पानी में फिसल गया।",
@@ -2328,7 +2334,7 @@
     },
     {
      "narration": "नीचे, आरव अँधेरे में डूबता जा रहा था। और उसकी आख़िरी नज़र एक चेहरे पर थी — दुल्हन का चेहरा, जो मुस्कुरा रहा था।",
-     "image_prompt": "Fully underwater, deep dark green water. Aarav in a black wetsuit and diving mask, his arms spread, sinks backwards into the darkness, the last bubbles leaving his mouth. Above him the ghost bride in torn red wedding clothes, long black hair floating around her pale face, looks down at him and smiles. Exactly two figures",
+     "image_prompt": "Fully underwater, deep dark green water, faint light from above. Exactly two figures, both large in the picture. Below on the left Aarav, a diver in a black wetsuit with a black diving mask over his eyes and his short black hair floating, seen from the waist up, his arms spread, sinks backwards, the last bubbles leave his mouth. Above on the right the ghost bride in torn red wedding clothes, pale grey face, long black hair floating around her, bends down to him and smiles",
      "camera": "zoom-out",
      "refs": [
       "aarav",
@@ -2338,7 +2344,10 @@
       "fog"
      ],
      "motion": "He sinks slowly into the dark, bubbles rising past the bride",
-     "image_prompt_first": "Underwater, Aarav sinking into darkness with arms spread, last bubbles rising, the ghost bride above him watching"
+     "image_prompt_first": "Underwater, Aarav sinking into darkness with arms spread, last bubbles rising, the ghost bride above him watching",
+     "looks": {
+      "aarav": "Aarav, 28, Indian man, short messy black hair, light stubble, black wetsuit and black diving mask"
+     }
     }
    ]
   },

@@ -15,6 +15,7 @@
 """
 import tempfile, shutil
 import base64
+import difflib
 import json
 import os
 import re
@@ -79,6 +80,35 @@ def as_json(text):
         return None
 
 
+def story_writing(slug, e, s):
+    """The words that belong to this scene's story (a diary line, a blackboard): written on it by handwrite.py, letter by letter."""
+    try:
+        w = json.load(open(os.path.join(HERE, "series", "handwriting.json"))).get(slug, {}).get(f"{e}.{s}")
+    except (OSError, json.JSONDecodeError):
+        return []
+    return [x["text"].strip() for x in (w or {}).get("lines", []) if x.get("text", "").strip()]
+
+
+def only_story_words(read, want):
+    """What the AI read in the picture against the story's words. Any other word, letter or number is a problem, as in every scene."""
+    if not isinstance(read, list):
+        return "the check did not say what is written in the picture"
+    letters = lambda x: re.sub(r"[^\w\u0900-\u097f]", "", str(x)).replace("\u093c", "").lower()  # no spaces, dots or nukta
+    whole = letters("".join(want))
+    if not any(letters(line) for line in read):
+        return "the story's writing cannot be read"
+    for line in read:
+        got = letters(line)
+        if not got:
+            continue
+        if re.search(r"[a-z]", got) and not re.search(r"[a-z]", whole):
+            return f"other writing in the picture: {line}"
+        same = sum(m.size for m in difflib.SequenceMatcher(None, got, whole, autojunk=False).get_matching_blocks() if m.size > 1 or len(got) == 1)
+        if same < 0.7 * len(got):  # it misreads a Hindi vowel sign now and then; another word stays far below this
+            return f"other writing in the picture: {line}"
+    return ""
+
+
 def judge_picture(series, slug, e, s, sc):
     pic = os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg")
     if not os.path.exists(pic):
@@ -91,16 +121,27 @@ def judge_picture(series, slug, e, s, sc):
             ref = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), f"{slug}-pictures", f"cast-{r}.jpg")
         if os.path.exists(ref):
             content += [{"type": "text", "text": f"Reference photo of the character {r}: {series['cast'][r].get('look') or series['cast'][r].get('prompt') or series['cast'][r].get('description') or ''}"}, img(ref, 320)]
-    content += [{"type": "text", "text": "The scene picture to check:"}, img(pic), {"type": "text", "text": (
+    want = story_writing(slug, e, s)
+    no_text = "visible text, letters or watermarks" if not want else (
+        "any visible text, letters, numbers or watermark other than the story's own words given below, or those words smudged or misspelled")
+    content += [{"type": "text", "text": "The scene picture to check:"}, img(pic, 768 if want else 448), {"type": "text", "text": (
         f"This picture is for a vertical Indian film scene. The scene should show: {sc['image_prompt']}\n"
         "Check strictly and answer only with JSON: {\"ok\": true/false, \"problem\": \"short reason or empty\", "
         "\"better_prompt\": \"a rewritten picture prompt that fixes the problem, or empty\"}.\n"
         "Mark ok=false only for real problems a viewer would notice: a character clearly not the same person as the "
         "reference photo (different age, gender or face), deformed or extra faces, hands or limbs, wrong number of "
-        "people, visible text, letters or watermarks, the main person or main object out of focus or blurry, or a picture "
+        f"people, {no_text}, the main person or main object out of focus or blurry, or a picture "
         "that does not show the scene at all. Small style "
-        "differences are fine. The better_prompt must keep the scene's meaning and say plainly what to avoid.")}]
-    return as_json(ask(content))
+        "differences are fine. The better_prompt must keep the scene's meaning and say plainly what to avoid."
+        + ("" if not want else "\nThe story's own words, handwritten in Hindi in this picture on purpose: " + " / ".join(want) + "\nThese words "
+           "are part of the scene and are not a problem. Add to the JSON \"writing\": a list of every piece of text, letter or "
+           "number you can see anywhere in the picture, exactly as it is written there, not as it should be."))}]
+    v = as_json(ask(content))
+    if want and v and v.get("ok") is True:
+        wrong = only_story_words(v.get("writing"), want)
+        if wrong:
+            v.update(ok=False, problem=wrong)
+    return v
 
 
 def film_dirs(slug, e):
