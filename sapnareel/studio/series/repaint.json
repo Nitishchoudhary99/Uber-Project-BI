@@ -1,22 +1,5 @@
 {
  "malkin": {
-  "1.2": {
-   "prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen from the waist up, large in the picture. In front on the right Ananya, 26, long open black hair, small red bindi, soft pink dress with long sleeves and a pink dupatta, her face turned to us, in deep shock: eyes wide open and full of tears, one tear on her cheek, mouth open. Behind her on the left Kamini, 45, hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, watches her with a thin cold smile, lips closed",
-   "refs": [
-    "ananya",
-    "kamini"
-   ]
-  },
-  "1.4": {
-   "prompt": "Night, a small lonely wedding mandap with a few marigold strings, a low sacred fire in a square brick fire pit, empty chairs in the dark, no guests. Exactly two people, seen from the knees up, large in the picture. In front Ananya, the bride, long black hair, one clear red bindi in the middle of her forehead, a red saree, a thin red veil lying loosely on the back of her head so that her hair and her whole face are seen, eyes cast down, tears on her cheeks. One step behind her Raghav, short black hair, light stubble, plain white shirt with rolled-up sleeves, holds the end of her veil with one hand and looks at her with care",
-   "refs": [
-    "ananya",
-    "raghu"
-   ],
-   "looks": {
-    "ananya": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, red bindi, red bridal saree"
-   }
-  },
   "13.3": {
    "prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window. Exactly two women. In the open doorway, large, her face turned to us, stands Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse; she leans on the door frame with a cold amused smile. In front of her, on the right, seen from the side, Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse, startled, holds one tiny glass bottle in her hand",
    "refs": [
@@ -178,7 +161,7 @@
    ]
   },
   "21.1": {
-   "prompt": "Fully underwater, murky green water. Exactly one diver, seen from the chest up, large in the picture: Aarav, short messy black hair, light stubble, black wetsuit, clear diving mask through which his wide frightened eyes are seen, a breathing regulator in his mouth. Long thick strands of black hair of somebody unseen come out of the darkness below and wind around his arms, his chest and his neck like ropes; he pulls at them with one hand. Bubbles rise",
+   "prompt": "Fully underwater, murky green water. Exactly one diver, seen from the chest up, large in the picture: Aarav, short messy black hair, light stubble, black wetsuit, clear diving mask through which his wide frightened eyes are seen, a breathing regulator in his mouth. From below and from both sides masses of very long loose black hair of a woman stream through the water like black smoke; thick wavy strands of this hair lie across his chest, his shoulders and his neck and wrap around his raised arm. Bubbles rise",
    "refs": [
     "aarav"
    ],

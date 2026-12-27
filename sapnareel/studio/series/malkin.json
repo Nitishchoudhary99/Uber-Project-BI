@@ -81,11 +81,11 @@
     },
     {
      "narration": "उस रात अनन्या ने अमीर समर से शादी के लिए मना कर दिया। कामिनी मुस्कुराई। बोली, ठीक है, तो तेरी शादी इस घर के ड्राइवर से होगी।",
-     "image_prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen down to the knees. On the left Kamini, 45, hair in a tight bun, red silk saree, heavy diamond necklace, looks at the other with a thin cold mocking smile, lips closed. On the right Ananya, 26, long open black hair, in a soft pink long-sleeved anarkali dress with a wide flared skirt and a pink dupatta over one shoulder, stares back in shock, wet eyes, lips parted. Both faces clear",
+     "image_prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen from the waist up, large in the picture. In front on the right Ananya, 26, long open black hair, small red bindi, soft pink dress with long sleeves and a pink dupatta, her face turned to us, in deep shock: eyes wide open and full of tears, one tear on her cheek, mouth open. Behind her on the left Kamini, 45, hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, watches her with a thin cold smile, lips closed",
      "camera": "push-in",
      "refs": [
-      "kamini",
-      "ananya"
+      "ananya",
+      "kamini"
      ],
      "mood": "gussa",
      "motion": "The elegant woman in the red saree leans closer with a cold smile while the young woman steps back in shock, chandelier light flickering",
@@ -102,7 +102,7 @@
     },
     {
      "narration": "मंडप में न बाजे थे, न बाराती। सात फेरों में हर फेरा अनन्या के लिए एक सज़ा था। और रघु, हर फेरे पर उसका आँचल सँभाले चलता रहा।",
-     "image_prompt": "Night, a small lonely wedding mandap with a few marigold strings, a low sacred fire in a square brick fire pit, empty chairs in the dark, no guests. Exactly two people walk one behind the other around the fire. In front Ananya, a bride in a red lehenga with a long red veil on her hair, head bowed, tears on her cheeks. One step behind her Raghav in a plain white shirt with rolled-up sleeves lifts the long trailing end of her veil with one hand, away from the flames, and looks at her with care. He wears nothing red",
+     "image_prompt": "Night, a small lonely wedding mandap with a few marigold strings, a low sacred fire in a square brick fire pit, empty chairs in the dark, no guests. Exactly two people, seen from the knees up, large in the picture. In front Ananya, the bride, long black hair, one clear red bindi in the middle of her forehead, a red saree, a thin red veil lying loosely on the back of her head so that her hair and her whole face are seen, eyes cast down, tears on her cheeks. One step behind her Raghav, short black hair, light stubble, plain white shirt with rolled-up sleeves, holds the end of her veil with one hand and looks at her with care",
      "camera": "push-in",
      "refs": [
       "ananya",
@@ -110,7 +110,10 @@
      ],
      "mood": "dukh",
      "motion": "The bride walks slowly around the sacred fire with tears in her eyes while the groom gently holds her dupatta, fire sparks rising in the night",
-     "image_prompt_first": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta"
+     "image_prompt_first": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta",
+     "looks": {
+      "ananya": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, red bindi, red bridal saree"
+     }
     },
     {
      "narration": "सर्वेंट क्वार्टर की पहली रात। अनन्या ने दरवाज़ा बंद कर लिया। बोली, मुझे छूना भी मत। रघु ने बस एक तकिया उठाया, और ज़मीन पर सो गया।",
