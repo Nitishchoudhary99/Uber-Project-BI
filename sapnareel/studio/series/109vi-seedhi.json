@@ -1967,7 +1967,7 @@
     },
     {
      "narration": "फिर कबीर के मुँह से एक औरत की आवाज़ निकली। 'ठाकुर... तू आ गया? तेरी दुल्हन एक सौ तीस बरस से राह देख रही है।'",
-     "image_prompt": "Night at a desert cremation ground, firelight from below. Exactly one man, in close-up: Kabir in glasses and a maroon shirt sits upright, mouth wide open as if another voice is speaking through him, his eyes rolled back to plain white, veins standing out on his neck. Only his own shadow on the ash behind him has the outline of a veiled bride. No second person",
+     "image_prompt": "Night at a desert cremation ground. Exactly one man, in close-up, his face lit by firelight from below: Kabir, 27, black hair, full black beard, thick black-framed glasses, maroon flannel shirt. He sits upright, his mouth wide open as if another voice speaks through him, his eyes behind the glasses rolled up to plain white, veins standing out on his neck. Behind him only darkness and a few low glowing embers",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -1999,7 +1999,7 @@
     },
     {
      "narration": "'अमावस की रात, एक सौ नौवीं सीढ़ी पर, ठाकुर का ख़ून मेरे साथ फेरे लेगा। तभी ये लड़का छूटेगा।'",
-     "image_prompt": "Possessed Kabir pointing at Aarav with a long finger, white eyes, a grim smile, firelight, Aarav frozen",
+     "image_prompt": "Night at a desert cremation ground, firelight from below. Exactly two men face to face, seen from the waist up, large in the picture. On the left Kabir, black hair, full black beard, thick black-framed glasses, maroon flannel shirt, his eyes plain white, a grim smile, points with one straight arm at the other man's chest. On the right Aarav, short messy black hair, light stubble on his jaw, black hooded sweatshirt, his face turned half to us, stands frozen with fear, eyes wide",
      "camera": "zoom-in",
      "refs": [
       "kabir",
@@ -2008,11 +2008,12 @@
      "fx": [
       "flicker"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "image_prompt_first": "Possessed Kabir pointing at Aarav with a long finger, white eyes, a grim smile, firelight, Aarav frozen"
     },
     {
      "narration": "अचानक चारों दीये एक साथ बुझ गए। हवा का एक ज़ोरदार झोंका आया, और बाबा दस फ़ुट दूर जा गिरे।",
-     "image_prompt": "Midnight in the desert, cold blue moonlight, sand and smoke in the wind. Old Baba Bhairavnath, long grey matted hair, long grey beard, black robe down to his feet, rosary around his neck, has fallen and sits on the sand, leaning back on both hands, looking into the dark with wide frightened eyes. In front of him stand four small black clay bowls, burnt out and dark, a thin thread of grey smoke rises from each. No fire, no flame, no warm light anywhere. Exactly one person",
+     "image_prompt": "Midnight in the desert, cold blue moonlight, sand flying in a strong wind. Exactly one person, seen from the waist up, large in the picture, his face turned to us: old Baba Bhairavnath, the same face as in the reference photo, long matted grey hair blown by the wind, short grey beard, grey ash on his skin, one red mark on his forehead, wooden prayer beads, black cloth. He has fallen on his back against a low sand dune, props himself up on his elbows and stares up with wide frightened eyes. In front of him four small clay oil lamps lie in the sand, all gone out and dark",
      "camera": "zoom-out",
      "refs": [
       "bhairav"
@@ -2033,8 +2034,7 @@
      ],
      "fx": [
       "fog"
-     ],
-     "qc_ok": true
+     ]
     },
     {
      "narration": "बाबा ख़ून थूकते हुए उठे। 'मैं उसे नहीं रोक सकता, बेटा। अमावस में बस दो रातें बची हैं।'",

@@ -727,7 +727,7 @@
     },
     {
      "narration": "तभी खिड़की का शीशा टूटा। एक छड़ी अंदर आई, और फिर एक हाथ। हरीश। उनतालीस साल पहले वो पुल पर खड़ा रह गया था। आज वो रुका नहीं।",
-     "image_prompt": "Night in front of a small burning post office, dark blue sky, orange firelight. Exactly one person: old Harish in his brown shawl and grey woollen cap has just smashed the window with his wooden walking stick, glass splinters fly, and reaches his hand through the broken window into the smoke, determined",
+     "image_prompt": "Night outside a small burning post office, orange firelight and smoke. Exactly one person, large, from the chest up, his face turned to us: Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl, dark trousers. We look at him from inside through a window whose glass is broken; he leans in through it and stretches one open hand towards us, determined, the firelight on his face, sharp splinters of glass in the frame",
      "camera": "push-in",
      "refs": [
       "harish"
@@ -767,7 +767,7 @@
     },
     {
      "narration": "शांति जी भागती हुई आईं। हरीश का हाथ पकड़ा, और मीरा को गले लगा लिया। फिर काँपती आवाज़ में बोलीं, मीरा, एक बात है जो मैंने आज तक किसी से नहीं कही।",
-     "image_prompt": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) hugging Meera (26, long black braid, khaki postal jacket, red woollen scarf) tightly in a hospital room, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) watching from the bed, emotional",
+     "image_prompt": "A plain hospital room, soft daylight. Exactly three grown-up people, seen from the waist up, large in the picture. In front a tight, comforting hug like a grandmother and her grown granddaughter: Meera, a young woman of 26, is seen from behind, her back to us, one single long black braid down her khaki jacket, red woollen scarf around her neck. Shanti, 60, holds her with both arms around her back and rests her chin on Meera's shoulder, her whole face turned to us over that shoulder: silver hair in a neat round bun, thin round reading glasses, pale yellow cotton saree, cream woollen shawl, tears on her cheeks. A step behind them, at the right side, stands Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl, looks at them, moved",
      "camera": "push-in",
      "refs": [
       "shanti",
@@ -775,7 +775,8 @@
       "harish"
      ],
      "mood": "dukh",
-     "motion": "The old woman hugs the young woman tightly and slowly pulls back to look into her eyes, about to reveal a secret"
+     "motion": "The old woman hugs the young woman tightly and slowly pulls back to look into her eyes, about to reveal a secret",
+     "image_prompt_first": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) hugging Meera (26, long black braid, khaki postal jacket, red woollen scarf) tightly in a hospital room, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) watching from the bed, emotional"
     },
     {
      "narration": "आग वाली रात, मैं अकेली नहीं भागी थी। मैं माँ बनने वाली थी। हरीश के बच्चे की।",
@@ -784,8 +785,7 @@
      "refs": [
       "shanti"
      ],
-     "mood": "dukh",
-     "qc_ok": true
+     "mood": "dukh"
     },
     {
      "narration": "हरीश के हाथ से पानी का गिलास छूट गया। उनतालीस साल। उसे पता ही नहीं था कि वो पिता बना था।",

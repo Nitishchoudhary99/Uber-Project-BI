@@ -22,9 +22,9 @@ def make(film, level, out, picture=None):
     crf, rate, buf = LEVELS[level]
     keys, frames = key_times(film)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", picture or film, "-i", film, "-map", "0:v", "-map", "1:a?",
-                    "-vf", f"scale={level}:-2:flags=lanczos", "-c:v", "libx264", "-preset", "slow", "-tune", "film", "-crf", crf,
+                    "-vf", f"scale={level}:-2:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-crf", crf,
                     "-maxrate", rate, "-bufsize", buf, "-g", "600", "-sc_threshold", "0",
-                    "-force_key_frames", ",".join(f"{t:.6f}" for t in keys),
+                    "-force_key_frames", ",".join(f"{max(0, t - 0.005):.6f}" for t in keys),  # a hair early: a rounded time must not skip its frame
                     "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "copy", out], check=True)
     keys2, frames2 = key_times(out)
     if frames != frames2 or len(keys) != len(keys2) or any(abs(a - b) > 0.001 for a, b in zip(keys, keys2)):
