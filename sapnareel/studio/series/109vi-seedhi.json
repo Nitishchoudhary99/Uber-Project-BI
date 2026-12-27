@@ -2427,7 +2427,8 @@
       "glow"
      ],
      "who": "riya",
-     "image_prompt_first": "Riya crying and laughing with relief, holding Aarav's face, both wet on the steps, golden light"
+     "image_prompt_first": "Riya crying and laughing with relief, holding Aarav's face, both wet on the steps, golden light",
+     "qc_ok": true
     },
     {
      "narration": "केसर दादी सीढ़ियों पर खड़ी थी। 'उसने तुझे लौटाया है, आरव। मारा नहीं। किसी मक़सद से।'",
@@ -2452,7 +2453,8 @@
      ],
      "motion": "The fingers slowly uncurl to reveal the bracelet",
      "image_prompt_first": "Close-up of a wet hand slowly opening to reveal an old faded red thread bracelet tangled with algae, sunset light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ]
   },

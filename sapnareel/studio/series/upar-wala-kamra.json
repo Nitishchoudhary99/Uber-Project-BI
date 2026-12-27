@@ -217,7 +217,8 @@
       "fog"
      ],
      "who": "meera",
-     "image_prompt_first": "Vikram turning around sharply in the dark attic, candle flame bending, a soft silhouette of a woman in the doorway out of focus"
+     "image_prompt_first": "Vikram turning around sharply in the dark attic, candle flame bending, a soft silhouette of a woman in the doorway out of focus",
+     "qc_ok": true
     }
    ],
    "music": "tender Indian lullaby melody on soft flute and piano, slightly eerie, music box feel, slow, nostalgic, no drums"

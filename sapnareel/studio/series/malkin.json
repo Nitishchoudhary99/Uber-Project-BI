@@ -301,7 +301,8 @@
      ],
      "mood": "dukh",
      "motion": "Police slowly lock handcuffs on the calm man's wrists as he looks back at his wife standing frozen, the woman in red wiping fake tears",
-     "image_prompt_first": "police officers handcuffing the calm man in the haveli courtyard, the woman in red fake crying, the young woman standing frozen in the background"
+     "image_prompt_first": "police officers handcuffing the calm man in the haveli courtyard, the woman in red fake crying, the young woman standing frozen in the background",
+     "qc_ok": true
     },
     {
      "narration": "रघु ने जाते-जाते बस इतना कहा, मैंने कुछ नहीं किया अनन्या। तुम पर भरोसा करना मेरी आदत है, तुम भी कोशिश करना।",
@@ -311,7 +312,8 @@
       "raghu"
      ],
      "mood": "dukh",
-     "image_prompt_first": "close-up of the handcuffed man looking back with honest pained eyes as he is led to a police jeep, the haveli gate behind"
+     "image_prompt_first": "close-up of the handcuffed man looking back with honest pained eyes as he is led to a police jeep, the haveli gate behind",
+     "qc_ok": true
     },
     {
      "narration": "उसी रात तारा हवेली आई। अनन्या ने गुस्से से कहा, तुम्हारी हिम्मत कैसे हुई? तारा ने धीरे से कहा, भाभी, मैं राघव भैया की बहन हूँ।",
@@ -320,7 +322,8 @@
      "refs": [
       "tara",
       "ananya"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "राघव? कौन राघव? तारा ने सब बताया। सिंघानिया ग्रुप, करोड़ों का साम्राज्य। और वो आदमी, जो उसके सामने ज़मीन पर सोता था, उसका मालिक था।",
@@ -329,7 +332,8 @@
      "refs": [
       "ananya"
      ],
-     "image_prompt_first": "the young woman sitting stunned on a bed holding a magazine with the man in a black suit on the cover titled business tycoon, tears in her eyes"
+     "image_prompt_first": "the young woman sitting stunned on a bed holding a magazine with the man in a black suit on the cover titled business tycoon, tears in her eyes",
+     "qc_ok": true
     },
     {
      "narration": "पर फिर तारा ने वो कहा, जिसने अनन्या को तोड़ दिया। बोली, भैया यहाँ आए थे अपने पिता के कातिल को ढूँढने। और सबको लगता था, वो कातिल है, विक्रम मल्होत्रा। तुम्हारे पापा।",
@@ -338,7 +342,8 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "तो क्या ये शादी प्यार नहीं, बदला थी? क्या रघु ने उसे बस मोहरा बनाया था?",
@@ -351,7 +356,8 @@
      "motion": "Rain falls on the young woman alone in the dark courtyard as she clenches the mangalsutra in her fist and slowly looks up at the sky",
      "fx": [
       "rain"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -437,7 +443,8 @@
      ],
      "mood": "dar",
      "motion": "Strong wind whips the young woman's dupatta as the woman with the pistol pushes her toward the rooftop edge, palace lights glowing far below",
-     "image_prompt_first": "the cruel woman forcing the young woman to the edge of a haveli rooftop at night at gunpoint, the lake and palace lights far below, wind"
+     "image_prompt_first": "the cruel woman forcing the young woman to the edge of a haveli rooftop at night at gunpoint, the lake and palace lights far below, wind",
+     "qc_ok": true
     },
     {
      "narration": "तभी हवेली के बाहर गाड़ियों का काफ़िला रुका। पुलिस, वकील, और काले सूट में एक आदमी। राघव सिंघानिया। ज़मानत पर, पूरे शान से।",
@@ -445,7 +452,8 @@
      "camera": "drone-in",
      "refs": [
       "raghu"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "राघव छत पर पहुँचा। बोला, कामिनी जी, जिस जायदाद के लिए आपने दो ख़ून किए, उसका हर क़र्ज़ा मैंने कल ख़रीद लिया। अब मल्होत्रा हवेली मेरी है।",
@@ -465,7 +473,8 @@
      "refs": [
       "kamini",
       "samar"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "अनन्या राघव के सामने खड़ी थी। बोली, अब मैं कौन हूँ तुम्हारी? मालकिन, या नौकर की बीवी?",
@@ -486,7 +495,8 @@
       "ananya"
      ],
      "mood": "pyaar",
-     "motion": "The man kneels and lifts the mangalsutra toward the woman, she covers her mouth with tears of joy and smiles, fireworks bloom over the lake behind them"
+     "motion": "The man kneels and lifts the mangalsutra toward the woman, she covers her mouth with tears of joy and smiles, fireworks bloom over the lake behind them",
+     "qc_ok": true
     }
    ]
   },
@@ -600,7 +610,8 @@
      "refs": [
       "raghu"
      ],
-     "image_prompt_first": "a man reading old hospital files in a dusty records room, a single lamp, yellowed papers"
+     "image_prompt_first": "a man reading old hospital files in a dusty records room, a single lamp, yellowed papers",
+     "qc_ok": true
     },
     {
      "narration": "पुष्कर की झील पर सूरज डूब रहा था। आश्रम की घंटियाँ बज रही थीं। सफ़ेद कपड़ों में एक बूढ़ा आदमी उन दोनों को आते देख, धीरे से खड़ा हो गया। जैसे बरसों से इसी दिन का इंतज़ार कर रहा हो।",
@@ -610,7 +621,8 @@
       "raghu",
       "ananya"
      ],
-     "image_prompt_first": "a quiet ashram by the Pushkar lake at sunset, a couple walking toward an old man in white clothes"
+     "image_prompt_first": "a quiet ashram by the Pushkar lake at sunset, a couple walking toward an old man in white clothes",
+     "qc_ok": true
     },
     {
      "narration": "डॉक्टर ने अनन्या का चेहरा देखा, और फूट-फूटकर रो पड़े। 'बेटी, उस रात तेरी माँ मरी नहीं थी। उन्हें ज़िंदा ले जाया गया था। मैंने झूठा सर्टिफ़िकेट लिखा।'",
@@ -620,7 +632,8 @@
       "ananya"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a very old Indian doctor in white with tears in his eyes speaking to a stunned young woman, ashram lamps"
+     "image_prompt_first": "a very old Indian doctor in white with tears in his eyes speaking to a stunned young woman, ashram lamps",
+     "qc_ok": true
     },
     {
      "narration": "'किसके कहने पर?' डॉक्टर के होंठ काँपे। एक नाम निकला, जिसने अनन्या के पैरों तले ज़मीन खींच ली। 'विक्रम मल्होत्रा।'",
@@ -682,7 +695,7 @@
     },
     {
      "narration": "तभी तारा का फ़ोन आया। आवाज़ घबराई हुई। 'भैया, हमारे शेयर गिर रहे हैं। तीन घंटे में चार सौ करोड़। कोई चुपके से कंपनी ख़रीद रहा है।'",
-     "image_prompt": "A modern glass office at night, red falling stock curves glowing on several screens, no readable numbers. Tara, 28, short stylish hair, pastel saree, holds a phone to her ear with a worried, frightened face, not smiling. One person",
+     "image_prompt": "Night in a modern glass office, city lights outside. On the big screens behind, plain red curves fall steeply on black. Exactly one person, large and sharp: Tara, 28, short black hair that ends at her chin, pearl earrings, pale pink saree with small flowers and a dark red blouse, holds a black phone to her ear, her eyes wide with fear, brows drawn together, lips parted",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -702,7 +715,7 @@
     },
     {
      "narration": "पर समर तो जेल में था। राघव सीधे जेल पहुँचा। जेलर ने एक कागज़ आगे किया। 'दो हफ़्ते पहले ज़मानत हो गई, साहब।' ज़मानत भरने वाले का नाम पढ़कर राघव जम गया। विक्रम मल्होत्रा।",
-     "image_prompt": "A plain prison office, grey walls, steel cupboard, barred window. An Indian jailer in a khaki uniform and cap holds out one sheet of paper across the desk; Raghav in a black suit stares at it, frozen with shock. Exactly two people, no readable letters",
+     "image_prompt": "Day in a plain prison office, grey walls, barred window. Exactly two men. In the front, large, his face turned to us, Raghav, 32, sharp jawline, short black hair, light stubble, black suit and white shirt open at the collar, holds one sheet of paper in both hands and stares at it, frozen with shock, eyes wide. We see only the blank back of the paper. Behind him at a wooden desk sits an older Indian jailer with a grey moustache in a khaki uniform and cap and watches him",
      "camera": "push-in",
      "refs": [
       "raghu"
@@ -710,12 +723,12 @@
      "mood": "dar",
      "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
      "looks": {
-      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense calm dark eyes, black suit"
+      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense dark eyes, black suit, white shirt open at the collar"
      }
     },
     {
      "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
-     "image_prompt": "an arrogant man in a white suit walking out of a royal bedroom smirking, not smiling, at the hero in a corridor",
+     "image_prompt": "Evening in the corridor of a haveli, warm wall lamps. Exactly two men face to face, both seen from the side, large in the picture. On the left Samar, 30, slicked-back black hair, designer stubble, white designer suit, gold chain, has just stepped out of the open carved door of a bedroom and straightens his collar with one hand, with an arrogant one-sided smile. On the right Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, looks at him with a tight jaw and cold angry eyes",
      "camera": "push-in",
      "refs": [
       "samar",
@@ -830,7 +843,8 @@
       "ananya"
      ],
      "mood": "dukh",
-     "image_prompt_first": "an old frail woman with white hair sitting in a dark stone room of a fort, a young woman in the doorway with a lantern"
+     "image_prompt_first": "an old frail woman with white hair sitting in a dark stone room of a fort, a young woman in the doorway with a lantern",
+     "qc_ok": true
     },
     {
      "narration": "औरत ने सिर उठाया। कुछ नहीं बोली। फिर उसके होंठ हिले, और एक लोरी निकली। वही लोरी, जो अनन्या को बचपन में सपनों में सुनाई देती थी, और जिसे वो कभी समझ नहीं पाई।",
@@ -850,7 +864,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside"
+     "image_prompt_first": "a heavy wooden fort door slamming shut, a young woman hugging an old woman inside, a shadow outside",
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़े के नीचे से धुआँ आने लगा। फिर आग की लपटें। अनन्या ने माँ को अपने आँचल में छुपा लिया। 'कुछ नहीं होगा माँ। इस बार मैं हूँ।'",
@@ -860,7 +875,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "smoke and orange fire filling a stone room, a young woman shielding an old woman with her saree"
+     "image_prompt_first": "smoke and orange fire filling a stone room, a young woman shielding an old woman with her saree",
+     "qc_ok": true
     },
     {
      "narration": "पत्थर की खिड़की चूर-चूर हुई। धुएँ को चीरता हुआ राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था। 'मुझसे छुपकर आई थी? बाद में बात करेंगे। पहले चलो।'",
@@ -880,7 +896,8 @@
       "samar"
      ],
      "mood": "dar",
-     "image_prompt_first": "on a fort wall at night with fire behind, an arrogant man aiming a gun at an old woman, the couple shielding her"
+     "image_prompt_first": "on a fort wall at night with fire behind, an arrogant man aiming a gun at an old woman, the couple shielding her",
+     "qc_ok": true
     }
    ]
   },
@@ -898,7 +915,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero shot in the shoulder falling on a fort wall at night, his wife screaming"
+     "image_prompt_first": "the hero shot in the shoulder falling on a fort wall at night, his wife screaming",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री ने समर की तरफ़ हाथ उठाया। बीस साल में पहली बार, उनकी आवाज़ साफ़ थी। 'समर। बेटा। बंदूक नीचे कर।'",
@@ -908,7 +926,8 @@
       "samar"
      ],
      "mood": "dukh",
-     "image_prompt_first": "an old white-haired woman raising her hand toward an armed man on a fort wall, moonlight"
+     "image_prompt_first": "an old white-haired woman raising her hand toward an armed man on a fort wall, moonlight",
+     "qc_ok": true
     },
     {
      "narration": "समर जम गया। 'बेटा?' सावित्री रो पड़ीं। 'तू विक्रम का नहीं, मेरा बेटा है। कामिनी ने तुझे मेरी गोद से छीन लिया था, जब तू दो साल का था।'",
@@ -918,7 +937,8 @@
       "samar"
      ],
      "mood": "dar",
-     "image_prompt_first": "an armed man frozen in shock, gun shaking in his hand, fire glow on his face"
+     "image_prompt_first": "an armed man frozen in shock, gun shaking in his hand, fire glow on his face",
+     "qc_ok": true
     },
     {
      "narration": "बंदूक पत्थर पर गिरी। आवाज़ बहुत छोटी थी, पर समर के अंदर कुछ बहुत बड़ा टूटा। वो घुटनों पर बैठ गया। जिस बहन को वो बर्बाद करना चाहता था, वो उसकी सगी बहन थी।",
@@ -928,7 +948,8 @@
       "samar"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a gun falling from a man's hand onto stone, the man sinking to his knees"
+     "image_prompt_first": "a gun falling from a man's hand onto stone, the man sinking to his knees",
+     "qc_ok": true
     },
     {
      "narration": "अस्पताल। ऑपरेशन थिएटर के बाहर लाल बत्ती। अनन्या बेंच पर बैठी रही, मुट्ठी में वही सादा मंगलसूत्र दबाए। 'तुमने कहा था, नौकर तो मैं हूँ, सिर्फ़ तुम्हारा। तो मुझे छोड़कर मत जाना।'",
@@ -938,7 +959,8 @@
       "ananya"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a young woman praying outside an operation theatre, holding a simple mangalsutra, red light above the door"
+     "image_prompt_first": "a young woman praying outside an operation theatre, holding a simple mangalsutra, red light above the door",
+     "qc_ok": true
     },
     {
      "narration": "डॉक्टर बाहर आए। 'गोली निकल गई। वो ठीक हो जाएँगे।' अनन्या ने साँस ली। पर डॉक्टर रुके। 'एक बात और। उनके ख़ून में ज़हर मिला है। धीमा ज़हर। महीनों से।'",
@@ -948,7 +970,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a doctor in green scrubs speaking gravely to a worried woman in a hospital corridor"
+     "image_prompt_first": "a doctor in green scrubs speaking gravely to a worried woman in a hospital corridor",
+     "qc_ok": true
     },
     {
      "narration": "महीनों से कोई राघव को धीरे-धीरे मार रहा था। और राघव का खाना, बचपन से, सिर्फ़ एक इंसान बनाता था। गलियारे के उस पार, मोतियों वाले कानों में एक औरत चुपचाप खड़ी थी। तारा।",
@@ -984,7 +1007,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a small glass vial and legal papers hidden in the lining of a designer bag, a woman's hand pulling them out"
+     "image_prompt_first": "a small glass vial and legal papers hidden in the lining of a designer bag, a woman's hand pulling them out",
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
@@ -1067,7 +1091,8 @@
       "kamini"
      ],
      "mood": "gussa",
-     "image_prompt_first": "a furious woman in a red saree accusing another woman, harsh light from a window"
+     "image_prompt_first": "a furious woman in a red saree accusing another woman, harsh light from a window",
+     "qc_ok": true
     },
     {
      "narration": "दोनों औरतें एक-दूसरे पर टूट पड़ीं। अनन्या ने एक पल नहीं गँवाया। सीढ़ियाँ, आँगन, गेट। साड़ी हवा में उड़ती रही, और वो भागती रही, सीधे अस्पताल।",
@@ -1077,7 +1102,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a young woman running down a haveli staircase at night, saree flying"
+     "image_prompt_first": "a young woman running down a haveli staircase at night, saree flying",
+     "qc_ok": true
     },
     {
      "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव ने आँखें बंद कर लीं। 'तारा को मैंने अपनी उँगली पकड़कर चलना सिखाया था। उसे सज़ा भी मैं ही दिलवाऊँगा।'",
@@ -1098,7 +1124,8 @@
       "samar"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a repentant man sitting at the feet of an old white-haired woman in a quiet room"
+     "image_prompt_first": "a repentant man sitting at the feet of an old white-haired woman in a quiet room",
+     "qc_ok": true
     },
     {
      "narration": "अँधेरे गैराज में समर ने राघव को फ़ोन किया। 'कल रात की बोर्ड मीटिंग में तारा और कामिनी तुम्हारी कंपनी छीनने वाली हैं। मेरे पास वीडियो है। सबूत।'",
@@ -1164,7 +1191,8 @@
       "samar"
      ],
      "mood": "dar",
-     "image_prompt_first": "a large boardroom screen playing a video confession, shocked faces of board members"
+     "image_prompt_first": "a large boardroom screen playing a video confession, shocked faces of board members",
+     "qc_ok": true
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
@@ -1194,7 +1222,8 @@
      "camera": "tilt-up",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "an empty chair beside an open boardroom window high above Mumbai, curtains blowing"
+     "image_prompt_first": "an empty chair beside an open boardroom window high above Mumbai, curtains blowing",
+     "qc_ok": true
     }
    ]
   },
@@ -1209,7 +1238,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes"
+     "image_prompt_first": "a cremation by a lake in Udaipur, an old white-haired woman weeping, family in white clothes",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम सावित्री के पैरों में बैठ गए। 'मैंने तुम्हें कामिनी के डर से छुपाया। मरा हुआ बताया, ताकि वो तुम्हें सच में न मार दे।'",
@@ -1219,7 +1249,8 @@
       "vikram"
      ],
      "mood": "dukh",
-     "image_prompt_first": "an old man kneeling before an old white-haired woman, both crying, white cremation clothes"
+     "image_prompt_first": "an old man kneeling before an old white-haired woman, both crying, white cremation clothes",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री ने उन्हें उठाया। धुआँ दोनों के बीच था। 'तुमने मुझे बचा लिया, विक्रम। पर मेरा बेटा खो दिया। ये ज़ख़्म अब कभी नहीं भरेगा।'",
@@ -1229,7 +1260,8 @@
       "vikram"
      ],
      "mood": "dukh",
-     "image_prompt_first": "an old woman lifting a kneeling old man by the shoulders, lake and smoke behind them"
+     "image_prompt_first": "an old woman lifting a kneeling old man by the shoulders, lake and smoke behind them",
+     "qc_ok": true
     },
     {
      "narration": "उस रात अनन्या को नींद नहीं आई। वो समर के ख़ाली कमरे में गई। मेज़ पर एक अधूरी चिट्ठी थी। बहन के नाम।",
@@ -1239,7 +1271,8 @@
       "ananya"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a young woman reading an unfinished handwritten letter by a lamp in an empty room"
+     "image_prompt_first": "a young woman reading an unfinished handwritten letter by a lamp in an empty room",
+     "qc_ok": true
     },
     {
      "narration": "'अनन्या, अगर कभी मुझे कुछ हो जाए, तो याद रखना। झील वाली गाड़ी में, मैं नहीं रहूँगा।' स्याही पर एक आँसू गिरा, और शब्द धुँधले हो गए।",
@@ -1249,7 +1282,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "close-up of handwriting on a letter, a tear drop smudging the ink"
+     "image_prompt_first": "close-up of handwriting on a letter, a tear drop smudging the ink",
+     "qc_ok": true
     },
     {
      "narration": "अनन्या दौड़ी। राघव को झकझोरा। 'राघव! पुलिस ने जो लाश निकाली थी, उसका चेहरा पहचान में आया था?' राघव उठ बैठा। 'नहीं।'",
@@ -1260,7 +1294,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes"
+     "image_prompt_first": "a woman waking her husband in the night, holding the letter, alarm in her eyes",
+     "qc_ok": true
     },
     {
      "narration": "उसी पल, हवेली के गेट के बाहर, अँधेरे में, किसी ने सिगरेट सुलगाई। लाइटर की लौ में उसके हाथ पर गुदे दो अक्षर चमके, एस और एम।",
@@ -1368,7 +1403,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a glass shattering on a marble floor, spilled milk, a cat nearby, two women in shock"
+     "image_prompt_first": "a glass shattering on a marble floor, spilled milk, a cat nearby, two women in shock",
+     "qc_ok": true
     },
     {
      "narration": "बिल्ली तड़पने लगी। दो पल। बस दो पल। अनन्या ने पेट पर हाथ रखा और काँप गई। ज़हर उसके बच्चे से बस एक घूँट दूर था।",
@@ -1378,7 +1414,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a frightened pregnant young woman holding her belly, staring at the floor in horror"
+     "image_prompt_first": "a frightened pregnant young woman holding her belly, staring at the floor in horror",
+     "qc_ok": true
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",

@@ -299,11 +299,9 @@
     },
     {
      "narration": "उसी शाम, मीरा शांति जी को लेकर उसी पुराने पुल पर पहुँची। पुल के दूसरे छोर पर, छड़ी के सहारे, हरीश बिष्ट खड़े थे।",
-     "image_prompt": "A long old narrow iron footbridge with a wooden plank floor over a mountain river, golden evening light, deodar trees and snow peaks behind. In front, close to us, Meera with her red scarf holds old Shanti in her white shawl gently by the arm, both seen from the side as they stop at the beginning of the bridge and look along it. The whole length of the bridge away, small and quite alone at the other end, an old man in a long brown coat leans on a walking stick and waits. The long empty bridge lies between them. Faces clear and sharp",
+     "image_prompt": "Golden evening on a long old narrow iron footbridge with a wooden plank floor over a mountain river, deodar trees and snow peaks behind. In the front, large, his face turned to us, stands Harish, 62, grey beard, round metal glasses, grey woollen cap, brown woollen shawl; he leans with one hand on a wooden walking stick, his eyes full of tears and hope. Very far behind him, tiny at the other end of the long bridge, two women stand arm in arm: an old woman with silver hair, yellow saree and cream shawl, and a young woman with a long black braid, khaki jacket and red scarf",
      "camera": "pan-right",
      "refs": [
-      "meera",
-      "shanti",
       "harish"
      ],
      "fx": [
@@ -394,7 +392,8 @@
      "camera": "push-in",
      "mood": "dar",
      "image_prompt_first": "a woman's hands holding an old envelope marked urgent in red ink addressed to a police station, other old letters fanned out on the table, lamp light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने वो चिट्ठी खोलने के लिए उँगली लगाई ही थी, कि बाहर से किसी गाड़ी की तेज़ रोशनी खिड़की पर पड़ी। और फिर बुझ गई।",
@@ -408,7 +407,8 @@
      "fx": [
       "flicker"
      ],
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) at the post office window at night shielding her eyes from bright car headlights shining through the glass, shadows across her face"
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) at the post office window at night shielding her eyes from bright car headlights shining through the glass, shadows across her face",
+     "qc_ok": true
     },
     {
      "narration": "बाहर एक काली गाड़ी खड़ी थी। इंजन चालू था। अंदर कोई बैठा था, जो बस डाकघर को देख रहा था।",
@@ -419,7 +419,8 @@
       "fog"
      ],
      "image_prompt_first": "a black SUV parked on a foggy mountain road at night outside a small old post office, engine running, a dark silhouette inside, menacing",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने चिट्ठियाँ थैले में भरीं, लाइट बुझाई, और पिछले दरवाज़े से निकल गई। पर उसे पता नहीं था, कि पोस्टमास्टर काका, अँधेरे में खड़े, सब देख रहे थे।",
@@ -483,7 +484,8 @@
      "image_prompt_first": "an old yellowed letter trembling in a young woman's hand, the words kerosene visible in old Hindi handwriting, shallow depth of field",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "बूढ़ी माँ ने चिट्ठी सीने से लगा ली। बोलीं, मेरा भोला डर रहा था, और मैं समझ भी नहीं पाई। बिटिया, उसे इंसाफ़ दिला देना।",
@@ -512,7 +514,8 @@
      ],
      "mood": "dar",
      "motion": "The heavy man slowly tightens his hand on the frightened postmaster's shoulder and leans closer with a cold smile",
-     "image_prompt_first": "Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) standing inside the small old post office with his heavy hand on the shoulder of the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face), smiling coldly, the postmaster sweating with fear"
+     "image_prompt_first": "Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) standing inside the small old post office with his heavy hand on the shoulder of the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face), smiling coldly, the postmaster sweating with fear",
+     "qc_ok": true
     }
    ]
   },
@@ -620,7 +623,8 @@
       "meera",
       "harish"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "नानाजी ने लिखा था, इंस्पेक्टर साहब, आग वाली रात मैंने महेंद्र रावत को कोठी के पीछे से भागते देखा था। उसके हाथ में मिट्टी के तेल का डिब्बा था। मैं गवाही दूँगा।",
@@ -637,7 +641,8 @@
      "camera": "zoom-in",
      "mood": "dukh",
      "image_prompt_first": "an old diary page with shaky handwriting under lamp light, a tear drop smudging the ink",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "हरीश ने कहा, उस वक़्त के इंस्पेक्टर जोशी अब भी ज़िंदा हैं। रिटायर होकर नैनीताल में रहते हैं। सबसे ईमानदार अफ़सर थे।",
@@ -645,7 +650,8 @@
      "camera": "push-in",
      "refs": [
       "harish"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "नैनीताल की झील के किनारे, एक बूढ़े आदमी ने चिट्ठी पढ़ी। फिर लंबी साँस ली। बोले, उनतालीस साल से इस केस की फ़ाइल मेरे दिल में खुली पड़ी है, बेटी।",
@@ -658,7 +664,8 @@
      "motion": "The old man slowly lowers the letter and looks out at the misty lake as boats drift by",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "जोशी जी ने कहा, ये चिट्ठी अकेले काफ़ी नहीं। सबूत चाहिए। अगर महेंद्र अपने मुँह से कबूल कर ले, तब बात बनेगी।",
@@ -666,7 +673,8 @@
      "camera": "push-in",
      "refs": [
       "joshi"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उस रात मीरा देर तक डाकघर में बैठी बाक़ी काग़ज़ देखती रही। तभी उसे जलने की गंध आई।",
@@ -678,7 +686,8 @@
      "mood": "dar",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़े के नीचे से धुआँ अंदर आ रहा था। बाहर से ताला लगा था। और खिड़कियों के बाहर, नारंगी लपटें नाच रही थीं।",
@@ -692,7 +701,8 @@
      "fx": [
       "embers",
       "glow"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -710,7 +720,8 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तभी खिड़की का शीशा टूटा। एक छड़ी अंदर आई, और फिर एक हाथ। हरीश। उनतालीस साल पहले वो पुल पर खड़ा रह गया था। आज वो रुका नहीं।",
@@ -738,7 +749,8 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "अस्पताल में हरीश के हाथ पर पट्टियाँ थीं। पर चेहरे पर सुकून था। बोले, इस बार मैं देर से नहीं पहुँचा।",
@@ -748,7 +760,8 @@
       "harish",
       "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "शांति जी भागती हुई आईं। हरीश का हाथ पकड़ा, और मीरा को गले लगा लिया। फिर काँपती आवाज़ में बोलीं, मीरा, एक बात है जो मैंने आज तक किसी से नहीं कही।",
@@ -769,7 +782,8 @@
      "refs": [
       "shanti"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "हरीश के हाथ से पानी का गिलास छूट गया। उनतालीस साल। उसे पता ही नहीं था कि वो पिता बना था।",
@@ -779,7 +793,8 @@
       "harish"
      ],
      "mood": "dukh",
-     "motion": "The glass of water slips from the old man's bandaged hand and falls as his eyes fill with tears"
+     "motion": "The glass of water slips from the old man's bandaged hand and falls as his eyes fill with tears",
+     "qc_ok": true
     },
     {
      "narration": "शांति जी बोलीं, अल्मोड़ा में एक बेटी हुई। पर तुम्हारे नानाजी ने कहा, बच्ची बच नहीं पाई। मैंने सारी ज़िंदगी उस पर यक़ीन किया। पर आज वो डायरी पढ़कर, मुझे शक है।",
@@ -789,7 +804,8 @@
       "shanti",
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -804,7 +820,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "पर्चे के पीछे नानाजी की लिखावट थी। बच्ची को महेंद्र से बचाने के लिए, मैंने उसे अपनी बेटी बनाकर पाला। नाम रखा, कमला। भगवान, शांति मुझे माफ़ करे।",
@@ -813,7 +830,8 @@
      "mood": "dukh",
      "motion": "The camera slowly moves over the shaky handwriting on the old slip as a dried flower petal falls away",
      "image_prompt_first": "close-up of the back of an old hospital slip with shaky handwriting, a pressed dried flower, lamp light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "कमला। मीरा की माँ का नाम। मीरा ज़मीन पर बैठ गई। तो उसकी माँ, नानाजी की बेटी नहीं थी। वो शांति और हरीश की बेटी थी।",
@@ -822,7 +840,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "और इसका मतलब था, कि वो बूढ़ी शांति, जिसे उसने चिट्ठी दी थी, और वो हरीश, जिसने आज उसकी जान बचाई, वो उसके अपने नाना नानी थे।",
@@ -844,7 +863,8 @@
       "shanti"
      ],
      "mood": "pyaar",
-     "motion": "The young woman gently places the old slip in the old woman's hands and the old woman slowly looks up at her face"
+     "motion": "The young woman gently places the old slip in the old woman's hands and the old woman slowly looks up at her face",
+     "qc_ok": true
     },
     {
      "narration": "शांति जी ने पर्चा पढ़ा, और मीरा का चेहरा अपने हाथों में ले लिया। उनतालीस साल का रोना, एक पल में बह निकला। हरीश ने दोनों को अपनी बाँहों में भर लिया।",
@@ -865,7 +885,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रात को मीरा के फ़ोन पर एक संदेश आया। शांति मेरे पास है। सारी चिट्ठियाँ और वो पर्चा लेकर आधी रात को पुराने पुल पर आ। अकेली। महेंद्र।",
@@ -874,7 +895,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -893,7 +915,8 @@
      "motion": "Fog rolls across the old iron bridge as the young woman stands alone with the lantern, the river rushing below",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दूसरे छोर पर गाड़ी की रोशनी जली। महेंद्र उतरा। साथ में दो आदमी, और बीच में, बँधे हाथों से, शांति जी।",
@@ -904,7 +927,8 @@
       "shanti"
      ],
      "mood": "dar",
-     "image_prompt_first": "car headlights at the far end of the foggy bridge, Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) walking forward with two henchmen holding Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) with tied hands"
+     "image_prompt_first": "car headlights at the far end of the foggy bridge, Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) walking forward with two henchmen holding Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) with tied hands",
+     "qc_ok": true
     },
     {
      "narration": "महेंद्र बोला, चिट्ठियाँ इधर फेंक। मीरा ने पूछा, एक बात बताओ। भोला को क्यों मरने दिया? वो तो सिर्फ़ रसोइया था।",
@@ -915,7 +939,8 @@
       "mahendra"
      ],
      "mood": "dar",
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) on the bridge facing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) in the fog, lantern between them, tense standoff"
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) on the bridge facing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) in the fog, lantern between them, tense standoff",
+     "qc_ok": true
     },
     {
      "narration": "महेंद्र हँसा। बोला, वो देख चुका था कि मैंने तेल छिड़का। और शांति, वो उस हरीश के साथ भाग रही थी। हमारी इज़्ज़त का क्या होता? मैंने आग लगाई, और मुझे कोई अफ़सोस नहीं।",
@@ -939,7 +964,8 @@
      "fx": [
       "glow"
      ],
-     "image_prompt_first": "police torches lighting up beneath the foggy bridge, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) stepping forward with his walking stick, Meera (26, long black braid, khaki postal jacket, red woollen scarf) holding up her phone showing a recording"
+     "image_prompt_first": "police torches lighting up beneath the foggy bridge, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) stepping forward with his walking stick, Meera (26, long black braid, khaki postal jacket, red woollen scarf) holding up her phone showing a recording",
+     "qc_ok": true
     },
     {
      "narration": "जोशी जी बोले, उनतालीस साल लग गए, महेंद्र। पर फ़ाइल आज बंद होगी। महेंद्र के आदमी भाग खड़े हुए। उसके हाथों में हथकड़ी लगी।",
@@ -949,7 +975,8 @@
       "mahendra"
      ],
      "mood": "gussa",
-     "image_prompt_first": "police handcuffing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) on the bridge, his face full of rage, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) watching calmly"
+     "image_prompt_first": "police handcuffing Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) on the bridge, his face full of rage, retired inspector Joshi (70, Indian man, white hair, thick spectacles, old police-style khaki jacket, walking stick) watching calmly",
+     "qc_ok": true
     },
     {
      "narration": "मीरा दौड़कर शांति जी के पास पहुँची, और उनके हाथ खोल दिए। उसी पल पुल के दूसरे छोर से, पट्टी बँधे हाथों के साथ, हरीश दौड़ते हुए आए।",
@@ -962,7 +989,8 @@
      ],
      "mood": "pyaar",
      "motion": "The young woman unties the old woman's hands as the old man with bandaged hands runs toward them out of the fog",
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) untying the hands of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) on the bridge, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) with bandaged hands running toward them from the far end through the fog"
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) untying the hands of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) on the bridge, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) with bandaged hands running toward them from the far end through the fog",
+     "qc_ok": true
     },
     {
      "narration": "उनतालीस साल पहले इसी पुल पर एक इंतज़ार अधूरा रह गया था। आज रात वो पूरा हुआ। तीनों, एक परिवार की तरह, एक दूसरे से लिपट गए।",
@@ -977,7 +1005,8 @@
      "fx": [
       "glow"
      ],
-     "image_prompt_first": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Meera (26, long black braid, khaki postal jacket, red woollen scarf) embracing in the middle of the old iron bridge as dawn breaks over the mountains, fog lifting, golden light"
+     "image_prompt_first": "Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Meera (26, long black braid, khaki postal jacket, red woollen scarf) embracing in the middle of the old iron bridge as dawn breaks over the mountains, fog lifting, golden light",
+     "qc_ok": true
     }
    ]
   },
@@ -1075,13 +1104,15 @@
       "meera"
      ],
      "mood": "dar",
-     "motion": "The young woman pulls the last thread and a hidden envelope slides out of the old mail sack lining into her hands"
+     "motion": "The young woman pulls the last thread and a hidden envelope slides out of the old mail sack lining into her hands",
+     "qc_ok": true
     },
     {
      "narration": "नानाजी ने ये चिट्ठी अपनी मौत से कुछ दिन पहले लिखी थी। मीरा बेटी, अगर तू ये पढ़ रही है, तो तूने वो कर दिखाया, जो मैं सारी ज़िंदगी नहीं कर पाया।",
      "image_prompt": "an old man's handwriting on fresh paper, a pair of old spectacles resting on the letter, soft window light, flashback warmth",
      "camera": "zoom-in",
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मैंने डर के मारे एक माँ से उसकी बेटी छीनी, एक प्रेमी से उसका इंतज़ार। तेरी माँ कमला को पालना मेरी ज़िंदगी की सबसे बड़ी ख़ुशी थी। पर वो मेरी नहीं थी।",
@@ -1089,7 +1120,8 @@
      "camera": "push-in",
      "mood": "dukh",
      "image_prompt_first": "flashback: a younger kind postmaster (60s, white moustache, postal uniform) lifting a laughing little girl in a mountain courtyard, warm faded colours",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "बेटी, चिट्ठियाँ सिर्फ़ काग़ज़ नहीं होतीं। वो किसी का इंतज़ार होती हैं। उन्हें कभी रुकने मत देना।",
@@ -1098,7 +1130,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "मीरा चिट्ठी लेकर पुल पर पहुँची। वहाँ हरीश और शांति, हाथों में हाथ डाले, सूरज ढलते देख रहे थे।",
@@ -1119,7 +1152,8 @@
       "shanti"
      ],
      "mood": "pyaar",
-     "motion": "The old woman slowly looks up at the glowing sunset sky with tears and a peaceful smile as the wind moves her silver hair"
+     "motion": "The old woman slowly looks up at the glowing sunset sky with tears and a peaceful smile as the wind moves her silver hair",
+     "qc_ok": true
     },
     {
      "narration": "हरीश ने मीरा के सिर पर हाथ रखा। बोले, अब ये डाक का थैला तेरा है। इस पहाड़ में बहुत सी चिट्ठियाँ अब भी किसी का इंतज़ार कर रही हैं।",
@@ -1144,7 +1178,8 @@
      "fx": [
       "fog",
       "glow"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1162,7 +1197,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "चौदह साल पहले, उत्तरकाशी की बाढ़ में, माँ की बस नदी में बह गई थी। लाश कभी नहीं मिली। मीरा ने बरसों तक हर डाक में माँ की चिट्ठी का इंतज़ार किया था। फिर इंतज़ार करना छोड़ दिया था।",
@@ -1172,7 +1208,8 @@
      "mood": "dukh",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मोहर पर लिखा था, धारचूला, पिछले हफ़्ते। काँपते हाथों से मीरा ने लिफ़ाफ़ा खोला। अंदर सिर्फ़ दो लाइनें थीं। ‘मुझे मत ढूँढना, बेटी। वो लोग तुझे भी ढूँढ लेंगे।’",
@@ -1180,7 +1217,8 @@
      "camera": "zoom-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "extreme close-up of a short handwritten Hindi note in looping blue ink, a postal stamp marked Dharchula, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s trembling fingers holding it"
+     "image_prompt_first": "extreme close-up of a short handwritten Hindi note in looping blue ink, a postal stamp marked Dharchula, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s trembling fingers holding it",
+     "qc_ok": true
     },
     {
      "narration": "लिफ़ाफ़े के कोने में कुछ और भी था। लाल ऊन का एक छोटा सा धागा। मीरा ने अपने गले का लाल मफ़लर छुआ। ये मफ़लर माँ ने उसके बारहवें जन्मदिन पर बुना था, और आख़िरी फंदा अधूरा छोड़ गई थीं।",
@@ -1188,7 +1226,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "close-up of a short piece of red wool thread lying on an envelope next to the frayed unfinished end of a red hand-knitted scarf worn by Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)"
+     "image_prompt_first": "close-up of a short piece of red wool thread lying on an envelope next to the frayed unfinished end of a red hand-knitted scarf worn by Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)",
+     "qc_ok": true
     },
     {
      "narration": "मीरा सीधी अल्मोड़ा पहुँची। शांति नानी ने चिट्ठी पढ़ी, और देर तक चुप रहीं। फिर धीरे से बोलीं, ‘मैंने अपनी बेटी को एक बार खोया, बिना देखे। दूसरी बार नहीं खोऊँगी।’",
@@ -1208,7 +1247,8 @@
       "harish",
       "meera"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "उस रात डाकघर बंद करते वक़्त मीरा ने देखा, बाहर सड़क के मोड़ पर एक काली गाड़ी खड़ी है। इंजन बंद, बत्तियाँ बुझी। और अंदर, सिगरेट की लौ में, एक आदमी उसे ही देख रहा था।",
@@ -1221,7 +1261,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The cigarette glow inside the dark car brightens slowly as mist drifts across the road"
+     "motion": "The cigarette glow inside the dark car brightens slowly as mist drifts across the road",
+     "qc_ok": true
     }
    ]
   },
@@ -1367,7 +1408,8 @@
      "fx": [
       "glow"
      ],
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) collapsing into Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s embrace on a bridge, mother holding daughter's head to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing a few steps behind with closed eyes and folded hands"
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) collapsing into Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s embrace on a bridge, mother holding daughter's head to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing a few steps behind with closed eyes and folded hands",
+     "qc_ok": true
     },
     {
      "narration": "नदी किनारे, एक छोटी सी कोठरी में, कमला ने सच बताया। ‘महेंद्र मामा का एक रजिस्टर मेरे हाथ लग गया था। चालीस गाँवों की ज़मीन, झूठे काग़ज़ों पर। उन्होंने कहा, मुँह खोला, तो तेरी बेटी नहीं बचेगी।’",
@@ -1557,7 +1599,8 @@
       "harish"
      ],
      "mood": "dukh",
-     "image_prompt_first": "Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) kneeling in a courtyard clutching broken reading glasses to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing beside her with his hand on her shoulder, dusk light"
+     "image_prompt_first": "Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) kneeling in a courtyard clutching broken reading glasses to her chest, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) standing beside her with his hand on her shoulder, dusk light",
+     "qc_ok": true
     },
     {
      "narration": "फ़ोन पर एक तस्वीर आई। शांति जी, एक कुर्सी से बँधी, पीछे जली हुई दीवारें। मीरा ने तुरंत पहचाना। देवदार कोठी। वही जगह, जहाँ उनतालीस साल पहले आग लगी थी।",
@@ -1604,7 +1647,8 @@
       "meera"
      ],
      "mood": "dar",
-     "image_prompt_first": "close-up of an old ledger's last page under a torch light in a moving jeep, an old man's neat handwriting in Hindi, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s finger on the words"
+     "image_prompt_first": "close-up of an old ledger's last page under a torch light in a moving jeep, an old man's neat handwriting in Hindi, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin)'s finger on the words",
+     "qc_ok": true
     },
     {
      "narration": "मीरा को याद आया। शांति नानी के गले में सोने की एक पतली चेन, जिसमें एक छोटी सी घंटी। हरीश ने उन्नीस सौ सत्तासी में दी थी। नानी उसे कभी नहीं उतारती थीं।",
@@ -1687,7 +1731,8 @@
      "fx": [
       "flicker"
      ],
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) slowly placing a ledger on a broken tiled floor in burnt ruins, her eyes on a cracked trapdoor in the floor, lantern light"
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) slowly placing a ledger on a broken tiled floor in burnt ruins, her eyes on a cracked trapdoor in the floor, lantern light",
+     "qc_ok": true
     },
     {
      "narration": "भैरव ने रजिस्टर उठाया, और लालटेन की ओर बढ़ा। तभी विक्रम उस पर टूट पड़ा। दोनों गिरे। डिब्बा उलटा। और लालटेन तेल में जा गिरी।",
@@ -1702,7 +1747,8 @@
       "embers"
      ],
      "motion": "The two men crash to the floor as the lantern falls and flames leap up from the spilled oil",
-     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) tackling Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes) in burnt ruins, a kerosene can spilling, a lantern falling into the spilled oil, flames bursting up, chaos"
+     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) tackling Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes) in burnt ruins, a kerosene can spilling, a lantern falling into the spilled oil, flames bursting up, chaos",
+     "qc_ok": true
     },
     {
      "narration": "आग फिर उसी कोठी में थी। मीरा ने तहख़ाने का दरवाज़ा खोला। ‘नानी, नीचे।’ हरीश ने शांति जी की रस्सी काटी, और दोनों को सीढ़ियों से नीचे उतारा। ऊपर लपटें छत छू रही थीं।",
@@ -1732,7 +1778,8 @@
      "fx": [
       "embers"
      ],
-     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind"
+     "image_prompt_first": "Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) staggering out of a burning ruin dragging an unconscious Bhairav (60, lean Indian man, scar across left cheek, dark grey shawl, cold eyes), his sleeve burnt, a ledger clutched to his chest, collapsing on wet grass laughing, flames behind",
+     "qc_ok": true
     },
     {
      "narration": "तहख़ाने में धुएँ के बीच शांति जी ने कमला का चेहरा अपनी उँगलियों से छुआ, जैसे कोई अंधा पहली बार अपने बच्चे को देखता है। फिर बस इतना कहा, ‘मेरी बच्ची।’",
@@ -1852,7 +1899,8 @@
       "glow"
      ],
      "motion": "The family stands together on the bridge as the sun sinks behind the mountains and the light turns gold",
-     "image_prompt_first": "golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell), Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky"
+     "image_prompt_first": "golden sunset on an old iron bridge in the Himalayas, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl), Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell), Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist) and Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) standing together arm in arm, Meera with a mail bag on her shoulder, warm glowing sky",
+     "qc_ok": true
     }
    ]
   }
