@@ -1,20 +1,4 @@
 {
- "raat-gyarah-baje": {
-  "2.3": {
-   "prompt": "Night in the kitchen of a modest Lucknow home, warm yellow bulb light, brass pots, plain empty walls. Exactly two people. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, both empty hands trembling in the air, her face pale with shock. On the stone floor at her feet a broken white tea cup in a puddle of tea. On the right in the doorway her son Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck, looks at her, puzzled",
-   "refs": [
-    "maa",
-    "ishaan"
-   ]
-  },
-  "2.5": {
-   "prompt": "Sunny morning in an old Lucknow street, clear blue sky, warm daylight. The camera stands inside a small dim cafe and looks out through its big open wooden window. In front at the window, seen from the side, sits Naina, 29, long wavy black hair, small black bindi, mustard yellow kurta with a yellow dupatta, a white cup of tea before her on the sill, and looks out with sad eyes. Outside, far away on the other side of the empty street and small, stands one man, Ishaan, 31, wavy black hair, light beard, blue denim jacket over a dark blue kurta, and stares at her. The street is empty, nobody else",
-   "refs": [
-    "naina",
-    "ishaan"
-   ]
-  }
- },
  "aakhri-chitthi": {
   "1.4": {
    "prompt": "Dim warm morning light in a small old mountain post office. Exactly two grown-up people of the same height stand face to face, a worn wooden counter between them. On the left behind the counter an elderly Indian postmaster with thick glasses, grey sweater and a round flat brown woollen Himachali cap, looks down at a letter, shocked and troubled. On the right in front of the counter a young woman of 26, Meera, adult face, one long black braid, khaki postal jacket, red woollen scarf, a brown leather postbag over her shoulder, holds a pale blue envelope out to him and looks at him with a question in her eyes. Both faces clear. Old brass scales on the counter. Plain empty walls",
@@ -23,40 +7,13 @@
    ]
   },
   "1.7": {
-   "prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person, seen from the front and close, down to the waist: Meera, a grown woman of 26, adult face, one long black braid over her shoulder, khaki postal jacket, red woollen scarf. She holds a small brown leather diary in both hands in front of her chest; the diary is closed with a leather strap and a small brass padlock, clearly visible. She looks down at the lock, curious. In front of her the open edge of a plain dark wooden trunk with yellowed letters and black and white photographs. The trunk is plain and unpainted",
+   "prompt": "Night in a small wooden room of a mountain house, warm light of one oil lamp. Exactly one person, seen from the front and close, down to the waist: Meera, a grown woman of 26, adult face, one long black braid over her shoulder, khaki postal jacket without badges, red woollen scarf. She sits on the floor and holds a small brown leather diary in both hands in front of her chest; the diary is closed with a leather strap and a small brass padlock, clearly visible. She looks down at the lock, curious. In her lap and in front of her lie many old black and white photographs and yellowed folded papers. Behind her the raised lid of an old brown leather trunk",
    "refs": [
     "meera"
-   ]
-  },
-  "2.3": {
-   "prompt": "Daylight inside the burnt ruin of an old stone mansion, black sooty walls, fallen bricks on the floor. Exactly two people. In front Meera, a grown woman of 26, one single long black braid over her right shoulder, khaki postal jacket, red woollen scarf, turns around startled, eyes wide, lips parted. A few steps behind her in a broken doorway stands an old man with a white beard, round glasses, grey cap and a brown woollen shawl, who leans on a wooden stick and looks at her calmly. Both faces clear",
-   "refs": [
-    "meera",
-    "harish"
    ]
   }
  },
  "malkin": {
-  "1.2": {
-   "prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen down to the knees. On the left Kamini, 45, hair in a tight bun, red silk saree, heavy diamond necklace, looks at the other with a thin cold mocking smile, lips closed. On the right Ananya, 26, long open black hair, in a soft pink long-sleeved anarkali dress with a wide flared skirt and a pink dupatta over one shoulder, stares back in shock, wet eyes, lips parted. Both faces clear",
-   "refs": [
-    "kamini",
-    "ananya"
-   ]
-  },
-  "1.4": {
-   "prompt": "Night, a small lonely wedding mandap with a few marigold strings, a low sacred fire in a square brick fire pit, empty chairs in the dark, no guests. Exactly two people walk one behind the other around the fire. In front Ananya, a bride in a red lehenga with a long red veil on her hair, head bowed, tears on her cheeks. One step behind her Raghav in a plain white shirt with rolled-up sleeves lifts the long trailing end of her veil with one hand, away from the flames, and looks at her with care. He wears nothing red",
-   "refs": [
-    "ananya",
-    "raghu"
-   ]
-  },
-  "1.6": {
-   "prompt": "Midnight in the dark courtyard of an old haveli, cold moonlight. Exactly one person, seen from the chest up: Raghav, 32, short black hair, light stubble, plain white shirt, holds a black mobile phone to his ear with his right hand, his left arm hangs down. His calm dark eyes look straight ahead, his face hard and powerful",
-   "refs": [
-    "raghu"
-   ]
-  },
   "2.2": {
    "prompt": "Early morning in a tiny plain kitchen, soft window light, steel utensils on a shelf. Exactly two people. In front on the left Ananya in a simple red saree puts a steel cup of tea down on a wooden table, her face turned away, sad. Behind her on the right in the open doorway stands Raghav, 32, short black hair, light stubble, sharp jawline, plain white shirt with rolled-up sleeves, looks at the cup with a soft grateful smile. Both faces clear",
    "refs": [

@@ -81,7 +81,7 @@
     },
     {
      "narration": "उस रात अनन्या ने अमीर समर से शादी के लिए मना कर दिया। कामिनी मुस्कुराई। बोली, ठीक है, तो तेरी शादी इस घर के ड्राइवर से होगी।",
-     "image_prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women. On the left Kamini in her red silk saree with heavy diamonds, one eyebrow raised, looks down at the other with a thin, cold, mocking smile, lips closed. On the right Ananya in a simple pink anarkali with long sleeves, not a saree, stares back at her in shock, eyes wet, lips parted. Medium shot, both faces clear",
+     "image_prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen down to the knees. On the left Kamini, 45, hair in a tight bun, red silk saree, heavy diamond necklace, looks at the other with a thin cold mocking smile, lips closed. On the right Ananya, 26, long open black hair, in a soft pink long-sleeved anarkali dress with a wide flared skirt and a pink dupatta over one shoulder, stares back in shock, wet eyes, lips parted. Both faces clear",
      "camera": "push-in",
      "refs": [
       "kamini",
@@ -102,7 +102,7 @@
     },
     {
      "narration": "मंडप में न बाजे थे, न बाराती। सात फेरों में हर फेरा अनन्या के लिए एक सज़ा था। और रघु, हर फेरे पर उसका आँचल सँभाले चलता रहा।",
-     "image_prompt": "Night, a small lonely wedding mandap with a few marigold strings and a low sacred fire, no guests, empty chairs in the dark. Exactly two people walk slowly around the fire. In front Ananya as a bride in a red lehenga, head bowed, tears on her cheeks, not smiling. One step behind her Raghav in a plain white shirt with sleeves rolled up carefully holds the end of her red dupatta so that it does not touch the fire, his face serious and gentle, not smiling",
+     "image_prompt": "Night, a small lonely wedding mandap with a few marigold strings, a low sacred fire in a square brick fire pit, empty chairs in the dark, no guests. Exactly two people walk one behind the other around the fire. In front Ananya, a bride in a red lehenga with a long red veil on her hair, head bowed, tears on her cheeks. One step behind her Raghav in a plain white shirt with rolled-up sleeves lifts the long trailing end of her veil with one hand, away from the flames, and looks at her with care. He wears nothing red",
      "camera": "push-in",
      "refs": [
       "ananya",
@@ -125,7 +125,7 @@
     },
     {
      "narration": "आधी रात, रघु चुपके से बाहर गया। फ़ोन पर किसी से बोला, बोर्ड मीटिंग कल सुबह होगी। और हाँ, मेरे पिता के कातिल का पता लग गया है। वो इसी हवेली में है।",
-     "image_prompt": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair combed back, light stubble, intense calm dark eyes, wearing a plain white shirt with sleeves rolled up, in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist. Ensure the hairstyle matches the reference photo.",
+     "image_prompt": "Midnight in the dark courtyard of an old haveli, cold moonlight. Exactly one person, seen from the chest up: Raghav, 32, short black hair, light stubble, plain white shirt, holds a black mobile phone to his ear with his right hand, his left arm hangs down. His calm dark eyes look straight ahead, his face hard and powerful",
      "camera": "push-in",
      "refs": [
       "raghu"

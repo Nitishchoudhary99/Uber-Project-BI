@@ -168,7 +168,7 @@
     },
     {
      "narration": "घर लौटा तो माँ के सामने उसने वो पंक्ति दोहराई। माँ के हाथ से चाय का कप छूट गया। 'कहाँ सुना तुमने ये?' और फिर बिना जवाब सुने, वो कमरे में चली गईं।",
-     "image_prompt": "Interior of a modest warm Lucknow home kitchen at night, brass pots, a gas stove, yellow bulb light, no radio studio and no neon sign. Exactly two people. Sudha, an elderly mother in a soft cotton saree, stands shaken with her empty hand still raised, a broken tea cup and spilled tea on the floor at her feet; her son Ishaan stands in the doorway staring at her, puzzled. No letters anywhere",
+     "image_prompt": "Night in the kitchen of a modest Lucknow home, warm yellow bulb light, brass pots, plain empty walls. Exactly two people. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, both empty hands trembling in the air, her face pale with shock. On the stone floor at her feet a broken white tea cup in a puddle of tea. On the right in the doorway her son Ishaan, 31, wavy black hair, light beard, denim jacket, headphones around his neck, looks at her, puzzled",
      "camera": "push-in",
      "refs": [
       "maa",
@@ -191,7 +191,7 @@
     },
     {
      "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। ईशान सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
-     "image_prompt": "A sunny morning in an old Lucknow street, clear blue sky, warm daylight, no street lamps lit, no rain. In front Naina in a mustard yellow dupatta sits inside a small cafe at the window, seen from outside through the open wooden window frame, a cup of tea before her, and looks out at the road with sad eyes. In the background on the other side of the road Ishaan in his denim jacket stands on the pavement and stares at her, surprised. Exactly two people. Both faces clear and sharp",
+     "image_prompt": "Sunny morning in an old Lucknow street, clear blue sky, warm daylight. The camera stands inside a small dim cafe and looks out through its big open wooden window. In front at the window, seen from the side, sits Naina, 29, long wavy black hair, small black bindi, mustard yellow kurta with a yellow dupatta, a white cup of tea before her on the sill, and looks out with sad eyes. Outside, far away on the other side of the empty street and small, stands one man, Ishaan, 31, wavy black hair, light beard, blue denim jacket over a dark blue kurta, and stares at her. The street is empty, nobody else",
      "camera": "pan-right",
      "refs": [
       "naina",
