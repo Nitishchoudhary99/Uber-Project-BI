@@ -352,7 +352,8 @@
      "camera": "pan-right",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उस शाम डाकघर में अकेली बैठी मीरा का पैर एक ढीले तख़्ते पर पड़ा। तख़्ता चरमराया। उसने उसे उठाया, तो नीचे अँधेरे में एक पुराना ख़ाकी थैला दबा था।",
@@ -365,7 +366,8 @@
      "motion": "The young woman slowly lifts the loose floorboard and dust rises in the beam of light, revealing an old khaki mail sack in the dark gap",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "थैले में चिट्ठियाँ थीं। एक नहीं, पूरी तेईस। सब पर एक ही मोहर। मार्च, उन्नीस सौ सत्तासी। और सबसे ऊपर, नानाजी की लिखावट में एक पर्ची।",
@@ -373,7 +375,8 @@
      "camera": "zoom-in",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "पर्ची पर लिखा था, जिस दिन सच बोलने की हिम्मत आ जाए, ये चिट्ठियाँ बाँट देना। मैं नहीं कर पाया। मीरा की आँखें भर आईं। नानाजी ने इतना बड़ा बोझ अकेले उठाया था।",
@@ -382,7 +385,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "उसने चिट्ठियाँ एक एक करके देखीं। एक पर लिखा था, ज़रूरी, थाना रानीखेत, इंस्पेक्टर साहब के नाम। लिफ़ाफ़ा अब भी बंद था।",
@@ -422,7 +426,8 @@
      "refs": [
       "kaka"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -521,7 +526,8 @@
       "shanti",
       "meera"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "उस रात महेंद्र, उनतालीस साल बाद, बहन के दरवाज़े पर खड़ा था। हाथ में मिठाई का डिब्बा। चेहरे पर मुस्कान। बोला, शांति, घर लौट आ। पुरानी बातें भूल जा।",
@@ -531,7 +537,8 @@
       "mahendra",
       "shanti"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "शांति जी ने मिठाई का डिब्बा वापस थमा दिया। बोलीं, भोला को भी कभी घर लौटना था, भैया। महेंद्र की मुस्कान ग़ायब हो गई।",
@@ -562,7 +569,8 @@
      "refs": [
       "meera"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "पोस्टमास्टर काका नज़रें चुरा रहे थे। मीरा ने उनकी आँखों में देखा, और समझ गई। काका की जेब से नोटों की एक गड्डी झाँक रही थी।",
@@ -573,7 +581,8 @@
       "meera"
      ],
      "mood": "gussa",
-     "image_prompt_first": "the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face) avoiding eye contact, a bundle of cash notes peeking out of his sweater pocket, Meera (26, long black braid, khaki postal jacket, red woollen scarf) staring at him in disbelief"
+     "image_prompt_first": "the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face) avoiding eye contact, a bundle of cash notes peeking out of his sweater pocket, Meera (26, long black braid, khaki postal jacket, red woollen scarf) staring at him in disbelief",
+     "qc_ok": true
     },
     {
      "narration": "काका रो पड़े। बोले, बिटिया, मेरी बेटी की शादी है। उन्होंने कहा, चिट्ठियाँ दे दो, वरना। मुझे माफ़ कर दो।",
@@ -582,7 +591,8 @@
      "refs": [
       "kaka"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने धीरे से अपना डाक का थैला खोला। अंदर एक लिफ़ाफ़ा था, जो उसने उस रात अलग रख लिया था। ज़रूरी, थाना रानीखेत, इंस्पेक्टर साहब के नाम।",
@@ -979,7 +989,8 @@
      "camera": "drone-in",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दुल्हन बासठ की थी, दूल्हा चौंसठ का। पर दोनों की आँखों में वही चमक थी, जो उस पुरानी तस्वीर में दो बच्चों की आँखों में थी।",
@@ -1008,7 +1019,8 @@
      "narration": "भोला की माँ भी आई थीं। मीरा ने उनका हाथ पकड़कर उन्हें आगे बिठाया। बूढ़ी माँ ने कहा, आज मेरा भोला भी ख़ुश होगा।",
      "image_prompt": "the old blind village woman seated in the front row of the wedding, smiling peacefully with folded hands, marigold garlands behind her",
      "camera": "push-in",
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "शादी के बाद, मीरा ने वो बाक़ी चिट्ठियाँ निकालीं, जो पुलिस ने महेंद्र के घर से बरामद की थीं। बाईस चिट्ठियाँ। बाईस अधूरी कहानियाँ।",
@@ -1016,7 +1028,8 @@
      "camera": "push-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "अगले कुछ हफ़्ते, मीरा हर गाँव गई। किसी को माँ की आख़िरी चिट्ठी मिली, किसी को बिछड़े भाई का पता। किसी को एक पुराना माफ़ीनामा।",

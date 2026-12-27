@@ -248,7 +248,8 @@
      "refs": [
       "meera"
      ],
-     "image_prompt_first": "close-up of Meera's sad eyes, candle glow, she looks away"
+     "image_prompt_first": "close-up of Meera's sad eyes, candle glow, she looks away",
+     "qc_ok": true
     },
     {
      "narration": "सुबह कमला देवी चाय की ट्रे लेकर बरामदे में आईं। विक्रम ने हिम्मत करके पूछा, 'माँ जी... ऊपर वाले कमरे में मीरा है ना?'",
@@ -258,7 +259,8 @@
       "kamla",
       "vikram"
      ],
-     "who": "vikram"
+     "who": "vikram",
+     "qc_ok": true
     },
     {
      "narration": "कमला देवी के हाथ से चाय छलक गई। पर उन्होंने जवाब विक्रम को नहीं, ऊपर की खिड़की की ओर देखकर दिया। 'बस कर, बेटी। एक साल हो गया। अब उन्हें जाने दे।'",
@@ -267,7 +269,8 @@
      "refs": [
       "kamla"
      ],
-     "who": "kamla"
+     "who": "kamla",
+     "qc_ok": true
     },
     {
      "narration": "फिर वो बिना कुछ कहे मंदिर की ओर चली गईं। घंटी की आवाज़ धुंध में देर तक गूँजती रही। विक्रम को लगा, आज भी उन्होंने उसकी तरफ़ देखा तक नहीं।",
@@ -371,7 +374,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Meera in the attic in soft moonlight, tears on her face, holding the maroon shawl"
+     "image_prompt_first": "Meera in the attic in soft moonlight, tears on her face, holding the maroon shawl",
+     "qc_ok": true
     },
     {
      "narration": "'उस रात गाड़ी में हम तीनों थे। लोगों ने मुझे तो बाहर निकाल लिया, विक्रम... पर तुम्हें और पीहू को नहीं।'",
@@ -380,7 +384,8 @@
      "who": "meera",
      "fx": [
       "rain"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "विक्रम आईने की ओर मुड़ा। आईने में कमरा था, झूला था, मोमबत्ती थी। बस वो नहीं था। न वो, न पीहू।",
@@ -392,7 +397,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Vikram staring into an old mirror in the dark room, the mirror shows an empty room, no reflection"
+     "image_prompt_first": "Vikram staring into an old mirror in the dark room, the mirror shows an empty room, no reflection",
+     "qc_ok": true
     },
     {
      "narration": "उस पहले दिन, मीरा अस्पताल से सीधी यहीं लौटी थी। तब से हर रात वो पीहू के पुराने झूले के पास बैठकर वही लोरी गाती थी। उसी लोरी ने उन दोनों को यहाँ रोक रखा था।",
@@ -404,7 +410,8 @@
      "image_prompt_first": "Meera alone sitting on the attic floor beside the cradle, singing softly, a single candle, empty room",
      "looks": {
       "meera": "Meera, 34, Indian woman, long dark hair in one loose braid, maroon shawl over a cream kurta, white bandage around her forehead"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "चाबियाँ कमला देवी ने मीरा को दी थीं। चाय मीरा के लिए आती थी। डॉक्टर सेन मीरा को देखने आए थे। और विक्रम हर बार वहीं खड़ा रहा... बस वही सुनता रहा, जो वो सुनना चाहता था।",
@@ -426,7 +433,8 @@
       "vikram"
      ],
      "who": "pihu",
-     "image_prompt_first": "Pihu holding Vikram's hand, looking up at him, soft golden light starting to glow behind them"
+     "image_prompt_first": "Pihu holding Vikram's hand, looking up at him, soft golden light starting to glow behind them",
+     "qc_ok": true
     }
    ],
    "music": "heartbreaking revelation film score, slow rising strings, solo sarangi lament, deep cello, very emotional, no drums"
@@ -442,7 +450,8 @@
      "refs": [
       "meera"
      ],
-     "image_prompt_first": "Vikram's translucent figure entering the attic at dawn, Meera at the window, first sunlight on her face"
+     "image_prompt_first": "Vikram's translucent figure entering the attic at dawn, Meera at the window, first sunlight on her face",
+     "qc_ok": true
     },
     {
      "narration": "'माफ़ करना, मीरा। उस रात के लिए भी, और इस पूरे साल के लिए भी। अब जी लो... हम दोनों के हिस्से का भी।'",

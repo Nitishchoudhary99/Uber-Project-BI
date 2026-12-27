@@ -258,7 +258,8 @@
       "ananya",
       "raghu"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "उधर हवेली में कामिनी और समर की फुसफुसाहट। कामिनी बोली, मल्होत्रा मरेगा, जायदाद हमारी होगी। और इल्ज़ाम आएगा, उस ड्राइवर पर।",
@@ -268,7 +269,8 @@
       "kamini",
       "samar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "और अगली सुबह, विक्रम मल्होत्रा अपने कमरे में बेहोश मिले। उनके दूध के गिलास के पास, रघु की घड़ी पड़ी थी।",
@@ -374,7 +376,8 @@
      "refs": [
       "raghu"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "अनन्या ने आँसू पोंछे। अब वो रोने वाली लड़की नहीं थी। वो अपने पति को बचाएगी, और अपने पापा का सच भी ढूँढेगी।",
@@ -382,7 +385,8 @@
      "camera": "push-in",
      "refs": [
       "ananya"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आधी रात, उसने कामिनी की अलमारी खोली। एक पुरानी डायरी मिली। पंद्रह साल पहले की तारीख़। और एक नाम, सिंघानिया। ज़हर की मात्रा तक लिखी थी।",
@@ -391,13 +395,15 @@
      "refs": [
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "सच साफ़ था। राघव के पिता को कामिनी ने मारा था। और अब वो विक्रम को भी मार रही थी। अनन्या के पापा बेगुनाह थे।",
      "image_prompt": "close-up of the old diary pages with a dried rose and an old photograph of two business partners shaking hands, torch light trembling",
      "camera": "push-in",
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "तभी पीछे से आवाज़ आई। बहुत होशियार हो गई है तू। अनन्या पलटी। कामिनी के हाथ में बंदूक थी।",
@@ -542,7 +548,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a red velvet gift box opened on a bed, inside an old gold mangalsutra and a faded photograph, a shocked young woman looking at it"
+     "image_prompt_first": "a red velvet gift box opened on a bed, inside an old gold mangalsutra and a faded photograph, a shocked young woman looking at it",
+     "qc_ok": true
     },
     {
      "narration": "तस्वीर में एक औरत थी। बिल्कुल अनन्या जैसी। पीछे काँपती लिखावट में लिखा था, 'तेरी माँ बीमारी से नहीं मरी, अनन्या। और तेरे पापा जानते हैं, किसने मारा।'",
@@ -687,7 +694,8 @@
      "refs": [
       "samar"
      ],
-     "image_prompt_first": "a business news screen showing a smug rich man in a white suit, a takeover headline"
+     "image_prompt_first": "a business news screen showing a smug rich man in a white suit, a takeover headline",
+     "qc_ok": true
     },
     {
      "narration": "पर समर तो जेल में था। राघव सीधे जेल पहुँचा। जेलर ने एक कागज़ आगे किया। 'दो हफ़्ते पहले ज़मानत हो गई, साहब।' ज़मानत भरने वाले का नाम पढ़कर राघव जम गया। विक्रम मल्होत्रा।",
@@ -1301,7 +1309,8 @@
       "ananya"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "a young woman smiling with happy tears holding a pregnancy report, her husband lifting her joyfully"
+     "image_prompt_first": "a young woman smiling with happy tears holding a pregnancy report, her husband lifting her joyfully",
+     "qc_ok": true
     },
     {
      "narration": "उस रात हवेली में हज़ार दीये जले। और बरसों बाद, विक्रम और सावित्री ने एक साथ आरती की। घंटी बजी, और पहली बार ये घर सच में मंदिर जैसा लगा।",
@@ -1311,7 +1320,8 @@
       "vikram"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "a haveli glowing with hundreds of oil lamps, an old couple doing aarti together"
+     "image_prompt_first": "a haveli glowing with hundreds of oil lamps, an old couple doing aarti together",
+     "qc_ok": true
     },
     {
      "narration": "आधी रात। रसोई में एक नई नौकरानी। घूँघट नीचे तक। धीमी चाल। उसने अनन्या के लिए दूध गरम किया, और उसमें कुछ मिलाया। चुपचाप।",
@@ -1520,7 +1530,8 @@
       "kamini"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a man showing an old bank paper to a shocked woman on a throne"
+     "image_prompt_first": "a man showing an old bank paper to a shocked woman on a throne",
+     "qc_ok": true
     },
     {
      "narration": "कामिनी काँपने लगी। बीस साल की नफ़रत, एक झूठ पर खड़ी थी। वो सिंहासन से उतरी, और अपने हाथों से सावित्री की रस्सियाँ खोल दीं।",
@@ -1530,7 +1541,8 @@
       "kamini"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a broken woman untying an old woman from a pillar, torchlight, tears"
+     "image_prompt_first": "a broken woman untying an old woman from a pillar, torchlight, tears",
+     "qc_ok": true
     },
     {
      "narration": "सुबह की पहली रोशनी में कामिनी ने खुद पुलिस को बुलाया। 'इस बार भागूँगी नहीं। मेरी मीनू से माफ़ी माँगने का, यही एक रास्ता है।'",
@@ -1572,7 +1584,8 @@
       "raghu",
       "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     }
    ]
   }
