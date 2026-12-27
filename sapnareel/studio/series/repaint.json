@@ -127,6 +127,27 @@
     "ishaan",
     "naina"
    ]
+  },
+  "18.7": {
+   "prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person. Handwritten in Hindi: \"01:00\"",
+   "refs": [
+    "naina"
+   ]
+  }
+ },
+ "upar-wala-kamra": {
+  "9.4": {
+   "prompt": "Overcast afternoon. A child's crayon drawing is taped to the inside of a small window of a poor hill hut: a red house, in its upper window a woman with one long braid. Meera, 34, one long dark braid, maroon shawl over a cream kurta, stands close in front of the window, seen from the side, her fingertips touch the glass next to the drawing, her eyes are wet, she has stopped breathing. Quiet shock, mouth closed. Exactly one person, exactly one drawing",
+   "refs": [
+    "meera"
+   ]
+  },
+  "9.5": {
+   "prompt": "The open door of a poor hill hut, dim light inside. In the doorway stands Mohan, 45, thick moustache, woollen cap, faded brown jacket, frozen with terror, both hands open and empty in front of him. On the stone step at his feet lies one torn paper bag, white pills are scattered around it. Opposite him Meera, one long dark braid, maroon shawl over a cream kurta, seen from the side, serious, looks into his face. Exactly two people",
+   "refs": [
+    "mohan",
+    "meera"
+   ]
   }
  }
 }

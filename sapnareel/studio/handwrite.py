@@ -8,6 +8,8 @@ words.json: {"corners": [[x,y] top left, top right, bottom right, bottom left of
              "wipe": [{"area": [[x,y], ...] in the picture, "pen": thickness of the old strokes in px}],  (optional)
              "lines": [{"text", "x", "y", "size", "color": [r,g,b], "strength": 0..1, "rough": 0..1, "drip": px, "turn": degrees,
                         "print": true (a newspaper's printed letters: Noto Serif Devanagari Bold, straight and even),
+                        "seven": true (the seven bars of a digital clock, only 0-9 and :), "glow": 0..1 (lit letters shine on what is around)},
+                       {"box": [x, y, w, h], "color", "strength"} (a plain surface under the words, such as a clock's display
                         "daub": px (thick wet paint or mud put on with a finger: uneven edges, a shine and a shadow)}]}
 
 The words are laid out flat, bent into the surface's perspective and mixed with its own light, shadow and grain. The
@@ -50,6 +52,33 @@ def wipe(pic, area, pen):
     return Image.fromarray(np.clip(paper * (1 - mask) + clean * mask, 0, 255).astype("uint8"))
 
 
+BARS = {"0": "abcdef", "1": "bc", "2": "abged", "3": "abgcd", "4": "fgbc", "5": "afgcd", "6": "afgedc", "7": "abc", "8": "abcdefg", "9": "abcdfg"}
+
+
+def clock(draw, text, x, y, h):
+    """Digits as on a digital clock: seven slanted bars each."""
+    w, t = h * .54, h * .14
+    for c in text:
+        at = lambda u, v: (x + u + (h - v) * .08, y + v)
+        if c == ":":
+            x += h * .07
+            for v in (h * .3, h * .7):
+                draw.polygon([at(0, v - t * .6), at(t * 1.2, v - t * .6), at(t * 1.2, v + t * .6), at(0, v + t * .6)], fill=255)
+            x += t * 1.2 + h * .16
+            continue
+        for bar in BARS[c]:
+            g = t * .62
+            if bar in "agd":
+                v = {"a": t / 2, "g": h / 2, "d": h - t / 2}[bar]
+                pts = [(g, v), (g + t / 2, v - t / 2), (w - g - t / 2, v - t / 2), (w - g, v), (w - g - t / 2, v + t / 2), (g + t / 2, v + t / 2)]
+            else:
+                u = t / 2 if bar in "fe" else w - t / 2
+                a, b = (g, h / 2 - g * .4) if bar in "fb" else (h / 2 + g * .4, h - g)
+                pts = [(u, a), (u + t / 2, a + t / 2), (u + t / 2, b - t / 2), (u, b), (u - t / 2, b - t / 2), (u - t / 2, a + t / 2)]
+            draw.polygon([at(*q) for q in pts], fill=255)
+        x += w + h * .16
+
+
 def main(src, out, words):
     spec = json.load(open(words))
     pic = Image.open(src).convert("RGB")
@@ -66,11 +95,17 @@ def main(src, out, words):
     rnd = random.Random(7)
     for line in spec["lines"]:
         flat = Image.new("L", (w, h), 0)
+        if "box" in line:
+            bx, by, bw, bh = (v * UP for v in line["box"])
+            ImageDraw.Draw(flat).rectangle([bx, by, bx + bw, by + bh], fill=255)
+            line = {"rough": 0, "soft": 1, "strength": 1, **line, "text": "", "size": 10, "x": 0, "y": 0}
         size = int(line["size"] * UP)
         printed = line.get("print")
         font = ImageFont.truetype(PRINT if printed else FONT, size, layout_engine=ImageFont.Layout.RAQM)
         x, y = line["x"] * UP, line["y"] * UP
-        for word in line["text"].split(" "):  # a hand never keeps the line or the size exactly
+        if line.get("seven"):
+            clock(ImageDraw.Draw(flat), line["text"], x, y, size)
+        for word in "" if line.get("seven") or not line["text"] else line["text"].split(" "):  # a hand never keeps the line or the size exactly
             one = Image.new("L", (int(font.getlength(word, language="hi")) + size, size * 3), 0)
             d = ImageDraw.Draw(one)
             d.text((size // 2, size // 2), word, font=font, fill=255, language="hi", stroke_width=int(line.get("bold", 0) * UP))
@@ -107,6 +142,10 @@ def main(src, out, words):
         color = np.array(line["color"], float) / 255
         ref = max(.05, float(np.median(light[mask > .3]))) if (mask > .3).any() else 1
         ink = np.clip(color[None, None] * np.clip(light / ref, .35, 1.12 if daub else 1.6)[..., None] * (1 + (relief if daub else np.zeros((H, W))))[..., None] + fine[..., None] * .8, 0, 1)
+        if line.get("glow"):
+            ink = np.broadcast_to(color, base.shape) * (.94 + fine[..., None])
+            wide = sum(np.asarray(Image.fromarray((np.clip(mask, 0, 1) * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(r)), float) / 255 for r in (3, 9)) / 2
+            base = 1 - (1 - base) * (1 - np.clip(wide * line["glow"], 0, 1)[..., None] * color)
         base = base * (1 - mask[..., None]) + ink * mask[..., None]
     Image.fromarray((np.clip(base, 0, 1) * 255 + .5).astype("uint8")).save(out, quality=95, subsampling=0)
 
