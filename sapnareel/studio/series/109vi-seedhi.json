@@ -262,7 +262,8 @@
       "Her bony fingers tremble, her eye fills with tears and fear",
       "The lantern flame flickers wildly, shadows jump across both faces"
      ],
-     "image_prompt_first": "Dadi Kesar gripping Aarav's wrist with a bony hand, her cloudy eye wide with fear, Aarav startled, lantern light from below, dark lane"
+     "image_prompt_first": "Dadi Kesar gripping Aarav's wrist with a bony hand, her cloudy eye wide with fear, Aarav startled, lantern light from below, dark lane",
+     "qc_ok": true
     }
    ]
   },
@@ -296,7 +297,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Riya descending narrow stone stairs of the stepwell at night with a headlamp, her breath visible in the cold air, carved stone walls, deep darkness below"
+     "image_prompt_first": "Riya descending narrow stone stairs of the stepwell at night with a headlamp, her breath visible in the cold air, carved stone walls, deep darkness below",
+     "qc_ok": true
     },
     {
      "narration": "कबीर ने हेडफ़ोन लगाए, आवाज़ रिकॉर्ड करने के लिए। और तभी उसने वो सुना। छन्न... छन्न... जैसे कोई पायल पहनकर धीरे-धीरे सीढ़ियाँ उतर रहा हो।",
@@ -366,7 +368,8 @@
       "glow"
      ],
      "image_prompt_first": "Extreme close-up of a camera lens with a wet handprint on it, the handprint shows an intricate bridal henna pattern, water drops, moonlight",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ]
   },
@@ -1945,7 +1948,8 @@
       "embers",
       "flicker"
      ],
-     "image_prompt_first": "Night ritual at a desert cremation ground, a circle drawn in ash with cut lemons, vermilion and oil lamps at four corners, smoke, Baba Bhairavnath chanting"
+     "image_prompt_first": "Night ritual at a desert cremation ground, a circle drawn in ash with cut lemons, vermilion and oil lamps at four corners, smoke, Baba Bhairavnath chanting",
+     "qc_ok": true
     },
     {
      "narration": "कबीर को घेरे के बीच बिठाया गया। बाबा ने मंत्र पढ़े, और कबीर का सिर धीरे-धीरे पीछे की ओर झुकने लगा।",
@@ -1958,7 +1962,8 @@
      "fx": [
       "embers"
      ],
-     "motion": "Kabir's head slowly tilts back as the lamp flames bend inward"
+     "motion": "Kabir's head slowly tilts back as the lamp flames bend inward",
+     "qc_ok": true
     },
     {
      "narration": "फिर कबीर के मुँह से एक औरत की आवाज़ निकली। 'ठाकुर... तू आ गया? तेरी दुल्हन एक सौ तीस बरस से राह देख रही है।'",
@@ -1989,7 +1994,8 @@
      "who": [
       "bhairav",
       "rukmini"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'अमावस की रात, एक सौ नौवीं सीढ़ी पर, ठाकुर का ख़ून मेरे साथ फेरे लेगा। तभी ये लड़का छूटेगा।'",
@@ -2027,7 +2033,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "बाबा ख़ून थूकते हुए उठे। 'मैं उसे नहीं रोक सकता, बेटा। अमावस में बस दो रातें बची हैं।'",
@@ -2040,7 +2047,8 @@
      "fx": [
       "embers"
      ],
-     "who": "bhairav"
+     "who": "bhairav",
+     "qc_ok": true
     }
    ]
   },
@@ -2269,7 +2277,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The eyes of the face slowly open"
+     "motion": "The eyes of the face slowly open",
+     "qc_ok": true
     },
     {
      "narration": "आरव की साँस अटकी। उसके मास्क में पानी भरने लगा। ऑक्सीजन का मीटर लाल हो चुका था।",
@@ -2279,7 +2288,8 @@
       "aarav"
      ],
      "motion": "Water floods into the mask as bubbles escape",
-     "image_prompt_first": "Close-up of a diving mask filling with water, Aarav's panicked eyes inside, bubbles escaping, a gauge needle in the red zone"
+     "image_prompt_first": "Close-up of a diving mask filling with water, Aarav's panicked eyes inside, bubbles escaping, a gauge needle in the red zone",
+     "qc_ok": true
     },
     {
      "narration": "ऊपर रिया और कबीर दोनों रस्सी खींच रहे थे। आरव धीरे-धीरे ऊपर आ रहा था। रिया को उम्मीद बँधी।",
@@ -2289,7 +2299,8 @@
       "riya",
       "kabir"
      ],
-     "image_prompt_first": "Riya and Kabir pulling a rope together on the stepwell steps, straining, water dripping from the rope"
+     "image_prompt_first": "Riya and Kabir pulling a rope together on the stepwell steps, straining, water dripping from the rope",
+     "qc_ok": true
     },
     {
      "narration": "फिर रिया ने कबीर की आँखें देखीं। पूरी सफ़ेद। और उसके हाथ में एक चाकू चमक रहा था।",
@@ -2312,7 +2323,8 @@
       "kabir",
       "riya"
      ],
-     "motion": "The cut rope slides away into the water and disappears"
+     "motion": "The cut rope slides away into the water and disappears",
+     "qc_ok": true
     },
     {
      "narration": "नीचे, आरव अँधेरे में डूबता जा रहा था। और उसकी आख़िरी नज़र एक चेहरे पर थी — दुल्हन का चेहरा, जो मुस्कुरा रहा था।",
@@ -2343,7 +2355,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वो जसवंत की आँखों से देख रहा था। उसका ग़ुस्सा महसूस कर रहा था। ऐसा ग़ुस्सा, जो हर चीज़ को अपना बनाना चाहता था।",
@@ -2358,7 +2371,8 @@
      "image_prompt_first": "1897 sepia, close-up of Aarav's face as a Rajput lord, eyes burning with rage, the reflection of a young woman in a mirror behind him",
      "looks": {
       "aarav": "Aarav, 28, Indian man, light stubble, here a Rajput lord in a jewelled turban and gold embroidered sherwani"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "उसने देखा, कैसे उसके हाथ ने मोहन को पानी में धकेलने का इशारा किया। वो रोकना चाहता था। पर ये हाथ उसके नहीं थे।",
@@ -2371,7 +2385,8 @@
      "refs": [
       "jaswant",
       "mohan"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दीवार के आख़िरी पत्थर के पीछे से रुक्मणी की आँख ने उसे देखा। 'तू वही है। हर जनम में वही।'",
@@ -2383,7 +2398,8 @@
      "fx": [
       "flicker"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "qc_ok": true
     },
     {
      "narration": "फिर एक ज़ोर का झटका लगा। आरव के मुँह से पानी निकला। वो बावड़ी की सीढ़ियों पर पड़ा था, और रिया उसके सीने को दबा रही थी।",
@@ -2396,7 +2412,8 @@
      "fx": [
       "glow"
      ],
-     "motion": "Aarav jerks and coughs water as Riya presses on his chest"
+     "motion": "Aarav jerks and coughs water as Riya presses on his chest",
+     "qc_ok": true
     },
     {
      "narration": "रिया रोते-रोते हँस पड़ी। 'तुम ख़ुद पानी के ऊपर आ गए। जैसे किसी ने नीचे से धकेला हो।'",
@@ -2423,7 +2440,8 @@
       "glow",
       "dust"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "qc_ok": true
     },
     {
      "narration": "आरव ने अपनी मुट्ठी खोली। उसमें, काई के बीच, लाल धागे का एक पुराना कंगन था। मोहन का कंगन।",

@@ -132,7 +132,8 @@
      ],
      "mood": "dar",
      "motion": "The man turns his face from the shadow into the moonlight while speaking on the phone, his eyes sharp and powerful, wind moving the trees behind him",
-     "image_prompt_first": "the man in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist"
+     "image_prompt_first": "the man in a dark courtyard at midnight speaking on a phone, moonlight on his face, his expression turning sharp and powerful, an expensive watch on his wrist",
+     "qc_ok": true
     }
    ]
   },
@@ -159,7 +160,8 @@
       "ananya"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "morning light in a tiny servant quarter kitchen, the young woman placing a cup of chai on a shelf without looking, the man smiling softly behind her"
+     "image_prompt_first": "morning light in a tiny servant quarter kitchen, the young woman placing a cup of chai on a shelf without looking, the man smiling softly behind her",
+     "qc_ok": true
     },
     {
      "narration": "उस शाम ज़ोर की बारिश हुई। अनन्या छत पर कपड़े उतारने गई, और फिसल गई। रघु ने उसे थाम लिया। बारिश में भीगी दो साँसें, बस एक पल को रुक गईं।",
@@ -1348,7 +1350,8 @@
       "ananya"
      ],
      "mood": "dar",
-     "image_prompt_first": "a young woman raising a glass of milk to her lips, an old woman rushing toward her down a corridor"
+     "image_prompt_first": "a young woman raising a glass of milk to her lips, an old woman rushing toward her down a corridor",
+     "qc_ok": true
     }
    ]
   },

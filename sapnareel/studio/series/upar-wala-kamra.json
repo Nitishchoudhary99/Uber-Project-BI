@@ -104,7 +104,8 @@
      "fx": [
       "rain"
      ],
-     "image_prompt_first": "Vikram alone at a rain-streaked window, looking out at fog, a framed family photo face-down on the sill"
+     "image_prompt_first": "Vikram alone at a rain-streaked window, looking out at fog, a framed family photo face-down on the sill",
+     "qc_ok": true
     },
     {
      "narration": "रात को खाना खाते हुए पीहू अचानक छत की ओर देखकर मुस्कुराई। 'पापा, ऊपर मम्मा गा रही हैं।'",
@@ -115,7 +116,8 @@
       "vikram"
      ],
      "who": "pihu",
-     "image_prompt_first": "Pihu at a small dining table looking up at the ceiling with a smile, Vikram holding a spoon frozen mid-air, single bulb"
+     "image_prompt_first": "Pihu at a small dining table looking up at the ceiling with a smile, Vikram holding a spoon frozen mid-air, single bulb",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम ने कान लगाए। सिर्फ़ हवा थी, और लकड़ी की छत की चरमराहट। 'मम्मा अब नहीं हैं, बेटा। चलो, सो जाओ।'",
@@ -128,7 +130,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Vikram listening intently near a wooden staircase leading up into darkness, shadows, cold blue moonlight"
+     "image_prompt_first": "Vikram listening intently near a wooden staircase leading up into darkness, shadows, cold blue moonlight",
+     "qc_ok": true
     },
     {
      "narration": "पर आधी रात को, ऊपर वाले कमरे के दरवाज़े के नीचे से एक पीली रोशनी झाँक रही थी। और कोई बहुत धीरे से, वही पुरानी लोरी गुनगुना रहा था।",
@@ -138,7 +141,8 @@
       "fog"
      ],
      "image_prompt_first": "a closed old wooden door at the top of narrow stairs, warm yellow light glowing through the gap under it, darkness around",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ],
    "music": "slow mysterious film score, soft felt piano, gentle cello, light wind chimes, misty hill station night, curious and calm, no drums"
@@ -156,7 +160,8 @@
       "vikram"
      ],
      "who": "pihu",
-     "image_prompt_first": "Pihu at breakfast table drawing with crayons, sunlight through fog, Vikram looking at her worried"
+     "image_prompt_first": "Pihu at breakfast table drawing with crayons, sunlight through fog, Vikram looking at her worried",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम के हाथ में कॉफ़ी ठंडी हो गई। वो लोरी मीरा ने ख़ुद बनाई थी, पीहू के लिए। दुनिया में उसे कोई और नहीं जानता था।",
@@ -165,7 +170,8 @@
      "refs": [
       "vikram"
      ],
-     "image_prompt_first": "close-up of Vikram's face, eyes wet, holding a coffee mug, soft window light"
+     "image_prompt_first": "close-up of Vikram's face, eyes wet, holding a coffee mug, soft window light",
+     "qc_ok": true
     },
     {
      "narration": "पीहू की ड्रॉइंग में घर था, पापा थे, पीहू थी। और ऊपर की खिड़की में मम्मा, लंबी चोटी वाली। 'मम्मा वहीं रहती हैं, पापा। बस हर रात रोती हैं।'",
@@ -173,7 +179,8 @@
      "camera": "still",
      "who": "pihu",
      "image_prompt_first": "a child's crayon drawing on paper: a house, a father, a little girl, and a woman with a long braid in the upstairs window",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "उस रात विक्रम मोमबत्ती लेकर ऊपर गया। दरवाज़े पर पुराना ताला लटका था। उसने चाबी घुमाई, और ताला ऐसे खुल गया, जैसे कभी बंद ही न था।",
@@ -185,7 +192,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Vikram's hand turning an old brass key in a rusty padlock, candle in other hand, night"
+     "image_prompt_first": "Vikram's hand turning an old brass key in a rusty padlock, candle in other hand, night",
+     "qc_ok": true
     },
     {
      "narration": "अंदर धूल थी, एक पुराना झूला, और खिड़की पर तह किया हुआ एक मैरून शॉल। वही शॉल, जो मीरा उस रात ओढ़े हुए थी।",
@@ -195,7 +203,8 @@
       "dust"
      ],
      "image_prompt_first": "dusty empty attic room, an old wooden cradle, a maroon shawl folded on the window sill in moonlight",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "पीछे सीढ़ियों पर आहट हुई। मोमबत्ती की लौ एक तरफ़ झुक गई। और दरवाज़े से एक जानी-पहचानी आवाज़ आई, 'विक्रम...?'",
@@ -495,7 +504,8 @@
      "camera": "pan-right",
      "refs": [
       "kamla"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मीरा बरामदे में बैठी थी, पीहू का पीला स्वेटर गोद में लिए। आज वो रोई नहीं। कुछ लोग जाते नहीं... बस ऊपर वाले कमरे से उतरकर, दिल में रहने लगते हैं।",
@@ -504,7 +514,8 @@
      "refs": [
       "meera"
      ],
-     "image_prompt_first": "Meera smiling peacefully on the sunny porch holding the yellow cardigan, valley of mist behind"
+     "image_prompt_first": "Meera smiling peacefully on the sunny porch holding the yellow cardigan, valley of mist behind",
+     "qc_ok": true
     }
    ],
    "music": "peaceful farewell film score, soft piano and strings, hopeful and sad, sunrise, gentle flute, slow, no drums"

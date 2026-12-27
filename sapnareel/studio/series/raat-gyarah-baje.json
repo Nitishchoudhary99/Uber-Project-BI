@@ -100,7 +100,8 @@
      ],
      "who": "naina",
      "mood": "pyaar",
-     "image_prompt_first": "close-up of a glowing phone line light on a radio console, the host freezing with headphones on, a soft silhouette of a woman by a window far away"
+     "image_prompt_first": "close-up of a glowing phone line light on a radio console, the host freezing with headphones on, a soft silhouette of a woman by a window far away",
+     "qc_ok": true
     },
     {
      "narration": "ईशान ठिठक गया। 'माफ़ कीजिए, आपका नाम?' कुछ पल ख़ामोशी रही। फिर वो बोली, 'चाँदनी... तुम मुझे यही बुलाते थे।' और लाइन कट गई।",
@@ -207,7 +208,8 @@
       "ishaan"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "an old cinema ticket with two seats on a cafe table, handwriting on the back, a cup of tea still steaming"
+     "image_prompt_first": "an old cinema ticket with two seats on a cafe table, handwriting on the back, a cup of tea still steaming",
+     "qc_ok": true
     }
    ]
   },
@@ -789,7 +791,8 @@
       "rai",
       "ishaan"
      ],
-     "image_prompt_first": "a silver-haired man warmly shaking the hero's hand in a radio station lobby, cameras flashing"
+     "image_prompt_first": "a silver-haired man warmly shaking the hero's hand in a radio station lobby, cameras flashing",
+     "qc_ok": true
     },
     {
      "narration": "उसी वक़्त माँ टिफ़िन लेकर अंदर आईं। राय पर नज़र पड़ी, और स्टील का डिब्बा उनके हाथ से छूटकर फ़र्श पर लुढ़क गया। दाल पूरे फ़र्श पर फैल गई।",
@@ -820,7 +823,8 @@
       "ishaan",
       "maa"
      ],
-     "image_prompt_first": "a son holding his mother's shoulders in a dim living room, pleading"
+     "image_prompt_first": "a son holding his mother's shoulders in a dim living room, pleading",
+     "qc_ok": true
     },
     {
      "narration": "माँ बहुत देर चुप रहीं। फिर अलमारी से एक पुराना एल्बम निकाला। एक पीली तस्वीर। जवान सुधा, और उनके कंधे पर हाथ रखे, जवान राजीव।",
@@ -828,7 +832,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "an old photograph of a young couple from the 1990s in Lucknow, held by trembling old hands"
+     "image_prompt_first": "an old photograph of a young couple from the 1990s in Lucknow, held by trembling old hands",
+     "qc_ok": true
     },
     {
      "narration": "माँ की आवाज़ बस एक फुसफुसाहट थी। 'ये तेरे पिता हैं, ईशान। जिन्होंने तुझे पैदा होने से पहले छोड़ दिया था। और जिनसे मैं तीस साल से छुपती रही।'",
@@ -839,7 +844,8 @@
       "ishaan"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero frozen in shock, his mother crying, the photograph between them"
+     "image_prompt_first": "the hero frozen in shock, his mother crying, the photograph between them",
+     "qc_ok": true
     }
    ]
   },

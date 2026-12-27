@@ -112,7 +112,8 @@
       "gauri"
      ],
      "mood": "dukh",
-     "image_prompt_first": "close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest"
+     "image_prompt_first": "close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest",
+     "qc_ok": true
     },
     {
      "narration": "स्कूल के पहले दिन, सबसे पीछे बैठी सात साल की मुन्नी ने उसका शॉल खींचा। 'दीदी, रात को जंगल से कोई लोरी गाता है। अम्मा कहती हैं, वो डायन है।'",
@@ -123,7 +124,8 @@
       "munni"
      ],
      "who": "munni",
-     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light"
+     "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light",
+     "qc_ok": true
     },
     {
      "narration": "उस रात गौरी की नींद एक आवाज़ से टूटी। बाहर, बहुत दूर, कोई औरत वही लोरी गा रही थी, जो माँ उसे सुलाते हुए गाती थी।",
