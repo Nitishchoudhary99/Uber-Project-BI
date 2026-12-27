@@ -1,38 +1,5 @@
 {
  "malkin": {
-  "13.3": {
-   "prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window. Exactly two women. In the open doorway, large, her face turned to us, stands Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse; she leans on the door frame with a cold amused smile. In front of her, on the right, seen from the side, Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse, startled, holds one tiny glass bottle in her hand",
-   "refs": [
-    "tara",
-    "ananya"
-   ]
-  },
-  "13.4": {
-   "prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window. Exactly one person, large, from the waist up, her face turned to us: Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse. She stands beside a dark window and speaks bitterly, her eyes full of old hate and tears, one corner of her mouth pulled down",
-   "refs": [
-    "tara"
-   ]
-  },
-  "13.5": {
-   "prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window. Exactly two women, seen from the chest up, large in the picture, both faces seen clearly. On the right Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse; she leans close to the ear of the other woman and whispers with a cold smile. On the left Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse, stands stiff and looks at us, her big kohl-lined eyes wide with horror",
-   "refs": [
-    "ananya",
-    "tara"
-   ]
-  },
-  "13.6": {
-   "prompt": "Night in an elegant bedroom of a haveli, warm lamp light, dark window. Exactly two women. In front on the left, large, her face turned to us, Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse; she holds up one small open glass bottle, her face cold and calm. Behind her on the right Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse, presses her back against a closed wooden door, terrified",
-   "refs": [
-    "tara",
-    "ananya"
-   ]
-  },
-  "13.7": {
-   "prompt": "Night, a door thrown wide open into a dim bedroom, warm light behind it. Exactly one person, large, from the waist up, her face turned to us: Kamini, 45, sharp arched eyebrows, dark red lips, black hair in a tight bun, red silk saree, heavy diamond necklace. She stands in the doorway and claps her two hands slowly before her chest, her chin lifted, with a thin cruel smile, lips closed, cold eyes",
-   "refs": [
-    "kamini"
-   ]
-  },
   "15.1": {
    "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. At the head of a long dark table stands one big empty leather chair in the middle. Exactly two women, large, both faces turned to us. On the left of the chair sits Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, sure of victory, a small cold smile. On the right of the chair sits Kamini, 45, sharp arched eyebrows, dark red lips, black hair in a tight bun, red silk saree, heavy diamond necklace, proud. Along both sides of the table in front the dark backs of men in suits",
    "refs": [
@@ -47,33 +14,33 @@
    ]
   },
   "15.3": {
-   "prompt": "A modern board room of an office tower, a wooden wall with an open double door, a bright corridor behind it. Exactly two people walk in through the door side by side, large, from the knees up, faces turned to us. On the left Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, his left arm bent before his chest in a simple white cloth sling that hangs from his neck, calm and dangerous. On the right Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse with a gold border, head high, proud",
+   "prompt": "A modern board room of an office tower, a wooden wall with an open double door, a bright corridor behind it. Exactly two people walk in through the door side by side, large, from the waist up, faces turned to us. On the left Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, the edge of a thick white gauze bandage on his left shoulder shows inside the open collar of his shirt, calm and dangerous, one hand in the pocket of his trousers, the other arm hangs down. On the right Ananya, long silky black hair open over her shoulders, small red bindi, red silk saree with a red blouse with a gold border, head high, proud, both her arms hang down relaxed at her sides",
    "refs": [
     "raghu",
     "ananya"
    ],
    "looks": {
-    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, left arm in a white cloth sling"
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
    }
   },
   "15.5": {
-   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly two people, large in the picture. In front Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, has fallen on her knees, her hands folded, weeps and begs with her face turned up. Before her stands Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, his left arm bent before his chest in a simple white cloth sling that hangs from his neck, he turns his face away from her, hurt, his eyes wet",
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly two people, large in the picture. In front Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse, has fallen on her knees, her hands folded, weeps and begs with her face turned up. Before her stands Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, the edge of a thick white gauze bandage on his left shoulder shows inside the open collar of his shirt, his arms hang down at his sides, he turns his face away from her, hurt, his eyes wet",
    "refs": [
     "tara",
     "raghu"
    ],
    "looks": {
-    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, left arm in a white cloth sling"
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
    }
   },
   "15.6": {
-   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly three people. In front, large, from the chest up, Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, his left arm bent before his chest in a simple white cloth sling that hangs from his neck, his face turned to us, wet eyes, a face like stone. Far behind him a policeman in a khaki uniform and cap leads Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse away; she looks back at him, crying",
+   "prompt": "Night in a glass board room high above Mumbai, city lights in the dark windows, cool ceiling light. Exactly three people. In front, large, from the chest up, Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, the edge of a thick white gauze bandage on his left shoulder shows inside the open collar of his shirt, his face turned to us, wet eyes, a face like stone. Far behind him a policeman in a khaki uniform and cap leads Tara, 28, short black hair that ends at her chin, pearl earrings, small red bindi, pale pink saree with small red flowers over a dark red blouse away; she looks back at him, crying",
    "refs": [
     "raghu",
     "tara"
    ],
    "looks": {
-    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, left arm in a white cloth sling"
+    "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, a white gauze bandage on his left shoulder under the shirt"
    }
   },
   "18.3": {
