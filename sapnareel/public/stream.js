@@ -73,6 +73,21 @@ export async function warmStream(story, deep = false) {
   } catch { warmed.delete(id); }
 }
 
+/** Runs fn once this film has enough ready ahead (or all of it): what comes next must not take its internet away. */
+export function whenAhead(v, seconds, fn) {
+  if (!v) return;
+  const look = () => {
+    const b = v.buffered;
+    let end = 0;
+    for (let i = 0; i < b.length; i++) if (b.start(i) <= v.currentTime + 0.5) end = b.end(i);
+    if (!v.duration || (end - v.currentTime < seconds && end < v.duration - 1)) return;
+    ["progress", "timeupdate"].forEach((e) => v.removeEventListener(e, look));
+    if (document.contains(v)) fn();
+  };
+  ["progress", "timeupdate"].forEach((e) => v.addEventListener(e, look));
+  look();
+}
+
 /**
  * Gives the <video> its film. at: second to start from. small: keep only a little ready (the next reel).
  * onBreak(why): the film stopped coming and could not be brought back here.
