@@ -1448,12 +1448,13 @@
     },
     {
      "narration": "कहते हैं, ठाकुर उसी साल मर गया। उसकी लाश बावड़ी की एक सौ नौवीं सीढ़ी पर मिली थी, आँखें खुली हुईं।",
-     "image_prompt": "1897, early morning fog, a body in fine royal clothes lying face down on wet stone steps at the water's edge, villagers staring in horror from above. Ensure the body is lying face down.",
+     "image_prompt": "1897, early morning fog in an old stone stepwell. On the wet stone steps just above dark green water lies one dead man in a rich golden silk coat and orange sash, straight on his stomach along one step, face turned away, both arms and both legs simply stretched out. Four villagers in white turbans and dhotis stand higher up on the steps and look down in horror. Whole body natural and complete",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "1897, early morning fog, a body in fine royal clothes lying face down on wet stone steps at the water's edge, villagers staring in horror from above"
+     "image_prompt_first": "1897, early morning fog, a body in fine royal clothes lying face down on wet stone steps at the water's edge, villagers staring in horror from above",
+     "refs": []
     },
     {
      "narration": "रिया ने डायरी बंद की। कमरे में सन्नाटा था। आरव की आँखें भीगी थीं। 'मेरे ख़ून ने ये किया था, रिया।'",
