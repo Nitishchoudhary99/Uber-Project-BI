@@ -73,19 +73,20 @@
    "scenes": [
     {
      "narration": "शिमला की धुंध में लिपटा एक पुराना पहाड़ी घर। मीरा का मायका। एक साल पहले उस हादसे के बाद, विक्रम अपनी आठ साल की बेटी पीहू को लेकर यहीं लौट आया था।",
-     "image_prompt": "old wooden Himachali house on a misty hillside in Shimla, pine trees, a man and a little girl with suitcases walking up stone steps, dusk",
+     "image_prompt": "Dusk, an old wooden Himachali house on a misty hillside in Shimla, pine trees. On its stone steps stand exactly two people, large in the picture, faces turned to us. Vikram, short black hair with grey at the temples, light stubble, brown wool sweater over a checked shirt, tired and sad, a suitcase in one hand. Beside him Pihu, a small girl of 8, two short braids, each tied with a big bright red ribbon bow, yellow woollen cardigan, big curious eyes, holds his other hand",
      "camera": "push-in",
      "refs": [
-      "vikram",
-      "pihu"
+      "pihu",
+      "vikram"
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "old wooden Himachali house on a misty hillside in Shimla, pine trees, a man and a little girl with suitcases walking up stone steps, dusk"
     },
     {
      "narration": "दरवाज़े पर मीरा की माँ, कमला देवी, चाबियों का गुच्छा लिए खड़ी थीं। उन्होंने विक्रम से नज़र तक नहीं मिलाई। बस धीरे से बोलीं, 'सब कमरे खुले हैं... बस ऊपर वाले कमरे में कोई नहीं जाएगा।'",
-     "image_prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. Kamla stands in the doorway with a big ring of old iron keys in her hand and looks past Vikram, cold and hurt, not at him. Vikram stands before her on the step with a suitcase, his head lowered with guilt, no smile. Exactly two people",
+     "image_prompt": "Dusk at the open wooden front door of an old hill house, a lantern above it. Exactly two people, seen from the waist up, large in the picture. In the doorway, her face turned to us, Kamla Devi, 65, shining silver-white hair in a bun, round glasses, grey shawl, one big ring of old iron keys in one hand, cold and hurt, looks past the man. Before her Vikram, short black hair with grey at the temples, brown wool sweater, seen from the side, his head lowered with guilt",
      "camera": "pan-right",
      "refs": [
       "kamla",
