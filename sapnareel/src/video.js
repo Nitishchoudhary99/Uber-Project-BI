@@ -7,7 +7,8 @@
 //   PUT  /api/stories/:id/video/chunk?start=N  raw bytes      -> { done, next } or { done, video_key }
 
 import { json, httpError, readJson } from "./util.js";
-import { driveReady, driveStartUpload, driveUploadChunk, driveRemember, driveDeletePrefix, driveCheckUpload, VIDEO_MAX_BYTES } from "./drive.js";
+import { driveReady, driveStartUpload, driveUploadChunk, driveRemember, driveDeletePrefix, driveCheckUpload, driveRoom, VIDEO_MAX_BYTES } from "./drive.js";
+import { levelKey } from "./hls.js";
 
 export const CHUNK_SIZE = 8 * 1024 * 1024; // a multiple of 256 KiB, as Drive asks
 export const VIDEO_TYPES = { "video/mp4": "mp4", "video/webm": "webm", "video/quicktime": "mov" };
@@ -148,20 +149,50 @@ export async function importVideoStep(env, storyId) {
 // The studio (app_import.py) asks for a Drive upload session, sends the file to Google itself, then reports
 // the new file here. No video byte passes through the Worker (no CPU limit hits) or the database.
 
-export async function directUploadStart(env, storyId, size) {
+/** The Drive name of a film the studio sends: the film itself, or a lighter copy of the film with size light.of. */
+function uploadKey(id, light) {
+  if (!light) return `${id}/video.mp4`;
+  const level = Number(light.level);
+  const of = Number(light.of);
+  if (![720, 480].includes(level) || !Number.isInteger(of) || of < 1) throw httpError(400, "Wrong lighter copy.");
+  return levelKey(id, level, of);
+}
+
+/** Lighter copies of a film that was made again are of no use. */
+async function dropOldCopies(env, id, size) {
+  const { results } = await env.DB.prepare("SELECT key FROM drive_files WHERE key LIKE ?").bind(`${id}/v%-%.mp4`).all();
+  for (const { key } of results) if (!key.endsWith(`-${size}.mp4`)) await driveDeletePrefix(env, key);
+}
+
+/** Every film with its size and the lighter copies it has, and how full Google Drive is. */
+export async function films(env) {
+  const [{ results: rows }, { results: copies }, drive] = await Promise.all([
+    env.DB.prepare("SELECT id, title, series_id, episode, video_size AS size FROM stories WHERE video_key = id || '/video.mp4' AND video_size > 0 ORDER BY episode").all(),
+    env.DB.prepare("SELECT key, size FROM drive_files WHERE key LIKE '%/v720-%' OR key LIKE '%/v480-%'").all(),
+    driveRoom(env),
+  ]);
+  const have = new Map(copies.map((c) => [c.key, c.size]));
+  return { drive, films: rows.map((r) => ({ ...r, light: Object.fromEntries([720, 480].filter((l) => have.has(levelKey(r.id, l, r.size))).map((l) => [l, have.get(levelKey(r.id, l, r.size))])) })) };
+}
+
+export async function directUploadStart(env, storyId, size, light) {
   const story = await env.DB.prepare("SELECT id FROM stories WHERE id = ?").bind(String(storyId || "")).first();
   if (!story) throw httpError(404, "No such story.");
   if (!Number.isInteger(size) || size < 1 || size > VIDEO_MAX_BYTES) throw httpError(400, "Wrong video size.");
   if (!(await driveReady(env))) throw httpError(503, "Google Drive is not connected yet.");
-  return { session_url: await driveStartUpload(env, `${story.id}/video.mp4`, "video/mp4", size) };
+  return { session_url: await driveStartUpload(env, uploadKey(story.id, light), "video/mp4", size) };
 }
 
-export async function directUploadDone(env, storyId, fileId, size) {
+export async function directUploadDone(env, storyId, fileId, size, light) {
   const story = await env.DB.prepare("SELECT id, video_key FROM stories WHERE id = ?").bind(String(storyId || "")).first();
   if (!story) throw httpError(404, "No such story.");
   const info = await driveCheckUpload(env, String(fileId || ""), size);
   if (!info) throw httpError(400, "That Drive file does not match.");
-  const key = `${story.id}/video.mp4`;
+  const key = uploadKey(story.id, light);
+  if (light) {
+    await driveRemember(env, key, info.id, "video/mp4", size);
+    return { done: true, key };
+  }
   if (story.video_key && story.video_key !== key) await driveDeletePrefix(env, story.video_key);
   await driveRemember(env, key, info.id, "video/mp4", size);
   await env.DB.batch([
@@ -170,5 +201,6 @@ export async function directUploadDone(env, storyId, fileId, size) {
     env.DB.prepare("DELETE FROM video_parts WHERE story_id = ?").bind(story.id),
     env.DB.prepare("UPDATE stories SET video_key = ?, video_type = ?, video_size = ? WHERE id = ?").bind(key, "video/mp4", size, story.id),
   ]);
+  await dropOldCopies(env, story.id, size).catch(() => null); // the new film's own copies came before it
   return { done: true, video_key: key };
 }

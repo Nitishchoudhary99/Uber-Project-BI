@@ -9,7 +9,8 @@
 //   #/admin        admin dashboard (+ Google Drive; #/admin/<message> after connecting)
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
-import { LOADING, state, api, app, esc, mediaUrl, videoUrl, thumbUrl, view, lastBoot, early, warmVideo, waitSign } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view, lastBoot, early, waitSign } from "/lib.js";
+import { startStream, warmStream } from "/stream.js";
 import { groupSeries, savedList, fetchList, savePhoneProgress, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
@@ -274,7 +275,7 @@ function drawHome(stories, again = false) {
   draw();
   heroCarousel(slides.length, (i) => afterLoad(() => ready(slides[i].resume), 1200));
   // The videos most likely to be opened next are readied at the server, so Play starts without a wait.
-  const ready = (e) => { if (pass || (e.episode || 1) <= free) warmVideo(e); };
+  const ready = (e) => { if (pass || (e.episode || 1) <= free) warmStream(e); };
   afterLoad(() => continueRow.slice(0, 2).forEach((s) => ready(s.resume)), 1500);
   // My List from the banner
   document.getElementById("hero").addEventListener("click", async (e) => {
@@ -462,7 +463,7 @@ async function reelsView(startId) {
           <div class="reel-bg" data-bg="${mediaUrl(s.cover_key)}"></div>
           ${LOGO_MARK}
           ${s.video_key && !lockedR(s)
-            ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}" data-src="${videoUrl(s)}"></video>
+            ? `<video class="reel-media" playsinline muted preload="none" data-poster="${mediaUrl(s.cover_key)}"></video>
                <div class="pl-wait" aria-hidden="true"></div>
                <div class="reel-paused" hidden>${ico("play", 64)}</div>`
             : `<a class="reel-media reel-still" href="#/watch/${s.id}" data-bg="${mediaUrl(s.cover_key)}">
@@ -489,6 +490,7 @@ async function reelsView(startId) {
   const reels = [...feed.querySelectorAll(".reel")];
   fitReels();
   let active = null;
+  const streams = new Map(); // <video> -> its stream (stream.js)
 
   const videoOf = (reel) => reel?.querySelector("video");
   const load = (reel) => {
@@ -497,10 +499,26 @@ async function reelsView(startId) {
     const pv = reel.querySelector("video[data-poster]");
     if (pv) { pv.poster = pv.dataset.poster; pv.removeAttribute("data-poster"); }
     const v = videoOf(reel);
-    if (v && !v.src) {
-      v.src = v.dataset.src;
+    if (v && !streams.has(v)) {
+      const story = stories.find((s) => s.id === reel.dataset.id);
       v.preload = "auto";
+      let again = 1;
+      const start = () => streams.set(v, startStream(v, story, { at: v.currentTime, small: reel !== active, onBreak: () => {
+        if (again-- <= 0 || !streams.has(v)) return;
+        streams.get(v).destroy();
+        setTimeout(() => { if (document.contains(v) && streams.has(v)) { start(); if (reel === active) play(reel); } }, 2500);
+      } }));
+      start();
     }
+    if (v) streams.get(v).focus(reel === active); // the reel on screen gets the bandwidth, the next one only its start
+  };
+  const unload = (v) => {
+    if (!streams.has(v)) return;
+    v.pause();
+    streams.get(v).destroy();
+    streams.delete(v);
+    v.removeAttribute("src");
+    v.load();
   };
   const play = (reel) => {
     const v = videoOf(reel);
@@ -532,8 +550,7 @@ async function reelsView(startId) {
     // Far-away reels stop downloading, so the one on screen gets all the bandwidth.
     for (const r of reels) {
       if (r === reel || r === reel.nextElementSibling || r === reel.previousElementSibling) continue;
-      const fv = videoOf(r);
-      if (fv?.src) { fv.pause(); fv.removeAttribute("src"); fv.load(); }
+      if (videoOf(r)) unload(videoOf(r));
     }
     play(reel);
     history.replaceState(null, "", `#/reels/${reel.dataset.id}`);
@@ -549,6 +566,7 @@ async function reelsView(startId) {
     const bar = reel.querySelector(".reel-progress i");
     const gateEl = reel.querySelector(".reel-gate");
     waitSign(v, reel);
+    v.addEventListener("loadedmetadata", () => { if (reel === active && v.paused) play(reel); }); // the film arrives after the swipe
     v.addEventListener("timeupdate", () => {
       if (v.duration) bar.style.transform = `scaleX(${v.currentTime / v.duration})`;
       savePhoneProgress(reel.dataset.id, v.currentTime, v.duration); // "Continue watching" on Home
@@ -623,7 +641,7 @@ async function reelsView(startId) {
       observer.disconnect();
       document.removeEventListener("keydown", onKey);
       window.removeEventListener("resize", fitReels);
-      feed.querySelectorAll("video").forEach((v) => { v.pause(); v.removeAttribute("src"); v.load(); });
+      [...streams.keys()].forEach(unload);
       document.body.classList.remove("reels-mode");
     },
   };

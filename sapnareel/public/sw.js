@@ -1,10 +1,10 @@
 // Offline support: app shell is cached, media is cached the first time it is
 // played, and the API falls back to the last answer when offline.
-const SHELL_CACHE = "sapnareel-shell-v38";
+const SHELL_CACHE = "sapnareel-shell-v39";
 const MEDIA_CACHE = "sapnareel-media-v1";
 const API_CACHE = "sapnareel-api-v1";
 const OFFLINE_CACHE = "kahanitv-offline-v1"; // episodes saved for offline watching (public/offline.js)
-const SHELL = ["/", "/app.js", "/lib.js", "/fx3d.js", "/player.js", "/watch.js", "/make.js", "/series.js", "/voice.js", "/voice-worker.js", "/account.js", "/icons.js", "/offline.js", "/downloads.js", "/passkey.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
+const SHELL = ["/", "/app.js", "/lib.js", "/fx3d.js", "/player.js", "/watch.js", "/stream.js", "/vendor/hls.light.min.mjs", "/make.js", "/series.js", "/voice.js", "/voice-worker.js", "/account.js", "/icons.js", "/offline.js", "/downloads.js", "/passkey.js", "/onetap.js", "/policies.js", "/music.js", "/style.css", "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
 
 // The app moved to kahanitv.docbrisk.com. On the old address this worker clears its caches,
 // sends open tabs (and the installed app) to the new address and removes itself.
@@ -33,6 +33,8 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => !keep.includes(k)).map((k) => caches.delete(k))))
+      // Streamed pieces that the worker before this one may have kept.
+      .then(() => caches.open(MEDIA_CACHE)).then(async (c) => { for (const r of await c.keys()) if (new URL(r.url).pathname.includes("/hls/")) await c.delete(r); })
       .then(() => self.clients.claim())
   );
 });
@@ -48,6 +50,8 @@ self.addEventListener("fetch", (event) => {
   } else if (/^\/media\/.+\/video\.(mp4|webm|mov)$/.test(url.pathname)) {
     // Downloaded episodes play from the offline copy; the rest stream from the server in byte ranges.
     event.respondWith(offlineVideo(req, url));
+  } else if (/^\/media\/[^/]+\/hls\//.test(url.pathname)) {
+    return; // streamed pieces (stream.js): the browser's own cache keeps them for a while, never this one
   } else if (url.pathname.startsWith("/media/")) {
     event.respondWith(mediaCacheFirst(url));
   } else if (/^\/api\/(auth|billing|admin)\//.test(url.pathname)) {

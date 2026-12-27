@@ -432,6 +432,12 @@ export async function driveRemember(env, key, fileId, type, size) {
   if (old && old.file_id !== fileId) await driveFetch(env, "DELETE", `${g(env).api}/files/${old.file_id}`).catch(() => null);
 }
 
+/** Bytes used in this Google account, and how many it may use (null: no limit). */
+export async function driveRoom(env) {
+  const { storageQuota: q = {} } = await driveJson(env, "GET", "/about?fields=storageQuota");
+  return { used: Number(q.usage) || 0, limit: q.limit ? Number(q.limit) : null };
+}
+
 /** Streams `key` from Drive, passing a byte range through (video seeking); null when not in Drive. */
 export async function driveStream(env, key, range) {
   const row = await env.DB.prepare("SELECT file_id, type, size FROM drive_files WHERE key = ?").bind(key).first();
@@ -449,6 +455,13 @@ export async function driveStream(env, key, range) {
   });
   for (const h of ["content-length", "content-range"]) if (res.headers.get(h)) headers.set(h, res.headers.get(h));
   return new Response(res.body, { status: res.status === 206 ? 206 : 200, headers });
+}
+
+/** Bytes from..to (inclusive) of a Drive file, by its file id (src/hls.js). */
+export async function driveRange(env, fileId, from, to) {
+  const res = await driveFetch(env, "GET", `${g(env).api}/files/${fileId}?alt=media`, { headers: { range: `bytes=${from}-${to}` } });
+  if (res.status !== 206 || !res.body) throw httpError(res.status === 404 ? 404 : 502, "Could not load this video from Google Drive.");
+  return res;
 }
 
 // ---------- Moving older files into Drive ----------

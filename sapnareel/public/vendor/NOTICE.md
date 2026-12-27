@@ -1,4 +1,10 @@
-# Third-party files for the free AI voice
+# Third-party files
+
+| File | What | License | Source |
+| --- | --- | --- | --- |
+| `hls.light.min.mjs` | hls.js 1.7.5, light build: streams episodes in pieces (`public/stream.js`) | Apache-2.0 | https://github.com/video-dev/hls.js (npm `hls.js`) |
+
+## For the free AI voice
 
 These run in the browser of the person who makes a story (see `public/voice-worker.js`).
 

@@ -4,7 +4,8 @@
 //   - speed 0.75x-2x · seek bar you can drag · picture-in-picture · full screen · lock-screen controls
 //   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
-import { LOADING, state, api, app, esc, mediaUrl, videoUrl, thumbUrl, view, waitSign, warmVideo } from "/lib.js";
+import { LOADING, state, api, app, esc, mediaUrl, videoUrl, thumbUrl, view, waitSign } from "/lib.js";
+import { startStream, warmStream, streamLib, QUALITIES, getQuality, setQuality, qualityName } from "/stream.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
@@ -118,7 +119,7 @@ function context(story) {
 function playerHtml(story, c, { feed = false } = {}) {
   const { eps, next, video, cover, epLabel, isOwner } = c;
   const media = video
-    ? `<video id="video" playsinline preload="auto" ${cover ? `poster="${cover}"` : ""} src="${offlineSrc(story, video)}"></video>`
+    ? `<video id="video" playsinline preload="auto" ${cover ? `poster="${cover}"` : ""}></video>`
     : `<div class="stage" id="stage">
          <img class="layer" alt=""><img class="layer" alt="">
          <div class="subtitle" id="subtitle"></div>
@@ -180,7 +181,7 @@ function playerHtml(story, c, { feed = false } = {}) {
             <p class="wi-ep">Episode ${story.episode}${epName(story.title, story.series_title) ? ` · ${esc(epName(story.title, story.series_title))}` : ""}</p>
             <p class="wi-idea">${esc(synopsis(story))}</p>
             ${toolsHtml(story, c)}
-            ${autoNextHtml()}
+            ${autoNextHtml()}${qualityHtml(story)}
             ${ownerHtml(story, c)}
           </div>` : ""}
         </div>
@@ -192,6 +193,9 @@ const offlineSrc = (story, video) => (isDownloaded(story.id) ? `${video}${video.
 
 const synopsis = (story) => (story.idea.length > 60 || !story.scenes[0]?.narration ? story.idea : story.scenes[0].narration);
 const autoNextHtml = () => `<label class="switch"><span>Play the next episode automatically</span><input type="checkbox" id="autonext" ${autoNextOn() ? "checked" : ""}></label>`;
+/** Auto follows the internet's speed; a fixed quality is for viewers who want to save data or always want Full HD. */
+const qualityHtml = (story) => (story.video_key && "MediaSource" in window ? `<label class="switch"><span>Video quality</span><select id="quality">${QUALITIES.map((q) =>
+  `<option value="${q}" ${q === getQuality() ? "selected" : ""}>${q === "auto" ? "Auto (best for your internet)" : q === 1080 ? "1080p Full HD" : q === 480 ? "480p (saves data)" : qualityName(q)}</option>`).join("")}</select></label>` : "");
 
 /** My List, share and Download (kept inside the app for offline watching). */
 function toolsHtml(story, c) {
@@ -240,7 +244,7 @@ function infoHtml(story, c) {
         ${next ? `<div class="wi-actions"><a class="btn btn-play" href="#/watch/${next.id}">${ico(locked(next) ? "lock" : "play", 20)} Next · Episode ${next.episode}</a></div>` : ""}
         ${toolsHtml(story, c)}
         ${eps.length > 1 || c.isOwner ? `<h2>Episodes <small>${eps.length}${!pass && eps.length > free ? ` · first ${free} free` : ""}</small></h2>${episodeGrid(eps, story.id, c.isOwner, locked)}` : ""}
-        ${autoNextHtml()}
+        ${autoNextHtml()}${qualityHtml(story)}
         ${ownerHtml(story, c)}`;
 }
 
@@ -257,6 +261,12 @@ function mountEpisode(story, c, pl, extra, opts = {}) {
   if (extra === "save" && saveBtn && !c.video) saveToDrive(story, saveBtn, ctl);
   $("delete")?.addEventListener("click", () => deleteStory(story));
   $("add-voice")?.addEventListener("click", (e) => addVoice(story, e.currentTarget, ctl));
+  $("quality")?.addEventListener("change", (e) => {
+    const q = Number(e.target.value) || "auto";
+    setQuality(q);
+    ctl.quality?.(q);
+    ctl.toast?.(`Video quality: ${qualityName(q)}`, 2500);
+  });
   $("autonext")?.addEventListener("change", (e) => {
     localStorage.setItem("kahanitv-autonext", e.target.checked ? "on" : "off");
   });
@@ -296,10 +306,7 @@ function mountEpisode(story, c, pl, extra, opts = {}) {
         await download(story, progress);
         // Carry on from the same second, now from the copy on the phone.
         const v = pl.querySelector("#video");
-        if (v && document.contains(v) && !v.src.includes("offline=1")) {
-          v.dataset.resumeAt = String(v.currentTime);
-          v.src = offlineSrc(story, c.video);
-        }
+        if (v && document.contains(v) && !v.src.includes("offline=1")) ctl.load?.(v.currentTime);
         ctl.toast?.(`Saved in <a href="#/downloads">Downloads</a> · plays without internet`, 4000);
       } catch (err) {
         if (err.name !== "AbortError") { label.textContent = "Download"; alert(err.message); }
@@ -426,13 +433,8 @@ function lockCard(e, c) {
   </div>`;
 }
 
-/** Fetches the first part of the next video so it starts at once (it also warms the server cache). */
-function loadStart(story) {
-  if (!story?.video_key) return;
-  if (navigator.connection?.saveData) return warmVideo(story);
-  fetch(videoUrl(story), { headers: { range: "bytes=0-1048575" }, credentials: "same-origin" })
-    .then((r) => r.arrayBuffer()).catch(() => {});
-}
+/** Brings the first seconds of the next episode, so it starts at once (it also readies the server). */
+const loadStart = (story) => { if (story?.video_key && !isDownloaded(story.id)) warmStream(story, true); };
 
 function episodeGrid(eps, currentId, isOwner, locked = () => false) {
   return `<div class="ep-grid">
@@ -816,10 +818,23 @@ function videoControls(story, pl) {
       saver.update(v.currentTime, v.duration, true);
       saver.stop();
       v.pause();
+      stream?.destroy();
       v.removeAttribute("src");
       v.load();
     },
+    /** Starts the film (or starts it again) at this second: the copy on the phone, or streamed (stream.js). */
+    load(at = 0) {
+      const p = story.progress;
+      if (at) v.dataset.resumeAt = String(at);
+      else if (p && p.position > 5 && p.position < (p.duration || 0) - 8) at = p.position;
+      stream?.destroy();
+      stream = null;
+      if (isDownloaded(story.id)) v.src = offlineSrc(story, videoUrl(story));
+      else stream = startStream(v, story, { at, onBreak: (why) => broke(why) });
+    },
+    quality: (q) => stream?.quality(q),
   };
+  let stream = null;
 
   waitSign(v, pl);
   let slow = 0;
@@ -828,25 +843,27 @@ function videoControls(story, pl) {
   // A video that breaks off goes on from the same second: once by itself, then with a button.
   const reload = () => {
     pl.querySelector(".pl-fail")?.remove();
-    v.dataset.resumeAt = String(v.currentTime || Number(v.dataset.resumeAt) || 0);
-    v.src = offlineSrc(story, videoUrl(story));
-    v.load();
+    ctl.load(v.currentTime || Number(v.dataset.resumeAt) || 0);
   };
-  v.addEventListener("error", async () => {
+  v.addEventListener("error", () => { if (!stream?.active && v.getAttribute("src")) broke(); }); // hls.js mends its own
+  // The server's word on this episode now: a film made again has another size, and so another address.
+  const askServer = () => api(`/api/stories/${story.id}`).then((now) => { Object.assign(story, { video_key: now.video_key, video_size: now.video_size }); return false; }, (err) => err.redirected);
+  const broke = async (why) => {
     if (gone) return;
     if (Date.now() - retriedAt > 20e3) {
       retriedAt = Date.now();
+      if (why === "changed" && ((await askServer()) || gone)) return;
       setTimeout(() => { if (!gone) reload(); }, 1200);
       return;
     }
     ctl.onState?.(false);
     // The server knows why: a pass that ended goes to the plans page, a deleted story says so.
-    const moved = await api(`/api/stories/${story.id}`).then(() => false, (err) => err.redirected);
+    const moved = await askServer();
     if (gone || moved || pl.querySelector(".pl-fail")) return;
     pl.insertAdjacentHTML("beforeend", `<div class="pl-end pl-fail"><h2>The video did not load</h2><p>Check the internet, then try again.</p>
       <div class="end-actions"><button class="btn btn-play" type="button">${ico("replay", 18)} Try again</button><a class="btn btn-glass" href="#/">More stories</a></div></div>`);
     pl.querySelector(".pl-fail button").addEventListener("click", reload);
-  });
+  };
 
   const paint = () => {
     const d = v.duration || 0;
@@ -926,6 +943,7 @@ function videoControls(story, pl) {
       else await v.requestPictureInPicture();
     } catch { /* not allowed here */ }
   });
+  ctl.load();
   return ctl;
 }
 

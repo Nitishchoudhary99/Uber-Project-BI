@@ -27,14 +27,6 @@ export function early(path) {
   setTimeout(() => { if (all[path] === p) delete all[path]; }, 30e3);
 }
 
-/** Readies the start of a video at the server (2 bytes on the phone), so Play does not wait for Google Drive. */
-const warmed = new Set();
-export function warmVideo(story) {
-  if (!story?.video_key || warmed.has(videoUrl(story)) || navigator.connection?.saveData) return;
-  warmed.add(videoUrl(story));
-  fetch(videoUrl(story), { headers: { range: "bytes=0-1" }, credentials: "same-origin" }).then((r) => r.arrayBuffer()).catch(() => {});
-}
-
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const mediaUrl = (key) => `/media/${key.split("/").map(encodeURIComponent).join("/")}`;
