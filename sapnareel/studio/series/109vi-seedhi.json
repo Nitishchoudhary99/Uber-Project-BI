@@ -568,11 +568,13 @@
    "scenes": [
     {
      "narration": "केसर दादी की झोंपड़ी में एक दीया जल रहा था। दीवारों पर पुरानी तस्वीरें, सूखे नींबू-मिर्च, और काली डोरी में बँधी एक टूटी पायल।",
-     "image_prompt": "Interior of a tiny mud hut at night, a single oil lamp, old faded photographs on the walls, dried lemon and chilli charms, a broken silver anklet hanging on a black thread",
+     "image_prompt": "Night inside a tiny old Rajasthani mud hut, pitch dark outside. The only light is one small clay oil lamp with a tiny flame on a stone ledge in front. On the cracked mud wall behind it, everything in sharp focus: a few old faded black and white photographs, a string with one dried lemon and green chillies, and beside it, hanging from a black thread, an old broken silver anklet with small bells. No electric light, no window, no person",
      "camera": "pan-right",
      "fx": [
       "flicker"
-     ]
+     ],
+     "image_prompt_first": "Interior of a tiny mud hut at night, a single oil lamp, old faded photographs on the walls, dried lemon and chilli charms, a broken silver anklet hanging on a black thread",
+     "refs": []
     },
     {
      "narration": "दादी बोली, 'अठारह सौ सत्तानवे। कालीसर का ठाकुर था जसवंत सिंह। और गाँव में एक लड़की थी, रुक्मणी। इतनी सुंदर कि चाँद भी उससे जलता था।'",
@@ -590,7 +592,7 @@
     },
     {
      "narration": "'रुक्मणी की शादी की रात, बावड़ी ने उसे निगल लिया। बस इतना जानती हूँ। बाक़ी कहानी... बावड़ी ख़ुद सुनाएगी।'",
-     "image_prompt": "Close-up of Dadi Kesar's wrinkled face, her cloudy eye glinting, the lamp flame reflected, whispering",
+     "image_prompt": "Night in a mud hut. Close portrait of old Dadi Kesar, white cotton veil over her grey hair, nose ring, deeply wrinkled face, one eye clouded white with age. She leans forward towards the viewer and whispers a warning, one finger raised to her lips. Warm lamp light falls on her face from below left, the lamp itself is outside the picture, darkness behind her. No flame in the picture. Exactly one person, sharp face",
      "camera": "zoom-in",
      "refs": [
       "kesar"
@@ -598,16 +600,19 @@
      "fx": [
       "flicker"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Close-up of Dadi Kesar's wrinkled face, her cloudy eye glinting, the lamp flame reflected, whispering"
     },
     {
      "narration": "उसने आरव की कलाई पर एक काली डोरी बाँधी। 'इसे मत खोलना। जब तक ये बँधी है, वो तुझे सीधा नहीं छू सकती।'",
-     "image_prompt": "Close-up of old wrinkled hands with silver bangles tying a black thread around a young man's wrist, oil lamp light",
+     "image_prompt": "Extreme close-up by warm lamp light: only the bare forearm and wrist of a young man, smooth young skin, lies across the picture on a dark woven blanket. A black sweatshirt sleeve is pushed up at the right edge, the hand is outside the picture beyond the left edge. Around the wrist a thin black cotton thread is wound twice and tied with one small tight knot, its two short ends stick out. No other person, no other hand, no jewellery. Sharp, dark background",
      "camera": "zoom-in",
      "fx": [
       "flicker"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Close-up of old wrinkled hands with silver bangles tying a black thread around a young man's wrist, oil lamp light",
+     "refs": []
     },
     {
      "narration": "रिया की नज़र दीवार पर टँगी एक फटी हुई, पीली पड़ चुकी फ़ोटो पर पड़ी। उसमें बावड़ी के पास एक जवान लड़का खड़ा था, सिर पर केसरिया साफ़ा। दादी ने फ़ौरन नज़र फेर ली।",
@@ -2402,12 +2407,14 @@
     },
     {
      "narration": "आरव ने अपनी मुट्ठी खोली। उसमें, काई के बीच, लाल धागे का एक पुराना कंगन था। मोहन का कंगन।",
-     "image_prompt": "Close-up of a wet hand slowly opening to reveal an old faded red thread bracelet tangled with algae, sunset light",
+     "image_prompt": "Close-up in cold morning light on wet old stone steps. A young man's closed fist has just opened: his flat palm seen from above, the fingers held close together, on the palm lies one small old bracelet of twisted red thread with a little green moss and drops of water. Black wet sweatshirt sleeve at the wrist. Nothing else, sharp and clear",
      "camera": "zoom-in",
      "fx": [
       "glow"
      ],
-     "motion": "The fingers slowly uncurl to reveal the bracelet"
+     "motion": "The fingers slowly uncurl to reveal the bracelet",
+     "image_prompt_first": "Close-up of a wet hand slowly opening to reveal an old faded red thread bracelet tangled with algae, sunset light",
+     "refs": []
     }
    ]
   },
