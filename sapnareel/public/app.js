@@ -10,7 +10,7 @@
 //   #/admin/quality[/<series>]  Quality Check: AI script review, sound & picture checks, fixes (quality.js)
 //   #/contact #/terms #/privacy #/refund #/delivery   policy pages (payment gateways need them)
 import { LOADING, state, api, app, esc, mediaUrl, thumbUrl, view, lastBoot, early, waitSign } from "/lib.js";
-import { startStream, warmStream } from "/stream.js";
+import { startStream, warmStream, whenAhead } from "/stream.js";
 import { groupSeries, savedList, fetchList, savePhoneProgress, fmtCount, setMark, GENRES as MOODS } from "/series.js";
 import { policyView, POLICY_LINKS } from "/policies.js";
 import { startOneTap } from "/onetap.js";
@@ -546,7 +546,9 @@ async function reelsView(startId) {
     active = reel;
     reel.classList.add("live");
     load(reel);
-    load(reel.nextElementSibling); // the next one starts loading early, so swiping is instant
+    // The next one starts loading as soon as this one has enough ahead, so swiping is instant and nothing stops.
+    if (videoOf(reel)) whenAhead(videoOf(reel), 12, () => { if (reel === active) load(reel.nextElementSibling); });
+    else load(reel.nextElementSibling);
     // Far-away reels stop downloading, so the one on screen gets all the bandwidth.
     for (const r of reels) {
       if (r === reel || r === reel.nextElementSibling || r === reel.previousElementSibling) continue;

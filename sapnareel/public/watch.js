@@ -5,7 +5,7 @@
 //   - picks up where you left off · Download keeps an episode inside the app for offline watching
 //   - episodes sheet, like, My List, share; the owner makes the next episode ("Aage kya hua?") right here
 import { LOADING, state, api, app, esc, mediaUrl, videoUrl, thumbUrl, view, waitSign } from "/lib.js";
-import { startStream, warmStream, streamLib, QUALITIES, getQuality, setQuality, qualityName } from "/stream.js";
+import { startStream, warmStream, whenAhead, QUALITIES, getQuality, setQuality, qualityName } from "/stream.js";
 import { Player, exportStory, saveVideoToDrive } from "/player.js";
 import { generate } from "/make.js";
 import { narrateStory } from "/voice.js";
@@ -394,9 +394,9 @@ function feedView(first, c0, extra) {
     slide.classList.add("live");
     const nextSlide = slides[i + 1];
     mounted = { slide, pl, ep: mountEpisode(story, c, pl, i === start ? extra : "", { goNext: nextSlide ? () => goTo(nextSlide) : null, onPick: pick }) };
-    // The next episode gets ready while this one plays, so the swipe is instant.
+    // The next episode gets ready once this one has enough ahead, so the swipe is instant and nothing stops.
     const n = eps[i + 1];
-    if (n && !c0.locked(n)) getEp(n.id).then(loadStart);
+    if (n && !c0.locked(n)) getEp(n.id).then((next) => (pl.querySelector("video") ? whenAhead(pl.querySelector("video"), 20, () => loadStart(next)) : loadStart(next)));
   };
   const io = new IntersectionObserver((entries) => {
     for (const en of entries) if (en.isIntersecting && en.intersectionRatio >= 0.6) activate(en.target);
