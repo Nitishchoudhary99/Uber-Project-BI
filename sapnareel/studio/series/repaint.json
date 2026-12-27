@@ -7,7 +7,7 @@
    ]
   },
   "10.3": {
-   "prompt": "Bright morning in the lobby of a radio station, sunlight through big windows, polished stone floor. Exactly one person: Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree with a white cotton blouse, stands frozen with shock, wide eyes, one hand over her mouth, the other hand open and empty. At her feet an Indian three-tier steel tiffin carrier has fallen open on its side, thin yellow cooked lentil soup runs out of it over the floor in a big flat puddle",
+   "prompt": "Bright morning in the lobby of a radio station, sunlight through big windows, polished stone floor. Exactly one person: Sudha, 58, grey hair in a bun, one pair of glasses on her nose, nothing hangs on her chest, plain cream cotton saree with a white cotton blouse, stands frozen with shock, wide eyes, one hand over her mouth, the other hand open and empty. At her feet an Indian three-tier steel tiffin carrier has fallen open on its side, thin yellow cooked lentil soup runs out of it over the floor in a big flat puddle",
    "refs": [
     "maa"
    ]
@@ -19,24 +19,10 @@
     "rai"
    ]
   },
-  "12.3": {
-   "prompt": "Night in the living room of an old farmhouse in the countryside, candles, heavy dark curtains are drawn over the window. Exactly two women who are twins. In front Meera, long straight hair, red lipstick, no bindi, black leather jacket over a maroon top, sits relaxed on an old sofa with a glass of red wine and turns her head to the door. Behind her Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta with a dupatta, stands in the half-open door, shocked",
-   "refs": [
-    "meera",
-    "naina"
-   ]
-  },
-  "12.5": {
-   "prompt": "Night in the living room of an old farmhouse, candle light, a dark wall with heavy closed curtains behind them. Exactly two women who are twins stand face to face, seen from the side, waist-up. On the left Meera, long straight hair, red lipstick, no bindi, black leather jacket over a maroon top, bitter and hurt, tears of anger in her eyes. On the right Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta with a dupatta, stunned",
-   "refs": [
-    "meera",
-    "naina"
-   ]
-  },
   "13.2": {
-   "prompt": "Night in a small Indian kitchen, warm lamp. Exactly two women at a wooden table. On the left a young woman, 29, long completely straight hair, red lipstick, no bindi, mustard yellow embroidered kurta with a yellow dupatta, lets a spoon of white sugar fall into her tea cup and smiles carelessly. On the right Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree with a short-sleeved white cotton blouse, bare forearms, holds a steel tea pot, has stopped moving and stares at the sugar spoon, suspicious",
+   "prompt": "Night in a small Indian kitchen, warm lamp. Exactly two women at a wooden table. On the left a young woman, 29, long completely straight black hair, red lipstick, no bindi, mustard yellow embroidered kurta with a yellow dupatta, lets a spoon of white sugar fall into her tea cup and smiles carelessly. On the right Sudha, an old woman of 58, grey hair in a bun, glasses, wrapped in a plain cream white cotton saree, under it a cream white blouse with short sleeves, bare lower arms, no jacket, nothing yellow; she holds a steel tea pot, has stopped moving and stares at the sugar spoon, suspicious",
    "refs": [
-    "meera",
+    "naina",
     "maa"
    ]
   },
@@ -47,25 +33,7 @@
    ]
   },
   "14.6": {
-   "prompt": "Night in a bare brick cellar, one weak bulb. Exactly one person: Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta, sits on the floor, waist-up. Thick brown rope is wound many times around both her wrists and ties them together. She holds one short curved splinter of red glass between two fingers and saws with it at the rope, which already frays. Teeth clenched, sweat on her face. Small red glass splinters lie on the floor",
-   "refs": [
-    "naina"
-   ]
-  },
-  "15.1": {
-   "prompt": "Warm lamp light in an old living room in the evening. Close to the viewer a woman's hand in a mustard yellow embroidered sleeve holds one large sheet of blank white paper upright, facing the viewer; the paper is completely empty and fills the lower half of the picture. Behind the paper, at a wooden table, sits Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck, a pen in his hand, and looks up with a quiet knowing smile. Everything is sharp",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "15.4": {
-   "prompt": "Night, a dark hall of an old house, the lights are off, only yellow street light falls in through the wide open front door. In front on the stone floor lies a broken white tea cup in many pieces in a puddle of spilled tea. In the open doorway stands Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck, one hand on the door frame, frozen with fear, and stares down at the pieces. Exactly one person",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "17.3": {
-   "prompt": "Night of the big full moon festival in Lucknow, clear sky, no rain, one huge bright moon. A long old stone bridge with many arches over a wide river, strings of golden lights along it, crowded with happy families. A lit ferris wheel on the river bank. Hundreds of small floating clay lamps glow on the dark water in front. Wide view from the river bank, a child in front holds a small clay lamp",
+   "prompt": "Close-up at night in a dark brick cellar, light of one weak bulb. The two hands of a woman in mustard yellow embroidered sleeves; thick brown rope is wound many times around both wrists and ties them tightly together, wrist on wrist. Between thumb and forefinger of the right hand she holds one small curved piece of a broken red glass bangle and rubs its edge over the rope; the rope is half cut and its fibres stand out. Small scratches on her fingers. Only two hands, no face, everything is sharp",
    "refs": []
   },
   "18.1": {
@@ -137,9 +105,9 @@
  },
  "upar-wala-kamra": {
   "9.4": {
-   "prompt": "Overcast afternoon. A child's crayon drawing is taped to the inside of a small window of a poor hill hut: a red house, in its upper window a woman with one long braid. Meera, 34, one long dark braid, maroon shawl over a cream kurta, stands close in front of the window, seen from the side, her fingertips touch the glass next to the drawing, her eyes are wet, she has stopped breathing. Quiet shock, mouth closed. Exactly one person, exactly one drawing",
+   "prompt": "A warm memory from a year ago, soft golden afternoon light in an attic room with a wooden swing in the background. Exactly one child: Pihu, 8, Indian girl, two short braids with red ribbons, yellow woollen cardigan, lies on her stomach on the wooden floor and draws with a crayon, a happy little smile. In front of her, turned to the viewer, lies one sheet of paper with her crayon drawing: a red house, and in its upper window a woman with one long braid. A few crayons lie around it",
    "refs": [
-    "meera"
+    "pihu"
    ]
   },
   "9.5": {

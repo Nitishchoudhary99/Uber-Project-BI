@@ -941,13 +941,14 @@
     },
     {
      "narration": "अंदर एक कमरे से धीमा संगीत आ रहा था। नैना ने धीरे से दरवाज़ा धकेला। सोफ़े पर, लेदर जैकेट में, हाथ में वाइन का गिलास लिए, आराम से बैठी थी, मीरा।",
-     "image_prompt": "a woman in a leather jacket lounging on a sofa with wine, a shocked lookalike woman in the doorway",
+     "image_prompt": "Night in the living room of an old farmhouse in the countryside, candles, heavy dark curtains are drawn over the window. Exactly two women who are twins. In front Meera, long straight hair, red lipstick, no bindi, black leather jacket over a maroon top, sits relaxed on an old sofa with a glass of red wine and turns her head to the door. Behind her Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta with a dupatta, stands in the half-open door, shocked",
      "camera": "push-in",
      "refs": [
       "meera",
       "naina"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman in a leather jacket lounging on a sofa with wine, a shocked lookalike woman in the doorway"
     },
     {
      "narration": "'मीरा? तू ठीक है? वो फ़ोन, वो चीख़?' मीरा ने गिलास घुमाया। 'नाटक था, दीदी। तुझे यहाँ तक लाने के लिए। और तू आ गई। हमेशा की तरह, अच्छी बहन।'",
@@ -961,13 +962,14 @@
     },
     {
      "narration": "'बचपन से सब तुझे प्यार करते थे। अच्छी नैना, समझदार नैना, सुंदर नैना। और मैं? घर की ग़लती। आज वो ग़लती, अपना हिसाब लेगी।'",
-     "image_prompt": "a bitter woman standing face to face with her identical twin, mirror behind them reflecting both",
+     "image_prompt": "Night in the living room of an old farmhouse, candle light, a dark wall with heavy closed curtains behind them. Exactly two women who are twins stand face to face, seen from the side, waist-up. On the left Meera, long straight hair, red lipstick, no bindi, black leather jacket over a maroon top, bitter and hurt, tears of anger in her eyes. On the right Naina, long wavy hair, small black bindi, mustard yellow embroidered kurta with a dupatta, stunned",
      "camera": "push-in",
      "refs": [
       "meera",
       "naina"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a bitter woman standing face to face with her identical twin, mirror behind them reflecting both"
     },
     {
      "narration": "पीछे से किसी ने नैना के मुँह पर गीला रुमाल दबा दिया। मीठी, तीखी गंध। कमरा घूमने लगा। मीरा का चेहरा दो हुआ, फिर चार, फिर धुँधला।",
@@ -1153,10 +1155,9 @@
    "scenes": [
     {
      "narration": "ईशान ने दस्तख़त किए। लंबा, घुमावदार। 'नैना' ने कागज़ उठाया, मुस्कुराई, और निकल गई। उसने दस्तख़त ग़ौर से नहीं देखे। वहाँ ईशान का नाम नहीं था। लिखा था, 'चाँदनी'।",
-     "image_prompt": "Evening in a living room, warm lamp. Exactly two people. In front Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she walks away with the signed papers in her hand and smiles, pleased, without looking at them. Behind her at the table Ishaan sits with the pen in his hand and watches her go with a small knowing smile",
+     "image_prompt": "Warm lamp light in an old living room in the evening. Close to the viewer a woman's hand in a mustard yellow embroidered sleeve holds one large sheet of blank white paper upright, facing the viewer; the paper is completely empty and fills the lower half of the picture. Behind the paper, at a wooden table, sits Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck, a pen in his hand, and looks up with a quiet knowing smile. Everything is sharp. Handwritten in Hindi: \"रेडियो चाँदनी स्टेशन के सारे अधिकार राय ग्रुप को दिए जाते हैं। दस्तख़त: चाँदनी\"",
      "camera": "push-in",
      "refs": [
-      "meera",
       "ishaan"
      ],
      "image_prompt_first": "close-up of a signature on legal papers reading a different name, a woman's hand snatching them"
@@ -1185,12 +1186,13 @@
     },
     {
      "narration": "उस रात ईशान शो से लौटा। घर का दरवाज़ा खुला था। बत्ती बुझी। और फ़र्श पर माँ का चाय का कप, टूटा पड़ा था।",
-     "image_prompt": "an open front door at night, a broken teacup on the floor, a man rushing in",
+     "image_prompt": "Night, a dark hall of an old house, the lights are off, only yellow street light falls in through the wide open front door. In front on the stone floor lies a broken white tea cup in many pieces in a puddle of spilled tea. In the open doorway stands Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, headphones around his neck, one hand on the door frame, frozen with fear, and stares down at the pieces. Exactly one person",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "an open front door at night, a broken teacup on the floor, a man rushing in"
     },
     {
      "narration": "माँ कहीं नहीं थीं। सिर्फ़ ड्रॉइंग रूम में पुराना रेडियो बज रहा था, जिसे कोई चालू करके गया था। उसमें से एक जानी-पहचानी, ठंडी आवाज़ आई।",
@@ -1317,10 +1319,11 @@
     },
     {
      "narration": "शरद पूर्णिमा की रात। गोमती पुल पर हज़ारों लोग। नदी में तैरते दीये, झूले, कुल्फ़ी वाले, बच्चों की खिलखिलाहट। और ऊपर, आसमान का सबसे बड़ा, सबसे सुंदर चाँद।",
-     "image_prompt": "the Gomti bridge crowded with thousands of people at a full moon festival, oil lamps on the river",
+     "image_prompt": "Night of the big full moon festival in Lucknow, clear sky, no rain, one huge bright moon. A long old stone bridge with many arches over a wide river, strings of golden lights along it, crowded with happy families. A lit ferris wheel on the river bank. Hundreds of small floating clay lamps glow on the dark water in front. Wide view from the river bank, a child in front holds a small clay lamp",
      "camera": "drone-in",
      "refs": [],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the Gomti bridge crowded with thousands of people at a full moon festival, oil lamps on the river"
     },
     {
      "narration": "स्टेशन में राय ने ख़ुद ईशान के लिए माइक ठीक किया। और बगल की कुर्सी पर माँ को बिठाया, मुँह पर टेप। 'बेटा, बस वही बोलना, जो कहा है।'",
