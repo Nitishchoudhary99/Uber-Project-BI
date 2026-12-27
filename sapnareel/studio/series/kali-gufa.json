@@ -106,7 +106,7 @@
     },
     {
      "narration": "गौरी ने कुछ नहीं कहा। उसे याद था, इसी जंगल में उसका छोटा भाई छोटू आख़िरी बार दिखा था। और उसी रात माँ भी कभी नहीं लौटी।",
-     "image_prompt": "Close-up of the young woman's tearful eyes, in her memory a small boy in a red sweater running into a foggy forest. The woman should have no black marks on her face and should look like the reference photo of Gauri.",
+     "image_prompt": "Late afternoon at the edge of a foggy deodar forest. In front, large and sharp, Gauri, 27, small nose stud, long black plait, maroon woollen kurta, grey shawl, stands turned to the forest and looks back over her shoulder, eyes full of tears. Behind her, small between the tree trunks in the white fog, a little boy of 6 in a red sweater runs away into the forest, seen from behind. Exactly these two people",
      "camera": "push-in",
      "refs": [
       "gauri"
@@ -116,11 +116,11 @@
     },
     {
      "narration": "स्कूल के पहले दिन, सबसे पीछे बैठी सात साल की मुन्नी ने उसका शॉल खींचा। 'दीदी, रात को जंगल से कोई लोरी गाता है। अम्मा कहती हैं, वो डायन है।'",
-     "image_prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a simple village classroom with wooden benches, a blackboard and a sunny window. In front Munni, 7, in her oversized green sweater pulls at the grey shawl of Gauri and looks up at her, whispering, frightened. Gauri bends down to her and listens. Three other village children sit on benches in the background",
+     "image_prompt": "Bright sunny morning in a simple village classroom, the white walls full of daylight, two big windows with blue sky and green hills behind. In front little Munni, 7, messy hair with a red ribbon, oversized green sweater, stands beside her bench, pulls at the grey shawl of her teacher and whispers, frightened. The teacher Gauri, 27, black plait, small nose stud, maroon kurta, grey shawl, bends down to her and listens. Three village children on benches behind them. An empty clean blackboard, no writing",
      "camera": "pan-right",
      "refs": [
-      "munni",
-      "gauri"
+      "gauri",
+      "munni"
      ],
      "who": "munni",
      "image_prompt_first": "a tiny Pahadi girl in a green sweater tugging a teacher's shawl in a simple wooden village classroom, chalkboard, cold afternoon light"
@@ -159,7 +159,7 @@
    "scenes": [
     {
      "narration": "सुबह गौरी ने खुद को समझाया, ये सपना था। पर खिड़की के नीचे गीली मिट्टी में छोटे पैरों के निशान थे, जो सीधे जंगल की ओर जाते थे।",
-     "image_prompt": "Bright soft morning daylight, pale white overcast sky, no moon, no lamp lit, clear natural colours. Outside a stone house in a misty mountain village just after sunrise, dew on the grass. Exactly one person. Gauri kneels on the wet brown earth under her wooden window and looks down at a line of small bare footprints in the mud, which lead away towards the deodar forest. Her face clear and sharp, worried",
+     "image_prompt": "Bright daylight, eight o'clock in the morning, white sky, light mist, green grass. A stone house with a wooden window. Under the window on the light brown wet earth a clear line of small bare child's footprints leads away to the deodar trees in the background. Exactly one person: Gauri, 27, black plait, small nose stud, maroon kurta, grey shawl, crouches beside the first footprint, touches it with one finger and looks along the line towards the forest, worried. Her face is well lit",
      "camera": "tilt-up",
      "refs": [
       "gauri"
@@ -171,7 +171,7 @@
     },
     {
      "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
-     "image_prompt": "Bright morning daylight, blue sky with light clouds, no moon, no lamp lit, clear natural colours. Inside a village school office, an old open wooden cupboard full of dusty files, sunbeams with dust. Exactly one person: Gauri stands at the cupboard and holds a very old thick register open with both hands, her finger on one line, shocked",
+     "image_prompt": "Bright morning sunlight in a village school office, an open wooden cupboard full of old files. Exactly one person, seen from the front down to the waist: Gauri, 27, young, black plait over her shoulder, small nose stud, maroon kurta, grey shawl, holds one thick old register open on her arm, one finger on the page, eyes wide, shocked. We see only the brown cover of the register, not its pages",
      "camera": "push-in",
      "refs": [
       "gauri"
