@@ -1,0 +1,2157 @@
+{
+ "series": "दोबारा गिनो",
+ "description": "ग्यारह घर, और हर घर कहता है कि वही एक बच्ची उनकी बेटी है। गणित की टीचर रेवा सबको गिनने निकली है। पर उसकी गिनती में हर बार एक ज़्यादा निकलता है। काल्पनिक कहानी।",
+ "about": "An original KahaniTV Studio psychological horror thriller: a maths teacher counting the people of an old Nagpur tenement finds that eleven families all claim the same nine-year-old girl as their own daughter, that one real person is missing from every home, and that nobody remembers them, herself included. Fiction. 20 episodes of about 2 minutes, a longer finale.",
+ "lang": "hi",
+ "voice": "ai-female",
+ "voice_speed": 0.92,
+ "pause": 1.7,
+ "recap": true,
+ "format": "vertical",
+ "style": "cinematic photoreal Indian psychological horror film, 35mm, old Nagpur tenement, dim tungsten bulbs, deep teal shadows, quiet dread, film grain",
+ "grade": "eq=saturation=0.9,colorbalance=rs=-0.02:bs=0.04",
+ "gemini_voice": "Aoede",
+ "gemini_style": "Narrate in Hindi in a hushed, intimate voice, as if the listener is the only other person in a dark room, with long pauses",
+ "cast": {
+  "reva": {
+   "look": "Reva, 35, Indian woman, school maths teacher, sharp tired eyes, thin steel-rimmed glasses, hair in a loose low braid, small maroon bindi, plain dusty blue cotton saree, cloth bag on her shoulder",
+   "voice": "hf_alpha",
+   "voice_speed": 0.95,
+   "pitch": 1.0,
+   "gemini_voice": "Kore",
+   "gemini_style": "Speak in Hindi as a precise, tired woman who is trying not to be afraid"
+  },
+  "aniket": {
+   "look": "Aniket, 38, Indian man, soft round kind face, clean-shaven, neatly side-parted hair, cream shirt buttoned to the top, brown sleeveless sweater, a red ink stain on his right index finger",
+   "voice": "hm_psi",
+   "voice_speed": 0.9,
+   "pitch": 0.98,
+   "gemini_voice": "Orus",
+   "gemini_style": "Speak in Hindi very softly and kindly, like a man who is afraid of losing everything"
+  },
+  "ginni": {
+   "look": "Ginni, 9, small thin Indian girl, big eyes, one chipped front tooth, short hair with a crooked yellow clip, faded yellow frock with a torn pocket, a short chewed pencil on a string around her neck",
+   "voice": "hf_beta",
+   "voice_speed": 0.98,
+   "pitch": 1.2,
+   "gemini_voice": "Leda",
+   "gemini_style": "Speak in Hindi as a small, careful, hungry child"
+  },
+  "vinay": {
+   "look": "Vinay, 38, thin Indian man, gentle hollow eyes, short beard, blue checked shirt with rolled sleeves, an old steel wrist watch",
+   "voice": "hm_omega",
+   "voice_speed": 0.9,
+   "pitch": 1.0,
+   "gemini_voice": "Charon",
+   "gemini_style": "Speak in Hindi in a tender, almost voiceless whisper"
+  },
+  "chirag": {
+   "look": "Chirag, 23, Indian man, curly hair, wide grin, thin moustache, green hoodie, backpack",
+   "voice": "hm_psi",
+   "voice_speed": 1.04,
+   "pitch": 1.06,
+   "gemini_voice": "Puck",
+   "gemini_style": "Speak in Hindi as a cheerful, always hungry young man"
+  },
+  "aaji": {
+   "look": "Kamala Aaji, 82, tiny Indian grandmother, silver hair in a small bun, deeply lined smiling face, white cotton saree with a thin green border, glass bangles",
+   "voice": "hf_beta",
+   "voice_speed": 0.86,
+   "pitch": 0.9,
+   "gemini_voice": "Sulafat",
+   "gemini_style": "Speak in Hindi as a very old, playful, loving grandmother"
+  },
+  "aajoba": {
+   "look": "Aajoba, 85, thin old Indian man, white moustache, white cotton cap, white kurta and dhoti, a folded newspaper in his hand"
+  },
+  "joshi": {
+   "look": "Mr Joshi, 45, Indian man, thick moustache, slight belly, white vest under an open checked shirt, grey pyjama",
+   "voice": "hm_omega",
+   "voice_speed": 0.98,
+   "pitch": 1.0,
+   "gemini_voice": "Algenib",
+   "gemini_style": "Speak in Hindi as an ordinary, friendly family man"
+  },
+  "dadaji": {
+   "look": "Dadaji, 75, frail old Indian man, white stubble, dry lips, brown shawl over a white kurta"
+  },
+  "ganak": {
+   "look": "the Counter, a very tall thin man in a long worn khaki greatcoat of the 1930s, an old pith helmet pulled low, his face completely lost in black shadow, an old brass lantern in his hand, a huge ledger wrapped in red cloth under his arm",
+   "voice": "hm_omega",
+   "voice_speed": 0.82,
+   "pitch": 0.82,
+   "gemini_voice": "Algenib",
+   "gemini_style": "Speak in Hindi very politely, slowly and tiredly, like a clerk who has not slept for a hundred years"
+  },
+  "lali": {
+   "look": "Lali, 7, small pale Indian girl of 1931, long old white cotton frock, bare feet, two thin braids tied with white ribbons, quiet dark eyes, one thin silver anklet",
+   "voice": "hf_beta",
+   "voice_speed": 0.9,
+   "pitch": 1.16,
+   "gemini_voice": "Leda",
+   "gemini_style": "Speak in Hindi as a very quiet, patient little girl"
+  }
+ },
+ "poster": {
+  "image_prompt": "a woman in a dusty blue saree and thin steel-rimmed glasses points one finger straight at us as if she is counting, lit from below by an old brass lantern, behind her a long dark tenement corridor where silent people stand in the corners, one small girl in a yellow frock sits alone on the stairs, chilling and sad",
+  "refs": [
+   "reva",
+   "ginni"
+  ],
+  "tagline": "इस घर में कितने लोग हैं? ... दोबारा गिनो।",
+  "color": "&H0030A0FF"
+ },
+ "parler_desc": "Divya speaks slowly in a hushed, intimate, suspenseful voice, like telling a secret to one person in a dark room, with long natural pauses, tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
+ "episodes": [
+  {
+   "title": "दोबारा गिनो — दोबारा गिनो",
+   "mood": "mystery",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "एक काम कीजिए। इस कहानी में जितने लोग मिलें, गिनते जाइए। आख़िर में मैं पूछूँगी। और हाँ... ज़्यादातर लोग ग़लत गिनते हैं।",
+     "image_prompt": "Looking straight down the square stairwell of an old four-storey Indian tenement at night, worn stone steps winding down into darkness, one weak yellow bulb, far below exactly one tiny woman in a dusty blue saree climbing. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "नागपुर की पटवर्धन चाल। चार मंज़िलें, बारह घर। गणित की टीचर रेवा इस बार यहाँ जनगणना कर रही थी। वो सब कुछ गिनती थी। सीढ़ियाँ, खिड़कियाँ, अपनी साँसें भी।",
+     "image_prompt": "Late afternoon in the courtyard of an old four-storey tenement with wooden balconies and drying laundry. Exactly one woman, Reva, stands in the courtyard with a register pressed to her chest, looking up and counting the windows with one raised finger. No sign and no letters anywhere",
+     "camera": "tilt-up",
+     "refs": [
+      "reva"
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "पहला घर, जोशी परिवार। 'मैं, मेरी पत्नी, बेटा, और बेटी गिन्नी। नौ साल की है, बाहर खेल रही है।' रेवा ने लिखा, चार।",
+     "image_prompt": "A cramped, lived-in living room with green walls. On a wooden bench sit exactly three people: Mr Joshi, his wife in an orange saree and their teenage son. Reva sits opposite and writes in her register. In the corner an old empty wooden rocking chair Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still in the dark kitchen doorway. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "joshi",
+      "reva",
+      "lali"
+     ],
+     "who": "joshi",
+     "hidden": "lali"
+    },
+    {
+     "narration": "आदत से उसने कमरे में बैठे लोगों को उँगली से गिना। तीन होने चाहिए थे। एक... दो... तीन... चार।",
+     "image_prompt": "Close view of Reva in a dim living room, one finger raised and pointing past us as she counts, her lips slightly open, the moment when her eyes stop behind the steel-rimmed glasses. Exactly one person in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पेन रुक गया। उसने दोबारा गिना। एक, दो, तीन। बस तीन। कोने में एक ख़ाली कुर्सी धीरे-धीरे हिल रही थी।",
+     "image_prompt": "The dark corner of an old living room, exactly one empty wooden rocking chair tilted back in the middle of a swing, a folded brown shawl over its arm, dust in one beam of light, nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "बाहर सीढ़ियों पर एक दुबली-सी बच्ची बैठी थी। गले में धागे से बँधी पेंसिल। 'आंटी, आप सबको गिनती हैं? मुझे भी गिनेंगी?'",
+     "image_prompt": "A stone staircase in an old tenement, soft evening light. Exactly one child: Ginni sits alone on a step, knees together, a short chewed pencil on a string around her neck, and looks up with big hopeful eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni"
+     ],
+     "who": "ginni",
+     "mood": "dukh"
+    },
+    {
+     "narration": "रेवा मुस्कुराई। 'तुम किस घर की हो?' बच्ची ने उसे बहुत देर तक देखा। जैसे कोई जवाब याद दिला रही हो। फिर बोली, 'पता नहीं, आंटी।'",
+     "image_prompt": "A stone staircase in an old tenement, evening light. Exactly two people: Reva bends down with a friendly smile, the register under her arm, in front of her little Ginni on the step looks up into her face without smiling, longing in her eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni"
+     ],
+     "who": [
+      "reva",
+      "ginni"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "दूसरा घर। दरवाज़ा एक औरत ने खोला, आटे से सने हाथ। 'दो बेटे हैं, और एक बेटी। गिन्नी। नौ साल की। अभी बाहर खेल रही है।' रेवा का पेन फिर रुक गया।",
+     "image_prompt": "At an open wooden door in a dim tenement corridor. Exactly two people: a cheerful woman of 40 in a purple saree with flour on both hands stands in the doorway, facing her Reva has stopped writing, her pen above the register, her face pale. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — ग्यारह माँएँ",
+   "mood": "mystery",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "'मेरी गिन्नी को बुख़ार आया था, तो सारी रात गोद में लेकर बैठी रही।' चौथे घर की माँ बता रही थी। ठीक यही रात, दूसरे घर की माँ भी बता चुकी थी।",
+     "image_prompt": "A small room with a ceiling fan and a steel cupboard. Exactly two people: a mother of 38 in a red cotton saree holds her empty arms as if she rocks a child and smiles lovingly, opposite her Reva listens, disturbed, the register on her knees. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "साथ में चिराग था। तेईस साल, पहली सरकारी ड्यूटी, और हर वक़्त भूखा। 'मैडम, या तो इस चाल में एक ही नाम का फ़ैशन है... या फिर टिफ़िन खोलिए। भूखे पेट मुझसे डरा नहीं जाता।'",
+     "image_prompt": "On the stone steps of an old tenement at noon. Exactly two people: Chirag, grinning, reaches for an open steel tiffin box with a paratha, beside him Reva shakes her head and smiles for the first time, the register on her lap. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag",
+      "reva"
+     ],
+     "who": "chirag",
+     "mood": "khushi"
+    },
+    {
+     "narration": "हर घर में दरवाज़े की चौखट पर पेंसिल का एक निशान था। 'ये हमारी गिन्नी की लंबाई है।' रेवा ने फ़ीते से नापा। हर घर में वही ऊँचाई। एक सौ बाईस सेंटीमीटर।",
+     "image_prompt": "Extreme close view of a worn blue wooden door frame, one single short horizontal pencil line on the old paint, a woman's hand holds a yellow tailor's measuring tape against it, no letters and no words anywhere. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "ग्यारह घर। ग्यारह माँएँ। सबको उसका पहला दाँत याद था। और ऐप पर ग्यारहवीं बार लाल बत्ती जली। 'ये बच्ची पहले ही गिनी जा चुकी है।'",
+     "image_prompt": "A long dim tenement corridor with many open doors. In every doorway stands one mother in a different coloured saree, all of them smile the same loving smile toward us. In front, seen from behind, Reva holds a phone that glows red Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still at the far end of the corridor. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ],
+     "hidden": "lali"
+    },
+    {
+     "narration": "रेवा ख़ुद इसी चाल में रहती थी। बारहवाँ घर, सबसे ऊपर। चिराग पानी पीने आया, तो दीवार पर शादी की तस्वीर देखकर बोला, 'मैडम, सर पहले कितने अलग दिखते थे!' रेवा हँस दी। 'शादी में सब अलग दिखते हैं।'",
+     "image_prompt": "A modest tidy living room in the evening. Exactly two people: Chirag with a glass of water in his hand looks with raised eyebrows at a framed photograph on the wall that we see only from the side, Reva behind him laughs and unties her sandals. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag",
+      "reva"
+     ],
+     "who": [
+      "chirag",
+      "reva"
+     ]
+    },
+    {
+     "narration": "उसके पति अनिकेत ने चाय बढ़ाई। अदरक वाली, रोज़ ठीक पाँच बजे। वो जनगणना दफ़्तर के रिकॉर्ड रूम में था। उँगली पर लाल स्याही का दाग, जो कभी नहीं छूटता था। 'बस ये बीस दिन निकल जाएँ, रेवा। फिर सब ठीक हो जाएगा।'",
+     "image_prompt": "Close view across a kitchen table in warm evening light. Aniket holds out a steaming cup of tea with both hands and a gentle smile, on his right index finger a clear red ink stain. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "रात को रेवा ने मेज़ पर तीन थालियाँ लगाईं। फिर एक वापस रख दी। रोज़ यही होता था। घर में दो ही लोग थे। बच्चा उन्हें कभी हुआ नहीं। फिर भी हाथ हर बार तीन गिनते थे।",
+     "image_prompt": "Night in a small dining corner under one yellow bulb. Exactly three empty steel plates on a wooden table, Reva holds the third plate at its rim, about to lift it away, and looks at it puzzled. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "सोने से पहले उसने पिछले साल का अपना रजिस्टर खोला। मकानों की गिनती, उसी की लिखावट में। घर नंबर बारह। उसका अपना घर। कुल सदस्य... तीन।",
+     "image_prompt": "Night, a bedside lamp. Reva sits on the edge of the bed with an old open register on her knees, one finger resting on the lowest line, her eyes wide behind the glasses. The pages are seen at a flat angle and no writing can be read. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — काग़ज़ नहीं भूलता",
+   "mood": "mystery",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "'तीन कैसे?' रेवा ने सारी रात वही पन्ना देखा। लिखावट उसकी थी। स्याही उसकी थी। बस वो तीसरा इंसान याद नहीं था।",
+     "image_prompt": "Blue dawn light in a small bedroom. Exactly one woman awake: Reva sits against the wall on the floor with the old register open in her lap, she has not slept, a cold cup beside her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    },
+    {
+     "narration": "सुबह अनिकेत ने रजिस्टर देखा। एक पल चुप रहा। फिर हँसा। 'गणित की टीचर से भी ग़लती हो सकती है।' घर के बाक़ी काग़ज़ पूछे, तो बोला, 'दफ़्तर की अलमारी में हैं। सँभालकर रखे हैं।'",
+     "image_prompt": "Morning in a small kitchen. Exactly two people: Aniket closes an old register with one hand and smiles, but his eyes do not smile, Reva stands in front of him with crossed arms and watches his face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva"
+     ],
+     "who": "aniket",
+     "mood": "dar"
+    },
+    {
+     "narration": "पर उसी रजिस्टर में बाक़ी घरों के नाम भी थे। पिछले साल जोशी जी के घर चार लोग थे। पति, पत्नी, बेटा... और दादाजी। गिन्नी का नाम कहीं नहीं था।",
+     "image_prompt": "On the stairs of an old tenement, daylight. Exactly two people sit side by side: Reva and Chirag bend over two open registers and compare them, Chirag has stopped chewing, his finger on a line, both pale. The writing cannot be read. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "chirag"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'आपके पिताजी कहाँ हैं?' जोशी जी चौंके। 'पिताजी? वो तो मेरे बचपन में ही गुज़र गए।' उनके ठीक पीछे दीवार पर तस्वीर थी। जन्मदिन का केक, एक हँसता हुआ बूढ़ा, और उसके गले लगे ख़ुद जोशी जी।",
+     "image_prompt": "A living room with green walls. Mr Joshi stands and shakes his head, puzzled. On the wall right behind his shoulder hangs one framed photograph in which he himself, the same age as now, hugs a laughing old man with white stubble in front of a small birthday cake. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "joshi",
+      "dadaji"
+     ],
+     "who": "joshi",
+     "mood": "dar"
+    },
+    {
+     "narration": "'तस्वीर में ये कौन हैं?' जोशी जी मुड़े, और प्यार से मुस्कुराए। 'ये? ये तो हमारी गिन्नी है।' रेवा और चिराग ने एक-दूसरे को देखा। उन्हें तस्वीर में वही बूढ़ा दिख रहा था। घर वालों को... नहीं।",
+     "image_prompt": "A living room with green walls. Mr Joshi touches a framed photograph on the wall with a loving smile. In the photograph an old man with white stubble. Behind him exactly two more people, Reva and Chirag, stare at each other in shock Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still behind a half open door. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "joshi",
+      "reva",
+      "chirag",
+      "lali"
+     ],
+     "who": "joshi",
+     "mood": "dar",
+     "hidden": "lali"
+    },
+    {
+     "narration": "एक-एक घर मिलाया। हर घर से एक इंसान ग़ायब था। और उसकी जगह वही एक बच्ची। चिराग फुसफुसाया, 'मैडम... लोग भूल गए हैं। काग़ज़ नहीं भूला।'",
+     "image_prompt": "Evening in a tenement corridor, one bulb. Exactly two people: Chirag whispers close to Reva's ear, frightened, for once without a smile, Reva holds the closed register tight against her chest. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag",
+      "reva"
+     ],
+     "who": "chirag",
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "अगर हर घर से कोई गया है... तो मेरे घर से कौन गया? अपने घर के आगे उसने नाम नहीं लिखे थे। बस एक संख्या। तीन। अपने घर वालों के नाम भला कौन भूलता है?",
+     "image_prompt": "Night. Reva stands alone in the middle of her dark living room and turns to look at the empty chairs around the dining table, a single lamp behind her. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "रात दो बजे, अँधेरी रसोई में, उसने उँगली उठाई। 'एक।' वो ख़ुद। 'दो।' कमरे में सोया अनिकेत। तभी कोने में किसी ने साँस ली। '...तीन।'",
+     "image_prompt": "A dark kitchen at two in the morning, blue moonlight from a small window. Reva seen from the side, one trembling finger raised toward the darkest corner beside the gas stove, where only the faint outline of a thin standing man can be guessed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — कोने वाला आदमी",
+   "mood": "horror",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "कोने में एक आदमी खड़ा था। नीली चेक की कमीज़। धँसी हुई आँखें। वो रेवा को देख रहा था। और रो रहा था।",
+     "image_prompt": "A dark kitchen corner beside a gas stove at night, blue moonlight. Exactly one person: Vinay stands motionless with his back in the corner, arms hanging, and looks straight at us, his hollow eyes full of tears. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vinay"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "रेवा चीख़ी। बत्ती जली। कोना ख़ाली था। अनिकेत ने उसे बाँहों में भर लिया। 'कोई नहीं है वहाँ। तुम थक गई हो।' उसका अपना दिल रेवा से भी तेज़ धड़क रहा था।",
+     "image_prompt": "A small kitchen in harsh bulb light. Exactly two people: Aniket holds the shaking Reva in his arms, she hides her face, over her shoulder his frightened eyes look at the empty corner beside the stove. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva"
+     ],
+     "who": "aniket",
+     "mood": "dar"
+    },
+    {
+     "narration": "फिर रेवा की नज़र चूल्हे पर गई। गैस वो रोज़ रात खुली भूल जाती थी। और रोज़ सुबह बंद मिलती थी। वो आदमी ठीक वहीं खड़ा था। नॉब के बिलकुल पास।",
+     "image_prompt": "Extreme close view of an old two-burner gas stove on a stone kitchen counter at night, one black knob in sharp focus, the empty dark corner of the wall right beside it, nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "'तो वो सिर्फ़ गिनते वक़्त दिखा?' चिराग की आँखें चमकीं। 'मतलब उनकी याद मिटी है, मैडम। इंसान नहीं मिटा। वो यहीं हैं। अपने ही घर में, खड़े हुए।'",
+     "image_prompt": "Daylight on the tenement stairs. Exactly two people: Chirag, excited and scared, leans forward and talks with his hands, a half-eaten paratha forgotten in one of them, Reva listens with a pale face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag",
+      "reva"
+     ],
+     "who": "chirag",
+     "mood": "dar"
+    },
+    {
+     "narration": "जोशी जी के घर, रेवा ने फिर उँगली उठाई। बहुत धीरे। एक... दो... तीन... चार। हिलती कुर्सी पर दादाजी बैठे थे। सूखे होंठ हिल रहे थे। आवाज़ नहीं आती थी। पर शब्द पढ़ा जा सकता था। पानी।",
+     "image_prompt": "The dim corner of a living room with green walls. Exactly one person: Dadaji sits in an old wooden rocking chair, a little transparent, his dry lips form a word, his hand is slightly stretched out toward us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "dadaji"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "रेवा ने उस ख़ाली कुर्सी के पास पानी का गिलास रख दिया। जोशी जी देखते रहे। फिर धीरे से बोले, 'पता नहीं क्यों... मेरा भी रोज़ यही मन करता है।' उनकी आँख भर आई थी।",
+     "image_prompt": "A living room with green walls, soft light. A full steel glass of water stands on a stool beside an empty wooden rocking chair. Exactly two people: Reva straightens up from it, Mr Joshi stands behind her with wet eyes and does not know why. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "joshi",
+      "reva"
+     ],
+     "who": "joshi",
+     "mood": "dukh"
+    },
+    {
+     "narration": "तो उसकी रसोई में जो खड़ा है, वो किसका है? भूखा है? ग़ुस्से में है? 'मैडम', चिराग ने कहा, 'पता कीजिए वो कौन है। इससे पहले कि वो गैस खोल दे।'",
+     "image_prompt": "Dusk on a wooden balcony of an old tenement. Exactly two people in front: Chirag talks seriously, Reva grips the railing and looks up toward the dark windows of the top floor Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still on the balcony of the floor above. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag",
+      "reva",
+      "lali"
+     ],
+     "who": "chirag",
+     "mood": "dar",
+     "hidden": "lali"
+    },
+    {
+     "narration": "तभी तीसरे घर की चौखट से एक काँपती आवाज़ आई। कमला आजी। बयासी साल। 'ग्यारह खड़े हैं इस मकान में, बेटी। बारहवाँ तेरी रसोई में है। और तू... उसी से डरती है?'",
+     "image_prompt": "A dim corridor. In a doorway lit from behind stands exactly one person: tiny Kamala Aaji, one hand on the door frame, her head tilted, she looks straight at us with a knowing, pitying smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — कमला आजी",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "'धीरे बोलो। वो अख़बार पढ़ रहे हैं।' कमला आजी ने ख़ाली आरामकुर्सी की तरफ़ इशारा किया। कुर्सी पर एक चश्मा रखा था। रोज़ का साफ़ किया हुआ।",
+     "image_prompt": "A small sunlit room with old calendars without writing. Exactly one person: Kamala Aaji on a low stool holds a finger to her lips and points at an empty cane armchair, on its seat a pair of clean round spectacles and a folded newspaper. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "pyaar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "बहू ने धीरे से कहा, 'बुरा मत मानिए। आजी को भूलने की बीमारी है। आजोबा को गुज़रे तो बीस साल हो गए।'",
+     "image_prompt": "A narrow kitchen doorway. Exactly two people: a tired daughter-in-law of 45 in a green saree whispers with an apologetic face to Reva, who looks past her into the room. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ]
+    },
+    {
+     "narration": "रेवा का रजिस्टर कुछ और कहता था। वासुदेव, उम्र पचासी, पिछले साल इसी घर में। आजी अपना ख़ुद का नाम भूल जाती थीं। उनका... एक दिन भी नहीं भूलीं।",
+     "image_prompt": "Close view of Reva in a sunlit room, the open register in her hands, she lifts her eyes from the page toward someone, moved, understanding something. The writing cannot be read. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "आजी हँसीं। 'सब भूल गए, और बीमार मैं हूँ?' फिर उन्होंने पान के दो बीड़े बनाए। एक अपने लिए। एक कुर्सी के हत्थे पर रख दिया। 'साठ साल से यही करती हूँ।'",
+     "image_prompt": "Close view in soft window light. Kamala Aaji's wrinkled hands with glass bangles lay one small folded green betel leaf on the arm of an empty cane armchair, her smiling old face above it, a brass betel box in her lap. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "'आजी, वो बच्ची कौन है?' आजी का चेहरा बदल गया। 'चोर नहीं है वो। एक रात मेरे पैर पकड़कर रो रही थी। कह रही थी, दादी, मैंने तो बहुत छोटा-सा लिखा था।'",
+     "image_prompt": "Night, a small room with one oil lamp, remembered. Exactly two people: little Ginni kneels on the floor, holds the feet of the seated Kamala Aaji and cries, the old woman lays a hand on her hair. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni",
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "dukh"
+    },
+    {
+     "narration": "'क्या लिखा था? कहाँ?' आजी की आँखें छत की तरफ़ उठीं। 'लाल कपड़े वाली किताब में। उसमें नाम लिखो, तो पूरा घर अपना मान लेता है। और जिसका नाम कट जाए... उसे माँ भी भूल जाती है।'",
+     "image_prompt": "Kamala Aaji very close, seen slightly from above, the smile gone, her old eyes turned upward to the ceiling, lamplight on one side of her face, darkness on the other. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "dar"
+    },
+    {
+     "narration": "जाते-जाते आजी ने रेवा के पीछे देखा। ख़ाली दरवाज़े पर। और बड़े प्यार से बोलीं, 'तू आज भी भूखी है, लाली? आ, बैठ।' बहू ने आह भरी। 'देखा? ऐसे ही बोलती रहती हैं।'",
+     "image_prompt": "Kamala Aaji in her armchair room holds out one hand with a sweet smile toward an open door behind Reva, Reva turns her head to look over her shoulder. Exactly two people in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still just outside that open door, only the edge of her white frock and one bare foot visible. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji",
+      "reva",
+      "lali"
+     ],
+     "who": "aaji",
+     "mood": "pyaar",
+     "hidden": "lali"
+    },
+    {
+     "narration": "उस रात बिजली चली गई। रेवा ने खिड़की से नीचे देखा। गली के मोड़ पर एक लालटेन जल रही थी। कोई उसे थामे खड़ा था। और मकान की खिड़कियाँ... गिन रहा था।",
+     "image_prompt": "Seen from a high window at night into a narrow empty Indian lane during a power cut. At the corner stands exactly one very tall thin figure in a long khaki greatcoat and pith helmet, an old brass lantern in one hand, the other hand raised with one finger pointing up at the windows, the face lost in shadow. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — छत का संदूक",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
+   "scenes": [
+    {
+     "narration": "दीवार पर पेंसिल घिसने की आवाज़। ऊपर जाती हुई। रेवा नंगे पाँव उसके पीछे भागी। छत की तरफ़।",
+     "image_prompt": "Night, a dark tenement staircase seen from below. Reva barefoot, holding up her saree, runs up the stone steps, on the wall beside her one long thin fresh pencil line leads upward into the dark. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "पानी की टंकी के पीछे एक छोटी-सी कोठरी थी। फटा कंबल। और ग्यारह घरों की छोटी-छोटी चीज़ें। एक रिबन, एक चम्मच, एक टूटी गुड़िया। जैसे कोई यहाँ... घर बना रहा हो।",
+     "image_prompt": "Inside a tiny rooftop storeroom lit by a phone light. On the floor a torn grey blanket folded neatly like a bed, beside it small things in a careful row: a red ribbon, a steel spoon, a broken cloth doll, a marble, a cup. Behind them an old iron trunk. Nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "कोने में लोहे का संदूक था। अंदर, लाल कपड़े में लिपटी एक मोटी किताब। सौ साल पुराना जनगणना रजिस्टर। रेवा ने छुआ। वो गरम थी। जैसे अभी-अभी किसी की गोद से उठी हो।",
+     "image_prompt": "Close view into an open iron trunk. A thick old ledger half wrapped in faded red cloth, yellowed page edges, Reva's hand with thin glass bangles rests on it, a faint warm glow on her fingers. No letters can be seen. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "glow",
+      "dust"
+     ]
+    },
+    {
+     "narration": "'आंटी, उसे मत छुइए।' वही बच्ची अँधेरे में खड़ी थी। 'मैं हर बार सोचती हूँ, इस बार कोई नहीं जाएगा। मैं हर बार और छोटा लिखती हूँ।'",
+     "image_prompt": "The dark doorway of a rooftop storeroom at night, moonlit roof and water tank behind. Exactly one child: Ginni stands in the doorway, both hands around the pencil on her neck, frightened and ashamed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni"
+     ],
+     "who": "ginni",
+     "mood": "dukh"
+    },
+    {
+     "narration": "रेवा पीछे हटी। 'क्या है तू?' बच्ची का मुँह खुला, पर वो बात नहीं निकली। उसने बस इतना पूछा, 'आंटी... आज आपके घर दाल बनी है क्या?' और अँधेरे में चली गई।",
+     "image_prompt": "On a moonlit tenement roof between water tanks. Exactly two people in front: Reva steps back with a hand raised in fear, some steps away little Ginni looks at her, small and alone, her lips parted Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still behind the farthest water tank. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni",
+      "lali"
+     ],
+     "who": [
+      "reva",
+      "ginni"
+     ],
+     "mood": "dukh",
+     "hidden": "lali"
+    },
+    {
+     "narration": "नीचे आकर रेवा ने अनिकेत को सब बता दिया। किताब, कोठरी, बच्ची। अनिकेत देर तक अपनी उँगली का लाल दाग रगड़ता रहा। 'ऊपर दोबारा मत जाना, रेवा। वादा करो।'",
+     "image_prompt": "Night in a small living room, one lamp. Exactly two people: Reva talks upset with her hands, Aniket sits very still, looks down and rubs the red ink stain on his index finger with his thumb. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva"
+     ],
+     "who": "aniket",
+     "mood": "dar"
+    },
+    {
+     "narration": "रात ग्यारह बजे चिराग का फ़ोन आया। हवा की आवाज़, तेज़ साँसें। 'मैडम, मैं छत पर हूँ। किताब मेरे सामने है। और इसमें जो लिखावट है ना... वो मैं पहचानता हूँ।'",
+     "image_prompt": "Inside a tiny rooftop storeroom at night. Exactly one person: Chirag kneels in front of an open iron trunk, a phone at his ear, his face lit from below by its torch, his eyes wide with recognition. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag"
+     ],
+     "who": "chirag",
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "'किसकी है?' रेवा उठ बैठी। 'मैडम, पहले एक बात सुनिए। सर से कुछ मत कहि...' लाइन कट गई। रेवा ने बग़ल में हाथ फेरा। बिस्तर की दूसरी तरफ़... ख़ाली थी।",
+     "image_prompt": "Night, a dark bedroom. Reva sits up in bed with a phone at her ear, its light on her face, and stares at the other half of the bed, where the pillow is dented and the blanket thrown back, empty. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": [
+      "reva",
+      "chirag"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — अकेली रेवा",
+   "mood": "mystery",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "रेवा इस काम में शुरू से अकेली थी। बारह घर, एक रजिस्टर। साथ में कोई नहीं।",
+     "image_prompt": "Morning sun in a tenement courtyard. Exactly one person, Reva, walks alone with her register. On the old wall behind her the low sun throws exactly two long shadows side by side, hers and the shadow of a young man with a backpack who is not there. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "सुबह अनिकेत चाय लाया। 'नींद ठीक आई?' 'हाँ', रेवा ने कहा। 'बस एक अजीब-सी बेचैनी है। जैसे कुछ खुला छोड़ आई हूँ।'",
+     "image_prompt": "Early morning in a kitchen. Exactly two people: Aniket, dark rings under his eyes, sets a steaming cup in front of Reva, she holds her temple and looks into nothing. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva"
+     ],
+     "who": [
+      "aniket",
+      "reva"
+     ]
+    },
+    {
+     "narration": "उसने टिफ़िन में दो चम्मच रखे। फिर रुकी। वो तो हमेशा अकेली खाती थी। एक चम्मच वापस रख दिया। फिर न जाने क्यों... दोबारा रख लिया।",
+     "image_prompt": "Extreme close view of a kitchen counter: an open steel tiffin box with three parathas, one spoon in it, Reva's hand hesitates above it with a second spoon. Only her hand is in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "दरवाज़े के पीछे एक हरा हेलमेट टँगा था। 'ये किसका है?' अनिकेत ने देखे बिना कहा, 'कोई भूल गया होगा।'",
+     "image_prompt": "Behind a wooden door exactly one green motorcycle helmet hangs from a nail. Reva stands beside it and touches it with her fingertips, trying to remember. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": [
+      "reva",
+      "aniket"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "रजिस्टर के कुछ पन्ने किसी और की लिखावट में थे। टेढ़े-मेढ़े अक्षर। हाशिये में एक समोसे की तस्वीर बनी थी। रेवा उस समोसे पर हँसी। फिर, पता नहीं क्यों, रोने लगी।",
+     "image_prompt": "Close view: in the margin of an old lined register page a small funny pen drawing of a samosa with two eyes, beside it Reva's face, she laughs and a tear runs down under her glasses. No readable words. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "उसने दफ़्तर फ़ोन किया। 'देशपांडे साहब, मेरे साथ कोई और भी था क्या?' उधर से हँसी आई। 'क्या मैडम! उस चाल में तो शुरू से आप अकेली हैं।'",
+     "image_prompt": "Reva stands in a dim tenement corridor with a phone at her ear, one hand flat on the wall, her smile slowly dying. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still at the end of the corridor beside the stairs. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "who": "reva",
+     "mood": "dar",
+     "hidden": "lali"
+    },
+    {
+     "narration": "दोपहर को सीढ़ियों पर बैठकर उसने टिफ़िन खोला। एक पल को आँख लग गई। जागी, तो टिफ़िन आधा ख़ाली था। और दूसरा चम्मच... गीला था।",
+     "image_prompt": "Noon light on a stone staircase. An open steel tiffin box stands on the step, one half paratha left, beside it two used spoons, one of them wet and shining. Next to it only the edge of a dusty blue saree. Nobody's face in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "तो ये थी आज की कहानी। ...एक मिनट। आप कुछ कहना चाहते हैं? क्या आपको कोई नाम याद है... जो मैंने आज एक बार भी नहीं लिया?",
+     "image_prompt": "The empty stone staircase of an old tenement in the last evening light. Exactly one green motorcycle helmet lies alone on a step. Nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — जो आपको याद है",
+   "mood": "mystery",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "चिराग। हाँ, उसका नाम चिराग था। मैंने जान-बूझकर नहीं लिया। मुझे देखना था, आपको याद है या नहीं। क्योंकि रेवा को... अब याद नहीं था।",
+     "image_prompt": "The empty noon staircase of an old tenement, in the dust of a sunbeam the faint, almost transparent figure of Chirag sits on a step, he waves at us with a sad grin. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "रेवा के फ़ोन में एक आवाज़ वाला संदेश पड़ा था। अनजान नंबर। रात, ग्यारह बजकर चार मिनट।",
+     "image_prompt": "Close view of Reva's face at night, the cold light of a phone in her hand on her glasses, her thumb above the screen, the screen itself turned away from us. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'मैडम, मैं चिराग। अगर आप ये सुनकर सोचें, कौन चिराग... तो समझ जाइएगा कि मेरा नाम भी कट गया।' रेवा को वो आवाज़ याद नहीं थी। पर उसके हाथ काँपने लगे।",
+     "image_prompt": "Reva sits on the kitchen floor with a phone pressed to her ear with both hands, her eyes closed, tears on her face for someone she does not know. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "chirag",
+     "mood": "dukh"
+    },
+    {
+     "narration": "'किताब में काला लिखो, तो घर वाले अपना लेते हैं। लाल से काटो, तो दुनिया भूल जाती है। और मैडम... एक लिखोगे, तो एक कटेगा। गिनती हर हाल में बराबर रहती है।'",
+     "image_prompt": "Extreme close view of an old yellowed ledger page by lantern light: rows of faded black ink strokes that are only blurred lines, straight through one row a fresh wet red ink line, a drop of red ink rolling down. No readable letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "who": "chirag",
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "'किताब रिकॉर्ड रूम से निकली है। उस रूम की चाबी सिर्फ़ दो लोगों के पास है। एक देशपांडे साहब। और दूसरे...' आवाज़ के पीछे एक दरवाज़ा चरमराया। संदेश ख़त्म।",
+     "image_prompt": "A long record room with high iron shelves full of old bundled files, one hanging bulb, at the far end a door stands slightly open and a man's long shadow falls through it on the floor. Nobody else in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "who": "chirag",
+     "mood": "dar",
+     "fx": [
+      "flicker",
+      "dust"
+     ]
+    },
+    {
+     "narration": "रेवा जानती थी, दूसरी चाबी किसके पास है। वो हर रात उसी के बग़ल में सोती थी। 'नहीं', उसने ख़ुद से कहा। 'मैं उसे ग्यारह साल से जानती हूँ।'",
+     "image_prompt": "Reva stands in front of her own closed blue apartment door in a dim corridor, her key raised but not in the lock, fear and shame on her face. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still at the foot of the stairs behind her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "who": "reva",
+     "mood": "dar",
+     "hidden": "lali"
+    },
+    {
+     "narration": "अंदर अनिकेत बुख़ार में तप रहा था। फिर भी चाय बनी रखी थी। 'पाँच बज गए थे', वो बोला। 'तुम्हारी चाय।' रेवा ने उसका माथा छुआ। और फ़ोन पीछे छुपा लिया।",
+     "image_prompt": "Evening in a small bedroom, warm lamp. Exactly two people: Aniket lies feverish under a blanket and smiles weakly at the steaming cup on the bedside table, Reva lays one hand on his forehead, the other hand hides a phone behind her back. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva"
+     ],
+     "who": "aniket",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "सुबह रेवा की नींद खुली। चादर पर कुछ लगा था। उसने अपना हाथ उठाकर देखा। उसकी अपनी उँगलियाँ लाल थीं। स्याही से।",
+     "image_prompt": "Pale morning light on white bed linen with small smudges of red ink. Reva has raised her own right hand in front of her face, the fingertips stained with red ink, and stares at them in horror. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — इस घर में कितने लोग हैं?",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
+   "scenes": [
+    {
+     "narration": "अगर लाल स्याही मेरे हाथ पर है... तो लोगों को काट कौन रहा है? रेवा ने उँगलियाँ रगड़-रगड़कर धोईं। दाग नहीं गया।",
+     "image_prompt": "Close view of a stone wash basin under a running tap, Reva scrubs her fingers with a brush, pink water runs away, the red ink stain on the fingertips stays. In a small round mirror above it her frightened eyes. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'तुम नींद में चलती हो, रेवा', अनिकेत ने नज़रें झुकाकर कहा। 'छत तक जाती हो। मैंने बताया नहीं... कि तुम डर जाओगी।'",
+     "image_prompt": "A small kitchen in morning light. Exactly two people: Aniket sits at the table with lowered eyes and turns a cup in his hands, Reva stands with wet hands and looks at him, shaken. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva"
+     ],
+     "who": "aniket",
+     "mood": "dar"
+    },
+    {
+     "narration": "उस रात, ठीक बारह बजे, पहले घर के दरवाज़े पर दस्तक हुई। तीन बार। धीमी। जैसे किसी को... कोई जल्दी न हो।",
+     "image_prompt": "A dark ground floor corridor at midnight, an old green wooden door, under it a line of yellow lantern light spreads over the stone floor from outside. Nobody in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still on the lowest step of the stairs. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "lali"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ],
+     "hidden": "lali"
+    },
+    {
+     "narration": "दरवाज़े पर एक बहुत लंबा आदमी था। पुराना ख़ाकी कोट। हाथ में लालटेन। और चेहरा... जो देखते ही भूल जाता था। 'माफ़ कीजिए, देर हो गई। इस घर में कितने लोग हैं?'",
+     "image_prompt": "Seen from inside a dark room through an open door. Exactly one figure fills the door frame: the Counter bends down to look in under the lintel, his brass lantern raised, under the pith helmet only black shadow where a face should be. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak"
+     ],
+     "who": "ganak",
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "'चार', जोशी जी ने कहा। लालटेन उठी। 'एक। दो। तीन। एक बच्ची बाहर है।' फिर रोशनी हिलती कुर्सी पर रुक गई। 'और ये... एक ज़्यादा है।'",
+     "image_prompt": "A dark living room. Exactly two figures: on the left the tall Counter points with one long finger, his lantern light falls on Dadaji in the wooden rocking chair, who blinks and raises a hand before his eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak",
+      "dadaji"
+     ],
+     "who": [
+      "joshi",
+      "ganak"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सीढ़ियों से रेवा ने देखा। दादाजी धीरे से उठे। उन्होंने अपने बेटे के सिर पर हाथ रखा। बेटे को कुछ महसूस नहीं हुआ। फिर वो लालटेन के पीछे-पीछे चल दिए।",
+     "image_prompt": "A dark living room, yellow lantern light from the door. Exactly two people: Dadaji, half transparent, lays his thin hand on the head of Mr Joshi in farewell, Mr Joshi looks straight ahead and notices nothing. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "dadaji",
+      "joshi"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "सुबह कुर्सी नहीं हिल रही थी। जोशी जी चौखट पर बैठे थे। 'मैडम... आज घर में ऐसा लग रहा है, जैसे कोई मर गया हो। पर हम सब तो यहीं हैं।'",
+     "image_prompt": "Grey morning at an open green door. Exactly one person: Mr Joshi sits on the threshold, his shoulders fallen, a full steel glass of water in his hands, and does not know why he is crying. Behind him an empty rocking chair. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "joshi"
+     ],
+     "who": "joshi",
+     "mood": "dukh"
+    },
+    {
+     "narration": "दीवार पर किसी ने कोयले से एक लकीर खींच दी थी। एक घर पूरा। रेवा ने हिसाब लगाया। हर रात, एक घर। गिनती की आख़िरी रात... बारहवाँ। मेरा।",
+     "image_prompt": "A cracked old corridor wall with exactly one long vertical charcoal line drawn on it. Reva stands before it and touches the line, black dust on her fingertip, she looks up toward the top floor. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — एक कम",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "1931। फ़रवरी की एक रात। पूरे मुल्क को हुक्म था, आज कोई घर से बाहर नहीं निकलेगा। क्योंकि आज रात... सबको गिना जाएगा।",
+     "image_prompt": "A narrow lane of an old Indian town in 1931 at night, mud and brick houses, every door closed, behind every small window one oil lamp. In the distance exactly one man with a lantern and a ledger walks away from us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "रेवा पुरानी लाइब्रेरी में पीला अख़बार पढ़ रही थी। इसी मोहल्ले में एक मुंशी था, दीनानाथ। लालटेन लेकर उसे एक ही रात में दो सौ बारह लोग गिनने थे। ग़लती हो, तो लाल स्याही से काटो।",
+     "image_prompt": "An old library with tall wooden shelves and one green reading lamp. Reva bends over a big crumbling yellow newspaper, a magnifying glass in her hand, dust in the light. No readable letters. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "मुंशी की सात साल की बेटी को उस रात तेज़ बुख़ार था। 'बाबा, मत जाओ।' उसने बच्ची के माथे पर हाथ रखा। 'बस सबको गिनकर आता हूँ।'",
+     "image_prompt": "1931, a poor room with one oil lamp. Exactly two people: little Lali lies feverish on a rope cot and holds the sleeve of a tall thin clerk in a new khaki greatcoat, he bends over her with his hand on her forehead, a gentle tired young face with a moustache, his lantern and ledger ready beside him. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "lali"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "वो पौ फटने पर लौटा। बिस्तर ठंडा था। दरवाज़ा खुला था। बच्ची उसे ढूँढने निकली थी। उस कोहरे में... फिर वो किसी को नहीं मिली।",
+     "image_prompt": "1931, blue dawn. An empty rope cot with a pushed back blanket in a poor room, the wooden door wide open, outside thick white fog, on the wet ground small bare footprints lead away into it. Nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "वो थाने गया। दारोग़ा ने उसी का रजिस्टर पलटा। मुंशी के अपने घर के आगे, उसकी अपनी लिखावट में लिखा था, 'एक।' 'तुम्हारी कोई बेटी थी ही नहीं, मुंशी। तुमने ख़ुद लिखा है।'",
+     "image_prompt": "1931, a colonial police station with a kerosene lamp. Exactly two people: a stout inspector with a big moustache taps with one finger on an open ledger, before him the tall clerk in the khaki greatcoat holds on to the table, his face breaking. No readable letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh"
+    },
+    {
+     "narration": "जल्दी में उसने पूरे मोहल्ले को गिना था। और अपनी ही बेटी को लिखना भूल गया था। ...माफ़ कीजिए। इस हिस्से में मेरी आवाज़ ज़रा भर आती है।",
+     "image_prompt": "1931, night and fog. Exactly one man, seen from behind: the tall clerk in the khaki greatcoat stands alone in the middle of an empty lane, his lantern hanging low, the ledger open in the mud at his feet. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "ganak"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "कहते हैं, वो आज तक गिन रहा है। कहीं एक ज़्यादा मिले, तो साथ ले जाता है। पर उसका हिसाब कभी पूरा नहीं होता। हमेशा... एक कम। अख़बार में सब लिखा था। बस बच्ची का नाम कहीं नहीं था।",
+     "image_prompt": "Reva in the old library under a green lamp closes a big yellow newspaper and lifts her head as if someone stood near her. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still between two dark bookshelves. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ],
+     "hidden": "lali"
+    },
+    {
+     "narration": "लौटी तो चौकीदार घबराया हुआ मिला। 'मैडम, कल रात एक लालटेन वाले साहब आपका घर पूछ रहे थे। कितने लोग हैं। मैंने कहा, दो। वो बोले... पिछले साल तो तीन थे।'",
+     "image_prompt": "Dusk at the gate of an old tenement. Exactly two people: a thin old watchman in a brown sweater with a stick whispers and points up at the top floor, Reva stands before him, frozen. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — चश्मा",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "'आज हमारी बारी है ना?' कमला आजी शाम से ही सफ़ेद साड़ी पहनकर बैठी थीं। बाल बनाकर, गजरा लगाकर। जैसे कोई बारात आने वाली हो।",
+     "image_prompt": "Evening, a small room in lamplight. Exactly one person: Kamala Aaji sits upright on the edge of her bed in a fresh white saree, a string of jasmine in her silver hair, her hands folded, excited like a bride. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "रेवा ने दरवाज़े पर तीन ताले लगाए। 'हम उसे अंदर नहीं आने देंगे, आजी।' आजी हँसीं। 'जो गिनने आता है, उसे दरवाज़े से क्या?'",
+     "image_prompt": "A wooden door from inside with three heavy padlocks. Exactly two people: Reva snaps the last padlock shut, behind her Kamala Aaji sits with jasmine in her hair and smiles at her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aaji"
+     ],
+     "who": [
+      "reva",
+      "aaji"
+     ]
+    },
+    {
+     "narration": "बारह बजे। दस्तक नहीं हुई। ताले अपने आप खुले। एक के बाद एक। और कमरा लालटेन की पीली रोशनी से भर गया। 'इस घर में कितने लोग हैं?'",
+     "image_prompt": "A wooden door swings open at night, three open padlocks fall to the floor, in the bright yellow lantern light stands exactly one figure, the tall Counter with lantern and red ledger, his face black shadow. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak"
+     ],
+     "who": "ganak",
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "बेटे ने कहा, 'चार।' आजी ने कहा, 'पाँच।' लालटेन पहली बार काँपी। छियानवे साल में पहली बार... किसी घर ने सही गिना था।",
+     "image_prompt": "A small room in yellow lantern light. Exactly two figures: tiny Kamala Aaji stands upright and holds up five spread fingers toward the towering Counter, who has stopped, his lantern swinging. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji",
+      "ganak"
+     ],
+     "who": "aaji",
+     "mood": "dar"
+    },
+    {
+     "narration": "आरामकुर्सी पर आजोबा बैठे थे। आजी ने काँपते हाथों से उनका चश्मा उठाया। और उनकी नाक पर लगा दिया। 'उधर अँधेरा होगा। लेते जाओ।'",
+     "image_prompt": "Very close, warm light. Exactly two people: Kamala Aaji, jasmine in her hair, puts round spectacles on the face of Aajoba in a cane armchair with both trembling hands, he looks up at her with wet eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji",
+      "aajoba"
+     ],
+     "who": "aaji",
+     "mood": "dukh"
+    },
+    {
+     "narration": "आजोबा के होंठ हिले। सिर्फ़ आजी सुन सकती थीं। वो शरमा गईं। 'पान अच्छा था आज?' उन्होंने पूछा। आजोबा ने सिर हिलाया। और लालटेन के पीछे चल दिए।",
+     "image_prompt": "A dark corridor seen from the room. Aajoba with cap and newspaper walks away behind the tall Counter with the lantern and turns his head back once more with a smile. In front, seen from behind, the small figure of Kamala Aaji with jasmine in her hair. Exactly three figures. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aajoba",
+      "ganak",
+      "aaji"
+     ],
+     "who": "aaji",
+     "mood": "dukh",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "सुबह आजी ने पूछा, 'मैंने सफ़ेद साड़ी क्यों पहनी है?' इस बार वो सचमुच भूल गई थीं। पर मेज़ पर पान के बीड़े... अब भी दो रखे थे।",
+     "image_prompt": "Morning. Kamala Aaji in a white saree with withered jasmine in her hair looks down puzzled at her small table, on it exactly two folded green betel leaves side by side. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still in the open door behind her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aaji",
+      "lali"
+     ],
+     "who": "aaji",
+     "mood": "dukh",
+     "hidden": "lali"
+    },
+    {
+     "narration": "रेवा के अंदर कुछ टूट गया। नौ घर बचे थे। और जड़ एक ही थी। वो बच्ची। अनिकेत ने धीरे से कहा, 'उसकी बातों में मत आना। वो पहले एक याद डालती है। फिर किसी को खा जाती है।'",
+     "image_prompt": "Night on a balcony. Exactly two people: Reva stares ahead with hard eyes and wet cheeks, close behind her Aniket speaks softly at her ear, his hand with the red ink stain on her shoulder. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — दाल-चावल",
+   "mood": "horror",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "भूखे को पकड़ने के लिए जाल नहीं चाहिए। थाली चाहिए। रेवा छत पर दाल-चावल लेकर गई। और इंतज़ार किया।",
+     "image_prompt": "A moonlit tenement roof. On the floor in front of a small open storeroom exactly one steel plate with steaming yellow dal and rice and a papad. Reva sits behind it in the dark and waits, her face hard. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "वो आई। दबे पाँव। उसने थाली को ऐसे देखा, जैसे कोई दूर से अपना घर देखता है। फिर पापड़ तोड़कर दाल में मिला दिया।",
+     "image_prompt": "Inside a tiny rooftop storeroom by one candle. Exactly one child: Ginni sits cross-legged before a steel plate of dal and rice and crumbles a papad into it with both hands, completely absorbed, a tiny smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "रेवा का हाथ अपने आप बढ़ा। उसने दाल में से हरी मिर्च निकालकर अलग रख दी। बच्ची का कौर रुक गया। 'आपको कैसे पता... मुझे मिर्ची नहीं पसंद?'",
+     "image_prompt": "Very close by candlelight. Reva's hand lifts a green chilli out of a plate of dal and rice, on the other side of the plate Ginni has stopped with her hand before her mouth and looks up with huge eyes full of hope. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni",
+      "reva"
+     ],
+     "who": "ginni",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "रेवा को नहीं पता था। पर हाथ को पता था। सिर में कुछ चमका। एक छोटी-सी हँसी। साबुन की ख़ुशबू। गीले बाल। फिर सब बुझ गया।",
+     "image_prompt": "Reva very close, her eyes closed in pain, one hand pressed to her temple, over her face like a double exposure the warm blurred light of a laughing small child wrapped in a towel. Candle glow. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "वो घबराकर उठी। अनिकेत ने यही तो कहा था। पहले एक याद डालती है। फिर किसी को खा जाती है।",
+     "image_prompt": "Reva stands up abruptly in a tiny candlelit storeroom, her back against the wall, her shadow huge behind her, she looks down in fear at something below the picture's edge. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "'खाना बहुत अच्छा है', बच्ची बोली। 'बिलकुल... वैसा ही है।' रेवा ने आँखें बंद कीं। बाहर निकली। और कोठरी का दरवाज़ा बाहर से बंद कर दिया।",
+     "image_prompt": "Moonlit roof. Reva stands with her back against the closed plank door of a small storeroom, one hand on the iron bolt she has just pushed shut, her eyes closed, tears. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "ginni",
+     "mood": "dukh"
+    },
+    {
+     "narration": "'आंटी? आंटी, अँधेरा है! मुझे अँधेरे से डर लगता है!' छोटी-छोटी मुट्ठियाँ दरवाज़े पर बज रही थीं। रेवा सीढ़ियाँ उतरती गई। एक... दो... तीन... ज़ोर से गिनती रही, कि सुनाई न दे।",
+     "image_prompt": "Reva walks down a dark stone staircase toward us with both hands over her ears, her lips counting, tears on her face. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still at the top of the stairs behind her, looking down after her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "who": "ginni",
+     "mood": "dukh",
+     "fx": [
+      "flicker"
+     ],
+     "hidden": "lali"
+    },
+    {
+     "narration": "फिर ऊपर से वो आवाज़ आई, जिसने उसके पैर रोक दिए। 'मम्मी! अपने घर की अलमारी हटाकर देखो! ...मम्मी!'",
+     "image_prompt": "Reva stopped in the middle of a dark staircase, one foot in the air above the next step, her hands sinking from her ears, her head turned back up, her mouth open. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "ginni",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — नौ निशान",
+   "mood": "mystery",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "लोहे की अलमारी ग्यारह साल से वहीं थी। कम से कम... रेवा को यही याद था। पर फ़र्श पर घसीटने के निशान ताज़े थे।",
+     "image_prompt": "Low view along a red cement floor at night: fresh pale curved scratch marks lead to the feet of one big old grey steel cupboard against the wall. In the background the bare feet and the blue saree hem of one standing woman. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अनिकेत घर पर नहीं था। रेवा ने पूरा ज़ोर लगाया। चूड़ी टूटी। हथेली कटी। अलमारी एक इंच खिसकी। फिर एक और।",
+     "image_prompt": "Reva presses her shoulder and both hands against a big grey steel cupboard with all her strength, her teeth clenched, her glasses slipped, a broken glass bangle on the floor. One lamp. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "पीछे दीवार नहीं थी। एक दरवाज़ा था। रेवा इस घर के हर कोने को गिन चुकी थी। उसे नहीं पता था... कि यहाँ एक और कमरा है।",
+     "image_prompt": "Behind a grey steel cupboard pushed half aside, a small pale yellow wooden door in the wall, closed, a thin line of darkness under it. Reva stands before it with a phone light, breathing hard. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "एक छोटा-सा बिस्तर। दीवार पर चिपके सितारे। खूँटी पर एक स्कूल बैग। और तकिये पर... एक छोटे-से सिर का गड्ढा, अब भी वैसा ही।",
+     "image_prompt": "A dusty child's room by the beam of a phone light: a small bed with a flowered sheet, in the pillow the dent of a small head, paper stars on the wall, a small school bag on a peg, a jar with chewed pencils. Nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "रेवा का हाथ चौखट पर गया। पेंसिल के निशान। बाक़ी ग्यारह घरों में एक निशान था। एक ही ऊँचाई का। यहाँ... नौ थे।",
+     "image_prompt": "Close view of a pale yellow wooden door frame in the light of a phone, exactly nine short horizontal pencil lines one above the other like a ladder, from knee height to the height of a child's head, Reva's trembling hand beside them. No letters. No sign and no letters anywhere",
+     "camera": "tilt-up",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सबसे नीचे वाला घुटने तक भी नहीं आता था। उसके आगे लिखा था, 'गिन्नी, एक साल। आज पहली बार अपने आप खड़ी हुई।'",
+     "image_prompt": "Extreme close view, very low on a pale yellow wooden door frame: one short pencil line, a soft light on it, Reva's fingertip touches it as gently as a cheek. The place beside the line is empty, the words are written in later. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "दो साल। तीन साल। 'स्कूल का पहला दिन। वो नहीं रोई। मैं रोई।' हर निशान के आगे एक तारीख़। हर तारीख़ एक ही लिखावट में। रेवा की... अपनी लिखावट में।",
+     "image_prompt": "Reva kneels before a pale yellow door frame, one hand over her mouth, the other holds the phone light on the wood, tears run under her glasses. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कुल सदस्य, तीन। वो बारह दिन से पूछ रही थी, गिन्नी ने मेरे घर से किसको मिटाया? एक बार भी नहीं सोचा... कि गिन्नी को किसने मिटाया।",
+     "image_prompt": "Reva sits on the floor of a dusty child's room and holds a small yellow school bag against her chest, she stares at us as the truth reaches her. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still in the dark living room beyond the open door. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ],
+     "hidden": "lali"
+    },
+    {
+     "narration": "'जिसका नाम कट जाए, उसे माँ भी भूल जाती है।' रेवा के गले से आवाज़ नहीं निकली। ऊपर, छत पर, अँधेरे में... उसकी अपनी बेटी बंद थी।",
+     "image_prompt": "Moonlit roof, the small plank storeroom door bolted from outside, through a crack at the bottom the tips of a child's four small fingers reach out into the moonlight. Nobody else in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — आंटी",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "छत तक चालीस सीढ़ियाँ थीं। उस रात रेवा ने... एक भी नहीं गिनी।",
+     "image_prompt": "Seen from above, Reva runs up a dark stone staircase toward us two steps at a time, barefoot, her braid loose, desperate. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "कोठरी से एक धीमी आवाज़ आ रही थी। 'मम्मी एक... पापा दो... गिन्नी तीन। मम्मी एक... पापा दो...' वो अँधेरे का डर भगाने के लिए गिन रही थी। जैसे किसी ने उसे सिखाया था।",
+     "image_prompt": "Inside a pitch dark tiny storeroom, thin stripes of moonlight through the planks. Exactly one child: Ginni sits in the corner, her knees drawn up, her eyes squeezed shut, and counts on three fingers. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni"
+     ],
+     "who": "ginni",
+     "mood": "dukh"
+    },
+    {
+     "narration": "कुंडी खुली। 'गिन्नी।' बच्ची सिकुड़कर दीवार से लग गई। 'सॉरी आंटी। अब नहीं बोलूँगी। अब कभी मम्मी नहीं बोलूँगी।'",
+     "image_prompt": "Moonlight falls through an open door into a tiny storeroom. Ginni presses herself into the corner, both hands raised before her face, terrified and sorry. In the light on the floor the shadow of a woman. Exactly one child, no other person visible. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni"
+     ],
+     "who": "ginni",
+     "mood": "dukh"
+    },
+    {
+     "narration": "रेवा घुटनों पर बैठ गई। 'मुझे कुछ याद नहीं है, बेटा। तेरा पहला दाँत, तेरी पहली हँसी, कुछ भी नहीं। पर मुझे पता है। तू मेरी है।'",
+     "image_prompt": "Moonlit storeroom doorway. Exactly two people at the same height: Reva kneels with open arms and wet cheeks, some distance away Ginni lowers her hands from her face and looks at her, not daring to believe. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni"
+     ],
+     "who": "reva",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "बहुत देर बाद उसने पूछा, 'मम्मी?' 'हाँ', रेवा ने कहा। 'मैं हूँ।'",
+     "image_prompt": "Very close in moonlight. Exactly two people: Ginni buries her face in the neck of Reva, small hands clutch the blue saree, Reva holds her head with one hand, her eyes closed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni",
+      "reva"
+     ],
+     "who": [
+      "ginni",
+      "reva"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "'मैंने बताया था आपको। तीन बार। आप हर बार भूल गईं। हमारे पन्ने पर मेरा नाम दोबारा नहीं लिखा जाता। भूख लगती थी, तो दूसरे घर में लिख दिया। छोटा-सा। कि किसी की जगह न जाए।'",
+     "image_prompt": "Night, a storeroom by candle. Exactly one child: Ginni, remembered, bends deep over a huge old open ledger on her knees, her tongue between her teeth, and writes in its lowest corner something very tiny with her short pencil. No readable letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni"
+     ],
+     "who": "ginni",
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "'और जब पता चलता, कोई चला गया... तो मैं भाग आती।' ग्यारह घर। ग्यारह बार माँ ढूँढी थी उसने। और हर शाम इसी सीढ़ी पर बैठकर, अपनी माँ को घर जाते देखा था।",
+     "image_prompt": "Evening on a tenement staircase, remembered. In front exactly two people: Ginni sits small on a step and looks after Reva, who walks up past her with bag and register and does not notice her Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still one landing above. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni",
+      "reva",
+      "lali"
+     ],
+     "who": "ginni",
+     "mood": "dukh",
+     "hidden": "lali"
+    },
+    {
+     "narration": "रेवा उसका हाथ पकड़कर बारहवें घर तक लाई। दरवाज़ा अनिकेत ने खोला। गिन्नी वहीं जम गई। उसकी उँगलियाँ रेवा की साड़ी में धँस गईं। 'मम्मी... ये अंकल हमारे घर में क्यों हैं?'",
+     "image_prompt": "A dim corridor before an open blue door. Exactly three people: Aniket stands in the doorway, lit from behind, his smile frozen, before him Reva holds the hand of Ginni, who hides half behind the blue saree and stares up at him in fear. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva",
+      "ginni"
+     ],
+     "who": "ginni",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — अदरक वाली चाय",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
+   "scenes": [
+    {
+     "narration": "'बच्ची डर गई है', अनिकेत ने नरमी से कहा। 'अंदर आओ बेटा। चाय पियोगी?' गिन्नी रेवा के पीछे छुप गई। 'ये मेरे पापा नहीं हैं।'",
+     "image_prompt": "Inside a modest living room at night. Exactly three people: Aniket crouches with a kind smile and holds out his hand, Ginni hides behind Reva's saree, only one eye visible, Reva stands between them. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "ginni",
+      "reva"
+     ],
+     "who": [
+      "aniket",
+      "ginni"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "रेवा को सब याद था। शादी, बारिश, अनिकेत का हाथ। पूरे ग्यारह साल। 'बेटा, ये तो...' वो रुक गई। कल तक उसे ये भी तो पक्का याद था... कि उसका कोई बच्चा नहीं है।",
+     "image_prompt": "Reva very close, a slow terrible doubt in her eyes behind the steel-rimmed glasses, one side of her face warm lamplight, the other dark. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    },
+    {
+     "narration": "गिन्नी ने रसोई के कोने की तरफ़ उँगली उठाई। 'पापा वहाँ खड़े हैं। मैं रोज़ रात सबको गिनकर सोती थी। मम्मी एक, पापा दो, गिन्नी तीन। उस रात... चार निकले। इसीलिए इन्होंने मेरा नाम काट दिया।'",
+     "image_prompt": "Ginni with a serious face points with an outstretched arm into a dark kitchen, where beside the gas stove the faint transparent outline of Vinay stands and looks at her with love. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni",
+      "vinay"
+     ],
+     "who": "ginni",
+     "mood": "dukh"
+    },
+    {
+     "narration": "रेवा की नज़र ऊपर टाँड़ पर गई। शादी के बर्तन। स्टील के वो डिब्बे, जिन पर लोग नाम खुदवाते हैं। उसने एक उतारा। उस पर बरसों की धूल थी।",
+     "image_prompt": "A narrow loft shelf above a kitchen door with old dusty steel boxes and pots. Reva stands on a stool and lifts down one round steel box with both hands, dust falls in the light. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "काग़ज़ जल सकता है। दीवार पुत सकती है। याद बदली जा सकती है। पर स्टील पर खुदा हुआ नाम? उसने आँचल से धूल पोंछी।",
+     "image_prompt": "Extreme close view: the end of a dusty blue saree wipes a clean shining path through thick grey dust on the lid of a round steel box, only the hand is seen, the cleaned steel is still blank. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "'रेवा और विनय। शुभ विवाह।' उसने दोबारा पढ़ा। विनय। ...विनय कौन है?",
+     "image_prompt": "Reva holds a shining round steel box close before her face, her own wide eyes are reflected in the curved metal, her lips form a name she does not know. Exactly one person. No letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    },
+    {
+     "narration": "रसोई के कोने में एक चम्मच गिरा। जैसे कोई अपना नाम सुनकर काँप गया हो। दस महीने में पहली बार... किसी ने उसका नाम लिया था।",
+     "image_prompt": "A dark kitchen corner beside a gas stove. Vinay, transparent, stands with one hand pressed to his own chest and weeps with open eyes, on the floor before him one fallen steel spoon. Exactly one person in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still outside the small kitchen window. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vinay",
+      "lali"
+     ],
+     "mood": "dukh",
+     "hidden": "lali"
+    },
+    {
+     "narration": "तभी पीछे से कुंडी लगने की आवाज़ आई। धीरे से। अनिकेत दरवाज़े से टिका खड़ा था। हाथ में दो कप। 'चाय ठंडी हो रही है, रेवा।'",
+     "image_prompt": "A living room at night. Exactly one person: Aniket stands with his back against the closed blue apartment door, its bolt pushed shut, two steaming cups of tea in his hands, his smile soft and unbearably sad. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — जिसका कोई घर नहीं",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "'अनिकेत का मतलब पता है?' उसने दोनों कप मेज़ पर रखे। 'अनाथालय वालों ने रखा था। अनिकेत। मतलब... जिसका कोई घर न हो।'",
+     "image_prompt": "Aniket sits down at a small dining table under one bulb, two steaming cups before him, his hands flat on the wood, he looks at us like a man who is about to confess. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dukh"
+    },
+    {
+     "narration": "'सैंतीस साल का हो गया था मैं। किसी राशन कार्ड में नहीं। किसी तस्वीर में नहीं। रिकॉर्ड रूम में करोड़ों लोगों के नाम सँभालता था। अपना नाम... कहीं नहीं था।'",
+     "image_prompt": "A huge dark record room with endless iron shelves of bundled files. In the aisle, very small, exactly one man: Aniket sits alone at a tiny desk under one bulb and eats from a paper. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "'फिर एक दिन एक मैडम आईं, फ़ॉर्म लेने। उन्होंने पूछा, आपके परिवार में कौन-कौन है? मैंने कहा, कोई नहीं। और उन्होंने अपना टिफ़िन... आधा कर दिया।'",
+     "image_prompt": "Daylight in an office with iron shelves, remembered. Exactly two people at a small desk: Reva with a kind smile puts half of her paratha on a paper before Aniket, he looks at it as if no one had ever given him anything. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "pyaar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "'उसी रात वो किताब मिली। मैंने बस अपना नाम लिखा। तुम्हारे घर में। मुझे नहीं पता था कि किसी की जगह जाएगी। और जब पता चला... तब तक तुम मेरी चाय पर हँसने लगी थीं।'",
+     "image_prompt": "Night in a record room. Exactly one person: Aniket bends over a huge old open ledger wrapped in red cloth, a pen in his hand, a tear on his cheek, a faint golden glow from the page on his face. No readable letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "गिन्नी रो रही थी। अनिकेत भी। 'मैंने झूठ लिखा था, रेवा। पर चाय रोज़ सच्ची बनाई थी। बस गिनती की आख़िरी रात निकल जाए। फिर लिखा हुआ पत्थर हो जाएगा। फिर मैं... सच हो जाऊँगा।'",
+     "image_prompt": "Very close, one bulb. Aniket's wet face, trembling lips, a desperate hopeful smile, in the blurred background Ginni cries. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "ginni"
+     ],
+     "who": "aniket",
+     "mood": "dukh"
+    },
+    {
+     "narration": "उसने अलमारी के ऊपर से वो किताब उतारी। बारहवाँ पन्ना। वहाँ उसका नाम एक बार नहीं लिखा था। चार बार लिखा था। एक के ऊपर एक।",
+     "image_prompt": "Extreme close view of an old yellow ledger page: one line where black ink was written over itself again and again until it is thick, swollen and almost torn, a finger with a red ink stain rests beneath it. No readable letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "'तुम्हें लगता है ये पहली बार है?' उसकी आवाज़ टूट गई। 'तुम हर बार पता लगा लेती हो, रेवा। ये चौथी बार है। मैं नाम दोबारा लिखता हूँ। और फिर... सारी रात तुम्हारा हाथ पकड़कर बैठता हूँ।'",
+     "image_prompt": "Night in a bedroom. Reva sleeps deeply, Aniket sits on the floor beside the bed, holds her hand in both of his ink-stained hands and weeps soundlessly over it. Exactly two people in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still in the open bedroom door. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket",
+      "reva",
+      "lali"
+     ],
+     "who": "aniket",
+     "mood": "dukh",
+     "hidden": "lali"
+    },
+    {
+     "narration": "रेवा के दोनों हाथ पीठ के पीछे थे। उसने अनिकेत की आँखों में देखा। और मुस्कुराई। 'कल चाय में... अदरक ज़्यादा डालना।' अनिकेत रो पड़ा। और क़लम काग़ज़ पर चल गई।",
+     "image_prompt": "Reva stands upright, both hands behind her back, tears on her cheeks and yet a strange calm smile. Before her in the blurred foreground Aniket's hand with a black pen touches a ledger page. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — उठिए, चाय",
+   "mood": "horror",
+   "music": "very quiet dark ambient, one low cello note, slow ticking clock far away, soft and sparse",
+   "scenes": [
+    {
+     "narration": "एक काम कीजिए। इस कहानी में जितने लोग मिलें, गिनते जाइए। ...क्या कहा? ये मैं पहले भी कह चुकी हूँ? हाँ। पर रेवा को... याद नहीं है।",
+     "image_prompt": "Looking straight down the square stairwell of an old four-storey Indian tenement in early morning light, worn stone steps winding down, one weak bulb still burning, far below exactly one tiny woman in a dusty blue saree. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "'उठिए मैडम, चाय।' अनिकेत की आँखें सूजी हुई थीं। रेवा ने घूँट लिया। 'आज अदरक ज़्यादा है।' 'तुमने ही तो कहा था', वो मुस्कुराया। 'मैंने? ...कब?'",
+     "image_prompt": "Soft morning light in a bedroom. Exactly two people: Reva sits in bed with a steaming cup, sleepy and cheerful, Aniket stands before her with swollen red eyes and a careful smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": [
+      "aniket",
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अलमारी अपनी जगह पर थी। टाँड़ ख़ाली था। रेवा ने बैग उठाया। वही सुबह। वही सीढ़ियाँ। एक, दो, तीन...",
+     "image_prompt": "A tidy living room in morning light, the big grey steel cupboard stands straight against the wall again. Reva walks past it with her bag and register, humming, without looking at it. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "सीढ़ियों पर एक दुबली-सी बच्ची बैठी थी। रो-रोकर आँखें लाल। रेवा झुकी। 'अरे, क्या हुआ? तुम किस घर की हो?' बच्ची ने होंठ भींच लिए। 'पता नहीं... आंटी।'",
+     "image_prompt": "A stone staircase in morning light. Exactly two people: Reva bends down with a friendly stranger's smile, before her Ginni on the step, eyes red from crying, presses her lips together and looks at her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni"
+     ],
+     "who": [
+      "reva",
+      "ginni"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "रेवा ने उसके गाल से आँसू पोंछा। और आगे बढ़ गई। तीन सीढ़ी नीचे जाकर उसने अपना हाथ देखा। वो काँप रहा था। 'मुझे क्या हो रहा है?'",
+     "image_prompt": "On a stone staircase Reva stands still and looks at her own trembling hand, on the fingertip one shining tear that is not hers. Some steps above her, out of focus, Ginni. Exactly two people in front Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still on the landing above both of them. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni",
+      "lali"
+     ],
+     "who": "reva",
+     "mood": "dukh",
+     "hidden": "lali"
+    },
+    {
+     "narration": "पिछली तीन बार रेवा ने सच काग़ज़ पर लिखकर छुपाया था। तीनों बार अनिकेत ने ढूँढकर जला दिया। चौथी बार उसने काग़ज़ पर नहीं लिखा। उसने... सरकार को लिख दिया।",
+     "image_prompt": "Extreme close view from behind: Reva's two hands behind the back of her blue saree hold a phone, her thumb moves quickly over it without her seeing it. Warm bulb light. Only her hands and back in the picture. The screen is only a glow. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "बीस साल से वो ब्लैकबोर्ड पर बिना देखे लिखती आई थी। फ़ोन बजा। जनगणना का ऐप। 'घर नंबर बारह की गिनती दर्ज हो चुकी है। भेजने वाली, रेवा। समय, कल रात, ग्यारह बजकर बावन मिनट।'",
+     "image_prompt": "Reva stands in a dim corridor and looks down at the phone in her hand, its cold light on her glasses, a frown. Exactly one person. The screen is turned away from us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'पति, विनय। पत्नी, रेवा। बेटी, गिन्नी। कुल सदस्य, तीन।' और नीचे टिप्पणी में एक लाइन। 'रेवा, घर में जो चाय बनाता है, वो तेरा पति नहीं है। मुस्कुराती रहना।'",
+     "image_prompt": "Reva very close, frozen, the phone light on her face. Behind her at the end of the corridor, out of focus, Aniket stands in the open apartment door and waves to her with a loving smile. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — दो थालियाँ",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
+   "scenes": [
+    {
+     "narration": "अब इस घर में दो लोग झूठ बोल रहे थे। और दोनों... मुस्कुरा रहे थे।",
+     "image_prompt": "A small dining table under one bulb at night, seen from the side, perfectly symmetrical. Exactly two people sit opposite each other: Reva on the left, Aniket on the right, both hold a cup of tea and smile, between them darkness. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'शाम को क्या बनाऊँ?' अनिकेत ने पूछा। 'जो तुम्हें पसंद हो', रेवा ने कहा। मेज़ के नीचे उसके नाख़ून हथेली में धँसे हुए थे।",
+     "image_prompt": "Close view under a wooden table: Reva's fist in the folds of her blue saree, her nails pressed deep into her own palm. On top of the table the calm hand of a man with a red ink stain holds a cup. No faces. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": [
+      "aniket",
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "दिन में उसने सब दोबारा ढूँढा। अलमारी। कमरा। नौ निशान। फिर सीढ़ी पर बैठी बच्ची के पास रुककर, बिना उसकी तरफ़ देखे बोली, 'रोना मत। मुझे पता है। बस दो दिन और... गिन्नी।'",
+     "image_prompt": "A stone staircase by day. Exactly two people: Reva stands with her register and pretends to write, looking straight ahead, tears in her eyes, beside her on the step Ginni has lifted her head, light on her face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni"
+     ],
+     "who": "reva",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "गिन्नी ने गले से पेंसिल उतारकर उसकी मुट्ठी में रख दी। 'मम्मी, अगर फिर भूल जाओ... तो इस पर मेरे दाँत के निशान देख लेना।'",
+     "image_prompt": "Extreme close view: a child's small hand puts a short chewed pencil with tooth marks and a dirty string into a woman's open hand with glass bangles. Only the two hands in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ginni",
+      "reva"
+     ],
+     "who": "ginni",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "उधर हर रात एक घर ख़ाली हो रहा था। दसवीं लकीर खिंच चुकी थी। लालटेन अब रेवा की मंज़िल पर थी।",
+     "image_prompt": "A long dark top floor corridor at night, on the wall charcoal lines. The tall Counter with his lantern walks slowly toward us, behind him in one long silent row the grey figures of old men, women and a bride, each with a hand on the shoulder before them Hidden detail: far in the background, small, half in shadow and not looked at by anyone, a silent barefoot little girl of 7 in a long old white frock with two thin braids stands still as the very last one of the row, a few steps behind, alone. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak",
+      "dadaji",
+      "aajoba",
+      "lali"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ],
+     "hidden": "lali"
+    },
+    {
+     "narration": "खाने का वक़्त। रेवा ने बहुत सँभलकर थालियाँ लगाईं। एक। दो। कोई ग़लती नहीं। वो बैठी। और मुस्कुराई।",
+     "image_prompt": "Under one yellow bulb a wooden table with exactly two steel plates laid perfectly straight. Reva sits behind one of them, her hands folded, her smile a little too perfect. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "अनिकेत ने थालियों को देखा। देर तक। और उसकी मुस्कान... धीरे-धीरे बुझ गई।",
+     "image_prompt": "Aniket very close under one bulb, he looks down at the table, his kind smile is dying, his eyes slowly fill with understanding and grief. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'दस महीने से तुम हर रात तीन थालियाँ लगाती हो, रेवा। फिर एक वापस रखती हो। हर एक रात।' उसने चम्मच नीचे रखा। 'आज... तुमने दो ही लगाईं।'",
+     "image_prompt": "The dining table under one bulb seen from Aniket's side over his shoulder: exactly two steel plates, a spoon laid down beside one of them, opposite Reva, all colour gone from her face, her smile frozen. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — गिनती मत रोकना",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "'मैं तुम्हें चोट नहीं पहुँचाऊँगा', अनिकेत ने कहा। और रसोई का दरवाज़ा बाहर से बंद कर दिया। 'बस एक रात और, रेवा। फिर सब हमेशा के लिए सच हो जाएगा।'",
+     "image_prompt": "A dark living room. Exactly one person: Aniket leans his forehead against a closed kitchen door, one hand on the bolt he has pushed shut, his eyes closed, tears on his face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dukh"
+    },
+    {
+     "narration": "छीना-झपटी में गैस का नॉब खुल गया था। अनिकेत को पता नहीं चला। एक हल्की-सी सीटी। एक मीठी-सी बदबू। अँधेरे में रेवा का सिर घूमने लगा।",
+     "image_prompt": "A dark locked kitchen at night. Reva sinks down against the wall, one hand at her throat, her glasses crooked, the air before her shimmers. In front, large and sharp, the turned black knob of a gas stove. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "फिर नॉब अपने आप घूमा। खट। बंद। वही कोना। वही, जिससे वो इतने दिन डरती रही। रेवा ने काँपती उँगली उठाई। 'एक।' वो ख़ुद। '...दो।'",
+     "image_prompt": "Extreme close view of a black gas stove knob, on it lies the thin half transparent hand of a man with a rolled blue checked sleeve and an old steel wrist watch, just having turned it. Moonlight. No face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vinay"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    },
+    {
+     "narration": "वो वहीं था। नीली चेक की कमीज़। उसका हाथ बस नॉब तक पहुँचता था। उससे एक इंच आगे नहीं। दस महीने से, हर रात, वो यही कर रहा था। अपनी भुलक्कड़ बीवी की... गैस बंद।",
+     "image_prompt": "A dark kitchen in moonlight. Vinay stands in the corner as if held there, his arm stretched to its full length, his fingertips just resting on the stove knob, he looks down with endless tenderness. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vinay"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "'तीन... चार... पाँच...' रेवा गिनती रही। गिनती रुकती, तो वो चला जाता। वो उसे पहचानती नहीं थी। बस उसकी आँखों से... नज़र नहीं हट रही थी। 'सत्ताईस... अट्ठाईस...'",
+     "image_prompt": "Moonlit kitchen floor. Exactly two people opposite each other: Reva kneels, one finger raised, counting, tears on her face, Vinay in the corner has bent down toward her as far as he can, their faces an arm's length apart. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "vinay"
+     ],
+     "who": "reva",
+     "mood": "pyaar"
+    },
+    {
+     "narration": "विनय के होंठ हिले। दस महीने बाद उसने बस इतना पूछा। 'गिन्नी ने खाना खाया?' 'एक सौ बारह...' रेवा रो पड़ी। 'हाँ। एक सौ तेरह। दाल-चावल।' और वो मुस्कुरा दिया।",
+     "image_prompt": "Very close in moonlight. Vinay, half transparent, tears on his cheeks, breaks into a relieved, tired smile. In front, out of focus, the raised finger of a woman's hand. Exactly one face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vinay"
+     ],
+     "who": [
+      "vinay",
+      "reva"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "तभी कुंडी बाहर से खुली। वहाँ कोई नहीं था। बस एक ख़ाली टिफ़िन, और एक हरा हेलमेट। रेवा ने जल्दी से गिना। '...और तुम!' एक पल को एक लड़का दिखा। मुँह में पराँठा, और हाथ सलाम में।",
+     "image_prompt": "In a just opened kitchen door stands, half transparent in warm light, exactly one person: Chirag with a green helmet under his arm, his cheeks full of paratha, his other hand raised in a cheeky salute, an empty steel tiffin box at his feet. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag"
+     ],
+     "who": "reva",
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "बाहर ग्यारहवीं लकीर खिंच गई। रेवा समझ चुकी थी। गिनने वाले का हिसाब बस एक नाम पर अटका है। उस बच्ची के नाम पर, जो किसी काग़ज़ में नहीं है। मुझे वो नाम पता है। ...क्योंकि वो मेरा है।",
+     "image_prompt": "A dark tenement corridor with yellow lantern light far behind. Exactly one person: little Lali of 1931 stands barefoot in the middle in her long old white cotton frock, two thin braids with white ribbons, and for the first time looks straight at us, calm and sad. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "lali"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "दोबारा गिनो — आख़िरी घर",
+   "mood": "drama",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "जी हाँ। मैं। पहले दिन से हर घर में खड़ी थी। दरवाज़े के पीछे। सीढ़ी के नीचे। छत की टंकी के पास। मैंने कहा था ना... ज़्यादातर लोग ग़लत गिनते हैं।",
+     "image_prompt": "Little Lali of 1931 in her long old white frock sits alone on the lowest step of a dark tenement staircase, her chin on her knees, her bare feet with one thin silver anklet side by side, and looks at us with a small knowing smile. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "lali"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "आख़िरी रात। बारहवाँ घर। तीन दस्तक। अनिकेत ने रेवा का हाथ पकड़ा। 'बस इतना कह देना... हम दो हैं।' दरवाज़ा अपने आप खुला। 'माफ़ कीजिए, देर हो गई। इस घर में कितने लोग हैं?'",
+     "image_prompt": "A living room at midnight. The blue door stands open, in yellow lantern light the tall Counter fills the frame, his face black shadow. In front, seen from behind, Reva and Aniket side by side, he clutches her hand. Exactly three figures. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak",
+      "reva",
+      "aniket"
+     ],
+     "who": [
+      "aniket",
+      "ganak"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "रेवा ने उँगली उठाई। 'एक, मैं। दो, मेरी बेटी, गिन्नी। तीन, मेरे पति, विनय। चार... अनिकेत।' फिर उसकी उँगली लालटेन वाले के पीछे, अँधेरे पर जाकर रुकी। '...पाँच।'",
+     "image_prompt": "Reva stands upright in lantern light, one finger stretched out past us, without fear, tears in her eyes, behind her Ginni holds on to her saree. Exactly two people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni"
+     ],
+     "who": "reva",
+     "mood": "dar"
+    },
+    {
+     "narration": "गिनने वाला ठहर गया। छियानवे साल में पहली बार, उसकी गिनती किसी और ने की थी। 'पाँचवाँ... कौन?' रेवा को कमला आजी याद आईं। ख़ाली दरवाज़े से बातें करतीं। 'तू आज भी भूखी है, लाली?'",
+     "image_prompt": "The tall Counter from very close and below, the pith helmet, the black shadow instead of a face, the lantern in his hand has begun to tremble, its light runs over his old khaki coat. Exactly one figure. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "ganak"
+     ],
+     "who": [
+      "ganak",
+      "aaji"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "रेवा मेरे सामने घुटनों पर बैठ गई। 'बेटा... तुम्हारा नाम लाली है ना?' छियानवे साल में किसी ने मेरा नाम नहीं पूछा था। मैंने सिर हिलाया। उसने गिन्नी की चबाई हुई पेंसिल उठाई। और लिखा। लाली। सात साल।",
+     "image_prompt": "Warm lantern light on a corridor floor. Exactly two people face to face: Reva kneels with an open ledger on her knee and a short chewed pencil in her hand and smiles, before her little Lali in her old white frock nods, her eyes full of tears. No readable letters. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "lali"
+     ],
+     "who": "reva",
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "लालटेन उसके हाथ से छूट गई। वो मुड़ा। और पहली बार मैंने उसका चेहरा देखा। थका हुआ। रोता हुआ। 'बाबा', मैंने कहा। 'मैं तो तुम्हारे पीछे ही चल रही थी।'",
+     "image_prompt": "Exactly two people in warm golden light: a tall thin man in a long worn khaki greatcoat has fallen on his knees, the pith helmet lies on the floor, for the first time his face is seen, tired, moustached, wet with tears, little Lali in her white frock lays both hands on his cheeks. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "lali"
+     ],
+     "who": "lali",
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "किताब के पन्ने फड़फड़ाए। लाल लकीरें पानी की तरह बह गईं। पहले घर में एक बूढ़ी आवाज़ आई, 'कोई पानी देगा?' तीसरे घर में किसी ने अख़बार मोड़ा। 'कमला, आज पान में चूना ज़्यादा है।'",
+     "image_prompt": "A small room in lamplight. Exactly two people: Aajoba with spectacles sits solid and alive in his cane armchair and lowers his newspaper with a grumpy smile, before him Kamala Aaji has dropped her betel box and presses both hands to her mouth for joy. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aajoba",
+      "aaji"
+     ],
+     "who": "aajoba",
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "और सीढ़ियों से कोई चिल्लाया। 'मैडम! चिराग! याद आया? ...और हाँ, आपके पराँठे में नमक कम था। पूरे चौदह दिन से!'",
+     "image_prompt": "Chirag, solid and alive in bright light, comes running up a stone staircase two steps at a time, his arms spread wide, his green helmet in one hand, laughing with tears in his eyes. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "chirag"
+     ],
+     "who": "chirag",
+     "mood": "khushi"
+    },
+    {
+     "narration": "और रेवा के अंदर... एक साथ नौ साल लौट आए। पहली रोने की आवाज़। पहला दाँत। गीले बाल। साबुन की ख़ुशबू। 'मम्मी?' उसने गिन्नी को इतना कसकर पकड़ा कि चूड़ी टूट गई। 'याद है। मुझे सब याद है।'",
+     "image_prompt": "Exactly two people very close: Reva on her knees holds Ginni with all her strength, her face over the child's shoulder, laughing and crying at once, glass splinters of a bangle glitter on the floor. Golden light. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "ginni"
+     ],
+     "who": [
+      "ginni",
+      "reva"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "पर बारहवें पन्ने पर जगहें तीन थीं। और लोग... चार। विनय कोने में काँप रहा था। आधा लौटता, आधा मिटता। घड़ी में बारह बजने वाले थे।",
+     "image_prompt": "A dark kitchen corner. Vinay flickers like a weak lamp, one half of him solid, the other half transparent, he stretches out one hand toward us. On the wall above an old round clock without readable numbers. Exactly one person. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vinay"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "अनिकेत ने लाल क़लम उठाई। 'रुको', रेवा के मुँह से निकला। वो मुस्कुराया। 'आपने एक बार पूछा था, मैडम। परिवार में कौन-कौन है?'",
+     "image_prompt": "A dining table under one bulb. Exactly one person: Aniket sits before the open red ledger with a red pen in his hand, looks up and smiles, for the first time without any fear, tears on his round face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aniket"
+     ],
+     "who": [
+      "reva",
+      "aniket"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'तीन लोग हैं। लिख लीजिए।' और उसने अपना नाम ख़ुद काट दिया। हर बार वाला। एक-एक करके। धीरे-धीरे। जैसे कोई जाने से पहले... अपने घर की बत्तियाँ बुझाता है।",
+     "image_prompt": "Aniket at the dining table, already half transparent, bends over the open ledger and draws a slow red line with a red pen, behind him one bulb after another goes dark. Exactly one person. No readable letters. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "aniket"
+     ],
+     "who": "aniket",
+     "mood": "dukh",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "ग्यारह घरों की चौखट पर पेंसिल का वो निशान अब भी है। किसी को याद नहीं, किसका है। पर जब भी पुताई होती है... सब उतनी-सी जगह छोड़ देते हैं।",
+     "image_prompt": "Daylight. A freshly painted bright blue wooden door frame, in the middle of the new paint one small unpainted old rectangle with exactly one short horizontal pencil line in it, a wet paint brush rests below on a tin. Nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "pyaar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "रेवा के घर अब तीन थालियाँ लगती हैं। तीनों भरती हैं। फिर भी, रोज़ ठीक पाँच बजे, उसका हाथ चार कप चाय बनाता है। अदरक वाली। चौथा कप किसका है, उसे नहीं पता। बस... उसे ठंडा होते देख, रोना आ जाता है।",
+     "image_prompt": "Late afternoon sun on a kitchen table: exactly four steaming cups of tea, three together and one alone before an empty chair. Behind it Reva stands and looks at the fourth cup, a tear on her cheek. In the blurred background Vinay and Ginni laugh together. Exactly three people. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "reva",
+      "vinay",
+      "ginni"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "उसका नाम अब किसी काग़ज़ में नहीं है। किसी को वो याद नहीं। सिर्फ़... आपको। इसीलिए मैंने कहा था। गिनते रहिएगा।",
+     "image_prompt": "An empty chair at a kitchen table in the last evening light, before it exactly one cup of tea from which the last steam rises, on the rim of the saucer one small red ink fingerprint. Nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "और आज रात, सोने से पहले, अपने घर के लोग गिन लीजिए। सबका नाम लेकर। किसी को मत छोड़िएगा। और अगर एक ज़्यादा निकले... तो डरिए मत। बस, उसका नाम पूछ लीजिए।",
+     "image_prompt": "A quiet dark bedroom door of an ordinary Indian home, slightly open, warm light behind it. In the gap stand hand in hand, small, seen from behind and walking away into the light, exactly two people: a tall man in a long khaki coat and little Lali in her white frock, she turns her head and looks back at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "lali",
+      "ganak"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    }
+   ]
+  }
+ ]
+}
