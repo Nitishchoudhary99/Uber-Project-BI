@@ -159,7 +159,7 @@
     },
     {
      "narration": "खिड़की के नीचे दीवार पर कुछ लिखा था। 'चाँद मेरा, खिड़की तुम्हारी।' ईशान का दिल ज़ोर से धड़का। ये उसकी अपनी लिखावट थी।",
-     "image_prompt": "Dusk in a narrow old lane. Seen straight from the front: the smooth pale plaster wall of an old house, completely empty and clean, no writing, no drawing, no cracks, above it the lower edge of a closed window. At the left edge of the picture Ishaan in his denim jacket stands beside the wall, seen from the side, one hand flat on the plaster, stares at the empty middle of the wall, eyes wide, deeply moved. Warm light of one street lamp on the wall. Exactly one person. Handwritten in Hindi: \"चाँद मेरा, खिड़की तुम्हारी।\"",
+     "image_prompt": "Dusk, warm light of a street lamp. One large smooth pale plaster house wall, seen straight from the front, the lower edge of a wooden window at the top. On the wall three short lines are written by hand in Hindi. At the left edge stands Ishaan, wavy black hair, light beard, denim jacket, seen from the side, and looks at the words, deeply moved. Exactly one person. Handwritten in Hindi: \"चाँद मेरा, खिड़की तुम्हारी।\"",
      "camera": "push-in",
      "refs": [
       "ishaan"
@@ -193,7 +193,7 @@
     },
     {
      "narration": "अगली सुबह, सामने वाले कैफ़े की खिड़की पर पीले दुपट्टे में एक लड़की उसे देख रही थी। ईशान सड़क पार करके पहुँचा, पर वो जा चुकी थी।",
-     "image_prompt": "Sunny morning in an old Lucknow street, clear blue sky, warm daylight. The camera stands inside a small dim cafe and looks out through its big open wooden window. In front at the window, seen from the side, sits Naina, 29, long wavy black hair, small black bindi, mustard yellow kurta with a yellow dupatta, a white cup of tea before her on the sill, and looks out with sad eyes. Outside, far away on the other side of the empty street and small, stands one man, Ishaan, 31, wavy black hair, light beard, blue denim jacket over a dark blue kurta, and stares at her. The street is empty, nobody else",
+     "image_prompt": "Sunny morning in an old Lucknow street. In front, large, seen from the side, Naina, 29, long wavy black hair, small black bindi on her forehead, mustard yellow kurta, sits at the open window of a cafe with a cup of tea and looks at the street with sad eyes. Behind her in the street stands Ishaan in a denim jacket and looks at her, serious. Exactly two people",
      "camera": "pan-right",
      "refs": [
       "naina",

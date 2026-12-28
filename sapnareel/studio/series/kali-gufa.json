@@ -161,7 +161,7 @@
    "scenes": [
     {
      "narration": "सुबह गौरी ने खुद को समझाया, ये सपना था। पर खिड़की के नीचे गीली मिट्टी में छोटे पैरों के निशान थे, जो सीधे जंगल की ओर जाते थे।",
-     "image_prompt": "Bright daylight, eight o'clock in the morning, white sky, light mist, green grass. A stone house with a wooden window. Under the window on the light brown wet earth a clear line of small bare child's footprints leads away to the deodar trees in the background. Exactly one person: Gauri, 27, black plait, small nose stud, maroon kurta, grey shawl, crouches beside the first footprint, touches it with one finger and looks along the line towards the forest, worried. Her face is well lit",
+     "image_prompt": "Bright white morning light, thin mist. The wall of a stone house with a wooden window. Exactly one person, large, her face turned to us: Gauri, 27, long black plait over her shoulder, small nose stud, maroon kurta, grey shawl, kneels under the window on light brown wet earth, worried, one finger pointing at the ground. In front of her a clear row of six small bare footprints of a child in the mud",
      "camera": "tilt-up",
      "refs": [
       "gauri"
@@ -173,7 +173,7 @@
     },
     {
      "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
-     "image_prompt": "Bright morning sunlight in a village school office, an open wooden cupboard full of old files. Exactly one person, seen from the front down to the waist: Gauri, 27, young, black plait over her shoulder, small nose stud, maroon kurta, grey shawl, holds one thick old register open on her arm, one finger on the page, eyes wide, shocked. We see only the brown cover of the register, not its pages",
+     "image_prompt": "Morning light in a village school office, an old wooden cupboard with files behind. Exactly one person, large, from the waist up, facing us: Gauri, 27, long black plait over her shoulder, small nose stud, maroon kurta, grey shawl, holds an open old register in both hands and looks up from it in shock. We see only its brown cover",
      "camera": "push-in",
      "refs": [
       "gauri"
@@ -220,7 +220,7 @@
     },
     {
      "narration": "अगली सुबह गौरी ने क्लास का दरवाज़ा खोला, और उसकी साँस रुक गई। ब्लैकबोर्ड पर गीली मिट्टी से लिखा था, 'मुन्नी'। और उसके नीचे देवदार की एक सूखी टहनी रखी थी।",
-     "image_prompt": "Cold blue early morning in a small old village classroom. Seen straight from the front: one large old blackboard in a wooden frame hangs on the wall and fills the upper half of the picture, the board is completely empty and dark, no writing, no chalk, no hand prints. On the narrow wooden ledge under it lies one dry deodar twig. At the right edge of the picture Gauri in her maroon kurta and grey shawl stands in front of the wall, seen from the side, one hand over her mouth, stares at the board in shock. Exactly one person. Handwritten in Hindi: \"मुन्नी\"",
+     "image_prompt": "Cold blue morning in an old village classroom. On a large dark blackboard one Hindi word is smeared by hand with wet brown mud that runs down. A dry twig lies on the ledge under it. In front on the right, seen from the side, Gauri, long black plait, maroon kurta, grey shawl, one hand over her mouth, stares at the board. Exactly one person. Handwritten in Hindi: \"मुन्नी\"",
      "camera": "push-in",
      "refs": [
       "gauri"

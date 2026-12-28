@@ -8,7 +8,7 @@
    ]
   },
   "13.4": {
-   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one person, large, from the chest up: Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, looks at us with bitter hate, wet eyes, her lips pressed together",
+   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one person, large, from the chest up: Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, her skin dry and smooth, looks at us with cold bitter hatred, one corner of her mouth pulled down",
    "refs": [
     "tara"
    ]
@@ -47,85 +47,24 @@
    ]
   },
   "15.3": {
-   "prompt": "The open double door of a modern board room. Exactly two people walk in side by side, large, from the waist up, faces turned to us. On the left Raghav, 32, short black hair, light stubble, black suit jacket over a white shirt open at the collar, a white bandage at his shoulder under the open collar, calm and dangerous. On the right Ananya, long open black hair, small red bindi, red silk saree with a gold border, proud",
+   "prompt": "The open double door of a modern board room. Exactly two people walk in side by side, large, from the waist up, faces turned to us. On the left Raghav, 32, short black hair, light stubble, black suit jacket, white shirt open at the collar, one arm in a white medical sling across his chest, calm and dangerous. On the right Ananya, long open black hair, small red bindi, red silk saree with a gold border, proud",
    "refs": [
     "raghu",
     "ananya"
    ]
   },
   "15.5": {
-   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly two people. In front Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, kneels on the floor with folded hands and cries. Behind her stands Raghav, 32, short black hair, light stubble, black suit, white shirt, and looks away from her, hurt",
+   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly two people. In front Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, kneels on the floor, her face turned to us, crying, her two palms pressed together before her chest, begging. Behind her stands Raghav, 32, short black hair, light stubble, in a black suit jacket and white shirt, and looks away from her, hurt",
    "refs": [
     "tara",
     "raghu"
    ]
   },
   "15.6": {
-   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly three people. In front on the left, large, Raghav, 32, short black hair, light stubble, black suit, white shirt, has turned his back on the others, tears in his eyes. Behind him on the right Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, weeps and stretches a hand toward him, a policeman in khaki uniform and cap holds her arm",
+   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly three people. In front on the left, large, Raghav, 32, short black hair, light stubble, black suit, white shirt, has turned his back on the others, tears on his face. Behind him on the right Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, weeps and pleads. Behind her stands a policeman in khaki uniform and cap",
    "refs": [
     "raghu",
     "tara"
-   ]
-  }
- },
- "109vi-seedhi": {
-  "21.8": {
-   "prompt": "Deep dark green water, faint light from above. Large in the picture floats the ghost bride: a deathly grey face, long wet black hair spreading in the water, torn red wedding clothes, dark empty eyes, a faint eerie smile, looking down. Far below her, small, one diver in a black wetsuit sinks into the dark on his back, bubbles rise from his mask. Exactly two figures",
-   "refs": [
-    "rukmini"
-   ]
-  },
-  "18.3": {
-   "prompt": "Night in the desert, firelight from below. Exactly one man, very close, facing us: Kabir, black hair combed up, full black beard, black-framed glasses, maroon checked shirt, his mouth wide open, his eyes turned up to the white. Behind him plain darkness",
-   "refs": [
-    "kabir"
-   ]
-  },
-  "18.6": {
-   "prompt": "Midnight in the desert, blue moonlight, sand blowing in the wind. Exactly one person, large, facing us: old Baba Bhairavnath, long grey hair, short grey beard, a red mark on his forehead, wooden beads, black cloth, has fallen back on the sand and leans on both hands behind him, frightened, his mouth open. In the sand in front of him four small empty clay bowls, dark and cold, a little smoke over them, no fire anywhere",
-   "refs": [
-    "bhairav"
-   ]
-  },
-  "18.7": {
-   "prompt": "Night in the desert, bright cold moonlight. Exactly one man, large: Kabir, black hair, full black beard, black-framed glasses, maroon checked shirt, lies on his back on the sand, unconscious, eyes closed, his face clearly seen from close. Around him in the sand many wet bare footprints that lead away into the dark",
-   "refs": [
-    "kabir"
-   ]
-  }
- },
- "kali-gufa": {
-  "2.1": {
-   "prompt": "Bright white morning light, thin mist. The wall of a stone house with a wooden window. Exactly one person, large, her face turned to us: Gauri, 27, long black plait over her shoulder, small nose stud, maroon kurta, grey shawl, kneels under the window on light brown wet earth, worried, one finger pointing at the ground. In front of her a clear row of six small bare footprints of a child in the mud",
-   "refs": [
-    "gauri"
-   ]
-  },
-  "2.2": {
-   "prompt": "Morning light in a village school office, an old wooden cupboard with files behind. Exactly one person, large, from the waist up, facing us: Gauri, 27, long black plait over her shoulder, small nose stud, maroon kurta, grey shawl, holds an open old register in both hands and looks up from it in shock. We see only its brown cover",
-   "refs": [
-    "gauri"
-   ]
-  },
-  "2.6": {
-   "prompt": "Cold blue morning in an old village classroom. On a large dark blackboard one Hindi word is smeared by hand with wet brown mud that runs down. A dry twig lies on the ledge under it. In front on the right, seen from the side, Gauri, long black plait, maroon kurta, grey shawl, one hand over her mouth, stares at the board. Exactly one person. Handwritten in Hindi: \"मुन्नी\"",
-   "refs": [
-    "gauri"
-   ]
-  }
- },
- "raat-gyarah-baje": {
-  "2.2": {
-   "prompt": "Dusk, warm light of a street lamp. One large smooth pale plaster house wall, seen straight from the front, flat, fills the whole picture, the lower edge of a wooden window at the top. At the left edge stands Ishaan, wavy black hair, light beard, denim jacket, seen from the side, and looks at the empty wall, deeply moved. Exactly one person",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "2.5": {
-   "prompt": "Sunny morning in an old Lucknow street. In front, large, Naina, 29, long wavy black hair, small black bindi on her forehead, mustard yellow kurta and dupatta, sits inside at the open window of a cafe with a cup of tea, her face seen half from the side, and looks out at the street with sad eyes. Outside, small and far away on the other side of the street, stands Ishaan in a denim jacket and looks at her, serious. Exactly two people",
-   "refs": [
-    "naina",
-    "ishaan"
    ]
   }
  }
