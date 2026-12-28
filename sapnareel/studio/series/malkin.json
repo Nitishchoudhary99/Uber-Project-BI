@@ -113,7 +113,8 @@
      "image_prompt_first": "a small lonely wedding mandap with a sacred fire at night, a bride in red lehenga with tear-filled eyes, the groom in a simple cream sherwani gently holding her dupatta",
      "looks": {
       "ananya": "Ananya, 26, beautiful Indian woman, big expressive kohl-lined eyes, long silky black hair, red bindi, red bridal saree"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "सर्वेंट क्वार्टर की पहली रात। अनन्या ने दरवाज़ा बंद कर लिया। बोली, मुझे छूना भी मत। रघु ने बस एक तकिया उठाया, और ज़मीन पर सो गया।",
@@ -536,7 +537,8 @@
      "camera": "pan-right",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a dark Indian prison corridor during a power cut, an open empty cell door, a single emergency light flashing red"
+     "image_prompt_first": "a dark Indian prison corridor during a power cut, an open empty cell door, a single emergency light flashing red",
+     "qc_ok": true
     },
     {
      "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
@@ -673,7 +675,8 @@
       "vikram"
      ],
      "mood": "gussa",
-     "image_prompt_first": "a young woman confronting her old father in a grand hall, servants watching from the shadows"
+     "image_prompt_first": "a young woman confronting her old father in a grand hall, servants watching from the shadows",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम कुर्सी पर बैठ गए। पीछे दीवार पर सावित्री की पुरानी तस्वीर टँगी थी। धीरे से बोले, 'कुछ सच ऐसे होते हैं बेटा, जो जान लो, तो फिर कभी नींद नहीं आती।'",
@@ -1463,7 +1466,8 @@
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying"
+     "image_prompt_first": "the hero looking around a dark haveli hall in panic, an empty rocking chair swaying",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री का कमरा ख़ाली था। खिड़की खुली थी। पर्दे पर एक नोट टँगा था, हवा में फड़फड़ाता। 'माँ चाहिए, तो वसीयत चाहिए। अकेले आना। जोधपुर।'",
@@ -1471,7 +1475,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "an empty bedroom with an open window, a note pinned to the curtain fluttering in the wind"
+     "image_prompt_first": "an empty bedroom with an open window, a note pinned to the curtain fluttering in the wind",
+     "qc_ok": true
     },
     {
      "narration": "राघव ने गाड़ी की चाबी उठाई। अनन्या ने उसकी कलाई पकड़ ली। आवाज़ धीमी थी, पर इरादा पत्थर। 'इस बार अकेले नहीं। वो मेरी माँ हैं। और ये मेरी लड़ाई है।'",
@@ -1623,7 +1628,8 @@
       "ananya"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "a happy couple holding a newborn baby girl in a sunlit haveli courtyard, family around them"
+     "image_prompt_first": "a happy couple holding a newborn baby girl in a sunlit haveli courtyard, family around them",
+     "qc_ok": true
     },
     {
      "narration": "समर ने अपनी भांजी को गोद में लिया। बगल में विक्रम और सावित्री, एक साथ। बरसों बाद, ये हवेली सिर्फ़ महल नहीं, घर लगी।",
@@ -1634,7 +1640,8 @@
       "vikram"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "an uncle holding a baby with an old couple smiling beside him, marigold decorations"
+     "image_prompt_first": "an uncle holding a baby with an old couple smiling beside him, marigold decorations",
+     "qc_ok": true
     },
     {
      "narration": "रात को छत पर राघव ने अनन्या का हाथ थामा। 'नौकर बनकर आया था, बदला लेने। तुमने मुझे परिवार दे दिया, मालकिन।' अनन्या मुस्कुराई। 'और तुमने मुझे मेरी माँ लौटा दी, मेरे ड्राइवर साहब।' आसमान में आतिशबाज़ी फूटी।",

@@ -2009,7 +2009,8 @@
       "flicker"
      ],
      "who": "rukmini",
-     "image_prompt_first": "Possessed Kabir pointing at Aarav with a long finger, white eyes, a grim smile, firelight, Aarav frozen"
+     "image_prompt_first": "Possessed Kabir pointing at Aarav with a long finger, white eyes, a grim smile, firelight, Aarav frozen",
+     "qc_ok": true
     },
     {
      "narration": "अचानक चारों दीये एक साथ बुझ गए। हवा का एक ज़ोरदार झोंका आया, और बाबा दस फ़ुट दूर जा गिरे।",
@@ -2261,7 +2262,8 @@
      "image_prompt_first": "Underwater, a diver surrounded and entangled by masses of long black hair drifting in murky green water, torch beam, terrifying",
      "looks": {
       "aarav": "Aarav, 28, Indian man, short messy black hair, light stubble, black wetsuit and diving mask"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "दीवारों पर चेहरे उभर आए। डूबे हुए चेहरे। ठाकुर ख़ानदान के बेटे, जो पीढ़ियों से इसी पानी में उतरे थे।",
@@ -2271,7 +2273,8 @@
       "fog"
      ],
      "image_prompt_first": "Underwater stone walls with pale drowned men's faces emerging from the stone, eyes closed, mouths open, eerie green light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "उनमें से एक चेहरा आरव पहचानता था। बचपन की तस्वीरों से। उसके पापा।",
@@ -2319,7 +2322,8 @@
      "image_prompt_first": "Close-up of Kabir with fully white eyes holding the rope, a knife blade glinting in his other hand, Riya behind him realising",
      "looks": {
       "kabir": "Kabir, 27, Indian man, full black beard, maroon flannel shirt, plain white eyes"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "रिया के चीख़ने से पहले कबीर ने रस्सी काट दी। कटा हुआ सिरा साँप की तरह पानी में फिसल गया।",
@@ -3234,7 +3238,8 @@
      ],
      "motion": "Children run through the lanes, colourful fabrics flutter",
      "image_prompt_first": "A Rajasthani village in bright morning, doors open, children running in the lanes, women in colourful odhnis carrying water pots towards the stepwell",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
@@ -3313,7 +3318,8 @@
      "image_prompt_first": "Wet bare footprints on a modern apartment floor leading from a dark bathroom to a bed where a man sleeps, a faint figure in a white saree in the bathroom doorway",
      "refs": [
       "aarav"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   }

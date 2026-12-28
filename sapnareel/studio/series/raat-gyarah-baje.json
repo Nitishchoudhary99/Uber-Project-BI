@@ -176,7 +176,8 @@
       "ishaan"
      ],
      "who": "maa",
-     "image_prompt_first": "an elderly mother dropping a tea cup in a warm home kitchen, her son staring, broken cup on the floor"
+     "image_prompt_first": "an elderly mother dropping a tea cup in a warm home kitchen, her son staring, broken cup on the floor",
+     "qc_ok": true
     },
     {
      "narration": "उसी रात कुणाल घर आया। 'ईशान, ये कोई तुम्हारे साथ खेल रहा है। तुम्हारी हालत ठीक नहीं है। उन कॉल्स को भूल जाओ।' उसकी आवाज़ में फ़िक्र थी, पर आँखों में कुछ और।",
