@@ -836,7 +836,7 @@
     },
     {
      "narration": "फिर उसने अपने नंगे पैर की तरफ़ इशारा किया। जैसे पूछ रही हो, 'मेरा दूसरा जूता कहाँ है?' मैंने पलक झपकी। गली ख़ाली थी।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, a sandy lane. Exactly one child, large, seen from the waist up, facing us: Mishri, 6, short black hair with a white hairband, white party frock, her pale face wet, looks at us with a silent question and points down with one finger, her other arm hangs at her side. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, a sandy lane. Exactly one child, large, facing us, her feet not in the picture: Mishri, 6, short black hair with a white hairband, white party frock, her pale face wet, looks at us with a silent question, both arms hang at her sides. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "mishri"
@@ -1096,7 +1096,7 @@
    "scenes": [
     {
      "narration": "'डायन!' ये आवाज़ कुँवर भानु की थी। 'इसने मेरे बाप को खाया! इसने मास्टर जी को खाया!' जो लोग कल रात मेरे दरवाज़े पर लाइन में खड़े थे... आज उनके हाथ में पत्थर थे।",
-     "image_prompt": "Night, burning torches. Exactly one man in front, large, facing us: Kunwar Bhanu, 30, black curled moustache, slicked-back black hair, black bandhgala jacket, furious, his brows drawn together, shouts and points one finger at us with a stretched arm, full of hate; behind him, blurred, an angry crowd with torches. No sign and no letters anywhere",
+     "image_prompt": "Night, burning torches. Exactly one man in front, large, facing us: Kunwar Bhanu, 30, black curled moustache, slicked-back black hair, black bandhgala jacket, furious, his brows drawn together, shouts and points at us with both hands, full of hate; behind him, blurred, an angry crowd with torches. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "kunwar"
