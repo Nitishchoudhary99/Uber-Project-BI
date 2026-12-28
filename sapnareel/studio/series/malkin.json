@@ -81,7 +81,7 @@
     },
     {
      "narration": "उस रात अनन्या ने अमीर समर से शादी के लिए मना कर दिया। कामिनी मुस्कुराई। बोली, ठीक है, तो तेरी शादी इस घर के ड्राइवर से होगी।",
-     "image_prompt": "Night in a grand mirror-work hall of a Rajasthani haveli, warm chandelier light. Exactly two women, seen from the waist up, large in the picture. In front on the right Ananya, 26, long open black hair, small red bindi, soft pink dress with long sleeves and a pink dupatta, her face turned to us, in deep shock: eyes wide open and full of tears, one tear on her cheek, mouth open. Behind her on the left Kamini, 45, hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, watches her with a thin cold smile, lips closed",
+     "image_prompt": "Night in a grand haveli hall with a chandelier. Exactly two women, large, from the waist up. In front Ananya, 26, long open black hair, small red bindi, pink dress and dupatta, stares at us in shock, eyes wide, one hand over her open mouth, tears. Behind her Kamini, 45, tight bun, red silk saree, diamond necklace, looks at her with a thin cold smile",
      "camera": "push-in",
      "refs": [
       "ananya",
@@ -542,7 +542,7 @@
     },
     {
      "narration": "दीवार पर लाल लिपस्टिक से लिखा था, 'मेहँदी का रंग इस बार ख़ून से गहरा होगा।' नीचे टूटा हुआ शीशा पड़ा था। कामिनी जा चुकी थी।",
-     "image_prompt": "A bare grey prison cell, iron bars, a cold bulb, nobody inside, the door open. On the wall a big angry smear of dark red lipstick in the shape of a bridal mehndi hand, no letters; on the floor below a broken hand mirror and a crushed lipstick. Handwritten in Hindi: \"मेहँदी का रंग इस बार ख़ून से गहरा होगा\"",
+     "image_prompt": "An empty grey prison cell at night with one cold bulb, the barred doors stand open, nobody there. On the back wall four lines are written by hand in Hindi with red lipstick that runs down. On the floor in front lie a hand mirror and a red lipstick. Handwritten in Hindi: \"मेहँदी का रंग इस बार ख़ून से गहरा होगा\"",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",

@@ -220,7 +220,7 @@
     },
     {
      "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
-     "image_prompt": "Warm lamp light at night. Looking straight down on one old diary that lies open on a dark wooden table, one single page fills almost the whole picture. The page is empty, plain yellowed old paper with soft creases and slightly worn edges, completely blank, no writing, no letters, no lines, no stains. At the lower right edge the tip of a young woman's finger touches the paper. Everything completely sharp",
+     "image_prompt": "Warm lamp light at night. Looking straight down on one old open diary on a dark wooden table. On its yellowed page four short lines are written by hand in Hindi, the last one in red ink. At the lower right the finger of a woman points at the page. Everything sharp. Handwritten in Hindi: \"मार्च १९८७ आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। शांति ज़िंदा है।\"",
      "camera": "zoom-in",
      "fx": [
       "flicker"
@@ -640,7 +640,7 @@
     },
     {
      "narration": "नानाजी ने लिखा था, इंस्पेक्टर साहब, आग वाली रात मैंने महेंद्र रावत को कोठी के पीछे से भागते देखा था। उसके हाथ में मिट्टी के तेल का डिब्बा था। मैं गवाही दूँगा।",
-     "image_prompt": "Night in 1987, faded old film colours. Exactly one person, large in the front, seen from the front, his face and chest toward us: a young Indian man of 25 with a black moustache and a dark jacket runs on a forest path straight toward the camera, breathless, his eyes wide with fear, one old metal oil can in his hand. Far behind his back a big old wooden mansion stands in flames between tall deodar trees, orange firelight and smoke, the path behind him empty",
+     "image_prompt": "Night in a deodar forest, orange firelight. Exactly one man, large, from the waist up, his face turned to us: a young Indian man with a thick black moustache and a dark jacket runs toward us in panic, an old metal oil can in his hand. Far behind him a big old wooden mansion burns",
      "camera": "push-in",
      "mood": "dar",
      "fx": [

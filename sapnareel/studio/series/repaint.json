@@ -1,9 +1,5 @@
 {
  "malkin": {
-  "7.4": {
-   "prompt": "An empty grey prison cell at night with one cold bulb, the barred door stands open, nobody there. The back wall is large, plain and empty. On the floor in front of it lie a broken hand mirror and a red lipstick",
-   "refs": []
-  },
   "9.4": {
    "prompt": "Night in a glass office, city lights outside, behind her a dark screen with one falling red line. Exactly one person, large: Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, holds a phone to her ear, frightened, her mouth slightly open",
    "refs": [
@@ -32,13 +28,6 @@
   "20.4": {
    "prompt": "Golden dawn before the gate of a ruined palace. Exactly three women, seen from the waist up. In the middle, large, Kamini, 45, black hair in a bun, small red bindi, red silk saree with a gold border, holds out her two bare wrists side by side in front of her, metal handcuffs on both wrists, tears on her calm face. On each side of her stands one young policewoman in khaki uniform and cap",
    "refs": [
-    "kamini"
-   ]
-  },
-  "1.2": {
-   "prompt": "Night in a grand haveli hall with a chandelier. Exactly two women, large, from the waist up. In front Ananya, 26, long open black hair, small red bindi, pink dress and dupatta, stares at us in shock, eyes wide, one hand over her open mouth, tears. Behind her Kamini, 45, tight bun, red silk saree, diamond necklace, looks at her with a thin cold smile",
-   "refs": [
-    "ananya",
     "kamini"
    ]
   },
@@ -162,14 +151,6 @@
    "prompt": "Night, seen from low on the floor: one large plain sheet of white paper lies on dark floorboards, pushed in halfway under an old wooden door, a line of cold moonlight under the door. The paper is empty. Behind it the bare feet of one woman",
    "refs": []
   },
-  "2.8": {
-   "prompt": "Warm lamp light at night. Looking straight down on one old open diary on a dark wooden table, one large empty yellowed page fills almost the whole picture. At the lower right edge the tip of a woman's finger touches the paper. Everything sharp",
-   "refs": []
-  },
-  "7.2": {
-   "prompt": "Night in a deodar forest, orange firelight. Exactly one man, large, from the waist up, his face turned to us: a young Indian man with a thick black moustache and a dark jacket runs toward us in panic, an old metal oil can in his hand. Far behind him a big old wooden mansion burns",
-   "refs": []
-  },
   "17.7": {
    "prompt": "Night, hard flash light, inside a burnt stone mansion with black walls. Exactly one person, large, from the waist up, facing us: Shanti, 60, silver hair combed back, thin round glasses, pale yellow saree, cream shawl, sits on a wooden chair, a thick rope around her arms and the chair, frightened but proud",
    "refs": [
@@ -193,12 +174,6 @@
    "refs": [
     "aarav",
     "rukmini"
-   ]
-  },
-  "30.3": {
-   "prompt": "Golden morning at a wide calm river, marigold flowers float on the water. Exactly one person, large, from the chest up, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, silver bangles. Both her eyes are closed in peace, her hands folded in prayer before her chest, a soft smile, one tear on her cheek",
-   "refs": [
-    "kesar"
    ]
   },
   "1.4": {
