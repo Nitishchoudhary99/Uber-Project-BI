@@ -761,7 +761,7 @@ PlayResY: 1344
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: T,Noto Serif Devanagari,124,&H00FFFFFF,&H00FFFFFF,${accent},&H99000000,1,0,0,0,100,100,0,0,1,4,6,8,40,40,150,1
+Style: T,Noto Serif Devanagari,${series.poster.title_size || 124},&H00FFFFFF,&H00FFFFFF,${accent},&H99000000,1,0,0,0,100,100,0,0,1,4,6,8,40,40,${series.poster.title_size ? 70 : 150},1
 Style: L,Noto Sans Devanagari,40,&H00F0F0F0,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,2,3,2,60,60,120,1
 Style: B,Noto Sans Devanagari,30,${accent},&H00FFFFFF,&H00000000,&H99000000,1,0,0,0,100,100,6,0,1,1,2,2,60,60,60,1
 
