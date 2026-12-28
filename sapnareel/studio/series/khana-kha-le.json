@@ -1,0 +1,1863 @@
+{
+ "series": "खाना खा ले, बेटा",
+ "description": "एक माँ ने अपने बेटे के क़ातिल को घर में रखा है। उसे बेटा कहती है। और हर रात अपने हाथ से खाना खिलाती है। वो नहीं जानता, कि दाल में क्या है। या शायद... जानता है। काल्पनिक कहानी।",
+ "about": "An original KahaniTV Studio suspense drama set in an old house on the ghats of Banaras. A widow advertises for a son on hire for thirty days: a trap to find, by his voice, the man who was with her own son when he died. She feeds him with her own hands every night, and there is something in the food. But he knows more than she thinks. Fiction. 20 episodes of about 2 minutes, a longer finale.",
+ "lang": "hi",
+ "voice": "ai-female",
+ "voice_speed": 0.92,
+ "pause": 1.7,
+ "recap": true,
+ "format": "vertical",
+ "style": "cinematic photoreal Indian suspense drama film, 35mm, old Banaras house by the Ganga, warm kitchen firelight against cold blue river fog, film grain",
+ "grade": "eq=saturation=0.95,colorbalance=rs=0.03:bs=0.02",
+ "gemini_voice": "Aoede",
+ "gemini_style": "Narrate in Hindi as a calm, loving, dangerous mother telling a secret in a low voice at night, with long pauses",
+ "cast": {
+  "amma": {
+   "look": "Amma, 62, Indian mother, kind lined face, sharp eyes, round steel glasses, silver hair in a small bun, no bindi, cream cotton saree with a maroon border",
+   "voice": "hf_alpha",
+   "voice_speed": 0.88,
+   "pitch": 0.92
+  },
+  "bittu": {
+   "look": "Bittu, 27, lean Indian man, messy curly black hair, big smile, light stubble, a thin scar through his left eyebrow, mustard yellow sweater",
+   "voice": "hm_psi",
+   "voice_speed": 1.0,
+   "pitch": 1.04
+  },
+  "devesh": {
+   "look": "Devesh, 38, handsome Indian businessman, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, gold watch",
+   "voice": "hm_omega",
+   "voice_speed": 0.96,
+   "pitch": 0.94
+  },
+  "aman": {
+   "look": "Aman, 26, Indian man, soft kind face, neat short black hair, clean-shaven, white shirt",
+   "voice": "hm_psi",
+   "voice_speed": 0.98,
+   "pitch": 1.0
+  },
+  "muniya": {
+   "look": "Muniya, 9, small Indian girl, bright curious eyes, two short ponytails with white ribbons, blue school frock, white socks",
+   "voice": "hf_beta",
+   "voice_speed": 1.06,
+   "pitch": 1.2
+  },
+  "vaid": {
+   "look": "Vaid ji, 75, thin old Indian herbal doctor, long white beard, bald head, orange shawl over a white kurta",
+   "voice": "hm_omega",
+   "voice_speed": 0.86,
+   "pitch": 0.86
+  },
+  "nandini": {
+   "look": "Inspector Nandini, 34, Indian policewoman, short black hair, serious honest eyes, khaki police uniform, no cap",
+   "voice": "hf_alpha",
+   "voice_speed": 1.0,
+   "pitch": 1.0
+  }
+ },
+ "poster": {
+  "image_prompt": "an old Indian mother with round steel glasses, silver hair in a bun and a cream saree with a maroon border stands lit by firelight from below, smiles lovingly straight at us and holds out a full steel plate of food toward us with both hands, behind her in the dark a young man in a mustard yellow sweater sits at a table, chilling and tender",
+  "refs": [
+   "amma",
+   "bittu"
+  ],
+  "tagline": "वो उसे बेटा कहती है... और हर रात उसकी दाल में कुछ मिलाती है",
+  "color": "&H0030A0FF"
+ },
+ "parler_desc": "Divya speaks slowly in a low, warm, secretive voice, like a mother confessing something terrible very calmly at night, with long natural pauses, tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
+ "episodes": [
+  {
+   "title": "खाना खा ले, बेटा — बेटा चाहिए",
+   "mood": "mystery",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "आज मैंने अपने बेटे के क़ातिल को खाने पर बुलाया है। वो नहीं जानता... कि मैं जानती हूँ।",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight from below. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stirs a brass pot and smiles softly straight at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "मैंने अख़बार में इश्तिहार दिया था। 'बेटा चाहिए। तीस दिन के लिए। एक लाख रुपये।' पूरा बनारस हँसा। बोले, बुढ़िया पगला गई है।",
+     "image_prompt": "Early morning fog on the ghats of Banaras. An old tall house of worn stone stands above the river steps, a long line of young men waits in front of its wooden door, small boats on the water. No sign and no letters anywhere",
+     "camera": "tilt-up",
+     "refs": [],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "चौहत्तर लड़के आए। मैं सबसे बस एक लाइन बुलवाती। 'अम्मा, मैं आ गया।' आँखें बंद करके सुनती। और कहती, 'अगला।'",
+     "image_prompt": "Day in an old room with blue walls. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits very upright on a wooden chair with her eyes closed and listens, both hands on her knees. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "मुझे चेहरा नहीं चाहिए था। मुझे एक आवाज़ चाहिए थी। दो साल पहले, जिस रात मेरा अमन सड़क पर मरा... वो मुझसे फ़ोन पर बात कर रहा था। फ़ोन गिरा। पर कटा नहीं।",
+     "image_prompt": "Night, wet empty road, cold blue light. Close-up of exactly one mobile phone lying on the black asphalt, its glowing screen plain white, far behind it, blurred, two red tail lights. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "मैंने सब सुना। ब्रेक। मेरे बेटे की टूटती साँस। और फिर एक अजनबी की आवाज़। 'सॉरी भाई। सॉरी। आँखें बंद मत करना।' वो रिकॉर्डिंग मैंने दस हज़ार बार सुनी है।",
+     "image_prompt": "Night, one small lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds an old phone to her ear with both hands, eyes shut, a tear under her glasses. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "फिर पचहत्तरवाँ आया। बिखरे बाल। भौंह पर कट का निशान। दरवाज़े पर टिककर हँसा। 'सॉरी अम्मा, देर हो गई।' सॉरी। मेरा चश्मा हाथ से गिर गया।",
+     "image_prompt": "Day at an old carved wooden door, bright light behind him. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, green checked shirt, leans in the doorway and smiles widely. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "वही आवाज़। वही सॉरी। मैंने कहा, 'तुम। तुम ही मेरे बेटे बनोगे।' वो ख़ुशी से उछल पड़ा। उसे लगा, उसकी लॉटरी लग गई।",
+     "image_prompt": "Day in an old room with blue walls. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands very still, her face pale, a cold little smile. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, green checked shirt, laughs with joy. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "रात को मैंने दाल बनाई। जीरे का तड़का। अमन की पसंद की। और उसमें... एक पुड़िया। थाली उसके सामने रखी। सिर पर हाथ फेरा। और कहा, 'खाना खा ले, बेटा।'",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sits at a low table. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, bends over him, puts a steel plate of dal and roti in front of him and lays her hand lovingly on his hair, she looks at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — पहला कौर",
+   "mood": "mystery",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "उसने कौर तोड़ा। और रुक गया। 'अम्मा, आप नहीं खाएँगी?' मेरा दिल मुँह में आ गया। मैंने कहा, 'माँ बाद में खाती है, बेटा।' वो मुस्कुराया। और खा गया।",
+     "image_prompt": "Night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds a piece of roti dipped in dal right in front of his mouth and looks up at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "तीस पुड़ियाँ। वैद जी ने दी थीं। 'रोज़ एक। तीसवें दिन दिल चुपचाप रुक जाएगा, बहन। किसके लिए है?' मैंने कहा, 'एक चूहा है। घर में आने वाला है।'",
+     "image_prompt": "Dim old herbal shop full of glass jars and dried roots, one lamp. Exactly two people. On the left Vaid ji, 75, thin old man, long white beard, orange shawl, pushes a small bundle of folded white paper packets across the counter. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vaid",
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "शर्तें मेरी थीं। 'तीस दिन तुम अमन हो। उसका कमरा। उसके कपड़े। और रात का खाना, मेरे हाथ का। एक भी दिन छूटा, तो एक पैसा नहीं।'",
+     "image_prompt": "Night in an old room with blue walls, one lamp. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a folded mustard yellow sweater toward us with both hands, stern. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ]
+    },
+    {
+     "narration": "'तुम्हारा नाम क्या है?' 'जो आप रख दें। धंधा यही है, अम्मा। शादियों में भाई बनता हूँ, अर्थियों में बेटा। पिछले हफ़्ते एक तलाक़ में मामा बना था।'",
+     "image_prompt": "Night, firelight. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, grins and counts on his fingers, food on the plate in front of him. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "khushi"
+    },
+    {
+     "narration": "उसने अमन का पीला स्वेटर पहना, और सीढ़ियों से उतरा। और एक पल के लिए... भगवान माफ़ करे, बस एक पल के लिए, मेरा हाथ उसके बाल ठीक करने को उठ गया।",
+     "image_prompt": "Evening light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, comes down the stairs, one hand on the wall, an unsure shy smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "'एक कटोरी और मिलेगी, अम्मा?' मैं वहीं खड़ी रह गई। दो साल से किसी ने मेरे हाथ का खाना दोबारा नहीं माँगा था।",
+     "image_prompt": "Night, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands like a child. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a ladle and looks at him, shaken. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "आधी रात को सीढ़ी चरमराई। वो दबे पाँव नीचे आ रहा था। सीधा मेरे कमरे की तरफ़। जहाँ मेरी अलमारी है।",
+     "image_prompt": "Midnight in a dark old corridor, cold moonlight through a window. Exactly one man, seen from the front: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, walks barefoot on tiptoe toward us, one finger on his lips. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "उसने ताले पर हाथ रखा। मैं अँधेरे में बैठी सब देख रही थी। अच्छा। तो वो मुझे लूटने आया है। और मैं उसे मारने बैठी हूँ। देखते हैं... पहले कौन।",
+     "image_prompt": "Midnight in a dark bedroom, one stripe of moonlight. In front, large, facing us, Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits in a chair in the dark, only her face and glasses lit; behind her, blurred, a young man touches the lock of an old steel cupboard. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — सोमवार के लड्डू",
+   "mood": "mystery",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "तीसरा दिन। तीसरी पुड़िया। वो सुबह-सुबह छत पर गा रहा था। इतना बेसुरा, कि घाट के कबूतर उड़ गए। अमन भी ऐसे ही गाता था। मैंने खिड़की बंद कर दी।",
+     "image_prompt": "Golden morning on a flat roof above the Ganga. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sings loudly with open arms and closed eyes, pigeons fly up behind him. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "सोमवार को देवेश आया। अमन का दोस्त। हर हफ़्ते आता है। मुझे मौसी कहता है। अमन की चिता को आग देते वक़्त, मेरा हाथ उसी ने पकड़ा था।",
+     "image_prompt": "Day in an old room with blue walls. Exactly one man, large, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, smiles warmly and holds out a round golden sweet box with both hands. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ]
+    },
+    {
+     "narration": "'मौसी, देसी घी के लड्डू। अपने हाथ से बनवाए हैं। रोज़ एक खाना। आप कितनी कमज़ोर हो गई हैं।' सच कहता है। दो महीने से मुझे चक्कर आते हैं।",
+     "image_prompt": "Day in an old room with blue walls. Exactly two people sit side by side on a bench. On the left Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, puts a round golden laddoo into her hand with a caring look. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, tired, touches her forehead. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "amma"
+     ]
+    },
+    {
+     "narration": "'और मौसी... ये घर। इतनी सीढ़ियाँ, अकेली जान। होटल वाले पाँच करोड़ दे रहे हैं।' मैंने कहा, 'अमन इसी घर में पैदा हुआ था।' वो मुस्कुराया। 'जैसी आपकी मर्ज़ी।'",
+     "image_prompt": "Day, seen from the river: a beautiful tall old stone house with wooden balconies above the ghats of Banaras, one small old woman in a cream saree stands alone on the highest balcony. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "amma"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "डाकिया आया। हर महीने की तरह एक मनीऑर्डर। दो हज़ार। भेजने वाले का नाम नहीं। दो साल से आता है। शायद अमन के दफ़्तर से।",
+     "image_prompt": "Close-up of an old woman's hand that holds four folded Indian banknotes and a small plain yellow slip of paper, an old postman's brown leather bag behind it, morning light. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": []
+    },
+    {
+     "narration": "शाम को मुनिया आई। पड़ोस की है। नौ साल की। सब पूछती है। 'अम्मा, ये भैया सच्ची वाले हैं या किराए वाले?' बिट्टू हँसा। 'अभी किराए वाला हूँ। नौकरी पक्की करवा दो।'",
+     "image_prompt": "Evening light on old stone stairs. Exactly two people sit on a step. On the left Muniya, 9, two short ponytails, blue school frock, white socks, looks at him with a very serious questioning face. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, laughs. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "muniya",
+      "bittu"
+     ],
+     "mood": "khushi"
+    },
+    {
+     "narration": "बिट्टू। तो ये है उसका असली नाम। मैंने डिब्बा खोला। एक लड्डू उठाया। वो बोला, 'अम्मा, मैं भी?' मैंने दे दिया। क़ातिल को मीठा भी खिलाया मैंने।",
+     "image_prompt": "Evening, warm lamp light. Close-up of an old woman's hand that puts one round golden laddoo into a young man's open palm, an open box full of laddoos beside them. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": []
+    },
+    {
+     "narration": "तभी देवेश लौटा। अपना फ़ोन भूल गया था। उसने बिट्टू को देखा। बिट्टू ने उसे देखा। और बिट्टू के हाथ से लड्डू... गिर गया।",
+     "image_prompt": "Evening in an old room with blue walls. Exactly two men stand face to face, large. On the left Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, his smile is frozen. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, pale with shock, a broken laddoo on the floor between them. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "bittu"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — दो मेहमान",
+   "mood": "mystery",
+   "music": "quiet tense pulse, low strings, dark and restrained",
+   "scenes": [
+    {
+     "narration": "'मौसी, ये लड़का कौन है?' देवेश ने मुस्कुराते हुए पूछा। मैंने बिट्टू के कंधे पर हाथ रखा। 'मेरा बेटा है। तीस दिन के लिए।' कमरे में किसी ने साँस नहीं ली।",
+     "image_prompt": "Evening in an old room with blue walls. Exactly two people, large, facing us. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lays her hand on the young man's shoulder, calm. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stares at us, frightened. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "देवेश हँसा। बहुत देर तक। फिर उसने बिट्टू से हाथ मिलाया। और छोड़ा नहीं। 'कहीं मिले हैं हम?' बिट्टू बोला, 'नहीं साहब। मेरा चेहरा ही ऐसा है। सबको लगता है।'",
+     "image_prompt": "Evening. Extreme close-up of two men's hands in a handshake, the hand with the gold watch and white sleeve squeezes so hard that the other hand in a mustard yellow sleeve turns white. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैंने सोचा, एक चोर दूसरे को पहचान रहा है। देवेश व्यापारी है, लोगों को पढ़ लेता है। मुझे अच्छा लगा। कोई तो है... जो मेरी फ़िक्र करता है।",
+     "image_prompt": "Evening at the kitchen door. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, watches from the half dark, thinking, warm light on one side of her face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ]
+    },
+    {
+     "narration": "रात को मैं छत पर कपड़े उतारने गई। नीचे गली में दो परछाइयाँ थीं। देवेश। और बिट्टू। देवेश उसके कान में कुछ कह रहा था। बिट्टू सिर हिला रहा था। नहीं। नहीं। फिर... हाँ।",
+     "image_prompt": "Night, seen from above into a narrow stone lane, fog, one yellow street lamp. Exactly two men stand close together. Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, whispers into the ear of Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, who looks at the ground. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "वो ऊपर आया तो पसीने में भीगा था। 'कौन था?' 'कोई नहीं, अम्मा। रास्ता पूछ रहा था।' पहला झूठ जो मैंने पकड़ा। मैंने दाल में पुड़िया डाली। और चम्मच दो बार घुमाया।",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight from below. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lets white powder fall from a small folded paper into a pot, her face hard. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "उसने खाया। हमेशा की तरह, दो कटोरी। फिर मैंने मीठे के लिए डिब्बा खोला। अपना वाला लड्डू उठाया ही था... कि उसने मेरे हाथ से झपट लिया। और पूरा मुँह में ठूँस लिया।",
+     "image_prompt": "Night, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his cheeks full, has just snatched a laddoo from her hand and stuffs it into his mouth. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, surprised, her hand still open. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ]
+    },
+    {
+     "narration": "'भुक्खड़ कहीं का!' मैं चिल्लाई। मुनिया हँस-हँसकर लोट गई। बिट्टू भी हँसा। मुँह भरा हुआ। पर उसकी आँखें... नहीं हँस रही थीं।",
+     "image_prompt": "Night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his cheeks full of food, tries to grin, his eyes wet and deeply afraid. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "उस रात वो फिर मेरे कमरे में आया। अलमारी के पास। इस बार ताला खुलने की आवाज़ आई। खट। मैंने आँखें बंद रखीं। और मन में गिना। सत्ताईस पुड़ियाँ बाक़ी।",
+     "image_prompt": "Midnight in a dark bedroom, cold moonlight. Close-up of a young man's hand in a mustard yellow sleeve that turns a small key in the lock of an old green steel cupboard. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — उस रात की थाली",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "मेरी रसोई में एक थाली है, जो दो साल से ढकी रखी है। मैंने उसे कभी धोया नहीं। उसे कोई नहीं छूता। वो... उस रात की थाली है।",
+     "image_prompt": "Dim light in an old kitchen in Banaras. On a high wooden shelf stands exactly one steel plate covered with another plate, thick dust on it, one thin beam of light falls on it. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "उस दिन मेरा जन्मदिन था। अमन ने कहा था, आठ बजे तक आ जाऊँगा। मैंने उसकी पसंद की दाल बनाई। आठ बजे। नौ बजे। दस बजे। दाल तीन बार गरम की।",
+     "image_prompt": "Two years ago, night in an old kitchen in Banaras with a clay stove and brass pots. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits alone at a low table in front of a full plate of food and looks at the door, waiting. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "ग्यारह बजे उसका फ़ोन आया। 'अम्मा, निकल रहा हूँ, बस...' मैं फट पड़ी। 'मत आना! अब कभी मत आना! मर गई तेरी माँ!' उधर से आवाज़ आई, 'अम्मा, सुनो तो...' और फिर ब्रेक।",
+     "image_prompt": "Two years ago, night in an old kitchen in Banaras with a clay stove and brass pots. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, shouts angrily into an old phone. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "ये मेरी आख़िरी बात थी अपने बेटे से। मत आना। किसी को नहीं बताया मैंने। न देवेश को, न पुलिस को। आपको बता रही हूँ।",
+     "image_prompt": "Night, one small lamp. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks straight at us, broken, ashamed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "सातवें दिन मैं बाज़ार से लौटी। रसोई चमक रही थी। बर्तन धुले हुए। बिट्टू बाँहें चढ़ाए खड़ा था। ख़ुश। 'अम्मा, सरप्राइज़!' और उसके हाथ में... वो थाली थी। धुली हुई।",
+     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots, everything shining clean. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sleeves rolled up, soap on his hands, proudly holds up one shining clean steel plate. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "मुझे नहीं पता मेरे अंदर से क्या निकला। मैंने उसे थप्पड़ मारा। एक। दो। तीन। 'वो उसका खाना था! वो उसका आख़िरी खाना था!'",
+     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, screams in grief with raised hand. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds the plate to his chest, his cheek red, does not defend himself. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "वो हिला भी नहीं। हाथ बाँधे खड़ा रहा। फिर बहुत धीरे से बोला, 'और मार लीजिए, अम्मा। मेरा बनता है।'",
+     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his cheek red, looks down, tears run down his face, he does not wipe them. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "मेरा हाथ हवा में रुक गया। मेरा बनता है? एक थाली धोने के लिए? या... उसे पता है, कि ये किसका घर है?",
+     "image_prompt": "Day. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, her raised hand stopped in the air, suspicion and fear in her eyes behind the round glasses. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — मुर्ग़ा",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "रिकॉर्डिंग में एक और चीज़ है। ब्रेक के बाद, और उस आवाज़ से पहले, एक फ़ोन बजता है। बाँसुरी की धुन। क़ातिल का फ़ोन। मैंने तय किया, आज बिट्टू का फ़ोन बजाकर देखूँगी।",
+     "image_prompt": "Morning light at a window. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds an old phone, one finger over it, listens, tense. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैंने नंबर मिलाया। ऊपर से आवाज़ आई। 'कुकड़ूँ कूँ! कुकड़ूँ कूँ!' मुर्ग़ा। उसकी रिंगटोन मुर्ग़ा थी। बदल ली होगी। चालाक है।",
+     "image_prompt": "Morning on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, just woken up, his curly hair stands in all directions, fumbles with a ringing phone, embarrassed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "khushi"
+    },
+    {
+     "narration": "थप्पड़ वाली बात उसने दोबारा नहीं छेड़ी। बस शाम को बोला, 'अम्मा, चलिए।' मुझे नाव पर बिठाया। दो साल से मैं गंगा के सामने रहती थी। और एक बार भी नाव में नहीं बैठी थी।",
+     "image_prompt": "Golden evening on the Ganga, the ghats of Banaras behind. Exactly two people in a small wooden rowing boat. In front Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits and holds on to the edge. Behind her Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, rows and smiles. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "'अम्मा, आप कभी हँसती नहीं?' 'भूल गई।' उसने चप्पू छोड़ा, और नाक पर अँगूठा रखकर ऐसी शक्ल बनाई... ऐसी शक्ल, कि मैं हँस पड़ी। ज़ोर से। घाट वालों ने मुड़कर देखा।",
+     "image_prompt": "Golden evening on the Ganga. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, laughs out loud with her whole face, wind in her silver hair. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "लौटते हुए उसने मेरा हाथ पकड़ा। सीढ़ियाँ गीली थीं। मैंने छुड़ाया नहीं। रात को साथ बैठकर भुट्टे खाए। और सोने से पहले मुझे याद आया। मैं... पुड़िया डालना भूल गई थी।",
+     "image_prompt": "Blue evening on wet stone steps by the river. Exactly two people. On the left Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds her hand and helps her up. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at their hands. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu",
+      "amma"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "मैं अमन की तस्वीर के सामने खड़ी हो गई। 'माफ़ कर दे, बेटा। माँ भटक गई थी।' वो तस्वीर में मुस्कुरा रहा था। वैसे ही, जैसे वो हर ग़लती माफ़ कर देता था।",
+     "image_prompt": "Night in a blue-walled room. On the wall hangs one framed photograph of a smiling young man: Aman, 26, neat short black hair, clean-shaven, white shirt, a marigold garland around it, a small oil lamp below. In front of it, seen from the side, exactly one woman: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, folded hands. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aman",
+      "amma"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "अगली शाम मैंने दाल में एक नहीं... दो पुड़ियाँ डालीं। एक उस दिन की। और एक... मेरी भूल की।",
+     "image_prompt": "Night, firelight from below. Close-up of an old woman's two hands over a brass pot of yellow dal, she empties two small folded white papers into it at the same time. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "उसने पहला कौर लिया। रुका। मेरी तरफ़ देखा। और मुस्कुराकर बोला, 'अम्मा, आज नाराज़ हैं क्या?'",
+     "image_prompt": "Night, firelight. Exactly one man, extreme close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, a sad gentle smile, looks straight into our eyes as if he knows everything. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — खाना खा लो, अम्मा",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "बारहवें दिन मैं गिर पड़ी। आँखों के आगे अँधेरा। हाथ-पैर ठंडे। आख़िरी चीज़ जो मैंने सुनी, वो थी, 'अम्मा! अम्मा! आँखें बंद मत करना!' वही शब्द। वही आवाज़।",
+     "image_prompt": "Day on old stone stairs. Exactly two people. Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, on his knees, holds the old woman in his arms and shouts in panic, his face toward us. The woman is Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, eyes closed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu",
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "आँख खुली तो बिस्तर पर थी। वो पास बैठा था, कटोरा लेकर। ज़िंदगी में पहली बार किसी ने मुझसे कहा, 'खाना खा लो, अम्मा।'",
+     "image_prompt": "Night in an old bedroom, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sits beside the bed, holds a steel bowl and stretches a spoon toward us, tired and worried. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "खिचड़ी थी। मैं उसे देखती रही। मेरे मन में एक ही बात थी। इसे पता चल गया है। अब ये मुझे मार रहा है। उसने मेरी आँखें पढ़ लीं। चम्मच अपने मुँह में डाला। निगला। 'देखिए, ठीक है।'",
+     "image_prompt": "Night, one lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lies on a pillow without her glasses, stares at the spoon in front of her with deep mistrust. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "इतनी बुरी खिचड़ी मैंने ज़िंदगी में नहीं खाई। नमक कहीं था, कहीं नहीं। पर गरम थी। किसी और के हाथ की गरम चीज़... मैं भूल गई थी, कैसी होती है।",
+     "image_prompt": "Night, warm lamp light. Exactly two people. On the left Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, feeds her with a spoon. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits in bed under a blanket and eats, her eyes wet. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu",
+      "amma"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "'तुम्हारी माँ कहाँ है, बिट्टू?' 'पता नहीं। अनाथालय के गेट पर एक टिफ़िन में छोड़ गई थीं मुझे। टिफ़िन में दो रोटियाँ भी थीं, अम्मा। मतलब... भूखा नहीं छोड़ा था।'",
+     "image_prompt": "Night, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, smiles while his eyes fill with tears. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "मैंने मुँह दीवार की तरफ़ कर लिया। वो सारी रात मेरे पैर दबाता रहा। मैंने मन ही मन कहा, मत कर। मत कर ये। मैं तुझे मार रही हूँ, पगले।",
+     "image_prompt": "Late night, one lamp. Exactly two people. In front, large, Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lies on her side with her face toward us, eyes open, tears on the pillow. Behind her at the foot of the bed Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, presses her feet, half asleep. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "बुख़ार में मैंने एक सपना देखा। या सपना नहीं था। बिट्टू मेरे तकिए के नीचे हाथ डाल रहा था। चाबी निकाली। अलमारी खोली। अंदर हाथ डाला। और फिर... बंद कर दी।",
+     "image_prompt": "Deep night, cold moonlight, blurred edges like a fever dream. Exactly one man, seen from the side: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stands at an open old green steel cupboard with one arm inside, looks back over his shoulder toward us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "सुबह चाबी वापस तकिए के नीचे थी। बुख़ार उतर गया था। और मेरे अंदर कुछ और चढ़ गया था। मैंने कैलेंडर देखा। सत्रह दिन। सत्रह दिन बाद वो मर जाएगा। और मुझे... गिनना अच्छा नहीं लग रहा था।",
+     "image_prompt": "Morning light. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits on the edge of the bed, a small iron key on her open palm, looks at it, torn. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — बोल दूँगा",
+   "mood": "mystery",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "मैंने फिर वो रिकॉर्डिंग सुनी। रोज़ रोने के लिए सुनती थी। उस रात पहली बार... सुनने के लिए सुनी।",
+     "image_prompt": "Night, one small lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds an old phone to her ear, her eyes open and sharp, concentrating. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ]
+    },
+    {
+     "narration": "'सॉरी भाई। आँखें बंद मत करना।' फिर एक धीमी सी फुसफुसाहट। अमन की। समझ नहीं आती, क्या कहा। दो साल में कभी नहीं आई। और फिर वो आवाज़ रोते हुए कहती है, 'हाँ भाई। बोल दूँगा।'",
+     "image_prompt": "Night, wet empty road, cold blue light. Close-up of two men's hands that hold each other tightly on the black asphalt, one white sleeve, one green checked sleeve, rain drops. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "बोल दूँगा। क्या बोल देगा? किसको? और क़ातिल... रो क्यों रहा था?",
+     "image_prompt": "Night, one small lamp. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lowers the phone slowly, a terrible question in her eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "पुलिस ने दो साल पहले फ़ाइल बंद कर दी थी। 'अँधेरा था, अम्मा। आवाज़ से कोई नहीं मिलता।' इसीलिए मैंने ख़ुद ढूँढा। रिकॉर्डिंग में वो रोते हुए बोलता जाता है, 'मैं किराए का भाई बनता हूँ, भाई। शादियों में।' तब मुझे इश्तिहार सूझा।",
+     "image_prompt": "Evening in an old room with blue walls. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits at a table covered with old newspapers, a pencil in her hand, determined. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "रात को मैंने रोटी बेलते हुए पूछा, 'बिट्टू, कभी किसी से कोई वादा किया है?' उसके हाथ से गिलास छूट गया।",
+     "image_prompt": "Night, firelight. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, rolls out a roti and watches him from the corner of her eye. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, frozen, a steel glass falls from his hand. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "वो बहुत देर चुप रहा। फिर बोला, 'किया था, अम्मा। एक आदमी से। दो साल हो गए। रोज़ सोचता हूँ, आज निभा दूँगा। हिम्मत नहीं होती।'",
+     "image_prompt": "Night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, looks into the fire, his chin trembles. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "'क्या वादा था?' उसने मुँह खोला। मैंने साँस रोक ली। और तभी... फ़ोन बज उठा। देवेश था। 'मौसी, अकेली हैं? ध्यान से सुनिए।'",
+     "image_prompt": "Night, warm light. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a phone to her ear and looks past us with alarm. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'मैंने पता करवाया है। वो लड़का चोर है। चार घरों से निकाला गया है। अभी के अभी अपनी अलमारी देखिए, मौसी।'",
+     "image_prompt": "Night in a rich dark office, one green desk lamp. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, speaks softly into his phone, a thin smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — गिनती",
+   "mood": "mystery",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "आधी रात को मैंने अलमारी खोली। तीन साल की पेंशन। अमन के बीमे के पैसे। कुल दो लाख अस्सी हज़ार। लाल पोटली में। मैंने गिनना शुरू किया।",
+     "image_prompt": "Midnight in an old bedroom, one candle. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits on the floor in front of an open old green steel cupboard, an open red cloth bundle with banknotes in her lap. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "मैं तैयार थी। कम निकलेंगे, तो कल दाल में तीन पुड़ियाँ डालूँगी। गिना। फिर दोबारा गिना। फिर तीसरी बार।",
+     "image_prompt": "Midnight, candle light. Close-up of an old woman's two hands that count worn Indian banknotes on a red cloth. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "पैसे कम नहीं थे। पैसे... ज़्यादा थे। पूरे इकतालीस हज़ार ज़्यादा।",
+     "image_prompt": "Midnight, candle light. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stunned, the candle flame shines in her round glasses. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मतलब वो रात को मेरी अलमारी से पैसे निकालता नहीं था। रखता था। कभी पाँच सौ। कभी दो सौ। मुड़े हुए, पसीने से भीगे हुए नोट।",
+     "image_prompt": "Midnight, cold moonlight. Close-up of a young man's hand in a mustard yellow sleeve that pushes a few crumpled banknotes into a red cloth bundle inside an old steel cupboard. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": []
+    },
+    {
+     "narration": "पोटली के नीचे एक और चीज़ थी, जो मेरी नहीं थी। रबर बैंड में बँधी रसीदें। मनीऑर्डर की। चौबीस। हर महीने की एक। सबके ऊपर मेरा पता।",
+     "image_prompt": "Midnight, candle light. Close-up of an old woman's hand that lifts a small bundle of plain yellow paper slips with a rubber band around it out of a dark steel cupboard. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "वो दो हज़ार, जो हर महीने आते थे। अमन के दफ़्तर से नहीं। वो बिट्टू भेजता था। किराए का बेटा। जो शादियों में नाचकर तीन सौ रुपये कमाता है।",
+     "image_prompt": "Night at a noisy wedding street procession, brass band lamps. Exactly one man in front, large: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, a cheap shiny jacket, dances with a tired forced smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "सामने वाले कमरे से उसके खाँसने की आवाज़ आई। फिर दरवाज़े के पीछे से वो बोला, 'अम्मा, सो जाइए। आपकी बत्ती जल रही है।' वो भी जाग रहा था। मेरी फ़िक्र में।",
+     "image_prompt": "Before dawn, blue light. Exactly one person: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits on the floor in the middle of the room, yellow paper slips spread around her, turns her head toward a closed door. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "क़ातिल मुझे दो साल से पैसे भेज रहा था। अपना पेट काटकर। अब आप बताइए। मैं उसकी दाल में क्या डालूँ?",
+     "image_prompt": "Before dawn, blue light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks straight at us, lost, a small folded white paper between her fingers. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — मीठी दाल",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "मैं सारी पुड़ियाँ लेकर घाट पर पहुँची। सोलह बची थीं। गंगा में कोहरा था। कहते हैं, यहाँ सब धुल जाता है। मैंने मुट्ठी खोल दी।",
+     "image_prompt": "Foggy dawn on the stone steps of the Ganga. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands at the edge of the water and lets small folded white papers fall from her open hand into the river. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "पीछे से मुनिया बोली, 'अम्मा, क्या फेंका?' मैंने कहा, 'चूहे की दवा।' 'चूहा मर गया?' मैंने पानी को देखा। 'नहीं रे। पता चला... वो चूहा था ही नहीं।'",
+     "image_prompt": "Foggy dawn on the stone steps of the Ganga. Exactly two people. On the left Muniya, 9, two short ponytails, blue school frock, white socks, looks up curiously. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at the river. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "muniya",
+      "amma"
+     ],
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "उस रात मैंने दाल बनाई। सिर्फ़ दाल। जीरा। लहसुन। हींग। और अपने हाथ को बार-बार देखती रही, कि कहीं आदत से कुछ और तो नहीं डाल रहा।",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, bright warm firelight. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, puts cumin into a steaming brass pot, tender and careful. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "मैंने दो थालियाँ लगाईं। वो दूसरी थाली को देखता रह गया। 'ये किसकी है, अम्मा?' मैंने कहा, 'मेरी। आज माँ भी साथ खाएगी।'",
+     "image_prompt": "Night, warm firelight. Exactly two people sit face to face at a low table with two plates of food. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, smiles shyly. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stares at the second plate. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "उसकी आँखें भर आईं। मुझे समझ नहीं आया क्यों। उसने मेरी थाली देखी। फिर अपनी। फिर मुझे। और ऐसे हँसा... जैसे किसी ने उसकी फाँसी माफ़ कर दी हो।",
+     "image_prompt": "Night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, laughs with tears in his eyes, deeply relieved. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "उसने पहला कौर लिया। आँखें बंद कर लीं। 'अम्मा, आज दाल... मीठी है।' मैंने सोचा, मज़ाक़ कर रहा है।",
+     "image_prompt": "Night, warm firelight. Exactly one man, extreme close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, eats with closed eyes, a tear on his cheek, happy. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "मैंने देवेश का लाया लड्डू तोड़ा। आधा ख़ुद को, आधा उसको। उसने दोनों आधे ले लिए। 'भुक्खड़।' 'हाँ अम्मा। आपके हिस्से का भी मैं ही खाऊँगा। हमेशा।'",
+     "image_prompt": "Night, warm firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds both halves of a broken laddoo and grins. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, laughs and shakes her finger at him. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "khushi"
+    },
+    {
+     "narration": "मैं उस रात चैन से सोई। दो साल में पहली बार। मुझे लगा, ज़हर ख़त्म हो गया। मुझे नहीं पता था... कि वो अब भी रोज़, मेरे ही हाथ से, खा रहा था।",
+     "image_prompt": "Night in an old kitchen, the fire has almost gone out. Exactly one round golden sweet box with laddoos stands on a dark shelf in a thin beam of cold moonlight, nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — पहले दिन से",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "बाईसवें दिन, आधी रात को, मुझे किसी के बोलने की आवाज़ आई। बिट्टू। अमन के कमरे से। वो किसी से बातें कर रहा था। वहाँ कोई और था ही नहीं।",
+     "image_prompt": "Midnight in a dark corridor, a warm stripe of light falls from a door that stands ajar. Exactly one person: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, a shawl around her shoulders, walks toward the door, listening. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैंने दरवाज़े की दरार से देखा। वो अमन की तस्वीर के सामने ज़मीन पर बैठा था। जैसे कोई छोटा भाई, बड़े भाई के पास बैठता है।",
+     "image_prompt": "Night in a blue-walled room, one oil lamp. Exactly one man, seen from the side: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sits cross-legged on the floor and looks up at one framed photograph of a smiling young man: Aman, 26, neat short black hair, clean-shaven, white shirt, marigold garland around it. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu",
+      "aman"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "'भाई, आज भी मैं नहीं बोल पाया। अम्मा आज हँस रही थीं। अगर बता दिया... तो फिर कभी नहीं हँसेंगी।'",
+     "image_prompt": "Night, oil lamp light. Exactly one man, close-up: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, speaks softly upward, guilty, one tear. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'पर एक ख़ुशख़बरी है भाई। अम्मा ने दाल में वो कड़वी चीज़ डालनी बंद कर दी। पूरे हफ़्ते से।' मेरे पैरों के नीचे से ज़मीन निकल गई।",
+     "image_prompt": "Night, seen through a door that stands ajar. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, one stripe of warm light over her face, horror in her eye behind the round glasses. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'पहले दिन से कड़वी थी। पहले कौर से। मैं समझ गया था, अम्मा को सब पता है। मैंने सोचा, चलो। उनका हक़ है। इसीलिए रोज़ दो कटोरी खाता था। उन्हें अच्छा लगता है ना, जब मैं ज़्यादा खाता हूँ।'",
+     "image_prompt": "Night, oil lamp light. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sits on the floor, hugs his knees and smiles like a child through his tears. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "मैं दीवार पकड़कर बैठ गई। 'एक कटोरी और मिलेगी, अम्मा?' वो जानता था। हर रात। वो जानता था कि मैं उसे मार रही हूँ। और वो... माँगकर खाता था।",
+     "image_prompt": "Night in a dark corridor. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, has slid down along the wall to the floor, both hands over her mouth, weeping without a sound. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "कोई अपने क़ातिल से ऐसे प्यार नहीं करता। ऐसे प्यार... सिर्फ़ बेटे करते हैं।",
+     "image_prompt": "Night, firelight, a memory. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands and smiles lovingly at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "मैंने फ़ैसला कर लिया। सुबह उसके पैर पकड़ लूँगी। सब बता दूँगी। सब पूछ लूँगी। बस सुबह हो जाए। पर सुबह... कुछ और लेकर आई।",
+     "image_prompt": "Blue hour before dawn. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, wipes her tears, determined; pale fog glows in the window behind her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "fog"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — खीर",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, dark and restrained",
+   "scenes": [
+    {
+     "narration": "मैंने खीर बनाई। अमन के हर जन्मदिन पर बनाती थी। दो साल बाद चूल्हे पर दूध चढ़ा, और घर में वो ख़ुशबू फैली, जो आपके बोलने से पहले ही माफ़ी माँग लेती है।",
+     "image_prompt": "Early morning in an old kitchen in Banaras with a clay stove and brass pots, soft sunbeams and steam. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stirs a pot of white milk pudding and smiles nervously. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "'बिट्टू! नीचे आ, बेटा!' पहली बार मैंने उसे अमन नहीं कहा। बिट्टू कहा। और बेटा भी। दोनों एक साथ।",
+     "image_prompt": "Morning at the foot of old stone stairs. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a small steel bowl with white pudding in both hands and looks up with love. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "वो सीढ़ियों पर आया। दीवार पकड़कर। चेहरा काग़ज़ जैसा सफ़ेद। पर मुस्कुरा रहा था। 'अम्मा... आज आपने मेरा नाम लिया।'",
+     "image_prompt": "Morning light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his face white as paper, dark rings under his eyes, holds on to the wall and smiles weakly. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "और वो आख़िरी तीन सीढ़ियाँ... एक साथ गिरा। कटोरा मेरे हाथ से छूटा। सफ़ेद खीर पर एक लाल बूँद गिरी। फिर दूसरी। उसके होंठों से।",
+     "image_prompt": "Morning light on a grey stone floor. Close-up of an overturned steel bowl, white milk pudding spilled around it, exactly two small red drops on the white. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "अस्पताल। सफ़ेद बत्तियाँ। लोग दौड़ रहे थे। मैं उसका पीला स्वेटर सीने से लगाए खड़ी थी। दो साल पहले भी मैं यहीं खड़ी थी। इसी दरवाज़े के बाहर।",
+     "image_prompt": "Cold white hospital corridor. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands alone in front of a closed white door and presses a mustard yellow sweater to her chest. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "डॉक्टर बाहर आई। 'माँ जी, इसे कोई धीरे-धीरे ज़हर दे रहा है। हफ़्तों से।' मैंने सिर झुका लिया। 'हाँ', मैं कहने ही वाली थी... 'मैं।'",
+     "image_prompt": "Cold white hospital corridor. Exactly one woman, large, facing us: a doctor of 45 with a white coat, a stethoscope and hair in a low bun, speaks gravely. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "'और सबसे बुरी बात', डॉक्टर ने काग़ज़ पलटा, 'आख़िरी ख़ुराक कल रात की है।'",
+     "image_prompt": "Cold white hospital light. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, her mouth half open, a confession has just frozen on her lips. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "कल रात? मैंने तो पुड़ियाँ सात दिन पहले गंगा में बहा दी थीं। तो फिर मेरे घर में, मेरे बेटे को... ज़हर कौन दे रहा है?",
+     "image_prompt": "Cold white hospital corridor at night, lights go out one after the other behind her. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands still, her eyes slowly turn hard. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — भुक्खड़",
+   "mood": "emotional",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "मैं घर लौटी, और रसोई की एक-एक चीज़ सूँघी। नमक। हल्दी। आटा। पानी का घड़ा। सब ठीक था। मैं पागल हो रही थी।",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, everything pulled out of the shelves. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, on her knees among open jars and spices, smells a handful of flour, frantic. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "तभी कोने से एक आवाज़ आई। महारानी। वो बिल्ली, जो हर शाम बिट्टू की थाली के पास बैठती है। ज़मीन पर पड़ी थी। उसके पास... लड्डू का चूरा था।",
+     "image_prompt": "Night, lamp light on a stone kitchen floor. Exactly one orange and white cat lies weakly on her side, eyes half open, a few yellow crumbs of a sweet beside her. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "लड्डू। देवेश के लड्डू। जो हर सोमवार आते हैं। मेरे लिए। 'रोज़ एक खाना, मौसी।' और दो महीने से... मुझे चक्कर आते थे।",
+     "image_prompt": "Night, lamp light. Close-up of exactly one open round golden sweet box, three round golden laddoos left inside, a hard shadow over it. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "मुनिया दरवाज़े पर खड़ी रो रही थी। 'अम्मा, महारानी मर जाएगी? मैंने तो एक ही टुकड़ा दिया था। भैया ने मना किया था। बोले थे, ये लड्डू कोई नहीं खाएगा। सिर्फ़ मैं।'",
+     "image_prompt": "Night at the kitchen door, lamp light. Exactly one child, large, facing us: Muniya, 9, two short ponytails, blue school frock, white socks, cries with her fists at her eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "muniya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'कब बोला था?' 'उसी दिन, जब वो घड़ी वाले अंकल आए थे। मैंने पूछा, क्यों? भैया बोले... क्योंकि अम्मा को मीठा मना है। पर अम्मा मानेंगी नहीं। तो उनके हिस्से का मैं खा लूँगा।'",
+     "image_prompt": "Night, lamp light. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, kneels and holds the girl's shoulders. On the right Muniya, 9, two short ponytails, blue school frock, white socks, tells her something through tears. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "muniya"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "मुझे सब याद आने लगा। मेरे हाथ से झपटा हुआ लड्डू। भरे हुए गाल। डरी हुई आँखें। दोनों आधे। 'आपके हिस्से का भी मैं ही खाऊँगा, अम्मा। हमेशा।'",
+     "image_prompt": "Night, warm firelight, a memory. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his cheeks full, tries to grin, tears in his frightened eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "मैं उसे भुक्खड़ कहती थी। मैं सब पर हँसती थी। और वो... मेरा ज़हर खा रहा था। मेरे हाथ से।",
+     "image_prompt": "Night. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, tears run down under her glasses, her lips tremble. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "दाल में मेरा ज़हर। लड्डू में देवेश का। एक लड़का दोनों खा गया, और किसी से कुछ नहीं कहा। मैंने आँसू पोंछे। डिब्बा बंद किया। कल सोमवार था।",
+     "image_prompt": "Night in a dark kitchen, one candle. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, closes the lid of a round golden sweet box with both hands, dead calm, cold eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "gussa",
+     "fx": [
+      "flicker"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — बाँसुरी",
+   "mood": "mystery",
+   "music": "quiet tense pulse, low strings, dark and restrained",
+   "scenes": [
+    {
+     "narration": "सोमवार। ठीक ग्यारह बजे। नया डिब्बा लेकर देवेश आया। 'मौसी! सुना वो लड़का अस्पताल में है? मैंने कहा था ना, नशेड़ी है।' मैंने उसे अंदर बिठाया।",
+     "image_prompt": "Day at an old carved wooden door. Exactly one man, large, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, smiles with false concern, a new round golden sweet box in his hands. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'आप अकेली रह गईं फिर से। अब ज़िद छोड़ दीजिए, मौसी।' उसने काग़ज़ मेज़ पर रखे। घर के काग़ज़। 'बस एक दस्तख़त। फिर मैं आपको अपने पास ले जाऊँगा। माँ की तरह।'",
+     "image_prompt": "Day in an old room with blue walls. Exactly two people sit at a table. On the left Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, pushes a stack of blank white papers and a pen across the table. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at the pen. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैं सोच रही थी। वो घर के लिए मुझे मार रहा है। ठीक है। समझ में आता है। लालची है। पर बिट्टू इससे इतना डरता क्यों है? और उसे कैसे पता चला... लड्डू में क्या है?",
+     "image_prompt": "Day in an old room with blue walls. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at us over the rim of her glasses, thinking fast, a polite empty smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ]
+    },
+    {
+     "narration": "और तभी एक फ़ोन बजा। देवेश की जेब में। एक मीठी, धीमी... बाँसुरी।",
+     "image_prompt": "Day. Extreme close-up of a man's chest: grey Nehru jacket, white kurta, a phone glows through the breast pocket, his hand with a gold watch moves quickly toward it. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "वही धुन। दस हज़ार बार सुनी हुई। ब्रेक के बाद। मेरे बेटे की साँस के बीच। वो फ़ोन बिट्टू का नहीं था। कभी नहीं था।",
+     "image_prompt": "The day around her turns dark. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, frozen, her pupils wide, the blood leaves her face. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'सॉरी मौसी, हमेशा साइलेंट रखता हूँ, आज भूल गया।' दो साल से वो मेरे घर में फ़ोन साइलेंट रखता था। दो साल से उसने मेरे बेटे की तस्वीर पर फूल चढ़ाए थे।",
+     "image_prompt": "Day in a blue-walled room, a memory. Exactly one man, seen from the side: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, lays marigolds in front of one framed photograph of a smiling young man: Aman, 26, neat short black hair, clean-shaven, white shirt. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "aman"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मेरा हाथ काँप रहा था। मैंने उसे पल्लू में छुपा लिया। चिल्लाऊँ? पुलिस? एक बुढ़िया, और एक धुन? कौन मानेगा? मैं उठी। और मुस्कुराई।",
+     "image_prompt": "Day in an old room with blue walls. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands up with a warm motherly smile, one trembling fist hidden in the end of her saree. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'दस्तख़त कर दूँगी, बेटा। पर इस अमावस को, अमन की बरसी पर। उस दिन घर आना।' मैंने उसके सिर पर हाथ रखा। 'और भूखे मत आना। नहीं... भूखे ही आना।'",
+     "image_prompt": "Day in an old room with blue walls. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lays her hand on the man's hair like a blessing, her eyes cold as ice toward us. On the right Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, sits and smiles, satisfied. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "devesh"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — चूहे की दवा",
+   "mood": "mystery",
+   "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
+   "scenes": [
+    {
+     "narration": "मैं सीधी वैद जी के पास गई। 'वो पुड़िया, जो आपने मुझे दी थी। उसका तोड़ चाहिए। अभी।' वैद जी ने चश्मा उतारा। 'चूहा बच गया, बहन?'",
+     "image_prompt": "Dim old herbal shop full of glass jars and dried roots, one lamp. Exactly one man, large, facing us: Vaid ji, 75, thin old man, long white beard, orange shawl, looks at us with old knowing eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vaid"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "मैंने उनके पैर पकड़ लिए। 'वो चूहा नहीं है। मेरा बेटा है।' वो चुप हो गए। फिर बोले, 'अजीब बात है। तीन महीने पहले एक साहब भी यही ले गए थे। सोने की घड़ी वाले।'",
+     "image_prompt": "Dim old herbal shop, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, begs with folded hands. On the right Vaid ji, 75, thin old man, long white beard, orange shawl, strokes his beard, troubled. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "vaid"
+     ],
+     "mood": "dar",
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "narration": "'मैंने उनसे भी पूछा था, किसके लिए? वो बोले... मौसी के घर में एक बूढ़ी चुहिया है।' मैं हँस पड़ी। सच में हँस पड़ी। चुहिया।",
+     "image_prompt": "Dim herbal shop, light from below. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, laughs without joy, frightening and wounded. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "'तोड़ है', वैद जी ने कहा। 'पर दोनों तरफ़ से खाया है उसने। छह रातें लगेंगी। और उसे ख़ुद जीना होगा, बहन। दवा सिर्फ़ उन पर चलती है, जो रुकना चाहते हैं।'",
+     "image_prompt": "Dim herbal shop. Exactly one man, close-up, facing us: Vaid ji, 75, thin old man, long white beard, orange shawl, holds up one small dark glass bottle in the lamp light. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "vaid"
+     ]
+    },
+    {
+     "narration": "अस्पताल में बिट्टू ने चम्मच देखा, और मुँह फेर लिया। 'रहने दीजिए, अम्मा। चौबीस दिन हो गए। छह और। फिर आपका हिसाब बराबर।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, turns his face away on the pillow, a peaceful sad smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "मेरे हाथ से चम्मच गिर गया। 'तू जानता है, मैंने क्या किया।' 'हाँ।' 'तू जानता है, मैं कौन हूँ।' 'पहले दिन से, अम्मा। मैं इश्तिहार पढ़कर नहीं आया था। मैं पता पढ़कर आया था।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits beside the bed, broken. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, looks at her with love. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'तो बता मुझे', मैंने उसका चेहरा पकड़ लिया। 'उस रात क्या हुआ था? मैं सुनूँगी। चाहे जो हो। पर पहले... ये दवा पी।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly two people, close. Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds the young man's face in both hands and looks into his eyes. The man is Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "उसने दवा पी ली। आँखें बंद कीं। और दो साल बाद, मेरे बेटे की आख़िरी रात... मेरे सामने खुलने लगी। 'अम्मा, अमन भैया को गाड़ी ने एक बार नहीं मारा था।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, extreme close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, eyes wide open, he sees something terrible again. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — वो रात",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, dark and restrained",
+   "scenes": [
+    {
+     "narration": "'मैं एक शादी से लौट रहा था। बारिश थी। सड़क के उस पार एक लड़का फ़ोन पर बात कर रहा था। हाथ में एक डिब्बा था। लाल रिबन वाला। वो मुस्कुरा रहा था, अम्मा। आपकी डाँट सुनकर।'",
+     "image_prompt": "Night, rain on an empty road, one street lamp. Exactly one man, large, facing us: Aman, 26, neat short black hair, clean-shaven, white shirt, holds a phone to his ear and a small box with a red ribbon in his hand, smiles lovingly. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aman"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "'एक काली गाड़ी आई। बिना बत्ती के। टक्कर मारी। भैया उछले। मैंने सोचा, गाड़ी भाग जाएगी। वो नहीं भागी। वो रुकी। और फिर... पीछे आई।'",
+     "image_prompt": "Night, rain on an empty road. Exactly one big black car without headlights stands in the dark, only its two red reversing lights glow through the rain toward us, nobody in the picture. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "'मैं चिल्लाया। गाड़ी से एक आदमी उतरा। उसका फ़ोन बज रहा था। बाँसुरी। उसने मुझे देखा। मैंने उसे। उसने उँगली होंठों पर रखी। और चला गया। सोने की घड़ी थी।'",
+     "image_prompt": "Night, rain, street lamp behind him. Exactly one man, large, facing us: Devesh, 38, short trimmed black beard, wet black coat, gold watch, stands beside a black car and lays one finger on his lips. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ],
+     "mood": "dar",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "'मैं भैया के पास बैठा। उनका सिर अपनी गोद में रखा। मेरा फ़ोन बंद था। मैं बस बोलता रहा। सॉरी भाई। सॉरी। आँखें बंद मत करना।'",
+     "image_prompt": "Night, rain, street lamp. Exactly two men. Bittu, 27, messy wet curly hair, a thin scar through his left eyebrow, green checked shirt, sits on the wet road, holds the other man's head in his lap and cries. The other is Aman, 26, neat short black hair, clean-shaven, white shirt, eyes half open. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu",
+      "aman"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "सॉरी। वो सॉरी मारने की नहीं थी। वो सॉरी... बचा न पाने की थी। दस हज़ार बार सुनी मैंने। और एक बार भी नहीं समझी।",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, understanding and shame, tears run down. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "'फिर पुलिस की जीप आई। उसमें से वही आदमी उतरा, अम्मा। गाड़ी वाला। दरोगा के साथ हँसता हुआ। मेरा पुराना रिकॉर्ड था। मुझे लगा, सब मेरे सिर डाल देंगे। मैं... भाग गया।'",
+     "image_prompt": "Night, rain, blue police light. Exactly one man, large: Bittu, 27, messy wet curly hair, green checked shirt, hides behind a wall and looks back in terror. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "'मैंने उन्हें मारा नहीं, अम्मा। मैं उन्हें छोड़कर भागा था। वो ज़िंदा थे अभी। शायद ये... मारने से भी बुरा है।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sobs, cannot look at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "मैंने उसका माथा चूमा। 'तूने उसे अकेला नहीं मरने दिया, पगले।' वो काँप रहा था। 'अम्मा... एक बात और है। भैया ने जाते-जाते कुछ कहा था। आपके लिए।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly two people, close. Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, kisses the young man's forehead. The man is Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, eyes closed, tears. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — गरम रखना",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "'मैंने दो साल ये बात अपने अंदर रखी। चार बार आपके दरवाज़े तक आया। घंटी पर उँगली रखी। और लौट गया। किस मुँह से बोलता?'",
+     "image_prompt": "Foggy night in a narrow stone lane. Exactly one man, large: Bittu, 27, messy curly black hair, green checked shirt, stands in front of an old carved wooden door, one finger just before the bell, and hesitates. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "fog"
+     ]
+    },
+    {
+     "narration": "'बोल, बेटा।' मेरा दिल इतनी ज़ोर से धड़क रहा था, कि मशीन की आवाज़ सुनाई नहीं दे रही थी। मैं जानती थी, वो क्या होगा। 'माँ ने मुझे मरने को कहा था।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds her breath, prepared for the worst, both hands pressed together. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "बिट्टू ने मेरी आँखों में देखा। 'भैया बोले... अम्मा को बोलना, खाना गरम रखें। मैं आ रहा हूँ।'",
+     "image_prompt": "Night, rain, soft light on his face. Exactly one man, close-up, facing us: Aman, 26, neat short black hair, clean-shaven, white shirt, lies with his head on somebody's arm, wet hair, a gentle peaceful smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "aman"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "narration": "खाना गरम रखें। मैं आ रहा हूँ। वो नाराज़ नहीं था। वो मेरी डाँट सुनकर नहीं मरा। वो... घर आ रहा था। खाना खाने।",
+     "image_prompt": "Night in a hospital room. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, her face breaks open, she weeps and smiles at once. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "दो साल से मैं पत्थर उठाए घूम रही थी। उस रात मैं वो पत्थर नीचे रखकर इतना रोई, इतना रोई, कि नर्स आ गई। बिट्टू ने उससे कहा, 'रोने दीजिए। अम्मा को आज खाना मिला है।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, weeps with her head on the edge of the bed. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, strokes her silver hair. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "उसने तकिए के नीचे से कुछ निकाला। एक छोटा सा डिब्बा। लाल रिबन। 'ये भी भैया का है। आपके जन्मदिन के लिए था। अलमारी में रखने गया था। हर रात। हिम्मत नहीं हुई।'",
+     "image_prompt": "Night, warm lamp light. Close-up of a young man's hand that holds out one small worn white box with a red ribbon, an old woman's hands reach for it. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "अंदर चश्मा था। मेरे नंबर का। मेरे पुराने वाले की डंडी पर दो साल से धागा बँधा है। अमन रोज़ कहता था, 'अम्मा, नया दिला दूँगा, ताकि आप मुझे ठीक से देख सकें।'",
+     "image_prompt": "Night, warm lamp light. Close-up of an old woman's hands that hold one new shining pair of round steel glasses over a small open white box with a red ribbon. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dukh",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "मैंने वो चश्मा पहना। दुनिया साफ़ हो गई। और मुझे वो आदमी भी साफ़ दिखने लगा, जिसे मैं दो साल से बेटा कहती थी। देवेश। छह दिन बाद अमन की बरसी थी। और मेरा जन्मदिन भी।",
+     "image_prompt": "Night, hard light from the side. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, new shining round steel glasses, wet eyes, a calm terrible resolve. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "gussa"
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — न्योता",
+   "mood": "mystery",
+   "music": "quiet tense pulse, low strings, dark and restrained",
+   "scenes": [
+    {
+     "narration": "थाने में नई इंस्पेक्टर आई थीं। नंदिनी। उन्होंने पूरी रिकॉर्डिंग सुनी। आँखें पोंछीं। फिर सच बोला। 'अम्मा, धुन सबूत नहीं होती। और गवाह... एक किराए का बेटा? अदालत हँसेगी।'",
+     "image_prompt": "Evening in a police office, one desk lamp. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, takes an old phone from her ear, moved, shakes her head sadly. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "nandini"
+     ]
+    },
+    {
+     "narration": "'तो अदालत किस पर नहीं हँसती?' 'उसके अपने मुँह से निकली बात पर।' मैंने पल्लू ठीक किया। 'ठीक है। उसका मुँह मैं खुलवा दूँगी। खाने के लिए सब मुँह खोलते हैं, बेटी।'",
+     "image_prompt": "Evening in a police office, one desk lamp. Exactly two people. On the left Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, listens in surprise. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands very upright and smiles thinly. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "nandini",
+      "amma"
+     ]
+    },
+    {
+     "narration": "मैंने देवेश को फ़ोन किया। 'बेटा, परसों बरसी है। अमन की पसंद का खाना बनाऊँगी। घर के काग़ज़ लेते आना। उसी थाली पर दस्तख़त करूँगी।'",
+     "image_prompt": "Day at a window, the river behind. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, speaks sweetly into an old phone, her eyes completely cold. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up, grips an old woman's hand, desperate. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'इसीलिए चुप था तू?' उसने सिर झुकाया। मैंने उसके बाल ठीक किए। वही बाल। 'तूने अपनी माँ को बचाया। अब माँ की बारी है। तू बस दवा पी। और फ़ोन के पास रहना।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, straightens the young man's curly hair with a tender smile. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "बरसी की सुबह। मैंने बाज़ार से सब कुछ ख़ुद ख़रीदा। अरहर की दाल। जीरा। देसी घी। और घर आकर शेल्फ़ से वो डिब्बा उतारा। देवेश के लड्डू। आठ बचे थे।",
+     "image_prompt": "Morning in an old kitchen in Banaras with a clay stove and brass pots. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, takes a round golden sweet box down from a high shelf, fresh vegetables and spices on the table. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैंने सब लड्डू कूट दिए। घी डाला। गुड़ डाला। भून दिया। चूरमा बन गया। इतनी अच्छी ख़ुशबू थी, कि मेरे अपने मुँह में पानी आ गया।",
+     "image_prompt": "Close-up in warm kitchen firelight: an old woman's hands crush round golden laddoos in a black stone mortar, golden crumbs, steam and smoke. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "narration": "शाम को आठ बजे मैंने तीन थालियाँ लगाईं। एक देवेश की। एक मेरी। और एक... अमन की। फिर दरवाज़े पर दस्तक हुई। 'मौसी? बहुत भूख लगी है।'",
+     "image_prompt": "Night, warm candle light in an old room with blue walls. A low table seen from above with exactly three full steel plates of Indian food on it, three empty places, a dark closed door behind. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — आख़िरी थाली",
+   "mood": "horror",
+   "music": "quiet tense pulse, low strings, dark and restrained",
+   "scenes": [
+    {
+     "narration": "उसने जूते उतारे। अमन की तस्वीर को हाथ जोड़े। और बैठ गया। मैंने पानी रखा। सिर पर हाथ फेरा। और वही कहा, जो तीस दिन से कह रही थी। 'खाना खा ले, बेटा।'",
+     "image_prompt": "Night, candle light in an old room with blue walls. Exactly two people. On the right Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, sits at a low table in front of a full steel plate. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands behind him, her hand on his hair, looks at us. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "devesh"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "उसने दाल खाई। रोटी खाई। चूरमा तीन बार माँगा। 'मौसी, ये तो कमाल है!' मैंने कहा, 'तुम्हारे ही घी का है, बेटा।' और जब कटोरी ख़ाली हुई, तब मैंने पूछा, 'लड्डू का स्वाद पहचाना नहीं?'",
+     "image_prompt": "Night, candle light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, his mouth full, a spoon in his hand, his smile slowly freezes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "चम्मच उसके हाथ से गिर गया। 'कौन से... लड्डू?' 'सोमवार वाले। आठ थे। सब कूट दिए। अमन की बरसी पर फेंकती कैसे? अन्न का अपमान होता है।'",
+     "image_prompt": "Night, candle light. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits very calmly at the low table, her hands folded, a polite smile. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "वो उछलकर खड़ा हुआ। गले में उँगली डाली। 'बुढ़िया, तूने मुझे... तोड़ कहाँ है? वैद ने कहा था तोड़ होता है! कहाँ है?' मैंने एक छोटी शीशी मेज़ पर रखी। और उस पर हाथ रख दिया।",
+     "image_prompt": "Night, candle light. Exactly two people. On the left Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, stands, holds his throat in panic, sweat on his face, his plate overturned. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits, one hand over a small dark glass bottle. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'पहले एक बात बता दे, बेटा। माँ हूँ, जानना चाहती हूँ। उस रात टक्कर मारने के बाद... गाड़ी पीछे क्यों ली थी?'",
+     "image_prompt": "Night, candle light. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks up through her round glasses, quiet, one tear. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "'क्योंकि वो ज़िंदा था!' वो चीख़ा। 'वो घर नहीं बेच रहा था! मैंने कहा था, पाँच करोड़! वो हँसा! बोला, अम्मा की रसोई नहीं बिकेगी! मारना पड़ा! अब दे शीशी!'",
+     "image_prompt": "Night, candle light from below. Exactly one man, extreme close-up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, screams, his handsome face twisted with fear and rage. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ],
+     "mood": "gussa"
+    },
+    {
+     "narration": "मैंने शीशी दे दी। वो पूरी पी गया। हाँफता रहा। मैंने थाली हटाई। नीचे मेरा फ़ोन रखा था। स्क्रीन जल रही थी। 'याद है, बेटा? उस रात भी फ़ोन गिरा था। पर कटा नहीं था।'",
+     "image_prompt": "Night, candle light. Close-up of an old woman's hand that lifts a steel plate from a low table, under it lies exactly one mobile phone with a glowing plain white screen. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [],
+     "mood": "dar"
+    },
+    {
+     "narration": "फ़ोन के उस तरफ़ से एक कमज़ोर आवाज़ आई। 'सब सुन लिया, अम्मा।' बिट्टू। फिर दूसरी। 'हमने भी।' और दरवाज़ा खुला। इंस्पेक्टर नंदिनी। मैंने देवेश से कहा, 'घबरा मत। शीशी में शरबत था।'",
+     "image_prompt": "Night at an open old carved wooden door, blue police light behind her. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, steps in, holds a phone to her ear, stern. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "nandini"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "खाना खा ले, बेटा — एक कटोरी और",
+   "mood": "emotional",
+   "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
+   "scenes": [
+    {
+     "narration": "'और चूरमा?' देवेश काँप रहा था। 'एक कटोरी से कोई नहीं मरता, बेटा। तीस लगती हैं। मुझसे बेहतर... कौन जानता है।'",
+     "image_prompt": "Night, blue police light and candle light. Exactly two people. On the left Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, in handcuffs, pale, stares back in horror. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, calm, wipes the low table with a cloth. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh",
+      "amma"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "मैंने अपने दोनों हाथ इंस्पेक्टर के आगे कर दिए। 'मुझे भी ले चलो। चौदह रातें मैंने भी यही किया है।' उन्होंने बिट्टू से पूछा। वो बोला, 'कैसा ज़हर? अम्मा तो बस... दाल में नमक ज़्यादा डालती हैं।'",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly three people. On the left Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, holds a notebook. In the middle Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out both her wrists. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, shakes his head and smiles. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "nandini",
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar"
+    },
+    {
+     "narration": "पर ज़हर बयान नहीं सुनता। उस रात उसका बदन जल रहा था। तीसवीं रात। वैद जी ने कहा, 'आज सुबह तक रुक गया, तो रुक जाएगा।' मैं कटोरी लेकर बैठ गई। 'सुन। एक महीने का करार था ना? आज ख़त्म होता है।'",
+     "image_prompt": "Late night in a hospital room, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits beside the bed with a steel bowl in her lap. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sweat on his forehead, eyes closed. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "dar",
+     "fx": [
+      "flicker"
+     ]
+    },
+    {
+     "narration": "मैंने वो काग़ज़ निकाला, जिस पर शर्तें लिखी थीं। और फाड़ दिया। 'अब तू किराए का नहीं है। अब पैसे नहीं मिलेंगे। डाँट मिलेगी। चल, आँखें खोल। आँखें बंद मत करना, सुन रहा है? आँखें बंद मत करना।'",
+     "image_prompt": "Late night, one lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, tears a sheet of blank paper in two, crying and stern at once. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "चार बजे। पाँच बजे। खिड़की के बाहर गंगा नीली हुई। फिर सुनहरी। और उसकी उँगलियों ने मेरा पल्लू पकड़ लिया। 'अम्मा... भूख लगी है।'",
+     "image_prompt": "First golden light in a hospital room. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, opens his eyes and smiles weakly. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "दुनिया का सबसे सुंदर वाक्य है ये। किसी माँ से पूछ लीजिए। मैंने चम्मच भरा। हाथ काँप रहा था। और इस बार उसमें कुछ नहीं था। सिर्फ़ दाल। 'खाना खा ले, बेटा।'",
+     "image_prompt": "Golden morning light. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, feeds him with a spoon, radiant with love. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, opens his mouth like a child. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "एक साल हो गया। घाट पर अब एक रसोई है। अम्मा की रसोई। जिसके पास माँ नहीं है, वो यहाँ खा सकता है। उन चौहत्तर लड़कों को भी बुलाया, जिन्हें मैंने 'अगला' कहकर लौटा दिया था। इतवार को सब आते हैं।",
+     "image_prompt": "Bright sunny day on the ghats of Banaras. In front, large, Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, laughs and serves food from a big brass pot; long rows of happy young men sit on the stone steps and eat from leaf plates. No sign and no letters anywhere",
+     "camera": "pull-out",
+     "refs": [
+      "amma"
+     ],
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "देवेश जेल में है। सुना है, वो खाना नहीं खाता। हर थाली को बहुत देर तक सूँघता है। और मुनिया की बिल्ली मोटी हो गई है।",
+     "image_prompt": "Cold grey light in a prison cell. Exactly one man, large: Devesh, 38, unkempt black beard, hollow cheeks, white prison clothes, sits on the floor and stares with fear at a full steel plate in front of him. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "devesh"
+     ],
+     "mood": "dar"
+    },
+    {
+     "narration": "कल मुझसे ग़लती हो गई। आँखें अब पहले जैसी नहीं रहीं। दाल में नमक की जगह चीनी डाल दी। पूरी एक मुट्ठी। बिट्टू ने पहला कौर लिया। और बोला, 'वाह अम्मा! आज तो कमाल है!'",
+     "image_prompt": "Evening, warm firelight in an old kitchen in Banaras with a clay stove and brass pots. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, eats with great joy and gives a thumbs up. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "bittu"
+     ],
+     "mood": "khushi",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "मैंने बाद में चखी। और मेरा हाथ रुक गया। डॉक्टर ने कहा था, ज़हर कुछ न कुछ लेकर जाता है। उसकी ज़बान का स्वाद चला गया था। एक साल से। और उसने मुझे... कभी नहीं बताया।",
+     "image_prompt": "Evening, firelight. Exactly one person, extreme close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, a spoon at her lips, understanding, tears fill her eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "dukh"
+    },
+    {
+     "narration": "वो एक साल से रोज़ मेरे खाने की तारीफ़ करता है। एक ऐसा लड़का, जिसे कोई स्वाद आता ही नहीं। मैंने आँसू पोंछे। वो बाहर से चिल्लाया, 'अम्मा! एक कटोरी और!'",
+     "image_prompt": "Evening, warm firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands like a child and laughs. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, comes with the ladle, smiling with wet eyes. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma",
+      "bittu"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "glow"
+     ]
+    },
+    {
+     "narration": "आपकी माँ ने भी आज पूछा होगा ना... खाना खाया? उन्हें फ़ोन कर लीजिए। कह दीजिए... खाना गरम रखें। मैं आ रहा हूँ।",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, soft firelight. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a full steel plate of food toward us with both hands and smiles with endless love. No sign and no letters anywhere",
+     "camera": "push-in",
+     "refs": [
+      "amma"
+     ],
+     "mood": "pyaar",
+     "fx": [
+      "embers"
+     ]
+    }
+   ]
+  }
+ ]
+}
