@@ -1042,7 +1042,7 @@
     },
     {
      "narration": "दुल्हन बासठ की थी, दूल्हा चौंसठ का। पर दोनों की आँखों में वही चमक थी, जो उस पुरानी तस्वीर में दो बच्चों की आँखों में थी।",
-     "image_prompt": "Sunny day in a small wedding mandap with marigold garlands, green hills behind. Exactly two elderly people sit close side by side, large in the picture, both faces turned to us. On the left the bride Shanti, 60, silver hair in a neat bun on top of her head with a few marigolds in it, thin reading glasses, red silk saree with a gold border. On the right the groom Harish, 62, grey beard, round metal glasses, grey woollen cap, cream sherwani. They glance at each other and smile shyly like two children",
+     "image_prompt": "Sunny day under a small wedding canopy with marigold garlands, green hills behind. Exactly two elderly people sit side by side, large, facing us. On the left the bride Shanti, 60, silver hair in a bun, thin glasses, red silk saree. On the right the groom Harish, 62, white beard, round glasses, grey woollen cap on his head, cream wedding coat. Both smile shyly",
      "camera": "push-in",
      "refs": [
       "shanti",
@@ -1050,15 +1050,11 @@
      ],
      "mood": "pyaar",
      "motion": "The elderly bride and groom smile shyly at each other as marigold petals float down around them",
-     "image_prompt_first": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) as an elderly bride in a red and gold saree and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) in a cream sherwani and Pahadi cap, smiling shyly at each other in the mandap",
-     "looks": {
-      "shanti": "Shanti, 60, kind face, silver hair in a neat bun on top of her head, thin reading glasses, red silk saree with a gold border",
-      "harish": "Harish, 62, grey beard, round metal glasses, grey woollen Pahadi cap, cream sherwani"
-     }
+     "image_prompt_first": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) as an elderly bride in a red and gold saree and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) in a cream sherwani and Pahadi cap, smiling shyly at each other in the mandap"
     },
     {
      "narration": "फेरों के बीच, मीरा ने शांति जी का आँचल थामा। सात फेरे। उनतालीस साल की देरी से। पर पूरे।",
-     "image_prompt": "Warm afternoon in an old school courtyard with marigold garlands. Exactly three people, large in the picture, a small sacred fire in a brick fire pit in front of them. On the left the groom Harish, 62, grey beard, round metal glasses, grey woollen cap, cream sherwani. In the middle the bride Shanti, 60, silver hair in a neat bun, thin reading glasses, red silk saree with a gold border. On the right, one step behind the bride, Meera, 26, one single long black braid, khaki jacket, red woollen scarf and blue jeans, holds the loose end of the bride's saree in both hands like a daughter, happy tears in her eyes. All three faces are turned to us and smile",
+     "image_prompt": "Afternoon in a courtyard with marigold garlands, a small sacred fire in front. Exactly three people, large, facing us and smiling. On the left the groom Harish, 62, white beard, round glasses, grey woollen cap, brown woollen shawl over a cream wedding coat. In the middle the bride Shanti, 60, silver hair in a bun, thin glasses, red silk saree. On the right Meera, 26, one long black braid, khaki jacket, red scarf, holds the end of the bride's saree",
      "camera": "push-in",
      "refs": [
       "shanti",
@@ -1066,11 +1062,7 @@
       "meera"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) in a festive yellow suit holding the bride's dupatta as Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) walk around the sacred fire, family and children clapping",
-     "looks": {
-      "shanti": "Shanti, 60, kind face, silver hair in a neat bun on top of her head, thin reading glasses, red silk saree with a gold border",
-      "harish": "Harish, 62, grey beard, round metal glasses, grey woollen Pahadi cap, cream sherwani"
-     }
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) in a festive yellow suit holding the bride's dupatta as Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) walk around the sacred fire, family and children clapping"
     },
     {
      "narration": "भोला की माँ भी आई थीं। मीरा ने उनका हाथ पकड़कर उन्हें आगे बिठाया। बूढ़ी माँ ने कहा, आज मेरा भोला भी ख़ुश होगा।",
@@ -1102,7 +1094,7 @@
     },
     {
      "narration": "पोस्टमास्टर काका ने भी हिम्मत दिखाई। अदालत में सच बोला। फिर मीरा के पैरों में गिरकर माफ़ी माँगी। मीरा ने उन्हें उठाकर गले लगा लिया।",
-     "image_prompt": "Daylight outside a small old stone courthouse in the hills. Exactly two people stand face to face at arm's length, seen from the waist up, large in the picture. On the left the postmaster, 58, thin, balding, thin grey moustache, brown sweater over a striped shirt, his head bowed low in shame, his two hands folded before his chest, tears on his cheeks. On the right Meera, 26, one single long black braid, khaki jacket, red woollen scarf, holds his folded hands in both her hands and looks at him with a soft forgiving smile and wet eyes",
+     "image_prompt": "Daylight outside a stone courthouse in the hills. Exactly two people, seen from the waist up, large. On the left the postmaster Kaka, 58, bald on top with short dark hair at the sides, thin grey moustache, brown sweater over a striped shirt, his face turned to us, cries with folded hands. On the right Meera, 26, one long black braid, khaki jacket, red scarf, lays a hand on his shoulder with a gentle smile",
      "camera": "push-in",
      "refs": [
       "kaka",
@@ -1113,7 +1105,7 @@
     },
     {
      "narration": "रानीखेत में नया डाकघर बना। दरवाज़े पर एक छोटी सी तख़्ती लगी। स्वर्गीय पोस्टमास्टर, दयाराम जी की याद में। जिन्होंने देर से ही सही, सच बोलने की हिम्मत दिखाई।",
-     "image_prompt": "a new small stone post office in a Himalayan town with a red post box, a small memorial plaque by the door, morning sun, flowers. Handwritten in Hindi: \"स्वर्गीय पोस्टमास्टर दयाराम जी की याद में\"",
+     "image_prompt": "Morning sun on a new small stone post office in a Himalayan town, a closed blue wooden door, flowers, a red post box. On the wall beside the door one cream stone plaque with four short lines written in Hindi. Nobody there. Handwritten in Hindi: \"स्वर्गीय पोस्टमास्टर दयाराम जी की याद में\"",
      "camera": "push-in",
      "image_prompt_first": "a new small stone post office in a Himalayan town with a red post box, a small memorial plaque by the door, morning sun, flowers",
      "refs": []
