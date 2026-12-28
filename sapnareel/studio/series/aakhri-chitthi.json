@@ -557,7 +557,7 @@
     },
     {
      "narration": "शांति जी ने मिठाई का डिब्बा वापस थमा दिया। बोलीं, भोला को भी कभी घर लौटना था, भैया। महेंद्र की मुस्कान ग़ायब हो गई।",
-     "image_prompt": "Night at the open door of a small cottage, warm lamp light. Exactly two people face to face, both seen from the side, large in the picture. On the left Shanti, 60, silver hair in a neat bun on top of her head, thin reading glasses, pale yellow saree, cream woollen shawl, pushes a closed red cardboard box away from her with one steady hand, her eyes fierce and proud. On the right Mahendra, 66, heavy built, grey moustache, white kurta, saffron and white stole, holds the box; his smile is dying, his eyes turn cold",
+     "image_prompt": "Night at the open door of a small cottage, warm lamp light. Exactly two people, seen from the waist up. On the left Shanti, 60, short silver hair combed back into a bun, thin glasses, pale yellow saree, cream shawl, pushes a red cardboard box away with one hand, proud and angry. On the right Mahendra, 66, heavy, grey moustache, white kurta, saffron and white stole, holds the box, his face cold, no smile",
      "camera": "push-in",
      "refs": [
       "shanti",
@@ -1634,16 +1634,13 @@
     },
     {
      "narration": "फ़ोन पर एक तस्वीर आई। शांति जी, एक कुर्सी से बँधी, पीछे जली हुई दीवारें। मीरा ने तुरंत पहचाना। देवदार कोठी। वही जगह, जहाँ उनतालीस साल पहले आग लगी थी।",
-     "image_prompt": "Night, a hard flash photo taken inside a burnt roofless stone mansion with black charred walls. Exactly one person, large, from the knees up, her face turned to us: Shanti, 60, the same face as in the reference photo, all her hair silver, tied in a bun with a few loose silver strands, no glasses, pale yellow cotton saree, sits on a wooden chair, a thick rope wound around her arms and the back of the chair, tired and frightened but proud",
+     "image_prompt": "Night, hard flash light, inside a burnt stone mansion with black walls. Exactly one person, large, from the waist up, facing us: Shanti, 60, silver hair combed back, thin round glasses, pale yellow saree, cream shawl, sits on a wooden chair, a thick rope around her arms and the chair, frightened but proud",
      "camera": "zoom-in",
      "refs": [
       "shanti"
      ],
      "mood": "dar",
-     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls",
-     "looks": {
-      "shanti": "Shanti, 60, kind face, silver hair in a bun with a few loose strands, pale yellow cotton saree"
-     }
+     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls"
     }
    ]
   },

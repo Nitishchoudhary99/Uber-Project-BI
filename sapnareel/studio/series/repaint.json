@@ -19,18 +19,6 @@
     "raghu"
    ]
   },
-  "20.1": {
-   "prompt": "Night in the hall of a ruined palace, burning torches on the stone walls. Exactly one man, seen from the waist up, large, his face turned to us: Samar, slicked-back black hair, stubble, cream white suit, open white shirt, a thick gold chain clearly visible around his neck. He holds a thick brown paper file against his chest with both hands, his face serious and hurt",
-   "refs": [
-    "samar"
-   ]
-  },
-  "20.4": {
-   "prompt": "Golden dawn before the gate of a ruined palace. Exactly three women, seen from the waist up. In the middle, large, Kamini, 45, black hair in a bun, small red bindi, red silk saree with a gold border, holds out her two bare wrists side by side in front of her, metal handcuffs on both wrists, tears on her calm face. On each side of her stands one young policewoman in khaki uniform and cap",
-   "refs": [
-    "kamini"
-   ]
-  },
   "13.3": {
    "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly two women. In the open doorway, her face turned to us, stands Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, leaning on the door frame with a cold smile. In front of her on the right, seen from the side, Ananya, long open black hair, red silk saree, holds a tiny glass bottle, startled",
    "refs": [
@@ -114,13 +102,6 @@
   }
  },
  "aakhri-chitthi": {
-  "6.3": {
-   "prompt": "Night at the open door of a small cottage, warm lamp light. Exactly two people, seen from the waist up. On the left Shanti, 60, short silver hair combed back into a bun, thin glasses, pale yellow saree, cream shawl, pushes a red cardboard box away with one hand, proud and angry. On the right Mahendra, 66, heavy, grey moustache, white kurta, saffron and white stole, holds the box, his face cold, no smile",
-   "refs": [
-    "shanti",
-    "mahendra"
-   ]
-  },
   "11.2": {
    "prompt": "Sunny day under a small wedding canopy with marigold garlands, green hills behind. Exactly two elderly people sit side by side, large, facing us. On the left the bride Shanti, 60, silver hair in a bun, thin glasses, red silk saree. On the right the groom Harish, 62, white beard, round glasses, grey woollen cap on his head, cream wedding coat. Both smile shyly",
    "refs": [
@@ -148,23 +129,16 @@
    "refs": []
   },
   "1.8": {
-   "prompt": "Night, seen from low on the floor: one large plain sheet of white paper lies on dark floorboards, pushed in halfway under an old wooden door, a line of cold moonlight under the door. The paper is empty. Behind it the bare feet of one woman",
+   "prompt": "Night, seen from above, close: dark wooden floorboards in front of a closed old wooden door. One large plain sheet of white paper lies flat on the floor, pushed in through the gap under the door, a line of cold moonlight in the gap. The paper is empty. Nobody there",
    "refs": []
-  },
-  "17.7": {
-   "prompt": "Night, hard flash light, inside a burnt stone mansion with black walls. Exactly one person, large, from the waist up, facing us: Shanti, 60, silver hair combed back, thin round glasses, pale yellow saree, cream shawl, sits on a wooden chair, a thick rope around her arms and the chair, frightened but proud",
-   "refs": [
-    "shanti"
-   ]
   }
  },
  "upar-wala-kamra": {
   "6.3": {
-   "prompt": "An attic room with a sloping wooden roof, golden dawn light from a small window. Exactly three people. Vikram, short black hair with grey at the temples, brown sweater, sits on the floor and holds the small girl Pihu, yellow cardigan, asleep in his lap. Beside them Meera, one single long dark braid hanging over her front shoulder, maroon shawl over a cream kurta, strokes the girl's hair and sings softly, tears in her eyes",
+   "prompt": "An attic room with a sloping wooden roof, golden dawn light from a small window. Exactly three people, close. On the left Vikram, short black hair with grey at the temples, brown sweater, holds a small girl in a yellow cardigan asleep in his arms. On the right a young mother, seen from the side, her long dark hair tied at the back of her neck in one plait that falls down her back, maroon shawl, cream kurta, strokes the girl's hair and sings softly, tears in her eyes",
    "refs": [
-    "meera",
-    "pihu",
-    "vikram"
+    "vikram",
+    "meera"
    ]
   }
  },
@@ -240,12 +214,6 @@
    "prompt": "Sunny morning in an old Lucknow street. In front, large, at the open window of a cafe sits Naina, 29, long wavy black hair, a clearly visible black bindi on her forehead, mustard yellow kurta and dupatta, a cup of tea before her, her face turned half to us, sad eyes. Far behind her on the other side of the street, small, stands Ishaan in a denim jacket. Exactly two people",
    "refs": [
     "naina",
-    "ishaan"
-   ]
-  },
-  "1.6": {
-   "prompt": "Night in a dark radio studio, one small red light, rain on the window. Exactly one person, very close: Ishaan, 31, wavy black hair, light beard, denim jacket over a dark blue kurta, headphones around his neck, presses the receiver of an old black telephone to his ear and listens, deeply moved, his eyes open and wet, looking into the distance",
-   "refs": [
     "ishaan"
    ]
   }

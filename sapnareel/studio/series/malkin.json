@@ -1575,7 +1575,7 @@
    "scenes": [
     {
      "narration": "समर ज़िंदा था। झील वाली गाड़ी में तारा का भेजा हुआ आदमी था, जो उसे मारने आया था। उस रात समर बच निकला, और तब से छुपकर, एक-एक सबूत जोड़ता रहा।",
-     "image_prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no rain, no daylight, behind the open archway only darkness. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, walks slowly towards us with a brown paper file full of documents in his hand, his face serious and hurt",
+     "image_prompt": "Night in the hall of a ruined palace, burning torches on the stone walls. Exactly one man, seen from the waist up, large, his face turned to us: Samar, slicked-back black hair, stubble, cream white suit, open white shirt, a thick gold chain clearly visible around his neck. He holds a thick brown paper file against his chest with both hands, his face serious and hurt",
      "camera": "push-in",
      "refs": [
       "samar"
@@ -1608,16 +1608,13 @@
     },
     {
      "narration": "सुबह की पहली रोशनी में कामिनी ने खुद पुलिस को बुलाया। 'इस बार भागूँगी नहीं। मेरी मीनू से माफ़ी माँगने का, यही एक रास्ता है।'",
-     "image_prompt": "First golden light of dawn before the gate of a ruined palace. Exactly three women, seen from the waist up. In the middle, large in the picture, her face turned to us, Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a bun with a few loose strands at her temples, small red bindi, plain dark red saree over a dark red blouse, bare neck, bare ears. She holds up both her hands close together before her chest with crossed wrists, ready for the handcuffs, tears on her cheeks, her face calm and at peace. Behind her on both sides stand two young policewomen in khaki uniforms and caps",
+     "image_prompt": "Golden dawn before the gate of a ruined palace. Exactly three women, seen from the waist up. In the middle, large, Kamini, 45, black hair in a bun, small red bindi, red silk saree with a gold border, holds out her two bare wrists side by side in front of her, metal handcuffs on both wrists, tears on her calm face. On each side of her stands one young policewoman in khaki uniform and cap",
      "camera": "push-in",
      "refs": [
       "kamini"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn",
-     "looks": {
-      "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a bun, small red bindi, plain dark red saree over a dark red blouse, bare neck and bare ears"
-     }
+     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn"
     },
     {
      "narration": "कुछ महीने बाद, मल्होत्रा हवेली के आँगन में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
