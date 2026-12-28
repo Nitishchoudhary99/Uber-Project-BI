@@ -48,6 +48,8 @@ async function call(method, body) {
     body: JSON.stringify(body),
   });
   const text = await res.text();
+  // "Too many requests": how long Kaggle wants us to wait is written down, so that the next question comes after that.
+  if (res.status === 429) fs.appendFileSync(path.join(HERE, ".state", "kaggle-429.log"), `${new Date().toISOString()} ${method} ${SLUG} ${JSON.stringify(Object.fromEntries([...res.headers].filter(([k]) => /retry|limit|quota/i.test(k))))}\n`);
   if (!res.ok) throw new Error(`${method}: ${res.status} ${text.slice(0, 300)}`);
   return JSON.parse(text || "{}");
 }
