@@ -1,24 +1,5 @@
 {
  "malkin": {
-  "9.4": {
-   "prompt": "Night in a glass office, city lights outside. Exactly one person, large, facing us: Tara, a woman of 28, her hair open in a short black bob that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, holds a phone in front of her with both hands and looks up from it in fear, eyes wide",
-   "refs": [
-    "tara"
-   ]
-  },
-  "9.6": {
-   "prompt": "Day in a plain prison office with a barred window. Exactly two men. In front, large, Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, holds a sheet of paper and stares at it, shocked. Behind him an old jailer in a khaki uniform sits at a desk",
-   "refs": [
-    "raghu"
-   ]
-  },
-  "9.7": {
-   "prompt": "Evening in a haveli corridor with warm wall lamps. Exactly two men face to face, seen from the side. On the left Samar, slicked-back black hair, stubble, white suit, gold chain, straightens his collar and smirks with closed lips, arrogant. On the right Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, looks at him with cold anger",
-   "refs": [
-    "samar",
-    "raghu"
-   ]
-  },
   "13.3": {
    "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly two women. In the open doorway, her face turned to us, stands Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, leaning on the door frame with a cold smile. In front of her on the right, seen from the side, Ananya, long open black hair, red silk saree, holds a tiny glass bottle, startled",
    "refs": [
@@ -50,20 +31,6 @@
    "prompt": "Night, a wide open door with warm light behind it. Exactly one person, large, from the waist up: Kamini, 45, black hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, is clapping slowly: her two open hands are held apart in front of her chest, palms facing each other, the moment before they meet. A thin cruel smile",
    "refs": [
     "kamini"
-   ]
-  },
-  "18.3": {
-   "prompt": "Night in the lamp-lit hall of a haveli. Exactly two people, large. In front Tara, a woman of 28, her hair in a short black bob that ends at her jaw, pearl earrings, small red bindi, a simple black saree and black blouse, looks at us coldly, her chin raised, one corner of her mouth lifted in a scornful smile. Behind her Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, stunned, holds in his hand the black veil he has pulled off her head",
-   "refs": [
-    "tara",
-    "raghu"
-   ]
-  },
-  "18.4": {
-   "prompt": "Night in the lamp-lit hall of a haveli. Exactly two people. In front, large, Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, in a simple black saree and black blouse, laughs wildly like a mad woman, her mouth wide open, her eyes wet. Behind her Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, looks at her with fury, his fists clenched",
-   "refs": [
-    "tara",
-    "raghu"
    ]
   },
   "15.1": {
@@ -98,21 +65,6 @@
    "refs": [
     "raghu",
     "tara"
-   ]
-  }
- },
- "aakhri-chitthi": {
-  "1.8": {
-   "prompt": "Night, seen from above, close: dark wooden floorboards in front of a closed old wooden door. One large plain sheet of white paper lies flat on the floor, pushed in through the gap under the door, a line of cold moonlight in the gap. The paper is empty. Nobody there",
-   "refs": []
-  }
- },
- "upar-wala-kamra": {
-  "6.3": {
-   "prompt": "An attic room with a sloping wooden roof, golden dawn light from a small window. Exactly three people, close. On the left Vikram, short black hair with grey at the temples, brown sweater, holds a small girl in a yellow cardigan asleep in his arms. On the right a young mother, seen from the side, her long dark hair tied at the back of her neck in one plait that falls down her back, maroon shawl, cream kurta, strokes the girl's hair and sings softly, tears in her eyes",
-   "refs": [
-    "vikram",
-    "meera"
    ]
   }
  },

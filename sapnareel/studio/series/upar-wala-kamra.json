@@ -481,12 +481,11 @@
     },
     {
      "narration": "मीरा ने आख़िरी बार वो लोरी गाई। पीहू पापा की गोद में मुस्कुराते हुए सो गई।",
-     "image_prompt": "An upstairs attic room under a sloping wooden roof, soft golden dawn light from one small window. Exactly three people: one man, one woman, one small girl. Vikram, short black hair with grey at the temples, light stubble, brown sweater over a checked shirt, sits on the floor and holds Pihu, two short braids with red ribbons, yellow woollen cardigan, asleep in his lap, her head on his chest, a peaceful smile. Beside them Meera, her long dark hair in exactly one loose braid over her shoulder, maroon shawl over a cream kurta, her face turned to us, bends to the child, strokes her hair and sings softly with tears in her eyes",
+     "image_prompt": "An attic room with a sloping wooden roof, golden dawn light from a small window. Exactly three people, close. On the left Vikram, short black hair with grey at the temples, brown sweater, holds a small girl in a yellow cardigan asleep in his arms. On the right a young mother, seen from the side, her long dark hair tied at the back of her neck in one plait that falls down her back, maroon shawl, cream kurta, strokes the girl's hair and sings softly, tears in her eyes",
      "camera": "push-in",
      "refs": [
-      "meera",
-      "pihu",
-      "vikram"
+      "vikram",
+      "meera"
      ],
      "fx": [
       "dust"

@@ -701,7 +701,7 @@
     },
     {
      "narration": "तभी तारा का फ़ोन आया। आवाज़ घबराई हुई। 'भैया, हमारे शेयर गिर रहे हैं। तीन घंटे में चार सौ करोड़। कोई चुपके से कंपनी ख़रीद रहा है।'",
-     "image_prompt": "Night in a modern glass office, city lights outside. On the big screens behind, plain red curves fall steeply on black. Exactly one person, large and sharp: Tara, 28, short black hair that ends at her chin, pearl earrings, pale pink saree with small flowers and a dark red blouse, holds a black phone to her ear, her eyes wide with fear, brows drawn together, lips parted",
+     "image_prompt": "Night in a glass office, city lights outside. Exactly one person, large, facing us: Tara, a woman of 28, her hair open in a short black bob that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, holds a phone in front of her with both hands and looks up from it in fear, eyes wide",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -721,20 +721,17 @@
     },
     {
      "narration": "पर समर तो जेल में था। राघव सीधे जेल पहुँचा। जेलर ने एक कागज़ आगे किया। 'दो हफ़्ते पहले ज़मानत हो गई, साहब।' ज़मानत भरने वाले का नाम पढ़कर राघव जम गया। विक्रम मल्होत्रा।",
-     "image_prompt": "Day in a plain prison office, grey walls, barred window. Exactly two men. In the front, large, his face turned to us, Raghav, 32, sharp jawline, short black hair, light stubble, black suit and white shirt open at the collar, holds one sheet of paper in both hands and stares at it, frozen with shock, eyes wide. We see only the blank back of the paper. Behind him at a wooden desk sits an older Indian jailer with a grey moustache in a khaki uniform and cap and watches him",
+     "image_prompt": "Day in a plain prison office with a barred window. Exactly two men. In front, large, Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, holds a sheet of paper and stares at it, shocked. Behind him an old jailer in a khaki uniform sits at a desk",
      "camera": "push-in",
      "refs": [
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
-     "looks": {
-      "raghu": "Raghav, 32, tall handsome Indian man, sharp jawline, short black hair, light stubble, intense dark eyes, black suit, white shirt open at the collar"
-     }
+     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper"
     },
     {
      "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
-     "image_prompt": "Evening in the corridor of a haveli, warm wall lamps. Exactly two men face to face, both seen from the side, large in the picture. On the left Samar, 30, slicked-back black hair, designer stubble, white designer suit, gold chain, has just stepped out of the open carved door of a bedroom and straightens his collar with one hand, with an arrogant one-sided smile. On the right Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, looks at him with a tight jaw and cold angry eyes",
+     "image_prompt": "Evening in a haveli corridor with warm wall lamps. Exactly two men face to face, seen from the side. On the left Samar, slicked-back black hair, stubble, white suit, gold chain, straightens his collar and smirks with closed lips, arrogant. On the right Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, looks at him with cold anger",
      "camera": "push-in",
      "refs": [
       "samar",
@@ -1432,31 +1429,25 @@
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
-     "image_prompt": "Night in the lamp-lit hall of a haveli, dark windows. Exactly two people, large in the picture. On the right Tara, 28, short black hair that ends at her chin, pearl earrings, a plain black cotton saree over a black blouse, caught, turns her face to us with a crooked bitter grin. On the left behind her Raghav, 32, sharp jawline, short black hair, light stubble, white shirt with rolled-up sleeves, stunned, holds in one hand the long black veil that he has just pulled off her head",
+     "image_prompt": "Night in the lamp-lit hall of a haveli. Exactly two people, large. In front Tara, a woman of 28, her hair in a short black bob that ends at her jaw, pearl earrings, small red bindi, a simple black saree and black blouse, looks at us coldly, her chin raised, one corner of her mouth lifted in a scornful smile. Behind her Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, stunned, holds in his hand the black veil he has pulled off her head",
      "camera": "push-in",
      "refs": [
       "tara",
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero pulling a veil off a maid, revealing a woman with short hair, shock",
-     "looks": {
-      "tara": "Tara, 28, short black hair that ends at her chin, pearl earrings, plain black cotton saree, black blouse"
-     }
+     "image_prompt_first": "the hero pulling a veil off a maid, revealing a woman with short hair, shock"
     },
     {
      "narration": "तारा पागलों की तरह हँसी। 'कामिनी ने भेजा है मुझे। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।'",
-     "image_prompt": "Night in the lamp-lit hall of a haveli, dark windows. Exactly two people. In front, large, from the chest up, Tara, 28, short black hair that ends at her chin, pearl earrings, a plain black cotton saree over a black blouse, laughs like a mad woman, her eyes wide open and wet, her face turned to us. Some steps behind her Raghav, 32, sharp jawline, short black hair, light stubble, white shirt with rolled-up sleeves, stares at her with fury, fists clenched",
+     "image_prompt": "Night in the lamp-lit hall of a haveli. Exactly two people. In front, large, Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, in a simple black saree and black blouse, laughs wildly like a mad woman, her mouth wide open, her eyes wet. Behind her Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, looks at her with fury, his fists clenched",
      "camera": "push-in",
      "refs": [
       "tara",
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
-     "looks": {
-      "tara": "Tara, 28, short black hair that ends at her chin, pearl earrings, plain black cotton saree, black blouse"
-     }
+     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor"
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
