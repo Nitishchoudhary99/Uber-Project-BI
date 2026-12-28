@@ -56,7 +56,7 @@
    "pitch": 0.94
   },
   "sugna": {
-   "look": "Sugna, 28, Rajasthani village woman, round cheerful face, heavily pregnant, bright orange odhni over her head, green blouse",
+   "look": "Sugna, 28, Rajasthani village woman, round cheerful face, heavily pregnant, bright orange odhni over her head, long green kurti that covers her belly",
    "voice": "hf_beta",
    "voice_speed": 1.0,
    "pitch": 1.04
@@ -216,7 +216,7 @@
     },
     {
      "narration": "फिर उसने पूछा, 'माँ, मेरे लिए रोएगी, तो कितना लेगी? घरवालों को छूट मिलती है?' मेरे हाथ से थाली छूट गई। 'ये बात कभी मत बोलना। कभी नहीं।'",
-     "image_prompt": "Mud kitchen. Exactly two people, large. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, kneels and holds the girl by both shoulders, terrified, her eyes wide. On the right Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, startled, looks at her mother. A steel plate lies on the floor. No sign and no letters anywhere",
+     "image_prompt": "Mud kitchen. Exactly two people, large. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, kneels on the floor and looks up at the girl, terrified, her eyes wide, one hand on the girl's arm. On the right Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, stands startled with both arms hanging down and looks at her mother. A steel plate lies on the floor. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -289,16 +289,17 @@
    "scenes": [
     {
      "narration": "'चिरमी पूरे ज़िले में पहली आई है।' मास्टर जी ने काग़ज़ मेरे सामने रख दिया। मुझे पढ़ना नहीं आता। मैंने पूछा, 'ये ख़राब बात है?'",
-     "image_prompt": "Bright day under a big thorn tree. Exactly two people sit on a stone bench, large. On the left Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater, smiles and holds out a sheet of paper, its blank back to us. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, confused and worried. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day under a big thorn tree, blue sky. Exactly two people sit on a stone bench, large. On the left Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta with long sleeves, smiles and holds out a sheet of paper, its blank back to us. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, confused and worried. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master",
       "bhanwari"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "वो हँस पड़े। फिर एक जगह उँगली रखी। 'यहाँ माँ का नाम लिखा है। भँवरी देवी।' मैंने अपना नाम पहली बार देखा था। वो छोटा सा था। और सीधा खड़ा था।",
-     "image_prompt": "Soft daylight. Exactly one person, close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, looks down at a sheet of paper in her hands in wonder like a child, we see only its blank back. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day in a sandy village lane, blue sky. Exactly one person, close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, looks down at a sheet of paper in her hands in wonder like a child, we see only its blank back. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -306,7 +307,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "'जोधपुर का बड़ा स्कूल। रहना, खाना, किताबें... सब मुफ़्त। भँवरी, तुम्हारी बेटी को कभी किसी के दरवाज़े पर रोना नहीं पड़ेगा।'",
@@ -319,26 +321,28 @@
     },
     {
      "narration": "मुझे पता ही नहीं चला, कब मेरी आँख भर आई। एक आँसू उस काग़ज़ पर गिरा। ठीक मेरे नाम के ऊपर। और मेरा ख़ून जम गया।",
-     "image_prompt": "Daylight. Exactly one person, extreme close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, a tear on her cheek, her smile has just frozen into terror, eyes wide open. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day in a sandy village lane, blue sky. Exactly one person, extreme close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, a tear on her cheek, her smile has just frozen into terror, eyes wide open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "मैंने झट से पोंछा। 'मास्टर जी, आज रात घर से मत निकलना। हाथ जोड़ती हूँ।' वो मुस्कुराए। 'आज ही तो निकलना है। रात की बस से फ़ॉर्म लेकर जोधपुर।'",
-     "image_prompt": "Late afternoon on a village path. Exactly two people, seen from the waist up. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, begs with folded hands, desperate. On the right Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater, pats his brown cloth bag and smiles. No sign and no letters anywhere",
+     "image_prompt": "Sunny late afternoon on a sandy village path. Exactly two people, seen from the waist up. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, begs, her two palms pressed together in front of her chest, desperate. On the right Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, pats his brown cloth bag and smiles. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
       "master"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "रात को मैं बस के पीछे नंगे पाँव दौड़ी। चिल्लाती रही। खिड़की से मास्टर जी ने हाथ हिलाया। उन्हें लगा, मैं उन्हें विदा करने आई हूँ।",
-     "image_prompt": "Night on a desert road, red tail lights of an old bus glow in the dust ahead. Exactly one person, seen from the front, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, runs barefoot after it, one arm stretched out, screaming. No sign and no letters anywhere",
+     "image_prompt": "Night on a desert road. Exactly one person, large, seen from the side: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, runs barefoot after an old bus, one arm stretched out towards it, screaming. The bus drives away from her into the dust, only its back with two red tail lights is seen far ahead. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -396,7 +400,7 @@
     },
     {
      "narration": "मैंने दरवाज़ा बंद किया। कान लगाया। बाहर पानी टपक रहा था। टप... टप... रेगिस्तान में, जहाँ दो साल से बारिश नहीं हुई।",
-     "image_prompt": "Night inside a dark mud house. Exactly one person, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, presses her ear and both palms against a closed wooden door, terrified, a thin line of moonlight on her face. No sign and no letters anywhere",
+     "image_prompt": "Night inside a dark mud house. Exactly one person, large, seen from the side: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, leans her ear against a closed wooden door and listens, one hand flat on the wood, the other hand hidden in her odhni, terrified, a thin line of moonlight on her face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -408,12 +412,13 @@
     },
     {
      "narration": "सुबह मैं दवाख़ाने गई। डॉक्टर अनंत। दो साल से गाँव में हैं। चिरमी के दमे की दवा मुफ़्त देते हैं। 'नींद की गोली दे दो, डॉक्टर साहब। सुबह चार बजे मुझे मरे हुए लोग दिखते हैं।'",
-     "image_prompt": "Morning in a small clean village clinic with a wooden desk and medicine shelves. Exactly two people. On the left Doctor Anant, 42, short hair with grey temples, thin glasses, white coat, sits behind the desk and listens kindly. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits opposite, exhausted, dark rings under her eyes. No sign and no letters anywhere",
+     "image_prompt": "Sunny morning in a small clean white village clinic with a wooden desk and medicine shelves. Exactly two people. On the left Doctor Anant, 42, short black hair, only the temples grey, thin glasses, white coat, sits behind the desk and listens kindly. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits opposite, exhausted, dark rings under her eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant",
       "bhanwari"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "'आँसू से कोई नहीं मरता, भँवरी', उन्होंने बहुत नरमी से कहा। मैंने आँसू का नाम तक नहीं लिया था। पर ये बात मुझे... बहुत बाद में याद आई।",
@@ -422,14 +427,16 @@
      "refs": [
       "anant"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "उनकी मेज़ पर क़लम रखने के लिए एक छोटा सा लाल जूता था। किसी बच्ची का। बस एक। मैंने पूछा, 'दूसरा कहाँ है?' वो मुस्कुराए। 'वही तो ढूँढ रहा हूँ।'",
-     "image_prompt": "Close-up of a wooden doctor's desk in morning light: exactly one small red child's shoe with a strap stands on it, three pens stick out of it, blurred behind it a man in a white coat. No sign and no letters anywhere",
+     "image_prompt": "Close-up of a wooden desk in morning light from a window. Exactly one small red child's shoe with a strap is used as a pen holder: three pens stand inside the shoe and stick up out of it. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "अगली रात ठाकुर फिर आए। मैं मास्टर जी का भी इंतज़ार करती रही। सोचा, अब वो भी आएँगे। गीला चेहरा लेकर। पर वो नहीं आए।",
@@ -461,24 +468,26 @@
    "scenes": [
     {
      "narration": "सुगना मेरी पड़ोसन है। मेरी इकलौती सहेली। आठवाँ महीना चल रहा है। और कोई चाहता था... कि मैं उसके लिए दिल से रोऊँ।",
-     "image_prompt": "Morning sun over a low mud wall between two courtyards. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, green blouse, leans on the wall with a steel bowl in her hand and laughs. No sign and no letters anywhere",
+     "image_prompt": "Morning sun over a low mud wall between two courtyards. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, long green kurti that covers her belly, leans on the wall with a steel bowl in her hand and laughs. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "sugna"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "'भँवरी, देख, लात मार रहा है!' उसने मेरा हाथ अपने पेट पर रखा। मैंने हाथ ऐसे खींचा, जैसे आग छू ली हो। और दरवाज़ा उसके मुँह पर बंद कर दिया।",
-     "image_prompt": "Morning at the door of a mud house. Exactly two women, seen from the waist up. On the left Sugna, 28, round cheerful face, heavily pregnant, orange odhni, one hand on her belly, smiling. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, pulls back her hand in fright. No sign and no letters anywhere",
+     "image_prompt": "Sunny morning at the door of a mud house. Exactly two women, seen from the waist up. On the left Sugna, 28, round cheerful face, heavily pregnant, orange odhni, long green kurti that covers her belly, both her hands on her belly, smiling. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, steps back in fright, both her hands pressed to her own chest. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "sugna",
       "bhanwari"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "बाहर से उसकी आवाज़ आई। 'मैंने क्या किया, बहन?' मैं दरवाज़े से पीठ लगाए बैठी रही। मुँह में ओढ़नी ठूँसकर। अगर उसके लिए एक आँसू गिर गया, तो?",
-     "image_prompt": "A dark mud room. Exactly one person, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the floor with her back against a closed wooden door, bites into the end of her odhni, her eyes squeezed shut. No sign and no letters anywhere",
+     "image_prompt": "A dark mud room. Exactly one person, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the floor with her back against a closed wooden door, holds the end of her black odhni to her mouth with both hands and bites into the cloth, her eyes squeezed shut. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -505,7 +514,7 @@
     },
     {
      "narration": "रात भर मैं उसके पास बैठी रही। उसकी घंटी सुनती रही। टन... टन... चार बजे तक। फिर घंटी रुक गई।",
-     "image_prompt": "Night in the desert under a sky full of stars. Close-up of an old brass bell on a red woollen halter around a camel's neck, cold moonlight on the metal, completely still. No sign and no letters anywhere",
+     "image_prompt": "Night in the desert under a sky full of stars. Close-up of the long neck of a sitting camel, its head is above the frame. Around the neck a red woollen halter with exactly one old brass bell, cold moonlight on the metal, completely still. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
@@ -554,7 +563,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "उस रात उसे तेज़ बुख़ार था। वैद जी एक पुड़िया दे गए। 'आधी रात को खिला देना।' बुआ-सा ने कहा, 'मैं खिला दूँगी।' और मैं... सारी रात रोती रही। उसके माथे पर।",
@@ -576,7 +586,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "light": "day"
     },
     {
      "narration": "और उससे भी पहले। मैं चौदह की थी। मेरी विदाई थी। डोली में बैठी मैं बापू के लिए फूट-फूटकर रोई। उसी रात बापू चले गए। सबने कहा, 'बेटी के ग़म में।'",
@@ -636,7 +647,8 @@
      "camera": "push-in",
      "refs": [
       "bhanwari"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "चिरमी रो रही थी। मास्टर जी की दी हुई किताब सीने से लगाकर। 'तू उनके लिए क्यों नहीं रोई, माँ?' मैं चुप रही।",
@@ -838,7 +850,8 @@
      "refs": [
       "kunwar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "उसकी बहन। वही दुल्हन, जिसकी डोली पकड़कर ठाकुर रोए थे। मैंने कहा, 'आपके बापू ने मेरी हथेली पर लड्डू रखा था, कुँवर जी। आपने क्या रखा? नोट।'",
@@ -848,7 +861,8 @@
       "bhanwari",
       "kunwar"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "light": "day"
     },
     {
      "narration": "'चाकू दिखाकर तुम मुझसे आँसू निकलवा सकते हो। पर सच्चे कहाँ से लाओगे?' वो बहुत देर मुझे देखता रहा। फिर हँसा। 'तो मैं गाँव को बता दूँ... मेरे बाप को किसने मारा?'",
@@ -857,7 +871,8 @@
      "refs": [
       "kunwar"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "वहाँ से मैं सीधी दवाख़ाने गई। चिरमी की दमे की दवा लेनी थी। डॉक्टर साहब अंदर शीशी भर रहे थे। और मेरी नज़र... उनकी मेज़ पर पड़ी।",
@@ -866,7 +881,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "वही लाल जूता। वही फीता। वही बकल। मैं उसे रात को देख चुकी थी... उस बच्ची के दूसरे पैर में।",
@@ -890,7 +906,8 @@
       "bhanwari",
       "anant"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "उस रात मैंने तीनों पर्चियाँ डिब्बे से निकालीं। जला देना चाहती थी। दीये की लौ पास लाई ही थी... कि पीछे से चिरमी बोली, 'माँ, ये तो मेरी लिखावट है।'",
@@ -1011,7 +1028,8 @@
      "mood": "dukh",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "और मुझे याद आ गया। वो सड़क। उलटी हुई गाड़ी। मैं एक मातम से लौट रही थी। एक बच्ची रेत पर बैठी थी। उसने मेरी उँगली पकड़ी थी। 'आंटी, मेरा एक जूता गिर गया।'",
@@ -1191,7 +1209,7 @@
     },
     {
      "narration": "रात के दो बजे थाने में कोई आया। 'मेरी बहन को बाहर निकालो!' सुगना। नौवाँ महीना। पाँच मील पैदल। जिसके मुँह पर मैंने दरवाज़ा बंद किया था।",
-     "image_prompt": "Night at the open door of a small police station, one bare bulb. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, green blouse, out of breath, dusty, one hand on her belly, the other pointing at us, angry and determined. No sign and no letters anywhere",
+     "image_prompt": "Night at the open door of a small police station, one bare bulb. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, long green kurti that covers her belly, out of breath, dusty, one hand on her belly, the other pointing at us, angry and determined. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "sugna"
@@ -1302,7 +1320,8 @@
      "camera": "push-in",
      "refs": [
       "bhanwari"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "तभी गली से कोई दौड़ता हुआ आया। चिरमी। सही-सलामत। 'माँ! डॉक्टर अंकल मेरे चुटकुले पर इतना हँसे, इतना हँसे... फिर पता नहीं क्यों, रोने लगे।' फिर उसने मास्टर जी को देखा।",
@@ -1314,7 +1333,8 @@
      "mood": "khushi",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "वो उनसे ऐसे लिपटी, कि झोला गिर गया। और मैं हिसाब लगा रही थी। ठाकुर आते हैं, गीला चेहरा लेकर। बापू आते हैं। वो बच्ची आती है। मास्टर जी कभी नहीं आए... क्योंकि वो मरे ही नहीं थे।",
@@ -1327,14 +1347,16 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "जो मेरे आँसुओं से मरा, वो चार बजे आता है। और एक और था... जिसका मैं चार साल से, हर रात, दूध लेकर इंतज़ार कर रही हूँ। वो कभी नहीं आया। तो फिर मेरे कानू को... किसने मारा?",
      "image_prompt": "Dawn light in a mud room. A round white moon painted with a finger on the brown mud wall, below it on the floor exactly one full steel bowl of milk and a small folded blue child's sweater, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     }
    ]
   },
@@ -1353,7 +1375,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "'तू चौदह की थी। डोली में रोई, और उसी रात तेरा बापू गया। मैं समझ गई। मैंने तुझे पाल लिया। और बीस साल... मैंने तेरे आँसू बेचे।'",
@@ -1363,7 +1386,8 @@
       "bua",
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "'मैं तुझसे कहती, वो मर चुका है। तू पर्दे के इस तरफ़ बैठकर रो देती। पर्दे के उस तरफ़... वो अभी साँस ले रहा होता था।'",
@@ -1384,7 +1408,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "'और कानू?' बुआ-सा की आवाज़ बैठ गई। 'वैद जी की पुड़िया। आधी रात को देनी थी। उससे बुख़ार उतर जाता। मैंने वो... चूल्हे में डाल दी।'",
@@ -1403,7 +1428,8 @@
      "refs": [
       "bua"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "light": "day"
     },
     {
      "narration": "'पर इस बार डॉक्टर ने पैसे देकर तेरे अपनों के नाम दिए। मुझसे नहीं हुआ, छोरी। मुँह से कह नहीं पाई। तो चिरमी से लिखवाया... मत रोना।'",
@@ -1426,7 +1452,8 @@
       "bua",
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "light": "day"
     },
     {
      "narration": "घर लौटी, तो चिरमी चौखट पर बैठी थी। होंठ नीले। हँसने की कोशिश कर रही थी। 'माँ... नंबर चौवालीस...' और वो मेरी बाँहों में गिर गई।",
@@ -1436,7 +1463,8 @@
       "bhanwari",
       "chirmi"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     }
    ]
   },
@@ -1456,7 +1484,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "और तभी सामने का आसमान खड़ा हो गया। रेत का तूफ़ान। इतना ऊँचा, कि सूरज निगल गया। सड़क ख़त्म। अस्पताल... अब भी सौ मील दूर।",
@@ -1466,7 +1495,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
@@ -1478,7 +1508,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "दमे की दवा। मुफ़्त वाली। हर महीने, मैं ख़ुद अपने हाथ से पिलाती थी। 'पी ले, चिरमी। कड़वी है, पर तेरे भले की है।'",
@@ -1501,7 +1532,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "मास्टर जी ने पढ़ा। फिर मेरी तरफ़ देखा। 'सच पढ़िए, मास्टर जी।' उनकी आवाज़ काँप गई। 'भँवरी। आज रात। अपनी बेटी के पास बैठना। और... दिल से रोना।'",
@@ -1510,7 +1542,8 @@
      "refs": [
       "master"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "light": "day"
     },
     {
      "narration": "इस बार सच में यही लिखा था। वो चाहता था, कि मैं उसी तरह बैठूँ, जैसे वो बैठा था। अपनी बेटी का हाथ पकड़कर। सुबह का इंतज़ार करते हुए।",
@@ -1840,7 +1873,8 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "सूरज की पहली किरण दरवाज़े से अंदर आई। ज़मीन पर। चारपाई पर। उसके गाल पर, जहाँ मेरा आँसू अब भी चमक रहा था। और एक आवाज़ आई। 'माँ... तू कितना गंदा हँसती है।'",
@@ -1852,7 +1886,8 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "बाहर आँगन में वो सब अब भी खड़े थे। पर उनके चेहरे सूख चुके थे। ठाकुर ने हाथ जोड़े। बापू ने मेरे सिर पर हाथ रखा। इस बार मुझे वो हाथ महसूस हुआ। फिर सब, एक-एक करके, धूप में चले गए।",
@@ -1865,7 +1900,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "अब ग्यारह साल हो गए। मेरे दरवाज़े पर आज भी लाइन लगती है। पर अब बीमार बच्चों की माँएँ आती हैं। और वो मुझे रुलाने नहीं आतीं। वो मुझे... चुटकुले सुनाती हैं।",
@@ -1877,7 +1913,8 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "सुगना की बेटी का नाम भँवरी है। कुँवर रात को दस ताले लगाकर सोते हैं, कि कहीं कोई उनके लिए रो न दे। और बुआ-सा ज़िंदा हैं। चौखट पर बैठी हैं। इस इंतज़ार में... कि कोई उनके लिए रोए।",
@@ -1889,7 +1926,8 @@
      "mood": "dukh",
      "fx": [
       "dust"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "एक चीज़ मैंने कभी नहीं की थी। मैं कानू के लिए कभी खुलकर नहीं रोई। न उस चौदह साल की लड़की के लिए, जो डोली में अकेली थी। कल रात मैंने उसका स्वेटर निकाला। और पहली बार... मैं अपने लिए रोई।",
@@ -1948,7 +1986,8 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "सूरज निकल आया। और मैं ज़िंदा थी। मैंने अपने हाथ पर उसका आँसू देखा। फिर उसकी आँखें। और मैं समझ गई... कि मैंने अपनी बेटी को विरासत में क्या दिया है।",
@@ -1959,7 +1998,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "light": "day"
     },
     {
      "narration": "तो कहानी ख़त्म। अब आप बताइए। आख़िरी बार आप किसके लिए सच्चे दिल से रोए थे? ...वो ठीक तो है ना? ...मत रोना।",
@@ -1975,5 +2015,6 @@
     }
    ]
   }
- ]
+ ],
+ "style_day": "cinematic photoreal Indian folk-horror film, 35mm, Rajasthan desert village, natural daylight, pale sand colours, no lamp is lit, film grain"
 }
