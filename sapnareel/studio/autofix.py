@@ -57,7 +57,7 @@ def ask(content, max_tokens=400):
             return out["choices"][0]["message"]["content"] if "choices" in out else out.get("response", "")
         except Exception as err:  # noqa: BLE001
             if getattr(err, "code", 0) == 429 and b"daily free allocation" in err.read():
-                used_up.append("the vision AI's free allowance is used up until 00:00 UTC")
+                used_up.append("the vision AI's free allowance is used up for now (each part opens again 24 h after it was used)")
                 raise RuntimeError(used_up[0]) from err
             if i == 2:
                 raise
