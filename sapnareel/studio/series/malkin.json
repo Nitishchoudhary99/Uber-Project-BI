@@ -1165,33 +1165,42 @@
    "scenes": [
     {
      "narration": "मुंबई, सिंघानिया टावर, पचपनवीं मंज़िल। शीशे का बोर्ड रूम। बारह लोग। सबसे ऊपर तारा। बगल में कामिनी। और एक कुर्सी ख़ाली। चेयरमैन की।",
-     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. At the head of a long dark table stands one empty leather chair. Exactly two women sit beside it, one on each side, facing us. On the left Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, with a small cold smile. On the right Kamini, 45, tight bun, red silk saree, diamond necklace, proud. In front only the dark backs of men in suits",
+     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, large, from the waist up, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, sits at a long dark table beside one big empty leather chair, a small cold smile.",
      "camera": "drone-in",
      "refs": [
-      "tara",
-      "kamini"
+      "tara"
      ],
-     "image_prompt_first": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table"
+     "image_prompt_first": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table",
+     "looks": {
+      "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, cold eyes"
+     }
     },
     {
      "narration": "तारा खड़ी हुई। 'राघव ज़ख़्मी है। और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी? वोट कीजिए।'",
-     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, large, her face turned to us: Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, stands at the head of a long table, leans on it with both hands and speaks with contempt. On both sides men in dark suits look at her",
+     "image_prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, very angry, a cold hard stare, her eyebrows drawn together, one long empty table behind her.",
      "camera": "push-in",
      "refs": [
       "tara"
      ],
-     "image_prompt_first": "a woman with short hair addressing a boardroom confidently, men in suits nodding"
+     "image_prompt_first": "a woman with short hair addressing a boardroom confidently, men in suits nodding",
+     "looks": {
+      "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, cold eyes"
+     }
     },
     {
      "narration": "तभी दरवाज़ा खुला। काला सूट, कंधे पर पट्टी, पर चाल वही। राघव सिंघानिया। और उसके साथ, राजसी साड़ी में, अनन्या। पूरे कमरे में सन्नाटा छा गया।",
-     "image_prompt": "The open double door of a modern board room. Exactly two people walk in side by side, faces turned to us. On the left Raghav, 32, short black hair, light stubble, black suit, white shirt open at the collar, calm and dangerous. On the right Ananya, long open black hair, small red bindi, red silk saree with a gold border, proud",
+     "image_prompt": "The open double door of a modern board room. Exactly two people walk in side by side, large, from the knees up, facing us. On the left Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar, calm and dangerous. On the right Ananya, 26, long open black hair, small red bindi, red silk saree with a gold border, proud.",
      "camera": "push-in",
      "refs": [
       "raghu",
       "ananya"
      ],
      "mood": "gussa",
-     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree"
+     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree",
+     "looks": {
+      "raghu": "Raghav, 32, sharp jawline, short black hair, light stubble, black suit, white shirt open at the collar",
+      "ananya": "Ananya, 26, long open black hair, small red bindi, red silk saree with a gold border"
+     }
     },
     {
      "narration": "अनन्या ने एक पेन-ड्राइव लगाई। स्क्रीन पर समर का चेहरा आया। मरने से एक रात पहले रिकॉर्ड किया हुआ। और उसकी ज़ुबानी, तारा और कामिनी की पूरी साज़िश।",
@@ -1207,14 +1216,16 @@
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
-     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly two people. In front Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, pale pink saree with small red flowers and a dark red blouse, kneels on the floor, her face turned to us, crying, her two palms pressed together before her chest, begging. Behind her stands Raghav, 32, short black hair, light stubble, in a black suit jacket and white shirt, and looks away from her, hurt",
+     "image_prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman alone, large, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, kneels on the floor, cries and begs, her palms pressed together, tears on her cheeks.",
      "camera": "push-in",
      "refs": [
-      "tara",
-      "raghu"
+      "tara"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom"
+     "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
+     "looks": {
+      "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, cold eyes"
+     }
     },
     {
      "narration": "राघव ने नज़रें फेर लीं। आँखें गीली थीं, पर आवाज़ पत्थर। 'सौगंध तूने तोड़ी थी, तारा। उस दिन, जब पापा के गिलास तक ज़हर पहुँचाया।'",
