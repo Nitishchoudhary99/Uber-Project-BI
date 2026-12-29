@@ -1848,7 +1848,7 @@
     },
     {
      "narration": "पर वो ग़लत तरफ़ देख रहे थे। दाईं तरफ़। ख़ाली रेत की तरफ़। और मिश्री उनके पीछे खड़ी, अपना नंगा पैर आगे किए... इंतज़ार कर रही थी। और मेरी आँख से एक आँसू गिर गया।",
-     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, one clear tear rolls down her cheek. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, exactly one small tear under her eye, dry clean lips and chin, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1857,7 +1857,7 @@
     },
     {
      "narration": "उन्होंने उस आँसू को देखा। और मुस्कुराए। पहली बार, एक पिता की तरह। शीशी मेरी हथेली पर रख दी। 'जीभ के नीचे। फिर उसका दिल सुबह तक चल गया, तो बच जाएगी। जाओ। और भँवरी... मत रोना।'",
-     "image_prompt": "Night in the desert, warm lantern light. Close-up of hands only, no faces: on the left a man's hand in the white sleeve of a doctor's coat lays exactly one small brown glass medicine bottle into a woman's open palm with white bangles on the right. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light, dark background. Close-up of exactly one hand: a woman's open palm with white bangles on her wrist, one small plain brown glass medicine bottle without a label stands on her palm. Nobody else. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1882,7 +1882,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "चार बजे। आँगन भर गया। ठाकुर। बापू। और पहली बार, चालीस घरों के वो सब, जिन्हें मारकर भी मैं जानती नहीं थी। सबके चेहरे गीले। सब दरवाज़े के अंदर देख रहे थे। चिरमी को।",
@@ -1894,11 +1895,12 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैं चौखट पर खड़ी हो गई। 'आज नहीं। इसे मैं नहीं दूँगी।' सबसे पीछे डॉक्टर अनंत थे। अब उनका चेहरा भी गीला था। कंधे पर मिश्री बैठी थी। और उसके दोनों पैरों में... लाल जूते थे।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight. Close-up of the two small feet of a little girl who sits on her father's arm: two small red Mary Jane shoes with one buckled strap each, one on each foot, white frock above, a man's white doctor's coat behind the shoes. No faces. No sign and no letters anywhere",
+     "image_prompt": "Night, deep blue moonlight. Close-up of the legs of exactly one little girl from the knees down: two small feet in two small red Mary Jane shoes hang side by side in front of a man's white doctor's coat. The picture shows only the legs, the shoes and the white coat, no heads. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1908,7 +1910,7 @@
     },
     {
      "narration": "बापू आगे आए। उन्होंने कोने की तरफ़ इशारा किया। वहाँ मास्टर जी सोए थे, दीवार से टिककर। सूखा चेहरा। ज़िंदा। मैं उनके लिए रोई थी... तो ये बचे कैसे?",
-     "image_prompt": "Inside a dark mud room at night, moonlight from the door on his face. Exactly one man, from the waist up, facing us: Bapu, 55, white turban, white moustache, white kurta, wet cheeks, kind eyes, points to the right with one finger. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, cold moonlight on his face. Exactly one man, from the waist up, facing us: Bapu, 55, thin, white turban, white moustache, white kurta, his face is wet with water drops, kind eyes, points to the right with one finger. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bapu"
