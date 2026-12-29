@@ -341,7 +341,7 @@
     },
     {
      "narration": "मुझे पता ही नहीं चला, कब मेरी आँख भर आई। एक आँसू उस काग़ज़ पर गिरा। ठीक मेरे नाम के ऊपर। और मेरा ख़ून जम गया।",
-     "image_prompt": "Bright sunny day in a sandy village lane. Close-up from above: a woman's two brown hands with white bangles and black sleeves hold one blank sheet of old paper. In the middle of the paper lies one single big clear tear drop that shines in the sun, a dark wet ring around it. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day in a sandy village lane. Close-up from above: a woman's two brown hands with white bangles and black sleeves hold one blank sheet of old paper. On the white paper sits one small round clear water drop, like one drop of dew, it glitters in the sun. The paper is clean and empty. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -448,7 +448,7 @@
     },
     {
      "narration": "'आँसू से कोई नहीं मरता, भँवरी', उन्होंने बहुत नरमी से कहा। मैंने आँसू का नाम तक नहीं लिया था। पर ये बात मुझे... बहुत बाद में याद आई।",
-     "image_prompt": "Inside a sunny white village clinic, medicine shelves behind him. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, gentle tired eyes, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a calm friendly face. No sign and no letters anywhere",
+     "image_prompt": "Soft morning light from a window, behind him only an empty plain white wall. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, gentle tired eyes, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a calm friendly face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -652,7 +652,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैं सुबह तक देहरी पर बैठी रही। दूध का कटोरा लेकर। कि शायद कानू भी आए। वो नहीं आया। मैंने सोचा... माँ से नाराज़ है।",
