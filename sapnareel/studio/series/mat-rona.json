@@ -449,11 +449,12 @@
     },
     {
      "narration": "'आँसू से कोई नहीं मरता, भँवरी', उन्होंने बहुत नरमी से कहा। मैंने आँसू का नाम तक नहीं लिया था। पर ये बात मुझे... बहुत बाद में याद आई।",
-     "image_prompt": "Morning light on a wooden desk. Close-up of exactly two hands, no faces: on the left a man's hand in the white sleeve of a doctor's coat holds out one small brown glass medicine bottle, on the right a woman's open palm with white bangles waits for it. No sign and no letters anywhere",
+     "image_prompt": "Morning light on a wooden desk. Close-up of hands only, no faces: on the left a man's two hands in the white sleeves of a doctor's coat hold one small brown glass medicine bottle, on the right a woman's two open palms with white bangles and dark sleeves wait for it. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "उनकी मेज़ पर क़लम रखने के लिए एक छोटा सा लाल जूता था। किसी बच्ची का। बस एक। मैंने पूछा, 'दूसरा कहाँ है?' वो मुस्कुराए। 'वही तो ढूँढ रहा हूँ।'",
@@ -620,13 +621,14 @@
     },
     {
      "narration": "सुबह बुख़ार उतर गया था। मैंने उसका माथा छुआ। ठंडा। मैं ख़ुश हो गई। मैंने सोचा... दवा लग गई।",
-     "image_prompt": "Inside a mud room, the first pale morning light. Close-up from the side: a small boy, Kanu, 5, curly black hair, blue sweater, lies on his back on a rope cot under a patchwork blanket, his eyes closed, his face calm. A woman's hand with white bangles lies gently on his forehead. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, morning light. Close-up: a small boy, Kanu, 5, curly black hair, blue sweater, lies on a rope cot on patchwork blankets, his eyes closed, his face calm. A woman's hand with white bangles gently touches his face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "kanu"
      ],
      "mood": "dukh",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "और उससे भी पहले। मैं चौदह की थी। मेरी विदाई थी। डोली में बैठी मैं बापू के लिए फूट-फूटकर रोई। उसी रात बापू चले गए। सबने कहा, 'बेटी के ग़म में।'",
@@ -891,7 +893,8 @@
      "refs": [
       "mishri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "फिर उसने अपने नंगे पैर की तरफ़ इशारा किया। जैसे पूछ रही हो, 'मेरा दूसरा जूता कहाँ है?' मैंने पलक झपकी। गली ख़ाली थी।",
@@ -937,7 +940,8 @@
       "kunwar"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "वहाँ से मैं सीधी दवाख़ाने गई। चिरमी की दमे की दवा लेनी थी। डॉक्टर साहब अंदर शीशी भर रहे थे। और मेरी नज़र... उनकी मेज़ पर पड़ी।",
