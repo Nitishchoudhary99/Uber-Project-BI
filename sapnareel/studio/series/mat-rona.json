@@ -1973,7 +1973,7 @@
     },
     {
      "narration": "मैंने उनका हाथ रोका। और उसकी शक्ल देखी। मुँह खुला हुआ। दाँतों के बीच वो जगह। नाक सिकुड़ी हुई। मेरी बेटी मौत के मुँह में भी... बिल्कुल बंदर लग रही थी। और मैं फिर हँस पड़ी।",
-     "image_prompt": "Inside a mud room, warm golden morning light on her face. Exactly one person, from the waist up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, a soft loving smile, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, first warm morning light on her face. Exactly one person, from the waist up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, smiles lovingly. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1986,11 +1986,9 @@
     },
     {
      "narration": "सूरज की पहली किरण दरवाज़े से अंदर आई। ज़मीन पर। चारपाई पर। उसके गाल पर, जहाँ मेरा आँसू अब भी चमक रहा था। और एक आवाज़ आई। 'माँ... तू कितना गंदा हँसती है।'",
-     "image_prompt": "Inside a mud room, a golden morning sunbeam on her face. Exactly one girl, close-up of her face and shoulders, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front, yellow kurti, necklace of small red beads, smiles at us, a small tear runs down her cheek. No sign and no letters anywhere",
+     "image_prompt": "Golden morning sunbeam in a dark room. Extreme close-up of exactly one eye and cheek of a young Indian girl, her brown eye is wide open and shines with golden light, a small clear tear runs down her cheek. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "chirmi"
-     ],
+     "refs": [],
      "mood": "khushi",
      "fx": [
       "glow"
@@ -2027,11 +2025,9 @@
     },
     {
      "narration": "सुगना की बेटी का नाम भँवरी है। कुँवर रात को दस ताले लगाकर सोते हैं, कि कहीं कोई उनके लिए रो न दे। और बुआ-सा ज़िंदा हैं। चौखट पर बैठी हैं। इस इंतज़ार में... कि कोई उनके लिए रोए।",
-     "image_prompt": "Grey evening light at the door of an old mud house. Exactly one woman, large, facing us: Bua-sa, 79, deeply wrinkled face, white hair, plain black odhni over her head, black blouse, heavy silver bangles on both wrists, sits alone on the doorstep, her hands in her lap, looks at us. No sign and no letters anywhere",
+     "image_prompt": "Grey evening light. Exactly one old woman wrapped in a plain black odhni, seen from behind, sits alone on the stone doorstep of an old mud house and looks out at a long empty sand path. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bua"
-     ],
+     "refs": [],
      "mood": "dukh",
      "fx": [
       "dust"
