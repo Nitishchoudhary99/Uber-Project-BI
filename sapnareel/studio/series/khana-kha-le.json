@@ -208,7 +208,7 @@
     },
     {
      "narration": "'तुम्हारा नाम क्या है?' 'जो आप रख दें। धंधा यही है, अम्मा। शादियों में भाई बनता हूँ, अर्थियों में बेटा। पिछले हफ़्ते एक तलाक़ में मामा बना था।'",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, grins and counts on his fingers, food on the plate in front of him. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, laughs, one steel plate of yellow dal, white rice and roti on the table in front of him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -217,7 +217,7 @@
     },
     {
      "narration": "उसने अमन का पीला स्वेटर पहना, और सीढ़ियों से उतरा। और एक पल के लिए... भगवान माफ़ करे, बस एक पल के लिए, मेरा हाथ उसके बाल ठीक करने को उठ गया।",
-     "image_prompt": "Evening light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, comes down the stairs, one hand on the wall, an unsure shy smile. No sign and no letters anywhere",
+     "image_prompt": "Evening light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, comes down the stairs, one hand on the wall, a warm smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -229,7 +229,7 @@
     },
     {
      "narration": "'एक कटोरी और मिलेगी, अम्मा?' मैं वहीं खड़ी रह गई। दो साल से किसी ने मेरे हाथ का खाना दोबारा नहीं माँगा था।",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands like a child. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a ladle and looks at him, shaken. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, smiles and holds a big empty steel bowl. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a ladle and looks at him, serious. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -239,11 +239,9 @@
     },
     {
      "narration": "आधी रात को सीढ़ी चरमराई। वो दबे पाँव नीचे आ रहा था। सीधा मेरे कमरे की तरफ़। जहाँ मेरी अलमारी है।",
-     "image_prompt": "Midnight in a dark old corridor, cold moonlight through a window. Exactly one man, seen from the front: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, walks barefoot on tiptoe toward us, one finger on his lips. No sign and no letters anywhere",
+     "image_prompt": "Midnight on an old stone staircase inside a dark house, cold blue moonlight. Close-up of the two bare feet of a young man in dark trousers, who goes down the steps on tiptoe, everything above his knees is out of the frame. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "dar",
      "fx": [
       "fog"
@@ -433,7 +431,7 @@
     },
     {
      "narration": "उस दिन मेरा जन्मदिन था। अमन ने कहा था, आठ बजे तक आ जाऊँगा। मैंने उसकी पसंद की दाल बनाई। आठ बजे। नौ बजे। दस बजे। दाल तीन बार गरम की।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, one lamp. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits alone at a low table in front of a full steel plate of food, waits, tired and worried. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, one lamp. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits alone at a low table in front of a full steel plate of yellow dal, white rice and roti, waits, tired and worried. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -895,7 +893,7 @@
     },
     {
      "narration": "मैंने दो थालियाँ लगाईं। वो दूसरी थाली को देखता रह गया। 'ये किसकी है, अम्मा?' मैंने कहा, 'मेरी। आज माँ भी साथ खाएगी।'",
-     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly two people sit face to face at a low table with two plates of food. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, smiles shyly. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, stares at the second plate. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly two people sit face to face at a low table with two steel plates of yellow dal, white rice and roti. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, smiles shyly. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, stares at the second plate. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -1621,7 +1619,7 @@
     },
     {
      "narration": "शाम को आठ बजे मैंने तीन थालियाँ लगाईं। एक देवेश की। एक मेरी। और एक... अमन की। फिर दरवाज़े पर दस्तक हुई। 'मौसी? बहुत भूख लगी है।'",
-     "image_prompt": "Night, warm candle light in an old room with blue walls. A low table seen from above with exactly three full steel plates of Indian food on it, three empty places, a dark closed door behind. No sign and no letters anywhere",
+     "image_prompt": "Night, warm candle light in an old room with blue walls. A low table seen from above with exactly three steel plates of yellow dal, white rice and roti on it, three empty places, a dark closed door behind. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1638,7 +1636,7 @@
    "scenes": [
     {
      "narration": "उसने जूते उतारे। अमन की तस्वीर को हाथ जोड़े। और बैठ गया। मैंने पानी रखा। सिर पर हाथ फेरा। और वही कहा, जो तीस दिन से कह रही थी। 'खाना खा ले, बेटा।'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, sits at a low table in front of a full steel plate of food and smiles, an old woman's hand lies on his hair. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, sits at a low table in front of a full steel plate of yellow dal, white rice and roti and smiles, an old woman's hand lies on his hair. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1786,7 +1784,7 @@
     },
     {
      "narration": "एक साल हो गया। घाट पर अब एक रसोई है। अम्मा की रसोई। जिसके पास माँ नहीं है, वो यहाँ खा सकता है। उन चौहत्तर लड़कों को भी बुलाया, जिन्हें मैंने 'अगला' कहकर लौटा दिया था। इतवार को सब आते हैं।",
-     "image_prompt": "Bright sunny day on the ghats of Banaras, the river behind her. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands behind one big brass pot full of steaming food, holds a ladle, a warm happy smile. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day on the ghats of Banaras, the river behind her. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands behind one big brass pot full of steaming yellow dal, holds a ladle, a warm happy smile. No sign and no letters anywhere",
      "camera": "pull-out",
      "refs": [
       "amma"
@@ -1799,7 +1797,7 @@
     },
     {
      "narration": "देवेश जेल में है। सुना है, वो खाना नहीं खाता। हर थाली को बहुत देर तक सूँघता है। और मुनिया की बिल्ली मोटी हो गई है।",
-     "image_prompt": "Cold grey light in a prison cell. Exactly one man, large: Devesh, 38, unkempt black beard, hollow cheeks, white prison clothes, sits on the floor and stares with fear at a full steel plate in front of him. No sign and no letters anywhere",
+     "image_prompt": "Cold grey light in a prison cell. Exactly one man, large: Devesh, 38, unkempt black beard, hollow cheeks, white prison clothes, sits on the floor and stares with fear at a steel plate of yellow dal, white rice and roti in front of him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1842,7 +1840,7 @@
     },
     {
      "narration": "आपकी माँ ने भी आज पूछा होगा ना... खाना खाया? उन्हें फ़ोन कर लीजिए। कह दीजिए... खाना गरम रखें। मैं आ रहा हूँ।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, soft firelight. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a full steel plate of food toward us with both hands and smiles with endless love. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, soft firelight. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a full steel plate of yellow dal, white rice and roti toward us with both hands and smiles with endless love. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
