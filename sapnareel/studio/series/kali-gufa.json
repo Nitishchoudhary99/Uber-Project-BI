@@ -161,11 +161,9 @@
    "scenes": [
     {
      "narration": "सुबह गौरी ने खुद को समझाया, ये सपना था। पर खिड़की के नीचे गीली मिट्टी में छोटे पैरों के निशान थे, जो सीधे जंगल की ओर जाते थे।",
-     "image_prompt": "Bright white morning light, thin mist. The wall of a stone house with a wooden window. Exactly one person, large, her face turned to us: Gauri, 27, long black plait over her shoulder, small nose stud, maroon kurta, grey shawl, kneels under the window on light brown wet earth, worried, one finger pointing at the ground. In front of her a clear row of six small bare footprints of a child in the mud",
+     "image_prompt": "Misty early morning. A light grey stone path under the wooden window of a stone house, seen from above at an angle. Small dark muddy bare human footprints of a walking child, left foot and right foot in turn, lead away along the path to a green forest, nobody in the picture. No sign and no letters anywhere.",
      "camera": "tilt-up",
-     "refs": [
-      "gauri"
-     ],
+     "refs": [],
      "fx": [
       "fog"
      ],
@@ -173,11 +171,9 @@
     },
     {
      "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
-     "image_prompt": "Morning light in a village school office, an old wooden cupboard with files behind. Exactly one person, large, from the waist up, facing us: Gauri, 27, long black plait over her shoulder, small nose stud, maroon kurta, grey shawl, holds an open old register in both hands and looks up from it in shock. We see only its brown cover",
+     "image_prompt": "Morning light in a village school office. Close-up of exactly one old closed book with a worn plain dark brown leather cover on a dusty wooden table, thick yellow pages, an old wooden cupboard behind, nobody in the picture. No sign and no letters anywhere.",
      "camera": "push-in",
-     "refs": [
-      "gauri"
-     ],
+     "refs": [],
      "fx": [
       "dust"
      ],
