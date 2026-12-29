@@ -1120,7 +1120,7 @@
     },
     {
      "narration": "कि छत से आवाज़ आई। 'हीरा काका! कल आप लाइन में तीसरे नंबर पर थे। अपने भाई के लिए।' सबने ऊपर देखा। चिरमी मुंडेर पर खड़ी थी। हाथ में अपनी कॉपी लेकर।",
-     "image_prompt": "Night, a dark sky full of stars, orange firelight from below. Exactly one person, alone, seen from below, from the knees up, large: Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, stands on the edge of a flat mud roof, serious and brave, holds an open red notebook in both hands. No sign and no letters anywhere",
+     "image_prompt": "Night, a dark sky full of stars, orange firelight from below. In front exactly one girl, seen from below, large: Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, stands on the edge of a flat mud roof, serious and brave, holds an open red notebook in both hands; far below behind her a few villagers beside a fire. No sign and no letters anywhere",
      "camera": "tilt-up",
      "refs": [
       "chirmi"
@@ -1213,7 +1213,7 @@
     },
     {
      "narration": "रात के दो बजे थाने में कोई आया। 'मेरी बहन को बाहर निकालो!' सुगना। नौवाँ महीना। पाँच मील पैदल। जिसके मुँह पर मैंने दरवाज़ा बंद किया था।",
-     "image_prompt": "Night at the open door of a small police station, one bare bulb. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, long green kurti that covers her belly, out of breath, dusty, one hand on her belly, the other pointing at us, angry and determined. No sign and no letters anywhere",
+     "image_prompt": "Night at the open door of a small police station, one bare bulb. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, long green kurti that covers her belly, out of breath, dusty, one hand on her belly, the other pointing at herself, shouting, angry and determined. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "sugna"
@@ -1279,7 +1279,7 @@
    "scenes": [
     {
      "narration": "मैं घुटनों पर बैठ गई। 'माफ़ कर दो, मास्टर जी।' वो धीरे-धीरे मुड़े। मैंने आँखें उठाईं। और कुछ ग़लत था। उनका चेहरा... सूखा था।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, exactly one man, close-up, facing us: Master ji, 50, grey moustache, beige sleeveless sweater over a white kurta, dusty dry face, cracked lips, a white bandage around his head, no glasses, tired living eyes. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, exactly one man, close-up, facing us: Master ji, 50, grey moustache, beige sleeveless sweater over a white kurta, dusty dry face, cracked lips, a white bandage around his head, black-framed glasses, tired living eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1301,7 +1301,7 @@
     },
     {
      "narration": "'उस रात तुम बस के पीछे दौड़ रही थीं, नंगे पाँव। मुझे लगा, मैं कुछ भूल गया हूँ। अगले मोड़ पर उतर गया। पैदल लौट रहा था... कि पीछे आसमान लाल हो गया।'",
-     "image_prompt": "Night on an empty desert road. Exactly one man, large, facing us: Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag, walks toward us and looks back over his shoulder, far behind him a red fire glow in the sky. No sign and no letters anywhere",
+     "image_prompt": "Night on an empty desert road. Exactly one man, large, facing us: Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag, stops on the road and turns his head to us, far behind him a red fire glow in the sky. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1313,7 +1313,7 @@
     },
     {
      "narration": "धमाके ने उन्हें खाई में फेंक दिया था। ऊँट वाले मिले। बारह दिन बेहोश रहे। और झोले में वो फ़ॉर्म अब भी था। मुड़ा हुआ। मेरे नाम के ऊपर... मेरे आँसू का दाग़।",
-     "image_prompt": "Soft morning light. Close-up of two dusty old hands that hold a crumpled folded sheet of plain paper with one round water stain, a brown cloth bag behind it. No sign and no letters anywhere",
+     "image_prompt": "Soft morning light. Close-up from above of exactly one crumpled folded sheet of plain blank paper with one round water stain, it lies on a dusty brown cloth bag on the sand, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1321,7 +1321,7 @@
     },
     {
      "narration": "मैं इनके लिए रोई थी। ये ज़िंदा हैं। मैं सुगना की बच्ची पर रोई। वो भी ज़िंदा है। तो क्या मैं किसी को मारती ही नहीं? क्या मौत बस... मुझे पहले दिख जाती है?",
-     "image_prompt": "Pale morning light in the courtyard of a mud house. Exactly one person, close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, thinks hard, a first small hope in her eyes. No sign and no letters anywhere",
+     "image_prompt": "Pale morning light in the courtyard of a mud house. Exactly one person, close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, thinks hard, puzzled and worried. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1357,7 +1357,7 @@
     },
     {
      "narration": "जो मेरे आँसुओं से मरा, वो चार बजे आता है। और एक और था... जिसका मैं चार साल से, हर रात, दूध लेकर इंतज़ार कर रही हूँ। वो कभी नहीं आया। तो फिर मेरे कानू को... किसने मारा?",
-     "image_prompt": "Inside a mud room, dawn light. A round white moon painted with a finger on the brown mud wall, below it on the floor exactly one full steel bowl of milk and a small folded blue child's sweater, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, dawn light. On the brown mud wall one simple uneven white circle, painted with milk by a small child's finger, below it on the floor exactly one full steel bowl of milk and a small folded blue child's sweater, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1396,7 +1396,7 @@
     },
     {
      "narration": "'मैं तुझसे कहती, वो मर चुका है। तू पर्दे के इस तरफ़ बैठकर रो देती। पर्दे के उस तरफ़... वो अभी साँस ले रहा होता था।'",
-     "image_prompt": "Inside a dim room of a rich old house at night, one candle. A thin white curtain hangs in the middle. In front, large, Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the floor and weeps; behind the curtain only the dark shadow of a person lying on a bed. No sign and no letters anywhere",
+     "image_prompt": "Inside a dim room of a rich old house at night, one candle. A thin white curtain hangs in the middle. In front, large, Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the floor and weeps; behind her, between the white curtains, a dark figure lies on a bed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1936,7 +1936,7 @@
     },
     {
      "narration": "एक चीज़ मैंने कभी नहीं की थी। मैं कानू के लिए कभी खुलकर नहीं रोई। न उस चौदह साल की लड़की के लिए, जो डोली में अकेली थी। कल रात मैंने उसका स्वेटर निकाला। और पहली बार... मैं अपने लिए रोई।",
-     "image_prompt": "Inside a dark mud room at night, one oil lamp, a white moon painted with a finger on the brown wall. Exactly one person, large: Bhanwari, 47, lean face with fine wrinkles, a few grey strands in her black hair, silver nose stud, black odhni with a thin red border, holds a small blue child's sweater to her chest and weeps freely. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, one oil lamp, on the brown mud wall one simple uneven white circle painted by a child's finger. Exactly one person, large: Bhanwari, 47, lean face with fine wrinkles, a few grey strands in her black hair, silver nose stud, black odhni with a thin red border, holds a small blue child's sweater to her chest and weeps freely. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1972,7 +1972,7 @@
     },
     {
      "narration": "उसने दूध में उँगली डुबोई। और मेरी हथेली पर एक चाँद बना दिया। 'माँ, अब अँधेरा नहीं होगा।' मैंने आँखें बंद कर लीं। मैं तैयार थी।",
-     "image_prompt": "Night, warm light of a small oil lamp. Close-up of exactly two hands: a small child's finger wet with milk paints a round white moon on a woman's open palm with white bangles. No sign and no letters anywhere",
+     "image_prompt": "Night, warm light of a small oil lamp. Close-up of exactly two hands: a small child's finger wet with milk paints a simple white circle on a woman's open palm with white bangles. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "pyaar",
