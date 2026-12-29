@@ -341,11 +341,9 @@
     },
     {
      "narration": "मुझे पता ही नहीं चला, कब मेरी आँख भर आई। एक आँसू उस काग़ज़ पर गिरा। ठीक मेरे नाम के ऊपर। और मेरा ख़ून जम गया।",
-     "image_prompt": "Bright sunny day in a sandy village lane, blue sky. Exactly one person, extreme close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, very frightened, one tear on her cheek. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day in a sandy village lane. Close-up from above: a woman's two brown hands with white bangles and black sleeves hold one blank sheet of old paper. In the middle of the paper lies one single big clear tear drop that shines in the sun, a dark wet ring around it. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bhanwari"
-     ],
+     "refs": [],
      "mood": "dar",
      "light": "day"
     },
@@ -421,7 +419,8 @@
      "refs": [
       "thakur"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "मैंने दरवाज़ा बंद किया। कान लगाया। बाहर पानी टपक रहा था। टप... टप... रेगिस्तान में, जहाँ दो साल से बारिश नहीं हुई।",
@@ -449,7 +448,7 @@
     },
     {
      "narration": "'आँसू से कोई नहीं मरता, भँवरी', उन्होंने बहुत नरमी से कहा। मैंने आँसू का नाम तक नहीं लिया था। पर ये बात मुझे... बहुत बाद में याद आई।",
-     "image_prompt": "Inside a sunny white village clinic, medicine shelves behind him. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, smiles kindly. No sign and no letters anywhere",
+     "image_prompt": "Inside a sunny white village clinic, medicine shelves behind him. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, gentle tired eyes, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a calm friendly face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -519,12 +518,13 @@
     },
     {
      "narration": "बाहर से उसकी आवाज़ आई। 'मैंने क्या किया, बहन?' मैं दरवाज़े से पीठ लगाए बैठी रही। मुँह में ओढ़नी ठूँसकर। अगर उसके लिए एक आँसू गिर गया, तो?",
-     "image_prompt": "Inside a mud room at night, one oil lamp close to her lights her face. Exactly one person, large, facing us: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, sits on the floor, leans her back against a closed wooden door and covers her mouth with both hands, very frightened, looks at us. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room at night, one oil lamp close to her lights her face. Exactly one person, large, facing us: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, sits on the floor, leans her back against a closed wooden door and covers her mouth with both hands, very frightened, looks up. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मुझे सच जानना था। गाँव के बाहर बापू का ऊँट बँधा था। बादल। मैं उसी की पीठ पर बड़ी हुई थी। बिल्कुल तंदुरुस्त। सबसे शैतान।",
@@ -621,7 +621,7 @@
     },
     {
      "narration": "सुबह बुख़ार उतर गया था। मैंने उसका माथा छुआ। ठंडा। मैं ख़ुश हो गई। मैंने सोचा... दवा लग गई।",
-     "image_prompt": "Inside a mud room in the first pale morning light, a small window. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, sits on a rope cot with a child's blanket beside her and smiles happily. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room in the first pale morning light, a small window. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, stands at the window and smiles happily. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1139,7 +1139,8 @@
      "refs": [
       "anant"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "मैंने हँसिया उनकी गर्दन पर रख दिया। 'मेरी बेटी को हाथ मत लगाना।' वो हिले तक नहीं। 'मैं क्यों लगाऊँगा, भँवरी? उसके लिए... तुम रोओगी।'",
