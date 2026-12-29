@@ -1973,7 +1973,7 @@
     },
     {
      "narration": "मैंने उनका हाथ रोका। और उसकी शक्ल देखी। मुँह खुला हुआ। दाँतों के बीच वो जगह। नाक सिकुड़ी हुई। मेरी बेटी मौत के मुँह में भी... बिल्कुल बंदर लग रही थी। और मैं फिर हँस पड़ी।",
-     "image_prompt": "Inside a mud room, first pale morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, clean dry skin, looks down with a soft loving smile, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, warm golden morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, a soft loving smile, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1999,7 +1999,7 @@
     },
     {
      "narration": "बाहर आँगन में वो सब अब भी खड़े थे। पर उनके चेहरे सूख चुके थे। ठाकुर ने हाथ जोड़े। बापू ने मेरे सिर पर हाथ रखा। इस बार मुझे वो हाथ महसूस हुआ। फिर सब, एक-एक करके, धूप में चले गए।",
-     "image_prompt": "Golden sunrise in an empty mud courtyard. Exactly one woman, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, peaceful. An old man's open hand in a white sleeve lies on her head in blessing. No sign and no letters anywhere",
+     "image_prompt": "Golden sunrise in an empty mud courtyard. Exactly one woman, from the waist up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, peaceful. A man's hand with a white sleeve lies on her head in blessing. No sign and no letters anywhere",
      "camera": "pull-out",
      "refs": [
       "bhanwari"
@@ -2008,7 +2008,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "अब ग्यारह साल हो गए। मेरे दरवाज़े पर आज भी लाइन लगती है। पर अब बीमार बच्चों की माँएँ आती हैं। और वो मुझे रुलाने नहीं आतीं। वो मुझे... चुटकुले सुनाती हैं।",
