@@ -1848,7 +1848,7 @@
     },
     {
      "narration": "पर वो ग़लत तरफ़ देख रहे थे। दाईं तरफ़। ख़ाली रेत की तरफ़। और मिश्री उनके पीछे खड़ी, अपना नंगा पैर आगे किए... इंतज़ार कर रही थी। और मेरी आँख से एक आँसू गिर गया।",
-     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, exactly one small tear under her eye, dry clean lips and chin, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, one clear tear rolls down her cheek, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1857,7 +1857,7 @@
     },
     {
      "narration": "उन्होंने उस आँसू को देखा। और मुस्कुराए। पहली बार, एक पिता की तरह। शीशी मेरी हथेली पर रख दी। 'जीभ के नीचे। फिर उसका दिल सुबह तक चल गया, तो बच जाएगी। जाओ। और भँवरी... मत रोना।'",
-     "image_prompt": "Night, warm lantern light, dark background. Close-up of exactly one hand: a woman's open palm with white bangles on her wrist, one small plain brown glass medicine bottle without a label stands on her palm. Nobody else. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light behind. Close-up of exactly one hand: a woman's open palm with white bangles on her wrist, one small brown glass medicine bottle with a blank white label stands on her palm. Nobody else. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1900,13 +1900,14 @@
     },
     {
      "narration": "मैं चौखट पर खड़ी हो गई। 'आज नहीं। इसे मैं नहीं दूँगी।' सबसे पीछे डॉक्टर अनंत थे। अब उनका चेहरा भी गीला था। कंधे पर मिश्री बैठी थी। और उसके दोनों पैरों में... लाल जूते थे।",
-     "image_prompt": "Night, deep blue moonlight. Close-up of the legs of exactly one little girl from the knees down: two small feet in two small red Mary Jane shoes hang side by side in front of a man's white doctor's coat. The picture shows only the legs, the shoes and the white coat, no heads. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight. A man in a white doctor's coat carries a little girl in a white frock on his arms, the picture shows only her legs and his arms, no heads: she wears two small red Mary Jane shoes, one on each foot. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "बापू आगे आए। उन्होंने कोने की तरफ़ इशारा किया। वहाँ मास्टर जी सोए थे, दीवार से टिककर। सूखा चेहरा। ज़िंदा। मैं उनके लिए रोई थी... तो ये बचे कैसे?",
