@@ -1576,13 +1576,14 @@
     },
     {
      "narration": "घर लौटी, तो चिरमी चौखट पर बैठी थी। होंठ नीले। हँसने की कोशिश कर रही थी। 'माँ... नंबर चौवालीस...' और वो मेरी बाँहों में गिर गई।",
-     "image_prompt": "Late afternoon shade at the door of a mud house. Exactly one girl, close-up: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, has fainted on the doorstep, her head rests against the wooden door frame, her eyes closed, her face very pale and grey, her lips bluish. No sign and no letters anywhere",
+     "image_prompt": "Late afternoon light at the door of a mud house. Exactly one girl, from the waist up: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, green skirt, necklace of small red beads, faints and leans with her head against the old wooden door, her eyes closed, her mouth a little open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     }
    ]
   },
@@ -1593,11 +1594,9 @@
    "scenes": [
     {
      "narration": "इंस्पेक्टर शेखावत जीप ऐसे चला रही थीं, जैसे सड़क उनकी दुश्मन हो। चिरमी का सिर मेरी गोद में था। उसका दिल धड़कता... फिर रुकता... जैसे सोच रहा हो, कि धड़कूँ या नहीं।",
-     "image_prompt": "Inside a police jeep, late afternoon light from the window. Exactly one girl, close-up from above: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, very pale, lies on her back on the dark back seat, her eyes closed. A woman's hand with white bangles lies on her chest. No sign and no letters anywhere",
+     "image_prompt": "Late afternoon, low orange sun. Exactly one old green police jeep races at high speed toward us along an empty desert road, a huge cloud of yellow dust behind it, seen from low down at the edge of the road. No people on the road. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "chirmi"
-     ],
+     "refs": [],
      "mood": "dar",
      "fx": [
       "dust"
