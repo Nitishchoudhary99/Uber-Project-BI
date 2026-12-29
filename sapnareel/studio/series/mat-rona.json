@@ -916,7 +916,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सुबह हवेली से जीप आई। ठाकुर का बेटा, कुँवर भानु। सब समझ चुका था। 'बाई, एक नाम है। मेरी बहन। आधी हवेली उसके नाम है। एक आँसू... और पाँच लाख तुम्हारे।'",
@@ -1615,7 +1616,7 @@
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside an old jeep, dim brown light. Close-up of exactly one hand, no face: a woman's hand with a khaki uniform sleeve grips a plain black telephone receiver with a curly cord. Behind it the dusty windshield, outside it only thick swirling brown dust, no sky. No sign and no letters anywhere",
+     "image_prompt": "Inside an old jeep, dim brown storm light, nobody there. Close-up of exactly one plain black telephone receiver that hangs down on its curly cord in front of the old dashboard. Outside the dusty windshield only thick swirling brown dust. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1664,7 +1665,8 @@
      "image_prompt": "A cold blue hospital room before dawn, nobody there. Exactly one empty hospital bed with a flat white sheet, one empty wooden chair stands close beside it, one small red children's shoe lies on the white sheet, the first grey light in the window. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "रात हो गई। तूफ़ान दरवाज़ा पीट रहा था। चिरमी ने आँखें खोलीं। मुझे देखा। और बहुत धीरे से पूछा, 'माँ... तू मेरे लिए रो क्यों नहीं रही?'",
@@ -1688,7 +1690,7 @@
    "scenes": [
     {
      "narration": "मेरे पास जवाब नहीं था। मेरे गले में पूरा रेगिस्तान अटका था। मैंने कहा, 'क्योंकि तू ठीक हो जाएगी।' वो हँसी। 'माँ, तुझे झूठ बोलना भी नहीं आता।'",
-     "image_prompt": "A dark mud room at night, warm golden light from the side on her face. Exactly one girl, close-up from above: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on her back, her head on a plain white pillow without any pattern, a brown wool blanket up to her chest, tired, a faint gentle smile with closed lips, looks up at us. Nobody else, no lamp. No sign and no letters anywhere",
+     "image_prompt": "A dark mud room at night, warm golden light on her face. Exactly one girl, close-up, facing us: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies with her head on a plain white pillow, a brown wool blanket up to her shoulders, tired face, looks straight at us and smiles faintly, her lips closed. Nobody else, no lamp. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -1713,7 +1715,8 @@
      "image_prompt": "Night, warm lamp light. Extreme close-up of exactly one eye of an Indian woman, wide open, black kohl, the eye is filled with water that shines along the lower eyelid, her cheek is completely dry, a small flame reflects in the eye, dark background. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "अगर गिरा, तो बेटी गई। मैंने सिर पीछे किया, और भागी। दरवाज़ा खोला। तूफ़ान में। हवा ने वो आँसू मेरी आँख से छीन लिया। ज़मीन पर गिरने से पहले... रेत बन गया।",
@@ -1797,12 +1800,13 @@
     },
     {
      "narration": "'तुमने कहा था ना, जो तुम्हारे आँसू से जाते हैं, वो चार बजे लौटते हैं? मैं तीन साल से हर रात चार बजे जागता हूँ। वो मेरे पास कभी नहीं आई। मुझे वहाँ जाना है... जहाँ वो है।'",
-     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on his face. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, very sad, tears on both cheeks. No sign and no letters anywhere",
+     "image_prompt": "Night in the open desert, one lantern behind him, warm light on his face. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, very sad, tears on both cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मैंने कोशिश की। ज़ोर लगाया। चिरमी के लिए। पर मेरी आँखें सूखी थीं। नफ़रत में आँखें जलती हैं। भीगती नहीं। अपनी बेटी को बचाने के लिए मुझे उस आदमी पर... सच में तरस खाना था।",
