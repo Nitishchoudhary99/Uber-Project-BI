@@ -1215,7 +1215,7 @@
     },
     {
      "narration": "'आप अकेली रह गईं फिर से। अब ज़िद छोड़ दीजिए, मौसी।' उसने काग़ज़ मेज़ पर रखे। घर के काग़ज़। 'बस एक दस्तख़त। फिर मैं आपको अपने पास ले जाऊँगा। माँ की तरह।'",
-     "image_prompt": "Day in an old room with blue walls. Close-up of hands only, no faces: a man's hand with a gold watch and a white sleeve pushes exactly one black pen and a stack of blank white paper across a wooden table toward an old woman's still hand. No sign and no letters anywhere",
+     "image_prompt": "Day in an old room with blue walls. Close-up of exactly one man's hand with a gold watch and a white sleeve that puts exactly one black pen on a stack of empty white paper on a wooden table, nobody else in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1345,9 +1345,11 @@
     },
     {
      "narration": "'तो बता मुझे', मैंने उसका चेहरा पकड़ लिया। 'उस रात क्या हुआ था? मैं सुनूँगी। चाहे जो हो। पर पहले... ये दवा पी।'",
-     "image_prompt": "Night in a hospital room, warm lamp light. Close-up of hands only, no faces: an old woman's two wrinkled hands with a cream saree tightly hold the hand of a young man with a light blue hospital sleeve on a white sheet. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, leans toward us, pleading and tender at once, tears in her eyes, holds up exactly one small dark glass bottle. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [],
+     "refs": [
+      "amma"
+     ],
      "mood": "pyaar"
     },
     {
@@ -1402,9 +1404,11 @@
     },
     {
      "narration": "'मैं भैया के पास बैठा। उनका सिर अपनी गोद में रखा। मेरा फ़ोन बंद था। मैं बस बोलता रहा। सॉरी भाई। सॉरी। आँखें बंद मत करना।'",
-     "image_prompt": "Night, rain, one street lamp. Close-up of hands only, no faces: a young man's hand with a green checked sleeve holds the still hand of another man with a white sleeve on the wet black road, rain drops. No sign and no letters anywhere",
+     "image_prompt": "Night, rain, one street lamp. Exactly one man, large: Bittu, 27, messy wet curly black hair, wet green checked shirt, sits on the wet black road, looks down and weeps, rain on his face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [],
+     "refs": [
+      "bittu"
+     ],
      "mood": "dukh",
      "fx": [
       "rain"
@@ -1442,9 +1446,11 @@
     },
     {
      "narration": "मैंने उसका माथा चूमा। 'तूने उसे अकेला नहीं मरने दिया, पगले।' वो काँप रहा था। 'अम्मा... एक बात और है। भैया ने जाते-जाते कुछ कहा था। आपके लिए।'",
-     "image_prompt": "Night in a hospital room, warm lamp light. Close-up, no faces: an old woman's wrinkled hand gently strokes the messy curly black hair of a young man who lies with his face turned away on a white pillow. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one person, close-up: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, bends her head down with closed eyes, a tear on her cheek, a deeply loving smile. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [],
+     "refs": [
+      "amma"
+     ],
      "mood": "pyaar",
      "fx": [
       "glow"
@@ -1516,7 +1522,7 @@
     },
     {
      "narration": "उसने तकिए के नीचे से कुछ निकाला। एक छोटा सा डिब्बा। लाल रिबन। 'ये भी भैया का है। आपके जन्मदिन के लिए था। अलमारी में रखने गया था। हर रात। हिम्मत नहीं हुई।'",
-     "image_prompt": "Inside a hospital room at night, warm lamp light. Close-up of a young man's hand that holds out one small worn white box with a red ribbon, an old woman's hands reach for it. No sign and no letters anywhere",
+     "image_prompt": "Inside a hospital room at night, warm lamp light. Close-up of exactly one young man's hand with a light blue sleeve that holds exactly one small worn white box with a red ribbon, nobody else in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "pyaar",
@@ -1526,7 +1532,7 @@
     },
     {
      "narration": "अंदर चश्मा था। मेरे नंबर का। मेरे पुराने वाले की डंडी पर दो साल से धागा बँधा है। अमन रोज़ कहता था, 'अम्मा, नया दिला दूँगा, ताकि आप मुझे ठीक से देख सकें।'",
-     "image_prompt": "Inside a hospital room at night, warm lamp light. Close-up of an old woman's hands that hold one new shining pair of round steel glasses over a small open white box with a red ribbon. No sign and no letters anywhere",
+     "image_prompt": "Inside a hospital room at night, warm lamp light. Close-up of exactly one small open white box with a red ribbon on a white blanket, exactly one new shining pair of round steel glasses lies in it, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1578,7 +1584,7 @@
     },
     {
      "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up, grips an old woman's hand, desperate. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up, reaches out one hand toward us, desperate. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1609,7 +1615,7 @@
     },
     {
      "narration": "मैंने सब लड्डू कूट दिए। घी डाला। गुड़ डाला। भून दिया। चूरमा बन गया। इतनी अच्छी ख़ुशबू थी, कि मेरे अपने मुँह में पानी आ गया।",
-     "image_prompt": "Close-up in warm kitchen firelight: an old woman's hands crush round golden laddoos in a black stone mortar, golden crumbs, steam and smoke. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen, warm firelight. Close-up of exactly one black stone mortar full of golden sweet crumbs, exactly two whole round golden laddoos beside it on the wooden table, a little steam, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1636,7 +1642,7 @@
    "scenes": [
     {
      "narration": "उसने जूते उतारे। अमन की तस्वीर को हाथ जोड़े। और बैठ गया। मैंने पानी रखा। सिर पर हाथ फेरा। और वही कहा, जो तीस दिन से कह रही थी। 'खाना खा ले, बेटा।'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, sits at a low table in front of a full steel plate of yellow dal, white rice and roti and smiles, an old woman's hand lies on his hair. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, sits at a low table in front of a full steel plate of yellow dal, white rice and roti and smiles. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1696,7 +1702,7 @@
     },
     {
      "narration": "मैंने शीशी दे दी। वो पूरी पी गया। हाँफता रहा। मैंने थाली हटाई। नीचे मेरा फ़ोन रखा था। स्क्रीन जल रही थी। 'याद है, बेटा? उस रात भी फ़ोन गिरा था। पर कटा नहीं था।'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light. Close-up of an old woman's hand that lifts a steel plate from a low table, under it lies exactly one mobile phone with a glowing plain white screen. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Close-up from above of exactly one black mobile phone with a glowing plain white screen on a low dark wooden table, exactly one empty steel plate beside it, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
