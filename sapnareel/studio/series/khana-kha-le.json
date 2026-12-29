@@ -82,16 +82,18 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैंने अख़बार में इश्तिहार दिया था। 'बेटा चाहिए। तीस दिन के लिए। एक लाख रुपये।' पूरा बनारस हँसा। बोले, बुढ़िया पगला गई है।",
-     "image_prompt": "Early morning fog on the ghats of Banaras. An old tall house of worn stone stands above the river steps, a long line of young men waits in front of its wooden door, small boats on the water. No sign and no letters anywhere",
+     "image_prompt": "Early morning fog on the ghats of Banaras. An old tall house of worn stone stands above the river steps, a long line of young people waits in front of its wooden door, small boats on the water. No sign and no letters anywhere",
      "camera": "tilt-up",
      "refs": [],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "चौहत्तर लड़के आए। मैं सबसे बस एक लाइन बुलवाती। 'अम्मा, मैं आ गया।' आँखें बंद करके सुनती। और कहती, 'अगला।'",
@@ -103,7 +105,8 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "मुझे चेहरा नहीं चाहिए था। मुझे एक आवाज़ चाहिए थी। दो साल पहले, जिस रात मेरा अमन सड़क पर मरा... वो मुझसे फ़ोन पर बात कर रहा था। फ़ोन गिरा। पर कटा नहीं।",
@@ -113,16 +116,18 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैंने सब सुना। ब्रेक। मेरे बेटे की टूटती साँस। और फिर एक अजनबी की आवाज़। 'सॉरी भाई। सॉरी। आँखें बंद मत करना।' वो रिकॉर्डिंग मैंने दस हज़ार बार सुनी है।",
-     "image_prompt": "Inside an old room with blue walls at night, one small lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a small black mobile phone to her ear with both hands, eyes shut, a tear under her glasses. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, one small lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a small black mobile phone to her ear, eyes shut, a tear under her glasses. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "फिर पचहत्तरवाँ आया। बिखरे बाल। भौंह पर कट का निशान। दरवाज़े पर टिककर हँसा। 'सॉरी अम्मा, देर हो गई।' सॉरी। मेरा चश्मा हाथ से गिर गया।",
