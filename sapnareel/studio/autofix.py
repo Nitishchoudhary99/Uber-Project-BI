@@ -110,6 +110,7 @@ def only_story_words(read, want):
 
 
 def judge_picture(series, slug, e, s, sc):
+    # 640 px for the scene and 448 for the portrait: at 448 and 320 the check could not see tears, bangles or whose face it is
     pic = os.path.join(STATE, f"{slug}-e{e}-s{s}.jpg")
     if not os.path.exists(pic):
         return None
@@ -120,11 +121,11 @@ def judge_picture(series, slug, e, s, sc):
         if not os.path.exists(ref):
             ref = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), f"{slug}-pictures", f"cast-{r}.jpg")
         if os.path.exists(ref):
-            content += [{"type": "text", "text": f"Reference photo of the character {r}: {series['cast'][r].get('look') or series['cast'][r].get('prompt') or series['cast'][r].get('description') or ''}"}, img(ref, 320)]
+            content += [{"type": "text", "text": f"Reference photo of the character {r}: {series['cast'][r].get('look') or series['cast'][r].get('prompt') or series['cast'][r].get('description') or ''}"}, img(ref, 448)]
     want = story_writing(slug, e, s)
     no_text = "visible text, letters or watermarks" if not want else (
         "any visible text, letters, numbers or watermark other than the story's own words given below, or those words smudged or misspelled")
-    content += [{"type": "text", "text": "The scene picture to check:"}, img(pic, 768 if want else 448), {"type": "text", "text": (
+    content += [{"type": "text", "text": "The scene picture to check:"}, img(pic, 768 if want else 640), {"type": "text", "text": (
         f"This picture is for a vertical Indian film scene. The scene should show: {sc['image_prompt']}\n"
         "Check strictly and answer only with JSON: {\"ok\": true/false, \"problem\": \"short reason or empty\", "
         "\"better_prompt\": \"a rewritten picture prompt that fixes the problem, or empty\"}.\n"

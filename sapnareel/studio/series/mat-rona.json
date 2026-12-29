@@ -1482,7 +1482,7 @@
    "scenes": [
     {
      "narration": "बुआ-सा अपने आँगन में बैठी थीं। जैसे मेरा ही इंतज़ार कर रही हों। मैंने पूछा, 'कानू को किसने मारा?' उन्होंने आँखें बंद कर लीं। 'बैठ, छोरी। ये खड़े-खड़े सुनने वाली बात नहीं है।'",
-     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, from the knees up, facing us: Bua-sa, 68, old woman, deeply wrinkled face, sharp clever eyes, white hair, plain black odhni over her head, black blouse, heavy silver bangles on both wrists, sits on a low stool, her hands in her lap, looks straight at us. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, large, facing us: Bua-sa, 68, old woman, deeply wrinkled face, sharp clever eyes, white hair, plain black odhni over her head, black blouse, heavy silver bangles on both wrists, sits on a low stool, her hands in her lap, looks straight at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bua"
@@ -1524,7 +1524,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "'और कानू?' बुआ-सा की आवाज़ बैठ गई। 'वैद जी की पुड़िया। आधी रात को देनी थी। उससे बुख़ार उतर जाता। मैंने वो... चूल्हे में डाल दी।'",
@@ -1539,7 +1540,7 @@
     },
     {
      "narration": "'जिसका अपना बच्चा जाता है, उसकी आँख कभी नहीं सूखती। मेरे भी तीन गए थे। किसी ने मुझे भी ऐसे ही रुदाली बनाया था, छोरी।'",
-     "image_prompt": "Harsh noon light from the side in an old mud courtyard. Exactly one woman, close-up, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, black blouse, one hand with heavy silver bangles lies on her chest, she cries, big clear tears run down both her wet cheeks. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, close-up, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, black blouse, one hand with heavy silver bangles lies on her chest, she cries, big clear tears run down both her wet cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bua"
@@ -1575,7 +1576,7 @@
     },
     {
      "narration": "घर लौटी, तो चिरमी चौखट पर बैठी थी। होंठ नीले। हँसने की कोशिश कर रही थी। 'माँ... नंबर चौवालीस...' और वो मेरी बाँहों में गिर गई।",
-     "image_prompt": "Late afternoon light at the door of a mud house. Exactly one girl, large, facing us: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, green skirt, sits on the stone doorstep and leans weakly against the door frame, very pale and ill, looks at us with half open eyes. No sign and no letters anywhere",
+     "image_prompt": "Late afternoon shade at the door of a mud house. Exactly one girl, close-up: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, has fainted on the doorstep, her head rests against the wooden door frame, her eyes closed, her face very pale and grey, her lips bluish. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
