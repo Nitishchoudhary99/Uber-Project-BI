@@ -1327,7 +1327,8 @@
      "image_prompt": "Night, warm lantern light from the left. Close-up from above: exactly one newborn baby wrapped up to the chin in a khaki cloth lies alone on a dark wool blanket on a stone floor, its eyes closed, its mouth closed, silent and still. No hands, no other person. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "मैंने उसकी शक्ल देखी। सिकुड़ी हुई नाक। माथे पर बाल। बिल्कुल... चिरमी जैसी। बिल्कुल बंदर। मुझे हँसी आ गई। मैं रोक नहीं पाई। और एक आँसू उसके माथे पर गिर गया।",
@@ -1361,7 +1362,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1382,7 +1384,7 @@
     },
     {
      "narration": "'भँवरी बहन', वो बोले, 'पानी मिलेगा? बहुत दूर से आ रहा हूँ।' भूत पानी नहीं माँगते। मैंने उनका हाथ पकड़ा। गरम था। वो ज़िंदा थे।",
-     "image_prompt": "Deep blue dawn light and a warm oil lamp. Close-up of hands only, no faces: a woman's two hands with white bangles and black sleeves hold the rough dusty hand of an old man between them. Beside them on a low wooden stool stands exactly one steel cup full of water. No sign and no letters anywhere",
+     "image_prompt": "Early morning light in a mud courtyard. Close-up of hands only, no faces: a thin grey-haired man's two dusty brown hands hold exactly one steel cup full of water in front of his beige sweater vest, a young woman's hand with white bangles and a black sleeve rests on his wrist. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "khushi",
@@ -1400,7 +1402,8 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "धमाके ने उन्हें खाई में फेंक दिया था। ऊँट वाले मिले। बारह दिन बेहोश रहे। और झोले में वो फ़ॉर्म अब भी था। मुड़ा हुआ। मेरे नाम के ऊपर... मेरे आँसू का दाग़।",
@@ -1423,7 +1426,7 @@
     },
     {
      "narration": "तभी गली से कोई दौड़ता हुआ आया। चिरमी। सही-सलामत। 'माँ! डॉक्टर अंकल मेरे चुटकुले पर इतना हँसे, इतना हँसे... फिर पता नहीं क्यों, रोने लगे।' फिर उसने मास्टर जी को देखा।",
-     "image_prompt": "First sunlight in a sandy village lane. Exactly one person, large, from the knees up, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front of her shoulders, yellow kurti, long green skirt, necklace of small red beads, big laughing eyes, runs toward us with open arms and a big smile. No sign and no letters anywhere",
+     "image_prompt": "First sunlight in a sandy village lane. Exactly one person, close-up, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front of her shoulders, yellow kurti, necklace of small red beads, big eyes, looks at us with a gentle smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -1455,7 +1458,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     }
    ]
   },
