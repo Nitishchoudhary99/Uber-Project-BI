@@ -118,7 +118,8 @@
      ],
      "motion": "A folded paper slides slowly in under the old wooden door on the cold floor, a thin line of moonlight under the door, toes in the foreground twitch",
      "image_prompt_first": "Close-up of a folded piece of paper sliding in under an old wooden door at night, a thin line of cold moonlight under the door, Meera's bare feet and the edge of her red scarf in the foreground, tense thriller lighting, no readable text",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ]
   },
@@ -647,7 +648,8 @@
       "embers"
      ],
      "image_prompt_first": "flashback 1987 at night: a young man running from behind a burning wooden mansion carrying a kerosene can, seen from far away through deodar trees, faded film colours",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "पर ये चिट्ठी कभी थाने नहीं पहुँची। डायरी के आख़िरी पन्ने पर नानाजी ने लिखा था, उन्होंने मेरी बेटी को उठा लेने की धमकी दी। मैं डर गया।",
@@ -1101,14 +1103,16 @@
       "meera"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) lifting the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face) up from the ground and hugging him outside a small courthouse"
+     "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) lifting the postmaster kaka (58, thin Indian man, balding, brown sweater over shirt, worried face) up from the ground and hugging him outside a small courthouse",
+     "qc_ok": true
     },
     {
      "narration": "रानीखेत में नया डाकघर बना। दरवाज़े पर एक छोटी सी तख़्ती लगी। स्वर्गीय पोस्टमास्टर, दयाराम जी की याद में। जिन्होंने देर से ही सही, सच बोलने की हिम्मत दिखाई।",
      "image_prompt": "Morning sun on a new small stone post office in a Himalayan town, a closed blue wooden door, flowers, a red post box. On the wall beside the door one cream stone plaque with four short lines written in Hindi. Nobody there. Handwritten in Hindi: \"स्वर्गीय पोस्टमास्टर दयाराम जी की याद में\"",
      "camera": "push-in",
      "image_prompt_first": "a new small stone post office in a Himalayan town with a red post box, a small memorial plaque by the door, morning sun, flowers",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ]
   },
@@ -1632,7 +1636,8 @@
       "shanti"
      ],
      "mood": "dar",
-     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls"
+     "image_prompt_first": "a phone screen showing Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) tied to a chair in the burnt ruins of an old forest mansion at night, deodar trees, charred walls",
+     "qc_ok": true
     }
    ]
   },

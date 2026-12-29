@@ -225,7 +225,8 @@
      "refs": [
       "gauri"
      ],
-     "image_prompt_first": "a village classroom blackboard with a child's name written in wet dark mud, a dry deodar twig below it, the teacher frozen at the door"
+     "image_prompt_first": "a village classroom blackboard with a child's name written in wet dark mud, a dry deodar twig below it, the teacher frozen at the door",
+     "qc_ok": true
     }
    ]
   },

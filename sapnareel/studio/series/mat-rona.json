@@ -110,7 +110,7 @@
    "scenes": [
     {
      "narration": "मुझे रोने के पैसे मिलते हैं। किसी के मरने पर जाती हूँ, छाती पीटती हूँ, और पैसे लेकर लौट आती हूँ। पर आज पहली बार... किसी ने एडवांस भेजा था।",
-     "image_prompt": "Dusk in a mud house in the Rajasthan desert, one oil lamp. Exactly one person, very close, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, looks straight at us, her kohl slightly smudged, a white envelope in her hand. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud house in the Rajasthan desert at dusk, warm light of one oil lamp on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, clean clear skin, a serious proud look straight at us, both hands hold a white envelope in front of her chest. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -124,7 +124,8 @@
      "image_prompt": "Looking straight down on an old wooden table in oil lamp light: an open white envelope, a few Indian banknotes half inside it, and beside it one large plain empty piece of cream paper. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "मैं पहुँची, तो वहाँ मातम नहीं था। शहनाई बज रही थी। ठाकुर की बेटी की शादी थी। और ठाकुर... ख़ुद नाच रहे थे।",
@@ -136,7 +137,8 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'बाई, यहाँ कोई नहीं मरा', चौकीदार हँसा। पर ठाकुर ने मेरी हथेली पर लड्डू रखा। 'बेटी विदा हो रही है। तू भी दुआ दे दे।'",
@@ -146,7 +148,8 @@
       "thakur",
       "bhanwari"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "विदाई में वो डोली पकड़कर बच्चे की तरह रोए। मुझे मेरे बापू याद आ गए। वो भी मेरी विदाई में ऐसे ही रोए थे। और मेरी आँख से एक आँसू गिर गया। सच्चा वाला।",
@@ -155,7 +158,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "डोली मोड़ पर मुड़ी। ठाकुर ने हाथ हिलाया। मुस्कुराए। और खड़े-खड़े गिर पड़े। डॉक्टर साहब ने नब्ज़ देखी, और सिर झुका लिया।",
@@ -165,7 +169,8 @@
       "anant",
       "thakur"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "शहनाई रुक गई। और हवेली में वही आवाज़ उठी... जिसके मुझे पैसे मिलते हैं।",
@@ -177,7 +182,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "डॉक्टर साहब मुझे घर तक छोड़ने आए। चौखट पर दूसरा लिफ़ाफ़ा रखा था। उन्होंने पर्ची पढ़ी, और चुप हो गए। इस बार नाम उस मास्टर का था... जो मेरी बेटी को पढ़ाता है।",
@@ -187,7 +193,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -203,11 +210,12 @@
      "refs": [
       "chirmi"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "qc_ok": true
     },
     {
      "narration": "'नंबर बारह। माँ, प्याज़ भी सबको रुलाता है। पर एक पैसा नहीं लेता। तुझसे तो प्याज़ अच्छा!' मैंने मुँह फेर लिया। हँसी छुपाने के लिए।",
-     "image_prompt": "Morning at a clay stove in a mud kitchen. Exactly two people. On the left Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, laughs and holds up one big red onion. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, turns her face away and hides a smile behind her odhni. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud kitchen in the morning, a clay stove. Exactly two people. On the left Chirmi, 11, two long black braids tied with red ribbons hang down in front of her shoulders, yellow kurti, long green skirt, necklace of small red beads, laughs and holds up one big red onion in her hand. On the right Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, her face turned a little to the side, a small hidden smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi",
@@ -223,7 +231,8 @@
       "bhanwari",
       "chirmi"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "दो दिन में मेरे पास दो लिफ़ाफ़े थे। और पहले लिफ़ाफ़े वाला आदमी मर चुका था। मैं बुआ-सा के पास भागी। मेरी उस्ताद। चालीस साल से रुदाली।",
@@ -234,7 +243,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "लिफ़ाफ़ा देखते ही उनके हाथ से चाय गिर गई। 'तू रोई थी? ठाकुर के लिए? सच्चा वाला?' मैंने कहा, 'बस एक आँसू।' बुआ-सा का चेहरा राख हो गया।",
@@ -246,7 +256,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'छोरी, मैंने तुझे पहले दिन क्या सिखाया था?' मुझे याद था। 'असली आँसू कभी मत गिराना।' मैंने हमेशा सोचा, ये धंधे की बात है।",
@@ -259,7 +270,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैं स्कूल की तरफ़ दौड़ी। मास्टर जी को बताना था, कि कोई उनके मरने का इंतज़ार कर रहा है। पर वो मुझे रास्ते में ही मिल गए। हाँफते हुए। मेरे ही घर आ रहे थे।",
@@ -270,7 +282,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'भँवरी बहन, बैठ जाओ', उन्होंने कहा। 'ख़बर ऐसी है, कि खड़े-खड़े सुन नहीं पाओगी।' और मैंने देखा... उनकी आँखें भीगी हुई थीं।",
@@ -279,7 +292,8 @@
      "refs": [
       "master"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     }
    ]
   },
@@ -296,7 +310,8 @@
       "master",
       "bhanwari"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "वो हँस पड़े। फिर एक जगह उँगली रखी। 'यहाँ माँ का नाम लिखा है। भँवरी देवी।' मैंने अपना नाम पहली बार देखा था। वो छोटा सा था। और सीधा खड़ा था।",
@@ -309,7 +324,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "'जोधपुर का बड़ा स्कूल। रहना, खाना, किताबें... सब मुफ़्त। भँवरी, तुम्हारी बेटी को कभी किसी के दरवाज़े पर रोना नहीं पड़ेगा।'",
@@ -318,11 +334,12 @@
      "refs": [
       "master"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "qc_ok": true
     },
     {
      "narration": "मुझे पता ही नहीं चला, कब मेरी आँख भर आई। एक आँसू उस काग़ज़ पर गिरा। ठीक मेरे नाम के ऊपर। और मेरा ख़ून जम गया।",
-     "image_prompt": "Bright sunny day in a sandy village lane, blue sky. Exactly one person, extreme close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, a tear on her cheek, her smile has just frozen into terror, eyes wide open. No sign and no letters anywhere",
+     "image_prompt": "Bright sunny day in a sandy village lane, blue sky. Exactly one person, extreme close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, one tear on her cheek, her eyes wide open in terror, her lips a little open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -339,7 +356,8 @@
       "master"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "रात को मैं बस के पीछे नंगे पाँव दौड़ी। चिल्लाती रही। खिड़की से मास्टर जी ने हाथ हिलाया। उन्हें लगा, मैं उन्हें विदा करने आई हूँ।",
@@ -351,7 +369,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उस रात मैं सोई नहीं। आसमान देखती रही। मन में बस एक बात... सुबह हो जाए। बस एक बार सुबह हो जाए, और वो ज़िंदा हों।",
@@ -360,7 +379,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "सुबह हुई। चाय की दुकान पर रेडियो चल रहा था। 'जोधपुर जाने वाली बस टैंकर से टकराई। चौबीस सवार थे। आग इतनी तेज़ थी... कि कोई नहीं बचा।'",
@@ -369,7 +389,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -388,11 +409,12 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वो कुछ नहीं बोले। बस देखते रहे। उनका पूरा चेहरा गीला था। जैसे अभी-अभी कोई... उनके ऊपर झुककर रोया हो।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, extreme close-up of exactly one man, facing us: the Thakur, 60, large white moustache, red and gold turban, pale dead face dripping wet, drops of water run down his cheeks, empty eyes. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight. Extreme close-up of exactly one man, facing us: the Thakur, 60, large white moustache and white beard, red and gold turban, cream achkan, long pearl necklace. His whole face and beard are wet as if he stood in the rain, many clear water drops on his natural brown skin, his eyes look through us, very sad. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "thakur"
@@ -409,11 +431,12 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सुबह मैं दवाख़ाने गई। डॉक्टर अनंत। दो साल से गाँव में हैं। चिरमी के दमे की दवा मुफ़्त देते हैं। 'नींद की गोली दे दो, डॉक्टर साहब। सुबह चार बजे मुझे मरे हुए लोग दिखते हैं।'",
-     "image_prompt": "Sunny morning in a small clean white village clinic with a wooden desk and medicine shelves. Exactly two people. On the left Doctor Anant, 42, short black hair, only the temples grey, thin glasses, white coat, sits behind the desk and listens kindly. On the right Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits opposite, exhausted, dark rings under her eyes. No sign and no letters anywhere",
+     "image_prompt": "Sunny morning inside a small clean white village clinic with a wooden desk and medicine shelves. Exactly two people. On the left Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, sits behind the desk, his face toward us, and listens kindly. On the right Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, sits at the desk, seen from the side, exhausted. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant",
@@ -423,7 +446,7 @@
     },
     {
      "narration": "'आँसू से कोई नहीं मरता, भँवरी', उन्होंने बहुत नरमी से कहा। मैंने आँसू का नाम तक नहीं लिया था। पर ये बात मुझे... बहुत बाद में याद आई।",
-     "image_prompt": "Morning in a village clinic. Exactly one man, close-up, facing us: Doctor Anant, 42, short hair with grey temples, thin glasses, white coat, looks at us with a soft, kind smile, the light reflects in his glasses. No sign and no letters anywhere",
+     "image_prompt": "Inside a sunny white village clinic, medicine shelves behind him. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a soft kind smile with closed lips. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -437,7 +460,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "अगली रात ठाकुर फिर आए। मैं मास्टर जी का भी इंतज़ार करती रही। सोचा, अब वो भी आएँगे। गीला चेहरा लेकर। पर वो नहीं आए।",
@@ -449,7 +473,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सुबह चिरमी का बस्ता ठीक कर रही थी। अंदर तीसरा लिफ़ाफ़ा था। मेरे घर के अंदर। मेरी बेटी के बस्ते में। मैं दौड़कर दवाख़ाने गई। डॉक्टर साहब ने पढ़ा। 'सुगना।'",
@@ -458,7 +483,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -474,7 +500,8 @@
      "refs": [
       "sugna"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "'भँवरी, देख, लात मार रहा है!' उसने मेरा हाथ अपने पेट पर रखा। मैंने हाथ ऐसे खींचा, जैसे आग छू ली हो। और दरवाज़ा उसके मुँह पर बंद कर दिया।",
@@ -484,11 +511,12 @@
       "sugna",
       "bhanwari"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "बाहर से उसकी आवाज़ आई। 'मैंने क्या किया, बहन?' मैं दरवाज़े से पीठ लगाए बैठी रही। मुँह में ओढ़नी ठूँसकर। अगर उसके लिए एक आँसू गिर गया, तो?",
-     "image_prompt": "A dark mud room. Exactly one person, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the floor with her back against a closed wooden door, holds the end of her black odhni to her mouth with both hands and bites into the cloth, her eyes squeezed shut. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room at night, one oil lamp close to her lights her face. Exactly one person, large, facing us: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, sits on the floor with her back against a closed wooden door, both hands press the end of her black odhni against her chin, her eyes closed tightly, her face in pain. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -497,7 +525,7 @@
     },
     {
      "narration": "मुझे सच जानना था। गाँव के बाहर बापू का ऊँट बँधा था। बादल। मैं उसी की पीठ पर बड़ी हुई थी। बिल्कुल तंदुरुस्त। सबसे शैतान।",
-     "image_prompt": "Sunset in the desert, long shadows on golden dunes. One big light-brown camel with a red woollen halter and a brass bell stands beside a wooden post and looks at us curiously. No sign and no letters anywhere",
+     "image_prompt": "Sunset in the desert, the big orange sun low above golden dunes, bright orange sky. One big light-brown camel with a red woollen halter and a brass bell stands beside a wooden post and looks at us. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "fx": [
@@ -506,7 +534,7 @@
     },
     {
      "narration": "मैंने उसके गले में बाँहें डालीं। 'माफ़ करना, बादल।' और सालों से रुका हुआ एक आँसू छोड़ दिया। उसने मेरे कंधे पर सिर रख दिया। जैसे सब समझता हो।",
-     "image_prompt": "Last orange light in the desert. Exactly one woman and one camel, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, hugs the neck of a big light-brown camel with a red halter, her cheek against its fur, one tear on her face; the camel bends its head over her shoulder. No sign and no letters anywhere",
+     "image_prompt": "Sunset in the desert, bright orange sky, golden dunes. Exactly one woman and one camel, large: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, stands beside a big light-brown camel with a red halter and hugs its neck with both arms, her cheek against its fur, her eyes closed, one tear on her face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -518,7 +546,8 @@
      "image_prompt": "Night in a desert village under a sky full of stars. Close-up of the head and neck of exactly one camel in a red woollen halter with exactly one old brass bell, completely still. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "बादल बैठा था। आँखें बंद। चेहरा गीला। मैं नहीं रोई। अब मैं रो ही नहीं सकती थी।",
@@ -527,7 +556,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "अब समझ आ गया था, ठाकुर को किसने मारा। मास्टर जी को किसने मारा। क़त्ल का हथियार मेरी आँखों में था। और कोई था... जो उसे चलाना जानता था।",
@@ -536,7 +566,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -552,7 +583,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "कानू। पाँच साल का। दूध में उँगली डुबोकर दीवार पर चाँद बनाता था। 'माँ, अब घर में कभी अँधेरा नहीं होगा।' वो चाँद आज भी है। मैंने कभी नहीं पोंछा।",
@@ -565,7 +597,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "उस रात उसे तेज़ बुख़ार था। वैद जी एक पुड़िया दे गए। 'आधी रात को खिला देना।' बुआ-सा ने कहा, 'मैं खिला दूँगी।' और मैं... सारी रात रोती रही। उसके माथे पर।",
@@ -578,11 +611,12 @@
      "mood": "dukh",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सुबह बुख़ार उतर गया था। मैंने उसका माथा छुआ। ठंडा। मैं ख़ुश हो गई। मैंने सोचा... दवा लग गई।",
-     "image_prompt": "First pale morning light through a small window of a mud room. Exactly one person: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on a rope cot, a child's blanket beside her, she smiles with relief, tired eyes. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room in the first pale morning light, a small window. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, sits on a rope cot with a child's blanket beside her, tired eyes, a small relieved smile with closed lips. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -600,11 +634,12 @@
      "mood": "dukh",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उस रात मैं दरवाज़ा खोलकर बैठी। चार बजे ठाकुर आए। और उनके पीछे बापू। सफ़ेद पगड़ी। गीला चेहरा। उन्होंने मेरे सिर की तरफ़ हाथ बढ़ाया। 'बापू...' वहाँ कोई नहीं था।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, the courtyard of a mud house. Exactly one man, large, facing us: Bapu, 55, white turban, white moustache, white kurta, pale, his whole face dripping wet, raises his open right hand in blessing, sad loving eyes. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, the courtyard of a mud house. Exactly one man, large, facing us: Bapu, 55, thin, white turban, white moustache, white kurta, kind sad eyes. He stands there soaking wet from head to foot, his wet kurta sticks to his chest, water runs down his face, his open right hand raised in blessing. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bapu"
@@ -621,7 +656,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "तभी मुझे कुछ याद आया। उस रात बुआ-सा मेरे पास ही बैठी थीं। उन्हें पता था, मेरे आँसू क्या करते हैं। और उन्होंने एक बार भी नहीं कहा... 'मत रो।'",
@@ -633,7 +669,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -644,7 +681,7 @@
    "scenes": [
     {
      "narration": "मैंने क़सम खाई। अब कभी नहीं रोऊँगी। किसी के लिए नहीं। मैंने मिर्च चबाई। होंठ काटे। ऊँटों की घंटियाँ गिनीं। मैं पत्थर बनना सीख रही थी।",
-     "image_prompt": "Hot noon light. Exactly one person, close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, holds a dried red chilli between her teeth, her jaw hard, her eyes red but dry. No sign and no letters anywhere",
+     "image_prompt": "Hot noon light in a sandy village lane. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, bites on one dried red chilli that she holds with two fingers, her jaw hard, her eyes dry and angry. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -658,7 +695,8 @@
      "refs": [
       "chirmi"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'हाँ, तेरे तो रोने के पैसे लगते हैं ना।' उसने कहा, और करवट बदल ली। दुनिया का कोई थप्पड़ इतनी ज़ोर से नहीं लगता।",
@@ -667,7 +705,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "आधी रात को एक छोटा सा हाथ मेरी कमर पर आया। 'माँ, ग़लत बोल दिया। नंबर तेईस सुनाऊँ? मास्टर जी ने पूछा था, रोना कौन सा काल है। मैंने कहा... मेरी माँ का तो रोज़गार है।'",
@@ -677,11 +716,12 @@
       "chirmi",
       "bhanwari"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "qc_ok": true
     },
     {
      "narration": "'माँ, मैं पैदा हुई थी, तब तू रोई थी?' मैंने कहा, 'तू साँस नहीं ले रही थी। नीली पड़ गई थी। दाई ने तेरे ऊपर कपड़ा डाल दिया था।'",
-     "image_prompt": "Inside a dark mud room at night, one oil lamp. Exactly one person, close-up, facing us: Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, sits on a patchwork quilt, props her chin on both hands and listens with big eyes. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room at night, warm light of one oil lamp. Exactly one person, close-up from the waist up, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front of her shoulders, yellow kurti, long green skirt, necklace of small red beads, sits on a patchwork quilt, her hands in her lap, listens with big curious eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -690,7 +730,7 @@
     },
     {
      "narration": "'फिर मैंने कपड़ा हटाकर तेरी शक्ल देखी। बिल्कुल बंदर। और मुझे हँसी आ गई। इतना हँसी, कि आँसू आ गए। और तभी... तूने ज़ोर से चीख़ मारी।'",
-     "image_prompt": "Eleven years ago, soft golden lamp light in a mud room. Exactly one young woman, large: Bhanwari, 25, black hair, silver nose stud, red blouse, holds a newborn baby wrapped in white cloth in her arms and laughs with tears of joy on her cheeks. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, soft golden lamp light. Exactly one woman and one newborn baby, large: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, looks younger, holds a newborn baby wrapped in white cloth in her arms, laughs down at it, tears of joy on her cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -711,14 +751,16 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तभी दरवाज़े पर दस्तक हुई। घूँघट में एक औरत। उसने अपने सोने के कंगन मेरी हथेली पर रख दिए। 'मेरी सास के लिए रो दो। कितना लोगी?'",
      "image_prompt": "Night at an open wooden door, moonlight. Exactly one woman, large, facing us, her face fully hidden under a long dark red veil, holds out two heavy gold bangles on her open palm. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -735,14 +777,16 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'मेरी सास के लिए रो दो।' कल वाली औरत थी। मैंने मना किया। वो हटी, तो उसके ठीक पीछे एक बूढ़ी औरत खड़ी थी। 'मेरी बहू के लिए रो दो।' दोनों ने एक-दूसरे को देखा।",
      "image_prompt": "Night at the door of a mud house, warm lamp light. Exactly two women, large, seen from the waist up, turn their heads and stare at each other in shock. On the left a young woman with a dark red veil pushed back. On the right an old woman with a brown shawl over her white hair. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "कोई भाई की ज़मीन चाहता था। कोई पति से छुटकारा। और सबके पास वजह थी। सबसे डरावनी बात यही थी। किसी को शर्म नहीं आ रही थी।",
@@ -754,14 +798,16 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "फिर एक बूढ़ा आया। हाथ ख़ाली। 'मेरी पत्नी छह महीने से दर्द में चीख़ रही है। मैं उसे बहुत चाहता हूँ, बेटी। क्या तुम... उसके लिए रो दोगी?'",
      "image_prompt": "Night at the door of a mud house, warm lamp light on his face. Exactly one man, large, facing us: a very old thin villager with white stubble, a grey shawl and an orange turban, holds out his two empty hands, tears in his eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मेरे पास उसके लिए कोई जवाब नहीं था। मैंने उसके दोनों हाथ पकड़ लिए। बहुत देर तक। और दाँत भींचकर आसमान देखती रही।",
@@ -770,7 +816,8 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "चिरमी सब सुन रही थी। उसने दरवाज़े पर एक कोयले से कुछ लिखा, और अंदर आ गई। 'क्या लिखा?' 'लिखा है, दुकान बंद है। यहाँ सिर्फ़ प्याज़ मिलते हैं।'",
@@ -779,7 +826,8 @@
      "refs": [
       "chirmi"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "qc_ok": true
     },
     {
      "narration": "चार बजे तक सब चले गए। मैं दरवाज़ा बंद करने उठी। लाइन में अब भी कोई खड़ा था। बिल्कुल आख़िर में। एक छोटी सी बच्ची। अकेली।",
@@ -791,7 +839,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सफ़ेद फ़्रॉक। एक पैर में लाल जूता। दूसरा पैर नंगा। और उसका पूरा चेहरा... गीला था।",
@@ -803,7 +852,8 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -823,11 +873,12 @@
      "mood": "dar",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैंने दूध का कटोरा बढ़ाया। जो मैं हर रात कानू के लिए रखती हूँ। उसने कटोरे में झाँका। उसके गाल से एक बूँद दूध में गिरी। टप।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight. Exactly one child, close-up from the chest up: Mishri, 6, short black hair with a white hairband, white party frock, her pale face wet, her mouth closed, bends over a steel bowl full of smooth white milk on a stone step and looks into it. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, a stone step in a sandy lane. Exactly one child, seen from the front: Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, kneels behind a steel bowl full of white milk and looks down into the bowl, her small pale face wet, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "mishri"
@@ -836,7 +887,7 @@
     },
     {
      "narration": "फिर उसने अपने नंगे पैर की तरफ़ इशारा किया। जैसे पूछ रही हो, 'मेरा दूसरा जूता कहाँ है?' मैंने पलक झपकी। गली ख़ाली थी।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, a sandy lane. Exactly one child, large, facing us, her feet not in the picture: Mishri, 6, short black hair with a white hairband, white party frock, her pale face wet, looks at us with a silent question, both arms hang at her sides. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, an empty sandy lane. Exactly one child, close-up from the waist up, facing us: Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, pale wet face, looks at us with a silent question, both arms hang at her sides. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "mishri"
@@ -854,11 +905,12 @@
       "kunwar"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "उसकी बहन। वही दुल्हन, जिसकी डोली पकड़कर ठाकुर रोए थे। मैंने कहा, 'आपके बापू ने मेरी हथेली पर लड्डू रखा था, कुँवर जी। आपने क्या रखा? नोट।'",
-     "image_prompt": "Day in a grand dark haveli room with red curtains. Exactly two people. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, stands upright and proud and looks him in the eye. On the right Kunwar Bhanu, 30, black curled moustache, slicked-back black hair, black bandhgala jacket, sits in a carved armchair, his smile gone. No sign and no letters anywhere",
+     "image_prompt": "Inside a grand dark haveli room in the daytime, red curtains. Exactly two people, large, from the knees up. On the left Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, stands upright and proud and looks at him. On the right Kunwar Bhanu, 30, black curled moustache, slicked-back black hair, black bandhgala jacket, sits in a carved wooden armchair and looks up at her, serious. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -869,7 +921,7 @@
     },
     {
      "narration": "'चाकू दिखाकर तुम मुझसे आँसू निकलवा सकते हो। पर सच्चे कहाँ से लाओगे?' वो बहुत देर मुझे देखता रहा। फिर हँसा। 'तो मैं गाँव को बता दूँ... मेरे बाप को किसने मारा?'",
-     "image_prompt": "Day in a grand dark haveli room. Exactly one man, close-up, facing us: Kunwar Bhanu, 30, black curled moustache, slicked-back black hair, black bandhgala jacket, a thin cruel smile, half of his face in shadow. No sign and no letters anywhere",
+     "image_prompt": "Inside a grand dark haveli room, light only from a window on the left. Exactly one man, close-up, facing us: Kunwar Bhanu, 30, black curled moustache, slicked-back black hair, black bandhgala jacket, a small cold smile with closed lips, the right half of his face lies in dark shadow. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "kunwar"
@@ -885,7 +937,8 @@
       "bhanwari"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "वही लाल जूता। वही फीता। वही बकल। मैं उसे रात को देख चुकी थी... उस बच्ची के दूसरे पैर में।",
@@ -893,7 +946,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     }
    ]
   },
@@ -904,7 +958,7 @@
    "scenes": [
     {
      "narration": "'भँवरी? दवा।' डॉक्टर अनंत मेरे ठीक पीछे खड़े थे। मैंने शीशी ली। हाथ काँप रहे थे। उन्होंने पूछा, 'कोई नया लिफ़ाफ़ा आया?' मैंने कहा, 'नहीं।' और भागी।",
-     "image_prompt": "Inside a small village clinic in daylight, a white wall, shelves with medicine bottles. Exactly two people. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, turned to us, her eyes wide with fear. Close behind her on the right Doctor Anant, 42, short hair with grey temples, thin glasses, white coat, holds a small brown medicine bottle and smiles kindly. No sign and no letters anywhere",
+     "image_prompt": "Inside a small village clinic in daylight, a white wall, shelves with medicine bottles. Exactly two people, from the waist up. On the left in front Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, faces us, her eyes wide with fear. On the right behind her Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, holds a small brown medicine bottle, a calm smile with closed lips. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -924,7 +978,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मेरी साँस रुक गई। 'तूने... लिखी हैं?' उसने सिर झुका लिया। 'बुआ-सा ने लिखवाई थीं। बोलीं, तेरी माँ के लिए है। पर उसे बताना मत।'",
@@ -936,7 +991,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मुझे पढ़ना नहीं आता। ये बात मैं आपको बता चुकी हूँ। तीनों बार पर्ची किसी और ने पढ़कर सुनाई थी। मैंने कहा, 'पढ़, चिरमी।'",
@@ -949,7 +1005,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उसने पहली पर्ची दीये के पास की। 'ठाकुर की हवेली। कल शाम।' फिर उसने आख़िरी दो शब्द पढ़े। 'मत... रोना।'",
@@ -961,11 +1018,12 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'क्या कहा?' 'मत रोना, माँ। यही तो लिखा है।' दूसरी पर्ची। 'मास्टर जी। मत रोना।' तीसरी पर्ची। 'सुगना। मत रोना।'",
-     "image_prompt": "Inside a dark mud room at night, one oil lamp. Exactly one person, extreme close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, her eyes wide with shock, her lips parted, the lamp light on her face. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm light of one oil lamp on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, clean clear skin, shocked, her mouth a little open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -982,7 +1040,8 @@
      "refs": [
       "anant"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "चिरमी अब भी सिर झुकाए खड़ी थी। 'माँ... कल बुआ-सा ने एक और लिखवाई है।' 'किसका नाम?' उसने मेरी तरफ़ देखा। 'मेरा।'",
@@ -994,7 +1053,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1005,7 +1065,7 @@
    "scenes": [
     {
      "narration": "मैंने दरवाज़े पर ताला लगाया। चिरमी को अंदर। और हाथ में हँसिया लेकर दवाख़ाने पहुँची। वो जाग रहे थे। मेज़ पर दो प्याले चाय रखी थी। 'आओ, भँवरी। बहुत देर कर दी।'",
-     "image_prompt": "Inside a small village clinic at night, shelves with medicine bottles, one desk lamp. In the foreground two white tea cups stand side by side on a wooden desk, steam rises from both. Behind the desk exactly one man, large, facing us: Doctor Anant, 42, short hair with grey temples, thin glasses, white coat, sits calmly, his hands rest on the desk. No sign and no letters anywhere",
+     "image_prompt": "Inside a small village clinic at night, shelves with medicine bottles, one desk lamp lights his face. Exactly one man, large, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, sits calmly behind a wooden desk, his hands rest on the desk, two white tea cups stand on the desk in front of him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1014,7 +1074,7 @@
     },
     {
      "narration": "उन्होंने लाल जूता उठाया। 'मिश्री। छह साल की थी। तीन साल पहले, इसी गाँव के बाहर, हमारी गाड़ी पलटी थी। पत्नी वहीं चली गई। मैं बेहोश था।'",
-     "image_prompt": "Inside a small village clinic at night, one desk lamp. Exactly one man, close-up, facing us: Doctor Anant, 42, short hair with grey temples, thin glasses, white coat, holds one small red Mary Jane shoe with one buckled strap on his open palms like something holy, the shoe seen from the side, looks down at it. No sign and no letters anywhere",
+     "image_prompt": "Inside a small village clinic at night, one desk lamp lights his face. Exactly one man, from the waist up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, his face toward us, very sad, holds one small red child's shoe on his open palms in front of his chest. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1023,7 +1083,7 @@
     },
     {
      "narration": "'पर मिश्री को सिर्फ़ एक खरोंच आई थी। होश आया, तो वो अस्पताल में हँस रही थी। मैं डॉक्टर हूँ, भँवरी। मैंने ख़ुद उसका दिल सुना था। सुबह तक... वो चली गई।'",
-     "image_prompt": "Inside a bright hospital room, white walls. Exactly two people. On the left Doctor Anant, 42, thin glasses, blue shirt, white coat, a small white bandage on his forehead, listens to the heart of a little girl with a stethoscope and smiles. On the right Mishri, 6, short black hair with a white hairband, white party frock, sits on the bed and laughs. No sign and no letters anywhere",
+     "image_prompt": "Inside a bright hospital room, white walls. Exactly two people, their faces clearly visible. On the left Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a stethoscope in his ears, holds its round end against the girl's chest and smiles with closed lips. On the right Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, sits on a white bed and laughs. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant",
@@ -1046,7 +1106,8 @@
      "mood": "dukh",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उसकी माँ पाँच क़दम दूर पड़ी थी। और उसे अभी पता नहीं था। मैंने उसे गले लगाया। और मैं रोई। दिल से। बस... एक अनजान बच्ची के लिए।",
@@ -1056,11 +1117,12 @@
       "bhanwari",
       "mishri"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'तुमने उसे प्यार से मारा', उन्होंने कहा। 'एक साल लगा मुझे तुम्हें ढूँढने में। ठाकुर सिर्फ़ सबूत थे। मास्टर और सुगना... ताकि तुम जानो, अपने आँसुओं से अपनों को खोना क्या होता है।'",
-     "image_prompt": "Inside a small village clinic at night, one desk lamp from the side. Exactly one man, extreme close-up, facing us: Doctor Anant, 42, short hair with grey temples, thin glasses, white coat, tears run down both his cheeks, his face terribly calm. No sign and no letters anywhere",
+     "image_prompt": "Inside a small village clinic at night, warm light of one desk lamp. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, tears run down both his cheeks, his face terribly calm. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1075,7 +1137,8 @@
       "bhanwari",
       "anant"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
      "narration": "मैं घर भागी। उनकी दी हुई सारी दवा चूल्हे में फेंक दी। तभी बाहर उजाला हुआ। मैंने सोचा, सुबह हो गई। पर वो सूरज नहीं था। वो... मशालें थीं।",
@@ -1085,7 +1148,8 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1104,7 +1168,8 @@
      "mood": "gussa",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैं चौखट पर खड़ी हो गई। 'मुझे ले जाओ। मेरी बेटी को जाने दो।' पहला पत्थर मेरे कंधे पर लगा। दूसरा दरवाज़े पर। तीसरा किसी ने उठाया ही था...",
@@ -1116,7 +1181,8 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कि छत से आवाज़ आई। 'हीरा काका! कल आप लाइन में तीसरे नंबर पर थे। अपने भाई के लिए।' सबने ऊपर देखा। चिरमी मुंडेर पर खड़ी थी। हाथ में अपनी कॉपी लेकर।",
@@ -1127,7 +1193,8 @@
      ],
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'गोमती काकी, आप अपनी बहू के लिए। और भाभी, आप काकी के लिए। नाम सबके लिखे हैं। ज़ोर से पढ़ूँ?' मशालें नीचे होने लगीं। कोई किसी से नज़र नहीं मिला पा रहा था।",
@@ -1136,7 +1203,8 @@
      "refs": [],
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कुँवर ने पत्थर उठाया। निशाना छत की तरफ़ था। तभी हवा में गोली चली। 'पत्थर नीचे रखिए, कुँवर साहब।' इंस्पेक्टर शेखावत। पूरे ज़िले में बस यही हैं, जो हवेली में जूते उतारकर नहीं जातीं।",
@@ -1147,7 +1215,8 @@
      ],
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैंने उन्हें सब बता दिया। आँसू। लिफ़ाफ़े। डॉक्टर। वो चुपचाप सुनती रहीं। फिर बोलीं, 'भँवरी, क़ानून में आँसू हथियार नहीं होता। पर आज रात तुम्हें हवालात में रखूँगी। इनसे बचाने के लिए।'",
@@ -1156,11 +1225,12 @@
      "refs": [
       "bhanwari",
       "shekhawat"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "लोहे का दरवाज़ा बंद हुआ। मैंने सलाख़ें पकड़ीं। 'मैडम, मेरी बेटी? मेरी बेटी किसके पास है?'",
-     "image_prompt": "Inside a dark police lock-up at night, one bare bulb. Thick vertical iron bars fill the whole picture from top to bottom. Close behind the bars exactly one person, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, holds one iron bar in each fist, her face between two bars, full of fear. No sign and no letters anywhere",
+     "image_prompt": "Inside a police lock-up at night, one bright bulb lights her face. Thick vertical iron bars fill the whole picture from top to bottom. Close behind the bars exactly one person, very large, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, holds one iron bar in each fist, her face between two bars, full of fear. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1178,7 +1248,8 @@
       "anant",
       "chirmi"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -1197,11 +1268,12 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "एक आँसू। बस एक आँसू चिरमी के लिए, और डॉक्टर को कुछ करना ही नहीं पड़ेगा। मैंने दीवार की ईंटें गिनीं। एक से हज़ार तक। फिर हज़ार से एक तक।",
-     "image_prompt": "Inside a dark police lock-up at night, one bare bulb. Exactly one person, seen from the side, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the floor, her forehead against an old brick wall, her finger touches one brick, lips moving. No sign and no letters anywhere",
+     "image_prompt": "Inside a police lock-up at night, one bare bulb. Exactly one person, seen from the side, large: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, sits on the floor and touches one brick of an old brick wall with her finger, counts silently. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1213,7 +1285,7 @@
     },
     {
      "narration": "रात के दो बजे थाने में कोई आया। 'मेरी बहन को बाहर निकालो!' सुगना। नौवाँ महीना। पाँच मील पैदल। जिसके मुँह पर मैंने दरवाज़ा बंद किया था।",
-     "image_prompt": "Night at the open door of a small police station, one bare bulb. Exactly one woman, large, facing us: Sugna, 28, round cheerful face, heavily pregnant, orange odhni, long green kurti that covers her belly, out of breath, dusty, one hand on her belly, the other pointing at herself, shouting, angry and determined. No sign and no letters anywhere",
+     "image_prompt": "Night at the open door of a small police station, a bright bulb lights her face. Exactly one woman, large, facing us: Sugna, 28, round friendly face, heavily pregnant, bright orange odhni over her head, long green kurti that covers her belly, stands there tired and determined, both hands on her belly, her mouth a little open as she speaks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "sugna"
@@ -1225,11 +1297,12 @@
      "camera": "push-in",
      "refs": [
       "shekhawat"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वो बच्ची तीन बजे पैदा हुई। हवालात के फ़र्श पर। नीली। चुप। साँस नहीं ले रही थी। सुगना की आवाज़ टूट गई। 'भँवरी, कुछ बोलती क्यों नहीं ये?'",
-     "image_prompt": "Inside a police lock-up at night, a blanket on the floor, warm lantern light. Exactly one woman, large, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, kneels and holds a tiny newborn baby wrapped in a khaki cloth in her arms, looks down at it, terrified. No sign and no letters anywhere",
+     "image_prompt": "Inside a police lock-up at night, a blanket on the floor, warm lantern light on her face. Exactly one woman and one newborn baby, large, facing us: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and holds a tiny newborn baby wrapped in a khaki cloth in her arms, looks down at it in fear, dry eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1246,11 +1319,12 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैं पत्थर हो गई। ये मैंने क्या कर दिया? एक सेकंड। दो सेकंड। और फिर... उसने ऐसी चीख़ मारी, कि बाहर सोया कुत्ता भाग गया। इंस्पेक्टर शेखावत हँस पड़ीं। रोते हुए।",
-     "image_prompt": "Inside a dark police lock-up at night, warm lantern light. Close-up of exactly one newborn baby wrapped in a khaki cloth, her face scrunched up, crying loudly with an open mouth, held in a woman's hands with white bangles. No sign and no letters anywhere",
+     "image_prompt": "Inside a police lock-up at night, warm lantern light. Close-up of exactly one newborn baby wrapped in a khaki cloth, its face scrunched up, crying loudly with an open mouth. A woman's two hands with white bangles on both wrists hold it. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "khushi",
@@ -1260,7 +1334,7 @@
     },
     {
      "narration": "उन्होंने मुझे ख़ुद जीप में घर छोड़ा। अँधेरा था। मैंने आँगन का दरवाज़ा खोला। और वहाँ कोई खड़ा था। भूरा स्वेटर। कंधे पर झोला। मास्टर जी। आख़िर... वो भी आ गए थे।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, the courtyard of a mud house seen through a wooden gate, fog. Exactly one man stands in the middle with his back half to us: Master ji, 50, grey moustache, dirty beige sleeveless sweater over a torn white kurta, brown cloth bag. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, fog, the courtyard of a mud house. Exactly one man stands in the middle, large, turns his head to us over his shoulder: Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, his clothes dusty. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1284,11 +1358,12 @@
      "refs": [
       "master"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'भँवरी बहन', वो बोले, 'पानी मिलेगा? बहुत दूर से आ रहा हूँ।' भूत पानी नहीं माँगते। मैंने उनका हाथ पकड़ा। गरम था। वो ज़िंदा थे।",
-     "image_prompt": "Deep blue dawn in the courtyard of a mud house. Exactly two people. On the left Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, kneels and holds his hand with both her hands in disbelief. On the right Master ji, 50, grey moustache, beige sleeveless sweater over a white kurta, a white bandage around his head, smiles weakly. No sign and no letters anywhere",
+     "image_prompt": "Deep blue dawn in the courtyard of a mud house. Exactly two people, their faces clearly visible. On the left Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and holds his hand with both her hands, amazed. On the right Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, sits on a low stool and smiles weakly. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -1301,7 +1376,7 @@
     },
     {
      "narration": "'उस रात तुम बस के पीछे दौड़ रही थीं, नंगे पाँव। मुझे लगा, मैं कुछ भूल गया हूँ। अगले मोड़ पर उतर गया। पैदल लौट रहा था... कि पीछे आसमान लाल हो गया।'",
-     "image_prompt": "Night on an empty desert road. Exactly one man, large, facing us: Master ji, 50, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag, stops on the road and turns his head to us, far behind him a red fire glow in the sky. No sign and no letters anywhere",
+     "image_prompt": "Night on an empty desert road, a street lamp lights his face. Exactly one man, from the waist up, facing us: Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, stands still, shocked. Far behind him the glow of a big fire makes the night sky red. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1326,11 +1401,12 @@
      "refs": [
       "bhanwari"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "तभी गली से कोई दौड़ता हुआ आया। चिरमी। सही-सलामत। 'माँ! डॉक्टर अंकल मेरे चुटकुले पर इतना हँसे, इतना हँसे... फिर पता नहीं क्यों, रोने लगे।' फिर उसने मास्टर जी को देखा।",
-     "image_prompt": "First sunlight in a sandy village lane. Exactly one person, large: Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, runs toward us with open arms, laughing, dust behind her. No sign and no letters anywhere",
+     "image_prompt": "First sunlight in a sandy village lane. Exactly one person, large, from the knees up, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front of her shoulders, yellow kurti, long green skirt, necklace of small red beads, big laughing eyes, runs toward us with open arms and a big smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -1353,7 +1429,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "जो मेरे आँसुओं से मरा, वो चार बजे आता है। और एक और था... जिसका मैं चार साल से, हर रात, दूध लेकर इंतज़ार कर रही हूँ। वो कभी नहीं आया। तो फिर मेरे कानू को... किसने मारा?",
@@ -1372,7 +1449,7 @@
    "scenes": [
     {
      "narration": "बुआ-सा अपने आँगन में बैठी थीं। जैसे मेरा ही इंतज़ार कर रही हों। मैंने पूछा, 'कानू को किसने मारा?' उन्होंने आँखें बंद कर लीं। 'बैठ, छोरी। ये खड़े-खड़े सुनने वाली बात नहीं है।'",
-     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, large, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, heavy silver bangles, sits on a low rope stool, her eyes closed, both hands on a wooden walking stick. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, large, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, plain black odhni over her head, black blouse and black skirt, heavy silver bangles, sits on a low rope stool, her eyes closed, both hands on a wooden walking stick. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bua"
@@ -1392,7 +1469,8 @@
       "bhanwari"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "'मैं तुझसे कहती, वो मर चुका है। तू पर्दे के इस तरफ़ बैठकर रो देती। पर्दे के उस तरफ़... वो अभी साँस ले रहा होता था।'",
@@ -1404,11 +1482,12 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "बीस साल। चालीस घर। मेरे नीचे से ज़मीन निकल गई। मैं मातम में रोने नहीं जाती थी। मैं... मातम लेकर जाती थी।",
-     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one person, extreme close-up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, her face empty with horror, dry eyes. No sign and no letters anywhere",
+     "image_prompt": "Harsh bright noon light in an old mud courtyard, a cracked mud wall close behind her. Exactly one person, extreme close-up of her face, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, horror in her wide open dry eyes, her mouth a little open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1424,7 +1503,8 @@
      "mood": "dar",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'जिसका अपना बच्चा जाता है, उसकी आँख कभी नहीं सूखती। मेरे भी तीन गए थे। किसी ने मुझे भी ऐसे ही रुदाली बनाया था, छोरी।'",
@@ -1447,7 +1527,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "फिर उन्होंने मेरे पैर पकड़ लिए। 'थक गई हूँ। मेरे लिए रो दे, छोरी।' मैंने पूरी कोशिश की। 'आपके लिए मेरे पास... एक आँसू भी नहीं है, बुआ-सा।'",
@@ -1458,7 +1539,8 @@
       "bhanwari"
      ],
      "mood": "dukh",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "घर लौटी, तो चिरमी चौखट पर बैठी थी। होंठ नीले। हँसने की कोशिश कर रही थी। 'माँ... नंबर चौवालीस...' और वो मेरी बाँहों में गिर गई।",

@@ -190,7 +190,8 @@
       "Kabir films the dunes from the back seat, the jeep bounces on the road",
       "The jeep moves on toward the setting sun, sand blowing across the road"
      ],
-     "image_prompt_first": "An old white jeep on an empty road through the Thar desert, golden sand dunes, Aarav driving, Riya in the passenger seat, Kabir in the back with camera bags"
+     "image_prompt_first": "An old white jeep on an empty road through the Thar desert, golden sand dunes, Aarav driving, Riya in the passenger seat, Kabir in the back with camera bags",
+     "qc_ok": true
     },
     {
      "narration": "शाम ढलते-ढलते वे कालीसर पहुँचे। गाँव जैसे साँस रोके खड़ा था। हर दरवाज़ा बंद, हर खिड़की पर काला कपड़ा, और गलियों में एक भी इंसान नहीं।",
@@ -2024,7 +2025,8 @@
       "dust"
      ],
      "motion": "Ash explodes outward and the old man is flung back",
-     "image_prompt_first": "Baba Bhairavnath thrown backwards by an invisible force at night, lamps blown out, ash exploding, the circle broken"
+     "image_prompt_first": "Baba Bhairavnath thrown backwards by an invisible force at night, lamps blown out, ash exploding, the circle broken",
+     "qc_ok": true
     },
     {
      "narration": "कबीर बेहोश होकर गिर पड़ा। उसके चारों ओर रेत पर गीले पैरों के निशान उभर आए, जो बावड़ी की तरफ़ जा रहे थे।",
@@ -2036,7 +2038,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Kabir lying unconscious on the sand at night, wet bare footprints appearing around him and leading away into the dark desert, moonlight"
+     "image_prompt_first": "Kabir lying unconscious on the sand at night, wet bare footprints appearing around him and leading away into the dark desert, moonlight",
+     "qc_ok": true
     },
     {
      "narration": "बाबा ख़ून थूकते हुए उठे। 'मैं उसे नहीं रोक सकता, बेटा। अमावस में बस दो रातें बची हैं।'",
@@ -2348,7 +2351,8 @@
       "fog"
      ],
      "motion": "He sinks slowly into the dark, bubbles rising past the bride",
-     "image_prompt_first": "Underwater, Aarav sinking into darkness with arms spread, last bubbles rising, the ghost bride above him watching"
+     "image_prompt_first": "Underwater, Aarav sinking into darkness with arms spread, last bubbles rising, the ghost bride above him watching",
+     "qc_ok": true
     }
    ]
   },

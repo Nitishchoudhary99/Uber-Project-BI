@@ -165,7 +165,8 @@
       "ishaan"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "close-up of handwriting on an old wall under a painted moon window, a man's fingers tracing the letters, shock on his face"
+     "image_prompt_first": "close-up of handwriting on an old wall under a painted moon window, a man's fingers tracing the letters, shock on his face",
+     "qc_ok": true
     },
     {
      "narration": "घर लौटा तो माँ के सामने उसने वो पंक्ति दोहराई। माँ के हाथ से चाय का कप छूट गया। 'कहाँ सुना तुमने ये?' और फिर बिना जवाब सुने, वो कमरे में चली गईं।",
@@ -199,7 +200,8 @@
       "naina",
       "ishaan"
      ],
-     "image_prompt_first": "a woman in a mustard yellow dupatta watching from a cafe window across a busy Lucknow street, the man crossing toward her, she vanishes"
+     "image_prompt_first": "a woman in a mustard yellow dupatta watching from a cafe window across a busy Lucknow street, the man crossing toward her, she vanishes",
+     "qc_ok": true
     },
     {
      "narration": "मेज़ पर बस एक पुराना फ़िल्म टिकट पड़ा था। दो सीटें। उसके पीछे लिखा था, 'तुमने कहा था, ये फ़िल्म हम सौवीं बार भी साथ देखेंगे।'",

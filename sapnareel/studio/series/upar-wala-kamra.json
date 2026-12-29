@@ -490,7 +490,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Meera singing, Pihu asleep in Vikram's arms, all three bathed in warm golden dawn light"
+     "image_prompt_first": "Meera singing, Pihu asleep in Vikram's arms, all three bathed in warm golden dawn light",
+     "qc_ok": true
     },
     {
      "narration": "सुबह की पहली धूप में, धुंध के बीच, दो परछाइयाँ धीरे-धीरे घुल गईं। एक बड़ी... और एक छोटी।",

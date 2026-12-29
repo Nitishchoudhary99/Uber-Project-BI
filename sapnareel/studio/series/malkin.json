@@ -89,7 +89,8 @@
      ],
      "mood": "gussa",
      "motion": "The elegant woman in the red saree leans closer with a cold smile while the young woman steps back in shock, chandelier light flickering",
-     "image_prompt_first": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall"
+     "image_prompt_first": "a cruel elegant woman in a red silk saree with heavy diamonds smiling coldly at a shocked young woman in a grand mirror-work hall",
+     "qc_ok": true
     },
     {
      "narration": "रघु। चुपचाप रहने वाला ड्राइवर, जिसकी आँखों में कुछ ऐसा था जो नौकरों की आँखों में नहीं होता। उसने सिर झुकाया, और हाँ कह दी।",
@@ -546,7 +547,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor"
+     "image_prompt_first": "a prison cell wall with a threatening message written in dark red lipstick, a broken mirror on the floor",
+     "qc_ok": true
     },
     {
      "narration": "राघव का फ़ोन बजा। ख़बर सुनते ही उसका चेहरा सख़्त हो गया। उसने अनन्या को कुछ नहीं बताया। बस गार्ड से कहा, 'आज रात हवेली में परिंदा भी बिना पूछे नहीं आएगा।'",
@@ -707,7 +709,8 @@
       "tara"
      ],
      "mood": "dar",
-     "image_prompt_first": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens"
+     "image_prompt_first": "an elegant woman with short hair in a glass office at night, stock charts falling red on screens",
+     "qc_ok": true
     },
     {
      "narration": "न्यूज़ चैनल पर ब्रेकिंग चल रही थी। ख़रीदार, एस एम होल्डिंग्स। और स्क्रीन पर मुस्कुराता हुआ एक चेहरा। सफ़ेद सूट। समर।",
@@ -727,7 +730,8 @@
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper"
+     "image_prompt_first": "a man in a black suit standing shocked in a prison office, a jailer handing him a bail paper",
+     "qc_ok": true
     },
     {
      "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
@@ -1032,7 +1036,8 @@
       "tara"
      ],
      "mood": "gussa",
-     "image_prompt_first": "the woman with short hair speaking bitterly by a window, city lights behind her"
+     "image_prompt_first": "the woman with short hair speaking bitterly by a window, city lights behind her",
+     "qc_ok": true
     },
     {
      "narration": "तारा ने क़रीब आकर फुसफुसाया। 'और पता है, पापा के गिलास में ज़हर किसने डाला था? कामिनी ने। पर कामिनी तक ज़हर पहुँचाया किसने? मैंने।'",
@@ -1215,7 +1220,8 @@
       "tara"
      ],
      "mood": "dukh",
-     "image_prompt_first": "the hero turning away from his sister, tears in his eyes, police leading her away"
+     "image_prompt_first": "the hero turning away from his sister, tears in his eyes, police leading her away",
+     "qc_ok": true
     },
     {
      "narration": "पुलिस कामिनी की तरफ़ मुड़ी। कुर्सी ख़ाली थी। पचपनवीं मंज़िल की खिड़की खुली थी, और पर्दे हवा में फड़फड़ा रहे थे। नीचे सड़क पर, कोई नहीं था।",
@@ -1563,7 +1569,8 @@
       "samar"
      ],
      "mood": "dar",
-     "image_prompt_first": "a man walking forward in a ruined palace hall, a file of evidence in his hand, torches"
+     "image_prompt_first": "a man walking forward in a ruined palace hall, a file of evidence in his hand, torches",
+     "qc_ok": true
     },
     {
      "narration": "उसने कामिनी के सामने एक पुराना बैंक का कागज़ रखा। 'पापा ने पैसे भेजे थे, माँ। हर महीने। पर बीच में तारा के बाप ने सब खा लिया।'",
@@ -1596,7 +1603,8 @@
       "kamini"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn"
+     "image_prompt_first": "a woman in a red saree surrendering calmly to police at a palace gate at dawn",
+     "qc_ok": true
     },
     {
      "narration": "कुछ महीने बाद, मल्होत्रा हवेली के आँगन में एक बच्ची की किलकारी गूँजी। अनन्या और राघव की बेटी। नाम रखा गया, सावित्री।",
