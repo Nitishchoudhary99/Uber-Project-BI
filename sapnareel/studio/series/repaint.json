@@ -108,12 +108,12 @@
  },
  "109vi-seedhi": {
   "1.7": {
-   "prompt": "Dusk at the edge of a desert village, orange light on the horizon. Exactly one person, close-up of the face and shoulders, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, tired dark eyes, warm lantern light on her face, she warns us, very serious. No sign and no letters anywhere.",
+   "prompt": "Dusk at the edge of a desert village, orange light on the horizon. Exactly one person, close-up of the face and shoulders, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, one eye clouded white with age, warm lantern light on her face, she warns us, very serious. No sign and no letters anywhere.",
    "refs": [
     "kesar"
    ],
    "looks": {
-    "kesar": "Dadi Kesar, 78, very old Indian village woman, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, tired dark eyes"
+    "kesar": "Dadi Kesar, 78, very old Indian village woman, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, one eye clouded white with age"
    }
   },
   "18.3": {
