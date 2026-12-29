@@ -748,7 +748,7 @@
     },
     {
      "narration": "'क्या वादा था?' उसने मुँह खोला। मैंने साँस रोक ली। और तभी... फ़ोन बज उठा। देवेश था। 'मौसी, अकेली हैं? ध्यान से सुनिए।'",
-     "image_prompt": "Inside an old room with blue walls at night, one lamp. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a phone to her ear and looks past us with alarm. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, one lamp. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a phone to her ear and looks at us with alarm. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -785,7 +785,7 @@
     },
     {
      "narration": "मैं तैयार थी। कम निकलेंगे, तो कल दाल में तीन पुड़ियाँ डालूँगी। गिना। फिर दोबारा गिना। फिर तीसरी बार।",
-     "image_prompt": "Inside an old bedroom at midnight, warm candle light. Close-up of an old woman's two hands that untie the knot of a red cloth bundle, exactly one candle beside it. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at midnight, warm candle light. Close-up of exactly one tied red cloth bundle on a cream cotton blanket, exactly one burning candle in a small brass holder beside it, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -810,7 +810,7 @@
     },
     {
      "narration": "पोटली के नीचे एक और चीज़ थी, जो मेरी नहीं थी। रबर बैंड में बँधी रसीदें। मनीऑर्डर की। चौबीस। हर महीने की एक। सबके ऊपर मेरा पता।",
-     "image_prompt": "Inside an old bedroom at midnight, candle light. Close-up of an old woman's hand that lifts a small bundle of plain yellow paper slips with a rubber band around it out of a dark steel cupboard. No sign and no letters anywhere",
+     "image_prompt": "Inside an old dark steel cupboard at midnight, warm candle light from the side. Close-up of exactly one small bundle of empty plain yellow paper slips with one rubber band around it on the steel shelf, exactly one red cloth bundle beside it, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -820,7 +820,7 @@
     },
     {
      "narration": "वो दो हज़ार, जो हर महीने आते थे। अमन के दफ़्तर से नहीं। वो बिट्टू भेजता था। किराए का बेटा। जो शादियों में नाचकर तीन सौ रुपये कमाता है।",
-     "image_prompt": "Night at a wedding street procession, bright brass band lamps. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, a cheap shiny red jacket, a tired forced smile, sad eyes. No sign and no letters anywhere",
+     "image_prompt": "Night at a wedding street procession, bright brass band lamps. Exactly one man in front, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, a cheap shiny red shirt, a tired forced smile, sad eyes, brass band musicians out of focus behind him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -841,7 +841,7 @@
     },
     {
      "narration": "क़ातिल मुझे दो साल से पैसे भेज रहा था। अपना पेट काटकर। अब आप बताइए। मैं उसकी दाल में क्या डालूँ?",
-     "image_prompt": "Inside an old bedroom before dawn, blue light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks straight at us, lost, a small folded white paper between her fingers. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom before dawn, blue light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks straight at us, lost, a folded empty white paper in her hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
