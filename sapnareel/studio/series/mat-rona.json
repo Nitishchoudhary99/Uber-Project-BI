@@ -1384,7 +1384,7 @@
     },
     {
      "narration": "'भँवरी बहन', वो बोले, 'पानी मिलेगा? बहुत दूर से आ रहा हूँ।' भूत पानी नहीं माँगते। मैंने उनका हाथ पकड़ा। गरम था। वो ज़िंदा थे।",
-     "image_prompt": "Early morning light in a mud courtyard. Close-up of hands only, no faces: a thin grey-haired man's two dusty brown hands hold exactly one steel cup full of water in front of his beige sweater vest, a young woman's hand with white bangles and a black sleeve rests on his wrist. No sign and no letters anywhere",
+     "image_prompt": "Seen straight from above, soft morning light, sandy ground below. Close-up of exactly one steel cup full of water: a thin old man's two dusty brown hands hold it, a young woman's hand with white bangles and a black sleeve rests on his wrist. No faces, no bodies. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "khushi",
@@ -1435,7 +1435,8 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "वो उनसे ऐसे लिपटी, कि झोला गिर गया। और मैं हिसाब लगा रही थी। ठाकुर आते हैं, गीला चेहरा लेकर। बापू आते हैं। वो बच्ची आती है। मास्टर जी कभी नहीं आए... क्योंकि वो मरे ही नहीं थे।",
