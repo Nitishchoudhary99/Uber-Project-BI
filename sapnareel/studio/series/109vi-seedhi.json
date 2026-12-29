@@ -226,7 +226,7 @@
     },
     {
      "narration": "तभी पीछे से एक काँपती आवाज़ आई। 'सूरज ढलने के बाद बावड़ी मत जाना।' मुड़कर देखा, तो एक बहुत बूढ़ी औरत खड़ी थी — केसर दादी।",
-     "image_prompt": "Dusk at the edge of a desert village, orange light on the horizon. Exactly one person, large, from the chest up, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, silver bangles, her left eye cloudy white, her right eye almost closed. She holds up an old lit lantern and warns us with a raised finger",
+     "image_prompt": "Dusk at the edge of a desert village, orange light on the horizon. Exactly one person, close-up of the face and shoulders, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, one eye clouded white with age, warm lantern light on her face, she warns us, very serious. No sign and no letters anywhere.",
      "camera": "pan-right",
      "refs": [
       "kesar"
@@ -242,7 +242,10 @@
       "Her cloudy eye stares straight ahead, her lips tremble",
       "Dust swirls around her feet as the light fades to dusk"
      ],
-     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni"
+     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni",
+     "looks": {
+      "kesar": "Dadi Kesar, 78, very old Indian village woman, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, one eye clouded white with age"
+     }
     },
     {
      "narration": "दादी की धुंधली आँख आरव पर टिक गई। उसका हाथ काँपने लगा। वो फुसफुसाई, 'तू... तू लौट आया? एक सौ तीस बरस बाद?'",
@@ -1968,7 +1971,7 @@
     },
     {
      "narration": "फिर कबीर के मुँह से एक औरत की आवाज़ निकली। 'ठाकुर... तू आ गया? तेरी दुल्हन एक सौ तीस बरस से राह देख रही है।'",
-     "image_prompt": "Night in the desert, firelight from below. Exactly one man, very close, facing us: Kabir, black hair combed up, full black beard, black-framed glasses, maroon checked shirt, his mouth wide open, his eyes turned up to the white. Behind him plain darkness",
+     "image_prompt": "Night in the desert, warm firelight on his face and shirt. Exactly one man, from the waist up, facing us: Kabir, 27, full black beard, thick black-framed glasses, maroon flannel shirt, sits stiffly, his mouth wide open, his eyes staring. Behind him plain darkness.",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -3244,7 +3247,7 @@
     },
     {
      "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
-     "image_prompt": "Golden morning at a wide calm river, marigold flowers float on the water. Exactly one person, large, from the chest up, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, silver bangles. Both her eyes are closed in peace, her hands folded in prayer before her chest, a soft smile, one tear on her cheek",
+     "image_prompt": "Golden morning at a wide calm river, marigold flowers float on the water. Exactly one person, large, from the chest up, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, silver bangles, her eyes closed, her hands folded in prayer in front of her chest, a soft happy smile.",
      "camera": "zoom-out",
      "refs": [
       "kesar"

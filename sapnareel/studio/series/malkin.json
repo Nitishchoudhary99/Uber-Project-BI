@@ -735,11 +735,10 @@
     },
     {
      "narration": "राघव हवेली लौटा। विक्रम के कमरे का दरवाज़ा खुला, और अंदर से समर बाहर निकला। कॉलर ठीक करते हुए मुस्कुराया। 'ससुर जी अब मेरी तरफ़ हैं, ड्राइवर साहब।'",
-     "image_prompt": "Evening in a haveli corridor with warm wall lamps. Exactly two men face to face, seen from the side. On the left Samar, slicked-back black hair, stubble, white suit, gold chain, straightens his collar and smirks with closed lips, arrogant. On the right Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, looks at him with cold anger",
+     "image_prompt": "Evening in a haveli corridor with warm wall lamps. Exactly one man, large, from the waist up, facing us: Samar, 30, slicked-back black hair, designer stubble, white suit, white shirt open at the collar, a thick gold chain clearly visible around his neck, one hand at his collar, an arrogant smirk.",
      "camera": "push-in",
      "refs": [
-      "samar",
-      "raghu"
+      "samar"
      ],
      "mood": "gussa",
      "image_prompt_first": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor"

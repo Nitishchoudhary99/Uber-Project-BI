@@ -559,7 +559,7 @@
     },
     {
      "narration": "शांति जी ने मिठाई का डिब्बा वापस थमा दिया। बोलीं, भोला को भी कभी घर लौटना था, भैया। महेंद्र की मुस्कान ग़ायब हो गई।",
-     "image_prompt": "Night at the open door of a small cottage, warm lamp light. Exactly two people, seen from the waist up. On the left Shanti, 60, short silver hair combed back into a bun, thin glasses, pale yellow saree, cream shawl, pushes a red cardboard box away with one hand, proud and angry. On the right Mahendra, 66, heavy, grey moustache, white kurta, saffron and white stole, holds the box, his face cold, no smile",
+     "image_prompt": "Night at the open door of a small cottage, warm lamp light on their faces. Exactly two people, from the waist up, facing us. On the left Shanti, 60, smooth short silver hair combed back, thin glasses, pale yellow saree, cream shawl over her shoulders, proud and angry, her hands folded in front of her. On the right Mahendra, 66, heavy, grey moustache, white kurta, saffron and white stole, holds one red cardboard box with both hands, cold and offended. No sign and no letters anywhere.",
      "camera": "push-in",
      "refs": [
       "shanti",
@@ -1045,11 +1045,10 @@
     },
     {
      "narration": "दुल्हन बासठ की थी, दूल्हा चौंसठ का। पर दोनों की आँखों में वही चमक थी, जो उस पुरानी तस्वीर में दो बच्चों की आँखों में थी।",
-     "image_prompt": "Sunny day under a small wedding canopy with marigold garlands, green hills behind. Exactly two elderly people sit side by side, large, facing us. On the left the bride Shanti, 60, silver hair in a bun, thin glasses, red silk saree. On the right the groom Harish, 62, white beard, round glasses, grey woollen cap on his head, cream wedding coat. Both smile shyly",
+     "image_prompt": "Sunny day under a small wedding canopy with marigold garlands, green hills behind. Exactly one elderly woman, large, from the waist up, facing us: the bride Shanti, 60, smooth silver hair combed back, thin glasses, red silk saree with a gold border, a marigold garland around her neck, a shy happy smile, shining eyes.",
      "camera": "push-in",
      "refs": [
-      "shanti",
-      "harish"
+      "shanti"
      ],
      "mood": "pyaar",
      "motion": "The elderly bride and groom smile shyly at each other as marigold petals float down around them",
@@ -1057,12 +1056,11 @@
     },
     {
      "narration": "फेरों के बीच, मीरा ने शांति जी का आँचल थामा। सात फेरे। उनतालीस साल की देरी से। पर पूरे।",
-     "image_prompt": "Afternoon in a courtyard with marigold garlands, a small sacred fire in front. Exactly three people, large, facing us and smiling. On the left the groom Harish, 62, white beard, round glasses, grey woollen cap, brown woollen shawl over a cream wedding coat. In the middle the bride Shanti, 60, silver hair in a bun, thin glasses, red silk saree. On the right Meera, 26, one long black braid, khaki jacket, red scarf, holds the end of the bride's saree",
+     "image_prompt": "Afternoon, a wall of marigold garlands behind them, nobody else there. Exactly two elderly people stand close side by side, from the waist up, facing us, a little fire smoke in front of them. On the left the groom Harish, 62, white beard, round glasses, grey woollen cap, cream wedding coat. On the right the bride Shanti, 60, smooth silver hair combed back, thin glasses, red silk saree. Both smile. No sign and no letters anywhere.",
      "camera": "push-in",
      "refs": [
-      "shanti",
       "harish",
-      "meera"
+      "shanti"
      ],
      "mood": "pyaar",
      "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) in a festive yellow suit holding the bride's dupatta as Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) walk around the sacred fire, family and children clapping"
