@@ -1418,7 +1418,7 @@
     },
     {
      "narration": "'और कानू?' बुआ-सा की आवाज़ बैठ गई। 'वैद जी की पुड़िया। आधी रात को देनी थी। उससे बुख़ार उतर जाता। मैंने वो... चूल्हे में डाल दी।'",
-     "image_prompt": "Inside a dark mud kitchen at night. Close-up of an old wrinkled hand with heavy silver bangles that drops one small folded white paper packet into the red embers of a clay stove. No sign and no letters anywhere",
+     "image_prompt": "Night in a courtyard, two small oil lamps. Close-up of an old wrinkled hand with heavy silver bangles that drops one small folded white paper packet into the red embers of a clay stove. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1428,7 +1428,7 @@
     },
     {
      "narration": "'जिसका अपना बच्चा जाता है, उसकी आँख कभी नहीं सूखती। मेरे भी तीन गए थे। किसी ने मुझे भी ऐसे ही रुदाली बनाया था, छोरी।'",
-     "image_prompt": "Harsh noon light from the side in an old mud courtyard. Exactly one woman, close-up, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, heavy silver bangles, one tear in the wrinkles of her cheek, broken. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light from the side in an old mud courtyard. Exactly one woman, close-up, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, heavy silver bangles, her eyes full of tears, both cheeks wet and shining, broken. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bua"
@@ -1438,7 +1438,7 @@
     },
     {
      "narration": "'पर इस बार डॉक्टर ने पैसे देकर तेरे अपनों के नाम दिए। मुझसे नहीं हुआ, छोरी। मुँह से कह नहीं पाई। तो चिरमी से लिखवाया... मत रोना।'",
-     "image_prompt": "Inside a dark mud room at night, one oil lamp. Exactly two people sit on the floor. On the left Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, heavy silver bangles, whispers and holds a finger to her lips. On the right Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, writes on a small paper with a pencil. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, one oil lamp. Exactly two people sit on the floor. On the left Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, heavy silver bangles, sits close beside the girl, both hands at her mouth, secretive. On the right Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, writes on a small paper with a pencil. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bua",
@@ -1462,7 +1462,7 @@
     },
     {
      "narration": "घर लौटी, तो चिरमी चौखट पर बैठी थी। होंठ नीले। हँसने की कोशिश कर रही थी। 'माँ... नंबर चौवालीस...' और वो मेरी बाँहों में गिर गई।",
-     "image_prompt": "Late afternoon at the door of a mud house. Exactly two people. Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, on her knees, catches the falling girl in her arms, terrified, her face toward us. The girl is Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, pale, eyes closed. A red notebook lies on the ground. No sign and no letters anywhere",
+     "image_prompt": "Late afternoon at the door of a mud house. Exactly one woman and one unconscious girl. Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits on the ground, the girl lies limp across her lap, she holds the girl's head in her arm and cries out in terror, her face toward us. The girl is Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, pale, her eyes closed, her mouth a little open, one arm hangs down. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -1480,7 +1480,7 @@
    "scenes": [
     {
      "narration": "इंस्पेक्टर शेखावत जीप ऐसे चला रही थीं, जैसे सड़क उनकी दुश्मन हो। चिरमी का सिर मेरी गोद में था। उसका दिल धड़कता... फिर रुकता... जैसे सोच रहा हो, कि धड़कूँ या नहीं।",
-     "image_prompt": "Inside a moving police jeep, late afternoon light. Exactly two people on the back seat, large: Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, holds the girl's head in her lap and looks down at her in fear. The girl is Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, pale, eyes half closed. No sign and no letters anywhere",
+     "image_prompt": "Inside a moving police jeep, late afternoon light through the windows. Exactly one woman and one unconscious girl on the back seat. Bhanwari, 36, black odhni with a thin red border over her head, silver nose stud, black blouse and skirt, sits and looks down at the girl in fear, her hand on the girl's cheek. Chirmi, 11, two braids with red ribbons, yellow kurti, green skirt, lies stretched out on the seat on her back, her head in the woman's lap, pale, her eyes closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -1494,7 +1494,7 @@
     },
     {
      "narration": "और तभी सामने का आसमान खड़ा हो गया। रेत का तूफ़ान। इतना ऊँचा, कि सूरज निगल गया। सड़क ख़त्म। अस्पताल... अब भी सौ मील दूर।",
-     "image_prompt": "A gigantic brown wall of a sandstorm rises to the sky over a straight desert road and swallows the sun, a tiny police jeep with headlights in front of it. No sign and no letters anywhere",
+     "image_prompt": "A gigantic flat wall of brown dust, as high as a mountain, fills the whole picture from the left edge to the right edge, the sky above it dark orange, no sun. In front of it on a straight empty desert road exactly one tiny police jeep with its headlights on. No houses. No sign and no letters anywhere",
      "camera": "tilt-up",
      "refs": [],
      "mood": "dar",
