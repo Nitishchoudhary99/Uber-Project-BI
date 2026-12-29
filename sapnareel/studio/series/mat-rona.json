@@ -1848,16 +1848,14 @@
     },
     {
      "narration": "पर वो ग़लत तरफ़ देख रहे थे। दाईं तरफ़। ख़ाली रेत की तरफ़। और मिश्री उनके पीछे खड़ी, अपना नंगा पैर आगे किए... इंतज़ार कर रही थी। और मेरी आँख से एक आँसू गिर गया।",
-     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, one clear tear rolls down her cheek, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light. Extreme close-up of exactly one eye and cheek of an Indian woman, black kohl around the eye, one single clear tear has just fallen from the eye and runs down her cheek, dark background. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bhanwari"
-     ],
+     "refs": [],
      "mood": "dukh"
     },
     {
      "narration": "उन्होंने उस आँसू को देखा। और मुस्कुराए। पहली बार, एक पिता की तरह। शीशी मेरी हथेली पर रख दी। 'जीभ के नीचे। फिर उसका दिल सुबह तक चल गया, तो बच जाएगी। जाओ। और भँवरी... मत रोना।'",
-     "image_prompt": "Night, warm lantern light behind. Close-up of exactly one hand: a woman's open palm with white bangles on her wrist, one small brown glass medicine bottle with a blank white label stands on her palm. Nobody else. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light, dark background. Close-up of exactly one hand: a man's hand with the white sleeve of a doctor's coat holds out one small plain brown glass medicine bottle toward us. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1920,11 +1918,9 @@
     },
     {
      "narration": "चिरमी का पहला नंबर। मेरा नाम। सुगना की बच्ची। और ग्यारह साल पहले, कपड़े के नीचे वो बंदर जैसी शक्ल। वो सारे आँसू... ख़ुशी के थे। दुख के आँसू ले जाते हैं। ख़ुशी के आँसू रोक लेते हैं।",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, amazed wide open eyes full of hope. No sign and no letters anywhere",
+     "image_prompt": "Warm golden lamp light, a memory. Close-up from above of exactly one newborn baby wrapped in a white cloth that lies alone on a patchwork quilt, its tiny face is all wrinkled, eyes closed, black hair. Nobody else. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bhanwari"
-     ],
+     "refs": [],
      "fx": [
       "glow"
      ]
@@ -1947,11 +1943,9 @@
     },
     {
      "narration": "'एडवांस है, माँ। एक रुपया। घरवालों को... छूट मिलती है ना?' और मैं हँस पड़ी। भगवान माफ़ करे, मैं हँस पड़ी। एक आँसू उसके गाल पर गिरा। और उसका हाथ मेरे हाथ से छूट गया। वो आँसू दुख का था... या ख़ुशी का?",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, smiles while tears run down both cheeks. No sign and no letters anywhere",
+     "image_prompt": "Night, warm oil lamp light on a patchwork quilt. Close-up of exactly one hand: the small open hand of a girl with a yellow sleeve lies still on the quilt, exactly one old round coin lies on her palm. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bhanwari"
-     ],
+     "refs": [],
      "mood": "dukh",
      "fx": [
       "glow"
@@ -1973,7 +1967,7 @@
     },
     {
      "narration": "मैंने उनका हाथ रोका। और उसकी शक्ल देखी। मुँह खुला हुआ। दाँतों के बीच वो जगह। नाक सिकुड़ी हुई। मेरी बेटी मौत के मुँह में भी... बिल्कुल बंदर लग रही थी। और मैं फिर हँस पड़ी।",
-     "image_prompt": "Inside a mud room, first pale morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, wet cheeks, smiles full of love. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, first pale morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, looks down with a soft loving smile, wet eyes, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -2038,7 +2032,7 @@
     },
     {
      "narration": "एक चीज़ मैंने कभी नहीं की थी। मैं कानू के लिए कभी खुलकर नहीं रोई। न उस चौदह साल की लड़की के लिए, जो डोली में अकेली थी। कल रात मैंने उसका स्वेटर निकाला। और पहली बार... मैं अपने लिए रोई।",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Exactly one person, from the waist up, facing us: Bhanwari, 47, lean face with fine wrinkles, a few grey strands in her black hair, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, holds a small blue child's sweater to her chest, tears on both cheeks. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Exactly one person, from the waist up, facing us: Bhanwari, 47, lean face with fine wrinkles, a few grey strands in her black hair, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, holds one small blue child's sweater to her chest with both hands, sad wet eyes, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari_badi"
