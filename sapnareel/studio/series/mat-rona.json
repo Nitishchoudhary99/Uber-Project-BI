@@ -1489,7 +1489,8 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "'तू चौदह की थी। डोली में रोई, और उसी रात तेरा बापू गया। मैं समझ गई। मैंने तुझे पाल लिया। और बीस साल... मैंने तेरे आँसू बेचे।'",
@@ -1538,7 +1539,7 @@
     },
     {
      "narration": "'जिसका अपना बच्चा जाता है, उसकी आँख कभी नहीं सूखती। मेरे भी तीन गए थे। किसी ने मुझे भी ऐसे ही रुदाली बनाया था, छोरी।'",
-     "image_prompt": "Harsh noon light. Close-up of hands only, no face: an old woman's two very wrinkled open palms, heavy silver bangles on both wrists, black sleeves, on her palms lie exactly three tiny old silver baby anklets. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light, dark background. Close-up of exactly one hand, no face: the open wrinkled palm of an old woman, heavy silver bangles on her wrist, a black sleeve, three tiny old silver baby anklets lie on her palm. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1597,11 +1598,12 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "और तभी सामने का आसमान खड़ा हो गया। रेत का तूफ़ान। इतना ऊँचा, कि सूरज निगल गया। सड़क ख़त्म। अस्पताल... अब भी सौ मील दूर।",
-     "image_prompt": "A gigantic flat wall of brown dust, as high as a mountain, fills the whole picture from the left edge to the right edge, the sky above it dark orange, no sun. In front of it on a straight empty desert road exactly one tiny police jeep with its headlights on. No houses. No sign and no letters anywhere",
+     "image_prompt": "A gigantic sandstorm over the flat desert: soft swirling brown dust, higher than everything, rolls toward us and swallows the low orange sun, the sky turns dark brown. In front of it, very small, exactly one old green jeep on an empty sandy road, seen from the side. No sign and no letters anywhere",
      "camera": "tilt-up",
      "refs": [],
      "mood": "dar",
@@ -1612,7 +1614,7 @@
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside a jeep, close-up through the open side window, brown storm light. Exactly one person, close-up, facing us: Inspector Shekhawat, 40, policewoman, sharp calm eyes, black hair in a tight bun, khaki police uniform, holds a mobile phone to her ear, shocked. Behind her only the empty seat. No sign and no letters anywhere",
+     "image_prompt": "Inside a jeep, close-up through the open side window, brown storm light. Exactly one person, close-up, facing us: Inspector Shekhawat, 40, policewoman, sharp calm eyes, black hair in a tight bun, khaki police uniform, holds a black phone to her ear, shocked. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "shekhawat"
@@ -1639,7 +1641,7 @@
     },
     {
      "narration": "हम दवाख़ाने लौटे। दरवाज़ा खुला था। अलमारी ख़ाली। डॉक्टर ग़ायब। मेज़ पर वो लाल जूता नहीं था। उसकी जगह... एक लिफ़ाफ़ा रखा था।",
-     "image_prompt": "Inside an abandoned village clinic, dim brown storm light, empty wooden shelves, clean bare floor. In the middle, large, a dark wooden desk with exactly one closed white envelope on it, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Dim brown storm light from a window. Close-up of the top of a dark old wooden desk: exactly one closed white paper envelope lies in the middle, large, a little dust around it. Behind the desk dark empty wooden shelves, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
