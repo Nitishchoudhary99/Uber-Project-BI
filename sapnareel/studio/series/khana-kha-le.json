@@ -550,7 +550,7 @@
     },
     {
      "narration": "लौटते हुए उसने मेरा हाथ पकड़ा। सीढ़ियाँ गीली थीं। मैंने छुड़ाया नहीं। रात को साथ बैठकर भुट्टे खाए। और सोने से पहले मुझे याद आया। मैं... पुड़िया डालना भूल गई थी।",
-     "image_prompt": "Blue evening on wet stone steps by the river. Exactly two people. On the left Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds her hand and helps her up. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at their hands. No sign and no letters anywhere",
+     "image_prompt": "Blue evening on wet stone steps by the river. Exactly two people. On the left Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds her hand. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at their hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu",
@@ -560,7 +560,7 @@
     },
     {
      "narration": "मैं अमन की तस्वीर के सामने खड़ी हो गई। 'माफ़ कर दे, बेटा। माँ भटक गई थी।' वो तस्वीर में मुस्कुरा रहा था। वैसे ही, जैसे वो हर ग़लती माफ़ कर देता था।",
-     "image_prompt": "Night in a room with blue walls, one small oil lamp. Exactly one framed photograph hangs on the wall with a marigold garland around it: Aman, 26, neat short black hair, clean-shaven, soft kind face, white shirt, smiles gently. No sign and no letters anywhere",
+     "image_prompt": "A dark blue wall at night in soft lamp light, nobody in the room. The whole picture is filled by exactly one old wooden picture frame with an orange marigold garland around it. Inside the frame is a portrait photograph of Aman, 26, neat short black hair, clean-shaven, soft kind face, white shirt, who smiles gently. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "aman"
@@ -572,7 +572,7 @@
     },
     {
      "narration": "अगली शाम मैंने दाल में एक नहीं... दो पुड़ियाँ डालीं। एक उस दिन की। और एक... मेरी भूल की।",
-     "image_prompt": "Inside an old kitchen at night, firelight from below. Close-up of an old woman's two hands over a brass pot of yellow dal, she empties two small folded white papers into it at the same time. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight from below. Close-up from above of exactly one brass pot full of yellow dal on a clay stove, white powder floats in the middle of the dal, exactly two small empty white papers lie beside the pot, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -608,7 +608,7 @@
     },
     {
      "narration": "आँख खुली तो बिस्तर पर थी। वो पास बैठा था, कटोरा लेकर। ज़िंदगी में पहली बार किसी ने मुझसे कहा, 'खाना खा लो, अम्मा।'",
-     "image_prompt": "Night in an old bedroom, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits beside the bed, holds a steel bowl and stretches a spoon toward us, tired and worried. No sign and no letters anywhere",
+     "image_prompt": "Night in an old bedroom, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits beside the bed, holds a steel bowl and a spoon, tired and worried. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -620,7 +620,7 @@
     },
     {
      "narration": "खिचड़ी थी। मैं उसे देखती रही। मेरे मन में एक ही बात थी। इसे पता चल गया है। अब ये मुझे मार रहा है। उसने मेरी आँखें पढ़ लीं। चम्मच अपने मुँह में डाला। निगला। 'देखिए, ठीक है।'",
-     "image_prompt": "Inside an old bedroom at night, one lamp. Exactly one person, close-up: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lies on a white pillow under a blanket and looks with deep mistrust at one steel spoon in front of her. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at night, one lamp. Exactly one person, close-up: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lies in bed with her head on a white pillow and looks at us with suspicion, both hands under the blanket. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -629,7 +629,7 @@
     },
     {
      "narration": "इतनी बुरी खिचड़ी मैंने ज़िंदगी में नहीं खाई। नमक कहीं था, कहीं नहीं। पर गरम थी। किसी और के हाथ की गरम चीज़... मैं भूल गई थी, कैसी होती है।",
-     "image_prompt": "Inside an old bedroom at night, warm lamp light. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits in bed under a blanket, holds a steel bowl of khichdi in both hands, her eyes wet. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at night, warm lamp light. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits on the bed, holds a steel bowl of khichdi in both hands, her eyes wet. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
