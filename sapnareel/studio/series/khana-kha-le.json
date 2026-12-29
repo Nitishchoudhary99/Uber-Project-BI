@@ -287,18 +287,16 @@
     },
     {
      "narration": "'मौसी, देसी घी के लड्डू। अपने हाथ से बनवाए हैं। रोज़ एक खाना। आप कितनी कमज़ोर हो गई हैं।' सच कहता है। दो महीने से मुझे चक्कर आते हैं।",
-     "image_prompt": "Day in an old room with blue walls. Close-up of hands only, no faces: a man's hand with a gold watch and a white sleeve lays exactly one round golden laddoo into an old woman's open palm, beside it an open round golden sweet box full of laddoos. No sign and no letters anywhere",
+     "image_prompt": "Day in an old room with blue walls. Close-up of the open palm of an old woman, exactly one round golden laddoo lies on it, behind it on a table stands an open round golden box full of small laddoos. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "light": "day"
     },
     {
      "narration": "'और मौसी... ये घर। इतनी सीढ़ियाँ, अकेली जान। होटल वाले पाँच करोड़ दे रहे हैं।' मैंने कहा, 'अमन इसी घर में पैदा हुआ था।' वो मुस्कुराया। 'जैसी आपकी मर्ज़ी।'",
-     "image_prompt": "Day, seen from the river: a beautiful tall old stone house with wooden balconies above the ghats of Banaras, one small old woman in a cream saree stands alone on the highest balcony. No sign and no letters anywhere",
+     "image_prompt": "Day, seen from the river: a beautiful tall old stone house with wooden balconies above the ghats of Banaras. Exactly one person, small and far away: an old woman with white hair in a cream saree stands alone on the highest balcony. No sign and no letters anywhere",
      "camera": "pull-out",
-     "refs": [
-      "amma"
-     ],
+     "refs": [],
      "fx": [
       "fog"
      ],
@@ -306,7 +304,7 @@
     },
     {
      "narration": "डाकिया आया। हर महीने की तरह एक मनीऑर्डर। दो हज़ार। भेजने वाले का नाम नहीं। दो साल से आता है। शायद अमन के दफ़्तर से।",
-     "image_prompt": "Close-up of an old woman's hand that holds four folded Indian banknotes and a small plain yellow slip of paper, an old postman's brown leather bag behind it, morning light. No sign and no letters anywhere",
+     "image_prompt": "Morning at an old wooden door. Close-up of two hands only: the hand of a postman in a khaki sleeve gives exactly one plain yellow envelope into the wrinkled hand of an old woman. The envelope is empty and unprinted. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": []
     },
@@ -715,7 +713,7 @@
     },
     {
      "narration": "पुलिस ने दो साल पहले फ़ाइल बंद कर दी थी। 'अँधेरा था, अम्मा। आवाज़ से कोई नहीं मिलता।' इसीलिए मैंने ख़ुद ढूँढा। रिकॉर्डिंग में वो रोते हुए बोलता जाता है, 'मैं किराए का भाई बनता हूँ, भाई। शादियों में।' तब मुझे इश्तिहार सूझा।",
-     "image_prompt": "Evening in an old room with blue walls. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits at a table covered with old newspapers, a pencil in her hand, determined. No sign and no letters anywhere",
+     "image_prompt": "Evening in an old room with blue walls. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits at a bare wooden table, a pencil in her hand, determined. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -773,7 +771,7 @@
    "scenes": [
     {
      "narration": "आधी रात को मैंने अलमारी खोली। तीन साल की पेंशन। अमन के बीमे के पैसे। कुल दो लाख अस्सी हज़ार। लाल पोटली में। मैंने गिनना शुरू किया।",
-     "image_prompt": "Midnight in an old bedroom, one candle. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits on the floor in front of an open old green steel cupboard, an open red cloth bundle with banknotes in her lap. No sign and no letters anywhere",
+     "image_prompt": "Midnight in an old bedroom, one candle. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits on the floor in front of an open old green steel cupboard, a tied red cloth bundle in her lap. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -785,7 +783,7 @@
     },
     {
      "narration": "मैं तैयार थी। कम निकलेंगे, तो कल दाल में तीन पुड़ियाँ डालूँगी। गिना। फिर दोबारा गिना। फिर तीसरी बार।",
-     "image_prompt": "Inside an old bedroom at midnight, candle light. Close-up of an old woman's two hands that count worn Indian banknotes on a red cloth. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at midnight, warm candle light. Close-up of an old woman's two hands that untie the knot of a red cloth bundle, exactly one candle beside it. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -804,7 +802,7 @@
     },
     {
      "narration": "मतलब वो रात को मेरी अलमारी से पैसे निकालता नहीं था। रखता था। कभी पाँच सौ। कभी दो सौ। मुड़े हुए, पसीने से भीगे हुए नोट।",
-     "image_prompt": "Inside an old bedroom at midnight, cold moonlight. Close-up of a young man's hand in a mustard yellow sleeve that pushes a few crumpled banknotes into a red cloth bundle inside an old steel cupboard. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at midnight, cold moonlight. Close-up of exactly one young man's hand in a mustard yellow sleeve that puts a red cloth bundle back into a dark old steel cupboard. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": []
     },
