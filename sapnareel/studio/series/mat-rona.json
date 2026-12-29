@@ -1623,7 +1623,8 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "दमे की दवा। मुफ़्त वाली। हर महीने, मैं ख़ुद अपने हाथ से पिलाती थी। 'पी ले, चिरमी। कड़वी है, पर तेरे भले की है।'",
@@ -1752,13 +1753,14 @@
     },
     {
      "narration": "कुछ दिखता नहीं था। रेत आँखों में काँच की तरह चुभ रही थी। फिर घंटी रुक गई। मैं घुटनों पर गिर पड़ी। और नीचे... कुछ चमका।",
-     "image_prompt": "Night in the empty open desert, cold moonlight, sand blows over the ground. Close-up of exactly one hand: a woman's hand with white bangles and a black sleeve lies flat on the sand, beside her fingers one small round wet spot shines like glass. No sign and no letters anywhere",
+     "image_prompt": "Night in the desert, cold moonlight, far behind the small lights of a village. Close-up of exactly one hand: a woman's hand with white bangles and a black sleeve lies on the sand, beside her fingers one small round wet spot shines like glass. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "निशान। छोटे-छोटे। इस तूफ़ान में, जहाँ एक पल में सब मिट जाता है। एक जूते का... और एक नंगे पाँव का। वो मुझे कहीं ले जा रही थी।",
@@ -1818,11 +1820,12 @@
      "refs": [
       "bhanwari"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
      "narration": "तभी मैंने उसे देखा। मिश्री। वो अपने पापा के बाईं तरफ़ खड़ी थी। उनकी आस्तीन खींच रही थी। बार-बार। जैसे बच्चे खींचते हैं, जब बड़े सुनते नहीं।",
-     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on her face. Exactly one child, from the waist up, facing us: Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, her face wet, looks at us and holds on to the white sleeve of a man who is cut off by the left edge of the picture. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, warm light on her face. Exactly one child, facing us: Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, her face wet, looks up to the side, one arm reaches out of the picture on the left. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "mishri"
@@ -1830,7 +1833,8 @@
      "mood": "dukh",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'वो यहीं है', मेरे मुँह से निकला। 'आपकी आस्तीन पकड़े।' उनका चेहरा टूट गया। वो घूमे। जूता हवा में बढ़ाया। 'मिशू? बेटा, देख... पापा को तेरा जूता मिल गया।'",
@@ -1839,7 +1843,8 @@
      "refs": [
       "anant"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "पर वो ग़लत तरफ़ देख रहे थे। दाईं तरफ़। ख़ाली रेत की तरफ़। और मिश्री उनके पीछे खड़ी, अपना नंगा पैर आगे किए... इंतज़ार कर रही थी। और मेरी आँख से एक आँसू गिर गया।",
