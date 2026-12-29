@@ -924,7 +924,7 @@
     },
     {
      "narration": "मैंने देवेश का लाया लड्डू तोड़ा। आधा ख़ुद को, आधा उसको। उसने दोनों आधे ले लिए। 'भुक्खड़।' 'हाँ अम्मा। आपके हिस्से का भी मैं ही खाऊँगा। हमेशा।'",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds exactly one small round ball shaped bright yellow laddoo in each hand, smiles like a child. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds one large golden orange laddoo in each hand, an Indian sweet ball made of tiny round crumbs, rough and grainy, smiles like a child. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -986,7 +986,7 @@
     },
     {
      "narration": "'पहले दिन से कड़वी थी। पहले कौर से। मैं समझ गया था, अम्मा को सब पता है। मैंने सोचा, चलो। उनका हक़ है। इसीलिए रोज़ दो कटोरी खाता था। उन्हें अच्छा लगता है ना, जब मैं ज़्यादा खाता हूँ।'",
-     "image_prompt": "Inside an old room with blue walls at night, one oil lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, a small brave smile, tears in his eyes. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, one oil lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, a brave smile, tears in his eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1035,7 +1035,7 @@
    "scenes": [
     {
      "narration": "मैंने खीर बनाई। अमन के हर जन्मदिन पर बनाती थी। दो साल बाद चूल्हे पर दूध चढ़ा, और घर में वो ख़ुशबू फैली, जो आपके बोलने से पहले ही माफ़ी माँग लेती है।",
-     "image_prompt": "Early morning in an old kitchen in Banaras with a clay stove and brass pots, soft sunbeams and steam. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stirs a pot of white milk pudding and smiles nervously. No sign and no letters anywhere",
+     "image_prompt": "Early morning in an old kitchen in Banaras with a clay stove and brass pots, soft sunbeams and steam. Exactly one person, large: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stirs a pot of white milk pudding and smiles. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1048,7 +1048,7 @@
     },
     {
      "narration": "'बिट्टू! नीचे आ, बेटा!' पहली बार मैंने उसे अमन नहीं कहा। बिट्टू कहा। और बेटा भी। दोनों एक साथ।",
-     "image_prompt": "Morning at the foot of old stone stairs. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a small steel bowl with white pudding in both hands and looks up with love. No sign and no letters anywhere",
+     "image_prompt": "Morning at the foot of old stone stairs. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, a bare forehead, holds a small steel bowl with white pudding in both hands and smiles with love. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1058,7 +1058,7 @@
     },
     {
      "narration": "वो सीढ़ियों पर आया। दीवार पकड़कर। चेहरा काग़ज़ जैसा सफ़ेद। पर मुस्कुरा रहा था। 'अम्मा... आज आपने मेरा नाम लिया।'",
-     "image_prompt": "Morning light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, his face white as paper, dark rings under his eyes, holds on to the wall and smiles weakly. No sign and no letters anywhere",
+     "image_prompt": "Morning light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, very sick, pale grey face, dark rings under tired half closed eyes, sweat on his forehead, leans with his shoulder against the wall, a very faint smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
