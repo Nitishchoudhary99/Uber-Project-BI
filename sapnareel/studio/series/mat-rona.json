@@ -1690,11 +1690,9 @@
    "scenes": [
     {
      "narration": "मेरे पास जवाब नहीं था। मेरे गले में पूरा रेगिस्तान अटका था। मैंने कहा, 'क्योंकि तू ठीक हो जाएगी।' वो हँसी। 'माँ, तुझे झूठ बोलना भी नहीं आता।'",
-     "image_prompt": "A dark mud room at night, one oil lamp behind her. Exactly one girl, close-up, facing us: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on a white pillow under a brown wool blanket, tired face, looks straight at us, the hint of a smile, her lips closed. No sign and no letters anywhere",
+     "image_prompt": "A dark mud room at night, warm golden light. Close-up of a woman's hand with white bangles and a black sleeve that gently strokes the black hair of a young girl. The girl lies on a white pillow with her back to us, two long black braids tied with red ribbons, yellow kurti, a brown wool blanket over her shoulder. No face is visible. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "chirmi"
-     ],
+     "refs": [],
      "mood": "dukh",
      "fx": [
       "flicker"
