@@ -20,7 +20,7 @@
    "pitch": 0.92
   },
   "bittu": {
-   "look": "Bittu, 27, lean Indian man, messy curly black hair, big smile, light stubble, a thin scar through his left eyebrow, mustard yellow sweater",
+   "look": "Bittu, 27, lean Indian man, messy curly black hair, big smile, light stubble, a tiny gap in his left eyebrow",
    "voice": "hm_psi",
    "voice_speed": 1.0,
    "pitch": 1.04
@@ -131,7 +131,7 @@
     },
     {
      "narration": "फिर पचहत्तरवाँ आया। बिखरे बाल। भौंह पर कट का निशान। दरवाज़े पर टिककर हँसा। 'सॉरी अम्मा, देर हो गई।' सॉरी। मेरा चश्मा हाथ से गिर गया।",
-     "image_prompt": "Day at an old carved wooden door, bright light behind him. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, green checked shirt, leans in the doorway and smiles widely. No sign and no letters anywhere",
+     "image_prompt": "Day at an old carved wooden door, bright light behind him. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, green checked shirt, leans in the doorway and smiles widely. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -154,7 +154,7 @@
     },
     {
      "narration": "रात को मैंने दाल बनाई। जीरे का तड़का। अमन की पसंद की। और उसमें... एक पुड़िया। थाली उसके सामने रखी। सिर पर हाथ फेरा। और कहा, 'खाना खा ले, बेटा।'",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sits at a low table. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, bends over him, puts a steel plate of dal and roti in front of him and lays her hand lovingly on his hair, she looks at us. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits at a low table. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, bends over him, puts a steel plate of dal and roti in front of him and lays her hand lovingly on his hair, she looks at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -174,7 +174,7 @@
    "scenes": [
     {
      "narration": "उसने कौर तोड़ा। और रुक गया। 'अम्मा, आप नहीं खाएँगी?' मेरा दिल मुँह में आ गया। मैंने कहा, 'माँ बाद में खाती है, बेटा।' वो मुस्कुराया। और खा गया।",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds a piece of roti dipped in dal right in front of his mouth and looks up at us. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds a piece of roti dipped in dal right in front of his mouth and looks up at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -183,11 +183,10 @@
     },
     {
      "narration": "तीस पुड़ियाँ। वैद जी ने दी थीं। 'रोज़ एक। तीसवें दिन दिल चुपचाप रुक जाएगा, बहन। किसके लिए है?' मैंने कहा, 'एक चूहा है। घर में आने वाला है।'",
-     "image_prompt": "Dim old herbal shop full of glass jars and dried roots, one lamp. Exactly two people. On the left Vaid ji, 75, thin old man, long white beard, orange shawl, pushes a small bundle of folded white paper packets across the counter. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border. No sign and no letters anywhere",
+     "image_prompt": "Dim old herbal shop full of glass jars and dried roots, one lamp. Exactly one man, large, facing us: Vaid ji, 75, thin old man, bald head, long white beard, orange shawl over a white kurta, holds out his open palm toward us with a few tiny folded white paper packets on it, serious eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "vaid",
-      "amma"
+      "vaid"
      ],
      "mood": "dar",
      "fx": [
@@ -196,7 +195,7 @@
     },
     {
      "narration": "शर्तें मेरी थीं। 'तीस दिन तुम अमन हो। उसका कमरा। उसके कपड़े। और रात का खाना, मेरे हाथ का। एक भी दिन छूटा, तो एक पैसा नहीं।'",
-     "image_prompt": "Night in an old room with blue walls, one lamp. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a folded mustard yellow sweater toward us with both hands, stern. No sign and no letters anywhere",
+     "image_prompt": "Night in an old room with blue walls, one lamp. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds up a mustard yellow sweater in front of her with both hands, stern. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -204,7 +203,7 @@
     },
     {
      "narration": "'तुम्हारा नाम क्या है?' 'जो आप रख दें। धंधा यही है, अम्मा। शादियों में भाई बनता हूँ, अर्थियों में बेटा। पिछले हफ़्ते एक तलाक़ में मामा बना था।'",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, grins and counts on his fingers, food on the plate in front of him. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, grins and counts on his fingers, food on the plate in front of him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -213,7 +212,7 @@
     },
     {
      "narration": "उसने अमन का पीला स्वेटर पहना, और सीढ़ियों से उतरा। और एक पल के लिए... भगवान माफ़ करे, बस एक पल के लिए, मेरा हाथ उसके बाल ठीक करने को उठ गया।",
-     "image_prompt": "Evening light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, comes down the stairs, one hand on the wall, an unsure shy smile. No sign and no letters anywhere",
+     "image_prompt": "Evening light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, comes down the stairs, one hand on the wall, an unsure shy smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -225,7 +224,7 @@
     },
     {
      "narration": "'एक कटोरी और मिलेगी, अम्मा?' मैं वहीं खड़ी रह गई। दो साल से किसी ने मेरे हाथ का खाना दोबारा नहीं माँगा था।",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands like a child. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a ladle and looks at him, shaken. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands like a child. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a ladle and looks at him, shaken. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -235,7 +234,7 @@
     },
     {
      "narration": "आधी रात को सीढ़ी चरमराई। वो दबे पाँव नीचे आ रहा था। सीधा मेरे कमरे की तरफ़। जहाँ मेरी अलमारी है।",
-     "image_prompt": "Midnight in a dark old corridor, cold moonlight through a window. Exactly one man, seen from the front: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, walks barefoot on tiptoe toward us, one finger on his lips. No sign and no letters anywhere",
+     "image_prompt": "Midnight in a dark old corridor, cold moonlight through a window. Exactly one man, seen from the front: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, walks barefoot on tiptoe toward us, one finger on his lips. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -263,7 +262,7 @@
    "scenes": [
     {
      "narration": "तीसरा दिन। तीसरी पुड़िया। वो सुबह-सुबह छत पर गा रहा था। इतना बेसुरा, कि घाट के कबूतर उड़ गए। अमन भी ऐसे ही गाता था। मैंने खिड़की बंद कर दी।",
-     "image_prompt": "Golden morning on a flat roof above the Ganga. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stands with wide open arms, eyes closed, happy, pigeons fly up behind him. No sign and no letters anywhere",
+     "image_prompt": "Golden morning on a flat roof above the Ganga. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, stands with wide open arms, eyes closed, happy, pigeons fly up behind him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -310,7 +309,7 @@
     },
     {
      "narration": "शाम को मुनिया आई। पड़ोस की है। नौ साल की। सब पूछती है। 'अम्मा, ये भैया सच्ची वाले हैं या किराए वाले?' बिट्टू हँसा। 'अभी किराए वाला हूँ। नौकरी पक्की करवा दो।'",
-     "image_prompt": "Evening light on old stone stairs. Exactly two people sit on a step. On the left Muniya, 9, two short ponytails, blue school frock, white socks, looks at him with a very serious questioning face. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, laughs. No sign and no letters anywhere",
+     "image_prompt": "Evening light on old stone stairs. Exactly two people sit on a step. On the left Muniya, 9, two short ponytails, blue school frock, white socks, looks at him with a very serious questioning face. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, laughs. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "muniya",
@@ -326,7 +325,7 @@
     },
     {
      "narration": "तभी देवेश लौटा। अपना फ़ोन भूल गया था। उसने बिट्टू को देखा। बिट्टू ने उसे देखा। और बिट्टू के हाथ से लड्डू... गिर गया।",
-     "image_prompt": "Evening in an old room with blue walls. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, pale with shock, wide open eyes, a broken laddoo falls from his hand. No sign and no letters anywhere",
+     "image_prompt": "Evening in an old room with blue walls. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, pale with shock, wide open eyes, a broken laddoo falls from his hand. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -342,7 +341,7 @@
    "scenes": [
     {
      "narration": "'मौसी, ये लड़का कौन है?' देवेश ने मुस्कुराते हुए पूछा। मैंने बिट्टू के कंधे पर हाथ रखा। 'मेरा बेटा है। तीस दिन के लिए।' कमरे में किसी ने साँस नहीं ली।",
-     "image_prompt": "Evening in an old room with blue walls. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stares at us, frightened, an old woman's hand lies on his shoulder. No sign and no letters anywhere",
+     "image_prompt": "Evening in an old room with blue walls. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, stares at us, frightened, an old woman's hand lies on his shoulder. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -388,7 +387,7 @@
     },
     {
      "narration": "उसने खाया। हमेशा की तरह, दो कटोरी। फिर मैंने मीठे के लिए डिब्बा खोला। अपना वाला लड्डू उठाया ही था... कि उसने मेरे हाथ से झपट लिया। और पूरा मुँह में ठूँस लिया।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, both cheeks full of food, wide open eyes, a half eaten golden laddoo in his hand. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, both cheeks full of food, wide open eyes, a half eaten golden laddoo in his hand. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -396,7 +395,7 @@
     },
     {
      "narration": "'भुक्खड़ कहीं का!' मैं चिल्लाई। मुनिया हँस-हँसकर लोट गई। बिट्टू भी हँसा। मुँह भरा हुआ। पर उसकी आँखें... नहीं हँस रही थीं।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his eyes wet and afraid, a small forced smile, his lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, his eyes wet and afraid, a small forced smile, his lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -456,7 +455,7 @@
     },
     {
      "narration": "सातवें दिन मैं बाज़ार से लौटी। रसोई चमक रही थी। बर्तन धुले हुए। बिट्टू बाँहें चढ़ाए खड़ा था। ख़ुश। 'अम्मा, सरप्राइज़!' और उसके हाथ में... वो थाली थी। धुली हुई।",
-     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots, everything shining clean. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sleeves rolled up, soap on his hands, proudly holds up one shining clean steel plate. No sign and no letters anywhere",
+     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots, everything shining clean. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sleeves rolled up, soap on his hands, proudly holds up one shining clean steel plate. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -468,7 +467,7 @@
     },
     {
      "narration": "मुझे नहीं पता मेरे अंदर से क्या निकला। मैंने उसे थप्पड़ मारा। एक। दो। तीन। 'वो उसका खाना था! वो उसका आख़िरी खाना था!'",
-     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds one shining steel plate to his chest with both arms, a red mark on his cheek, eyes down, does not defend himself. No sign and no letters anywhere",
+     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds one shining steel plate to his chest with both arms, a red mark on his cheek, eyes down, does not defend himself. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -478,7 +477,7 @@
     },
     {
      "narration": "वो हिला भी नहीं। हाथ बाँधे खड़ा रहा। फिर बहुत धीरे से बोला, 'और मार लीजिए, अम्मा। मेरा बनता है।'",
-     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his cheek red, looks down, tears run down his face, he does not wipe them. No sign and no letters anywhere",
+     "image_prompt": "Day in an old kitchen in Banaras with a clay stove and brass pots. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, his cheek red, looks down, tears run down his face, he does not wipe them. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -515,7 +514,7 @@
     },
     {
      "narration": "मैंने नंबर मिलाया। ऊपर से आवाज़ आई। 'कुकड़ूँ कूँ! कुकड़ूँ कूँ!' मुर्ग़ा। उसकी रिंगटोन मुर्ग़ा थी। बदल ली होगी। चालाक है।",
-     "image_prompt": "Morning on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, just woken up, his curly hair stands in all directions, looks at the small black mobile phone in his hand, embarrassed. No sign and no letters anywhere",
+     "image_prompt": "Morning on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, just woken up, his curly hair stands in all directions, looks at the small black mobile phone in his hand, embarrassed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -525,7 +524,7 @@
     },
     {
      "narration": "थप्पड़ वाली बात उसने दोबारा नहीं छेड़ी। बस शाम को बोला, 'अम्मा, चलिए।' मुझे नाव पर बिठाया। दो साल से मैं गंगा के सामने रहती थी। और एक बार भी नाव में नहीं बैठी थी।",
-     "image_prompt": "Golden evening on the Ganga, the ghats of Banaras behind. Exactly two people in a small wooden rowing boat. In front Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits and holds on to the edge. Behind her Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, rows and smiles. No sign and no letters anywhere",
+     "image_prompt": "Golden evening on the Ganga, the ghats of Banaras behind. Exactly two people in a small wooden rowing boat. In front Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits and holds on to the edge. Behind her Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, rows and smiles. No sign and no letters anywhere",
      "camera": "pull-out",
      "refs": [
       "amma",
@@ -550,7 +549,7 @@
     },
     {
      "narration": "लौटते हुए उसने मेरा हाथ पकड़ा। सीढ़ियाँ गीली थीं। मैंने छुड़ाया नहीं। रात को साथ बैठकर भुट्टे खाए। और सोने से पहले मुझे याद आया। मैं... पुड़िया डालना भूल गई थी।",
-     "image_prompt": "Blue evening on wet stone steps by the river. Exactly two people. On the left Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds her hand and helps her up. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at their hands. No sign and no letters anywhere",
+     "image_prompt": "Blue evening on wet stone steps by the river. Exactly two people. On the left Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds her hand and helps her up. On the right Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at their hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu",
@@ -582,7 +581,7 @@
     },
     {
      "narration": "उसने पहला कौर लिया। रुका। मेरी तरफ़ देखा। और मुस्कुराकर बोला, 'अम्मा, आज नाराज़ हैं क्या?'",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, a sad gentle smile, looks straight into our eyes as if he knows everything. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, a sad gentle smile, looks straight into our eyes as if he knows everything. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -598,7 +597,7 @@
    "scenes": [
     {
      "narration": "बारहवें दिन मैं गिर पड़ी। आँखों के आगे अँधेरा। हाथ-पैर ठंडे। आख़िरी चीज़ जो मैंने सुनी, वो थी, 'अम्मा! अम्मा! आँखें बंद मत करना!' वही शब्द। वही आवाज़।",
-     "image_prompt": "Day on old stone stairs. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, bends down over us, wide open worried eyes, reaches out one hand toward us. No sign and no letters anywhere",
+     "image_prompt": "Day on old stone stairs. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, bends down over us, wide open worried eyes, reaches out one hand toward us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -608,7 +607,7 @@
     },
     {
      "narration": "आँख खुली तो बिस्तर पर थी। वो पास बैठा था, कटोरा लेकर। ज़िंदगी में पहली बार किसी ने मुझसे कहा, 'खाना खा लो, अम्मा।'",
-     "image_prompt": "Night in an old bedroom, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, sits beside the bed, holds a steel bowl and stretches a spoon toward us, tired and worried. No sign and no letters anywhere",
+     "image_prompt": "Night in an old bedroom, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits beside the bed, holds a steel bowl and stretches a spoon toward us, tired and worried. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -641,7 +640,7 @@
     },
     {
      "narration": "'तुम्हारी माँ कहाँ है, बिट्टू?' 'पता नहीं। अनाथालय के गेट पर एक टिफ़िन में छोड़ गई थीं मुझे। टिफ़िन में दो रोटियाँ भी थीं, अम्मा। मतलब... भूखा नहीं छोड़ा था।'",
-     "image_prompt": "Inside an old bedroom at night, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, smiles while his eyes fill with tears. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at night, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, smiles while his eyes fill with tears. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -657,7 +656,7 @@
     },
     {
      "narration": "बुख़ार में मैंने एक सपना देखा। या सपना नहीं था। बिट्टू मेरे तकिए के नीचे हाथ डाल रहा था। चाबी निकाली। अलमारी खोली। अंदर हाथ डाला। और फिर... बंद कर दी।",
-     "image_prompt": "Inside an old bedroom deep in the night, cold moonlight. Exactly one man, seen from the side: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stands at an open old green steel cupboard with one arm inside and looks back over his shoulder toward us. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom deep in the night, cold moonlight. Exactly one man, seen from the side: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, stands at an open old green steel cupboard with one arm inside and looks back over his shoulder toward us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -724,7 +723,7 @@
     },
     {
      "narration": "रात को मैंने रोटी बेलते हुए पूछा, 'बिट्टू, कभी किसी से कोई वादा किया है?' उसके हाथ से गिलास छूट गया।",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, rolls out a roti and watches him from the corner of her eye. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, frozen, a steel glass falls from his hand. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, rolls out a roti and watches him from the corner of her eye. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, frozen, a steel glass falls from his hand. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -734,7 +733,7 @@
     },
     {
      "narration": "वो बहुत देर चुप रहा। फिर बोला, 'किया था, अम्मा। एक आदमी से। दो साल हो गए। रोज़ सोचता हूँ, आज निभा दूँगा। हिम्मत नहीं होती।'",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, looks into the fire, his chin trembles. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, looks into the fire, his chin trembles. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -818,7 +817,7 @@
     },
     {
      "narration": "वो दो हज़ार, जो हर महीने आते थे। अमन के दफ़्तर से नहीं। वो बिट्टू भेजता था। किराए का बेटा। जो शादियों में नाचकर तीन सौ रुपये कमाता है।",
-     "image_prompt": "Night at a wedding street procession, bright brass band lamps. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, a cheap shiny red jacket, a tired forced smile, sad eyes. No sign and no letters anywhere",
+     "image_prompt": "Night at a wedding street procession, bright brass band lamps. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, a cheap shiny red jacket, a tired forced smile, sad eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -891,7 +890,7 @@
     },
     {
      "narration": "मैंने दो थालियाँ लगाईं। वो दूसरी थाली को देखता रह गया। 'ये किसकी है, अम्मा?' मैंने कहा, 'मेरी। आज माँ भी साथ खाएगी।'",
-     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly two people sit face to face at a low table with two plates of food. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, smiles shyly. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, stares at the second plate. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly two people sit face to face at a low table with two plates of food. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, smiles shyly. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, stares at the second plate. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -901,7 +900,7 @@
     },
     {
      "narration": "उसकी आँखें भर आईं। मुझे समझ नहीं आया क्यों। उसने मेरी थाली देखी। फिर अपनी। फिर मुझे। और ऐसे हँसा... जैसे किसी ने उसकी फाँसी माफ़ कर दी हो।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, a relieved warm smile, tears in his eyes, his lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, a relieved warm smile, tears in his eyes, his lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -913,7 +912,7 @@
     },
     {
      "narration": "उसने पहला कौर लिया। आँखें बंद कर लीं। 'अम्मा, आज दाल... मीठी है।' मैंने सोचा, मज़ाक़ कर रहा है।",
-     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, eats with closed eyes, a tear on his cheek, happy. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, eats with closed eyes, a tear on his cheek, happy. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -922,7 +921,7 @@
     },
     {
      "narration": "मैंने देवेश का लाया लड्डू तोड़ा। आधा ख़ुद को, आधा उसको। उसने दोनों आधे ले लिए। 'भुक्खड़।' 'हाँ अम्मा। आपके हिस्से का भी मैं ही खाऊँगा। हमेशा।'",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds one half of a broken golden laddoo in each hand, smiles like a child. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds one half of a broken golden laddoo in each hand, smiles like a child. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -964,7 +963,7 @@
     },
     {
      "narration": "'भाई, आज भी मैं नहीं बोल पाया। अम्मा आज हँस रही थीं। अगर बता दिया... तो फिर कभी नहीं हँसेंगी।'",
-     "image_prompt": "Inside an old room with blue walls at night, one oil lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, looks up, guilty, one tear on his cheek. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, one oil lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, looks up, guilty, one tear on his cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -982,7 +981,7 @@
     },
     {
      "narration": "'पहले दिन से कड़वी थी। पहले कौर से। मैं समझ गया था, अम्मा को सब पता है। मैंने सोचा, चलो। उनका हक़ है। इसीलिए रोज़ दो कटोरी खाता था। उन्हें अच्छा लगता है ना, जब मैं ज़्यादा खाता हूँ।'",
-     "image_prompt": "Inside an old room with blue walls at night, one oil lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, a small brave smile, tears in his eyes, his lips closed. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, one oil lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, a small brave smile, tears in his eyes, his lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1000,7 +999,7 @@
     },
     {
      "narration": "कोई अपने क़ातिल से ऐसे प्यार नहीं करता। ऐसे प्यार... सिर्फ़ बेटे करते हैं।",
-     "image_prompt": "Inside an old kitchen at night, firelight, a memory. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands and smiles lovingly at us. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight, a memory. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds up an empty steel bowl with both hands and smiles lovingly at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1054,7 +1053,7 @@
     },
     {
      "narration": "वो सीढ़ियों पर आया। दीवार पकड़कर। चेहरा काग़ज़ जैसा सफ़ेद। पर मुस्कुरा रहा था। 'अम्मा... आज आपने मेरा नाम लिया।'",
-     "image_prompt": "Morning light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, his face white as paper, dark rings under his eyes, holds on to the wall and smiles weakly. No sign and no letters anywhere",
+     "image_prompt": "Morning light on old stone stairs. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, his face white as paper, dark rings under his eyes, holds on to the wall and smiles weakly. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1163,7 +1162,7 @@
     },
     {
      "narration": "मुझे सब याद आने लगा। मेरे हाथ से झपटा हुआ लड्डू। भरे हुए गाल। डरी हुई आँखें। दोनों आधे। 'आपके हिस्से का भी मैं ही खाऊँगा, अम्मा। हमेशा।'",
-     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds half a round golden laddoo in front of his mouth, tears in his frightened eyes. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds half a round golden laddoo in front of his mouth, tears in his frightened eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1325,7 +1324,7 @@
     },
     {
      "narration": "अस्पताल में बिट्टू ने चम्मच देखा, और मुँह फेर लिया। 'रहने दीजिए, अम्मा। चौबीस दिन हो गए। छह और। फिर आपका हिसाब बराबर।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, turns his face away on the pillow, a peaceful sad smile. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, turns his face away on the pillow, a peaceful sad smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1334,7 +1333,7 @@
     },
     {
      "narration": "मेरे हाथ से चम्मच गिर गया। 'तू जानता है, मैंने क्या किया।' 'हाँ।' 'तू जानता है, मैं कौन हूँ।' 'पहले दिन से, अम्मा। मैं इश्तिहार पढ़कर नहीं आया था। मैं पता पढ़कर आया था।'",
-     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, looks at us with love, a weak smile, his lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, looks at us with love, a weak smile, his lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1350,7 +1349,7 @@
     },
     {
      "narration": "उसने दवा पी ली। आँखें बंद कीं। और दो साल बाद, मेरे बेटे की आख़िरी रात... मेरे सामने खुलने लगी। 'अम्मा, अमन भैया को गाड़ी ने एक बार नहीं मारा था।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, eyes wide open, he sees something terrible again. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, eyes wide open, he sees something terrible again. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1431,7 +1430,7 @@
     },
     {
      "narration": "'मैंने उन्हें मारा नहीं, अम्मा। मैं उन्हें छोड़कर भागा था। वो ज़िंदा थे अभी। शायद ये... मारने से भी बुरा है।'",
-     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, looks down in shame, tears on both cheeks. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, looks down in shame, tears on both cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1576,7 +1575,7 @@
     },
     {
      "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up, grips an old woman's hand, desperate. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up, grips an old woman's hand, desperate. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1734,7 +1733,7 @@
     },
     {
      "narration": "पर ज़हर बयान नहीं सुनता। उस रात उसका बदन जल रहा था। तीसवीं रात। वैद जी ने कहा, 'आज सुबह तक रुक गया, तो रुक जाएगा।' मैं कटोरी लेकर बैठ गई। 'सुन। एक महीने का करार था ना? आज ख़त्म होता है।'",
-     "image_prompt": "Late night in a hospital room, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits beside the bed with a steel bowl in her lap. On the right Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sweat on his forehead, eyes closed. No sign and no letters anywhere",
+     "image_prompt": "Late night in a hospital room, one lamp. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits beside the bed with a steel bowl in her lap. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sweat on his forehead, eyes closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -1756,7 +1755,7 @@
     },
     {
      "narration": "चार बजे। पाँच बजे। खिड़की के बाहर गंगा नीली हुई। फिर सुनहरी। और उसकी उँगलियों ने मेरा पल्लू पकड़ लिया। 'अम्मा... भूख लगी है।'",
-     "image_prompt": "First golden light in a hospital room. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, opens his eyes and smiles weakly. No sign and no letters anywhere",
+     "image_prompt": "First golden light in a hospital room. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, opens his eyes and smiles weakly. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1805,7 +1804,7 @@
     },
     {
      "narration": "कल मुझसे ग़लती हो गई। आँखें अब पहले जैसी नहीं रहीं। दाल में नमक की जगह चीनी डाल दी। पूरी एक मुट्ठी। बिट्टू ने पहला कौर लिया। और बोला, 'वाह अम्मा! आज तो कमाल है!'",
-     "image_prompt": "Evening in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds a piece of roti, a big happy smile, his lips closed. No sign and no letters anywhere",
+     "image_prompt": "Evening in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds a piece of roti, a big happy smile, his lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1826,7 +1825,7 @@
     },
     {
      "narration": "वो एक साल से रोज़ मेरे खाने की तारीफ़ करता है। एक ऐसा लड़का, जिसे कोई स्वाद आता ही नहीं। मैंने आँसू पोंछे। वो बाहर से चिल्लाया, 'अम्मा! एक कटोरी और!'",
-     "image_prompt": "Inside an old kitchen in the evening, warm firelight. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a thin scar through his left eyebrow, mustard yellow sweater, holds up exactly one empty steel bowl toward us with both hands, a warm smile like a child. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen in the evening, warm firelight. Exactly one man, from the waist up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds up exactly one empty steel bowl toward us with both hands, a warm smile like a child. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
