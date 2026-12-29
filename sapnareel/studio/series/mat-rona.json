@@ -1257,7 +1257,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'घबराओ मत', इंस्पेक्टर ने चाबी जेब में रखी। 'उसे डॉक्टर साहब के यहाँ छोड़ दिया है। पूरे गाँव में... वही तो एक भले आदमी हैं।'",
@@ -1323,11 +1324,9 @@
     },
     {
      "narration": "वो बच्ची तीन बजे पैदा हुई। हवालात के फ़र्श पर। नीली। चुप। साँस नहीं ले रही थी। सुगना की आवाज़ टूट गई। 'भँवरी, कुछ बोलती क्यों नहीं ये?'",
-     "image_prompt": "Inside a police lock-up at night, a blanket on the floor, warm lantern light on her face. Exactly one woman and one newborn baby, large, facing us: Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and holds a tiny newborn baby wrapped in a khaki cloth in her arms, looks down at it in fear, dry eyes. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light from the left. Close-up from above: exactly one newborn baby wrapped up to the chin in a khaki cloth lies alone on a dark wool blanket on a stone floor, its eyes closed, its mouth closed, silent and still. No hands, no other person. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bhanwari"
-     ],
+     "refs": [],
      "mood": "dar"
     },
     {
@@ -1345,7 +1344,7 @@
     },
     {
      "narration": "मैं पत्थर हो गई। ये मैंने क्या कर दिया? एक सेकंड। दो सेकंड। और फिर... उसने ऐसी चीख़ मारी, कि बाहर सोया कुत्ता भाग गया। इंस्पेक्टर शेखावत हँस पड़ीं। रोते हुए।",
-     "image_prompt": "Inside a police lock-up at night, warm lantern light. Close-up of exactly one newborn baby wrapped in a khaki cloth, its face scrunched up, crying loudly with an open mouth. A woman's two hands with white bangles on both wrists hold it. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light from the left. Close-up from above: exactly one newborn baby wrapped up to the chin in a khaki cloth lies alone on a dark wool blanket on a stone floor, its face scrunched up, crying loudly with a wide open mouth. No hands, no other person. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "khushi",
@@ -1355,11 +1354,9 @@
     },
     {
      "narration": "उन्होंने मुझे ख़ुद जीप में घर छोड़ा। अँधेरा था। मैंने आँगन का दरवाज़ा खोला। और वहाँ कोई खड़ा था। भूरा स्वेटर। कंधे पर झोला। मास्टर जी। आख़िर... वो भी आ गए थे।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, fog, the courtyard of a mud house. Exactly one man stands in the middle, large, turns his head to us over his shoulder: Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, his clothes dusty. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, thick fog, the empty courtyard of a mud house. Exactly one man, large, seen from behind, his face is not visible: a thin man with grey hair, a white bandage around his head, beige sleeveless sweater over a white kurta, a brown cloth bag on his shoulder, stands still in the fog. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "master"
-     ],
+     "refs": [],
      "mood": "dar",
      "fx": [
       "fog"
