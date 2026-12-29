@@ -74,7 +74,7 @@
    "pitch": 1.22
   },
   "mishri": {
-   "look": "Mishri, 6, small Indian girl, short black hair with a white hairband, white party frock, one red shoe",
+   "look": "Mishri, 6, small Indian girl, short black hair with a white hairband, plain white party frock with short sleeves",
    "voice": "hf_beta",
    "voice_speed": 1.0,
    "pitch": 1.2
@@ -1095,7 +1095,7 @@
     },
     {
      "narration": "'पर मिश्री को सिर्फ़ एक खरोंच आई थी। होश आया, तो वो अस्पताल में हँस रही थी। मैं डॉक्टर हूँ, भँवरी। मैंने ख़ुद उसका दिल सुना था। सुबह तक... वो चली गई।'",
-     "image_prompt": "Inside a bright hospital room, white walls. Exactly two people, their faces clearly visible. On the left Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a stethoscope in his ears, holds its round end against the girl's chest and smiles with closed lips. On the right Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, sits on a white bed and laughs. No sign and no letters anywhere",
+     "image_prompt": "Inside a bright hospital room, white walls. Exactly two people, from the waist up, their faces clearly visible. On the left Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, a stethoscope around his neck, smiles at the girl. On the right Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, laughs. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant",
