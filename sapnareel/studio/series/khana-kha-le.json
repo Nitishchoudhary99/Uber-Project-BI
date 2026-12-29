@@ -572,7 +572,7 @@
     },
     {
      "narration": "अगली शाम मैंने दाल में एक नहीं... दो पुड़ियाँ डालीं। एक उस दिन की। और एक... मेरी भूल की।",
-     "image_prompt": "Inside an old kitchen at night, firelight from below. Close-up from above of exactly one brass pot full of yellow dal on a clay stove, white powder floats in the middle of the dal, exactly two small empty white papers lie beside the pot, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight from below. Close-up from above of exactly one brass pot full of yellow dal on a clay stove, white powder floats in the middle of the dal, a folded empty white paper lies beside the pot, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -620,7 +620,7 @@
     },
     {
      "narration": "खिचड़ी थी। मैं उसे देखती रही। मेरे मन में एक ही बात थी। इसे पता चल गया है। अब ये मुझे मार रहा है। उसने मेरी आँखें पढ़ लीं। चम्मच अपने मुँह में डाला। निगला। 'देखिए, ठीक है।'",
-     "image_prompt": "Inside an old bedroom at night, one lamp. Exactly one person, close-up: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lies in bed with her head on a white pillow and looks at us with suspicion, both hands under the blanket. No sign and no letters anywhere",
+     "image_prompt": "Inside an old bedroom at night, one lamp. Exactly one person, close-up: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lies in bed with her head on a white pillow and looks at us with suspicion, her hands on the blanket. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -650,9 +650,11 @@
     },
     {
      "narration": "मैंने मुँह दीवार की तरफ़ कर लिया। वो सारी रात मेरे पैर दबाता रहा। मैंने मन ही मन कहा, मत कर। मत कर ये। मैं तुझे मार रही हूँ, पगले।",
-     "image_prompt": "Inside an old bedroom late at night, one lamp. Close-up of hands only, no faces: a young man's two hands with mustard yellow sleeves gently hold an old woman's bare feet at the end of a bed, a cream blanket. No sign and no letters anywhere",
+     "image_prompt": "Late at night in an old bedroom, warm light of one lamp. Exactly one man, large: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits on the floor beside a bed with a cream blanket, awake, very tired, looks at us with sad loving eyes. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [],
+     "refs": [
+      "bittu"
+     ],
      "mood": "dukh"
     },
     {
@@ -694,7 +696,7 @@
     },
     {
      "narration": "'सॉरी भाई। आँखें बंद मत करना।' फिर एक धीमी सी फुसफुसाहट। अमन की। समझ नहीं आती, क्या कहा। दो साल में कभी नहीं आई। और फिर वो आवाज़ रोते हुए कहती है, 'हाँ भाई। बोल दूँगा।'",
-     "image_prompt": "Night, wet empty road, cold blue light. Close-up of two men's hands that hold each other tightly on the black asphalt, one white sleeve, one green checked sleeve, rain drops. No sign and no letters anywhere",
+     "image_prompt": "Night, wet empty road in the rain, cold blue light. Close-up of exactly one man's hand in a white shirt sleeve that lies open on the wet black asphalt, rain drops on the skin, far street lamps behind, nobody else in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -724,7 +726,7 @@
     },
     {
      "narration": "रात को मैंने रोटी बेलते हुए पूछा, 'बिट्टू, कभी किसी से कोई वादा किया है?' उसके हाथ से गिलास छूट गया।",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, rolls out a roti and watches him from the corner of her eye. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, frozen, a steel glass falls from his hand. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly two people. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, presses a roti flat with her hands and watches him. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, a glass of water in his hand, looks down, frozen. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",
@@ -734,7 +736,7 @@
     },
     {
      "narration": "वो बहुत देर चुप रहा। फिर बोला, 'किया था, अम्मा। एक आदमी से। दो साल हो गए। रोज़ सोचता हूँ, आज निभा दूँगा। हिम्मत नहीं होती।'",
-     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, looks into the fire, his chin trembles. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, looks at us, sad, close to tears. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
