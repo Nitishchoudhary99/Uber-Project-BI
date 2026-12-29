@@ -1076,7 +1076,7 @@
     },
     {
      "narration": "अस्पताल। सफ़ेद बत्तियाँ। लोग दौड़ रहे थे। मैं उसका पीला स्वेटर सीने से लगाए खड़ी थी। दो साल पहले भी मैं यहीं खड़ी थी। इसी दरवाज़े के बाहर।",
-     "image_prompt": "Cold white hospital corridor. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands alone in front of a closed white door and hugs a big folded mustard yellow sweater tightly in both arms, tears in her eyes. No sign and no letters anywhere",
+     "image_prompt": "Cold white hospital corridor. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands alone in front of a closed white door and hugs a big folded mustard yellow sweater in both arms, tears on her cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1142,7 +1142,7 @@
     },
     {
      "narration": "लड्डू। देवेश के लड्डू। जो हर सोमवार आते हैं। मेरे लिए। 'रोज़ एक खाना, मौसी।' और दो महीने से... मुझे चक्कर आते थे।",
-     "image_prompt": "Inside an old kitchen at night, one lamp above. Close-up of exactly one open round golden tin on a wooden table, exactly three bright yellow ball shaped laddoos left in it, deep dark shadows around it, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen. Exactly one open round golden tin stands on a wooden table, only three small golden yellow laddoos are left in it, soft round Indian sweets with a grainy crumbly surface, cold blue moonlight, a hard shadow, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
@@ -1158,7 +1158,7 @@
     },
     {
      "narration": "'कब बोला था?' 'उसी दिन, जब वो घड़ी वाले अंकल आए थे। मैंने पूछा, क्यों? भैया बोले... क्योंकि अम्मा को मीठा मना है। पर अम्मा मानेंगी नहीं। तो उनके हिस्से का मैं खा लूँगा।'",
-     "image_prompt": "Inside an old kitchen at night, lamp light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, listens, slowly understands something terrible, her eyes wide, her lips closed. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, lamp light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, listens, slowly understands something terrible. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1167,7 +1167,7 @@
     },
     {
      "narration": "मुझे सब याद आने लगा। मेरे हाथ से झपटा हुआ लड्डू। भरे हुए गाल। डरी हुई आँखें। दोनों आधे। 'आपके हिस्से का भी मैं ही खाऊँगा, अम्मा। हमेशा।'",
-     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds half a round golden laddoo in front of his mouth, tears in his frightened eyes. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds one small golden yellow laddoo between his fingers in front of his chin, a soft round Indian sweet ball with a grainy surface, tears in his frightened eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1188,7 +1188,7 @@
     },
     {
      "narration": "दाल में मेरा ज़हर। लड्डू में देवेश का। एक लड़का दोनों खा गया, और किसी से कुछ नहीं कहा। मैंने आँसू पोंछे। डिब्बा बंद किया। कल सोमवार था।",
-     "image_prompt": "Night in a dark kitchen, one candle. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, closes the lid of a round golden sweet box with both hands, dead calm, cold eyes. No sign and no letters anywhere",
+     "image_prompt": "Night in a dark kitchen, one candle. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds a closed round golden sweet box in both hands, looks down at it, dead calm. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1217,7 +1217,7 @@
     },
     {
      "narration": "'आप अकेली रह गईं फिर से। अब ज़िद छोड़ दीजिए, मौसी।' उसने काग़ज़ मेज़ पर रखे। घर के काग़ज़। 'बस एक दस्तख़त। फिर मैं आपको अपने पास ले जाऊँगा। माँ की तरह।'",
-     "image_prompt": "Day in an old room with blue walls. Close-up of exactly one man's hand with a gold watch and a white sleeve that puts exactly one black pen on a stack of empty white paper on a wooden table, nobody else in the picture. No sign and no letters anywhere",
+     "image_prompt": "Day in an old room with blue walls. Close-up from above of exactly one straight black pen that lies on a stack of empty white paper on a wooden table, exactly one man's hand with a gold watch and a white sleeve rests flat beside the paper, nobody else in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1225,7 +1225,7 @@
     },
     {
      "narration": "मैं सोच रही थी। वो घर के लिए मुझे मार रहा है। ठीक है। समझ में आता है। लालची है। पर बिट्टू इससे इतना डरता क्यों है? और उसे कैसे पता चला... लड्डू में क्या है?",
-     "image_prompt": "Day in an old room with blue walls. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at us over the rim of her glasses, thinking fast, a polite empty smile. No sign and no letters anywhere",
+     "image_prompt": "Day in an old room with blue walls. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, looks at us, thinking hard, a polite empty smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1234,7 +1234,7 @@
     },
     {
      "narration": "और तभी एक फ़ोन बजा। देवेश की जेब में। एक मीठी, धीमी... बाँसुरी।",
-     "image_prompt": "Day. Close-up of a man's chest, no face: grey Nehru jacket over a white kurta, a mobile phone glows white in the breast pocket, his hand with a gold watch reaches for it. No sign and no letters anywhere",
+     "image_prompt": "Day. Close-up of a man's chest, no face: grey Nehru jacket over a white kurta, a white mobile phone looks out of the breast pocket, his hand with a gold watch in front of the jacket. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1242,7 +1242,7 @@
     },
     {
      "narration": "वही धुन। दस हज़ार बार सुनी हुई। ब्रेक के बाद। मेरे बेटे की साँस के बीच। वो फ़ोन बिट्टू का नहीं था। कभी नहीं था।",
-     "image_prompt": "Inside an old room with blue walls, dim light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, frozen, her pupils wide, the blood leaves her face. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls, dim light. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, frozen with shock, wide open eyes behind the glasses, her mouth a little open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
