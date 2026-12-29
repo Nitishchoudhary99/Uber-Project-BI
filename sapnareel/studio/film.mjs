@@ -467,6 +467,9 @@ async function film(e, ep) {
   const last = e === series.episodes.length;
   const tail = ep.pause ?? TAIL; // an episode of its own length may have shorter pauses (a film is 240 s at most)
 
+  // A scene clip is kept only while it is newer than its picture, voice and motion clip: a redone picture must reach the film.
+  const fresh = (clip, ...from) => fs.existsSync(clip) && from.every((f) => fs.statSync(f).mtimeMs <= fs.statSync(clip).mtimeMs);
+
   // "Previously": the last scene of the episode before, with its own narration (series.recap).
   if (series.recap && e > 1) {
     const prev = series.episodes[e - 2].scenes;
@@ -474,7 +477,7 @@ async function film(e, ep) {
     const voice = secondsOf(wav(e - 1, p));
     const seconds = LEAD + voice + tail + XF;
     const out = path.join(dir, "r00.mp4");
-    if (!fs.existsSync(out)) sceneClip(pic(e - 1, p), seconds, "zoom-out", out, { fx: prev[p - 1].fx });
+    if (!fresh(out, wav(e - 1, p), pic(e - 1, p))) sceneClip(pic(e - 1, p), seconds, "zoom-out", out, { fx: prev[p - 1].fx });
     clips.push({ file: out, seconds });
     events.push(`Dialogue: 0,${assTime(0.2)},${assTime(seconds - XF)},Small,,0,0,0,,{\\fad(400,400)}पिछले एपिसोड में…`);
     voices.push({ file: wav(e - 1, p), start: LEAD });
@@ -495,8 +498,6 @@ async function film(e, ep) {
   scary.push([Math.max(0, t0 - 0.5), t0 + TITLE + 1]); // the series' theme under the title card
   at += TITLE;
 
-  // A scene clip is kept only while it is newer than its picture, voice and motion clip: a redone picture must reach the film.
-  const fresh = (clip, ...from) => fs.existsSync(clip) && from.every((f) => fs.statSync(f).mtimeMs <= fs.statSync(clip).mtimeMs);
   ep.scenes.forEach((sc, i) => {
     const s = i + 1;
     const voice = secondsOf(wav(e, s));
