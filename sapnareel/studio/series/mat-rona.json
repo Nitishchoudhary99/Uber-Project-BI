@@ -978,7 +978,8 @@
       "bhanwari"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "उस रात मैंने तीनों पर्चियाँ डिब्बे से निकालीं। जला देना चाहती थी। दीये की लौ पास लाई ही थी... कि पीछे से चिरमी बोली, 'माँ, ये तो मेरी लिखावट है।'",
@@ -1094,7 +1095,8 @@
      "refs": [
       "anant"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'पर मिश्री को सिर्फ़ एक खरोंच आई थी। होश आया, तो वो अस्पताल में हँस रही थी। मैं डॉक्टर हूँ, भँवरी। मैंने ख़ुद उसका दिल सुना था। सुबह तक... वो चली गई।'",
@@ -1108,7 +1110,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "और मुझे याद आ गया। वो सड़क। उलटी हुई गाड़ी। मैं एक मातम से लौट रही थी। एक बच्ची रेत पर बैठी थी। उसने मेरी उँगली पकड़ी थी। 'आंटी, मेरा एक जूता गिर गया।'",
@@ -1246,7 +1249,7 @@
     },
     {
      "narration": "लोहे का दरवाज़ा बंद हुआ। मैंने सलाख़ें पकड़ीं। 'मैडम, मेरी बेटी? मेरी बेटी किसके पास है?'",
-     "image_prompt": "Inside a police lock-up at night, one bright bulb lights her face. Thick vertical iron bars fill the whole picture from top to bottom. Close behind the bars exactly one person, very large, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, a tiny dark bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, holds one iron bar in each fist, her face between two bars, full of fear. No sign and no letters anywhere",
+     "image_prompt": "A small prison cell at night, a bare dark brick wall close behind her, one bulb lights her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, looks out through the wide gap between two vertical iron bars and holds one bar in each fist, afraid. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1297,7 +1300,8 @@
      "mood": "dukh",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रात के दो बजे थाने में कोई आया। 'मेरी बहन को बाहर निकालो!' सुगना। नौवाँ महीना। पाँच मील पैदल। जिसके मुँह पर मैंने दरवाज़ा बंद किया था।",
@@ -1305,7 +1309,8 @@
      "camera": "push-in",
      "refs": [
       "sugna"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "फिर उसका चेहरा बदल गया। उसने दीवार पकड़ी। 'भँवरी... बच्चा आ रहा है।' इंस्पेक्टर ने फ़ोन उठाया। अस्पताल तीन घंटे दूर था। उन्होंने मुझे देखा। और चाबी निकाली।",
