@@ -14,13 +14,13 @@
  "gemini_style": "Narrate in Hindi in the low, dry, intimate voice of a Rajasthani woman telling her own story at night, wry and restrained, with long pauses",
  "cast": {
   "bhanwari": {
-   "look": "Bhanwari, 36, Rajasthani woman, lean face, large kohl-lined dark eyes, small silver nose stud, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles",
+   "look": "Bhanwari, 36, Rajasthani woman, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles",
    "voice": "hf_alpha",
    "voice_speed": 0.92,
    "pitch": 0.96
   },
   "chirmi": {
-   "look": "Chirmi, 11, thin Rajasthani girl, big laughing eyes, a small gap between her front teeth, two braids with red ribbons, yellow kurti and long green skirt, necklace of small red beads",
+   "look": "Chirmi, 11, thin Rajasthani girl, big laughing eyes, a tiny bindi, a small gap between her front teeth, two braids with red ribbons, yellow kurti and long green skirt, necklace of small red beads",
    "voice": "hf_beta",
    "voice_speed": 1.04,
    "pitch": 1.18
@@ -86,7 +86,7 @@
    "pitch": 0.9
   },
   "chirmi_badi": {
-   "look": "Chirmi, 22, Rajasthani young woman, big laughing eyes, a small gap between her front teeth, one long braid, yellow kurta with a red scarf",
+   "look": "Chirmi, 22, Rajasthani young woman, big laughing eyes, a tiny bindi, a small gap between her front teeth, one long braid, yellow kurta with a red scarf",
    "voice": "hf_beta",
    "voice_speed": 1.04,
    "pitch": 1.06
@@ -1616,7 +1616,7 @@
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside an old jeep, dim brown storm light, nobody there. Close-up of exactly one plain black telephone receiver with a curly cord, it lies on the empty worn brown leather seat. Behind it the dusty side window, outside it only thick brown dust. No sign and no letters anywhere",
+     "image_prompt": "A dark city hospital office. Exactly one old doctor, seen from behind, grey hair, white coat, holds a plain black telephone receiver to his ear and looks at one glowing blue X-ray picture of a chest on the dark wall in front of him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1696,7 +1696,8 @@
      "mood": "dukh",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'मुझे पता है, तू रोकती है। पूरा गाँव जानता है। तेरा गला दुखता होगा ना, माँ?' मरती हुई मेरी बेटी... मेरे गले की फ़िक्र कर रही थी।",
@@ -1751,7 +1752,7 @@
     },
     {
      "narration": "कुछ दिखता नहीं था। रेत आँखों में काँच की तरह चुभ रही थी। फिर घंटी रुक गई। मैं घुटनों पर गिर पड़ी। और नीचे... कुछ चमका।",
-     "image_prompt": "Night in the empty open desert, sand blows over the ground. Close-up of a woman's two hands with white bangles and black sleeves pressed into the sand, between them one small wet spot shines in the moonlight. Hands only, no face, no houses, no lamps. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, cold moonlight, sand blows over the ground. Close-up of exactly one hand: a woman's hand with white bangles and a black sleeve lies flat on the sand, beside her fingers one small round wet spot shines like glass. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1761,13 +1762,14 @@
     },
     {
      "narration": "निशान। छोटे-छोटे। इस तूफ़ान में, जहाँ एक पल में सब मिट जाता है। एक जूते का... और एक नंगे पाँव का। वो मुझे कहीं ले जा रही थी।",
-     "image_prompt": "Night, cold moonlight, a dark sand dune. Low close-up from behind of the lower legs of exactly one small girl in a white frock who walks away from us over the sand: a red shoe on her left foot, her right foot is bare. Only her legs are in the picture, small wet footprints behind her, no houses, no lamps. No sign and no letters anywhere",
+     "image_prompt": "Night, cold moonlight, a dark sand path, far away the small lights of a village. Exactly one small girl in a white frock, seen from behind from the waist down, walks away from us over the sand: a red shoe on one foot, the other foot is bare, small footprints in the sand. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1778,7 +1780,7 @@
    "scenes": [
     {
      "narration": "निशान उसी सड़क पर रुके। वही गाड़ी। तीन साल से आधी रेत में दबी हुई। और उसके अंदर एक लालटेन जल रही थी। डॉक्टर अनंत वहीं बैठे थे। गोद में लाल जूता।",
-     "image_prompt": "Night in the empty open desert, no houses. An old rusty white car half buried in a sand dune, warm lantern light inside. Exactly one man sits in the car, seen from the waist up through the open car door: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, sad, holds one small red children's shoe in both hands. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert. An old rusty white car half buried in a sand dune, warm lantern light inside, its door is open. Exactly one man sits in the car: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, looks down sadly at one small red children's shoe in his hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1786,7 +1788,8 @@
      "mood": "dar",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैंने पत्थर उठाया। 'मार दो', वो बोले। 'पर फिर इलाज कौन बताएगा?' उन्होंने जेब से एक शीशी निकाली। 'ये रहा। बस एक काम कर दो, भँवरी। मेरे लिए रो दो।'",
