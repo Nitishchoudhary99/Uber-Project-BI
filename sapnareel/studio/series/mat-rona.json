@@ -1986,7 +1986,7 @@
     },
     {
      "narration": "सूरज की पहली किरण दरवाज़े से अंदर आई। ज़मीन पर। चारपाई पर। उसके गाल पर, जहाँ मेरा आँसू अब भी चमक रहा था। और एक आवाज़ आई। 'माँ... तू कितना गंदा हँसती है।'",
-     "image_prompt": "Inside a mud room, a golden morning sunbeam falls on her face. Exactly one girl, close-up: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on a rope cot under a patchwork quilt, her eyes open, smiles gently at us, one shining tear drop on her cheek. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, a golden morning sunbeam falls on her face. Exactly one girl, close-up: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on a rope cot on a patchwork quilt, her eyes open, smiles at us, one shining tear drop on her cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -2038,7 +2038,7 @@
     },
     {
      "narration": "एक चीज़ मैंने कभी नहीं की थी। मैं कानू के लिए कभी खुलकर नहीं रोई। न उस चौदह साल की लड़की के लिए, जो डोली में अकेली थी। कल रात मैंने उसका स्वेटर निकाला। और पहली बार... मैं अपने लिए रोई।",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Exactly one person, from the waist up, facing us: Bhanwari, 47, lean face with fine wrinkles, a few grey strands in her black hair, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, holds one small blue child's sweater to her chest with both hands, sad wet eyes, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Exactly one person, from the waist up, facing us: Bhanwari, 47, lean face with fine wrinkles, a few grey strands in her black hair, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, holds one small blue child's sweater to her chest with both hands, very sad, one tear on her cheek, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari_badi"
@@ -2074,7 +2074,7 @@
     },
     {
      "narration": "उसने दूध में उँगली डुबोई। और मेरी हथेली पर एक चाँद बना दिया। 'माँ, अब अँधेरा नहीं होगा।' मैंने आँखें बंद कर लीं। मैं तैयार थी।",
-     "image_prompt": "Night, warm light of a small oil lamp. Close-up of exactly two hands: a small child's finger wet with milk paints a simple white ring on a woman's open palm with white bangles. No sign and no letters anywhere",
+     "image_prompt": "Night, warm light of a small oil lamp, dark background. Close-up of exactly one hand: the open palm of a woman with white bangles, a simple white ring is painted with milk in the middle of her palm. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "pyaar",
@@ -2084,7 +2084,7 @@
     },
     {
      "narration": "तभी किसी ने मेरा कंधा हिलाया। चिरमी। डॉक्टर चिरमी। रात की बस से आई थी। हाथ में वही पुरानी कॉपी। 'माँ, नंबर एक सौ एक।' हम दोनों इतना हँसे, इतना हँसे... कि उसका एक आँसू मेरे हाथ पर गिर गया।",
-     "image_prompt": "First golden sunlight in front of the door of a mud house. Exactly one young woman, from the waist up, facing us: Chirmi, 22, one long braid, small gap between her front teeth, yellow kurta, red scarf, smiles warmly and holds exactly one old closed red notebook in both hands. No sign and no letters anywhere",
+     "image_prompt": "First golden sunlight in front of the door of a mud house. Exactly one young woman, from the waist up, facing us: Chirmi, 22, one long braid, a tiny bindi, small gap between her front teeth, yellow kurta, red scarf, smiles warmly and holds exactly one old closed red notebook in both hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi_badi"
@@ -2097,7 +2097,7 @@
     },
     {
      "narration": "सूरज निकल आया। और मैं ज़िंदा थी। मैंने अपने हाथ पर उसका आँसू देखा। फिर उसकी आँखें। और मैं समझ गई... कि मैंने अपनी बेटी को विरासत में क्या दिया है।",
-     "image_prompt": "Golden sunrise light on her face. Exactly one person, close-up, facing us: Chirmi, 22, one long braid, small gap between her front teeth, yellow kurta, red scarf, smiles with wet shining eyes, one tear on her cheek. No sign and no letters anywhere",
+     "image_prompt": "Golden sunrise light on her face. Exactly one person, close-up, facing us: Chirmi, 22, one long braid, a tiny bindi, small gap between her front teeth, yellow kurta, red scarf, smiles softly, one tear on her cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi_badi"
