@@ -972,11 +972,10 @@
    "scenes": [
     {
      "narration": "'भँवरी? दवा।' डॉक्टर अनंत मेरे ठीक पीछे खड़े थे। मैंने शीशी ली। हाथ काँप रहे थे। उन्होंने पूछा, 'कोई नया लिफ़ाफ़ा आया?' मैंने कहा, 'नहीं।' और भागी।",
-     "image_prompt": "Inside a small village clinic in daylight, a white wall, shelves with medicine bottles. Exactly two people, from the waist up. On the left in front Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, frightened, looks at us. On the right behind her Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, holds a small brown medicine bottle and smiles. No sign and no letters anywhere",
+     "image_prompt": "Inside a bright room with an empty plain white wall, hard sunlight from the front. Exactly one person, from the waist up, facing us: Bhanwari, 36, black odhni with a thin red border over her head, black blouse, holds one small brown glass medicine bottle in both hands in front of her, frightened. On the white wall behind her falls the big dark shadow of a man. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "bhanwari",
-      "anant"
+      "bhanwari"
      ],
      "mood": "dar",
      "light": "day"
