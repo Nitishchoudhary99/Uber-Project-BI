@@ -1616,7 +1616,7 @@
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside an old jeep, dim brown storm light, nobody there. Close-up of exactly one plain black telephone receiver that hangs down on its curly cord in front of the old dashboard. Outside the dusty windshield only thick swirling brown dust. No sign and no letters anywhere",
+     "image_prompt": "Inside an old jeep, dim brown storm light, nobody there. Close-up of exactly one plain black telephone receiver with a curly cord, it lies on the empty worn brown leather seat. Behind it the dusty side window, outside it only thick brown dust. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1690,7 +1690,7 @@
    "scenes": [
     {
      "narration": "मेरे पास जवाब नहीं था। मेरे गले में पूरा रेगिस्तान अटका था। मैंने कहा, 'क्योंकि तू ठीक हो जाएगी।' वो हँसी। 'माँ, तुझे झूठ बोलना भी नहीं आता।'",
-     "image_prompt": "A dark mud room at night, warm golden light on her face. Exactly one girl, close-up, facing us: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies with her head on a plain white pillow, a brown wool blanket up to her shoulders, tired face, looks straight at us and smiles faintly, her lips closed. Nobody else, no lamp. No sign and no letters anywhere",
+     "image_prompt": "A dark mud room at night, one oil lamp behind her. Exactly one girl, close-up, facing us: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on a white pillow under a brown wool blanket, tired face, looks straight at us, the hint of a smile, her lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -1720,7 +1720,7 @@
     },
     {
      "narration": "अगर गिरा, तो बेटी गई। मैंने सिर पीछे किया, और भागी। दरवाज़ा खोला। तूफ़ान में। हवा ने वो आँसू मेरी आँख से छीन लिया। ज़मीन पर गिरने से पहले... रेत बन गया।",
-     "image_prompt": "Night, a raging sandstorm: the air is thick with flying brown sand, no sky, nothing visible behind it. Exactly one woman, seen from behind, black odhni with a thin red border over her head, long black skirt, stands in the wide open door of a mud house and faces the wall of flying sand, her odhni flies in the wind, sand blows into the house. No sign and no letters anywhere",
+     "image_prompt": "Night, a sandstorm outside. Exactly one woman, seen from behind, black odhni with a thin red border over her head, long black skirt, stands in the wide open door of a mud house and faces the huge cloud of flying brown sand outside, the wind blows her odhni to the side. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1730,7 +1730,7 @@
     },
     {
      "narration": "मैं चीख़ी। बिना आँसू के। कोई माँ ऐसे नहीं चीख़ती। और तभी, उस शोर के अंदर, बहुत दूर... एक घंटी बजी। टन। टन। मैं उस घंटी को पहचानती थी। बादल।",
-     "image_prompt": "Night in the empty open desert, a raging sandstorm, thick flying brown dust everywhere, pale moonlight through it, no houses, no lamps. On top of a high sand dune, half hidden by the flying sand, stands the dark silhouette of exactly one big camel with a bell around its neck, looking at us. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, pale moon, clouds of flying brown sand. On top of a high sand dune stands the dark silhouette of exactly one big camel with a bell that hangs from its neck. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1751,7 +1751,7 @@
     },
     {
      "narration": "कुछ दिखता नहीं था। रेत आँखों में काँच की तरह चुभ रही थी। फिर घंटी रुक गई। मैं घुटनों पर गिर पड़ी। और नीचे... कुछ चमका।",
-     "image_prompt": "Night in the empty open desert, a raging sandstorm, thick flying brown sand, no houses, no lamps, no belt. Exactly one woman, large, seen from the side, on her knees in the sand, bent forward, both hands on the ground, a long black odhni with a thin red border covers her head and flies in the wind, black blouse, long black skirt. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, sand blows over the ground. Close-up of a woman's two hands with white bangles and black sleeves pressed into the sand, between them one small wet spot shines in the moonlight. Hands only, no face, no houses, no lamps. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1761,7 +1761,7 @@
     },
     {
      "narration": "निशान। छोटे-छोटे। इस तूफ़ान में, जहाँ एक पल में सब मिट जाता है। एक जूते का... और एक नंगे पाँव का। वो मुझे कहीं ले जा रही थी।",
-     "image_prompt": "Night, cold moonlight. Close-up from straight above on smooth dark sand: exactly two small footprints of a child side by side, on the left the print of a bare foot with five little toes, on the right the smooth flat print of the sole of a small shoe. Only sand, no people, no houses, no lamps. No sign and no letters anywhere",
+     "image_prompt": "Night, cold moonlight, a dark sand dune. Low close-up from behind of the lower legs of exactly one small girl in a white frock who walks away from us over the sand: a red shoe on her left foot, her right foot is bare. Only her legs are in the picture, small wet footprints behind her, no houses, no lamps. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
