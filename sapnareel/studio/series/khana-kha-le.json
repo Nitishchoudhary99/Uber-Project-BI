@@ -1735,7 +1735,7 @@
     },
     {
      "narration": "मैंने अपने दोनों हाथ इंस्पेक्टर के आगे कर दिए। 'मुझे भी ले चलो। चौदह रातें मैंने भी यही किया है।' उन्होंने बिट्टू से पूछा। वो बोला, 'कैसा ज़हर? अम्मा तो बस... दाल में नमक ज़्यादा डालती हैं।'",
-     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one person, close-up of the face and shoulders, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, calm and ready, her chin raised, wet eyes, one tear. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, warm lamp light. Exactly one person, close-up of the face and shoulders, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, calm and ready, her chin raised, wet eyes, tears on her cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1805,7 +1805,7 @@
     },
     {
      "narration": "देवेश जेल में है। सुना है, वो खाना नहीं खाता। हर थाली को बहुत देर तक सूँघता है। और मुनिया की बिल्ली मोटी हो गई है।",
-     "image_prompt": "Cold grey light in a prison cell. Exactly one man, large: Devesh, 38, messy black hair, unkempt black beard, tired face, plain loose white cotton prison shirt and white trousers, bare wrists, sits on the floor and stares with fear at a steel plate of yellow dal, white rice and roti in front of him. No sign and no letters anywhere",
+     "image_prompt": "Cold grey light in a prison cell. Exactly one man, large: Devesh, 38, messy black hair, unkempt black beard, tired face, plain loose white cotton prison shirt and white trousers, bare wrists, sits on the floor and looks down unhappily at a steel plate of yellow dal, white rice and roti in front of him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1851,7 +1851,7 @@
     },
     {
      "narration": "आपकी माँ ने भी आज पूछा होगा ना... खाना खाया? उन्हें फ़ोन कर लीजिए। कह दीजिए... खाना गरम रखें। मैं आ रहा हूँ।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, soft firelight. Exactly one person alone in the room, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a full steel plate with white rice, yellow dal and one roti toward us with both hands and smiles with endless love. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, soft firelight. Exactly one person alone in the room, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds out a full steel plate with white rice and yellow dal toward us with both hands and smiles with endless love. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
