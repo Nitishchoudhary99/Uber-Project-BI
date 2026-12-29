@@ -1973,7 +1973,7 @@
     },
     {
      "narration": "मैंने उनका हाथ रोका। और उसकी शक्ल देखी। मुँह खुला हुआ। दाँतों के बीच वो जगह। नाक सिकुड़ी हुई। मेरी बेटी मौत के मुँह में भी... बिल्कुल बंदर लग रही थी। और मैं फिर हँस पड़ी।",
-     "image_prompt": "Inside a mud room, warm golden morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, a soft loving smile, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, warm golden morning light on her face. Exactly one person, from the waist up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, a soft loving smile, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1986,7 +1986,7 @@
     },
     {
      "narration": "सूरज की पहली किरण दरवाज़े से अंदर आई। ज़मीन पर। चारपाई पर। उसके गाल पर, जहाँ मेरा आँसू अब भी चमक रहा था। और एक आवाज़ आई। 'माँ... तू कितना गंदा हँसती है।'",
-     "image_prompt": "Inside a mud room, a golden morning sunbeam on her face. Exactly one girl, close-up of her face and shoulders, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front, yellow kurti, necklace of small red beads, smiles at us, one big shining tear drop on her cheek. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, a golden morning sunbeam on her face. Exactly one girl, close-up of her face and shoulders, facing us: Chirmi, 11, two long black braids tied with red ribbons hang down in front, yellow kurti, necklace of small red beads, smiles at us, a small tear runs down her cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -2022,7 +2022,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "सुगना की बेटी का नाम भँवरी है। कुँवर रात को दस ताले लगाकर सोते हैं, कि कहीं कोई उनके लिए रो न दे। और बुआ-सा ज़िंदा हैं। चौखट पर बैठी हैं। इस इंतज़ार में... कि कोई उनके लिए रोए।",
@@ -2047,7 +2048,8 @@
      "mood": "dukh",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मुझे पता था, इसका मतलब क्या है। सुबह तक। बस सुबह तक। मैंने दीया जलाया, दूध का कटोरा रखा, और चौखट पर बैठ गई। मुझे डर नहीं लग रहा था। चार बजे... कोई आया।",
