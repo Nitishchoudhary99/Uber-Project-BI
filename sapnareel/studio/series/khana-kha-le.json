@@ -376,7 +376,7 @@
     },
     {
      "narration": "वो ऊपर आया तो पसीने में भीगा था। 'कौन था?' 'कोई नहीं, अम्मा। रास्ता पूछ रहा था।' पहला झूठ जो मैंने पकड़ा। मैंने दाल में पुड़िया डाली। और चम्मच दो बार घुमाया।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight from below. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, lets white powder fall from a small folded paper into a pot, her face hard. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight from below. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, holds one small folded white paper over a brass pot of yellow dal, a little white powder falls from it, her eyes down, her face hard. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -388,7 +388,7 @@
     },
     {
      "narration": "उसने खाया। हमेशा की तरह, दो कटोरी। फिर मैंने मीठे के लिए डिब्बा खोला। अपना वाला लड्डू उठाया ही था... कि उसने मेरे हाथ से झपट लिया। और पूरा मुँह में ठूँस लिया।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, both cheeks full of food, wide open eyes, a half eaten golden laddoo in his hand. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, eyes wide open, holds one round ball shaped golden laddoo with one bite missing right in front of his mouth. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -396,7 +396,7 @@
     },
     {
      "narration": "'भुक्खड़ कहीं का!' मैं चिल्लाई। मुनिया हँस-हँसकर लोट गई। बिट्टू भी हँसा। मुँह भरा हुआ। पर उसकी आँखें... नहीं हँस रही थीं।",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, his eyes wet and afraid, a small forced smile, his lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, drops of sweat on his face, afraid eyes, a small forced smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -419,7 +419,7 @@
    "scenes": [
     {
      "narration": "मेरी रसोई में एक थाली है, जो दो साल से ढकी रखी है। मैंने उसे कभी धोया नहीं। उसे कोई नहीं छूता। वो... उस रात की थाली है।",
-     "image_prompt": "Dim light in an old kitchen in Banaras. On a high wooden shelf stands exactly one steel plate covered with another plate, thick dust on it, one thin beam of light falls on it. No sign and no letters anywhere",
+     "image_prompt": "Dim light in an old kitchen in Banaras. On a high wooden shelf stands exactly one round steel plate, completely covered with an old white cotton cloth, thick dust and a cobweb on it, one thin beam of light falls on it. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
