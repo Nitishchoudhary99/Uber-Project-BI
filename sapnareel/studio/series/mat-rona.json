@@ -1399,7 +1399,8 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'उस रात तुम बस के पीछे दौड़ रही थीं, नंगे पाँव। मुझे लगा, मैं कुछ भूल गया हूँ। अगले मोड़ पर उतर गया। पैदल लौट रहा था... कि पीछे आसमान लाल हो गया।'",
@@ -1660,7 +1661,7 @@
     },
     {
      "narration": "इस बार सच में यही लिखा था। वो चाहता था, कि मैं उसी तरह बैठूँ, जैसे वो बैठा था। अपनी बेटी का हाथ पकड़कर। सुबह का इंतज़ार करते हुए।",
-     "image_prompt": "A cold blue hospital room at night. Close-up of exactly two hands on a white hospital sheet: the big hand of a man with a white coat sleeve gently holds the small hand of a little girl. Hands only, no faces, a dark window behind. No sign and no letters anywhere",
+     "image_prompt": "A cold blue hospital room before dawn, nobody there. Exactly one empty hospital bed with a flat white sheet, one empty wooden chair stands close beside it, one small red children's shoe lies on the white sheet, the first grey light in the window. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh"
@@ -1687,7 +1688,7 @@
    "scenes": [
     {
      "narration": "मेरे पास जवाब नहीं था। मेरे गले में पूरा रेगिस्तान अटका था। मैंने कहा, 'क्योंकि तू ठीक हो जाएगी।' वो हँसी। 'माँ, तुझे झूठ बोलना भी नहीं आता।'",
-     "image_prompt": "A dark mud room at night, warm golden light from the side on her face. Exactly one girl, close-up from above: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on her back, her head on a pillow, a patchwork quilt up to her chest, tired, a faint gentle smile with closed lips, looks up at us. Nobody else, no lamp. No sign and no letters anywhere",
+     "image_prompt": "A dark mud room at night, warm golden light from the side on her face. Exactly one girl, close-up from above: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies on her back, her head on a plain white pillow without any pattern, a brown wool blanket up to her chest, tired, a faint gentle smile with closed lips, looks up at us. Nobody else, no lamp. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
@@ -1699,23 +1700,24 @@
     },
     {
      "narration": "'मुझे पता है, तू रोकती है। पूरा गाँव जानता है। तेरा गला दुखता होगा ना, माँ?' मरती हुई मेरी बेटी... मेरे गले की फ़िक्र कर रही थी।",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light on her face. Exactly one woman, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, sad dry eyes, her mouth closed. The small hand of a child reaches up from below and touches her throat. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm oil lamp light on her face. Exactly one woman, from the waist up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, white bangles, sad dry eyes, her mouth closed, one hand near her throat. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मैंने मिर्च चबाई। नाख़ून हथेली में गाड़ दिए। हज़ार से उलटी गिनती की। पर आँख तो माँ की थी। वो भर आई। एक आँसू... पलक के किनारे पर आकर खड़ा हो गया।",
-     "image_prompt": "Night, warm lamp light. Extreme close-up of exactly one eye and cheek of an Indian woman, black kohl around the eye, one single clear tear stands on her lower eyelid, the small lamp flame reflects in the eye. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lamp light. Extreme close-up of exactly one eye of an Indian woman, wide open, black kohl, the eye is filled with water that shines along the lower eyelid, her cheek is completely dry, a small flame reflects in the eye, dark background. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
     },
     {
      "narration": "अगर गिरा, तो बेटी गई। मैंने सिर पीछे किया, और भागी। दरवाज़ा खोला। तूफ़ान में। हवा ने वो आँसू मेरी आँख से छीन लिया। ज़मीन पर गिरने से पहले... रेत बन गया।",
-     "image_prompt": "Night, a raging sandstorm. Exactly one woman, seen from behind, black odhni with a thin red border over her head, long black skirt, stands in the wide open door of a mud house and faces the storm, the wind tears at her odhni, brown sand flies into the house. No sign and no letters anywhere",
+     "image_prompt": "Night, a raging sandstorm: the air is thick with flying brown sand, no sky, nothing visible behind it. Exactly one woman, seen from behind, black odhni with a thin red border over her head, long black skirt, stands in the wide open door of a mud house and faces the wall of flying sand, her odhni flies in the wind, sand blows into the house. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1725,7 +1727,7 @@
     },
     {
      "narration": "मैं चीख़ी। बिना आँसू के। कोई माँ ऐसे नहीं चीख़ती। और तभी, उस शोर के अंदर, बहुत दूर... एक घंटी बजी। टन। टन। मैं उस घंटी को पहचानती थी। बादल।",
-     "image_prompt": "Night, a raging sandstorm in the desert, pale moonlight through the dust. Far away on a dune stands the dark silhouette of exactly one big camel with a bell around its neck, looking at us. No sign and no letters anywhere",
+     "image_prompt": "Night, a raging sandstorm in the desert, thick flying brown dust, pale moonlight through it. Far away on a dune stands the dark silhouette of exactly one big camel with a bell around its neck, looking at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
