@@ -1394,13 +1394,14 @@
     },
     {
      "narration": "'भँवरी बहन', वो बोले, 'पानी मिलेगा? बहुत दूर से आ रहा हूँ।' भूत पानी नहीं माँगते। मैंने उनका हाथ पकड़ा। गरम था। वो ज़िंदा थे।",
-     "image_prompt": "Seen straight from above at dawn, sandy ground below. Close-up of exactly one steel cup full of water, an old man's two dusty brown hands hold it. No sign and no letters anywhere",
+     "image_prompt": "Just before dawn, a sandy courtyard with small oil lamps. Close-up from above of exactly one steel cup full of water, an old man's two brown hands hold it. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'उस रात तुम बस के पीछे दौड़ रही थीं, नंगे पाँव। मुझे लगा, मैं कुछ भूल गया हूँ। अगले मोड़ पर उतर गया। पैदल लौट रहा था... कि पीछे आसमान लाल हो गया।'",
