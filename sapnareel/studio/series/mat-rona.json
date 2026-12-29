@@ -1614,11 +1614,9 @@
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside a jeep, close-up through the open side window, brown storm light. Exactly one person, close-up, facing us: Inspector Shekhawat, 40, policewoman, sharp calm eyes, black hair in a tight bun, khaki police uniform, holds a black phone to her ear, shocked. No sign and no letters anywhere",
+     "image_prompt": "Inside an old jeep, brown storm light. Close-up of exactly one hand, no face: a woman's hand with a khaki uniform sleeve grips a plain black telephone receiver with a curly cord. Behind it, out of the dusty windshield, a wall of brown sand. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "shekhawat"
-     ],
+     "refs": [],
      "mood": "dar",
      "fx": [
       "dust"
