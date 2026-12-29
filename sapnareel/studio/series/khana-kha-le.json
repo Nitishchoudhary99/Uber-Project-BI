@@ -1560,7 +1560,7 @@
    "scenes": [
     {
      "narration": "थाने में नई इंस्पेक्टर आई थीं। नंदिनी। उन्होंने पूरी रिकॉर्डिंग सुनी। आँखें पोंछीं। फिर सच बोला। 'अम्मा, धुन सबूत नहीं होती। और गवाह... एक किराए का बेटा? अदालत हँसेगी।'",
-     "image_prompt": "Evening in a police office, one desk lamp. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, takes a small black mobile phone from her ear, moved, shakes her head sadly. No sign and no letters anywhere",
+     "image_prompt": "Evening in a police office, one desk lamp. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, sits at her desk with folded hands, exactly one small black mobile phone lies on the desk in front of her, wet eyes, a sad honest look. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "nandini"
@@ -1586,7 +1586,7 @@
     },
     {
      "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up, reaches out one hand toward us, desperate. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up and leans toward us, both hands on the blanket, desperate and afraid. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1617,7 +1617,7 @@
     },
     {
      "narration": "मैंने सब लड्डू कूट दिए। घी डाला। गुड़ डाला। भून दिया। चूरमा बन गया। इतनी अच्छी ख़ुशबू थी, कि मेरे अपने मुँह में पानी आ गया।",
-     "image_prompt": "Night in an old kitchen, warm firelight. Close-up of exactly one black stone mortar full of golden sweet crumbs, exactly two whole round golden laddoos beside it on the wooden table, a little steam, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen, warm firelight. Close-up of exactly one black stone mortar full of golden sweet crumbs, golden crumbs scattered around it on the wooden table, a little steam, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1627,7 +1627,7 @@
     },
     {
      "narration": "शाम को आठ बजे मैंने तीन थालियाँ लगाईं। एक देवेश की। एक मेरी। और एक... अमन की। फिर दरवाज़े पर दस्तक हुई। 'मौसी? बहुत भूख लगी है।'",
-     "image_prompt": "Night, warm candle light in an old room with blue walls. A low table seen from above with exactly three steel plates of yellow dal, white rice and roti on it, three empty places, a dark closed door behind. No sign and no letters anywhere",
+     "image_prompt": "Night, warm candle light in an old room with blue walls. A low wooden table seen from above with exactly three identical steel plates on it, every plate has a heap of white rice with yellow dal next to it, exactly one candle in the middle, a dark closed door behind, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
