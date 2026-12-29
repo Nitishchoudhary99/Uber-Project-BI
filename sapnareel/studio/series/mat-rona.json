@@ -1482,11 +1482,9 @@
    "scenes": [
     {
      "narration": "बुआ-सा अपने आँगन में बैठी थीं। जैसे मेरा ही इंतज़ार कर रही हों। मैंने पूछा, 'कानू को किसने मारा?' उन्होंने आँखें बंद कर लीं। 'बैठ, छोरी। ये खड़े-खड़े सुनने वाली बात नहीं है।'",
-     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, large, facing us: Bua-sa, 68, old woman, deeply wrinkled face, sharp clever eyes, white hair, plain black odhni over her head, black blouse, heavy silver bangles on both wrists, sits on a low stool, her hands in her lap, looks straight at us. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light in an old empty mud courtyard. Exactly one old woman, large, seen from behind, plain black odhni over her head, sits still on a low wooden stool, opposite her stands exactly one empty wooden stool, behind it the open wooden door of the courtyard. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bua"
-     ],
+     "refs": [],
      "mood": "dar",
      "fx": [
       "dust"
@@ -1540,11 +1538,9 @@
     },
     {
      "narration": "'जिसका अपना बच्चा जाता है, उसकी आँख कभी नहीं सूखती। मेरे भी तीन गए थे। किसी ने मुझे भी ऐसे ही रुदाली बनाया था, छोरी।'",
-     "image_prompt": "Harsh noon light in an old mud courtyard. Exactly one woman, close-up, facing us: Bua-sa, 68, old woman, deeply wrinkled face, white hair, black odhni over her head, black blouse, one hand with heavy silver bangles lies on her chest, she cries, big clear tears run down both her wet cheeks. No sign and no letters anywhere",
+     "image_prompt": "Harsh noon light. Close-up of hands only, no face: an old woman's two very wrinkled open palms, heavy silver bangles on both wrists, black sleeves, on her palms lie exactly three tiny old silver baby anklets. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bua"
-     ],
+     "refs": [],
      "mood": "dukh",
      "light": "day"
     },
@@ -1594,7 +1590,7 @@
    "scenes": [
     {
      "narration": "इंस्पेक्टर शेखावत जीप ऐसे चला रही थीं, जैसे सड़क उनकी दुश्मन हो। चिरमी का सिर मेरी गोद में था। उसका दिल धड़कता... फिर रुकता... जैसे सोच रहा हो, कि धड़कूँ या नहीं।",
-     "image_prompt": "Late afternoon, low orange sun. Exactly one old green police jeep races at high speed toward us along an empty desert road, a huge cloud of yellow dust behind it, seen from low down at the edge of the road. No people on the road. No sign and no letters anywhere",
+     "image_prompt": "Late afternoon, low orange sun over a wide empty desert with sand dunes. Exactly one old plain green jeep, seen from the side, races at high speed from left to right along a sandy road, a long cloud of yellow dust behind it. No houses, no people on the road. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
