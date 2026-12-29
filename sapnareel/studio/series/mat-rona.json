@@ -1731,14 +1731,13 @@
     },
     {
      "narration": "मैं चीख़ी। बिना आँसू के। कोई माँ ऐसे नहीं चीख़ती। और तभी, उस शोर के अंदर, बहुत दूर... एक घंटी बजी। टन। टन। मैं उस घंटी को पहचानती थी। बादल।",
-     "image_prompt": "Night in the empty open desert, pale moon, clouds of flying brown sand. On top of a high sand dune stands the dark silhouette of exactly one big camel with a bell that hangs from its neck. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, clean dark sky, one big bright full moon low behind. In front of the moon, on top of a high sand dune, stands the sharp black silhouette of exactly one big camel, a bell hangs from its neck. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
      "fx": [
       "dust"
-     ],
-     "qc_ok": true
+     ]
     },
     {
      "narration": "मास्टर जी चिल्लाए, 'भँवरी, मर जाओगी!' मैंने चिरमी का हाथ उनके हाथ में रखा। 'इसे सोने मत देना। चुटकुले सुनाते रहना।' और मैं घंटी के पीछे चल दी।",
@@ -1848,10 +1847,11 @@
     },
     {
      "narration": "पर वो ग़लत तरफ़ देख रहे थे। दाईं तरफ़। ख़ाली रेत की तरफ़। और मिश्री उनके पीछे खड़ी, अपना नंगा पैर आगे किए... इंतज़ार कर रही थी। और मेरी आँख से एक आँसू गिर गया।",
-     "image_prompt": "Night, warm lantern light. Extreme close-up of exactly one eye and cheek of an Indian woman, black kohl around the eye, one single clear tear has just fallen from the eye and runs down her cheek, dark background. No sign and no letters anywhere",
+     "image_prompt": "Night, warm lantern light. Extreme close-up of exactly one eye and cheek of an Indian woman, thick black kohl around the eye, clear tears run from the eye down her cheek, night and lanterns behind her. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "उन्होंने उस आँसू को देखा। और मुस्कुराए। पहली बार, एक पिता की तरह। शीशी मेरी हथेली पर रख दी। 'जीभ के नीचे। फिर उसका दिल सुबह तक चल गया, तो बच जाएगी। जाओ। और भँवरी... मत रोना।'",
@@ -1861,7 +1861,8 @@
      "mood": "dukh",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1909,11 +1910,9 @@
     },
     {
      "narration": "बापू आगे आए। उन्होंने कोने की तरफ़ इशारा किया। वहाँ मास्टर जी सोए थे, दीवार से टिककर। सूखा चेहरा। ज़िंदा। मैं उनके लिए रोई थी... तो ये बचे कैसे?",
-     "image_prompt": "Inside a dark mud room at night, cold moonlight on his face. Exactly one man, from the waist up, facing us: Bapu, 55, thin, white turban, white moustache, white kurta, his face is wet with water drops, kind eyes, points to the right with one finger. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, cold blue moonlight. Close-up of exactly one hand: the wrinkled hand of an old man with a wet white sleeve, water drips from his fingers, one finger points to the right. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bapu"
-     ],
+     "refs": [],
      "mood": "dar"
     },
     {
