@@ -465,13 +465,14 @@ async function film(e, ep) {
 
   const [seriesName, epName] = ep.title.includes(" — ") ? ep.title.split(" — ") : [series.series, ep.title];
   const last = e === series.episodes.length;
+  const tail = ep.pause ?? TAIL; // an episode of its own length may have shorter pauses (a film is 240 s at most)
 
   // "Previously": the last scene of the episode before, with its own narration (series.recap).
   if (series.recap && e > 1) {
     const prev = series.episodes[e - 2].scenes;
     const p = prev.length;
     const voice = secondsOf(wav(e - 1, p));
-    const seconds = LEAD + voice + TAIL + XF;
+    const seconds = LEAD + voice + tail + XF;
     const out = path.join(dir, "r00.mp4");
     if (!fs.existsSync(out)) sceneClip(pic(e - 1, p), seconds, "zoom-out", out, { fx: prev[p - 1].fx });
     clips.push({ file: out, seconds });
@@ -499,7 +500,7 @@ async function film(e, ep) {
   ep.scenes.forEach((sc, i) => {
     const s = i + 1;
     const voice = secondsOf(wav(e, s));
-    const seconds = LEAD + voice + TAIL + XF;
+    const seconds = LEAD + voice + tail + XF;
     const out = path.join(dir, `c${String(s).padStart(2, "0")}.mp4`);
     const moving = path.join(STATE, `${slug}-e${e}-s${s}.motion.mp4`); // a real-motion clip from kaggle.mjs, if made
     if (fs.existsSync(moving)) {
