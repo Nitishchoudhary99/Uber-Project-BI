@@ -221,14 +221,15 @@
     },
     {
      "narration": "नानाजी ने लिखा था, आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। और पन्ने के सबसे नीचे, लाल स्याही में, बस तीन शब्द थे। शांति ज़िंदा है।",
-     "image_prompt": "Warm lamp light at night. Looking straight down on one old open diary on a dark wooden table. On its yellowed page four short lines are written by hand in Hindi, the last one in red ink. At the lower right the finger of a woman points at the page. Everything sharp. Handwritten in Hindi: \"मार्च १९८७ आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। शांति ज़िंदा है।\"",
+     "image_prompt": "Warm lamp light at night. Looking straight down on one old diary on a dark wooden table. On its yellowed page exactly four lines are written by hand in Hindi, three in blue ink and the last one in red ink. At the lower right a woman's finger points at the red line. Everything sharp. Handwritten in Hindi: \"आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। शांति ज़िंदा है।\". Handwritten in Hindi: \"आज मैंने एक चिट्ठी रोक ली। भगवान मुझे माफ़ करे। शांति ज़िंदा है।\"",
      "camera": "zoom-in",
      "fx": [
       "flicker"
      ],
      "motion": "A tear drop falls onto the old diary page and slowly spreads, the lamp light flickering over the paper",
      "image_prompt_first": "Extreme close-up of a yellowed old diary page filled with faded blue ink handwriting, all writing soft and out of focus so nothing can be read, a small smudge of red ink near the bottom of the page, a single tear drop falling onto the paper, oil lamp light, cinematic suspense",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     }
    ]
   },
