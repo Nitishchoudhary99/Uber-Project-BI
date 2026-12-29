@@ -239,7 +239,7 @@
     },
     {
      "narration": "आधी रात को सीढ़ी चरमराई। वो दबे पाँव नीचे आ रहा था। सीधा मेरे कमरे की तरफ़। जहाँ मेरी अलमारी है।",
-     "image_prompt": "Midnight on an old stone staircase inside a dark house, cold blue moonlight. Close-up of the two bare feet of a young man in dark trousers, who goes down the steps on tiptoe, everything above his knees is out of the frame. No sign and no letters anywhere",
+     "image_prompt": "Midnight on an old stone staircase inside a dark house, cold blue moonlight. Close-up of the two bare feet of a young man in dark trousers on tiptoe on the steps, seen from behind, everything above his knees is in the dark. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -294,7 +294,7 @@
     },
     {
      "narration": "'और मौसी... ये घर। इतनी सीढ़ियाँ, अकेली जान। होटल वाले पाँच करोड़ दे रहे हैं।' मैंने कहा, 'अमन इसी घर में पैदा हुआ था।' वो मुस्कुराया। 'जैसी आपकी मर्ज़ी।'",
-     "image_prompt": "Day, seen from the river: a beautiful tall old stone house with wooden balconies above the ghats of Banaras. Exactly one person, small and far away: an old woman with white hair in a cream saree stands alone on the highest balcony. No sign and no letters anywhere",
+     "image_prompt": "Day, seen from the river: a beautiful tall old stone house above the ghats of Banaras with one long wooden balcony at the very top. One old woman with white hair in a cream saree stands alone on that top balcony and looks at the river, all the windows below are closed. No sign and no letters anywhere",
      "camera": "pull-out",
      "refs": [],
      "fx": [
@@ -320,7 +320,7 @@
     },
     {
      "narration": "बिट्टू। तो ये है उसका असली नाम। मैंने डिब्बा खोला। एक लड्डू उठाया। वो बोला, 'अम्मा, मैं भी?' मैंने दे दिया। क़ातिल को मीठा भी खिलाया मैंने।",
-     "image_prompt": "Inside an old room in the evening, warm lamp light. Close-up of an old woman's hand that puts one round golden laddoo into a young man's open palm, an open box full of laddoos beside them. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room in the evening, warm lamp light. Close-up of exactly one young man's open palm in a mustard yellow sweater sleeve, one round golden laddoo lies on it, behind it an open round golden tin full of laddoos. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": []
     },
@@ -351,7 +351,7 @@
     },
     {
      "narration": "देवेश हँसा। बहुत देर तक। फिर उसने बिट्टू से हाथ मिलाया। और छोड़ा नहीं। 'कहीं मिले हैं हम?' बिट्टू बोला, 'नहीं साहब। मेरा चेहरा ही ऐसा है। सबको लगता है।'",
-     "image_prompt": "Evening. Extreme close-up of two men's hands in a handshake, the hand with the gold watch and white sleeve squeezes so hard that the other hand in a mustard yellow sleeve turns white. No sign and no letters anywhere",
+     "image_prompt": "Evening. Extreme close-up of two men's hands in a handshake, the hand with the gold watch and white sleeve squeezes the other hand in a mustard yellow sleeve very hard. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
