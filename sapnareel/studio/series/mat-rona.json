@@ -1727,7 +1727,7 @@
     },
     {
      "narration": "मैं चीख़ी। बिना आँसू के। कोई माँ ऐसे नहीं चीख़ती। और तभी, उस शोर के अंदर, बहुत दूर... एक घंटी बजी। टन। टन। मैं उस घंटी को पहचानती थी। बादल।",
-     "image_prompt": "Night, a raging sandstorm in the desert, thick flying brown dust, pale moonlight through it. Far away on a dune stands the dark silhouette of exactly one big camel with a bell around its neck, looking at us. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, a raging sandstorm, thick flying brown dust everywhere, pale moonlight through it, no houses, no lamps. On top of a high sand dune, half hidden by the flying sand, stands the dark silhouette of exactly one big camel with a bell around its neck, looking at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1737,17 +1737,18 @@
     },
     {
      "narration": "मास्टर जी चिल्लाए, 'भँवरी, मर जाओगी!' मैंने चिरमी का हाथ उनके हाथ में रखा। 'इसे सोने मत देना। चुटकुले सुनाते रहना।' और मैं घंटी के पीछे चल दी।",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Close-up of hands on a patchwork quilt: an old man's dusty brown hand holds the small hand of a girl in a yellow sleeve, beside them lies exactly one old closed red notebook. No faces. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Close-up of hands on a patchwork quilt: an old man's dusty brown hand holds the small hands of a girl with yellow sleeves, beside them lies exactly one old closed red notebook. No faces. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "कुछ दिखता नहीं था। रेत आँखों में काँच की तरह चुभ रही थी। फिर घंटी रुक गई। मैं घुटनों पर गिर पड़ी। और नीचे... कुछ चमका।",
-     "image_prompt": "Night, a raging sandstorm in the desert. Exactly one woman, large, seen from the side, kneels in the sand with both hands on the ground, black odhni with a thin red border hides her face and flies in the wind, black blouse and long black skirt. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, a raging sandstorm, thick flying brown sand, no houses, no lamps, no belt. Exactly one woman, large, seen from the side, on her knees in the sand, bent forward, both hands on the ground, a long black odhni with a thin red border covers her head and flies in the wind, black blouse, long black skirt. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1757,7 +1758,7 @@
     },
     {
      "narration": "निशान। छोटे-छोटे। इस तूफ़ान में, जहाँ एक पल में सब मिट जाता है। एक जूते का... और एक नंगे पाँव का। वो मुझे कहीं ले जा रही थी।",
-     "image_prompt": "Night, moonlight on a smooth sand dune, thin sand blows over it. Close-up of a single line of small wet footprints of a child that leads away from us into the dark, one print of a shoe, one print of a bare foot, in turns. No sign and no letters anywhere",
+     "image_prompt": "Night, cold moonlight. Close-up from straight above on smooth dark sand: exactly two small footprints of a child side by side, on the left the print of a bare foot with five little toes, on the right the smooth flat print of the sole of a small shoe. Only sand, no people, no houses, no lamps. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1774,7 +1775,7 @@
    "scenes": [
     {
      "narration": "निशान उसी सड़क पर रुके। वही गाड़ी। तीन साल से आधी रेत में दबी हुई। और उसके अंदर एक लालटेन जल रही थी। डॉक्टर अनंत वहीं बैठे थे। गोद में लाल जूता।",
-     "image_prompt": "Night in the desert, lantern light. Exactly one man, large, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, sits in the open door of an old rusty white car that is half buried in a sand dune, one small red Mary Jane shoe with one buckled strap in his lap. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, no houses. An old rusty white car half buried in a sand dune, warm lantern light inside. Exactly one man sits in the car, seen from the waist up through the open car door: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, sad, holds one small red children's shoe in both hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1791,11 +1792,12 @@
      "refs": [
       "anant"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'तुमने कहा था ना, जो तुम्हारे आँसू से जाते हैं, वो चार बजे लौटते हैं? मैं तीन साल से हर रात चार बजे जागता हूँ। वो मेरे पास कभी नहीं आई। मुझे वहाँ जाना है... जहाँ वो है।'",
-     "image_prompt": "Night in the desert, warm lantern light on his face. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, very sad, tears on both cheeks. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on his face. Exactly one man, close-up, facing us: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, very sad, tears on both cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1804,7 +1806,7 @@
     },
     {
      "narration": "मैंने कोशिश की। ज़ोर लगाया। चिरमी के लिए। पर मेरी आँखें सूखी थीं। नफ़रत में आँखें जलती हैं। भीगती नहीं। अपनी बेटी को बचाने के लिए मुझे उस आदमी पर... सच में तरस खाना था।",
-     "image_prompt": "Night in the desert, warm lantern light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, angry dry eyes, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, angry dry eyes, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
@@ -1813,7 +1815,7 @@
     },
     {
      "narration": "तभी मैंने उसे देखा। मिश्री। वो अपने पापा के बाईं तरफ़ खड़ी थी। उनकी आस्तीन खींच रही थी। बार-बार। जैसे बच्चे खींचते हैं, जब बड़े सुनते नहीं।",
-     "image_prompt": "Night in the desert, warm lantern light on her face. Exactly one child, from the waist up, facing us: Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, her face wet, looks at us and holds on to the white sleeve of a man who is cut off by the left edge of the picture. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on her face. Exactly one child, from the waist up, facing us: Mishri, 6, short black hair with a white hairband, plain white party frock with short sleeves, her face wet, looks at us and holds on to the white sleeve of a man who is cut off by the left edge of the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "mishri"
@@ -1825,7 +1827,7 @@
     },
     {
      "narration": "'वो यहीं है', मेरे मुँह से निकला। 'आपकी आस्तीन पकड़े।' उनका चेहरा टूट गया। वो घूमे। जूता हवा में बढ़ाया। 'मिशू? बेटा, देख... पापा को तेरा जूता मिल गया।'",
-     "image_prompt": "Night in the desert, warm lantern light. Exactly one man, from the waist up, turned a little to the right: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, tears on his cheeks, holds out one small red Mary Jane shoe with one buckled strap with both hands to the empty dark air on the right. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light. Exactly one man, from the waist up, turned a little to the right: Doctor Anant, 42, lean clean-shaven face, short side-parted black hair with grey temples, thin-rimmed glasses, white doctor's coat over a light blue shirt, tears on his cheeks, holds out one small red Mary Jane shoe with one buckled strap with both hands to the empty dark air on the right. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "anant"
@@ -1834,7 +1836,7 @@
     },
     {
      "narration": "पर वो ग़लत तरफ़ देख रहे थे। दाईं तरफ़। ख़ाली रेत की तरफ़। और मिश्री उनके पीछे खड़ी, अपना नंगा पैर आगे किए... इंतज़ार कर रही थी। और मेरी आँख से एक आँसू गिर गया।",
-     "image_prompt": "Night in the desert, warm lantern light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, one clear tear rolls down her cheek. No sign and no letters anywhere",
+     "image_prompt": "Night in the empty open desert, only dark sand and sky behind, no houses, no lamps, warm light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, full of pity, one clear tear rolls down her cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
