@@ -1560,7 +1560,7 @@
    "scenes": [
     {
      "narration": "थाने में नई इंस्पेक्टर आई थीं। नंदिनी। उन्होंने पूरी रिकॉर्डिंग सुनी। आँखें पोंछीं। फिर सच बोला। 'अम्मा, धुन सबूत नहीं होती। और गवाह... एक किराए का बेटा? अदालत हँसेगी।'",
-     "image_prompt": "Evening in a police office, one desk lamp. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, sits at her desk with folded hands, exactly one small black mobile phone lies on the desk in front of her, wet eyes, a sad honest look. No sign and no letters anywhere",
+     "image_prompt": "Evening in a police office, one desk lamp. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, sits at an empty wooden desk with folded hands, wet eyes, a sad honest look. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "nandini"
@@ -1586,7 +1586,7 @@
     },
     {
      "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, sits up and leans toward us, both hands on the blanket, desperate and afraid. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, large, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, very pale, in a white hospital bed, light blue hospital shirt, leans toward us, desperate and afraid. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1656,7 +1656,7 @@
     },
     {
      "narration": "उसने दाल खाई। रोटी खाई। चूरमा तीन बार माँगा। 'मौसी, ये तो कमाल है!' मैंने कहा, 'तुम्हारे ही घी का है, बेटा।' और जब कटोरी ख़ाली हुई, तब मैंने पूछा, 'लड्डू का स्वाद पहचाना नहीं?'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, his mouth full, a spoon in his hand, his smile slowly freezes. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, a spoon in his hand, laughs with an open mouth. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1665,7 +1665,7 @@
     },
     {
      "narration": "चम्मच उसके हाथ से गिर गया। 'कौन से... लड्डू?' 'सोमवार वाले। आठ थे। सब कूट दिए। अमन की बरसी पर फेंकती कैसे? अन्न का अपमान होता है।'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits very calmly at the low table, her hands folded, a polite smile. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, sits very calmly on a wooden chair, her hands folded in her lap, a polite smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1711,7 +1711,7 @@
     },
     {
      "narration": "फ़ोन के उस तरफ़ से एक कमज़ोर आवाज़ आई। 'सब सुन लिया, अम्मा।' बिट्टू। फिर दूसरी। 'हमने भी।' और दरवाज़ा खुला। इंस्पेक्टर नंदिनी। मैंने देवेश से कहा, 'घबरा मत। शीशी में शरबत था।'",
-     "image_prompt": "Night at an open old carved wooden door, blue police light behind her. Exactly one woman, large, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, steps in, holds a phone to her ear, stern. No sign and no letters anywhere",
+     "image_prompt": "Night at an open old carved wooden door, dark blue night behind her. Exactly one woman, from the waist up, facing us: Inspector Nandini, 34, policewoman, short black hair, serious honest eyes, khaki police uniform, steps in, holds a phone to her ear, stern. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "nandini"
@@ -1726,7 +1726,7 @@
    "scenes": [
     {
      "narration": "'और चूरमा?' देवेश काँप रहा था। 'एक कटोरी से कोई नहीं मरता, बेटा। तीस लगती हैं। मुझसे बेहतर... कौन जानता है।'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light and blue police light. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, pale with horror, holds up his two hands in steel handcuffs. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light and blue police light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, white kurta, grey Nehru jacket, gold watch, pale with horror, sweat on his face, his shoulders sink, he has lost everything. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
