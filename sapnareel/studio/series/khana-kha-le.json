@@ -1142,7 +1142,7 @@
     },
     {
      "narration": "लड्डू। देवेश के लड्डू। जो हर सोमवार आते हैं। मेरे लिए। 'रोज़ एक खाना, मौसी।' और दो महीने से... मुझे चक्कर आते थे।",
-     "image_prompt": "Night in an old kitchen. Exactly one open round golden tin stands on a wooden table, only three small golden yellow laddoos are left in it, soft round Indian sweets with a grainy crumbly surface, cold blue moonlight, a hard shadow, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen. Exactly one open round golden tin stands on a wooden table, only three golden yellow laddoos are left in it, soft round Indian sweets with a grainy crumbly surface, cold blue moonlight, a hard shadow, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
@@ -1167,7 +1167,7 @@
     },
     {
      "narration": "मुझे सब याद आने लगा। मेरे हाथ से झपटा हुआ लड्डू। भरे हुए गाल। डरी हुई आँखें। दोनों आधे। 'आपके हिस्से का भी मैं ही खाऊँगा, अम्मा। हमेशा।'",
-     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds one small golden yellow laddoo between his fingers in front of his chin, a soft round Indian sweet ball with a grainy surface, tears in his frightened eyes. No sign and no letters anywhere",
+     "image_prompt": "Inside an old kitchen at night, warm firelight. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, holds one small golden orange laddoo between his fingers in front of his chin, a soft round Indian sweet ball with a grainy surface, tears in his frightened eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1217,7 +1217,7 @@
     },
     {
      "narration": "'आप अकेली रह गईं फिर से। अब ज़िद छोड़ दीजिए, मौसी।' उसने काग़ज़ मेज़ पर रखे। घर के काग़ज़। 'बस एक दस्तख़त। फिर मैं आपको अपने पास ले जाऊँगा। माँ की तरह।'",
-     "image_prompt": "Day in an old room with blue walls. Close-up from above of exactly one straight black pen that lies on a stack of empty white paper on a wooden table, exactly one man's hand with a gold watch and a white sleeve rests flat beside the paper, nobody else in the picture. No sign and no letters anywhere",
+     "image_prompt": "Day in an old room with blue walls. Close-up from above of exactly one straight black pen that lies on a stack of empty white paper on a wooden table, exactly one man's hand with a gold ring touches the edge of the paper, nobody else in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1261,7 +1261,7 @@
     },
     {
      "narration": "मेरा हाथ काँप रहा था। मैंने उसे पल्लू में छुपा लिया। चिल्लाऊँ? पुलिस? एक बुढ़िया, और एक धुन? कौन मानेगा? मैं उठी। और मुस्कुराई।",
-     "image_prompt": "Day in an old room with blue walls. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands up with a warm motherly smile, one trembling fist hidden in the end of her saree. No sign and no letters anywhere",
+     "image_prompt": "Day in an old room with blue walls. Exactly one person, large, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, stands up with a warm motherly smile, one hand holds the end of her saree. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
@@ -1312,7 +1312,7 @@
     },
     {
      "narration": "'मैंने उनसे भी पूछा था, किसके लिए? वो बोले... मौसी के घर में एक बूढ़ी चुहिया है।' मैं हँस पड़ी। सच में हँस पड़ी। चुहिया।",
-     "image_prompt": "Dim old herbal shop, light from below. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, a bitter wounded smile, wet eyes, her lips closed. No sign and no letters anywhere",
+     "image_prompt": "Dim old herbal shop, one lamp. Exactly one person, close-up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, a bitter wounded smile, wet eyes. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma"
