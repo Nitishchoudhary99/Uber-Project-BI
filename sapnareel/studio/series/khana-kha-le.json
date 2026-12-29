@@ -63,7 +63,12 @@
   ],
   "tagline": "वो उसे बेटा कहती है... और हर रात उसकी दाल में कुछ मिलाती है",
   "color": "&H0030A0FF",
-  "title_size": 230
+  "title_size": 205,
+  "title_lines": [
+   "खाना खा ले,",
+   "बेटा"
+  ],
+  "title_top": 30
  },
  "parler_desc": "Divya speaks slowly in a low, warm, secretive voice, like a mother confessing something terrible very calmly at night, with long natural pauses, tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
  "episodes": [
@@ -154,7 +159,7 @@
     },
     {
      "narration": "रात को मैंने दाल बनाई। जीरे का तड़का। अमन की पसंद की। और उसमें... एक पुड़िया। थाली उसके सामने रखी। सिर पर हाथ फेरा। और कहा, 'खाना खा ले, बेटा।'",
-     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits at a low table. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, bends over him, puts a steel plate of dal and roti in front of him and lays her hand lovingly on his hair, she looks at us. No sign and no letters anywhere",
+     "image_prompt": "Night in an old kitchen in Banaras with a clay stove and brass pots, firelight. Exactly two people. On the right Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, sits at a low table. On the left Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, bends over him, gives him a steel plate of dal and roti and lays her hand lovingly on his hair. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "amma",

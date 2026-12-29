@@ -755,6 +755,7 @@ async function poster() {
   await paint(0, 0, { ...series.poster, image_prompt: `${series.poster.image_prompt}, movie poster key art, the upper third left dark and empty for the title` }, art, "poster");
   const accent = series.poster.color || "&H0040C0FF";
   const ass = path.join(STATE, `${slug}-poster.ass`);
+  const titleLines = series.poster.title_lines || [series.series]; // a long title may say where it breaks
   fs.writeFileSync(ass, `[Script Info]
 ScriptType: v4.00+
 PlayResX: 768
@@ -768,7 +769,7 @@ Style: B,Noto Sans Devanagari,30,${accent},&H00FFFFFF,&H00000000,&H99000000,1,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.00,T,,0,0,0,,{\\blur2}${assText(series.series)}
+${titleLines.map((l, i) => `Dialogue: 0,0:00:00.00,0:00:01.00,T,,0,0,0,,{\\blur2${titleLines.length > 1 ? `\\pos(384,${(series.poster.title_top ?? 40) + Math.round(i * series.poster.title_size * 0.74)})` : ""}}${assText(l)}`).join("\n")}
 Dialogue: 0,0:00:00.00,0:00:01.00,L,,0,0,0,,${assText(series.poster.tagline || "")}
 Dialogue: 0,0:00:00.00,0:00:01.00,B,,0,0,0,,KAHANITV ORIGINAL  •  ${series.episodes.length} EPISODES
 `);
