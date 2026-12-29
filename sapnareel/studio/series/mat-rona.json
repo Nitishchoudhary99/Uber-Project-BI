@@ -1350,11 +1350,12 @@
      "mood": "khushi",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उन्होंने मुझे ख़ुद जीप में घर छोड़ा। अँधेरा था। मैंने आँगन का दरवाज़ा खोला। और वहाँ कोई खड़ा था। भूरा स्वेटर। कंधे पर झोला। मास्टर जी। आख़िर... वो भी आ गए थे।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, thick fog, the empty courtyard of a mud house. Exactly one man, large, seen from behind, his face is not visible: a thin man with grey hair, a white bandage around his head, beige sleeveless sweater over a white kurta, a brown cloth bag on his shoulder, stands still in the fog. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, thick fog, the empty courtyard of a mud house. Exactly one man, large, seen from behind, his face is not visible: a thin man with grey hair, a white bandage around his head, beige sweater vest over a white shirt with short white sleeves, white dhoti, a brown cloth bag on his shoulder, stands still in the fog. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1381,12 +1382,9 @@
     },
     {
      "narration": "'भँवरी बहन', वो बोले, 'पानी मिलेगा? बहुत दूर से आ रहा हूँ।' भूत पानी नहीं माँगते। मैंने उनका हाथ पकड़ा। गरम था। वो ज़िंदा थे।",
-     "image_prompt": "Deep blue dawn in the courtyard of a mud house. Exactly two people, their faces clearly visible. On the left Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and holds his hand with both her hands, amazed. On the right Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, sits on a low stool and smiles weakly. No sign and no letters anywhere",
+     "image_prompt": "Deep blue dawn light and a warm oil lamp. Close-up of hands only, no faces: a woman's two hands with white bangles and black sleeves hold the rough dusty hand of an old man between them. Beside them on a low wooden stool stands exactly one steel cup full of water. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bhanwari",
-      "master"
-     ],
+     "refs": [],
      "mood": "khushi",
      "fx": [
       "glow"
@@ -1394,7 +1392,7 @@
     },
     {
      "narration": "'उस रात तुम बस के पीछे दौड़ रही थीं, नंगे पाँव। मुझे लगा, मैं कुछ भूल गया हूँ। अगले मोड़ पर उतर गया। पैदल लौट रहा था... कि पीछे आसमान लाल हो गया।'",
-     "image_prompt": "Night on an empty desert road, a street lamp lights his face. Exactly one man, from the waist up, facing us: Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, stands still, shocked. Far behind him the glow of a big fire makes the night sky red. No sign and no letters anywhere",
+     "image_prompt": "Night on an empty desert road, a street lamp lights his face. Exactly one man, from the waist up, facing us: Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sweater vest over a white shirt with short white sleeves, white dhoti, one brown cloth bag on his left shoulder, stands still, shocked. Far behind him the glow of a big fire makes the night sky red. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1643,7 +1641,7 @@
     },
     {
      "narration": "मास्टर जी ने पढ़ा। फिर मेरी तरफ़ देखा। 'सच पढ़िए, मास्टर जी।' उनकी आवाज़ काँप गई। 'भँवरी। आज रात। अपनी बेटी के पास बैठना। और... दिल से रोना।'",
-     "image_prompt": "Inside a small village clinic, dim brown storm light on his face, empty shelves. Exactly one man, from the waist up, facing us: Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, lowers a small blank paper and looks at us with pity. No sign and no letters anywhere",
+     "image_prompt": "Inside a small village clinic, dim brown storm light on his face, empty shelves. Exactly one man, from the waist up, facing us: Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sweater vest over a white shirt with short white sleeves, brown cloth bag on his shoulder, lowers a small blank paper and looks at us with pity. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1735,7 +1733,7 @@
     },
     {
      "narration": "मास्टर जी चिल्लाए, 'भँवरी, मर जाओगी!' मैंने चिरमी का हाथ उनके हाथ में रखा। 'इसे सोने मत देना। चुटकुले सुनाते रहना।' और मैं घंटी के पीछे चल दी।",
-     "image_prompt": "Inside a dark mud room at night, lamp light. Exactly two people. On the left Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, holds the girl's hand and reads to her from an open red notebook. On the right Chirmi, 11, two long black braids tied with red ribbons lie on her shoulders, yellow kurti, necklace of small red beads, pale, lies on a rope cot under a patchwork quilt. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, lamp light. Exactly two people. On the left Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sweater vest over a white shirt with short white sleeves, holds the girl's hand and reads to her from an open red notebook. On the right Chirmi, 11, two long black braids tied with red ribbons lie on her shoulders, yellow kurti, necklace of small red beads, pale, lies on a rope cot under a patchwork quilt. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master",
@@ -1905,7 +1903,7 @@
     },
     {
      "narration": "बापू आगे आए। उन्होंने कोने की तरफ़ इशारा किया। वहाँ मास्टर जी सोए थे, दीवार से टिककर। सूखा चेहरा। ज़िंदा। मैं उनके लिए रोई थी... तो ये बचे कैसे?",
-     "image_prompt": "Inside a dark mud room at night, moonlight from the door. Exactly two men. On the left Bapu, 55, white turban, white moustache, white kurta, pale wet face, points gently with one finger. On the right Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, sleeps against the wall. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, moonlight from the door. Exactly two men. On the left Bapu, 55, white turban, white moustache, white kurta, pale wet face, points gently with one finger. On the right Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sweater vest over a white shirt with short white sleeves, sleeps against the wall. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bapu",
@@ -1961,7 +1959,7 @@
    "scenes": [
     {
      "narration": "मुझे ख़ुद नहीं पता था। मैंने उसके सीने पर कान रखा। कुछ नहीं। मास्टर जी ने अपनी शॉल उठाई, और चिरमी के चेहरे पर डालने लगे। ग्यारह साल पहले... दाई ने भी यही किया था।",
-     "image_prompt": "Inside a mud room in the dark blue hour before dawn. Exactly two people. On the left Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, holds a white shawl in both hands, his head bowed in grief. On the right Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and lifts one hand to stop him. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room in the dark blue hour before dawn. Exactly two people. On the left Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sweater vest over a white shirt with short white sleeves, holds a white shawl in both hands, his head bowed in grief. On the right Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and lifts one hand to stop him. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master",
