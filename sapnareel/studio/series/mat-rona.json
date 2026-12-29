@@ -86,7 +86,7 @@
    "pitch": 0.9
   },
   "chirmi_badi": {
-   "look": "Chirmi, 22, Rajasthani young woman, big laughing eyes, a tiny bindi, a small gap between her front teeth, one long braid, yellow kurta with a red scarf",
+   "look": "Chirmi, 22, Rajasthani young woman, big laughing eyes, a tiny bindi, one long braid, yellow kurta with a red scarf",
    "voice": "hf_beta",
    "voice_speed": 1.04,
    "pitch": 1.06
@@ -1994,7 +1994,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "बाहर आँगन में वो सब अब भी खड़े थे। पर उनके चेहरे सूख चुके थे। ठाकुर ने हाथ जोड़े। बापू ने मेरे सिर पर हाथ रखा। इस बार मुझे वो हाथ महसूस हुआ। फिर सब, एक-एक करके, धूप में चले गए।",
@@ -2033,7 +2034,8 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "एक चीज़ मैंने कभी नहीं की थी। मैं कानू के लिए कभी खुलकर नहीं रोई। न उस चौदह साल की लड़की के लिए, जो डोली में अकेली थी। कल रात मैंने उसका स्वेटर निकाला। और पहली बार... मैं अपने लिए रोई।",
@@ -2076,17 +2078,18 @@
     },
     {
      "narration": "उसने दूध में उँगली डुबोई। और मेरी हथेली पर एक चाँद बना दिया। 'माँ, अब अँधेरा नहीं होगा।' मैंने आँखें बंद कर लीं। मैं तैयार थी।",
-     "image_prompt": "Night, warm light of a small oil lamp, dark background. Close-up of exactly one hand: the open palm of a woman with white bangles, a simple white ring is painted with milk in the middle of her palm. Nobody else, no face. No sign and no letters anywhere",
+     "image_prompt": "Night, warm light of a small oil lamp, dark background. Close-up of exactly one hand: the open palm of a woman with white bangles, one round white drop of milk shines like a small full moon in the middle of her palm. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "तभी किसी ने मेरा कंधा हिलाया। चिरमी। डॉक्टर चिरमी। रात की बस से आई थी। हाथ में वही पुरानी कॉपी। 'माँ, नंबर एक सौ एक।' हम दोनों इतना हँसे, इतना हँसे... कि उसका एक आँसू मेरे हाथ पर गिर गया।",
-     "image_prompt": "First golden sunlight in front of the door of a mud house. Exactly one young woman, from the waist up, facing us: Chirmi, 22, one long braid, a tiny bindi, small gap between her front teeth, yellow kurta, red scarf, smiles warmly and holds exactly one old closed red notebook in both hands. No sign and no letters anywhere",
+     "image_prompt": "First golden sunlight in front of the door of a mud house. Exactly one young woman, from the waist up, facing us: Chirmi, 22, one long braid, a tiny bindi, yellow kurta, red scarf, smiles warmly and holds exactly one old closed red notebook in both hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi_badi"
@@ -2095,11 +2098,12 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "सूरज निकल आया। और मैं ज़िंदा थी। मैंने अपने हाथ पर उसका आँसू देखा। फिर उसकी आँखें। और मैं समझ गई... कि मैंने अपनी बेटी को विरासत में क्या दिया है।",
-     "image_prompt": "Golden sunrise light on her face. Exactly one person, close-up, facing us: Chirmi, 22, one long braid, a tiny bindi, small gap between her front teeth, yellow kurta, red scarf, smiles softly, one tear on her cheek. No sign and no letters anywhere",
+     "image_prompt": "Golden sunrise light on her face. Exactly one person, close-up, facing us: Chirmi, 22, one long braid, a tiny bindi, yellow kurta, red scarf, smiles softly, one tear on her cheek. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi_badi"
@@ -2107,7 +2111,8 @@
      "fx": [
       "glow"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "तो कहानी ख़त्म। अब आप बताइए। आख़िरी बार आप किसके लिए सच्चे दिल से रोए थे? ...वो ठीक तो है ना? ...मत रोना।",
@@ -2119,7 +2124,8 @@
      "mood": "dar",
      "fx": [
       "flicker"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   }
