@@ -1539,7 +1539,7 @@
     },
     {
      "narration": "'जिसका अपना बच्चा जाता है, उसकी आँख कभी नहीं सूखती। मेरे भी तीन गए थे। किसी ने मुझे भी ऐसे ही रुदाली बनाया था, छोरी।'",
-     "image_prompt": "Harsh noon light, dark background. Close-up of exactly one hand, no face: the open wrinkled palm of an old woman, heavy silver bangles on her wrist, a black sleeve, three tiny old silver baby anklets lie on her palm. No sign and no letters anywhere",
+     "image_prompt": "Harsh light from the side, dark background. Close-up of exactly three tiny old silver rings with little silver bells, a baby's anklets, side by side on a folded black cloth on a wooden stool. No people, no hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -1610,11 +1610,12 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside an old jeep, brown storm light. Close-up of exactly one hand, no face: a woman's hand with a khaki uniform sleeve grips a plain black telephone receiver with a curly cord. Behind it, out of the dusty windshield, a wall of brown sand. No sign and no letters anywhere",
+     "image_prompt": "Inside an old jeep, dim brown light. Close-up of exactly one hand, no face: a woman's hand with a khaki uniform sleeve grips a plain black telephone receiver with a curly cord. Behind it the dusty windshield, outside it only thick swirling brown dust, no sky. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1646,7 +1647,8 @@
      "fx": [
       "dust"
      ],
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "मास्टर जी ने पढ़ा। फिर मेरी तरफ़ देखा। 'सच पढ़िए, मास्टर जी।' उनकी आवाज़ काँप गई। 'भँवरी। आज रात। अपनी बेटी के पास बैठना। और... दिल से रोना।'",
