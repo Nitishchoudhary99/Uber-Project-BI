@@ -8,7 +8,7 @@
  "pause": 1.7,
  "recap": true,
  "format": "vertical",
- "style": "cinematic photoreal Indian suspense drama film, 35mm, old Banaras house by the Ganga, warm kitchen firelight against cold blue river fog, film grain",
+ "style": "cinematic photoreal Indian drama film still, 35mm, Banaras, very sharp and clean picture, deep natural colours, soft contrast between warm light and cold blue shadows",
  "grade": "eq=saturation=0.95,colorbalance=rs=0.03:bs=0.02",
  "gemini_voice": "Aoede",
  "gemini_style": "Narrate in Hindi as a calm, loving, dangerous mother telling a secret in a low voice at night, with long pauses",
@@ -57,13 +57,13 @@
   }
  },
  "poster": {
-  "image_prompt": "an old Indian mother with round steel glasses, silver hair in a bun and a cream saree with a maroon border stands lit by firelight from below, smiles lovingly straight at us and holds out a full steel plate of food toward us with both hands, behind her in the dark a young man in a mustard yellow sweater sits at a table, chilling and tender",
+  "image_prompt": "Night, dark old kitchen. Exactly one person, from the waist up, facing us: an old Indian mother, 62, round steel glasses, silver hair in a small bun, cream cotton saree with a maroon border, lit by firelight from below, a loving but frightening smile, holds out one full steel plate of food toward us with both hands, black background",
   "refs": [
-   "amma",
-   "bittu"
+   "amma"
   ],
   "tagline": "वो उसे बेटा कहती है... और हर रात उसकी दाल में कुछ मिलाती है",
-  "color": "&H0030A0FF"
+  "color": "&H0030A0FF",
+  "title_size": 230
  },
  "parler_desc": "Divya speaks slowly in a low, warm, secretive voice, like a mother confessing something terrible very calmly at night, with long natural pauses, tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
  "episodes": [
@@ -1846,5 +1846,5 @@
    ]
   }
  ],
- "style_day": "cinematic photoreal Indian suspense drama film, 35mm, old Banaras house by the Ganga, natural daylight, soft warm colours, no lamp and no fire is lit, film grain"
+ "style_day": "cinematic photoreal Indian drama film still, 35mm, Banaras, very sharp and clean picture, natural daylight, soft warm colours, no lamp and no fire is lit"
 }
