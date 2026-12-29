@@ -1,7 +1,7 @@
 {
  "malkin": {
   "13.3": {
-   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman stands in the open doorway, large, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, leans on the door frame, a cold smile.",
+   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman stands in the open doorway, large, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, one hand on the door, smiles.",
    "refs": [
     "tara"
    ],
@@ -28,7 +28,7 @@
    }
   },
   "13.7": {
-   "prompt": "Night, a wide open door with warm light behind it. Exactly one woman, large, from the waist up, facing us: Kamini, 45, black hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, stands in the doorway, her chin raised, a cold proud smirk.",
+   "prompt": "Night, a wide open door with warm light behind her. Exactly one woman, close-up of the face and shoulders, facing us: Kamini, 45, black hair in a tight bun, dark red lips, red silk saree, heavy diamond necklace, her chin raised, a cold proud smirk.",
    "refs": [
     "kamini"
    ]
@@ -63,36 +63,18 @@
    }
   },
   "15.5": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman alone, close-up from above, she looks up at us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, kneels on the floor, cries and begs, tears on her cheeks.",
+   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman alone, large, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, kneels on the floor, cries and begs, her palms pressed together, tears on her cheeks.",
    "refs": [
     "tara"
    ],
    "looks": {
     "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, pale pink saree with small red flowers, dark red blouse, cold eyes"
    }
-  },
-  "18.3": {
-   "prompt": "Night in the lamp-lit hall of a haveli. Exactly one woman, large, from the waist up, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree, black blouse, a thin black veil over her hair, she looks at us coldly.",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree and black blouse, scornful"
-   }
-  },
-  "18.4": {
-   "prompt": "Night in the lamp-lit hall of a haveli. Exactly one woman, large, from the waist up, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree, black blouse, laughs wildly like a mad woman, her mouth wide open.",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree and black blouse, scornful"
-   }
   }
  },
  "kali-gufa": {
   "2.1": {
-   "prompt": "Bright morning light. Close-up from above of wet brown mud, exactly one row of small bare human footprints of a child pressed into it, the toes clearly visible, the row leads up to a dark forest at the top of the picture, nobody in the picture. No sign and no letters anywhere.",
+   "prompt": "Bright misty morning. A light grey stone path under the wooden window of a stone house, seen from above at an angle. Small dark muddy bare human footprints of a walking child, left foot and right foot in turn, lead away along the path to a green forest, nobody in the picture. No sign and no letters anywhere.",
    "refs": []
   },
   "2.2": {

@@ -1425,25 +1425,29 @@
     },
     {
      "narration": "नौकरानी भागी। राघव ने उसका घूँघट खींच दिया। पर नीचे कामिनी नहीं थी। छोटे बाल, मोतियों वाले कान। तारा। ज़मानत पर बाहर।",
-     "image_prompt": "Night in the lamp-lit hall of a haveli. Exactly two people, large. In front Tara, a woman of 28, her hair in a short black bob that ends at her jaw, pearl earrings, small red bindi, a simple black saree and black blouse, looks at us coldly, her chin raised, one corner of her mouth lifted in a scornful smile. Behind her Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, stunned, holds in his hand the black veil he has pulled off her head",
+     "image_prompt": "Night in the lamp-lit hall of a haveli. Exactly one woman, large, from the waist up, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree, black blouse, a thin black veil over her hair, she looks at us coldly.",
      "camera": "push-in",
      "refs": [
-      "tara",
-      "raghu"
+      "tara"
      ],
      "mood": "dar",
-     "image_prompt_first": "the hero pulling a veil off a maid, revealing a woman with short hair, shock"
+     "image_prompt_first": "the hero pulling a veil off a maid, revealing a woman with short hair, shock",
+     "looks": {
+      "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree and black blouse, scornful"
+     }
     },
     {
      "narration": "तारा पागलों की तरह हँसी। 'कामिनी ने भेजा है मुझे। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।'",
-     "image_prompt": "Night in the lamp-lit hall of a haveli. Exactly two people. In front, large, Tara, a woman of 28 with a black bob haircut, pearl earrings, small red bindi, in a simple black saree and black blouse, laughs wildly like a mad woman, her mouth wide open, her eyes wet. Behind her Raghav, 32, short black hair, light stubble, white shirt with rolled-up sleeves, looks at her with fury, his fists clenched",
+     "image_prompt": "Night in the lamp-lit hall of a haveli. Exactly one woman, large, from the waist up, facing us: Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree, black blouse, laughs wildly like a mad woman, her mouth wide open.",
      "camera": "push-in",
      "refs": [
-      "tara",
-      "raghu"
+      "tara"
      ],
      "mood": "dar",
-     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor"
+     "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
+     "looks": {
+      "tara": "Tara, 28, short black bob hair that ends at her jaw, pearl earrings, small red bindi, black saree and black blouse, scornful"
+     }
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
