@@ -1929,12 +1929,13 @@
     },
     {
      "narration": "मतलब मुझे हँसना था। उसकी ठंडी उँगलियाँ पकड़कर। इससे मुश्किल काम भगवान ने किसी माँ को नहीं दिया। मैंने मुँह खोला। आवाज़ नहीं निकली। तब चिरमी ने आँखें खोलीं। 'माँ... कॉपी। नंबर सौ।'",
-     "image_prompt": "Inside a dark mud room at night, warm oil lamp light on her face. Exactly one girl, close-up: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, very pale and weak, lies on her back on a white pillow under a patchwork quilt, tired half open eyes, a faint little smile, her lips closed, exactly one old closed red notebook lies beside her pillow. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm lamp light on her face. Exactly one girl: Chirmi, 11, two long black braids tied with red ribbons, yellow kurti, necklace of small red beads, lies very still on a white pillow on a patchwork quilt, her eyes closed, a faint little smile, her lips closed, exactly one old closed red notebook lies beside her. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "chirmi"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "कॉपी से एक लिफ़ाफ़ा गिरा। अंदर एक रुपये का सिक्का। और एक पर्ची। उसने ख़ुद पढ़ी। साँस तोड़-तोड़कर। 'भँवरी देवी। आज रात। दिल से... हँसना।'",
@@ -1946,13 +1947,14 @@
     },
     {
      "narration": "'एडवांस है, माँ। एक रुपया। घरवालों को... छूट मिलती है ना?' और मैं हँस पड़ी। भगवान माफ़ करे, मैं हँस पड़ी। एक आँसू उसके गाल पर गिरा। और उसका हाथ मेरे हाथ से छूट गया। वो आँसू दुख का था... या ख़ुशी का?",
-     "image_prompt": "Inside a dark mud room at night, seen from directly above, warm oil lamp light. Close-up of exactly one hand: the small open hand of a girl with a yellow sleeve lies still on a patchwork quilt, exactly one old round coin lies on her palm, the quilt fills the whole picture. Nobody else, no face. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room at night, warm oil lamp light. Close-up of exactly one hand: the small open hand of a girl with a yellow sleeve above a patchwork quilt, exactly one old round coin lies on her palm. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     }
    ]
   },
@@ -1963,14 +1965,15 @@
    "scenes": [
     {
      "narration": "मुझे ख़ुद नहीं पता था। मैंने उसके सीने पर कान रखा। कुछ नहीं। मास्टर जी ने अपनी शॉल उठाई, और चिरमी के चेहरे पर डालने लगे। ग्यारह साल पहले... दाई ने भी यही किया था।",
-     "image_prompt": "Inside a dark mud room in the blue hour before dawn. Close-up of exactly one hand: an old man's wrinkled brown hand slowly pulls a plain white shawl over a patchwork quilt. Nobody else, no face. No sign and no letters anywhere",
+     "image_prompt": "Inside a dark mud room in the blue hour before dawn, small oil lamps. Close-up of exactly one hand: an old man's wrinkled brown hand holds a plain white shawl beside a bed with a patchwork quilt. Nobody else, no face. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मैंने उनका हाथ रोका। और उसकी शक्ल देखी। मुँह खुला हुआ। दाँतों के बीच वो जगह। नाक सिकुड़ी हुई। मेरी बेटी मौत के मुँह में भी... बिल्कुल बंदर लग रही थी। और मैं फिर हँस पड़ी।",
-     "image_prompt": "Inside a mud room, first pale morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, looks down with a soft loving smile, wet eyes, her mouth closed. No sign and no letters anywhere",
+     "image_prompt": "Inside a mud room, first pale morning light on her face. Exactly one person, close-up, facing us: Bhanwari, 36, lean face, large kohl-lined dark eyes, small round bindi, small silver nose stud, black odhni with a thin red border over her head, black blouse, clean dry skin, looks down with a soft loving smile, her mouth closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari"
