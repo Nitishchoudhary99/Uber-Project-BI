@@ -1334,7 +1334,7 @@
     },
     {
      "narration": "उन्होंने मुझे ख़ुद जीप में घर छोड़ा। अँधेरा था। मैंने आँगन का दरवाज़ा खोला। और वहाँ कोई खड़ा था। भूरा स्वेटर। कंधे पर झोला। मास्टर जी। आख़िर... वो भी आ गए थे।",
-     "image_prompt": "Four o'clock in the morning, deep blue moonlight, fog, the courtyard of a mud house. Exactly one man stands in the middle, large, turns his head to us over his shoulder: Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, his clothes dusty. No sign and no letters anywhere",
+     "image_prompt": "Four o'clock in the morning, deep blue moonlight, fog, the courtyard of a mud house. Exactly one man stands in the middle, large, turns his head to us over his shoulder: Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, his clothes dusty. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
@@ -1363,7 +1363,7 @@
     },
     {
      "narration": "'भँवरी बहन', वो बोले, 'पानी मिलेगा? बहुत दूर से आ रहा हूँ।' भूत पानी नहीं माँगते। मैंने उनका हाथ पकड़ा। गरम था। वो ज़िंदा थे।",
-     "image_prompt": "Deep blue dawn in the courtyard of a mud house. Exactly two people, their faces clearly visible. On the left Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and holds his hand with both her hands, amazed. On the right Master ji, 50, thin man, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, sits on a low stool and smiles weakly. No sign and no letters anywhere",
+     "image_prompt": "Deep blue dawn in the courtyard of a mud house. Exactly two people, their faces clearly visible. On the left Bhanwari, 36, black odhni with a thin red border over her head, black blouse and long black skirt, white bangles, kneels and holds his hand with both her hands, amazed. On the right Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, sits on a low stool and smiles weakly. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bhanwari",
@@ -1587,7 +1587,7 @@
     },
     {
      "narration": "शहर के डॉक्टर ने फ़ोन पर कहा, 'ये दमा नहीं है। कोई इसे महीनों से थोड़ा-थोड़ा ज़हर दे रहा है। दिल सो रहा है। इसका तोड़ उसी के पास होगा... जिसने दिया है।'",
-     "image_prompt": "Inside a jeep, brown storm light. Exactly one woman, large, facing us: Inspector Shekhawat, 40, policewoman, sharp calm eyes, black hair in a tight bun, khaki police uniform, holds a phone to her ear, shocked, one hand on the steering wheel. No sign and no letters anywhere",
+     "image_prompt": "Inside a jeep, close-up through the open side window, brown storm light. Exactly one person, close-up, facing us: Inspector Shekhawat, 40, policewoman, sharp calm eyes, black hair in a tight bun, khaki police uniform, holds a mobile phone to her ear, shocked. Behind her only the empty seat. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "shekhawat"
@@ -1613,7 +1613,7 @@
     },
     {
      "narration": "हम दवाख़ाने लौटे। दरवाज़ा खुला था। अलमारी ख़ाली। डॉक्टर ग़ायब। मेज़ पर वो लाल जूता नहीं था। उसकी जगह... एक लिफ़ाफ़ा रखा था।",
-     "image_prompt": "Inside an abandoned village clinic, dim brown storm light, empty shelves, papers blown over the floor. In the middle a dark wooden desk with exactly one white envelope on it, nobody in the picture. No sign and no letters anywhere",
+     "image_prompt": "Inside an abandoned village clinic, dim brown storm light, empty wooden shelves, clean bare floor. In the middle, large, a dark wooden desk with exactly one closed white envelope on it, nobody in the picture. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1624,7 +1624,7 @@
     },
     {
      "narration": "मास्टर जी ने पढ़ा। फिर मेरी तरफ़ देखा। 'सच पढ़िए, मास्टर जी।' उनकी आवाज़ काँप गई। 'भँवरी। आज रात। अपनी बेटी के पास बैठना। और... दिल से रोना।'",
-     "image_prompt": "Inside a small village clinic, dim brown storm light, empty shelves. Exactly one man, large, facing us: Master ji, 50, grey moustache, beige sleeveless sweater over a white kurta, a white bandage around his head, lowers a small paper with a trembling hand and looks at us with pity. No sign and no letters anywhere",
+     "image_prompt": "Inside a small village clinic, dim brown storm light on his face, empty shelves. Exactly one man, from the waist up, facing us: Master ji, 50, thin man, wounded, a white bandage around his head above his glasses, grey hair, grey moustache, black-framed glasses, beige sleeveless sweater over a white kurta, brown cloth bag on his shoulder, lowers a small blank paper and looks at us with pity. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "master"
