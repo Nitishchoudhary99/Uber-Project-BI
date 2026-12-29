@@ -1811,7 +1811,10 @@
       "devesh"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "looks": {
+      "devesh": "Devesh, 38, Indian man, messy black hair, unkempt black beard, tired face, plain loose white cotton prison shirt and white trousers"
+     }
     },
     {
      "narration": "कल मुझसे ग़लती हो गई। आँखें अब पहले जैसी नहीं रहीं। दाल में नमक की जगह चीनी डाल दी। पूरी एक मुट्ठी। बिट्टू ने पहला कौर लिया। और बोला, 'वाह अम्मा! आज तो कमाल है!'",
