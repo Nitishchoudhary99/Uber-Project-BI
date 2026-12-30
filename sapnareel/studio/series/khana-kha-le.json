@@ -437,7 +437,7 @@
    "scenes": [
     {
      "narration": "मेरी रसोई में एक थाली है, जो दो साल से ढकी रखी है। मैंने उसे कभी धोया नहीं। उसे कोई नहीं छूता। वो... उस रात की थाली है।",
-     "image_prompt": "An old kitchen with clay pots and brass pots, dim light. On an old wooden shelf on the wall stands exactly one round steel plate, completely covered with an old white cotton cloth, thick dust and a cobweb on it. No sign and no letters anywhere",
+     "image_prompt": "An old Indian kitchen with clay pots and brass pots, dim light. In the middle of the picture, on an old wooden table, lies exactly one round plate hidden completely under an old white cotton cloth, only the thin steel rim of the plate looks out at the front, thick dust and a cobweb on the cloth. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
@@ -674,7 +674,7 @@
     },
     {
      "narration": "'तुम्हारी माँ कहाँ है, बिट्टू?' 'पता नहीं। अनाथालय के गेट पर एक टिफ़िन में छोड़ गई थीं मुझे। टिफ़िन में दो रोटियाँ भी थीं, अम्मा। मतलब... भूखा नहीं छोड़ा था।'",
-     "image_prompt": "Inside an old bedroom at night, warm lamp light. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, clean dry skin, a small sad smile, wet eyes. No sign and no letters anywhere",
+     "image_prompt": "Afternoon in an old bedroom, soft daylight from a window. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, a tiny gap in his left eyebrow, mustard yellow sweater, smooth clean dry face, a small sad smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1281,7 +1281,7 @@
    "scenes": [
     {
      "narration": "सोमवार। ठीक ग्यारह बजे। नया डिब्बा लेकर देवेश आया। 'मौसी! सुना वो लड़का अस्पताल में है? मैंने कहा था ना, नशेड़ी है।' मैंने उसे अंदर बिठाया।",
-     "image_prompt": "Day at an old carved wooden door. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, very short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, gold watch, smiles with false concern, a new round golden sweet box in his hands. No sign and no letters anywhere",
+     "image_prompt": "Day at an old carved wooden door. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, very short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, gold watch, smiles, a new round golden sweet box in his hands. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
