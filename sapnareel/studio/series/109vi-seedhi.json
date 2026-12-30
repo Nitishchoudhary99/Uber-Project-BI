@@ -226,7 +226,7 @@
     },
     {
      "narration": "तभी पीछे से एक काँपती आवाज़ आई। 'सूरज ढलने के बाद बावड़ी मत जाना।' मुड़कर देखा, तो एक बहुत बूढ़ी औरत खड़ी थी — केसर दादी।",
-     "image_prompt": "Dusk at the edge of a desert village, orange light on the horizon. Exactly one person, close-up of the face and shoulders, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, one eye clouded white with age, warm lantern light on her face, she warns us, very serious. No sign and no letters anywhere.",
+     "image_prompt": "Dusk at the edge of a desert village, orange light on the horizon. Exactly one person, close-up of the face and shoulders, facing us: Dadi Kesar, 78, very old Rajasthani village woman, deeply wrinkled dark face, silver nose ring, faded white odhni over her head, one cloudy white eye, she warns us, very serious. No sign and no letters anywhere",
      "camera": "pan-right",
      "refs": [
       "kesar"
@@ -242,10 +242,7 @@
       "Her cloudy eye stares straight ahead, her lips tremble",
       "Dust swirls around her feet as the light fades to dusk"
      ],
-     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni",
-     "looks": {
-      "kesar": "Dadi Kesar, 78, very old Indian village woman, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, one eye clouded white with age"
-     }
+     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni"
     },
     {
      "narration": "दादी की धुंधली आँख आरव पर टिक गई। उसका हाथ काँपने लगा। वो फुसफुसाई, 'तू... तू लौट आया? एक सौ तीस बरस बाद?'",
