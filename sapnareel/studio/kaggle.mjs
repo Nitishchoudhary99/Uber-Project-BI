@@ -72,9 +72,12 @@ if (cmd === "push") {
     const shots = sc.shots || (process.argv.includes("--full")
       ? [motion, `${motion} The movement continues naturally.`, `The camera slowly moves closer; ${motion}`, `${motion} The light slowly fades.`]
       : undefined);
+    // --tries N: the same movement N times with other seeds, one after the other in the file; the best one is cut out.
+    const tries = opt("tries", 1);
+    if (!shots && tries > 1) return { name: `e${e}-s${s}`, motion, shots: Array(tries).fill(motion), image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
     return { name: `e${e}-s${s}`, motion, shots, image_url: `${RAW}/${slug}-pictures/e${e}-s${s}.jpg` };
   });
-  const job = { scenes, steps: opt("steps", 30), frames: opt("frames", 81), width: opt("width", 480), height: opt("height", 832),
+  const job = { scenes, steps: opt("steps", 30), frames: opt("frames", 81), width: opt("width", 480), height: opt("height", 832), seed: opt("seed", 42),
     budget_s: opt("budget", 10.5 * 3600) };
   if (process.argv.includes("--fast")) Object.assign(job, { model: "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
     steps: opt("steps", 3), guidance: 1.0 });

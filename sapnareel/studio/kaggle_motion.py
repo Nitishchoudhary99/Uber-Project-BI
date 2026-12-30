@@ -33,7 +33,7 @@ VIDEO_MODEL = JOB.get("model") or MODEL
 # float16: on a T4 (no native bfloat16) only float16 gets the memory-efficient attention kernel;
 # bfloat16 falls back to plain attention and runs out of memory (seen Dec 2026).
 dtype = getattr(torch, JOB.get("dtype") or "float16")
-NEG = ("blurry, low quality, distorted face, deformed hands, extra fingers, extra people, morphing, flicker, "
+NEG = ("blurry, low quality, distorted face, deformed hands, extra hand, third hand, extra fingers, extra people, morphing, flicker, "
        "text, watermark, subtitles, static image, frozen")
 prompt_of = lambda sc: f"{sc['motion']}. Cinematic film shot, natural realistic motion, steady camera, consistent faces."
 
