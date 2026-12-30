@@ -296,13 +296,14 @@ function sceneClip(image, seconds, camera, out, { dim = false, fx = [], now = fa
  */
 function motionScene(image, moving, seconds, sc, out) {
   const SLOW = 0.75;
-  const DIS = 0.6;
+  const DIS = 0.3; // short, and with both pictures exactly on each other (align.py): 0.6 s of two sizes at once looked blurred
   sharpen([moving]);
   moving = hd(moving);
   const clipLen = secondsOf(moving) / SLOW;
   const motionPart = out.replace(/\.mp4$/, "-clip.mp4");
-  ff("-i", moving, "-vf", `setpts=PTS/${SLOW},fps=${FPS},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=${W}:${H}:flags=lanczos,unsharp=5:5:0.6,${GRADE},${VIGNETTE},format=yuv420p`,
+  const clip = (place = "") => ff("-i", moving, "-vf", `setpts=PTS/${SLOW},fps=${FPS},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',${place}scale=${W}:${H}:flags=lanczos,unsharp=5:5:0.6,${GRADE},${VIGNETTE},format=yuv420p`,
     "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", motionPart);
+  clip();
   if (seconds <= clipLen + 1) {
     ff("-i", motionPart, "-vf", `tpad=stop_mode=clone:stop_duration=${seconds}`, "-t", seconds.toFixed(3),
       "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
@@ -311,6 +312,13 @@ function motionScene(image, moving, seconds, sc, out) {
   const stillLen = seconds - clipLen + DIS;
   const still = out.replace(/\.mp4$/, "-still.mp4");
   sceneClip(image, stillLen, "zoom-out", still, { fx: sc.fx, now: true });
+  // The camera move ends a little closer than the clip begins: the clip is cut to the same part of the picture.
+  const [last, first] = ["-last.png", "-first.png"].map((x) => out.replace(/\.mp4$/, x));
+  ff("-sseof", (-DIS / 2 - 0.05).toFixed(2), "-i", still, "-frames:v", "1", last);
+  ff("-ss", (DIS / 2).toFixed(2), "-i", motionPart, "-frames:v", "1", first);
+  const [z, x, y] = sh("python3", [path.join(HERE, "align.py"), last, first]).split(" ").map(Number);
+  [last, first].forEach((f) => fs.rmSync(f));
+  if (z > 1.002) clip(`crop=iw/${z}:ih/${z}:iw*${x}:ih*${y},`);
   ff("-i", still, "-i", motionPart, "-filter_complex",
     `[0:v][1:v]xfade=transition=fade:duration=${DIS}:offset=${(stillLen - DIS).toFixed(3)},format=yuv420p[v]`,
     "-map", "[v]", "-t", seconds.toFixed(3), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out);
