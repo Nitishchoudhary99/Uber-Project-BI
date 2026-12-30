@@ -567,7 +567,8 @@
      ],
      "mood": "gussa",
      "motion": "The old woman firmly pushes the sweet box back into the man's hands while his smile slowly fades into anger",
-     "image_prompt_first": "close-up of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) pushing back the sweet box with steady hands, her eyes fierce, the man's smile fading in the background"
+     "image_prompt_first": "close-up of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) pushing back the sweet box with steady hands, her eyes fierce, the man's smile fading in the background",
+     "qc_ok": true
     },
     {
      "narration": "जाते जाते महेंद्र ने धीरे से कहा, उस डाकिया लड़की को समझा देना। पहाड़ों में रास्ते बहुत फिसलन भरे होते हैं।",
@@ -1052,7 +1053,8 @@
      ],
      "mood": "pyaar",
      "motion": "The elderly bride and groom smile shyly at each other as marigold petals float down around them",
-     "image_prompt_first": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) as an elderly bride in a red and gold saree and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) in a cream sherwani and Pahadi cap, smiling shyly at each other in the mandap"
+     "image_prompt_first": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) as an elderly bride in a red and gold saree and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) in a cream sherwani and Pahadi cap, smiling shyly at each other in the mandap",
+     "qc_ok": true
     },
     {
      "narration": "फेरों के बीच, मीरा ने शांति जी का आँचल थामा। सात फेरे। उनतालीस साल की देरी से। पर पूरे।",

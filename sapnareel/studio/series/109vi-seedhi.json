@@ -1981,7 +1981,8 @@
       "fog"
      ],
      "who": "rukmini",
-     "image_prompt_first": "Kabir's face in firelight with his mouth open and eyes white, a faint ghostly bride's face overlapping his"
+     "image_prompt_first": "Kabir's face in firelight with his mouth open and eyes white, a faint ghostly bride's face overlapping his",
+     "qc_ok": true
     },
     {
      "narration": "बाबा गरजे, 'कौन है तू? बोल!' आवाज़ ने जवाब दिया, 'मैं रुक्मणी हूँ। और मेरे तीन फेरे बाक़ी हैं।'",

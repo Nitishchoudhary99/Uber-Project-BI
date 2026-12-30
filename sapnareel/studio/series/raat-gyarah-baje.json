@@ -135,7 +135,8 @@
       "ishaan"
      ],
      "mood": "pyaar",
-     "image_prompt_first": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window"
+     "image_prompt_first": "the host frozen at the microphone, eyes wet, a woman's lips humming softly into an old phone in a dark room with a moon painted on the window",
+     "qc_ok": true
     }
    ]
   },

@@ -167,7 +167,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "morning in a misty mountain village, the woman kneeling under her window looking at small footprints in wet earth leading toward the forest"
+     "image_prompt_first": "morning in a misty mountain village, the woman kneeling under her window looking at small footprints in wet earth leading toward the forest",
+     "qc_ok": true
     },
     {
      "narration": "स्कूल की अलमारी में उसे एक पुराना रजिस्टर मिला। हर सात साल में, अमावस की रात, गाँव का एक बच्चा गायब हुआ था। बीस साल पहले वाले पन्ने पर एक नाम था, छोटू।",
@@ -178,7 +179,8 @@
       "dust"
      ],
      "mood": "dukh",
-     "image_prompt_first": "old dusty school register open on a wooden table, faded ink names, a woman's trembling finger stopping on one name, dust in a beam of light"
+     "image_prompt_first": "old dusty school register open on a wooden table, faded ink names, a woman's trembling finger stopping on one name, dust in a beam of light",
+     "qc_ok": true
     },
     {
      "narration": "बूढ़े वन-रक्षक हरि काका ने रजिस्टर देखा तो उनका चेहरा पीला पड़ गया। 'ये पन्ने बंद ही रहने दो, बेटी। इस गाँव में जो सवाल पूछता है, वो जंगल में मिलता है।'",

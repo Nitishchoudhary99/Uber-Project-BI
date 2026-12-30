@@ -1074,7 +1074,8 @@
       "kamini"
      ],
      "mood": "dar",
-     "image_prompt_first": "a glamorous cruel woman in a red saree entering slowly and clapping, two other women frozen"
+     "image_prompt_first": "a glamorous cruel woman in a red saree entering slowly and clapping, two other women frozen",
+     "qc_ok": true
     }
    ]
   },
