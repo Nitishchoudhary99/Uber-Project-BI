@@ -3245,11 +3245,9 @@
     },
     {
      "narration": "अगले दिन गाँव के गोताख़ोरों ने कोठरी से रुक्मणी को भी निकाला। मोहन और रुक्मणी की अस्थियाँ एक साथ गंगा में बहाई गईं, पति-पत्नी की तरह। केसर दादी ने हाथ जोड़े, और बरसों बाद चैन से मुस्कुराई।",
-     "image_prompt": "Golden morning at a wide calm river, marigold flowers float on the water. Exactly one person, large, from the chest up, facing us: Dadi Kesar, 78, deeply wrinkled dark face, silver nose ring, white odhni over her grey hair, silver bangles, her eyes closed, her hands folded in prayer in front of her chest, a soft happy smile.",
+     "image_prompt": "Golden morning at a wide calm river, marigold flowers float on the water. Close-up of exactly two very old wrinkled bare hands and bare forearms of an old village woman, many thick silver bangles on both wrists, folded in prayer, a soft white cotton shawl hangs from her arms, nobody's face in the picture. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "kesar"
-     ],
+     "refs": [],
      "fx": [
       "glow"
      ],
