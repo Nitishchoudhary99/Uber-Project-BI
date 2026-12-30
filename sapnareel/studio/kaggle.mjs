@@ -19,7 +19,9 @@ const API = "https://www.kaggle.com/api/v1/kernels.KernelsApiService";
 const USER = process.env.KAGGLE_USER;
 const TOKEN = process.env.KAGGLE_API_TOKEN;
 const SLUG = process.env.KAGGLE_SLUG || "kahanitv-motion";
-const RAW = process.env.PICTURES_BASE || "https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/main/sapnareel/studio/series";
+// The branch that holds the present pictures: on main there may be older ones (the clips of 30 Dec 2026 were made from those).
+const RAW = process.env.PICTURES_BASE
+  || `https://raw.githubusercontent.com/nitishchoudhary99/uber-project-bi/${process.env.PICTURES_BRANCH || "main"}/sapnareel/studio/series`;
 const [cmd, file, list] = process.argv.slice(2);
 // GPU type, e.g. NvidiaTeslaP100 when the T4 queue is long; default: Kaggle's choice (T4).
 const MACHINE = process.argv.includes("--machine") ? process.argv[process.argv.indexOf("--machine") + 1] : null;

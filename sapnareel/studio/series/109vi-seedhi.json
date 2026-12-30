@@ -255,14 +255,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "The old woman's hand tightens on his wrist, the lantern flame trembles, her lips move in a whisper",
+     "motion": "The old woman looks up at the young man, her eyes widen, her lips move in a slow whisper; her hand trembles and the lantern sways a little, its flame flickering warm light over her face; the young man blinks and breathes, his hair stirring in the evening wind",
      "who": "kesar",
-     "shots": [
-      "The old woman's hand tightens on his wrist, the lantern flame trembles, her lips move in a whisper",
-      "Aarav pulls back slightly, his eyes wide, breathing hard",
-      "Her bony fingers tremble, her eye fills with tears and fear",
-      "The lantern flame flickers wildly, shadows jump across both faces"
-     ],
      "image_prompt_first": "Dadi Kesar gripping Aarav's wrist with a bony hand, her cloudy eye wide with fear, Aarav startled, lantern light from below, dark lane",
      "qc_ok": true
     }
