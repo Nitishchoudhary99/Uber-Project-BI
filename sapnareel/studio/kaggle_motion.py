@@ -56,10 +56,21 @@ del tp
 torch.cuda.empty_cache()
 log("prompts encoded")
 
-# 2. The video model and the VAE on the first GPU, taking turns (CPU offload), VAE in tiles.
+# 2. The video model and the VAE, VAE in tiles. Two GPUs: the video model is split over both (a third on the first, which also
+#    holds the VAE; the rest on the second), because 704x1280 does not fit on one T4 (it missed 1 GB, 30 Dec 2026).
+#    One GPU: model and VAE take turns on it (CPU offload).
 vae = AutoencoderKLWan.from_pretrained(MODEL, subfolder="vae", torch_dtype=torch.float32)
-pipe = WanImageToVideoPipeline.from_pretrained(VIDEO_MODEL, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dtype)
-pipe.enable_model_cpu_offload(gpu_id=0)
+if two:
+    from diffusers import WanTransformer3DModel
+    tr = WanTransformer3DModel.from_pretrained(VIDEO_MODEL, subfolder="transformer", torch_dtype=dtype, device_map="auto",
+                                               max_memory={0: "4.5GiB", 1: "9GiB", "cpu": "1GiB"})
+    parts = list(getattr(tr, "hf_device_map", {}).values())
+    log("video model over the GPUs:", {str(d): parts.count(d) for d in set(parts)})
+    pipe = WanImageToVideoPipeline.from_pretrained(VIDEO_MODEL, transformer=tr, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dtype)
+    pipe.vae.to("cuda:0")
+else:
+    pipe = WanImageToVideoPipeline.from_pretrained(VIDEO_MODEL, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dtype)
+    pipe.enable_model_cpu_offload(gpu_id=0)
 try:
     pipe.vae.enable_tiling()
 except Exception as err:  # older diffusers
@@ -96,17 +107,27 @@ for sc in JOB["scenes"]:
             log("time budget used up inside", name)
             break
         pe, ne = embeds[(name, k)]
-        frames = pipe(
-            image=img,
-            prompt_embeds=pe.to("cuda:0"),
-            negative_prompt_embeds=ne.to("cuda:0"),
-            height=H,
-            width=W,
-            num_frames=JOB.get("frames", 81),
-            guidance_scale=JOB.get("guidance", 5.0),
-            num_inference_steps=JOB.get("steps", 30),
-            generator=torch.Generator("cpu").manual_seed(JOB.get("seed", 42) + k),
-        ).frames[0]
+        while True:
+            try:
+                frames = pipe(
+                    image=img.resize((W, H), Image.LANCZOS),
+                    prompt_embeds=pe.to("cuda:0"),
+                    negative_prompt_embeds=ne.to("cuda:0"),
+                    height=H,
+                    width=W,
+                    num_frames=JOB.get("frames", 81),
+                    guidance_scale=JOB.get("guidance", 5.0),
+                    num_inference_steps=JOB.get("steps", 30),
+                    generator=torch.Generator("cpu").manual_seed(JOB.get("seed", 42) + k),
+                ).frames[0]
+                break
+            except torch.OutOfMemoryError as err:  # one size smaller, rather than a whole session for nothing
+                small = [s for s in ((640, 1152), (576, 1024), (480, 832)) if s[0] < W]
+                log(f"{W}x{H} does not fit:", str(err)[:160])
+                if not small:
+                    raise
+                W, H = small[0]
+            torch.cuda.empty_cache()
         arr = np.asarray(frames, dtype=np.float32)
         if not np.isfinite(arr).all() or arr.mean() < 0.02:
             log(f"shot {name}#{k} came out broken (NaN or black, mean {np.nanmean(arr):.3f}); stopping this scene")
