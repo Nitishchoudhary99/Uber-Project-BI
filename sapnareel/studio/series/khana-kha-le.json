@@ -551,7 +551,7 @@
     },
     {
      "narration": "मैंने नंबर मिलाया। ऊपर से आवाज़ आई। 'कुकड़ूँ कूँ! कुकड़ूँ कूँ!' मुर्ग़ा। उसकी रिंगटोन मुर्ग़ा थी। बदल ली होगी। चालाक है।",
-     "image_prompt": "Soft morning light, old stone stairs far behind him. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a tiny gap in his left eyebrow, mustard yellow sweater, just woken up, looks straight at us with both eyes, a shy smile, holds a small plain black mobile phone up in one hand beside his shoulder. No sign and no letters anywhere",
+     "image_prompt": "Soft morning light, old stone wall behind him. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, thin face, messy curly black hair, light stubble, a tiny gap in his left eyebrow, mustard yellow sweater, just woken up, looks straight at us with both eyes, a shy smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -819,7 +819,8 @@
      "refs": [
       "devesh"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -1141,7 +1142,7 @@
     },
     {
      "narration": "वो सीढ़ियों पर आया। दीवार पकड़कर। चेहरा काग़ज़ जैसा सफ़ेद। पर मुस्कुरा रहा था। 'अम्मा... आज आपने मेरा नाम लिया।'",
-     "image_prompt": "Morning light on old stone stairs. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a tiny gap in his left eyebrow, mustard yellow sweater, a very pale sick face, tired eyes with dark shadows look straight at us, leans with his shoulder against the stone wall, a faint smile. No sign and no letters anywhere",
+     "image_prompt": "Morning light, old stone wall behind him. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, thin face, messy curly black hair, light stubble, a tiny gap in his left eyebrow, mustard yellow sweater, a pale sick face, dark shadows under his tired eyes, a faint smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1309,7 +1310,8 @@
       "devesh"
      ],
      "mood": "dar",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "'आप अकेली रह गईं फिर से। अब ज़िद छोड़ दीजिए, मौसी।' उसने काग़ज़ मेज़ पर रखे। घर के काग़ज़। 'बस एक दस्तख़त। फिर मैं आपको अपने पास ले जाऊँगा। माँ की तरह।'",
@@ -1436,7 +1438,7 @@
     },
     {
      "narration": "अस्पताल में बिट्टू ने चम्मच देखा, और मुँह फेर लिया। 'रहने दीजिए, अम्मा। चौबीस दिन हो गए। छह और। फिर आपका हिसाब बराबर।'",
-     "image_prompt": "Night in a hospital room, one lamp. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a tiny gap in his left eyebrow, light blue hospital shirt, a pale face, his head lies on a white pillow, looks past us to the side, a peaceful sad smile. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, soft warm light on his whole face, a white pillow behind his head. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, thin face, messy curly black hair, light stubble, a tiny gap in his left eyebrow, light blue hospital shirt, a pale face, a peaceful sad smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
