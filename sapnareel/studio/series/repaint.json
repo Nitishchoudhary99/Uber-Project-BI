@@ -1,1 +1,155 @@
-{}
+{
+ "malkin": {
+  "13.3": {
+   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, stands in the open doorway and smiles. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "13.6": {
+   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, holds up one small glass bottle in her hand, a cold face. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "15.1": {
+   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "15.2": {
+   "prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, she speaks sharply. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "15.5": {
+   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries and begs, her palms pressed together in front of her chin. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "3.2": {
+   "prompt": "Bright marble lobby of a five star hotel. Exactly one man, from the waist up, facing us: Raghav, 32, sharp jawline, very short black hair, light stubble, plain white shirt with sleeves rolled up, walks calmly toward us, a quiet proud look. No sign and no letters anywhere",
+   "refs": [
+    "raghu"
+   ]
+  },
+  "3.3": {
+   "prompt": "Daytime in the marble lounge of a five star hotel. Exactly two people, close together, from the waist up, both faces turned to us. On the left Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, one arm around the neck of the man. On the right Raghav, 32, sharp jawline, very short black hair, light stubble, plain white shirt with sleeves rolled up. Both laugh like old friends. No sign and no letters anywhere",
+   "refs": [
+    "tara",
+    "raghu"
+   ],
+   "looks": {
+    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "5.6": {
+   "prompt": "Midnight, the open doorway of a dark haveli bedroom, one weak lamp. Exactly one woman, from the waist up, facing us: Kamini, 45, sharp eyebrows, dark red lipstick, black hair in a tight bun, red silk saree, heavy diamond necklace, a cold smile, a small black pistol in her hand pointed to the floor. No sign and no letters anywhere",
+   "refs": [
+    "kamini"
+   ]
+  }
+ },
+ "aakhri-chitthi": {
+  "11.3": {
+   "prompt": "Afternoon, a wall of marigold garlands behind them, nobody else there. Exactly two elderly people stand close side by side, from the waist up, facing us. On the left the groom Harish, 62, white beard, round glasses, grey woollen cap, brown coat, a marigold garland around his neck. On the right the bride Shanti, 60, smooth silver hair combed back, thin glasses, bright red silk saree with a gold border, bright red blouse. Both smile. No sign and no letters anywhere",
+   "refs": [
+    "harish",
+    "shanti"
+   ]
+  }
+ },
+ "upar-wala-kamra": {
+  "3.1": {
+   "prompt": "The dark doorway of an attic room at night, candle light on her face. Exactly one woman, close-up, facing us: Meera, 34, long dark hair in one loose braid over her shoulder, maroon shawl over a cream kurta, her eyes full of longing, a small trembling smile. No sign and no letters anywhere",
+   "refs": [
+    "meera"
+   ]
+  },
+  "4.2": {
+   "prompt": "Inside an old wooden house in the hills at night, warm light of a fireplace. Exactly one man, close-up, facing us: Vikram, 38, tired kind eyes, short black hair with grey at the temples, light stubble, brown wool sweater over a checked shirt, one hand on his chest, he pours his heart out, desperate. No sign and no letters anywhere",
+   "refs": [
+    "vikram"
+   ]
+  },
+  "4.3": {
+   "prompt": "Inside an old wooden house in the hills at night, warm light of a fireplace. Exactly one man, close-up, facing us: Dr. Sen, 50, neat grey beard, rimless glasses, dark navy blazer, speaks very gently, his eyes full of pity. No sign and no letters anywhere",
+   "refs": [
+    "dr_sen"
+   ]
+  }
+ },
+ "109vi-seedhi": {
+  "9.8": {
+   "prompt": "Night in a dark room, one candle. Exactly one woman, close-up, facing us: Riya, 25, shoulder-length wavy dark hair, small gold hoop earrings, olive-green field jacket over a white T-shirt, reads an old leather diary that she holds open in both hands, only its brown cover is turned to us, horror on her face. No sign and no letters anywhere",
+   "refs": [
+    "riya"
+   ]
+  },
+  "10.4": {
+   "prompt": "An old stone stepwell in warm golden afternoon light. Exactly one girl, from the waist up, facing us: Rukmini, 19, beautiful Rajasthani village girl, kohl-lined eyes, gold nose ring, red odhni with a gold border over her hair, a round brass water pot on her head, a shy smile. No sign and no letters anywhere",
+   "refs": [
+    "rukmini_alive"
+   ]
+  },
+  "10.8": {
+   "prompt": "Orange sunset sky, seen from below. Exactly one man, from the waist up, facing us: Thakur Jaswant Singh, 45, cruel Rajput lord, thick upturned moustache, maroon safa turban with a jewel, embroidered angarkha, a sword at his waist, sits on a black horse and stares down at us like a hunter. No sign and no letters anywhere",
+   "refs": [
+    "jaswant"
+   ]
+  },
+  "23.4": {
+   "prompt": "Night, an open red wooden palanquin, warm oil lamp light. Exactly one man, from the waist up, facing us: Kabir, 27, full black beard, thick black-framed glasses, dressed as a groom in a cream embroidered sherwani and a maroon turban with strings of white flowers, sits inside the palanquin, his eyes closed as if asleep. No sign and no letters anywhere",
+   "refs": [
+    "kabir"
+   ],
+   "looks": {
+    "kabir": "Kabir, 27, full black beard, thick black-framed glasses, dressed as a groom in a cream embroidered sherwani and a maroon turban with strings of white flowers"
+   }
+  },
+  "23.5": {
+   "prompt": "Night, a red curtain behind him, warm oil lamp light on his face. Exactly one man, close-up, facing us: Kabir, 27, full black beard, thick black-framed glasses, dressed as a groom in a cream embroidered sherwani and a maroon turban with strings of white flowers, his eyes wide open, he has just woken up, frightened. No sign and no letters anywhere",
+   "refs": [
+    "kabir"
+   ],
+   "looks": {
+    "kabir": "Kabir, 27, full black beard, thick black-framed glasses, dressed as a groom in a cream embroidered sherwani and a maroon turban with strings of white flowers"
+   }
+  },
+  "23.6": {
+   "prompt": "Night, oil lamps far behind him. Exactly one man, close-up, facing us: Kabir, 27, full black beard, thick black-framed glasses, dressed as a groom in a cream embroidered sherwani and a maroon turban with strings of white flowers, weak and pale, he whispers something urgent. No sign and no letters anywhere",
+   "refs": [
+    "kabir"
+   ],
+   "looks": {
+    "kabir": "Kabir, 27, full black beard, thick black-framed glasses, dressed as a groom in a cream embroidered sherwani and a maroon turban with strings of white flowers"
+   }
+  },
+  "23.7": {
+   "prompt": "Night, the courtyard of an old haveli on fire. Tall flames burst out of the carved windows above, thick dust and small stones fall through the air. Nobody is there. No sign and no letters anywhere",
+   "refs": []
+  },
+  "23.8": {
+   "prompt": "Night, tall flames of a burning haveli gate. Exactly three people as dark silhouettes against the fire, their faces in deep shadow: a man runs towards us and carries another man over his shoulder, a woman runs beside him and holds his hand. No sign and no letters anywhere",
+   "refs": []
+  }
+ }
+}
