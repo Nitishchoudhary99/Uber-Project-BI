@@ -1058,18 +1058,12 @@
     },
     {
      "narration": "फेरों के बीच, मीरा ने शांति जी का आँचल थामा। सात फेरे। उनतालीस साल की देरी से। पर पूरे।",
-     "image_prompt": "Their wedding day, afternoon, a wall of marigold garlands behind them, nobody else there. Exactly two elderly people stand close side by side, from the waist up, facing us. On the left Harish, 62, white beard, round glasses, grey woollen cap, dressed as a groom in a brown coat with a marigold garland around his neck. On the right Shanti, 60, smooth silver hair combed back, thin glasses, dressed as a bride in a bright red silk saree with a gold border and a bright red blouse. Both smile gently, lips closed. No sign and no letters anywhere",
+     "image_prompt": "Afternoon in a stone courtyard, a wedding, golden light. Exactly two elderly people, seen from behind, walk slowly side by side around one small sacred fire in a square copper fire pot: a man with a grey woollen cap and a brown coat, and a woman with silver hair in a red silk saree with a gold border. Orange marigold garlands hang in front of them, marigold petals on the ground. No other people, no faces, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "harish",
-      "shanti"
-     ],
+     "refs": [],
      "mood": "pyaar",
      "image_prompt_first": "Meera (26, long black braid, khaki postal jacket, red woollen scarf) in a festive yellow suit holding the bride's dupatta as Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) walk around the sacred fire, family and children clapping",
-     "looks": {
-      "harish": "Harish, 62, white beard, round glasses, grey woollen cap, dressed as a groom in a brown coat with a marigold garland around his neck",
-      "shanti": "Shanti, 60, smooth silver hair combed back, thin glasses, dressed as a bride in a bright red silk saree with a gold border and a bright red blouse"
-     }
+     "qc_ok": true
     },
     {
      "narration": "भोला की माँ भी आई थीं। मीरा ने उनका हाथ पकड़कर उन्हें आगे बिठाया। बूढ़ी माँ ने कहा, आज मेरा भोला भी ख़ुश होगा।",

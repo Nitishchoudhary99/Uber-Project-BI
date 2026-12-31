@@ -239,7 +239,7 @@
     },
     {
      "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
-     "image_prompt": "Bright marble lobby of a five star hotel. Raghu in a plain white shirt walks in quietly, looking straight ahead. One doorman in a red uniform and turban stands beside the glass door and bows his head slightly, both arms at his sides. A hotel manager in a black suit hurries towards Raghu with folded hands. Exactly three people",
+     "image_prompt": "Bright marble lobby of a five star hotel. Exactly one man, from the waist up, facing us: Raghav, 32, sharp jawline, very short black hair, light stubble, plain white shirt with sleeves rolled up, walks calmly toward us, a quiet proud look. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "raghu"
@@ -248,15 +248,13 @@
     },
     {
      "narration": "फिर एक ख़ूबसूरत औरत आई, तारा। उसने रघु को गले लगाया, और गाल चूम लिया। अनन्या के हाथ से फूलों का गुलदस्ता छूट गया।",
-     "image_prompt": "Daytime in the marble lounge of a five star hotel. Exactly two people, large in the picture, both faces turned to us. Tara, 28, short black hair that ends at her chin, pearl earrings, pale pink saree with small flowers and a dark red blouse, throws both arms around the neck of Raghav, 32, short black hair, light stubble, white shirt with rolled sleeves, and leans her cheek against his cheek; both laugh with joy like old friends who meet again. In the front at the bottom a bouquet of red and white roses lies fallen on the shining marble floor, loose petals around it",
+     "image_prompt": "Daytime in the bright marble lounge of a five star hotel. Close-up, low to the ground: two red roses with green leaves have fallen on the white marble floor, a few red petals lie around them. Behind them, soft, an empty sofa and a sunny window. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara",
-      "raghu"
-     ],
+     "refs": [],
      "mood": "dukh",
      "motion": "The bouquet of flowers slowly falls from the woman's hand to the marble floor while in the background the elegant woman hugs the man",
-     "image_prompt_first": "an elegant beautiful woman in a pastel designer saree hugging the man warmly in a hotel lounge, in the foreground a bouquet of flowers falling from another woman's hand"
+     "image_prompt_first": "an elegant beautiful woman in a pastel designer saree hugging the man warmly in a hotel lounge, in the foreground a bouquet of flowers falling from another woman's hand",
+     "qc_ok": true
     },
     {
      "narration": "घर लौटकर अनन्या ने कुछ नहीं कहा। पर उस रात उसकी सिसकियाँ, रघु ने दीवार के उस पार सुनीं।",
@@ -987,12 +985,11 @@
     },
     {
      "narration": "महीनों से कोई राघव को धीरे-धीरे मार रहा था। और राघव का खाना, बचपन से, सिर्फ़ एक इंसान बनाता था। गलियारे के उस पार, मोतियों वाले कानों में एक औरत चुपचाप खड़ी थी। तारा।",
-     "image_prompt": "a hospital corridor at night, a woman with short hair and pearl earrings watching from far away, unreadable face",
+     "image_prompt": "Night, a long dark hospital corridor with a shiny floor. Far away at the end of the corridor stands exactly one woman in a saree with short hair, only a black silhouette against the pale light of the last window. No other people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara"
-     ],
-     "mood": "dar"
+     "refs": [],
+     "mood": "dar",
+     "image_prompt_first": "a hospital corridor at night, a woman with short hair and pearl earrings watching from far away, unreadable face"
     }
    ]
   },

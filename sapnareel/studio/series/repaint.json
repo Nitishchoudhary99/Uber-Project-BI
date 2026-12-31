@@ -1,35 +1,29 @@
 {
  "malkin": {
-  "3.2": {
-   "prompt": "Bright marble lobby of a five star hotel. Exactly one man, from the waist up, facing us: Raghav, 32, sharp jawline, very short black hair, light stubble, plain white shirt with sleeves rolled up, walks calmly toward us, a quiet proud look. No sign and no letters anywhere",
-   "refs": [
-    "raghu"
-   ]
-  },
-  "3.3": {
-   "prompt": "Daytime in the bright marble lounge of a five star hotel. Close-up, low to the ground: exactly one bouquet of red roses has just fallen on the white marble floor, a few red petals lie around it. Behind it, soft, an empty sofa and a sunny window. No people. No sign and no letters anywhere",
-   "refs": []
-  },
   "5.6": {
    "prompt": "Midnight, the open doorway of a dark haveli bedroom, one weak lamp. Exactly one woman, from the waist up, facing us: Kamini, 45, sharp eyebrows, dark red lipstick, black hair in a tight bun, red silk saree, heavy diamond necklace, a cold smile, a small black pistol in her hand pointed to the floor. No sign and no letters anywhere",
    "refs": [
     "kamini"
    ]
   },
-  "12.7": {
-   "prompt": "Night, a long dark hospital corridor with a shiny floor. Far away at the end of the corridor stands exactly one woman in a saree with short hair, only a black silhouette against the pale light of the last window. No other people. No sign and no letters anywhere",
-   "refs": []
-  },
   "14.1": {
-   "prompt": "Night in a haveli bedroom, one warm lamp. Close-up, low to the ground: exactly one small glass bottle lies broken on the white marble floor, a little clear liquid runs out of it, pieces of glass shine in the lamp light. Soft dark room behind. No people. No sign and no letters anywhere",
+   "prompt": "Night in a haveli bedroom, one warm lamp. Close-up, low to the ground: exactly one small glass bottle has fallen over on the white marble floor, a little liquid runs out of it, a few small pieces of glass lie beside it. Soft dark bedroom behind. No people. No sign and no letters anywhere",
    "refs": []
   },
   "14.4": {
-   "prompt": "A golden summer morning long ago in the garden of an old haveli. Exactly two children, far away, seen from behind: a tall boy of 12 in a white kurta walks slowly and a very small girl in a pink frock holds his finger and walks beside him. Soft golden light. No other people. No sign and no letters anywhere",
+   "prompt": "A golden summer sunrise long ago, a wide garden path of an old haveli. Far away on the path, small in the picture, exactly two children walk away from us hand in hand, only two dark silhouettes against the bright golden light: one tall boy and one very small girl. No other people. No sign and no letters anywhere",
    "refs": []
   },
   "14.6": {
-   "prompt": "Night in a dark garage. Exactly one man stands beside a black car, only a black silhouette against the pale light of a half open shutter behind him, he holds a phone to his ear. No other people. No sign and no letters anywhere",
+   "prompt": "Night in a dark garage. Close-up: exactly one mobile phone lies on the black bonnet of a parked car, its empty screen glows pale blue and lights the dusty metal. Everything else is dark. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "3.2": {
+   "prompt": "Daytime at the grand entrance of a five star hotel, golden light from the lobby. Exactly one doorman, 50, big grey moustache, dark red uniform coat with gold buttons and a cream turban, stands beside the open glass door and bows his head politely with folded hands. No other people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "12.7": {
+   "prompt": "Deep night, a dark hospital corridor, only a dim blue light. At the far end is one window with the black night sky and a full moon. In front of the window stands exactly one woman in a saree with short hair, far away, a dark shadow, her face not visible. No other people. No sign and no letters anywhere",
    "refs": []
   }
  },
@@ -101,12 +95,6 @@
   },
   "23.8": {
    "prompt": "Night, tall flames of a burning haveli gate. Exactly three people as dark silhouettes against the fire, their faces in deep shadow: a man runs towards us and carries another man over his shoulder, a woman runs beside him and holds his hand. No sign and no letters anywhere",
-   "refs": []
-  }
- },
- "aakhri-chitthi": {
-  "11.3": {
-   "prompt": "Afternoon in a stone courtyard, a wedding, golden light. Exactly two elderly people, seen from behind, walk slowly side by side around one small sacred fire in a square copper fire pot: a man with a grey woollen cap and a brown coat, and a woman with silver hair in a red silk saree with a gold border. Orange marigold garlands hang in front of them, marigold petals on the ground. No other people, no faces, no sign and no letters anywhere",
    "refs": []
   }
  }
