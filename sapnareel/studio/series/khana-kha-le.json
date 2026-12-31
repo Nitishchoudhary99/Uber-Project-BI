@@ -1440,20 +1440,16 @@
     },
     {
      "narration": "अस्पताल में बिट्टू ने चम्मच देखा, और मुँह फेर लिया। 'रहने दीजिए, अम्मा। चौबीस दिन हो गए। छह और। फिर आपका हिसाब बराबर।'",
-     "image_prompt": "Night in a hospital ward, bright warm white ceiling light evenly on his whole face, plain wall behind him. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, lean, thin face, clear skin, messy curly black hair, very light stubble, natural soft eyebrows, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, a pale face, tired calm eyes, a small sad smile, lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one warm lamp. Close-up of exactly one old wrinkled hand holding exactly one steel spoon full of dark brown syrup, a white hospital bed far behind, out of focus. No face, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "dukh"
     },
     {
      "narration": "मेरे हाथ से चम्मच गिर गया। 'तू जानता है, मैंने क्या किया।' 'हाँ।' 'तू जानता है, मैं कौन हूँ।' 'पहले दिन से, अम्मा। मैं इश्तिहार पढ़कर नहीं आया था। मैं पता पढ़कर आया था।'",
-     "image_prompt": "Night in a hospital ward, bright warm white ceiling light evenly on his whole face, plain wall behind him. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, lean, thin face, clear skin, messy curly black hair, very light stubble, natural soft eyebrows, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, a pale face, a warm trusting smile, lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one warm lamp. Close-up of the floor: exactly one steel spoon lies in a small puddle of spilled dark brown syrup on pale floor tiles, the metal wheel of a hospital bed behind it, out of focus. No people, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "dukh"
     },
     {
@@ -1468,11 +1464,9 @@
     },
     {
      "narration": "उसने दवा पी ली। आँखें बंद कीं। और दो साल बाद, मेरे बेटे की आख़िरी रात... मेरे सामने खुलने लगी। 'अम्मा, अमन भैया को गाड़ी ने एक बार नहीं मारा था।'",
-     "image_prompt": "Night in a hospital ward, bright warm white ceiling light evenly on his whole face, plain wall behind him. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, lean, thin face, clear skin, messy curly black hair, very light stubble, natural soft eyebrows, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, eyes wide open with fear, eyebrows raised, lips slightly open. No sign and no letters anywhere",
+     "image_prompt": "Night, a long empty wet road after rain, thin fog, exactly one street lamp, two bright car headlights far away come out of the dark towards us. No people, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "dar"
     }
    ]
@@ -1516,15 +1510,14 @@
      "mood": "dar",
      "fx": [
       "rain"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "'मैं भैया के पास बैठा। उनका सिर अपनी गोद में रखा। मेरा फ़ोन बंद था। मैं बस बोलता रहा। सॉरी भाई। सॉरी। आँखें बंद मत करना।'",
-     "image_prompt": "Night, rain, one street lamp. Exactly one man, large: Bittu, 27, messy wet curly black hair, wet green checked shirt, sits on the wet black road, looks down and weeps, rain on his face. No sign and no letters anywhere",
+     "image_prompt": "Night, rain, a wet black road shines under one street lamp. Close-up, low to the ground: exactly one small square gift box with a red ribbon lies on the wet road, and beside it exactly one black mobile phone with a dark cracked screen, raindrops splash around them. No people, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "dukh",
      "fx": [
       "rain"
@@ -1537,7 +1530,8 @@
      "refs": [
       "amma"
      ],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "'फिर पुलिस की जीप आई। उसमें से वही आदमी उतरा, अम्मा। गाड़ी वाला। दरोगा के साथ हँसता हुआ। मेरा पुराना रिकॉर्ड था। मुझे लगा, सब मेरे सिर डाल देंगे। मैं... भाग गया।'",
@@ -1713,11 +1707,9 @@
     },
     {
      "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
-     "image_prompt": "Night in a hospital ward, bright warm white ceiling light evenly on his whole face, plain wall behind him. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, lean, thin face, clear skin, messy curly black hair, very light stubble, natural soft eyebrows, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, a pale face, desperate and afraid, lips slightly open. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one warm lamp. Close-up of exactly two hands on a white bed sheet: the hand of a young man in a light blue sleeve holds the wrinkled hand of an old woman tightly. No faces, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "dar"
     },
     {
@@ -1906,11 +1898,9 @@
     },
     {
      "narration": "चार बजे। पाँच बजे। खिड़की के बाहर गंगा नीली हुई। फिर सुनहरी। और उसकी उँगलियों ने मेरा पल्लू पकड़ लिया। 'अम्मा... भूख लगी है।'",
-     "image_prompt": "Early morning in a hospital room, golden sunlight on his whole face. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, thin face, messy curly black hair, light stubble, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, a pale face, smiles weakly at us. No sign and no letters anywhere",
+     "image_prompt": "Early morning, golden sunlight on a white hospital bed sheet. Close-up of exactly one hand of a young man in a light blue sleeve, his fingers hold the edge of a cream cotton cloth with a maroon border. No face, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "bittu"
-     ],
+     "refs": [],
      "mood": "khushi",
      "fx": [
       "glow"
