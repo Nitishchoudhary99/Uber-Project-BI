@@ -557,7 +557,8 @@
       "bittu"
      ],
      "mood": "khushi",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "थप्पड़ वाली बात उसने दोबारा नहीं छेड़ी। बस शाम को बोला, 'अम्मा, चलिए।' मुझे नाव पर बिठाया। दो साल से मैं गंगा के सामने रहती थी। और एक बार भी नाव में नहीं बैठी थी।",
@@ -1148,7 +1149,8 @@
       "bittu"
      ],
      "mood": "dukh",
-     "light": "day"
+     "light": "day",
+     "qc_ok": true
     },
     {
      "narration": "और वो आख़िरी तीन सीढ़ियाँ... एक साथ गिरा। कटोरा मेरे हाथ से छूटा। सफ़ेद खीर पर एक लाल बूँद गिरी। फिर दूसरी। उसके होंठों से।",
@@ -1438,7 +1440,7 @@
     },
     {
      "narration": "अस्पताल में बिट्टू ने चम्मच देखा, और मुँह फेर लिया। 'रहने दीजिए, अम्मा। चौबीस दिन हो गए। छह और। फिर आपका हिसाब बराबर।'",
-     "image_prompt": "Night in a hospital room, soft warm light on his whole face, a white pillow behind his head. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, thin face, messy curly black hair, light stubble, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, a pale face, a peaceful sad smile. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, a warm lamp on the right side of the picture lights his whole face. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, lean, thin face, clear skin, messy curly black hair, light stubble, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, a pale face, tired calm eyes, a small sad smile, lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1466,7 +1468,7 @@
     },
     {
      "narration": "उसने दवा पी ली। आँखें बंद कीं। और दो साल बाद, मेरे बेटे की आख़िरी रात... मेरे सामने खुलने लगी। 'अम्मा, अमन भैया को गाड़ी ने एक बार नहीं मारा था।'",
-     "image_prompt": "Night in a hospital room, a lamp on the right side of the picture lights his whole face brightly. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, thin face, messy curly black hair, light stubble, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, frightened eyes, he remembers something terrible. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, bright white lamp light evenly on his whole face, plain grey wall. Exactly one man, extreme close-up of his face from forehead to chin, facing us: Bittu, 27, lean, thin face, clear skin, messy curly black hair, light stubble, a tiny gap in his left eyebrow (the eyebrow on the right side of the picture), light blue hospital shirt, white pillow behind him, eyes wide open with fear, eyebrows raised, lips slightly open. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
