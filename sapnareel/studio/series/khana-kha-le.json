@@ -182,7 +182,7 @@
    "scenes": [
     {
      "narration": "उसने कौर तोड़ा। और रुक गया। 'अम्मा, आप नहीं खाएँगी?' मेरा दिल मुँह में आ गया। मैंने कहा, 'माँ बाद में खाती है, बेटा।' वो मुस्कुराया। और खा गया।",
-     "image_prompt": "Inside an old kitchen, soft warm light on his whole face. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a clearly visible tiny gap in his left eyebrow, mustard yellow sweater, holds a piece of roti dipped in dal in front of his chin and looks up at us, he has just stopped eating. No sign and no letters anywhere",
+     "image_prompt": "Night, inside an old kitchen, dark window, soft warm firelight on his whole face. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a clearly visible tiny gap in his left eyebrow, mustard yellow sweater, holds a piece of roti dipped in dal in front of his chin and looks up at us, he has just stopped eating. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
@@ -1079,7 +1079,7 @@
     },
     {
      "narration": "कोई अपने क़ातिल से ऐसे प्यार नहीं करता। ऐसे प्यार... सिर्फ़ बेटे करते हैं।",
-     "image_prompt": "Inside an old kitchen, warm firelight on his whole face. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a clearly visible tiny gap in his left eyebrow, mustard yellow sweater, holds up an empty steel bowl under his chin with both hands and smiles lovingly at us. No sign and no letters anywhere",
+     "image_prompt": "Night, inside an old kitchen, dark window, warm firelight on his whole face. Exactly one man, close-up, facing us: Bittu, 27, messy curly black hair, light stubble, a clearly visible tiny gap in his left eyebrow, mustard yellow sweater, holds up an empty steel bowl under his chin with both hands and smiles lovingly at us. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "bittu"
