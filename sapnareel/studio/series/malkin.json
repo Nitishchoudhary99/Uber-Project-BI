@@ -1022,7 +1022,7 @@
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
-     "image_prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, stands in the open doorway and smiles. No sign and no letters anywhere",
+     "image_prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, close to us in the open doorway, a cold smile, lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -1030,7 +1030,7 @@
      "mood": "dar",
      "image_prompt_first": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial",
      "looks": {
-      "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
      }
     },
     {
@@ -1167,26 +1167,26 @@
    "scenes": [
     {
      "narration": "मुंबई, सिंघानिया टावर, पचपनवीं मंज़िल। शीशे का बोर्ड रूम। बारह लोग। सबसे ऊपर तारा। बगल में कामिनी। और एक कुर्सी ख़ाली। चेयरमैन की।",
-     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
+     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
      "camera": "drone-in",
      "refs": [
       "tara"
      ],
      "image_prompt_first": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table",
      "looks": {
-      "tara": "Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
      }
     },
     {
      "narration": "तारा खड़ी हुई। 'राघव ज़ख़्मी है। और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी? वोट कीजिए।'",
-     "image_prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, she speaks sharply. No sign and no letters anywhere",
+     "image_prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "tara"
      ],
      "image_prompt_first": "a woman with short hair addressing a boardroom confidently, men in suits nodding",
      "looks": {
-      "tara": "Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
      }
     },
     {
@@ -1212,7 +1212,7 @@
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
-     "image_prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman alone, from the waist up, facing us: Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, on her knees, cries and begs, her palms pressed together. No sign and no letters anywhere",
+     "image_prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries, lips closed, tears on her cheeks. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -1220,7 +1220,7 @@
      "mood": "dukh",
      "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
      "looks": {
-      "tara": "Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
      }
     },
     {

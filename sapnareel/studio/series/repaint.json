@@ -1,32 +1,5 @@
 {
  "malkin": {
-  "15.1": {
-   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-   }
-  },
-  "15.2": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, lips closed. No sign and no letters anywhere",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-   }
-  },
-  "15.5": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries, lips closed, tears on her cheeks. No sign and no letters anywhere",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-   }
-  },
   "3.2": {
    "prompt": "Bright marble lobby of a five star hotel. Exactly one man, from the waist up, facing us: Raghav, 32, sharp jawline, very short black hair, light stubble, plain white shirt with sleeves rolled up, walks calmly toward us, a quiet proud look. No sign and no letters anywhere",
    "refs": [
@@ -48,15 +21,6 @@
    "refs": [
     "kamini"
    ]
-  },
-  "13.3": {
-   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, close to us in the open doorway, a cold smile, lips closed. No sign and no letters anywhere",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-   }
   }
  },
  "aakhri-chitthi": {
