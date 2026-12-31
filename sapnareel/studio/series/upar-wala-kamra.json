@@ -252,7 +252,8 @@
       "meera"
      ],
      "who": "vikram",
-     "image_prompt_first": "Vikram on his knees crying, Meera's hand on his shoulder, candlelight, tears"
+     "image_prompt_first": "Vikram on his knees crying, Meera's hand on his shoulder, candlelight, tears",
+     "qc_ok": true
     },
     {
      "narration": "मीरा ने कुछ नहीं कहा। बस उसकी आँखों में एक अजीब सा दुख था — जैसे कोई बात हो, जो वो चाहकर भी कह नहीं पा रही थी।",
@@ -296,7 +297,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Kamla Devi walking away down a foggy path toward a small hill temple, ringing its bell, Vikram watching from the porch"
+     "image_prompt_first": "Kamla Devi walking away down a foggy path toward a small hill temple, ringing its bell, Vikram watching from the porch",
+     "qc_ok": true
     }
    ],
    "music": "emotional reunion film score, warm strings and sarangi, slow, bittersweet longing, gentle piano, no drums"
@@ -312,7 +314,8 @@
      "refs": [
       "dr_sen",
       "vikram"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "अंगीठी के पास विक्रम ने सब कह डाला। 'मैं उसे रोज़ देखता हूँ, डॉक्टर साहब। ऊपर वाले कमरे में। वो लोरी गाती है, और पीहू उसके पास सोती है।'",
@@ -346,7 +349,8 @@
       "vikram",
       "dr_sen"
      ],
-     "who": "vikram"
+     "who": "vikram",
+     "qc_ok": true
     },
     {
      "narration": "डॉक्टर ने उधर देखा। कुर्सी ख़ाली थी। उस पर बस एक छोटा सा पीला स्वेटर रखा था। पीहू का स्वेटर, जो एक साल से किसी ने नहीं पहना था।",
@@ -356,7 +360,8 @@
       "dust"
      ],
      "image_prompt_first": "an empty armchair in the corner with a small yellow woollen cardigan lying on it, dim light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "पीहू दरवाज़े पर खड़ी थी, पापा को देख रही थी। पर डॉक्टर सेन की नज़र उसके आर-पार निकल गई। जैसे वहाँ कोई था ही नहीं।",
@@ -368,7 +373,8 @@
      ],
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     }
    ],
    "music": "quiet tense film score, low sustained strings, soft heartbeat pulse, uneasy piano notes, slow suspense, no melody hooks"

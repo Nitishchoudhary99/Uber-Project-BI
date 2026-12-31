@@ -242,7 +242,8 @@
       "Her cloudy eye stares straight ahead, her lips tremble",
       "Dust swirls around her feet as the light fades to dusk"
      ],
-     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni"
+     "image_prompt_first": "Dadi Kesar standing in a dusty village lane at dusk holding an oil lantern, staring intensely, the wind moving her white odhni",
+     "qc_ok": true
     },
     {
      "narration": "दादी की धुंधली आँख आरव पर टिक गई। उसका हाथ काँपने लगा। वो फुसफुसाई, 'तू... तू लौट आया? एक सौ तीस बरस बाद?'",
@@ -1054,7 +1055,8 @@
       "flicker"
      ],
      "image_prompt_first": "Close-up of yellowed brittle diary pages with old handwriting in dark ink, a candle beside, hands turning a page",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "रिया पन्ने पलटती गई। हर पन्ने पर एक ही नाम था। रुक्मणी। रुक्मणी। रुक्मणी। जैसे कोई पागलपन।",
@@ -1064,7 +1066,8 @@
       "flicker"
      ],
      "image_prompt_first": "Old diary pages filled with the same word written again and again obsessively in old ink, smudges, candlelight",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "आख़िरी पन्ना बाक़ी सबसे अलग था। वो स्याही से नहीं, सूखे ख़ून से लिखा था — 'मैंने उसे एक सौ नौवीं सीढ़ी में चुनवा दिया।'",
@@ -1109,7 +1112,8 @@
       "dust"
      ],
      "motion": "Mohan strikes the chisel with a hammer, stone dust flying",
-     "image_prompt_first": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan carving a step with a chisel"
+     "image_prompt_first": "1897, sepia faded film look, a stepwell under construction in a green Rajasthani village, workers carrying stones, Mohan carving a step with a chisel",
+     "qc_ok": true
     },
     {
      "narration": "मोहन के हाथों में जादू था। जिस पत्थर को छूता, वो फूल बन जाता। बावड़ी की हर दीवार पर उसने कमल और मोर उकेरे थे।",
@@ -1149,7 +1153,8 @@
       "glow"
      ],
      "who": "mohan",
-     "image_prompt_first": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water"
+     "image_prompt_first": "1897 sepia, Rukmini laughing and splashing water at Mohan at the bottom of the stepwell, both young and happy, sunlight on the water",
+     "qc_ok": true
     },
     {
      "narration": "एक शाम दोनों सबसे नीचे की सीढ़ी पर बैठे थे। मोहन ने उसकी कलाई पर लाल धागे का कंगन बाँधा, और रुक्मणी ने वैसा ही एक धागा मोहन की कलाई पर। 'ये हमारा वादा है।'",
@@ -1163,7 +1168,8 @@
       "glow"
      ],
      "who": "mohan",
-     "image_prompt_first": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light"
+     "image_prompt_first": "1897 sepia, sunset, Mohan tying a red thread bracelet on Rukmini's wrist as they sit on the lowest step by the water, warm romantic light",
+     "qc_ok": true
     },
     {
      "narration": "रिया रुककर बोली, 'ये सब ठाकुर ने लिखा है... इतने ध्यान से। जैसे वो रोज़ इन्हें देख रहा था।'",
@@ -2481,7 +2487,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "रेत पर गहरी लकीरें थीं, जैसे कोई भारी चीज़ घसीटी गई हो। वो सीधा हवेली की पहाड़ी तक जाती थीं।",
@@ -2489,7 +2496,8 @@
      "camera": "zoom-in",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "हवेली का आँगन दीयों से जगमगा रहा था। बीच में एक पुरानी लाल डोली रखी थी, फूलों से सजी।",
@@ -2499,7 +2507,8 @@
       "glow",
       "flicker"
      ],
-     "motion": "The lamp flames flicker all together, petals stir on the ground"
+     "motion": "The lamp flames flicker all together, petals stir on the ground",
+     "qc_ok": true
     },
     {
      "narration": "आरव ने डोली का परदा हटाया। अंदर कबीर बैठा था। दूल्हे के कपड़ों में, सेहरा बँधा, आँखें बंद।",
@@ -3245,7 +3254,8 @@
      "fx": [
       "glow"
      ],
-     "image_prompt_first": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water"
+     "image_prompt_first": "Dadi Kesar sitting peacefully with eyes closed and hands folded at a river ghat at dawn, flowers floating on the water",
+     "qc_ok": true
     },
     {
      "narration": "कबीर पूरी तरह ठीक था। बस अब वो कभी अकेले पानी के पास नहीं जाता। और ब्याह के गानों से उसे चिढ़ हो गई थी।",

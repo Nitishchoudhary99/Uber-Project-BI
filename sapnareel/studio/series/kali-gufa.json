@@ -253,7 +253,8 @@
      "refs": [
       "sharda"
      ],
-     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow"
+     "image_prompt_first": "inside a dark cave, a woman leaning over a still black pool, her reflection turning into a pale woman with loose hair and sad eyes, silver glow",
+     "qc_ok": true
     },
     {
      "narration": "अचानक अंधेरे से दो ठंडे हाथ निकले और गौरी की कलाई जकड़ ली। वो चीखी। कोई उसे गुफा के और अंदर खींच रहा था।",
@@ -262,7 +263,8 @@
      "refs": [
       "gauri"
      ],
-     "image_prompt_first": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror"
+     "image_prompt_first": "pale cold hands reaching out of cave darkness gripping a woman's wrists, lantern falling and rolling, horror",
+     "qc_ok": true
     },
     {
      "narration": "हरि काका ने पूरी ताक़त से उसे पीछे खींचा। बाहर पहुँचकर वो हाँफते हुए बोले, 'वो तुम्हारी माँ शारदा थी। जिस रात छोटू गया, उसी रात वो भी इसी गुफा में गई थी, और कभी नहीं लौटी।'",

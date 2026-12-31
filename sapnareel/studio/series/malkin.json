@@ -234,7 +234,8 @@
       "raghu"
      ],
      "mood": "dar",
-     "image_prompt_first": "the young woman in a dupatta hiding behind a pillar in a busy Udaipur street at morning, watching the man walk ahead"
+     "image_prompt_first": "the young woman in a dupatta hiding behind a pillar in a busy Udaipur street at morning, watching the man walk ahead",
+     "qc_ok": true
     },
     {
      "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
@@ -288,7 +289,8 @@
      ],
      "mood": "dar",
      "motion": "Morning light slowly moves across the unconscious old man on the bed as the camera closes in on the spilled milk glass and the wristwatch beside it",
-     "image_prompt_first": "an older Indian man in a silk kurta unconscious on a carved bed in the morning light, a spilled glass of milk and a man's wristwatch on the side table"
+     "image_prompt_first": "an older Indian man in a silk kurta unconscious on a carved bed in the morning light, a spilled glass of milk and a man's wristwatch on the side table",
+     "qc_ok": true
     }
    ]
   },
@@ -381,7 +383,8 @@
      ],
      "mood": "dukh",
      "motion": "Through the iron bars the man slowly reaches his hand toward the woman's hand, both with tears in their eyes, harsh light flickering",
-     "image_prompt_first": "a dim prison visiting room, the young woman facing the man through iron bars, both lit by a harsh single light, emotional confrontation"
+     "image_prompt_first": "a dim prison visiting room, the young woman facing the man through iron bars, both lit by a harsh single light, emotional confrontation",
+     "qc_ok": true
     },
     {
      "narration": "रघु की आँखें भर आईं। बोला, हवेली में आया था बदले के लिए। पर उस मंडप में, तुम्हारे आँसू देखकर, मैं बदला भूल गया। हर फेरा सच था अनन्या।",
@@ -741,7 +744,8 @@
       "samar"
      ],
      "mood": "gussa",
-     "image_prompt_first": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor"
+     "image_prompt_first": "an arrogant man in a white suit walking out of a royal bedroom smirking at the hero in a corridor",
+     "qc_ok": true
     }
    ]
   },
@@ -1051,7 +1055,8 @@
      "image_prompt_first": "a cruel confession in a dim room, the woman with short hair leaning in close",
      "looks": {
       "tara": "Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "अनन्या पीछे हटी। दरवाज़े का हैंडल घुमाया। बंद। तारा ने शीशी खोली। 'घबराओ मत। ये दर्द नहीं देता। बस नींद आती है, धीरे-धीरे। जैसे भैया को आ रही थी।'",
@@ -1194,7 +1199,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "gussa",
-     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree"
+     "image_prompt_first": "the hero with a bandaged shoulder walking into a boardroom in a black suit, his wife beside him in a royal saree",
+     "qc_ok": true
     },
     {
      "narration": "अनन्या ने एक पेन-ड्राइव लगाई। स्क्रीन पर समर का चेहरा आया। मरने से एक रात पहले रिकॉर्ड किया हुआ। और उसकी ज़ुबानी, तारा और कामिनी की पूरी साज़िश।",
@@ -1445,7 +1451,8 @@
      "image_prompt_first": "the hero pulling a veil off a maid, revealing a woman with short hair, shock",
      "looks": {
       "tara": "Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "तारा पागलों की तरह हँसी। 'कामिनी ने भेजा है मुझे। उसके पास वो है, जो तुम्हें सबसे प्यारा है। आज रात बारह बजे तक।'",
@@ -1458,7 +1465,8 @@
      "image_prompt_first": "a woman with short hair laughing madly as she is held by the hero, dark corridor",
      "looks": {
       "tara": "Tara, 28, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "राघव ने चारों तरफ़ देखा। अनन्या यहाँ थी। विक्रम यहाँ थे। फिर उसकी नज़र ख़ाली झूलती कुर्सी पर गई। 'माँ कहाँ हैं?'",
