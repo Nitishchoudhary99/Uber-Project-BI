@@ -39,15 +39,6 @@
    "refs": []
   }
  },
- "aakhri-chitthi": {
-  "11.3": {
-   "prompt": "Afternoon, a wall of marigold garlands behind them, nobody else there. Exactly two elderly people stand close side by side, from the waist up, facing us. On the left the groom Harish, 62, white beard, round glasses, grey woollen cap, brown coat, a marigold garland around his neck. On the right the bride Shanti, 60, smooth silver hair combed back, thin glasses, bright red silk saree with a gold border, bright red blouse. Both smile. No sign and no letters anywhere",
-   "refs": [
-    "harish",
-    "shanti"
-   ]
-  }
- },
  "upar-wala-kamra": {
   "3.1": {
    "prompt": "The dark doorway of an attic room at night, candle light on her face. Exactly one woman, close-up, facing us: Meera, 34, long dark hair in one loose braid over her shoulder, maroon shawl over a cream kurta, her eyes full of longing, a small trembling smile. No sign and no letters anywhere",
@@ -121,6 +112,19 @@
   "23.8": {
    "prompt": "Night, tall flames of a burning haveli gate. Exactly three people as dark silhouettes against the fire, their faces in deep shadow: a man runs towards us and carries another man over his shoulder, a woman runs beside him and holds his hand. No sign and no letters anywhere",
    "refs": []
+  }
+ },
+ "aakhri-chitthi": {
+  "11.3": {
+   "prompt": "Their wedding day, afternoon, a wall of marigold garlands behind them, nobody else there. Exactly two elderly people stand close side by side, from the waist up, facing us. On the left Harish, 62, white beard, round glasses, grey woollen cap, dressed as a groom in a brown coat with a marigold garland around his neck. On the right Shanti, 60, smooth silver hair combed back, thin glasses, dressed as a bride in a bright red silk saree with a gold border and a bright red blouse. Both smile gently, lips closed. No sign and no letters anywhere",
+   "refs": [
+    "harish",
+    "shanti"
+   ],
+   "looks": {
+    "harish": "Harish, 62, white beard, round glasses, grey woollen cap, dressed as a groom in a brown coat with a marigold garland around his neck",
+    "shanti": "Shanti, 60, smooth silver hair combed back, thin glasses, dressed as a bride in a bright red silk saree with a gold border and a bright red blouse"
+   }
   }
  }
 }
