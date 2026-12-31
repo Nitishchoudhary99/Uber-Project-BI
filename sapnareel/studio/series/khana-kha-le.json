@@ -1464,7 +1464,7 @@
     },
     {
      "narration": "उसने दवा पी ली। आँखें बंद कीं। और दो साल बाद, मेरे बेटे की आख़िरी रात... मेरे सामने खुलने लगी। 'अम्मा, अमन भैया को गाड़ी ने एक बार नहीं मारा था।'",
-     "image_prompt": "Night, a long empty wet road after rain, thin fog, exactly one street lamp, two bright car headlights far away come out of the dark towards us. No people, no sign and no letters anywhere",
+     "image_prompt": "Night, a long wet road after rain, thick fog, exactly one street lamp on the left. Far away in the fog exactly one black car stands in the middle of the road, its lights are off, only a dark shape. No people, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
@@ -1515,7 +1515,7 @@
     },
     {
      "narration": "'मैं भैया के पास बैठा। उनका सिर अपनी गोद में रखा। मेरा फ़ोन बंद था। मैं बस बोलता रहा। सॉरी भाई। सॉरी। आँखें बंद मत करना।'",
-     "image_prompt": "Night, rain, a wet black road shines under one street lamp. Close-up, low to the ground: exactly one small square gift box with a red ribbon lies on the wet road, and beside it exactly one black mobile phone with a dark cracked screen, raindrops splash around them. No people, no sign and no letters anywhere",
+     "image_prompt": "Night, rain, a wet black road shines under the street lamps. Close-up, low to the ground: exactly one small square gift box with a red ribbon lies on the wet road, and beside it exactly one black mobile phone with a dark cracked screen, raindrops splash around them. No people, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
