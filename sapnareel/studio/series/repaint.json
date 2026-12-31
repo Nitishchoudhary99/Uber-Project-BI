@@ -63,5 +63,15 @@
    "prompt": "Night, tall flames of a burning haveli gate. Exactly three people as dark silhouettes against the fire, their faces in deep shadow: a man runs towards us and carries another man over his shoulder, a woman runs beside him and holds his hand. No sign and no letters anywhere",
    "refs": []
   }
+ },
+ "malkin": {
+  "3.2": {
+   "prompt": "The grand entrance hall of a five star hotel, seen from the open glass door: a long red carpet on shiny white marble leads to a golden reception desk, big crystal chandeliers glow above, tall flower vases on both sides. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "5.6": {
+   "prompt": "Midnight in a haveli bedroom, one weak lamp. On the pale bedroom wall falls exactly one big black shadow: a woman with her hair in a round bun, seen from the side, holds a pistol in her stretched out hand. Beside the shadow the edge of a carved wooden door. Only the shadow, no person in the room. No sign and no letters anywhere",
+   "refs": []
+  }
  }
 }
