@@ -1,1 +1,42 @@
-{}
+{
+ "aakhri-chitthi": {
+  "9.4": {
+   "prompt": "Golden evening light in the hills of Almora. Exactly two elderly people sit close side by side on an old wooden bench, seen from behind, and look at far snowy mountains: on the left a woman with silver hair in a bun and a cream shawl, on the right a man with a grey woollen cap and a brown shawl. No other people, no faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "9.6": {
+   "prompt": "A small room, golden evening light falls through one big window. In front of the window exactly three people hold each other in one close hug, only dark silhouettes against the light: an old woman with a round bun, a young woman with a long braid in the middle, an old man with a woollen cap. No faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "10.4": {
+   "prompt": "Midnight on an old iron bridge in thick mist, black sky. Exactly one man stands still in the middle of the bridge, far away, only a black silhouette against the hard white light of two car headlights behind him, iron beams on both sides. No other people, no face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.5": {
+   "prompt": "Soft morning light in an old house in the hills. Close-up: on a small wooden table by the window lie exactly one folded old letter, one pair of thin reading glasses and one thin gold chain with a tiny bell. Behind the window, soft, snowy mountains. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "20.3": {
+   "prompt": "Warm afternoon light in an old village bank. Close-up: exactly one thin gold chain with one tiny golden bell lies on the dark polished wood of the counter. Behind it, soft, a wall of old steel lockers, one small locker door stands open. No people. No sign and no letters anywhere",
+   "refs": []
+  }
+ },
+ "malkin": {
+  "8.7": {
+   "prompt": "Night, the white stone steps of an old ashram. Close-up, low to the ground: exactly one wooden walking stick and one pair of round glasses lie on the steps. Far behind on the dark road a black car drives away, its two red tail lights glow, a piece of red cloth flutters from its window. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "11.3": {
+   "prompt": "Night in a bare stone room of an old fort. Exactly one thin old woman with long loose white hair in a plain white saree sits on the stone floor, seen from behind, in front of one glowing lantern, her big soft shadow on the stone wall. No other people, no face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "11.6": {
+   "prompt": "Night in a dark stone room full of pale smoke. Exactly one man climbs in through a broken stone window, only a black silhouette against the blue moonlight outside, broken stones on the floor. No other people, no face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "16.7": {
+   "prompt": "Night outside a haveli. A closed tall black iron gate with golden lamp light far behind it fills the background. In front of it, close to us, exactly one man's fist holds a small metal lighter with one small flame, on the back of the hand two dark tattooed letters SM. The face of the man is hidden in the dark",
+   "refs": []
+  }
+ }
+}
