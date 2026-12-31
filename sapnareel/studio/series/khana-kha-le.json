@@ -814,7 +814,7 @@
     },
     {
      "narration": "'मैंने पता करवाया है। वो लड़का चोर है। चार घरों से निकाला गया है। अभी के अभी अपनी अलमारी देखिए, मौसी।'",
-     "image_prompt": "Night in a rich dark office, one green desk lamp. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, speaks softly into the phone at his ear, a thin smile. No sign and no letters anywhere",
+     "image_prompt": "Night in a rich dark office, one green desk lamp. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed full black beard on his cheeks and chin, neatly combed black hair, white kurta, grey Nehru jacket, a plain black phone at his ear, cold eyes, lips closed, no smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1058,7 +1058,8 @@
      "refs": [
       "amma"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'पहले दिन से कड़वी थी। पहले कौर से। मैं समझ गया था, अम्मा को सब पता है। मैंने सोचा, चलो। उनका हक़ है। इसीलिए रोज़ दो कटोरी खाता था। उन्हें अच्छा लगता है ना, जब मैं ज़्यादा खाता हूँ।'",
@@ -1090,7 +1091,8 @@
      "mood": "pyaar",
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "मैंने फ़ैसला कर लिया। सुबह उसके पैर पकड़ लूँगी। सब बता दूँगी। सब पूछ लूँगी। बस सुबह हो जाए। पर सुबह... कुछ और लेकर आई।",
@@ -1502,7 +1504,7 @@
     },
     {
      "narration": "'मैं चिल्लाया। गाड़ी से एक आदमी उतरा। उसका फ़ोन बज रहा था। बाँसुरी। उसने मुझे देखा। मैंने उसे। उसने उँगली होंठों पर रखी। और चला गया। सोने की घड़ी थी।'",
-     "image_prompt": "Night, a street lamp behind him, a black car beside him. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, lays one finger on his lips. No sign and no letters anywhere",
+     "image_prompt": "Night, a street lamp behind him, a black car beside him. Exactly one man, from the waist up, facing us: Devesh, 38, handsome, short trimmed full black beard on his cheeks and chin, neatly combed black hair, white kurta, grey Nehru jacket, lays one finger on his lips. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1782,7 +1784,7 @@
     },
     {
      "narration": "उसने दाल खाई। रोटी खाई। चूरमा तीन बार माँगा। 'मौसी, ये तो कमाल है!' मैंने कहा, 'तुम्हारे ही घी का है, बेटा।' और जब कटोरी ख़ाली हुई, तब मैंने पूछा, 'लड्डू का स्वाद पहचाना नहीं?'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, a steel spoon in his hand, laughs. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed full black beard on his cheeks and chin, neatly combed black hair, white kurta, grey Nehru jacket, a steel spoon in his hand, laughs. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1824,7 +1826,7 @@
     },
     {
      "narration": "'क्योंकि वो ज़िंदा था!' वो चीख़ा। 'वो घर नहीं बेच रहा था! मैंने कहा था, पाँच करोड़! वो हँसा! बोला, अम्मा की रसोई नहीं बिकेगी! मारना पड़ा! अब दे शीशी!'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light from below. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, dry skin, full of rage, he shouts. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light from below. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed full black beard on his cheeks and chin, neatly combed black hair, white kurta, grey Nehru jacket, dry skin, full of rage, he shouts. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
@@ -1857,7 +1859,7 @@
    "scenes": [
     {
      "narration": "'और चूरमा?' देवेश काँप रहा था। 'एक कटोरी से कोई नहीं मरता, बेटा। तीस लगती हैं। मुझसे बेहतर... कौन जानता है।'",
-     "image_prompt": "Inside an old room with blue walls at night, candle light and blue police light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, horror on his face, he has lost everything. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light and blue police light. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed full black beard on his cheeks and chin, neatly combed black hair, white kurta, grey Nehru jacket, horror on his face, he has lost everything. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "devesh"
