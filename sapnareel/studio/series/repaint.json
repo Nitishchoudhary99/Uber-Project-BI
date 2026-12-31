@@ -1,30 +1,30 @@
 {
  "malkin": {
   "15.1": {
-   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
+   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
    "refs": [
     "tara"
    ],
    "looks": {
-    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
    }
   },
   "15.2": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, lips closed. No sign and no letters anywhere",
+   "prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, lips closed. No sign and no letters anywhere",
    "refs": [
     "tara"
    ],
    "looks": {
-    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
    }
   },
   "15.5": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries, lips closed, tears on her cheeks. No sign and no letters anywhere",
+   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries, lips closed, tears on her cheeks. No sign and no letters anywhere",
    "refs": [
     "tara"
    ],
    "looks": {
-    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
    }
   },
   "3.2": {
@@ -48,6 +48,15 @@
    "refs": [
     "kamini"
    ]
+  },
+  "13.3": {
+   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, close to us in the open doorway, a cold smile, lips closed. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
   }
  },
  "aakhri-chitthi": {
