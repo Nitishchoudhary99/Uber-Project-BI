@@ -239,11 +239,9 @@
     },
     {
      "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
-     "image_prompt": "Bright marble lobby of a five star hotel. Exactly one man, from the waist up, facing us: Raghav, 32, sharp jawline, very short black hair, light stubble, plain white shirt with sleeves rolled up, walks calmly toward us, a quiet proud look. No sign and no letters anywhere",
+     "image_prompt": "The grand entrance of a five star hotel, golden light from the lobby. Exactly one doorman with a white beard and moustache, a dark red uniform coat with gold buttons and a cream turban, stands beside the open glass door, his head bowed politely, his hands held together in front of him. No other people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "raghu"
-     ],
+     "refs": [],
      "image_prompt_first": "a luxurious five-star palace hotel lobby, uniformed staff bowing deeply to the man in plain clothes, the young woman watching confused from the entrance"
     },
     {
@@ -422,10 +420,9 @@
     },
     {
      "narration": "तभी पीछे से आवाज़ आई। बहुत होशियार हो गई है तू। अनन्या पलटी। कामिनी के हाथ में बंदूक थी।",
-     "image_prompt": "Midnight in a dark bedroom of a haveli, one weak lamp. At the left Ananya in her red saree with a pink blouse has turned round from an open cupboard, frightened, an old diary held against her chest. At the right Kamini with her hair in a bun, dark red saree and white pearl necklace stands in the doorway, cold smile, a small pistol in her hand pointed to the floor. Exactly two people, dark windows",
+     "image_prompt": "Midnight, the open doorway of a dark haveli bedroom, one weak lamp. Exactly one woman, from the waist up, facing us: Kamini, 45, sharp eyebrows, dark red lipstick, black hair in a tight bun, red silk saree, heavy diamond necklace, a cold smile, a small black pistol in her hand pointed to the floor. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ananya",
       "kamini"
      ],
      "mood": "dar",
@@ -985,11 +982,12 @@
     },
     {
      "narration": "महीनों से कोई राघव को धीरे-धीरे मार रहा था। और राघव का खाना, बचपन से, सिर्फ़ एक इंसान बनाता था। गलियारे के उस पार, मोतियों वाले कानों में एक औरत चुपचाप खड़ी थी। तारा।",
-     "image_prompt": "Night, a long dark hospital corridor with a shiny floor. Far away at the end of the corridor stands exactly one woman in a saree with short hair, only a black silhouette against the pale light of the last window. No other people. No sign and no letters anywhere",
+     "image_prompt": "Deep night, a dark hospital corridor, dim bluish light. At the far end is one window with the black night sky and a full moon. In front of the window stands exactly one woman in a dark red saree with short hair, far away, her face hidden in shadow. No other people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a hospital corridor at night, a woman with short hair and pearl earrings watching from far away, unreadable face"
+     "image_prompt_first": "a hospital corridor at night, a woman with short hair and pearl earrings watching from far away, unreadable face",
+     "qc_ok": true
     }
    ]
   },
@@ -1082,14 +1080,12 @@
    "scenes": [
     {
      "narration": "दो दुश्मन, एक कमरे में। अनन्या को लगा, अब कोई रास्ता नहीं बचा। पर कामिनी ने अनन्या को नहीं, तारा की कलाई पकड़ी। शीशी फ़र्श पर गिरी।",
-     "image_prompt": "Night in a bedroom of a haveli, lamp light. Exactly two women face each other as enemies. On the left Kamini in her red silk saree has seized the wrist of the other woman hard, furious eyes. On the right Tara with short hair in a pastel saree pulls back, startled, and a tiny glass bottle falls from her hand towards the marble floor. Nobody smiles",
+     "image_prompt": "Night in a haveli bedroom, one warm lamp. Close-up, low to the ground: exactly one small glass bottle has fallen over on the white marble floor, a little liquid runs out of it, a few small pieces of glass lie beside it. Soft dark bedroom behind. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kamini",
-      "tara"
-     ],
+     "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a woman in a red saree gripping the wrist of a woman with short hair, a vial falling"
+     "image_prompt_first": "a woman in a red saree gripping the wrist of a woman with short hair, a vial falling",
+     "qc_ok": true
     },
     {
      "narration": "'पंद्रह साल,' कामिनी ग़ुर्राई। 'ज़हर तेरा था, जेल मैं गई। तेरे बाप ने मुझे मोहरा बनाया, और तूने मेरी ज़िंदगी। आज हिसाब होगा।'",
@@ -1115,14 +1111,12 @@
     },
     {
      "narration": "राघव को होश आ चुका था। अनन्या ने सब बताया। राघव ने आँखें बंद कर लीं। 'तारा को मैंने अपनी उँगली पकड़कर चलना सिखाया था। उसे सज़ा भी मैं ही दिलवाऊँगा।'",
-     "image_prompt": "Morning in a plain modern hospital room, white walls. Exactly two people. Raghav sits up in the hospital bed in a light blue patient gown, a clean white bandage over his shoulder, his face without any wound, eyes closed in grief. Ananya in a red saree sits at the edge of the bed and holds his hand, worried",
+     "image_prompt": "A golden summer sunrise long ago, a wide stone garden path of an old haveli. Exactly two children walk away from us hand in hand, seen from behind, in shadow against the bright golden light: one tall boy and one very small girl in a red frock. Far behind them, very tiny, a servant in white stands at the haveli. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "raghu",
-      "ananya"
-     ],
+     "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face"
+     "image_prompt_first": "a wounded man in a hospital bed holding his wife's hand, pain and resolve on his face",
+     "qc_ok": true
     },
     {
      "narration": "उधर एक छोटे कमरे में, समर अपनी असली माँ के पैरों के पास बैठा था। सिर उनकी गोद में। 'माँ, मैंने बहुत पाप किए। पर अब एक काम सही करूँगा।'",
@@ -1137,12 +1131,11 @@
     },
     {
      "narration": "अँधेरे गैराज में समर ने राघव को फ़ोन किया। 'कल रात की बोर्ड मीटिंग में तारा और कामिनी तुम्हारी कंपनी छीनने वाली हैं। मेरे पास वीडियो है। सबूत।'",
-     "image_prompt": "A man making a secret phone call in a dark garage. Make sure the background is a dark garage, not a well-lit indoor area. Avoid bright lighting and ensure the setting looks like an indoor garage with dim or shadowy lighting.",
+     "image_prompt": "Night in a dim garage. Close-up: exactly one mobile phone lies on the dusty bonnet of a parked black car, its empty screen glows pale blue. The rest of the garage is dark. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "samar"
-     ],
-     "image_prompt_first": "a man making a secret phone call in a dark garage"
+     "refs": [],
+     "image_prompt_first": "a man making a secret phone call in a dark garage",
+     "qc_ok": true
     },
     {
      "narration": "फ़ोन कटा। समर मुड़ा। पीछे कोई साया था। अगली सुबह, पिछोला झील में पुलिस की बत्तियाँ जल रही थीं। समर की गाड़ी पानी में डूबी हुई थी।",

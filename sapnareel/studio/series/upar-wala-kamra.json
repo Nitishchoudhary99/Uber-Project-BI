@@ -232,7 +232,7 @@
    "scenes": [
     {
      "narration": "दरवाज़े पर मीरा खड़ी थी। वही मुस्कान, वही चोटी। उसकी आँखें भर आईं। 'तुम आ गए? मैं रोज़ बुलाती थी... रोज़।'",
-     "image_prompt": "The dark doorway of an attic room at night, candle light. Exactly one person. Meera stands in the open plank door, her long black hair in exactly one loose braid over her left shoulder, maroon shawl over a cream kurta, one hand on the door frame, her eyes wet, a small trembling smile of longing, black darkness behind her",
+     "image_prompt": "A dark attic room at night, one candle burns behind her. Exactly one woman, from the waist up, facing us: Meera, 34, long dark hair in one loose braid over her shoulder, maroon shawl over a cream kurta, a small gentle smile. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "meera"
@@ -241,7 +241,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Meera standing in the attic doorway in soft glowing light, gentle smile, maroon shawl, Vikram stunned"
+     "image_prompt_first": "Meera standing in the attic doorway in soft glowing light, gentle smile, maroon shawl, Vikram stunned",
+     "qc_ok": true
     },
     {
      "narration": "विक्रम घुटनों पर गिर पड़ा। एक साल का सारा दर्द एक साथ बह निकला। 'उस रात गाड़ी मैं चला रहा था, मीरा... मेरी ग़लती थी।'",
