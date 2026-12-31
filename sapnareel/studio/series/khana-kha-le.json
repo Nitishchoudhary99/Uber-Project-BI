@@ -1713,7 +1713,8 @@
      "image_prompt": "Night, thin fog, a narrow old lane with wet stones between high dark walls, one street lamp far behind. Exactly one man stands still in the middle of the lane and faces us, tall, only a black silhouette against the light, his long shadow falls toward us. No other people, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "'इसीलिए चुप था तू?' उसने सिर झुकाया। मैंने उसके बाल ठीक किए। वही बाल। 'तूने अपनी माँ को बचाया। अब माँ की बारी है। तू बस दवा पी। और फ़ोन के पास रहना।'",
