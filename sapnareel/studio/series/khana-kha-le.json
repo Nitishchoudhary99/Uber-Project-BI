@@ -1550,7 +1550,7 @@
     },
     {
      "narration": "'मैंने उन्हें मारा नहीं, अम्मा। मैं उन्हें छोड़कर भागा था। वो ज़िंदा थे अभी। शायद ये... मारने से भी बुरा है।'",
-     "image_prompt": "Night, heavy rain, a long empty dark lane between old houses, exactly one street lamp. Exactly one man, small and far away, seen from behind, in a green checked shirt, runs away from us into the dark. No sign and no letters anywhere",
+     "image_prompt": "Night, heavy rain, a long dark wet lane between old houses, street lamps. Exactly one man, small and far away, seen from behind, in a green checked shirt, hurries away from us down the empty lane. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dukh"
@@ -1707,7 +1707,7 @@
     },
     {
      "narration": "बिट्टू ने मेरा हाथ पकड़ लिया। 'अम्मा, वो आपको मार डालेगा। उस रात गली में उसने यही कहा था। मुँह खोला, तो लड्डू की ज़रूरत नहीं पड़ेगी। सीधा गला।'",
-     "image_prompt": "Night in a hospital room, one warm lamp. Close-up of exactly two hands on a white bed sheet: the hand of a young man in a light blue sleeve holds the wrinkled hand of an old woman tightly. No faces, no sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one warm lamp. Close-up of exactly two hands on a white bed sheet: the smooth young hand of a man of 27 in a light blue sleeve lies on top and holds the small thin wrinkled hand of an old woman. No faces, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar"
