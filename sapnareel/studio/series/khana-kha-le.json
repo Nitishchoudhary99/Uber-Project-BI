@@ -1826,11 +1826,9 @@
     },
     {
      "narration": "'क्योंकि वो ज़िंदा था!' वो चीख़ा। 'वो घर नहीं बेच रहा था! मैंने कहा था, पाँच करोड़! वो हँसा! बोला, अम्मा की रसोई नहीं बिकेगी! मारना पड़ा! अब दे शीशी!'",
-     "image_prompt": "Inside an old room with blue walls at night, warm candle light evenly on his whole face. Exactly one man, close-up, facing us: Devesh, 38, handsome, short trimmed black beard, neatly combed black hair, white kurta, grey Nehru jacket, burning eyes full of rage, jaw clenched, lips closed. No sign and no letters anywhere",
+     "image_prompt": "Inside an old room with blue walls at night, candle light. Close-up: exactly one small dark glass bottle with a cork stands on a low dark wooden table beside exactly one burning candle. Behind it on the blue wall falls the big black shadow of a man. Only his shadow, no people, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "devesh"
-     ],
+     "refs": [],
      "mood": "gussa"
     },
     {
@@ -1914,11 +1912,9 @@
     },
     {
      "narration": "दुनिया का सबसे सुंदर वाक्य है ये। किसी माँ से पूछ लीजिए। मैंने चम्मच भरा। हाथ काँप रहा था। और इस बार उसमें कुछ नहीं था। सिर्फ़ दाल। 'खाना खा ले, बेटा।'",
-     "image_prompt": "Inside a hospital room, bright golden morning light evenly on her whole face. Exactly one person, from the waist up, facing us: Amma, 62, silver hair in a small bun, round steel glasses, cream cotton saree with a maroon border, smooth clear bare forehead with nothing on it, relaxed eyebrows, holds up one steel spoon, a soft loving smile with lips closed, tears of joy in her eyes. No sign and no letters anywhere",
+     "image_prompt": "Bright golden morning light. Close-up: the thin wrinkled hand of an old woman holds exactly one steel spoon full of hot yellow dal toward us, a little steam rises from the spoon. Behind it a soft sunny hospital room with a white bed. Exactly one hand, no faces, no sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "amma"
-     ],
+     "refs": [],
      "mood": "pyaar",
      "fx": [
       "glow"
