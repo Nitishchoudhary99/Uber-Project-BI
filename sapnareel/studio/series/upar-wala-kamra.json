@@ -320,27 +320,23 @@
     },
     {
      "narration": "अंगीठी के पास विक्रम ने सब कह डाला। 'मैं उसे रोज़ देखता हूँ, डॉक्टर साहब। ऊपर वाले कमरे में। वो लोरी गाती है, और पीहू उसके पास सोती है।'",
-     "image_prompt": "Inside an old wooden house in the hills, a dim sitting room with stone walls and a burning fireplace. Vikram leans forward from a low stool and pours his heart out, desperate, one hand on his chest; Dr. Sen sits in an armchair and looks sadly into the flames, not at him. Exactly two people",
+     "image_prompt": "Inside an old wooden house in the hills at night, warm light of a fireplace. Exactly one man, close-up, facing us: Vikram, 38, tired kind eyes, short black hair with grey at the temples, light stubble, brown wool sweater over a checked shirt, one hand on his chest, he pours his heart out, desperate. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "vikram",
-      "dr_sen"
+      "vikram"
      ],
      "who": "vikram",
-     "image_prompt_first": "Vikram and Dr Sen sitting by a fireplace, Vikram speaking with hands clasped, firelight"
+     "image_prompt_first": "Vikram and Dr Sen sitting by a fireplace, Vikram speaking with hands clasped, firelight",
+     "qc_ok": true
     },
     {
      "narration": "डॉक्टर सेन ने चश्मा उतारा, और बहुत नरमी से बोले, 'जो चले गए, वो लौटते नहीं। जब तक आप उन्हें पकड़े रहेंगे, वो भी जा नहीं पाएँगे।'",
-     "image_prompt": "Inside an old wooden house in the hills, close-up by the warm light of a fireplace. Exactly one person. Dr. Sen, his face bare without any glasses, speaks very gently, his tired eyes full of pity; in his lowered hand he holds his one pair of rimless glasses",
+     "image_prompt": "Night in an old wooden house in the hills. Close-up: exactly one pair of thin round glasses lies on a small dark wooden table beside exactly one cup of tea, warm light of a fireplace. Behind it an old wooden staircase goes up into the dark. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "dr_sen"
-     ],
+     "refs": [],
      "who": "dr_sen",
      "image_prompt_first": "Dr Sen taking off his glasses, looking at Vikram with deep compassion, firelight",
-     "looks": {
-      "dr_sen": "Dr. Sen, a kind Indian doctor of about sixty, neat grey hair, short grey beard, navy jacket over a light blue shirt, no glasses on his face"
-     }
+     "qc_ok": true
     },
     {
      "narration": "विक्रम को ग़ुस्सा आ गया। 'मैं पागल नहीं हूँ! पीहू से पूछ लीजिए, वो वहीं बैठी है।' उसने कोने की कुर्सी की ओर इशारा किया।",

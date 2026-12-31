@@ -1071,7 +1071,7 @@
     },
     {
      "narration": "आख़िरी पन्ना बाक़ी सबसे अलग था। वो स्याही से नहीं, सूखे ख़ून से लिखा था — 'मैंने उसे एक सौ नौवीं सीढ़ी में चुनवा दिया।'",
-     "image_prompt": "The last page of an old diary with a single line written in dried dark red blood, Riya's horrified face behind it, a candle flame bending. Handwritten in Hindi: \"मैंने उसे एक सौ नौवीं सीढ़ी में चुनवा दिया।\"",
+     "image_prompt": "Night in a dark room, one candle. Exactly one woman, close-up, facing us: Riya, 25, shoulder-length wavy dark hair, small gold hoop earrings, olive-green field jacket over a white T-shirt, reads an old leather diary that she holds open in both hands, only its brown cover is turned to us, horror on her face. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
       "riya"
@@ -1080,7 +1080,8 @@
       "flicker"
      ],
      "motion": "The candle flame bends as if breathed on, the page trembles",
-     "image_prompt_first": "The last page of an old diary with a single line written in dried dark red blood, Riya's horrified face behind it, a candle flame bending"
+     "image_prompt_first": "The last page of an old diary with a single line written in dried dark red blood, Riya's horrified face behind it, a candle flame bending",
+     "qc_ok": true
     }
    ]
   },

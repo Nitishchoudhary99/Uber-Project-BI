@@ -1,28 +1,8 @@
 {
- "upar-wala-kamra": {
-  "4.2": {
-   "prompt": "Inside an old wooden house in the hills at night, warm light of a fireplace. Exactly one man, close-up, facing us: Vikram, 38, tired kind eyes, short black hair with grey at the temples, light stubble, brown wool sweater over a checked shirt, one hand on his chest, he pours his heart out, desperate. No sign and no letters anywhere",
-   "refs": [
-    "vikram"
-   ]
-  },
-  "4.3": {
-   "prompt": "Night in an old wooden house in the hills. Close-up: exactly one pair of thin round glasses lies folded on a small dark wooden table beside exactly one cup of tea, warm light of a fireplace. Behind it, soft and dark, an old wooden staircase goes up. No people. No sign and no letters anywhere",
-   "refs": []
-  }
- },
  "109vi-seedhi": {
-  "9.8": {
-   "prompt": "Night in a dark room, one candle. Exactly one woman, close-up, facing us: Riya, 25, shoulder-length wavy dark hair, small gold hoop earrings, olive-green field jacket over a white T-shirt, reads an old leather diary that she holds open in both hands, only its brown cover is turned to us, horror on her face. No sign and no letters anywhere",
-   "refs": [
-    "riya"
-   ]
-  },
   "10.4": {
-   "prompt": "An old stone stepwell in warm golden afternoon light. Exactly one girl, from the waist up, facing us: Rukmini, 19, beautiful Rajasthani village girl, kohl-lined eyes, gold nose ring, red odhni with a gold border over her hair, a round brass water pot on her head, a shy smile. No sign and no letters anywhere",
-   "refs": [
-    "rukmini_alive"
-   ]
+   "prompt": "Warm golden afternoon in an old stone stepwell. Exactly one village girl, seen from behind, walks down the wide stone steps towards the green water, a long red odhni with a gold border covers her head and back, silver anklets on her bare feet, she carries one round brass water pot on her hip. No other people, no face. No sign and no letters anywhere",
+   "refs": []
   },
   "10.8": {
    "prompt": "Orange sunset sky, seen from deep below in an old stone stepwell. High above on the edge of the stepwell exactly one man with a turban sits still on a horse, only a black silhouette against the burning sky, he looks down at us. No other people. No sign and no letters anywhere",
