@@ -1,48 +1,30 @@
 {
  "malkin": {
-  "13.3": {
-   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, stands in the open doorway and smiles. No sign and no letters anywhere",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-   }
-  },
-  "13.6": {
-   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, holds up one small glass bottle in her hand, a cold face. No sign and no letters anywhere",
-   "refs": [
-    "tara"
-   ],
-   "looks": {
-    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-   }
-  },
   "15.1": {
-   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
+   "prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
    "refs": [
     "tara"
    ],
    "looks": {
-    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
    }
   },
   "15.2": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, she speaks sharply. No sign and no letters anywhere",
+   "prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, lips closed. No sign and no letters anywhere",
    "refs": [
     "tara"
    ],
    "looks": {
-    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
    }
   },
   "15.5": {
-   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries and begs, her palms pressed together in front of her chin. No sign and no letters anywhere",
+   "prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries, lips closed, tears on her cheeks. No sign and no letters anywhere",
    "refs": [
     "tara"
    ],
    "looks": {
-    "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
    }
   },
   "3.2": {
@@ -66,6 +48,19 @@
    "refs": [
     "kamini"
    ]
+  },
+  "13.3": {
+   "prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, stands in the open doorway and smiles. No sign and no letters anywhere",
+   "refs": [
+    "tara"
+   ],
+   "looks": {
+    "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+   }
+  },
+  "13.6": {
+   "prompt": "Night in an elegant haveli bedroom, one warm lamp. Close-up of exactly one closed heavy dark wooden door with a brass handle. On the door falls the big black shadow of a woman with short hair, she holds up one small bottle. Only her shadow, no people. No sign and no letters anywhere",
+   "refs": []
   }
  },
  "aakhri-chitthi": {
