@@ -1022,16 +1022,12 @@
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
-     "image_prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, close to us in the open doorway, a cold smile, lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in a haveli. A dark bedroom, an open doorway with warm golden light behind it. In the doorway stands exactly one woman in a saree with short hair, only a black silhouette against the light, her long shadow falls into the dark room toward us. No other people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial",
-     "looks": {
-      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     "qc_ok": true
     },
     {
      "narration": "'मैं राघव की सगी बहन नहीं हूँ। पापा ने मुझे गोद लिया था। तीस साल उनकी सेवा की। और वसीयत में मुझे मिला, एक रुपया।' उसकी आवाज़ में बरसों का ज़हर था।",
