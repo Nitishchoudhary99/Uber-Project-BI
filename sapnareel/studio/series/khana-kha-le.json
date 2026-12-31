@@ -1469,7 +1469,8 @@
      "image_prompt": "Night, a long wet road after rain, thick fog, exactly one street lamp on the left. Far away in the fog exactly one black car stands in the middle of the road, its lights are off, only a dark shape. No people, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     }
    ]
   },
@@ -1523,7 +1524,8 @@
      "mood": "dukh",
      "fx": [
       "rain"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "सॉरी। वो सॉरी मारने की नहीं थी। वो सॉरी... बचा न पाने की थी। दस हज़ार बार सुनी मैंने। और एक बार भी नहीं समझी।",
@@ -1553,7 +1555,8 @@
      "image_prompt": "Night, heavy rain, a long dark wet lane between old houses, street lamps. Exactly one man, small and far away, seen from behind, in a green checked shirt, hurries away from us down the empty lane. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "dukh"
+     "mood": "dukh",
+     "qc_ok": true
     },
     {
      "narration": "मैंने उसका माथा चूमा। 'तूने उसे अकेला नहीं मरने दिया, पगले।' वो काँप रहा था। 'अम्मा... एक बात और है। भैया ने जाते-जाते कुछ कहा था। आपके लिए।'",
