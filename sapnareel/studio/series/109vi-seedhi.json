@@ -1130,17 +1130,16 @@
     },
     {
      "narration": "हर दोपहर गाँव की एक लड़की पानी भरने आती। रुक्मणी। सिर पर मटका, पैरों में पायल, और आँखों में मोहन के लिए एक चोरी-छिपी मुस्कान।",
-     "image_prompt": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, gold nose ring, silver anklets, and a shy smile. Ensure the scene is in sepia and the girl has a shy smile.",
+     "image_prompt": "Warm golden afternoon in an old stone stepwell. Exactly one village girl, seen from behind, walks down the wide stone steps towards the green water, a long red odhni with a gold border covers her head and back, silver anklets on her bare feet, she holds one round brass water pot at her side. No other people, no face. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "rukmini_alive"
-     ],
+     "refs": [],
      "fx": [
       "dust",
       "glow"
      ],
      "motion": "She walks gracefully down the steps, her skirt swaying",
-     "image_prompt_first": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, silver anklets, a shy smile"
+     "image_prompt_first": "1897 sepia, young Rukmini walking down stepwell steps with a brass water pot on her head, silver anklets, a shy smile",
+     "qc_ok": true
     },
     {
      "narration": "मोहन कहता, 'ये बावड़ी पूरी हो जाए, फिर तेरे बापू से तेरा हाथ माँगूँगा।' रुक्मणी हँसकर पानी के छींटे मारती और भाग जाती।",
@@ -1188,16 +1187,15 @@
     },
     {
      "narration": "और वो देख रहा था। बावड़ी के ऊपर, घोड़े पर बैठा, ठाकुर जसवंत सिंह रुक्मणी को ऐसे घूर रहा था, जैसे शिकारी अपने शिकार को।",
-     "image_prompt": "1897, sunset, seen from below, from the bottom of a stepwell: Thakur Jaswant Singh sits on a black horse at the stone rim high above and stares down at us like a hunter at his prey, the orange sky behind him, one sheathed curved sword at his waist, both hands on the reins",
+     "image_prompt": "Orange evening sky with clouds, seen from deep below in an old dark stone stepwell. High above on the stone edge of the stepwell exactly one man with a turban sits still on a horse, only a black silhouette against the glowing sky, his head slightly bowed. No other people. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "jaswant"
-     ],
+     "refs": [],
      "fx": [
       "dust"
      ],
      "motion": "The horse shifts restlessly, the Thakur's cape moves in the wind",
-     "image_prompt_first": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind"
+     "image_prompt_first": "1897 sepia, Thakur Jaswant Singh on a black horse at the top edge of the stepwell, staring down with a predatory gaze, sunset behind",
+     "qc_ok": true
     }
    ]
   },
