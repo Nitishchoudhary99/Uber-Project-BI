@@ -1830,7 +1830,8 @@
      "image_prompt": "Inside an old room with blue walls at night, candle light. A low dark wooden table. On the left side of the table exactly one white burning candle on a brass plate. On the right side of the table, far from the candle, exactly one small closed dark glass bottle with no light in it. On the blue wall behind falls the big black shadow of a man. Only his shadow, no people, no sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "mood": "gussa"
+     "mood": "gussa",
+     "qc_ok": true
     },
     {
      "narration": "मैंने शीशी दे दी। वो पूरी पी गया। हाँफता रहा। मैंने थाली हटाई। नीचे मेरा फ़ोन रखा था। स्क्रीन जल रही थी। 'याद है, बेटा? उस रात भी फ़ोन गिरा था। पर कटा नहीं था।'",
