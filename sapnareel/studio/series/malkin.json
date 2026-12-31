@@ -1022,7 +1022,7 @@
     },
     {
      "narration": "दरवाज़े पर तारा खड़ी थी। मुस्कुराती हुई। 'अच्छा हुआ भाभी, तुमने ढूँढ लिया। सच कहूँ, बहन का नाटक करते-करते थक गई थी।'",
-     "image_prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, stands in the open doorway and smiles. No sign and no letters anywhere",
+     "image_prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, stands in the open doorway and smiles. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "tara"
@@ -1030,7 +1030,7 @@
      "mood": "dar",
      "image_prompt_first": "an elegant woman with short hair smiling coldly in a doorway, a frightened woman holding a vial",
      "looks": {
-      "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
+      "tara": "Tara, 28, very short black bob hair that ends at her ear lobes, deep side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
      }
     },
     {
@@ -1060,16 +1060,12 @@
     },
     {
      "narration": "अनन्या पीछे हटी। दरवाज़े का हैंडल घुमाया। बंद। तारा ने शीशी खोली। 'घबराओ मत। ये दर्द नहीं देता। बस नींद आती है, धीरे-धीरे। जैसे भैया को आ रही थी।'",
-     "image_prompt": "Night in an elegant haveli bedroom, warm lamp light. Exactly one woman, from the waist up, facing us: Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, holds up one small glass bottle in her hand, a cold face. No sign and no letters anywhere",
+     "image_prompt": "Night in an elegant haveli bedroom, one warm lamp. Close-up of exactly one closed heavy dark wooden door with a brass handle. On the door falls the big black shadow of a woman with short hair, she holds up one small bottle. Only her shadow, no people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a woman with a vial advancing on a frightened young woman in a locked bedroom",
-     "looks": {
-      "tara": "Tara, 28, short black bob hair cut just below her ears, side parting, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     "qc_ok": true
     },
     {
      "narration": "तभी दरवाज़े के बाहर, ताली की आवाज़। एक। दो। तीन। धीमी, सधी हुई। दरवाज़ा खुला। लाल साड़ी। कामिनी। 'शाबाश, तारा। अब असली खेल शुरू होगा।'",
