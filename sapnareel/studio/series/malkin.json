@@ -239,10 +239,11 @@
     },
     {
      "narration": "रघु एक फ़ाइव स्टार होटल में घुसा। दरबान ने झुककर सलाम किया। मैनेजर दौड़ता आया। अनन्या की समझ में कुछ नहीं आया।",
-     "image_prompt": "The grand entrance of a five star hotel, golden light from the lobby. Exactly one doorman with a white beard and moustache, a dark red uniform coat with gold buttons and a cream turban, stands beside the open glass door, his head bowed politely, his hands held together in front of him. No other people. No sign and no letters anywhere",
+     "image_prompt": "The grand entrance hall of a five star hotel, seen from the open glass door: a long red carpet on shiny white marble leads to a golden reception desk, big crystal chandeliers glow above, tall flower vases on both sides. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "image_prompt_first": "a luxurious five-star palace hotel lobby, uniformed staff bowing deeply to the man in plain clothes, the young woman watching confused from the entrance"
+     "image_prompt_first": "a luxurious five-star palace hotel lobby, uniformed staff bowing deeply to the man in plain clothes, the young woman watching confused from the entrance",
+     "qc_ok": true
     },
     {
      "narration": "फिर एक ख़ूबसूरत औरत आई, तारा। उसने रघु को गले लगाया, और गाल चूम लिया। अनन्या के हाथ से फूलों का गुलदस्ता छूट गया।",
