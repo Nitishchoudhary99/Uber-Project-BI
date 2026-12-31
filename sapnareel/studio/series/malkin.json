@@ -465,14 +465,12 @@
     },
     {
      "narration": "राघव छत पर पहुँचा। बोला, कामिनी जी, जिस जायदाद के लिए आपने दो ख़ून किए, उसका हर क़र्ज़ा मैंने कल ख़रीद लिया। अब मल्होत्रा हवेली मेरी है।",
-     "image_prompt": "Night on the open rooftop of a haveli, black sky, no rain, the lake with palace lights far below. Exactly two people face each other. On the left Raghav in a black suit with a white shirt, calm and commanding, hands at his sides. On the right Kamini in her red silk sari, tense, lowers one pistol, her face loses its colour. Blue and red police light flickers on the marble railing behind them",
+     "image_prompt": "Night, seen from a dark lake: exactly one grand old Rajasthani haveli of pale stone with carved balconies and domes stands on the shore, golden light in all its windows, its reflection shines in the water. Blue and red police light glows softly at its gate. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "raghu",
-      "kamini"
-     ],
+     "refs": [],
      "mood": "gussa",
-     "image_prompt_first": "the man in the black suit on the rooftop facing the woman in red with the pistol, calm and commanding, police behind him"
+     "image_prompt_first": "the man in the black suit on the rooftop facing the woman in red with the pistol, calm and commanding, police behind him",
+     "qc_ok": true
     },
     {
      "narration": "कामिनी काँपी। बंदूक गिरी। पुलिस ने उसे और समर को पकड़ लिया। उधर अस्पताल में, विक्रम मल्होत्रा ने आँखें खोलीं।",
@@ -486,13 +484,17 @@
     },
     {
      "narration": "अनन्या राघव के सामने खड़ी थी। बोली, अब मैं कौन हूँ तुम्हारी? मालकिन, या नौकर की बीवी?",
-     "image_prompt": "the young woman facing the man in the black suit on the moonlit rooftop, tears and a small smile, wind in her hair, palace lights behind",
+     "image_prompt": "Night on a marble rooftop by a lake, moonlight and warm lamp light on her face. Exactly one woman, close-up, facing us: Ananya, 26, big expressive kohl-lined eyes, long silky black hair, small red bindi, soft pink anarkali, red dupatta with a gold border, tears in her eyes and a small brave smile, lips closed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ananya",
-      "raghu"
+      "ananya"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "the young woman facing the man in the black suit on the moonlit rooftop, tears and a small smile, wind in her hair, palace lights behind",
+     "looks": {
+      "ananya": "Ananya, 26, big expressive kohl-lined eyes, long silky black hair, small red bindi, soft pink anarkali, red dupatta with a gold border"
+     },
+     "qc_ok": true
     },
     {
      "narration": "राघव घुटनों पर बैठा। उसके हाथ में वही सादा मंगलसूत्र था। बोला, तुम मेरी ज़िंदगी की मालकिन हो। नौकर तो मैं हूँ, सिर्फ़ तुम्हारा।",
@@ -1163,27 +1165,19 @@
    "scenes": [
     {
      "narration": "मुंबई, सिंघानिया टावर, पचपनवीं मंज़िल। शीशे का बोर्ड रूम। बारह लोग। सबसे ऊपर तारा। बगल में कामिनी। और एक कुर्सी ख़ाली। चेयरमैन की।",
-     "image_prompt": "Night in a glass board room high above a city, cool ceiling light. Exactly one woman, from the waist up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, sits at a long dark table, a proud small smile. No sign and no letters anywhere",
+     "image_prompt": "Night in a glass board room high above a big city. A long dark shiny table with many empty black chairs on both sides, and at the far end exactly one big high leather chair, empty, under a cold ceiling light. City lights behind the glass walls. No people. No sign and no letters anywhere",
      "camera": "drone-in",
-     "refs": [
-      "tara"
-     ],
+     "refs": [],
      "image_prompt_first": "a glass boardroom at the top of a Mumbai tower, a woman with short hair at the head of a long table",
-     "looks": {
-      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     "qc_ok": true
     },
     {
      "narration": "तारा खड़ी हुई। 'राघव ज़ख़्मी है। और पागल भी। ड्राइवर बनकर घूमता है। ऐसे आदमी के हाथ में पाँच हज़ार करोड़ की कंपनी? वोट कीजिए।'",
-     "image_prompt": "Night in a glass board room high above a city, bright ceiling light on her face. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, angry, lips closed. No sign and no letters anywhere",
+     "image_prompt": "Night in a glass board room high above a big city. Exactly one woman in a saree with short hair stands with her back to us at the glass wall and looks down at the city lights, seen from behind, only a black silhouette. In front of us the end of a long dark shiny table. No other people, no face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara"
-     ],
+     "refs": [],
      "image_prompt_first": "a woman with short hair addressing a boardroom confidently, men in suits nodding",
-     "looks": {
-      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     "qc_ok": true
     },
     {
      "narration": "तभी दरवाज़ा खुला। काला सूट, कंधे पर पट्टी, पर चाल वही। राघव सिंघानिया। और उसके साथ, राजसी साड़ी में, अनन्या। पूरे कमरे में सन्नाटा छा गया।",
@@ -1208,16 +1202,12 @@
     },
     {
      "narration": "बोर्ड के सदस्य खड़े हो गए। पुलिस अंदर आई। तारा राघव के पैरों में गिर पड़ी। 'भैया, बचपन की सौगंध। माफ़ कर दो।'",
-     "image_prompt": "Night in a glass board room high above a city, bright ceiling light. Exactly one woman, close-up, facing us: Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse, cries, lips closed, tears on her cheeks. No sign and no letters anywhere",
+     "image_prompt": "Night in a glass board room. Close-up, low to the ground: exactly one round white pearl earring lies on the dark shiny floor, blue and red police light shines on the wet looking floor. Far behind, soft, the legs of the empty chairs. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara"
-     ],
+     "refs": [],
      "mood": "dukh",
      "image_prompt_first": "a woman with short hair pleading with tears to the hero as police enter a boardroom",
-     "looks": {
-      "tara": "Tara, 28, elegant, short stylish black hair, pearl earrings, small red bindi, pink saree with red flowers and a gold border, dark red blouse"
-     }
+     "qc_ok": true
     },
     {
      "narration": "राघव ने नज़रें फेर लीं। आँखें गीली थीं, पर आवाज़ पत्थर। 'सौगंध तूने तोड़ी थी, तारा। उस दिन, जब पापा के गिलास तक ज़हर पहुँचाया।'",

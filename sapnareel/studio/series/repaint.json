@@ -16,22 +16,6 @@
     "kamini"
    ]
   },
-  "15.1": {
-   "prompt": "Night in a glass board room high above a big city. A long dark shiny table with many empty black chairs on both sides, and at the far end exactly one big high leather chair, empty, under a cold ceiling light. City lights behind the glass walls. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "15.2": {
-   "prompt": "Night in a glass board room high above a big city. Exactly one woman in a saree with short hair stands with her back to us at the glass wall and looks down at the city lights, seen from behind, only a black silhouette. In front of us the end of a long dark shiny table. No other people, no face. No sign and no letters anywhere",
-   "refs": []
-  },
-  "15.5": {
-   "prompt": "Night in a glass board room. Close-up, low to the ground: exactly one round white pearl earring lies on the dark shiny floor, blue and red police light shines on the wet looking floor. Far behind, soft, the legs of the empty chairs. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "6.3": {
-   "prompt": "Night, seen from a dark lake: exactly one grand old Rajasthani haveli of pale stone with carved balconies and domes stands on the shore, golden light in all its windows, its reflection shines in the water. Blue and red police light glows softly at its gate. No people. No sign and no letters anywhere",
-   "refs": []
-  },
   "12.7": {
    "prompt": "Night, a long dark hospital corridor with a shiny floor. Far away at the end of the corridor stands exactly one woman in a saree with short hair, only a black silhouette against the pale light of the last window. No other people. No sign and no letters anywhere",
    "refs": []
@@ -47,15 +31,6 @@
   "14.6": {
    "prompt": "Night in a dark garage. Exactly one man stands beside a black car, only a black silhouette against the pale light of a half open shutter behind him, he holds a phone to his ear. No other people. No sign and no letters anywhere",
    "refs": []
-  },
-  "6.5": {
-   "prompt": "Night on a marble rooftop by a lake, moonlight and warm lamp light on her face. Exactly one woman, close-up, facing us: Ananya, 26, big expressive kohl-lined eyes, long silky black hair, small red bindi, soft pink anarkali, red dupatta with a gold border, tears in her eyes and a small brave smile, lips closed. No sign and no letters anywhere",
-   "refs": [
-    "ananya"
-   ],
-   "looks": {
-    "ananya": "Ananya, 26, big expressive kohl-lined eyes, long silky black hair, small red bindi, soft pink anarkali, red dupatta with a gold border"
-   }
   }
  },
  "upar-wala-kamra": {
@@ -131,7 +106,7 @@
  },
  "aakhri-chitthi": {
   "11.3": {
-   "prompt": "Afternoon in a stone courtyard, a wedding. Close-up: exactly one small sacred fire burns in a square copper fire pot on the ground, orange marigold petals lie around it. Behind the fire, close, the end of a red silk saree with a gold border and the end of a cream shawl are tied together in one knot. Marigold garlands in the soft background. No people, no faces, no sign and no letters anywhere",
+   "prompt": "Afternoon in a stone courtyard, a wedding, golden light. Exactly two elderly people, seen from behind, walk slowly side by side around one small sacred fire in a square copper fire pot: a man with a grey woollen cap and a brown coat, and a woman with silver hair in a red silk saree with a gold border. Orange marigold garlands hang in front of them, marigold petals on the ground. No other people, no faces, no sign and no letters anywhere",
    "refs": []
   }
  }
