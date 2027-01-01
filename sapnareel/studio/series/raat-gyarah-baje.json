@@ -774,11 +774,9 @@
    "scenes": [
     {
      "narration": "अगली सुबह हर अख़बार के पहले पन्ने पर एक ही चेहरा था। चाँदी जैसे बाल, सुनहरा चश्मा, काला बंदगला। मीडिया किंग राजीव राय। हेडलाइन, 'राय ग्रुप ने ख़रीदा रेडियो चाँदनी'।",
-     "image_prompt": "Close-up of a pile of fresh folded newspapers on a wooden stall in early morning light, a cup of tea beside it. The front page of the top one is almost filled by one large portrait photograph of Rajeev Rai, silver swept-back hair, gold-rimmed glasses, black bandhgala, a cold smile; around it only thin grey lines instead of print. No people in the street. Handwritten in Hindi: \"राय ग्रुप ने ख़रीदा रेडियो चाँदनी\"",
+     "image_prompt": "Early morning light on a wooden stall. A pile of plain grey paper sheets tied with string, one cup of tea beside it. On top lies exactly one big printed portrait with a white border: an elderly man with silver hair, gold glasses and a black high-collared coat. All paper around it is blank. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "rai"
-     ],
+     "refs": [],
      "image_prompt_first": "a newspaper front page with a powerful silver-haired man in a black bandhgala, headline about a takeover"
     },
     {
@@ -794,22 +792,17 @@
     },
     {
      "narration": "उसी वक़्त माँ टिफ़िन लेकर अंदर आईं। राय पर नज़र पड़ी, और स्टील का डिब्बा उनके हाथ से छूटकर फ़र्श पर लुढ़क गया। दाल पूरे फ़र्श पर फैल गई।",
-     "image_prompt": "Bright morning in the lobby of a radio station, sunlight through big windows, polished stone floor. Exactly one person: Sudha, 58, grey hair in a bun, one pair of glasses on her nose, nothing hangs on her chest, plain cream cotton saree with a white cotton blouse, stands frozen with shock, wide eyes, one hand over her mouth, the other hand open and empty. At her feet an Indian three-tier steel tiffin carrier has fallen open on its side, thin yellow cooked lentil soup runs out of it over the floor in a big flat puddle",
+     "image_prompt": "Bright morning, a polished stone floor. Close-up: exactly one round steel tiffin box lies fallen on its side, its lid beside it, yellow lentil soup spilled across the floor. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "maa"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "an old mother dropping a steel tiffin box in a lobby, staring at a silver-haired man"
     },
     {
      "narration": "राय मुस्कुराए, बहुत धीरे। 'सुधा जी। तीस साल बाद। आप बिल्कुल नहीं बदलीं।' माँ ने कोई जवाब नहीं दिया। बस मुड़ीं, और लगभग भागती हुई बाहर चली गईं।",
-     "image_prompt": "Bright morning in the lobby of a radio station, sunlight. Exactly two people. In front, close to the viewer, Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree with a white cotton blouse, runs towards the viewer to get away, body leaning forward, tears on her pale face, she looks down. Far behind her in the middle of the lobby stands Rajeev Rai, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, short black bandhgala jacket and straight black trousers, hands behind his back, and looks after her with a thin cold smile",
+     "image_prompt": "Bright morning in a big lobby. Exactly one grey-haired woman in a cream cotton saree hurries out through a tall open glass door into the sunlight, seen from behind, her long shadow on the polished floor. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "maa",
-      "rai"
-     ],
+     "refs": [],
      "mood": "dukh",
      "image_prompt_first": "an old mother walking away fast, a silver-haired man smiling behind her"
     },
@@ -884,7 +877,7 @@
     },
     {
      "narration": "ईशान बिना कुछ बोले दरवाज़े की तरफ़ मुड़ा। तभी पीछे से राय की आवाज़ आई, नरम, पर ज़हर में डूबी। 'नैना से दूर रहो, बेटा। वो तुम्हें वो नहीं बता रही, जो उसे बताना चाहिए।'",
-     "image_prompt": "Night in a dark luxurious office. Exactly one young man in a denim jacket walks out through a tall open door into bright light, seen from behind. On the floor the long dark shadow of another man reaches after him. No sign and no letters anywhere",
+     "image_prompt": "Night in a dark luxurious office high above the city, small city lights behind a glass wall. Close to us exactly one young man in a denim jacket, seen from behind from the waist up, reaches for a closed dark wooden door, warm light on the wood. Nobody else is there. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
