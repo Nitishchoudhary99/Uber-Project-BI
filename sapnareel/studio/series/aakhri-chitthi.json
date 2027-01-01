@@ -866,14 +866,12 @@
     },
     {
      "narration": "और इसका मतलब था, कि वो बूढ़ी शांति, जिसे उसने चिट्ठी दी थी, और वो हरीश, जिसने आज उसकी जान बचाई, वो उसके अपने नाना नानी थे।",
-     "image_prompt": "a montage-like portrait: Meera (26, long black braid, khaki postal jacket, red woollen scarf) in the foreground crying and smiling, behind her softly glowing images of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) on the bridge",
+     "image_prompt": "Golden evening light in the hills of Almora. Exactly two elderly people sit close side by side on an old wooden bench, seen from behind, and look at far snowy mountains: on the left a woman with silver hair in a bun and a cream shawl, on the right a man with a grey woollen cap and a brown shawl. No other people, no faces. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "meera",
-      "shanti",
-      "harish"
-     ],
-     "mood": "pyaar"
+     "refs": [],
+     "mood": "pyaar",
+     "image_prompt_first": "a montage-like portrait: Meera (26, long black braid, khaki postal jacket, red woollen scarf) in the foreground crying and smiling, behind her softly glowing images of Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) and Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) on the bridge",
+     "qc_ok": true
     },
     {
      "narration": "सुबह मीरा अस्पताल पहुँची। पर्चा शांति जी के हाथ में रखा। बस इतना कहा, नानी।",
@@ -889,15 +887,13 @@
     },
     {
      "narration": "शांति जी ने पर्चा पढ़ा, और मीरा का चेहरा अपने हाथों में ले लिया। उनतालीस साल का रोना, एक पल में बह निकला। हरीश ने दोनों को अपनी बाँहों में भर लिया।",
-     "image_prompt": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) holding Meera (26, long black braid, khaki postal jacket, red woollen scarf)'s face in her hands crying, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) with bandaged hands embracing them both in a hospital room",
+     "image_prompt": "A small room, golden evening light falls through one big window. In front of the window exactly three people hold each other in one close hug, only dark silhouettes against the light: an old woman with a round bun, a young woman with a long braid in the middle, an old man with a woollen cap. No faces. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "shanti",
-      "meera",
-      "harish"
-     ],
+     "refs": [],
      "mood": "pyaar",
-     "motion": "The old woman holds the young woman's face and both cry as the old man wraps his bandaged arms around them"
+     "motion": "The old woman holds the young woman's face and both cry as the old man wraps his bandaged arms around them",
+     "image_prompt_first": "Shanti (60, silver hair in a bun, reading glasses, pale yellow cotton saree, cream woollen shawl) holding Meera (26, long black braid, khaki postal jacket, red woollen scarf)'s face in her hands crying, Harish (62, grey beard, round metal glasses, grey Pahadi cap, brown woollen shawl) with bandaged hands embracing them both in a hospital room",
+     "qc_ok": true
     },
     {
      "narration": "पर ख़ुशी ज़्यादा देर नहीं टिकी। शाम को शांति जी घर लौटीं, और फिर उनका फ़ोन बंद हो गया।",
@@ -965,14 +961,13 @@
     },
     {
      "narration": "महेंद्र हँसा। बोला, वो देख चुका था कि मैंने तेल छिड़का। और शांति, वो उस हरीश के साथ भाग रही थी। हमारी इज़्ज़त का क्या होता? मैंने आग लगाई, और मुझे कोई अफ़सोस नहीं।",
-     "image_prompt": "Midnight on an old iron bridge, black sky, mist, hard light of a car headlight from the side. Close portrait of exactly one person: Mahendra in his white kurta with the orange scarf laughs with contempt, cold proud eyes, half of his face in shadow",
+     "image_prompt": "Midnight on an old iron bridge in thick mist, black sky. Exactly one man stands still in the middle of the bridge, far away, only a black silhouette against the hard white light of two car headlights behind him, iron beams on both sides. No other people, no face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "mahendra"
-     ],
+     "refs": [],
      "mood": "gussa",
      "motion": "The heavy man throws his head back laughing cruelly as the lantern light flickers across his face in the fog",
-     "image_prompt_first": "close-up of Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) laughing cruelly in the fog, lantern light on his face, eyes full of arrogance"
+     "image_prompt_first": "close-up of Mahendra Rawat (66, heavy built Indian politician, white kurta pyjama, saffron-white stole, thick gold rings, cold eyes, grey moustache) laughing cruelly in the fog, lantern light on his face, eyes full of arrogance",
+     "qc_ok": true
     },
     {
      "narration": "तभी मीरा ने जेब से फ़ोन निकाला। रिकॉर्डिंग चल रही थी। और पुल के नीचे से टॉर्च की रोशनियाँ जलीं। पुलिस। सबसे आगे, छड़ी के सहारे, इंस्पेक्टर जोशी।",
@@ -1256,13 +1251,12 @@
     },
     {
      "narration": "मीरा सीधी अल्मोड़ा पहुँची। शांति नानी ने चिट्ठी पढ़ी, और देर तक चुप रहीं। फिर धीरे से बोलीं, ‘मैंने अपनी बेटी को एक बार खोया, बिना देखे। दूसरी बार नहीं खोऊँगी।’",
-     "image_prompt": "Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) at a small wooden table by a window in an old Almora house, holding the letter to her chest, eyes closed, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) kneeling beside her, warm lamp light",
+     "image_prompt": "Soft morning light in an old house in the hills. Close-up: on a small wooden table by the window lie exactly one old letter, open, its paper blank, one pair of thin reading glasses and one thin gold chain with a tiny bell. Behind the window, soft, snowy mountains. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "shanti",
-      "meera"
-     ],
-     "mood": "dukh"
+     "refs": [],
+     "mood": "dukh",
+     "image_prompt_first": "Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) at a small wooden table by a window in an old Almora house, holding the letter to her chest, eyes closed, Meera (26, long black braid, khaki postal jacket, red woollen scarf, small silver nose pin) kneeling beside her, warm lamp light",
+     "qc_ok": true
     },
     {
      "narration": "हरीश ने चश्मा उतारा, और अपनी पुरानी थैली से एक बस का टिकट निकाला। ‘धारचूला की पहली बस सुबह पाँच बजे जाती है। मैं उनतालीस साल पहले एक पुल पर रुका रह गया था। अब कहीं नहीं रुकूँगा।’",
@@ -1504,7 +1498,8 @@
      "camera": "zoom-in",
      "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "a phone screen showing Gudiya (7, thin pale Indian girl, two small plaits, pink sweater, hospital wristband) lying in a hospital bed holding a broken cloth doll, a father's thick finger with a gold ring on the screen"
+     "image_prompt_first": "a phone screen showing Gudiya (7, thin pale Indian girl, two small plaits, pink sweater, hospital wristband) lying in a hospital bed holding a broken cloth doll, a father's thick finger with a gold ring on the screen",
+     "qc_ok": true
     },
     {
      "narration": "‘वो रजिस्टर बताता है, पापा ने गाँवों का पैसा कहाँ छुपाया है। मुझे बस मेरी बेटी की जान जितना चाहिए। बाक़ी सब गाँव वालों को दे देना। क़सम से।’",
@@ -1865,15 +1860,12 @@
     },
     {
      "narration": "लॉकर नंबर नौ खुला। गाँवों का पैसा, आख़िरकार गाँवों को लौट आया। उसी शाम शांति जी बैंक पहुँचीं, हाथ में वही घंटी वाली चेन। बोलीं, इसे बेचकर गुड़िया का ऑपरेशन करा दो। मेरी घंटी तो मेरे पास लौट आई है। कमला कुछ बोल नहीं पाई। शांति जी ने चुपचाप उसका हाथ थाम लिया।",
-     "image_prompt": "Two women face each other across a wooden bank counter, close medium shot. On the left Shanti (60, silver hair tied in a neat round bun at the back of her head, thin reading glasses, pale yellow saree, cream shawl) places a thin gold chain with a tiny bell into the open palm of Kamla on the right (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist). Shanti's other hand gently holds Kamla's hand; Kamla's eyes are wet. Only the two women touch the chain. Behind them, a step back and slightly out of focus, Vikram (40, Indian man, heavy built, short beard, black leather jacket) stands with his arms at his sides, watching in disbelief. Exactly three people, warm evening light, no text. Ensure Shanti's hair is tied in a neat round bun at the back of her head and matches the reference photo exactly.",
+     "image_prompt": "Warm afternoon light in an old village bank. Close-up: exactly one thin gold chain with one tiny golden bell lies on the dark polished wood of the counter. Behind it, soft, a wall of old steel lockers, one small locker door stands open. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "shanti",
-      "kamla",
-      "vikram"
-     ],
+     "refs": [],
      "mood": "pyaar",
-     "image_prompt_first": "Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) handing her thin gold chain with a tiny bell across a bank counter, her other hand holding Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s hand, Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) watching in disbelief, warm light"
+     "image_prompt_first": "Shanti (60, silver hair in a bun, thin reading glasses, pale yellow saree, cream shawl, a thin gold chain with a tiny bell) handing her thin gold chain with a tiny bell across a bank counter, her other hand holding Kamla (39, thin tired Indian woman, greying hair tied back, grey woollen shawl over her head, faded maroon kurta, a red woollen thread tied on her wrist)'s hand, Vikram (40, Indian man, heavy built, short beard, black leather jacket, gold ring, tired worried eyes) watching in disbelief, warm light",
+     "qc_ok": true
     },
     {
      "narration": "दिल्ली के अस्पताल से एक तस्वीर आई। गुड़िया, ऑपरेशन के बाद, मुस्कुराती हुई। हाथ में नई गुड़िया। पीछे लिखा था, ‘थैंक यू, शांति दादी।’ विक्रम ने तस्वीर पहली बार अपने पिता को जेल में दिखाई।",

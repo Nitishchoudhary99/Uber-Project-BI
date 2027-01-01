@@ -703,13 +703,11 @@
     },
     {
      "narration": "उस रात जंगल के किनारे, देवदार के बीच, एक छोटी सी रोशनी टिमटिमाई। जुगनू जैसी। फिर वो मुड़ी, और गौरी ने लाल स्वेटर देखा। 'छोटू?'",
-     "image_prompt": "a small glowing child spirit in a red sweater at the edge of a pine forest at night, a woman following",
+     "image_prompt": "Deep night at the edge of a dark pine forest, blue mist. Far away between the tall black trees stands exactly one small boy in a red sweater, small in the picture, one small lantern glows beside him like a firefly and lights the tree trunks around him. In front of us, seen from behind, exactly one woman with a long black braid and a grey shawl looks at him. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "chhotu",
-      "gauri"
-     ],
-     "mood": "pyaar"
+     "refs": [],
+     "mood": "pyaar",
+     "image_prompt_first": "a small glowing child spirit in a red sweater at the edge of a pine forest at night, a woman following"
     },
     {
      "narration": "छोटू की रोशनी काँप रही थी। 'दीदी, अम्मा नहीं आ सकतीं। काला मसान जाग गया है। उसने अम्मा को ज़ंजीरों में बाँध दिया है।'",

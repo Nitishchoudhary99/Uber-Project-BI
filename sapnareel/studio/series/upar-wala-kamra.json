@@ -439,7 +439,8 @@
       "meera",
       "vikram"
      ],
-     "image_prompt_first": "Kamla Devi and Dr Sen standing together at the bottom of the stairs looking up at the attic door with sorrow"
+     "image_prompt_first": "Kamla Devi and Dr Sen standing together at the bottom of the stairs looking up at the attic door with sorrow",
+     "qc_ok": true
     },
     {
      "narration": "पीहू ने पापा का हाथ थाम लिया। 'पापा, मम्मा हमारी वजह से रोज़ रोती हैं। चलो ना... अब चलते हैं।'",
@@ -548,7 +549,8 @@
      "camera": "zoom-out",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "खिड़की के पास झूले पर एक आठ साल की लड़की बैठी थी। छोटे कटे बाल, नीली स्कूल ड्रेस। उसकी आवाज़ में वही ठहराव था, वही जगह पर रुककर साँस लेना।",
@@ -575,7 +577,8 @@
      "refs": [
       "tara"
      ],
-     "image_prompt_first": "close-up of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand on her chest, a thin surgery scar visible at the collar of her sweater, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) watching"
+     "image_prompt_first": "close-up of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand on her chest, a thin surgery scar visible at the collar of her sweater, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) watching",
+     "qc_ok": true
     },
     {
      "narration": "घर लौटकर मीरा ऊपर वाले कमरे में गई। पुराना झूला, खिड़की, और पीहू का पीला स्वेटर, जो वो अब भी तह करके रखती थी। उसने स्वेटर सीने से लगाया, और पहली बार किसी से बात की। ‘पीहू, क्या वो तू है?’",
@@ -583,7 +586,8 @@
      "camera": "push-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "उसी रात अस्पताल से फ़ोन आया। नर्स घबराई हुई थी। ‘मैडम, तारा सोते हुए बार-बार एक ही नाम ले रही है। मम्मा नहीं, पापा नहीं। मीरा।’",
@@ -591,7 +595,8 @@
      "camera": "zoom-in",
      "refs": [
       "meera"
-     ]
+     ],
+     "qc_ok": true
     }
    ],
    "music": "haunting soft piano and music box, gentle strings, mysterious and tender, slow, no drums"
@@ -636,7 +641,8 @@
       "meera",
       "tara"
      ],
-     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light"
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wearing a stethoscope, listening to Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s chest, tears streaming down her face, the girl smiling shyly, Dr. Anil Sen (50, neat grey beard, rimless glasses, navy blazer) holding the stethoscope gently, soft window light",
+     "qc_ok": true
     },
     {
      "narration": "तारा ने पूछा, ‘दीदी, आप रो क्यों रही हो?’ मीरा ने उसका हाथ चूमा। ‘क्योंकि तुम्हारे अंदर कोई बहुत प्यारा गाना गा रहा है।’ तारा हँसी। ‘हाँ, वही वाला।’",
@@ -646,7 +652,8 @@
       "meera",
       "tara"
      ],
-     "image_prompt_first": "close-up of Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kissing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand, both smiling through tears, warm light"
+     "image_prompt_first": "close-up of Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kissing Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar)'s small hand, both smiling through tears, warm light",
+     "qc_ok": true
     },
     {
      "narration": "तभी दरवाज़ा ज़ोर से खुला। एक आदमी अंदर आया, ट्रक ड्राइवरों वाली भूरी जैकेट, ऊनी टोपी। उसने तारा को गोद में उठाया, और मीरा को देखकर ऐसे पीछे हटा, जैसे भूत देख लिया हो।",
@@ -699,7 +706,8 @@
      "refs": [
       "meera"
      ],
-     "image_prompt_first": "a small hillside shack with a window, a child's crayon drawing taped to the glass showing a house, a father, a girl, and a woman with a long braid in an upper window, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) staring at it"
+     "image_prompt_first": "a small hillside shack with a window, a child's crayon drawing taped to the glass showing a house, a father, a girl, and a woman with a long braid in an upper window, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) staring at it",
+     "qc_ok": true
     },
     {
      "narration": "मीरा की साँस रुक गई। ये ड्रॉइंग उसने पहले भी देखी थी। एक साल पहले, पीहू ने बिल्कुल ऐसी ही बनाई थी। वही घर, वही खिड़की, वही चोटी।",

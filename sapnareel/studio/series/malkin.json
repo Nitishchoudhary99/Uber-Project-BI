@@ -655,7 +655,7 @@
     },
     {
      "narration": "तभी एक धमाका। डॉक्टर सीढ़ियों पर गिर पड़े। सफ़ेद कुर्ता लाल होने लगा। और अँधेरे में भागती गाड़ी की खिड़की से, लाल साड़ी का एक पल्लू लहराया।",
-     "image_prompt": "Night, the stone steps of a white ashram. In front the old doctor, a frail Indian man of 80 with a short white beard, in a plain white cotton kurta, has collapsed on his side on the steps, one hand on his chest, a small red stain on the white kurta, eyes closed. In the background a black car speeds away on the dark road, red tail lights, and the end of a red silk saree flutters out of its rear window. No other person can be seen",
+     "image_prompt": "Night, camera flash. The white stone steps of an old ashram. Exactly one plain wooden walking stick lies alone across the lowest step, fallen, nothing else on the steps. Behind it, soft, on the dark road, a black car drives away with two red tail lights, a long piece of red cloth flutters out of its side window. No sign and no letters anywhere",
      "camera": "pan-left",
      "refs": [],
      "mood": "dar",
@@ -855,13 +855,12 @@
     },
     {
      "narration": "औरत ने सिर उठाया। कुछ नहीं बोली। फिर उसके होंठ हिले, और एक लोरी निकली। वही लोरी, जो अनन्या को बचपन में सपनों में सुनाई देती थी, और जिसे वो कभी समझ नहीं पाई।",
-     "image_prompt": "Night in a bare stone room of an old fort, only warm lantern light, no window. Close-up of exactly two women side by side. On the left Savitri, a thin gentle Indian woman of 62 with loose long white hair, in a plain off-white cotton saree without jewellery, sings softly with half closed eyes, her lips a little open. On the right Ananya in a red saree with a red blouse listens to her, tears run down her cheeks",
+     "image_prompt": "Night in a bare stone room of an old fort. Exactly one thin old woman with long loose white hair in a plain white saree sits on the stone floor, seen from behind, one glowing lantern beside her, her big soft shadow on the stone wall. No other people, no face. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "ananya"
-     ],
+     "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light"
+     "image_prompt_first": "close-up of an old woman's face softly singing, tears on the young woman's cheeks in lantern light",
+     "qc_ok": true
     },
     {
      "narration": "अनन्या माँ से लिपट गई। बीस साल। बीस साल का इंतज़ार। तभी पीछे भारी दरवाज़ा धड़ाम से बंद हुआ। बाहर से समर की आवाज़ आई। 'माँ-बेटी का मिलन मुबारक हो।'",
@@ -887,13 +886,12 @@
     },
     {
      "narration": "पत्थर की खिड़की चूर-चूर हुई। धुएँ को चीरता हुआ राघव अंदर कूदा। वो अनन्या के फ़ोन की लोकेशन से पीछे-पीछे आया था। 'मुझसे छुपकर आई थी? बाद में बात करेंगे। पहले चलो।'",
-     "image_prompt": "Night in a bare stone room of an old fort, thick smoke and orange firelight. Exactly one person: Raghav in a white shirt with rolled up sleeves climbs in through a broken small stone window, one leg over the sill, one hand on the wall, broken stones and dust around him, behind him only the black night sky. His face clear and sharp, determined",
+     "image_prompt": "Night in a dark stone room full of pale smoke. Exactly one man in dark clothes climbs in through a broken stone window, dark against the blue moonlight outside, broken stones on the floor. No other people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "raghu"
-     ],
+     "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a man crashing through a stone window into a smoke-filled room, fire around him"
+     "image_prompt_first": "a man crashing through a stone window into a smoke-filled room, fire around him",
+     "qc_ok": true
     },
     {
      "narration": "तीनों बाहर निकले। पर क़िले की दीवार पर, आग की रोशनी में, समर खड़ा था। हाथ में बंदूक। और उसका निशाना अनन्या नहीं, राघव नहीं। बूढ़ी सावित्री थी।",
@@ -1294,11 +1292,12 @@
     },
     {
      "narration": "उसी पल, हवेली के गेट के बाहर, अँधेरे में, किसी ने सिगरेट सुलगाई। लाइटर की लौ में उसके हाथ पर गुदे दो अक्षर चमके, एस और एम।",
-     "image_prompt": "Night outside the iron gate of a haveli, almost everything black. Close view of one man's right fist that holds a closed metal lighter upright, one single small calm flame stands straight on top of the lighter, clear of his fingers. The flame lights the back of the hand, where two dark tattooed capital letters stand: SM. Behind it, in the shadow, only the lower half of the man's face with a cigarette between his lips. No second hand",
+     "image_prompt": "Night outside a haveli. A closed tall black iron gate with one golden lamp behind it fills the background. In front of it stands exactly one man in a black hood; close to us his fist holds a small metal lighter with one small flame, on the back of the hand two dark tattooed letters SM. The face of the man is hidden in the dark",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting"
+     "image_prompt_first": "a man's hand lighting a cigarette in darkness outside a haveli gate, an engraved lighter glinting",
+     "qc_ok": true
     }
    ]
   },
@@ -1370,7 +1369,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "close-up of a maid's hand with an old scar holding a glass of milk, an old woman noticing"
+     "image_prompt_first": "close-up of a maid's hand with an old scar holding a glass of milk, an old woman noticing",
+     "qc_ok": true
     },
     {
      "narration": "सावित्री गलियारे में दौड़ीं। अनन्या के कमरे का दरवाज़ा खुला था। और अनन्या, गिलास होंठों तक ले जा चुकी थी।",
@@ -1486,7 +1486,8 @@
       "raghu",
       "ananya"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "qc_ok": true
     },
     {
      "narration": "दरबार हॉल। सावित्री एक खंभे से बँधी थीं। और सामने टूटे सिंहासन पर कामिनी बैठी थी, जैसे किसी उजड़ी रियासत की रानी हो।",
@@ -1496,7 +1497,8 @@
       "kamini"
      ],
      "mood": "dar",
-     "image_prompt_first": "a ruined durbar hall lit by torches, an old woman tied to a pillar, a cruel woman seated on a throne"
+     "image_prompt_first": "a ruined durbar hall lit by torches, an old woman tied to a pillar, a cruel woman seated on a throne",
+     "qc_ok": true
     },
     {
      "narration": "कामिनी ने कागज़ आगे किए। 'दस्तख़त करो। सब कुछ मेरे नाम। वरना ये बुढ़िया दूसरी बार मरेगी। और इस बार, सच में।'",
@@ -1526,7 +1528,8 @@
       "ananya"
      ],
      "mood": "dukh",
-     "image_prompt_first": "a young woman holding up an old photograph of a little girl in a woman's lap, torchlight"
+     "image_prompt_first": "a young woman holding up an old photograph of a little girl in a woman's lap, torchlight",
+     "qc_ok": true
     },
     {
      "narration": "कामिनी के चेहरे से हँसी ऐसे उतरी, जैसे किसी ने नक़ाब खींच लिया हो। आँखें भर आईं। 'विक्रम ने उसके इलाज के पैसे नहीं भेजे। मेरी बच्ची तड़प-तड़पकर गई। उसी दिन मैंने क़सम खाई थी।'",
