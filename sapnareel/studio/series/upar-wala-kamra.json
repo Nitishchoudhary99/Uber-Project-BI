@@ -716,7 +716,8 @@
      "refs": [
       "pihu"
      ],
-     "image_prompt_first": "split image: two nearly identical children's crayon drawings side by side, one older and creased with a red ribbon on it, one new, both showing a woman with a long braid in an upper window"
+     "image_prompt_first": "split image: two nearly identical children's crayon drawings side by side, one older and creased with a red ribbon on it, one new, both showing a woman with a long braid in an upper window",
+     "qc_ok": true
     },
     {
      "narration": "दरवाज़ा खुला। मोहन खड़ा था, हाथ में तारा की दवाइयों की थैली। उसने मीरा को देखा, और थैली उसके हाथ से गिर गई। गोलियाँ फ़र्श पर बिखर गईं।",
@@ -726,7 +727,8 @@
       "mohan",
       "meera"
      ],
-     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) in a doorway of a small room, a bag of medicine falling from his hands, pills scattering on the floor, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) facing him"
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) in a doorway of a small room, a bag of medicine falling from his hands, pills scattering on the floor, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) facing him",
+     "qc_ok": true
     },
     {
      "narration": "‘आप जाइए, मैडम।’ उसकी आवाज़ टूट रही थी। ‘तारा की दवाइयों का टाइम हो गया है।’ मीरा बिना कुछ कहे लौट आई। पर पूरी रात उसे नींद नहीं आई।",
@@ -767,7 +769,8 @@
      "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) sitting on the floor by a small fireplace in an old Shimla house, refusing a chair, head bowed, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) sitting opposite, firelight",
      "looks": {
       "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "‘उस रात अस्पताल से फ़ोन आया। शायद एक दिल मिल जाए, तुरंत पहुँचो। मैं चंडीगढ़ से ट्रक भगाता हुआ आ रहा था। कुफ़री के मोड़ पर धुंध थी। और फिर…’",
@@ -799,7 +802,8 @@
      "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) looking up with tears at Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta), who sits frozen, her hand over her mouth, the fire between them",
      "looks": {
       "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-     }
+     },
+     "qc_ok": true
     },
     {
      "narration": "‘मैं कल थाने जाऊँगा। बस एक गुज़ारिश है। तारा को अनाथालय मत भेजने देना। उसे कोई तो चाहिए, जो रात को वो गाना सुन सके।’",
@@ -820,7 +824,8 @@
      "refs": [
       "meera"
      ],
-     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) sitting on the stairs holding a small yellow woollen cardigan in her lap, stroking it slowly, eyes closed, soft firelight from below"
+     "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) sitting on the stairs holding a small yellow woollen cardigan in her lap, stroking it slowly, eyes closed, soft firelight from below",
+     "qc_ok": true
     },
     {
      "narration": "तभी बाहर से एक चीख़ आई। तारा। वो चुपके से पापा के पीछे-पीछे आई थी, और खिड़की के बाहर से सब सुन चुकी थी। अब वो बर्फ़ीले तूफ़ान में अकेली भाग रही थी, पहाड़ी की तरफ़।",
