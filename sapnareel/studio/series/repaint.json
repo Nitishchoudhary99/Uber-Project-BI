@@ -9,11 +9,11 @@
    "refs": []
   },
   "8.7": {
-   "prompt": "Grey daylight. Extreme close-up of one crumpled steel panel, painted fresh shiny blue, smashed deep inwards by a crash: one huge bowl-shaped dent with sharp folds fills the picture, old rust shows through cracks in the new paint, water drops. No people. No sign and no letters anywhere",
+   "prompt": "Grey daylight, wet car park. The front corner of one old truck after a crash: the blue steel bonnet and the fender are crumpled and folded inwards, one round headlight beside them is broken, shiny new blue paint covers the bent metal. No people. No sign and no letters anywhere",
    "refs": []
   },
   "11.1": {
-   "prompt": "Night blizzard. Close-up of deep snow: one line of very small footprints of a child, half filled with fresh snow, in one round beam of torch light, snowflakes fly through the light, darkness around. No people. No sign and no letters anywhere",
+   "prompt": "Night blizzard on a steep snowy hillside, seen from far. One thin line of small shoe prints leads away from us up the white slope into the dark, one torch beam falls across it from the side, wind blows loose snow over the prints. No people. No sign and no letters anywhere",
    "refs": []
   },
   "11.4": {
@@ -31,37 +31,9 @@
   "11.7": {
    "prompt": "Night in an attic room. Close-up: on the wooden floor lie exactly one mobile phone with a bright empty screen and one maroon shawl, beside them one burning candle. Behind them, soft, a window heavy with snow. No people. No sign and no letters anywhere",
    "refs": []
-  },
-  "12.5": {
-   "prompt": "Afternoon sunlight. Exactly one man in a faded brown jacket and a woollen cap walks away from us down a long empty stone path towards a tall open iron gate, seen from behind, his head bowed, his long shadow on the path. No sign and no letters anywhere",
-   "refs": []
-  },
-  "12.6": {
-   "prompt": "Spring sunshine in an attic room, an open window, flowers on the sill, green hills outside. Exactly one small girl with short black hair in a yellow knitted cardigan sits on a wooden swing, seen from behind, and looks out at the hills. No sign and no letters anywhere",
-   "refs": []
   }
  },
  "raat-gyarah-baje": {
-  "3.1": {
-   "prompt": "Night in a small radio studio, rain on the dark window. Close-up of the desk: exactly one studio microphone and one old black telephone stand side by side, warm lamp light. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "3.4": {
-   "prompt": "Night, heavy rain, a steep wet hill road between dark trees. Exactly one motorcycle with one rider, seen from behind, a dark silhouette, races downhill into the two blinding white headlights of a truck. The roadside is empty. No sign and no letters anywhere",
-   "refs": []
-  },
-  "9.3": {
-   "prompt": "A prison visiting room, a thick glass wall, cold neon light. Behind the glass sits exactly one thin man, his head bowed, only a dark silhouette. On our side one black telephone receiver hangs on the wall. No sign and no letters anywhere",
-   "refs": []
-  },
-  "9.4": {
-   "prompt": "Night, a dark bare room. Close-up: exactly one black chess pawn lies on its side on a bare steel table in one cold hard beam of light, its long shadow beside it, everything behind it black. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "9.7": {
-   "prompt": "Night in a bare prison cell, a hard beam of light. Exactly one small folded piece of white paper lies on a thin grey pillow on a prison bed. No people. No sign and no letters anywhere",
-   "refs": []
-  },
   "10.1": {
    "prompt": "Early morning light. Close-up of a pile of folded newspapers tied with string on a wooden stall, one cup of tea beside it. The top paper shows only one big photograph of an elderly man with silver hair, gold glasses and a black high-collared coat. No other people. No sign and no letters anywhere",
    "refs": []

@@ -942,23 +942,16 @@
     },
     {
      "narration": "उसी दोपहर मोहन ख़ुद थाने गया। जाते वक़्त उसने तारा का माथा चूमा। ‘पापा लौटेंगे, बेटा। तब तक मीरा दीदी के पास रहना। और रोज़ रात को गाना गाना।’",
-     "image_prompt": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kissing the forehead of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar visible at her collar) in a hospital bed, a policeman waiting at the door, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding the girl's hand, soft daylight. A sad, tender goodbye: Mohan's eyes are full of tears, Tara looks up at him bravely. Make sure Tara has a visible thin surgery scar at her collar. No text.",
+     "image_prompt": "Afternoon sunlight. Exactly one man in a faded brown jacket and a woollen cap walks away from us down a long empty stone path towards a tall iron gate, seen from behind, his head bowed, his long shadow on the path. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "mohan",
-      "tara",
-      "meera"
-     ],
+     "refs": [],
      "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kissing the forehead of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) in a hospital bed, a policeman waiting at the door, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) holding the girl's hand, soft daylight. A sad, tender goodbye: Mohan's eyes are full of tears, Tara looks up at him bravely. No text"
     },
     {
      "narration": "बसंत आया। शिमला के उस पुराने घर में ऊपर वाला कमरा अब कभी बंद नहीं होता था। खिड़की खुली रहती, और झूले पर तारा बैठती, पीला स्वेटर पहने। कमला देवी नीचे से उसकी हँसी सुनकर मुस्कुरातीं।",
-     "image_prompt": "Spring sunshine in an open attic with flowers in the open window, bright green hills outside. Tara (8, thin Indian girl, short bob hair) wears a bright YELLOW knitted cardigan, buttoned up, over a white frock, and laughs on a wooden swing. Make sure Tara has a short bob haircut. Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiles from the doorway. The yellow cardigan is the brightest thing in the picture. Pure joy, no text.",
+     "image_prompt": "Spring sunshine in an attic room, an open window, flowers on the sill, green hills outside. Exactly one small girl with short black hair in a yellow knitted cardigan sits on a wooden swing, seen from behind, and looks out at the hills. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "tara",
-      "kamla"
-     ],
+     "refs": [],
      "image_prompt_first": "Spring sunshine in an open attic with flowers in the open window, bright green hills outside. Tara (8, thin Indian girl, short bob hair) wears a bright YELLOW knitted cardigan, buttoned up, over a white frock, and laughs on a wooden swing. Kamla Devi (65, silver hair in a bun, round glasses, grey shawl, prayer beads) smiles from the doorway. The yellow cardigan is the brightest thing in the picture. Pure joy, no text"
     },
     {

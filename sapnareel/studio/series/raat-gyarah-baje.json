@@ -224,11 +224,9 @@
    "scenes": [
     {
      "narration": "उस रात चाँदनी ने पहली बार मिलने को कहा। 'कल शाम, गोमती किनारे। जहाँ तुमने मुझसे पहली बार कहा था कि तुम्हें बारिश से डर लगता है।'",
-     "image_prompt": "Night in a small radio studio. Exactly one person: Ishaan sits alone at the desk with the microphone, his headphones hang around his neck, nothing on his head; he holds the receiver of an old black telephone to his ear and listens; a soft hopeful half smile, moist eyes. Rain on the dark window behind him. Nobody else in the room",
+     "image_prompt": "Night in a small radio studio, rain on the dark window. Close-up of the desk: exactly one studio microphone and one old black telephone stand side by side, warm lamp light. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "ishaan"
-     ],
+     "refs": [],
      "who": "naina",
      "mood": "pyaar",
      "image_prompt_first": "the host listening on air with a hopeful smile, the red ON AIR light, a woman's silhouette on a phone in rain"
@@ -260,11 +258,9 @@
     },
     {
      "narration": "घर लौटते हुए ढलान पर उसने ब्रेक दबाया। कुछ नहीं हुआ। बाइक तेज़ होती गई, और सामने से एक ट्रक आ रहा था।",
-     "image_prompt": "Night, heavy rain on a steep wet road. Seen from behind over his shoulder, Ishaan in his denim jacket races downhill on a motorcycle, both hands clutch the brake levers, his body tense. Straight ahead a big truck comes towards him, its headlights blinding, very close. Exactly one rider",
+     "image_prompt": "Night, heavy rain, a steep wet hill road between dark trees. Exactly one motorcycle with one rider, seen from behind, a dark silhouette, races downhill into the two blinding white headlights of a truck. The roadside is empty. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "ishaan"
-     ],
+     "refs": [],
      "fx": [
       "rain"
      ],
@@ -724,21 +720,16 @@
     },
     {
      "narration": "अगले दिन ईशान जेल पहुँचा। शीशे के उस पार कुणाल। वही कुणाल, जो कभी उसका सबसे अच्छा दोस्त था। अब दुबला, डरा हुआ, आँखों के नीचे काले घेरे।",
-     "image_prompt": "Prison visiting room, cold neon light, a thick glass wall with a telephone on each side. On the far side of the glass sits Kunal, thin, unshaven, dark circles under his frightened eyes, in a plain white prison kurta. On this side Ishaan in his denim jacket looks at him, sad and serious. Exactly two people",
+     "image_prompt": "A prison visiting room, a thick glass wall, cold neon light. Behind the glass sits exactly one thin man, his head bowed, only a dark silhouette. On our side one black telephone receiver hangs on the wall. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kunal",
-      "ishaan"
-     ],
+     "refs": [],
      "image_prompt_first": "a thin frightened man in a prison visiting room behind glass, the hero across from him"
     },
     {
      "narration": "कुणाल ने फ़ोन उठाया, और चारों तरफ़ देखकर फुसफुसाया। 'मुझे पैसे किसी ने दिए थे, ईशान। स्टेशन मेरा होना था, पर असली मालिक कोई और बनता। मैं बस मोहरा था। और अब, मोहरे का काम ख़त्म हो चुका है।'",
-     "image_prompt": "Prison visiting room, cold neon light. Seen through a thick pane of glass, close: Kunal as a prisoner, thin, unshaven, dark circles under his eyes. He wears only a simple white cotton kurta, both sleeves white, no blazer, no jacket, no watch. With one hand he holds the receiver of the wall telephone to his ear and whispers, his eyes look sideways in fear. Exactly one person",
+     "image_prompt": "Night, a dark bare room. Close-up: exactly one black chess piece stands alone on a bare steel table in one cold beam of light, its long shadow beside it, everything behind it black. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kunal"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a prisoner whispering urgently into a phone behind glass, looking over his shoulder"
     },
@@ -768,7 +759,7 @@
     },
     {
      "narration": "पर कुणाल के तकिए के नीचे से एक मुड़ा हुआ कागज़ मिला। उसकी आख़िरी लिखावट। 'ईशान, अपनी माँ से पूछना, राजीव राय कौन है।'",
-     "image_prompt": "Night in a bare prison cell, a hard beam of torch light falls from the left. Close view from above: one sheet of white writing paper with a fold down its middle lies flat on a thin grey prison pillow and fills the middle of the picture. The paper is completely empty, no writing, no letters, no lines. Around it dark grey blanket and the shadow of iron bars. Nobody, no hands, no torch in the picture. Paper completely sharp. Handwritten in Hindi: \"ईशान, अपनी माँ से पूछना, राजीव राय कौन है।\"",
+     "image_prompt": "Night in a bare prison cell, a hard beam of light. Exactly one small folded piece of white paper lies on a thin grey pillow on a prison bed. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
