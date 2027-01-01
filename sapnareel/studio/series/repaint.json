@@ -1,73 +1,15 @@
 {
- "malkin": {
-  "8.7": {
-   "prompt": "Night, camera flash. The white stone steps of an old ashram. Exactly one plain wooden walking stick lies alone across the steps. Far behind it, soft, on the black road only two red tail lights glow, and one long piece of red cloth flies in the wind. No sign and no letters anywhere",
-   "refs": []
-  },
-  "17.1": {
-   "prompt": "Blue dusk in a ruined empty palace hall, broken plaster, cobwebs, rubble on the floor. Exactly one woman in a dark red saree, her hair in a tight bun, stands at a tall broken window, seen from behind, a dark figure against the blue sky, a few bats fly outside. No sign and no letters anywhere",
-   "refs": []
-  },
-  "17.2": {
-   "prompt": "Night in a ruined palace room. On an old wooden table stand exactly one old black dial telephone and one burning candle, between them lies one folded yellow paper with a red wax seal. Behind them darkness and cobwebs. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "19.3": {
-   "prompt": "Night in a ruined palace hall. Exactly one old stone throne, on its seat lie a few sheets of blank white paper and one black pen, in the light of one burning torch on the wall. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "19.4": {
-   "prompt": "Night in a ruined palace hall with burning torches on the stone walls. Exactly two women in sarees stand face to face in front of an old stone throne, seen from the side, both only dark silhouettes against the torch light. No sign and no letters anywhere",
-   "refs": []
-  },
-  "19.6": {
-   "prompt": "Night, warm torch light. Close-up: exactly one small old cloth doll in a faded red frock lies alone on a dusty stone floor, broken plaster around it, deep shadows behind. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "19.7": {
-   "prompt": "Night in a ruined palace hall with tall stone pillars, one burning torch. Exactly one man in a cream white suit steps out from behind a pillar, far away, his face in deep shadow, his long shadow on the floor. No sign and no letters anywhere",
-   "refs": []
-  }
- },
  "upar-wala-kamra": {
-  "7.1": {
-   "prompt": "Soft daylight in the corridor of a small children's hospital, coloured paper birds on the wall. Exactly one woman with one long black braid and a maroon shawl, seen from behind, stands still before a half open door, warm light falls through the gap. No sign and no letters anywhere",
-   "refs": []
-  },
-  "7.3": {
-   "prompt": "A bright hospital window, snowflakes fall outside. Exactly one small girl with short black hair in a blue dress sits on a wooden swing before the window, seen from behind. No sign and no letters anywhere",
-   "refs": []
-  },
-  "7.4": {
-   "prompt": "A big bright hospital window with rain drops. Exactly two people, both dark silhouettes against the window: a small girl with short hair sits on a swing, before her a woman with a long braid kneels on the floor. No sign and no letters anywhere",
-   "refs": []
-  },
   "8.3": {
-   "prompt": "A memory, night, cold green hospital light. Close-up: on the white sheet of a hospital bed lie exactly one clipboard with one blank sheet of paper, one pen and one roll of white bandage. No people. No sign and no letters anywhere",
+   "prompt": "A memory, night, cold green hospital light. Close-up: on the white sheet of a hospital bed lie exactly one clipboard with one blank sheet of paper, one pen and one roll of white tape. No people. No sign and no letters anywhere",
    "refs": []
   },
   "8.6": {
-   "prompt": "The open door of a hospital room, bright light outside. Exactly one man in a faded brown jacket and a woollen cap, seen from behind, carries a small girl in a blue dress in his arms, her short black hair at his shoulder. No sign and no letters anywhere",
+   "prompt": "The open door of a hospital room, bright light outside. Exactly one man in a faded brown jacket and a cap, seen from behind, carries a small girl in a blue dress in his arms, her short black hair at his shoulder. No sign and no letters anywhere",
    "refs": []
   },
   "8.7": {
    "prompt": "Grey daylight. Extreme close-up of one crumpled steel panel, painted fresh shiny blue, smashed deep inwards by a crash: one huge bowl-shaped dent with sharp folds fills the picture, old rust shows through cracks in the new paint, water drops. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "9.7": {
-   "prompt": "Midnight, heavy snowfall, seen from inside a dark house through the open wooden door. Exactly one man stands outside deep in the snow, a dark silhouette under one glowing lantern, his head bowed. No sign and no letters anywhere",
-   "refs": []
-  },
-  "10.3": {
-   "prompt": "Night in an old wooden house. Logs burn in a stone fireplace and sparks fly up. Exactly one man sits on the floor before the fire, seen from behind, bent forward, his head low, a dark figure against the flames. No sign and no letters anywhere",
-   "refs": []
-  },
-  "10.5": {
-   "prompt": "Night, warm firelight. Close-up: exactly one small worn photograph lies on a dark wooden floor, it shows a smiling little girl with short black hair. Behind it, soft, burning logs. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "10.7": {
-   "prompt": "Night, a heavy snowstorm on a dark hill. A line of small footprints in the snow leads away from us. Far away exactly one small girl in a blue dress runs up the hill, seen from behind, tiny in the blowing snow. No sign and no letters anywhere",
    "refs": []
   },
   "11.1": {
@@ -108,30 +50,6 @@
    "prompt": "Night, heavy rain, a steep wet hill road between dark trees. Exactly one motorcycle with one rider, seen from behind, a dark silhouette, races downhill into the two blinding white headlights of a truck. The roadside is empty. No sign and no letters anywhere",
    "refs": []
   },
-  "4.1": {
-   "prompt": "Night in a hospital room, one soft lamp. In front on a small white table stands exactly one glass of tea, untouched. Behind it, soft, exactly one nurse in a white uniform stands at the window, seen from behind. No sign and no letters anywhere",
-   "refs": []
-  },
-  "4.3": {
-   "prompt": "Night, a long empty hospital corridor in cold light. Exactly one nurse in a white uniform runs away from us, seen from behind, her long black hair flying. No sign and no letters anywhere",
-   "refs": []
-  },
-  "4.4": {
-   "prompt": "Soft morning light in a hospital room. Exactly one grey-haired woman in a cream cotton saree sits on the edge of a white bed, seen from behind, her head bowed, her shoulders low. No sign and no letters anywhere",
-   "refs": []
-  },
-  "4.5": {
-   "prompt": "Warm morning light. Close-up: exactly one old printed wedding photograph lies on a white blanket, it shows one laughing Indian bride in a red bridal saree. No other people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "6.3": {
-   "prompt": "Night at a small tea stall. Close-up: exactly one old wooden radio on the counter, its dial glows warm yellow, steam rises from a kettle beside it. Far behind, soft, dark silhouettes of a few people stand still and listen. No sign and no letters anywhere",
-   "refs": []
-  },
-  "8.6": {
-   "prompt": "Night in a dark room. Close-up, low to the floor: exactly one mobile phone lies on the floor, its empty screen shines blue. Behind it, in the open wooden door, stands exactly one man, a dark figure against cold light. No sign and no letters anywhere",
-   "refs": []
-  },
   "9.3": {
    "prompt": "A prison visiting room, a thick glass wall, cold neon light. Behind the glass sits exactly one thin man, his head bowed, only a dark silhouette. On our side one black telephone receiver hangs on the wall. No sign and no letters anywhere",
    "refs": []
@@ -156,12 +74,8 @@
    "prompt": "Bright morning in a big lobby. Exactly one grey-haired woman in a cream cotton saree hurries out through a tall open glass door into the sunlight, seen from behind, her long shadow on the polished floor. No sign and no letters anywhere",
    "refs": []
   },
-  "11.2": {
-   "prompt": "Night in a luxurious office high above the city, a wall of glass, thousands of lights far below. Exactly one man with silver hair in a black high-collared coat stands at the glass, seen from behind. No sign and no letters anywhere",
-   "refs": []
-  },
   "11.4": {
-   "prompt": "Night in a dark luxurious office. Exactly one young man in a denim jacket walks out through a tall open door into bright light, seen from behind. On the floor the long dark shadow of another man reaches after him. No sign and no letters anywhere",
+   "prompt": "Night, a dark luxurious office high above the city, a glass wall on the left with thousands of small city lights far below. Exactly one young man in a denim jacket walks away from us towards an open door, a dim warm corridor lamp behind it, seen from behind, a dark figure. No sign and no letters anywhere",
    "refs": []
   }
  }

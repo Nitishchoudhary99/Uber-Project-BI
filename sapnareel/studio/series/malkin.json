@@ -655,7 +655,7 @@
     },
     {
      "narration": "तभी एक धमाका। डॉक्टर सीढ़ियों पर गिर पड़े। सफ़ेद कुर्ता लाल होने लगा। और अँधेरे में भागती गाड़ी की खिड़की से, लाल साड़ी का एक पल्लू लहराया।",
-     "image_prompt": "Night, camera flash. The white stone steps of an old ashram. Exactly one plain wooden walking stick lies alone across the lowest step, fallen, nothing else on the steps. Behind it, soft, on the dark road, a black car drives away with two red tail lights, a long piece of red cloth flutters out of its side window. No sign and no letters anywhere",
+     "image_prompt": "Night, camera flash. The white stone steps of an old ashram. Exactly one plain wooden walking stick lies alone across the steps. Far behind it, soft, on the black road only two red tail lights glow, and one long piece of red cloth flies in the wind. No sign and no letters anywhere",
      "camera": "pan-left",
      "refs": [],
      "mood": "dar",
@@ -1308,29 +1308,19 @@
    "scenes": [
     {
      "narration": "जोधपुर का एक टूटा-फूटा महल। चमगादड़, जाले, और एक टूटी खिड़की पर खड़ी कामिनी। न पैसा, न लोग, न नाम। बस एक चीज़ बची थी। नफ़रत।",
-     "image_prompt": "Blue dusk in a ruined empty palace room, broken plaster, cobwebs in the corners, rubble on the floor. Exactly one person, large in the picture, seen from the waist up, her face turned to us: Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a tight bun, dark red lips, small red bindi, a faded dark red cotton saree with a torn edge over a dark red blouse with long sleeves, bare neck, bare ears. She stands beside a broken wooden window, one hand on its frame, and stares past us with cold burning hate. Soft evening light on her face, everything sharp",
+     "image_prompt": "Blue dusk in a ruined empty palace hall, broken plaster, cobwebs, rubble on the floor. Exactly one woman in a dark red saree, her hair in a tight bun, stands at a tall broken window, seen from behind, a dark figure against the blue sky, a few bats fly outside. No sign and no letters anywhere",
      "camera": "drone-in",
-     "refs": [
-      "kamini"
-     ],
+     "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
-     "looks": {
-      "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a tight bun, dark red lips, small red bindi, faded dark red cotton saree over a dark red blouse with long sleeves, bare neck and bare ears"
-     }
+     "image_prompt_first": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window"
     },
     {
      "narration": "उसने पुराना फ़ोन घुमाया। 'विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी, मैं हूँ।'",
-     "image_prompt": "Night in a ruined empty palace room, broken plaster, cobwebs. One candle on an old wooden table lights the room. Exactly one person, large in the picture, seen from the chest up, her face turned to us: Kamini, 45, the same face as in the reference photo, sharp arched eyebrows, black hair combed back into a tight bun, dark red lips, small red bindi, a faded dark red cotton saree over a dark red blouse with long sleeves, bare neck, bare ears. With one hand she holds the black receiver of an old telephone to her ear and speaks into it with a thin cruel smile, her eyes hard. Warm candle light on her face, everything sharp",
+     "image_prompt": "Night in a ruined palace room. On an old wooden table stand exactly one old black dial telephone and one burning candle, between them lies one folded yellow paper with a red wax seal. Behind them darkness and cobwebs. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kamini"
-     ],
+     "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
-     "looks": {
-      "kamini": "Kamini, 45, sharp arched eyebrows, black hair in a tight bun, dark red lips, small red bindi, faded dark red cotton saree over a dark red blouse with long sleeves, bare neck and bare ears"
-     }
+     "image_prompt_first": "a cruel woman on an old landline phone in a candle-lit ruined palace room"
     },
     {
      "narration": "उधर उदयपुर में अनन्या रिपोर्ट हाथ में लिए खड़ी थी। आँखों से आँसू, होंठों पर हँसी। 'राघव, तुम पापा बनने वाले हो।' राघव ने उसे गोद में उठा लिया।",
@@ -1502,22 +1492,17 @@
     },
     {
      "narration": "कामिनी ने कागज़ आगे किए। 'दस्तख़त करो। सब कुछ मेरे नाम। वरना ये बुढ़िया दूसरी बार मरेगी। और इस बार, सच में।'",
-     "image_prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Exactly one person: Kamini, her hair in a tight bun, dark red lipstick, a heavy diamond necklace, in a dark red silk saree, sits on a carved wooden throne, leans forward and holds out one sheet of paper and a pen towards us with a cold, threatening look",
+     "image_prompt": "Night in a ruined palace hall. Exactly one old stone throne, on its seat lie a few sheets of blank white paper and one black pen, in the light of one burning torch on the wall. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kamini"
-     ],
+     "refs": [],
      "mood": "gussa",
      "image_prompt_first": "a woman on a throne holding out papers and a pen, torchlight flickering on her face"
     },
     {
      "narration": "राघव आगे बढ़ा। पर अनन्या ने उसे रोक दिया। वो सिंहासन के सामने गई, और कामिनी की आँखों में देखा। 'आपको सच में पैसा चाहिए? या कोई माफ़ी माँगे?'",
-     "image_prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Exactly two people. On the left Kamini, 45, her hair in a tight bun, dark red lipstick, a heavy diamond necklace, in a dark red silk saree, sits proud on a carved wooden throne. On the right stands Ananya, 26, long loose black hair down to her waist, a small red bindi, no necklace, in a red saree with a pink blouse, the saree covering her waist completely, and looks at her calmly and full of pity",
+     "image_prompt": "Night in a ruined palace hall with burning torches on the stone walls. Exactly two women in sarees stand face to face in front of an old stone throne, seen from the side, both only dark silhouettes against the torch light. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kamini",
-      "ananya"
-     ],
+     "refs": [],
      "image_prompt_first": "a pregnant young woman stepping forward to face a cruel woman on a throne, unafraid"
     },
     {
@@ -1533,21 +1518,17 @@
     },
     {
      "narration": "कामिनी के चेहरे से हँसी ऐसे उतरी, जैसे किसी ने नक़ाब खींच लिया हो। आँखें भर आईं। 'विक्रम ने उसके इलाज के पैसे नहीं भेजे। मेरी बच्ची तड़प-तड़पकर गई। उसी दिन मैंने क़सम खाई थी।'",
-     "image_prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Close view of exactly one person: Kamini, her hair in a tight bun, a heavy diamond necklace, in a dark red silk saree, sits on a carved wooden throne and weeps, her pride broken, tears run down her cheeks, one hand on her heart",
+     "image_prompt": "Night, warm torch light. Close-up: exactly one small old cloth doll in a faded red frock lies alone on a dusty stone floor, broken plaster around it, deep shadows behind. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "kamini"
-     ],
+     "refs": [],
      "mood": "dukh",
      "image_prompt_first": "a cruel woman breaking into tears on a throne, clutching her chest, torchlight"
     },
     {
      "narration": "तभी खंभों के पीछे से एक आवाज़ आई। 'ये झूठ है, माँ।' और मशाल की रोशनी में, एक आदमी आगे आया। समर। ज़िंदा।",
-     "image_prompt": "Night, black sky, in the ruined throne hall of an old palace lit only by burning torches on the walls, bare stone, no windows, no rain, no daylight. Exactly one person: Samar, a handsome Indian man in a cream white suit with an open white shirt and a thin gold chain, steps out from behind a stone pillar into the torch light, tired and serious, behind him only darkness",
+     "image_prompt": "Night in a ruined palace hall with tall stone pillars, one burning torch. Exactly one man in a cream white suit steps out from behind a pillar, far away, his face in deep shadow, his long shadow on the floor. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "samar"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a man stepping out of darkness behind pillars in a torch-lit hall, everyone turning in shock"
     }

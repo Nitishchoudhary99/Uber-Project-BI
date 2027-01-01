@@ -536,11 +536,9 @@
    "scenes": [
     {
      "narration": "एक साल बाद, शिमला के बच्चों वाले अस्पताल में, मीरा हर इतवार कहानियाँ सुनाने जाती थी। उस दिन वो दरवाज़े पर ही रुक गई। अंदर कोई बच्ची वही लोरी गा रही थी। पीहू की लोरी।",
-     "image_prompt": "The corridor of a small children's hospital, soft daylight, coloured paper birds on the wall. Exactly one person. Meera, a story book pressed to her chest, has stopped dead at the half open door of a ward, her hand on the frame, her face pale with shock, listening",
+     "image_prompt": "Soft daylight in the corridor of a small children's hospital, coloured paper birds on the wall. Exactly one woman with one long black braid and a maroon shawl, seen from behind, stands still before a half open door, warm light falls through the gap. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "meera"
-     ],
+     "refs": [],
      "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) frozen at the doorway of a bright children's hospital ward in Shimla, holding a storybook, snow outside the window, soft morning light"
     },
     {
@@ -554,20 +552,16 @@
     },
     {
      "narration": "खिड़की के पास झूले पर एक आठ साल की लड़की बैठी थी। छोटे कटे बाल, नीली स्कूल ड्रेस। उसकी आवाज़ में वही ठहराव था, वही जगह पर रुककर साँस लेना।",
-     "image_prompt": "Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) sitting on a small indoor swing by a hospital window, humming with eyes closed, snowflakes outside, gentle light",
+     "image_prompt": "A bright hospital window, water drops on the glass. Exactly one small girl with short black hair in a blue dress sits on a wooden swing before the window, seen from behind. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "tara"
-     ]
+     "refs": [],
+     "image_prompt_first": "Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) sitting on a small indoor swing by a hospital window, humming with eyes closed, snowflakes outside, gentle light"
     },
     {
      "narration": "मीरा उसके पास घुटनों पर बैठ गई। आवाज़ काँप रही थी। ‘बेटा, ये गाना तुम्हें किसने सिखाया?’ लड़की ने सिर हिलाया। ‘किसी ने नहीं, दीदी। ये तो मुझे अपने आप आता है।’",
-     "image_prompt": "A bright children's hospital ward, white iron beds, a window with rain drops. Meera kneels on the floor before a small indoor swing and holds its rope, her eyes wet, shaken; Tara sits on the swing and looks at her with calm, innocent eyes. Exactly two people",
+     "image_prompt": "A big bright hospital window with rain drops. Exactly two people, both dark silhouettes against the window: a small girl with short hair sits on a swing, before her a woman with a long braid kneels on the floor. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "meera",
-      "tara"
-     ],
+     "refs": [],
      "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) kneeling beside Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) on a swing, eye level, Meera's eyes wet, the girl calm and curious"
     },
     {
@@ -741,15 +735,10 @@
     },
     {
      "narration": "आधी रात को दरवाज़े पर दस्तक हुई। बर्फ़ गिर रही थी। बाहर मोहन खड़ा था, नंगे सिर, घुटनों तक बर्फ़ में। उसने हाथ जोड़े, और बस इतना कहा, ‘उस रात ट्रक मैं ही चला रहा था।’",
-     "image_prompt": "Midnight, heavy snowfall before the door of an old hill house, a lantern above. Exactly one person. Mohan stands knee-deep in the snow, bareheaded, snow on his short grey hair and shoulders, his hands folded, tears frozen on his weathered face",
+     "image_prompt": "Midnight, heavy snowfall, seen from inside a dark house through the open wooden door. Exactly one man stands outside deep in the snow, a dark silhouette with one glowing lantern in his hand, his head bowed. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "mohan"
-     ],
-     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kneeling in falling snow at night outside the wooden door of an old Shimla house, bare-headed, hands folded, a lantern on the porch, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in the doorway",
-     "looks": {
-      "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-     }
+     "refs": [],
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) kneeling in falling snow at night outside the wooden door of an old Shimla house, bare-headed, hands folded, a lantern on the porch, Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) in the doorway"
     }
    ],
    "music": "dark suspense film score, low strings, soft distant piano notes, tense and sad, slow, no drums"
@@ -781,15 +770,10 @@
     },
     {
      "narration": "मोहन की आवाज़ टूट गई। ‘मैंने आपकी गाड़ी को देखा, मैडम। मैं रुक सकता था। पर मेरी बच्ची…’ उसने अपने हाथों में चेहरा छिपा लिया। अंगीठी की लकड़ी चटकी।",
-     "image_prompt": "Inside an old wooden house in the hills at night, close-up by the light of a fireplace. Exactly one person. Mohan weeps, his face hidden in his two rough hands, sparks rising from the burning wood behind him",
+     "image_prompt": "Night in an old wooden house. Logs burn in a stone fireplace and sparks fly up. Exactly one man sits on the floor before the fire, seen from behind, bent forward, his head low, a dark figure against the flames. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "mohan"
-     ],
-     "image_prompt_first": "close-up of Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) hiding his face in his rough hands, shoulders shaking, firelight on his woollen cap",
-     "looks": {
-      "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-     }
+     "refs": [],
+     "image_prompt_first": "close-up of Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) hiding his face in his rough hands, shoulders shaking, firelight on his woollen cap"
     },
     {
      "narration": "‘सुबह डॉक्टर ने कहा, दिल मिल गया। एक बच्ची का। जो रात को एक हादसे में…’ मोहन ने ऊपर देखा। ‘मैडम, मेरी बेटी आपकी बेटी की धड़कन से ज़िंदा है। और आपकी बेटी मेरी वजह से नहीं है।’",
@@ -807,15 +791,10 @@
     },
     {
      "narration": "‘मैं कल थाने जाऊँगा। बस एक गुज़ारिश है। तारा को अनाथालय मत भेजने देना। उसे कोई तो चाहिए, जो रात को वो गाना सुन सके।’",
-     "image_prompt": "Night by the light of a fireplace in an old wooden house. Exactly one person. Mohan kneels and holds up a small worn photograph of a little girl with short bob hair in his two rough hands, pleading, his weathered face wet with tears, his woollen cap on the floor beside him",
+     "image_prompt": "Night, warm firelight. Close-up: exactly one small worn photograph lies on a dark wooden floor, it shows a smiling little girl with short black hair. Behind it, soft, burning logs. No people. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "mohan"
-     ],
-     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) holding out a small worn photo of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) to Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) with both hands, begging, firelight",
-     "looks": {
-      "mohan": "Mohan, 45, Indian truck driver, weathered face, thick moustache, short greying hair, faded brown jacket"
-     }
+     "refs": [],
+     "image_prompt_first": "Mohan (45, Indian truck driver, weathered face, thick moustache, faded brown jacket, woollen cap) holding out a small worn photo of Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar) to Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) with both hands, begging, firelight"
     },
     {
      "narration": "मीरा कुछ नहीं बोली। वो उठी, ऊपर गई, और पीहू का पीला स्वेटर लेकर नीचे आई। उसने स्वेटर अपनी गोद में रखा, और देर तक उसे सहलाती रही। जैसे पीहू से पूछ रही हो।",
@@ -829,11 +808,9 @@
     },
     {
      "narration": "तभी बाहर से एक चीख़ आई। तारा। वो चुपके से पापा के पीछे-पीछे आई थी, और खिड़की के बाहर से सब सुन चुकी थी। अब वो बर्फ़ीले तूफ़ान में अकेली भाग रही थी, पहाड़ी की तरफ़।",
-     "image_prompt": "Night, a heavy snowstorm, seen from the porch of an old hill house. Exactly one person. Tara, small, in her blue pinafore and grey sweater, without a coat, runs away from us up the dark snowy hill, looking back over her shoulder, crying",
+     "image_prompt": "Night, a heavy snowstorm on a dark hill. A line of small footprints in the snow leads away from us. Far away exactly one small girl in a blue dress runs up the hill, seen from behind, tiny in the blowing snow. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "tara"
-     ],
+     "refs": [],
      "image_prompt_first": "a small girl in a grey sweater running alone into a blizzard on a dark snowy hillside, seen through a frosted window, snow swirling"
     }
    ],
