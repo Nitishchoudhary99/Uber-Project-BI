@@ -989,12 +989,12 @@
   ],
   "tagline": "ऊपर वाले कमरे से हर रात वही लोरी आती है... जो सिर्फ़ वो जानती थी",
   "color": "&H0060B0FF",
-  "title_size": 235,
+  "title_size": 200,
   "title_lines": [
    "मौत",
    "के बाद"
   ],
-  "title_top": 30
+  "title_top": 105
  },
  "parler_desc": "Divya speaks slowly and softly, like an emotional storyteller narrating a haunting family story, with natural pauses, a hushed tone at frightening moments, very close to the microphone, very clear audio with no background noise."
 }

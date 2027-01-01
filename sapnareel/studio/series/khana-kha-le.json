@@ -63,12 +63,12 @@
   ],
   "tagline": "वो उसे बेटा कहती है... और हर रात उसकी दाल में कुछ मिलाती है",
   "color": "&H0030A0FF",
-  "title_size": 215,
+  "title_size": 180,
   "title_lines": [
    "किराये का",
    "बेटा"
   ],
-  "title_top": 30
+  "title_top": 105
  },
  "parler_desc": "Divya speaks slowly in a low, warm, secretive voice, like a mother confessing something terrible very calmly at night, with long natural pauses, tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
  "episodes": [
