@@ -1,5 +1,5 @@
 {
- "series": "आख़िरी चिट्ठी",
+ "series": "1987 की चिट्ठी",
  "description": "डाकघर की बंद अलमारी से एक नीला लिफ़ाफ़ा निकला, जो उनतालीस साल से अपने पते पर नहीं पहुँचा। मीरा उसे पहुँचाने निकली, और हर मोड़ पर कहानी उसके अपने घर के और क़रीब आती गई।",
  "about": "An original KahaniTV Studio series: a young postwoman in a Himalayan town finds a letter that was never delivered in 1987, and then a whole sack of them: a fire, a brother's crime, a stolen baby and a family found again. 20 episodes: season 2 finds Meera's mother Kamla, alive. Scene refs (\"episode.scene\") name earlier pictures whose people should look the same. fx: atmosphere on the moving shot (fog, dust, embers, flicker, glow). motion: what moves in the shot, for the image-to-video model.",
  "lang": "hi",
@@ -8,7 +8,7 @@
  "style": "cinematic photoreal, 35mm film look, soft Himalayan light, rich natural colours",
  "episodes": [
   {
-   "title": "आख़िरी चिट्ठी — बिना पते की चिट्ठी",
+   "title": "1987 की चिट्ठी — बिना पते की चिट्ठी",
    "mood": "mystery",
    "scenes": [
     {
@@ -124,7 +124,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — देवदार कोठी",
+   "title": "1987 की चिट्ठी — देवदार कोठी",
    "mood": "mystery",
    "scenes": [
     {
@@ -234,7 +234,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — पुल के उस पार",
+   "title": "1987 की चिट्ठी — पुल के उस पार",
    "mood": "romantic",
    "scenes": [
     {
@@ -353,7 +353,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — चिट्ठियों का थैला",
+   "title": "1987 की चिट्ठी — चिट्ठियों का थैला",
    "mood": "mystery",
    "scenes": [
     {
@@ -447,7 +447,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — भोला की माँ",
+   "title": "1987 की चिट्ठी — भोला की माँ",
    "mood": "drama",
    "scenes": [
     {
@@ -532,7 +532,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — भाई",
+   "title": "1987 की चिट्ठी — भाई",
    "mood": "drama",
    "scenes": [
     {
@@ -627,7 +627,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — थाने की चिट्ठी",
+   "title": "1987 की चिट्ठी — थाने की चिट्ठी",
    "mood": "mystery",
    "scenes": [
     {
@@ -725,7 +725,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — आग फिर से",
+   "title": "1987 की चिट्ठी — आग फिर से",
    "mood": "drama",
    "scenes": [
     {
@@ -831,7 +831,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — वो बच्ची",
+   "title": "1987 की चिट्ठी — वो बच्ची",
    "mood": "drama",
    "scenes": [
     {
@@ -922,7 +922,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — पुल पर आख़िरी रात",
+   "title": "1987 की चिट्ठी — पुल पर आख़िरी रात",
    "mood": "mystery",
    "scenes": [
     {
@@ -1032,7 +1032,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — देर से पहुँची शादी",
+   "title": "1987 की चिट्ठी — देर से पहुँची शादी",
    "mood": "romantic",
    "scenes": [
     {
@@ -1116,7 +1116,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — मीरा के नाम",
+   "title": "1987 की चिट्ठी — मीरा के नाम",
    "mood": "romantic",
    "scenes": [
     {
@@ -1209,7 +1209,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — माँ की लिखावट",
+   "title": "1987 की चिट्ठी — माँ की लिखावट",
    "mood": "mystery",
    "scenes": [
     {
@@ -1292,7 +1292,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — धारचूला",
+   "title": "1987 की चिट्ठी — धारचूला",
    "mood": "mystery",
    "scenes": [
     {
@@ -1378,7 +1378,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — पुल पर माँ",
+   "title": "1987 की चिट्ठी — पुल पर माँ",
    "mood": "drama",
    "scenes": [
     {
@@ -1473,7 +1473,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — विक्रम",
+   "title": "1987 की चिट्ठी — विक्रम",
    "mood": "drama",
    "scenes": [
     {
@@ -1553,7 +1553,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — बंद डाक",
+   "title": "1987 की चिट्ठी — बंद डाक",
    "mood": "mystery",
    "scenes": [
     {
@@ -1641,7 +1641,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — गुड़िया",
+   "title": "1987 की चिट्ठी — गुड़िया",
    "mood": "drama",
    "scenes": [
     {
@@ -1728,7 +1728,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — राख की कोठी",
+   "title": "1987 की चिट्ठी — राख की कोठी",
    "mood": "drama",
    "scenes": [
     {
@@ -1840,7 +1840,7 @@
    ]
   },
   {
-   "title": "आख़िरी चिट्ठी — घर की चिट्ठी",
+   "title": "1987 की चिट्ठी — घर की चिट्ठी",
    "mood": "romantic",
    "scenes": [
     {
@@ -1981,8 +1981,14 @@
    "meera",
    "shanti"
   ],
-  "tagline": "1987 की 23 चिट्ठियाँ... और एक परिवार का छुपा सच",
-  "color": "&H0050C8FF"
+  "tagline": "39 साल देर से पहुँची... और एक पूरे परिवार का सच खोल गई",
+  "color": "&H0050C8FF",
+  "title_size": 215,
+  "title_lines": [
+   "1987 की",
+   "चिट्ठी"
+  ],
+  "title_top": 30
  },
  "parler_desc": "Divya speaks very slowly and softly, like an emotional storyteller narrating a heartfelt story, with a warm, gentle tone, natural pauses and rising tension at the suspenseful moments, very close to the microphone, very clear audio with no background noise."
 }

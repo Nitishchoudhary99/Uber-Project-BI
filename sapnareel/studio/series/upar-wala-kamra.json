@@ -1,5 +1,5 @@
 {
- "series": "ऊपर वाला कमरा",
+ "series": "मौत के बाद",
  "description": "हादसे में मीरा को खोकर विक्रम अपनी बेटी पीहू को मीरा के मायके ले आया। यहाँ एक कमरा हमेशा बंद रहता है। और हर रात उसी कमरे से मीरा की लोरी सुनाई देती है।",
  "about": "An original KahaniTV Studio emotional mystery with a twist: a man and his daughter come to his wife's family home in Shimla, where a lullaby only she knew comes from the locked attic. He believes she died in the crash. She is the one who lived. Every scene is true from his side and true again once you know. 12 episodes of about 2 minutes: in season 2 Meera meets a girl who hums her daughter's lullaby.",
  "lang": "hi",
@@ -68,7 +68,7 @@
  },
  "episodes": [
   {
-   "title": "ऊपर वाला कमरा — नया घर",
+   "title": "मौत के बाद — नया घर",
    "mood": "mystery",
    "scenes": [
     {
@@ -151,7 +151,7 @@
    "music": "slow mysterious film score, soft felt piano, gentle cello, light wind chimes, misty hill station night, curious and calm, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — लोरी",
+   "title": "मौत के बाद — लोरी",
    "mood": "mystery",
    "scenes": [
     {
@@ -227,7 +227,7 @@
    "music": "tender Indian lullaby melody on soft flute and piano, slightly eerie, music box feel, slow, nostalgic, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — मीरा",
+   "title": "मौत के बाद — मीरा",
    "mood": "mystery",
    "scenes": [
     {
@@ -305,7 +305,7 @@
    "music": "emotional reunion film score, warm strings and sarangi, slow, bittersweet longing, gentle piano, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — डॉक्टर",
+   "title": "मौत के बाद — डॉक्टर",
    "mood": "drama",
    "scenes": [
     {
@@ -377,7 +377,7 @@
    "music": "quiet tense film score, low sustained strings, soft heartbeat pulse, uneasy piano notes, slow suspense, no melody hooks"
   },
   {
-   "title": "ऊपर वाला कमरा — सच",
+   "title": "मौत के बाद — सच",
    "mood": "drama",
    "scenes": [
     {
@@ -457,7 +457,7 @@
    "music": "heartbreaking revelation film score, slow rising strings, solo sarangi lament, deep cello, very emotional, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — विदा",
+   "title": "मौत के बाद — विदा",
    "mood": "drama",
    "scenes": [
     {
@@ -530,7 +530,7 @@
    "music": "peaceful farewell film score, soft piano and strings, hopeful and sad, sunrise, gentle flute, slow, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — वही लोरी",
+   "title": "मौत के बाद — वही लोरी",
    "mood": "mystery",
    "scenes": [
     {
@@ -597,7 +597,7 @@
    "music": "haunting soft piano and music box, gentle strings, mysterious and tender, slow, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — धड़कन",
+   "title": "मौत के बाद — धड़कन",
    "mood": "drama",
    "scenes": [
     {
@@ -670,7 +670,7 @@
    "music": "tender emotional film score, soft piano, warm cello, slow heartbeat-like pulse, bittersweet, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — ट्रक",
+   "title": "मौत के बाद — ट्रक",
    "mood": "mystery",
    "scenes": [
     {
@@ -745,7 +745,7 @@
    "music": "dark suspense film score, low strings, soft distant piano notes, tense and sad, slow, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — मोहन",
+   "title": "मौत के बाद — मोहन",
    "mood": "drama",
    "scenes": [
     {
@@ -827,7 +827,7 @@
    "music": "heartbreaking emotional film score, solo sarangi and soft strings, slow, sorrowful, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — झूला",
+   "title": "मौत के बाद — झूला",
    "mood": "mystery",
    "scenes": [
     {
@@ -902,7 +902,7 @@
    "music": "haunting tender score, music box lullaby melody, soft strings, wind, slow, no drums"
   },
   {
-   "title": "ऊपर वाला कमरा — विदा की धुन",
+   "title": "मौत के बाद — विदा की धुन",
    "mood": "drama",
    "scenes": [
     {
@@ -988,7 +988,13 @@
    "pihu"
   ],
   "tagline": "ऊपर वाले कमरे से हर रात वही लोरी आती है... जो सिर्फ़ वो जानती थी",
-  "color": "&H0060B0FF"
+  "color": "&H0060B0FF",
+  "title_size": 235,
+  "title_lines": [
+   "मौत",
+   "के बाद"
+  ],
+  "title_top": 30
  },
  "parler_desc": "Divya speaks slowly and softly, like an emotional storyteller narrating a haunting family story, with natural pauses, a hushed tone at frightening moments, very close to the microphone, very clear audio with no background noise."
 }

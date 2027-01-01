@@ -1,5 +1,5 @@
 {
- "series": "खाना खा ले, बेटा",
+ "series": "किराये का बेटा",
  "description": "एक माँ ने अपने बेटे के क़ातिल को घर में रखा है। उसे बेटा कहती है। और हर रात अपने हाथ से खाना खिलाती है। वो नहीं जानता, कि दाल में क्या है। या शायद... जानता है। काल्पनिक कहानी।",
  "about": "An original KahaniTV Studio suspense drama set in an old house on the ghats of Banaras. A widow advertises for a son on hire for thirty days: a trap to find, by his voice, the man who was with her own son when he died. She feeds him with her own hands every night, and there is something in the food. But he knows more than she thinks. Fiction. 20 episodes of about 2 minutes, a longer finale.",
  "lang": "hi",
@@ -63,9 +63,9 @@
   ],
   "tagline": "वो उसे बेटा कहती है... और हर रात उसकी दाल में कुछ मिलाती है",
   "color": "&H0030A0FF",
-  "title_size": 205,
+  "title_size": 215,
   "title_lines": [
-   "खाना खा ले,",
+   "किराये का",
    "बेटा"
   ],
   "title_top": 30
@@ -73,7 +73,7 @@
  "parler_desc": "Divya speaks slowly in a low, warm, secretive voice, like a mother confessing something terrible very calmly at night, with long natural pauses, tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
  "episodes": [
   {
-   "title": "खाना खा ले, बेटा — बेटा चाहिए",
+   "title": "किराये का बेटा — बेटा चाहिए",
    "mood": "mystery",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — पहला कौर",
+   "title": "किराये का बेटा — पहला कौर",
    "mood": "mystery",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -270,7 +270,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — सोमवार के लड्डू",
+   "title": "किराये का बेटा — सोमवार के लड्डू",
    "mood": "mystery",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -355,7 +355,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — दो मेहमान",
+   "title": "किराये का बेटा — दो मेहमान",
    "mood": "mystery",
    "music": "quiet tense pulse, low strings, dark and restrained",
    "scenes": [
@@ -440,7 +440,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — उस रात की थाली",
+   "title": "किराये का बेटा — उस रात की थाली",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [
@@ -534,7 +534,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — मुर्ग़ा",
+   "title": "किराये का बेटा — मुर्ग़ा",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [
@@ -635,7 +635,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — खाना खा लो, अम्मा",
+   "title": "किराये का बेटा — खाना खा लो, अम्मा",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [
@@ -733,7 +733,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — बोल दूँगा",
+   "title": "किराये का बेटा — बोल दूँगा",
    "mood": "mystery",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -826,7 +826,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — गिनती",
+   "title": "किराये का बेटा — गिनती",
    "mood": "mystery",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -918,7 +918,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — मीठी दाल",
+   "title": "किराये का बेटा — मीठी दाल",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [
@@ -1016,7 +1016,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — पहले दिन से",
+   "title": "किराये का बेटा — पहले दिन से",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [
@@ -1112,7 +1112,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — खीर",
+   "title": "किराये का बेटा — खीर",
    "mood": "horror",
    "music": "quiet tense pulse, low strings, dark and restrained",
    "scenes": [
@@ -1208,7 +1208,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — भुक्खड़",
+   "title": "किराये का बेटा — भुक्खड़",
    "mood": "emotional",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -1300,7 +1300,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — बाँसुरी",
+   "title": "किराये का बेटा — बाँसुरी",
    "mood": "mystery",
    "music": "quiet tense pulse, low strings, dark and restrained",
    "scenes": [
@@ -1389,7 +1389,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — चूहे की दवा",
+   "title": "किराये का बेटा — चूहे की दवा",
    "mood": "mystery",
    "music": "very quiet dark suspense underscore, one low cello note, soft bansuri far away, sparse",
    "scenes": [
@@ -1475,7 +1475,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — वो रात",
+   "title": "किराये का बेटा — वो रात",
    "mood": "horror",
    "music": "quiet tense pulse, low strings, dark and restrained",
    "scenes": [
@@ -1574,7 +1574,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — गरम रखना",
+   "title": "किराये का बेटा — गरम रखना",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [
@@ -1675,7 +1675,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — न्योता",
+   "title": "किराये का बेटा — न्योता",
    "mood": "mystery",
    "music": "quiet tense pulse, low strings, dark and restrained",
    "scenes": [
@@ -1765,7 +1765,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — आख़िरी थाली",
+   "title": "किराये का बेटा — आख़िरी थाली",
    "mood": "horror",
    "music": "quiet tense pulse, low strings, dark and restrained",
    "scenes": [
@@ -1853,7 +1853,7 @@
    ]
   },
   {
-   "title": "खाना खा ले, बेटा — एक कटोरी और",
+   "title": "किराये का बेटा — एक कटोरी और",
    "mood": "emotional",
    "music": "very quiet solo sarangi and soft piano, slow, tender and sad, sparse",
    "scenes": [

@@ -1,5 +1,5 @@
 {
- "series": "मत रोना",
+ "series": "क़ातिल आँसू",
  "description": "भँवरी को मातम में रोने के पैसे मिलते हैं। पर वो जिसके लिए सच्चे दिल से रोती है, वो सुबह तक मर जाता है। और अब किसी ने उसे ज़िंदा लोगों के लिए रोने का एडवांस भेजना शुरू किया है। काल्पनिक कहानी।",
  "about": "An original KahaniTV Studio folk-horror thriller from the Rajasthan desert: Bhanwari is a rudaali, paid to weep at funerals. Whoever she sheds one true tear for dies before sunrise. Now somebody sends her money in advance to weep for the living, and every envelope comes closer to her own daughter. Fiction. 20 episodes of about 2 minutes, a longer finale.",
  "lang": "hi",
@@ -109,12 +109,17 @@
   ],
   "tagline": "वो जिसके लिए रोती है... वो सुबह तक मर जाता है",
   "color": "&H003030FF",
-  "title_size": 270
+  "title_size": 195,
+  "title_lines": [
+   "क़ातिल",
+   "आँसू"
+  ],
+  "title_top": 30
  },
  "parler_desc": "Divya speaks slowly in a low, hushed, intimate voice, like a woman telling her own dark secret at night, dry and restrained, with long natural pauses, very tender in the sad moments, very close to the microphone, very clear audio with no background noise.",
  "episodes": [
   {
-   "title": "मत रोना — एडवांस",
+   "title": "क़ातिल आँसू — एडवांस",
    "mood": "mystery",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -210,7 +215,7 @@
    ]
   },
   {
-   "title": "मत रोना — छूट",
+   "title": "क़ातिल आँसू — छूट",
    "mood": "mystery",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -310,7 +315,7 @@
    ]
   },
   {
-   "title": "मत रोना — पहला नंबर",
+   "title": "क़ातिल आँसू — पहला नंबर",
    "mood": "emotional",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -406,7 +411,7 @@
    ]
   },
   {
-   "title": "मत रोना — गीले चेहरे",
+   "title": "क़ातिल आँसू — गीले चेहरे",
    "mood": "horror",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -501,7 +506,7 @@
    ]
   },
   {
-   "title": "मत रोना — हथियार",
+   "title": "क़ातिल आँसू — हथियार",
    "mood": "horror",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -587,7 +592,7 @@
    ]
   },
   {
-   "title": "मत रोना — कानू",
+   "title": "क़ातिल आँसू — कानू",
    "mood": "emotional",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -692,7 +697,7 @@
    ]
   },
   {
-   "title": "मत रोना — बंदर",
+   "title": "क़ातिल आँसू — बंदर",
    "mood": "emotional",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -785,7 +790,7 @@
    ]
   },
   {
-   "title": "मत रोना — लाइन",
+   "title": "क़ातिल आँसू — लाइन",
    "mood": "horror",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -878,7 +883,7 @@
    ]
   },
   {
-   "title": "मत रोना — एक लाल जूता",
+   "title": "क़ातिल आँसू — एक लाल जूता",
    "mood": "horror",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -976,7 +981,7 @@
    ]
   },
   {
-   "title": "मत रोना — तीन पर्चियाँ",
+   "title": "क़ातिल आँसू — तीन पर्चियाँ",
    "mood": "mystery",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -1084,7 +1089,7 @@
    ]
   },
   {
-   "title": "मत रोना — मिश्री",
+   "title": "क़ातिल आँसू — मिश्री",
    "mood": "emotional",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -1183,7 +1188,7 @@
    ]
   },
   {
-   "title": "मत रोना — डायन",
+   "title": "क़ातिल आँसू — डायन",
    "mood": "horror",
    "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
    "scenes": [
@@ -1284,7 +1289,7 @@
    ]
   },
   {
-   "title": "मत रोना — हवालात",
+   "title": "क़ातिल आँसू — हवालात",
    "mood": "emotional",
    "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
    "scenes": [
@@ -1378,7 +1383,7 @@
    ]
   },
   {
-   "title": "मत रोना — सूखा चेहरा",
+   "title": "क़ातिल आँसू — सूखा चेहरा",
    "mood": "mystery",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -1476,7 +1481,7 @@
    ]
   },
   {
-   "title": "मत रोना — आधी रात की पुड़िया",
+   "title": "क़ातिल आँसू — आधी रात की पुड़िया",
    "mood": "emotional",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -1586,7 +1591,7 @@
    ]
   },
   {
-   "title": "मत रोना — आख़िरी लिफ़ाफ़ा",
+   "title": "क़ातिल आँसू — आख़िरी लिफ़ाफ़ा",
    "mood": "horror",
    "music": "quiet tense pulse, low strings, heartbeat, dark and restrained",
    "scenes": [
@@ -1685,7 +1690,7 @@
    ]
   },
   {
-   "title": "मत रोना — एक आँसू",
+   "title": "क़ातिल आँसू — एक आँसू",
    "mood": "emotional",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -1776,7 +1781,7 @@
    ]
   },
   {
-   "title": "मत रोना — तरस",
+   "title": "क़ातिल आँसू — तरस",
    "mood": "emotional",
    "music": "very quiet dark desert ambient, one low cello note, distant wind, soft and sparse",
    "scenes": [
@@ -1868,7 +1873,7 @@
    ]
   },
   {
-   "title": "मत रोना — नंबर सौ",
+   "title": "क़ातिल आँसू — नंबर सौ",
    "mood": "emotional",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
@@ -1959,7 +1964,7 @@
    ]
   },
   {
-   "title": "मत रोना — मत रोना",
+   "title": "क़ातिल आँसू — मत रोना",
    "mood": "emotional",
    "music": "very quiet solo sarangi, slow, tender and sad, sparse",
    "scenes": [
