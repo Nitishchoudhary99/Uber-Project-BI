@@ -1,41 +1,7 @@
 {
- "upar-wala-kamra": {
-  "8.3": {
-   "prompt": "A memory, night, cold green hospital light. Close-up: on the white sheet of a hospital bed lie exactly one clipboard with one blank sheet of paper, one pen and one roll of white tape. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "8.6": {
-   "prompt": "The open door of a hospital room, bright light outside. Exactly one man in a faded brown jacket and a cap, seen from behind, carries a small girl in a blue dress in his arms, her short black hair at his shoulder. No sign and no letters anywhere",
-   "refs": []
-  },
-  "8.7": {
-   "prompt": "Grey daylight, wet car park. The front corner of one old truck after a crash: the blue steel bonnet and the fender are crumpled and folded inwards, one round headlight beside them is broken, shiny new blue paint covers the bent metal. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "11.1": {
-   "prompt": "Night blizzard on a steep snowy hillside, seen from far. One thin line of small shoe prints leads away from us up the white slope into the dark, one torch beam falls across it from the side, wind blows loose snow over the prints. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "11.4": {
-   "prompt": "Night in an attic room, warm candle light. On an old wooden swing lie exactly one folded maroon shawl and one small yellow knitted cardigan. Behind them a small window with snow. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "11.5": {
-   "prompt": "Night in an attic room, warm candle light. A window covered with white mist. On the misty glass two soft shadows stand side by side, one of a woman and one of a small child. In front an empty wooden swing. No people in the room. No sign and no letters anywhere",
-   "refs": []
-  },
-  "11.6": {
-   "prompt": "Night, the open doorway of an attic room, warm light inside. Exactly one man in a brown jacket kneels on the threshold, seen from behind, his head bowed, snow on his shoulders. No sign and no letters anywhere",
-   "refs": []
-  },
-  "11.7": {
-   "prompt": "Night in an attic room. Close-up: on the wooden floor lie exactly one mobile phone with a bright empty screen and one maroon shawl, beside them one burning candle. Behind them, soft, a window heavy with snow. No people. No sign and no letters anywhere",
-   "refs": []
-  }
- },
  "raat-gyarah-baje": {
   "10.1": {
-   "prompt": "Early morning light. Close-up of a pile of folded newspapers tied with string on a wooden stall, one cup of tea beside it. The top paper shows only one big photograph of an elderly man with silver hair, gold glasses and a black high-collared coat. No other people. No sign and no letters anywhere",
+   "prompt": "Early morning light on a wooden stall. A pile of plain grey paper sheets tied with string, one cup of tea beside it. On top lies exactly one big printed portrait that fills the whole sheet from edge to edge: an elderly man with silver hair, gold glasses and a black high-collared coat. All paper around it is blank. No sign and no letters anywhere",
    "refs": []
   },
   "10.3": {
@@ -47,7 +13,7 @@
    "refs": []
   },
   "11.4": {
-   "prompt": "Night, a dark luxurious office high above the city, a glass wall on the left with thousands of small city lights far below. Exactly one young man in a denim jacket walks away from us towards an open door, a dim warm corridor lamp behind it, seen from behind, a dark figure. No sign and no letters anywhere",
+   "prompt": "Night in a dark luxurious office high above the city, small city lights behind a glass wall. Close to us exactly one young man in a denim jacket, seen from behind from the waist up, holds the handle of a closed dark wooden door, one wall lamp beside it. Nobody else is there. No sign and no letters anywhere",
    "refs": []
   }
  }
