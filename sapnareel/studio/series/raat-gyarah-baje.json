@@ -1391,7 +1391,7 @@
    "scenes": [
     {
      "narration": "'गोमती पुल पर जो भी है, अभी वहाँ से हट जाओ। पुल के नीचे बम है। मैं दोहराता हूँ, पुल के नीचे बम है।' मेले के लाउडस्पीकरों से आवाज़ गूँजी, और हज़ारों चेहरे एक साथ मुड़े।",
-     "image_prompt": "Night, a crowded old stone bridge during a festival, strings of golden lights, full moon, no rain. Families stand close together, men, women in sarees, children; all have stopped, all faces are turned up to a big grey loudspeaker on a lamp post, eyes wide with fear, mouths shut, a mother pulls her child close. Nobody smiles, nobody holds a loudspeaker",
+     "image_prompt": "Night, a festival, strings of golden lights and a full moon. In front exactly one big grey loudspeaker on a post. Below it, soft, many people seen from behind, all looking up at it. No sign and no letters anywhere",
      "camera": "pan-right",
      "refs": [],
      "mood": "dar",
@@ -1453,11 +1453,9 @@
     },
     {
      "narration": "पूरे शहर ने रेडियो पर वो गोली सुनी। और पुल के नीचे, नैना की टॉर्च की रोशनी में, टाइमर पर लाल अंक चमके। एक मिनट।",
-     "image_prompt": "Night in the mud under an old stone river bridge, huge pillars, torchlight, dark water behind. Close-up of a grey metal box with red, blue and green wires and a small glowing red display; the trembling muddy hands of Naina hover over the wires holding small pliers, her sweating face lit red behind them. One person. Handwritten in Hindi: \"01:00\"",
+     "image_prompt": "Night. Close-up from above: exactly one small flat grey metal box lies in black wet mud, its lid is open. Inside it a tangle of thin red, blue and green wires and exactly one tiny red light that glows bright. The white beam of a torch falls on it, darkness all around. No people, no hands. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "naina"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a bomb timer showing one minute under a bridge, a woman's trembling hands over the wires"
     }

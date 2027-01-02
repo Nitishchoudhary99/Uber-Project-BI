@@ -729,19 +729,18 @@
     },
     {
      "narration": "वीडियो में कबीर बावड़ी की सीढ़ियाँ उतर रहा था, धीरे-धीरे, जैसे नींद में हो। और उसके कंधे पर एक हाथ था — मेंहदी वाला हाथ।",
-     "image_prompt": "Grainy night camera footage of Kabir walking down stepwell stairs like a sleepwalker, a pale hennaed woman's hand resting on his shoulder from behind",
+     "image_prompt": "Night, cold green light. Close-up from behind of the left shoulder of exactly one man in a maroon flannel shirt, with short black hair. On top of the shoulder rests exactly one pale hand of a woman with dark henna and red glass bangles. Behind, soft, dark stone steps. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "kabir"
-     ],
+     "refs": [],
      "fx": [
       "fog"
      ],
-     "motion": "Kabir walks slowly downward in a trance, the hand stays on his shoulder"
+     "motion": "Kabir walks slowly downward in a trance, the hand stays on his shoulder",
+     "image_prompt_first": "Grainy night camera footage of Kabir walking down stepwell stairs like a sleepwalker, a pale hennaed woman's hand resting on his shoulder from behind"
     },
     {
      "narration": "कबीर फुसफुसा रहा था, 'वो कह रही है... दूल्हा अभी आया नहीं। वो कह रही है... दूल्हा तो पीछे खड़ा है।'",
-     "image_prompt": "Extreme close-up of Kabir's face at night in cold green light, wet hair, water drops on his glasses, eyes glassy and empty, lips parted in a whisper; behind his shoulder in the dark stands the faint silhouette of a woman with a veil. Every eyelash and drop tack sharp",
+     "image_prompt": "Night, cold green light. Close-up of exactly one man, Kabir, with a full black beard, thick black glasses and a maroon flannel shirt, his eyes are half closed as if he sleeps, his lips are slightly open and whisper. Behind him, soft, dark stone steps. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -780,7 +779,7 @@
     },
     {
      "narration": "आरव के हाथ से कैमरा गिरते-गिरते बचा। कबीर की आँखों में पुतलियाँ ही नहीं थीं। और उसके चेहरे पर जो मुस्कान थी, वो कबीर की नहीं थी।",
-     "image_prompt": "Extreme close-up of Kabir's face filling the frame, grainy night vision horror film look. Exactly one person. His glasses are gone, both eyes are completely white with no iris and no pupil, his soaked black hair sticks to his forehead, water runs down his grey pale skin and beard, and his mouth is stretched in a much too wide, unnatural smile",
+     "image_prompt": "Night, cold green light. Close-up of exactly one man, Kabir, with a full black beard and a maroon flannel shirt, his black hair is wet. Behind the thick black glasses both eyes are completely white, his mouth smiles much too wide. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -2213,12 +2212,9 @@
     },
     {
      "narration": "दोपहर बारह बजे, जब सूरज सबसे ऊपर था, आरव ने पानी में छलाँग लगाई। रिया ने रस्सी थामी।",
-     "image_prompt": "High noon at an ancient square Rajasthani stepwell, carved sandstone steps going down on all sides to green water, no lake and no city. Aarav in a black diving wetsuit with a mask and an oxygen tank on his back has just jumped feet first into the water, a big splash around his waist. On the steps in front Riya in her olive jacket holds the long rope tied to him, tense",
+     "image_prompt": "High noon, hard sunlight, a wide old sandstone stepwell with steps on all sides and green water. Exactly one young man in a black wetsuit with an oxygen tank on his back is in the air above the water, he jumps in feet first, seen from behind. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "aarav",
-      "riya"
-     ],
+     "refs": [],
      "motion": "Aarav plunges into the water and a big splash rises",
      "image_prompt_first": "Aarav in diving gear jumping into the green water of the stepwell, a big splash, Riya holding the rope on the steps, midday sun"
     },
@@ -2259,11 +2255,9 @@
     },
     {
      "narration": "आरव ने पत्थर को धकेलना चाहा। तभी पानी में हलचल हुई, जैसे कोई बहुत बड़ी चीज़ पास से गुज़री हो।",
-     "image_prompt": "Fully underwater, murky green water. Aarav in a black wetsuit, diving mask, breathing regulator and oxygen tank pushes with both hands against a heavy mossy stone slab on the bottom. Behind him in the haze a huge dark shape with long drifting black hair glides past, no face visible, silt swirling. One diver only",
+     "image_prompt": "Under water, murky green water. Exactly one diver in a black wetsuit with an oxygen tank, seen from behind, pushes with both hands against a big mossy stone slab. Dark haze around him. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "aarav"
-     ],
+     "refs": [],
      "fx": [
       "fog"
      ],
@@ -2271,12 +2265,11 @@
     },
     {
      "narration": "ऊपर रिया के हाथ में रस्सी अचानक ढीली पड़ गई। फिर एक झटके से तनी, और नीचे की ओर खिंचने लगी।",
-     "image_prompt": "Riya on the stepwell steps, the rope in her hands suddenly yanked downward into the water, her feet slipping, horror on her face",
+     "image_prompt": "Sunlight on old stone steps above green water. Close-up of two hands of a woman with olive-green sleeves, they grip one thick rope that is pulled tight down into the water. No face. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "riya"
-     ],
-     "motion": "The rope whips taut and drags her forward"
+     "refs": [],
+     "motion": "The rope whips taut and drags her forward",
+     "image_prompt_first": "Riya on the stepwell steps, the rope in her hands suddenly yanked downward into the water, her feet slipping, horror on her face"
     }
    ]
   },
