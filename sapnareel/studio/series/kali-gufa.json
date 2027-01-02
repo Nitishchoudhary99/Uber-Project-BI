@@ -1463,11 +1463,10 @@
     },
     {
      "narration": "अँधेरे में एक रोशनी खिली। शारदा। उसके पीछे छोटू। और फिर एक के बाद एक, रोशनी के सारे बच्चे। उन्होंने अपने छोटे-छोटे हाथ ऊपर उठाए, और गिरती चट्टानें, हवा में रुक गईं।",
-     "image_prompt": "Inside a vast underground cavern under solid rock, veins of gold glowing in the black walls, no sky, no moon, no trees, no houses. The ceiling is coming down, huge boulders hang in the air, held up by light: Sharda, the radiant ghost mother in blue, stands with both arms raised, around her a circle of small glowing child spirits with raised hands, among them Chhotu in a red sweater",
+     "image_prompt": "Inside a vast dark underground cavern, veins of gold glowing in the black walls, no sky. Sharda, the glowing ghost mother with long loose black hair in a faded blue dress and an old woollen shawl, barefoot, stands in the middle and raises both arms high. Above her three huge boulders hang still in the air, held up by beams of silver light. On both sides of her stand four small see-through children made only of pale white light, their little hands raised too. No sign and no letters anywhere",
      "camera": "tilt-up",
      "refs": [
-      "sharda",
-      "chhotu"
+      "sharda"
      ],
      "mood": "pyaar",
      "image_prompt_first": "a radiant ghost mother and glowing children holding up falling rocks with their light"
