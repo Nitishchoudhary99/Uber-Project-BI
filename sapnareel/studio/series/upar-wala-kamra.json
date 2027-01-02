@@ -661,7 +661,7 @@
     },
     {
      "narration": "बाहर पार्किंग में एक पुराना ट्रक खड़ा था। मीरा की नज़र उसके आगे वाले हिस्से पर पड़ी। ताज़ा नीला रंग। और रंग के नीचे, एक पुराना गहरा पिचका हुआ निशान, बिल्कुल उसकी गाड़ी के दरवाज़े के आकार का।",
-     "image_prompt": "Grey daylight, wet car park. The front corner of one old blue truck after a crash, seen from the side: above the front wheel the blue steel is pushed inwards and crumpled, one big old dent with sharp folds, shiny new blue paint over it, some rust. No people. No sign and no letters anywhere",
+     "image_prompt": "Grey daylight. Close-up of the front corner of exactly one old blue truck after a crash: above the front wheel the blue steel is pushed inwards and crumpled, one big old dent with sharp folds, shiny new blue paint over it, some rust. No people. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [],
      "image_prompt_first": "close-up of the front grille of an old Indian truck in a snowy hospital parking lot, fresh blue paint over a deep old dent, cold grey light"
@@ -850,7 +850,7 @@
     },
     {
      "narration": "मीरा ने अपना मैरून शॉल उतारकर तारा को लपेट लिया। वही शॉल, जो उस रात उसने ओढ़ा था। फिर उसने पीहू का पीला स्वेटर निकाला, और काँपती बच्ची को पहना दिया।",
-     "image_prompt": "Night in an attic room, warm candle light. On an old wooden swing lie exactly one folded maroon shawl and one small yellow knitted cardigan. Behind them a small window with snow. No people. No sign and no letters anywhere",
+     "image_prompt": "Night in an attic room, warm candle light. On an old wooden swing lies exactly one small yellow knitted cardigan for a child. Behind it a small window with snow. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "image_prompt_first": "Meera (34, Indian woman, long dark hair in a loose braid, maroon shawl over a cream kurta) wrapping a maroon shawl around a shivering Tara (8, thin Indian girl, short bob hair, blue school pinafore and grey sweater, a thin surgery scar peeking at her collar), then pulling a small yellow woollen cardigan onto her, in a moonlit attic"

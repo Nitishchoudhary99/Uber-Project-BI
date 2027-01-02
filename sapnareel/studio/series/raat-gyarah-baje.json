@@ -259,7 +259,7 @@
     },
     {
      "narration": "घर लौटते हुए ढलान पर उसने ब्रेक दबाया। कुछ नहीं हुआ। बाइक तेज़ होती गई, और सामने से एक ट्रक आ रहा था।",
-     "image_prompt": "Night, heavy rain, a steep wet hill road between dark trees. Exactly one motorcycle with one rider, seen from behind, a dark silhouette, races downhill into the two blinding white headlights of a truck. The roadside is empty. No sign and no letters anywhere",
+     "image_prompt": "Night, heavy rain, a steep wet hill road between dark trees. Straight ahead exactly one big truck comes towards us, its two blinding white headlights shine on the wet road. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "fx": [
@@ -677,7 +677,7 @@
     },
     {
      "narration": "'दीदी... मैं मीरा। मुझे बचा लो। वो लोग मुझे...' पीछे दरवाज़ा टूटने की आवाज़। एक चीख़। और फिर, सन्नाटा।",
-     "image_prompt": "Night in a dark room. Close-up, low to the floor: exactly one mobile phone lies on the floor, its empty screen shines blue. Behind it, in the open wooden door, stands exactly one man, a dark figure against cold light. No sign and no letters anywhere",
+     "image_prompt": "Night in a dark empty room, low to the floor. In front exactly one mobile phone lies on the floor, its empty screen shines blue. Behind it a broken wooden door stands wide open and cold light falls in. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -764,7 +764,7 @@
     },
     {
      "narration": "पर कुणाल के तकिए के नीचे से एक मुड़ा हुआ कागज़ मिला। उसकी आख़िरी लिखावट। 'ईशान, अपनी माँ से पूछना, राजीव राय कौन है।'",
-     "image_prompt": "Night in a bare prison cell, a hard beam of light. Exactly one small folded piece of white paper lies on a thin grey pillow on a prison bed. No people. No sign and no letters anywhere",
+     "image_prompt": "Night in a bare prison cell, one beam of light. On the prison bed a thin grey pillow, and half under it exactly one tiny piece of plain white paper, folded into a small tight square. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -779,9 +779,11 @@
    "scenes": [
     {
      "narration": "अगली सुबह हर अख़बार के पहले पन्ने पर एक ही चेहरा था। चाँदी जैसे बाल, सुनहरा चश्मा, काला बंदगला। मीडिया किंग राजीव राय। हेडलाइन, 'राय ग्रुप ने ख़रीदा रेडियो चाँदनी'।",
-     "image_prompt": "Early morning light on a wooden stall. A pile of plain grey paper sheets tied with string, one cup of tea beside it. On top lies exactly one big printed portrait with a white border: an elderly man with silver hair, gold glasses and a black high-collared coat. All paper around it is blank. No sign and no letters anywhere",
+     "image_prompt": "Portrait against a dark grey wall, bright hard light. Exactly one man, Rajeev Rai, with silver hair, gold-rimmed glasses and a black bandhgala, looks straight at us, proud and cold. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [],
+     "refs": [
+      "rai"
+     ],
      "image_prompt_first": "a newspaper front page with a powerful silver-haired man in a black bandhgala, headline about a takeover"
     },
     {
@@ -998,7 +1000,7 @@
     },
     {
      "narration": "आख़िरी चीज़ जो नैना ने देखी, वो थी मीरा, शीशे के सामने, नैना का पीला दुपट्टा अपने गले में लपेटते हुए। 'आज से नैना मैं हूँ, दीदी। और तेरा ईशान भी।'",
-     "image_prompt": "Night in an elegant room. Exactly one woman and her reflection in a tall mirror. Meera, seen from behind in her black leather jacket, winds a mustard yellow dupatta around her neck; in the mirror we see her face clearly, a slow triumphant cruel smile, red lipstick",
+     "image_prompt": "Night in an elegant room. Close-up of exactly one woman, Meera, with long straight black hair, red lipstick and a mustard yellow dupatta around her neck. She looks straight at us with cold eyes and closed lips. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "meera"
@@ -1015,60 +1017,47 @@
    "scenes": [
     {
      "narration": "आधी रात 'नैना' घर लौटी। पीला दुपट्टा, थकी आँखें। ईशान ने दौड़कर उसे सीने से लगा लिया। 'कहाँ थी तुम? फ़ोन क्यों बंद था? मैं मर रहा था डर से।'",
-     "image_prompt": "Midnight at the open door of a flat, warm light. Exactly two people. Ishaan, seen from behind, holds the woman tightly in his arms, relieved. Over his shoulder we see her face: Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; her eyes are open and cold",
+     "image_prompt": "Midnight at the open door of a flat, warm light. Exactly two people embrace. A young man with wavy black hair in a denim jacket is seen from behind; the two hands of a woman with mustard yellow sleeves lie on his back, her face is hidden behind his shoulder. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "ishaan",
-      "meera"
-     ],
+     "refs": [],
      "image_prompt_first": "a man hugging a woman in a yellow dupatta at the door of a home at night"
     },
     {
      "narration": "माँ ने चाय बनाई। 'नैना' ने कप उठाया, और दो चम्मच चीनी डाल दी। माँ का हाथ रुक गया। नैना बारह साल से बिना चीनी की चाय पीती थी।",
-     "image_prompt": "Night in a small Indian kitchen, warm lamp. Exactly two women at a wooden table. On the left a young woman, 29, long completely straight black hair, red lipstick, no bindi, mustard yellow embroidered kurta with a yellow dupatta, lets a spoon of white sugar fall into her tea cup and smiles carelessly. On the right Sudha, an old woman of 58, grey hair in a bun, glasses, wrapped in a plain cream white cotton saree, under it a cream white blouse with short sleeves, bare lower arms, no jacket, nothing yellow; she holds a steel tea pot, has stopped moving and stares at the sugar spoon, suspicious",
+     "image_prompt": "Night, warm lamp. Close-up of a wooden kitchen table: exactly one cup of milk tea. The hand of a woman with a mustard yellow sleeve holds a steel spoon full of white sugar above it, sugar falls into the tea. No faces. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "naina",
-      "maa"
-     ],
+     "refs": [],
      "image_prompt_first": "an old mother noticing a woman adding sugar to tea, a subtle frown"
     },
     {
      "narration": "रात को खिड़की के पास ईशान ने वो धुन गुनगुनाई। उनकी धुन। जिसकी अगली पंक्ति हमेशा नैना पूरी करती थी। उसने गुनगुनाकर इंतज़ार किया।",
-     "image_prompt": "Night in a bedroom at a rain-wet window. Exactly two people. In front Ishaan hums with closed eyes, a gentle hopeful face, and waits for an answer. Behind him on the bed sits Meera disguised as her twin sister: long completely straight hair, red lipstick, no bindi, a mustard yellow embroidered kurta with long yellow sleeves and a yellow dupatta; she looks away, blank and confused",
+     "image_prompt": "Night at a rain-wet window, one soft lamp. Close-up of exactly one man, Ishaan, his eyes closed, a gentle hopeful face, his head leaning against the window. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ishaan",
-      "naina"
+      "ishaan"
      ],
      "mood": "pyaar",
      "image_prompt_first": "the hero humming softly at a window at night, a woman in a yellow dupatta behind him"
     },
     {
      "narration": "पर पीछे से कोई आवाज़ नहीं आई। 'नैना' ने करवट ले ली। 'आज बहुत थक गई हूँ, कल।' ईशान मुस्कुराया। पर वो मुस्कान, उसकी आँखों तक नहीं पहुँची।",
-     "image_prompt": "Night in a bedroom, one lamp. Exactly two people. In front in bed, turned away from him with open cold eyes, lies Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away. Behind her Ishaan sits on the edge of the bed and looks at her back; a sad smile that does not reach his eyes",
+     "image_prompt": "Night in a bedroom, one soft lamp. Exactly one woman lies in bed under a white blanket, turned away from us, seen from behind: only her long straight black hair on the pillow and one mustard yellow sleeve are seen. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "meera",
-      "ishaan"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a woman turning away to bed, the man watching her back with dawning suspicion"
     },
     {
      "narration": "रात के तीन बजे ईशान की नींद खुली। बालकनी का दरवाज़ा आधा खुला था। 'नैना' फ़ोन पर फुसफुसा रही थी। 'उसे कोई शक नहीं है। कल वो स्टेशन के कागज़ों पर दस्तख़त कर देगा।'",
-     "image_prompt": "Three o'clock at night, moonlight. On the balcony with her back to the room stands Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she whispers into a phone, hand before her mouth. Inside behind the half open balcony door Ishaan in a dark kurta stands in the shadow and listens, shocked. Exactly two people",
+     "image_prompt": "Three o'clock at night, moonlight. Through a half open glass door we look onto a dark balcony: exactly one woman with long straight black hair in a mustard yellow kurta stands there, seen from behind, a phone at her ear. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "meera",
-      "ishaan"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "a woman whispering on a phone on a dark balcony, the man listening behind a curtain"
     },
     {
      "narration": "ईशान चुपचाप बिस्तर पर लौट आया। आँखें बंद कीं, जैसे सो रहा हो। पर चाँद की रोशनी में, उसकी खुली आँखें छत को घूरती रहीं।",
-     "image_prompt": "a man lying awake in the dark, eyes open, moonlight on his face, make sure the man's eyes are open and he is awake",
+     "image_prompt": "Night, cold moonlight. Close-up from above of exactly one man, Ishaan, lying on his back on a white pillow, wide awake, both eyes wide open, looking straight at us, tense. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "ishaan"

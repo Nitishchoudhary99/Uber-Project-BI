@@ -1,19 +1,5 @@
 {
- "upar-wala-kamra": {
-  "8.7": {
-   "prompt": "Grey daylight. Close-up of the front corner of exactly one old blue truck after a crash: above the front wheel the blue steel is pushed inwards and crumpled, one big old dent with sharp folds, shiny new blue paint over it, some rust. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "11.4": {
-   "prompt": "Night in an attic room, warm candle light. On an old wooden swing lies exactly one small yellow knitted cardigan for a child. Behind it a small window with snow. No people. No sign and no letters anywhere",
-   "refs": []
-  }
- },
  "raat-gyarah-baje": {
-  "3.4": {
-   "prompt": "Night, heavy rain, a steep wet hill road between dark trees. Straight ahead exactly one big truck comes towards us, its two blinding white headlights shine on the wet road. No people. No sign and no letters anywhere",
-   "refs": []
-  },
   "4.1": {
    "prompt": "Night in a hospital room, one soft lamp. In front on a small table stands exactly one glass of tea, untouched. Behind it, soft, exactly one nurse in a pale uniform stands at the dark window, seen from behind. No sign and no letters anywhere",
    "refs": []
@@ -23,56 +9,8 @@
    "refs": []
   },
   "4.4": {
-   "prompt": "Soft morning light. Close-up on a white blanket: the wrinkled hand of an old woman with one thin gold bangle holds the hand of a young man tightly. No faces. No sign and no letters anywhere",
+   "prompt": "Soft morning light in a hospital room. On a white blanket lies exactly one pair of reading glasses with a thin chain, and beside it exactly one crumpled white handkerchief, wet with tears. Behind, soft, a bright window. No people. No sign and no letters anywhere",
    "refs": []
-  },
-  "8.6": {
-   "prompt": "Night in a dark empty room, low to the floor. In front exactly one mobile phone lies on the floor, its empty screen shines blue. Behind it a broken wooden door stands wide open and cold light falls in. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "9.7": {
-   "prompt": "Night in a bare prison cell, one beam of light. On the prison bed a thin grey pillow, and half under it exactly one tiny piece of plain white paper, folded into a small tight square. No people. No sign and no letters anywhere",
-   "refs": []
-  },
-  "10.1": {
-   "prompt": "Portrait against a dark grey wall, bright hard light. Exactly one man, Rajeev Rai, with silver hair, gold-rimmed glasses and a black bandhgala, looks straight at us, proud and cold. No sign and no letters anywhere",
-   "refs": [
-    "rai"
-   ]
-  },
-  "12.7": {
-   "prompt": "Night in an elegant room. Close-up of exactly one woman, Meera, with long straight black hair, red lipstick and a mustard yellow dupatta around her neck. She looks straight at us with cold eyes and closed lips. No sign and no letters anywhere",
-   "refs": [
-    "meera"
-   ]
-  },
-  "13.1": {
-   "prompt": "Midnight at the open door of a flat, warm light. Exactly two people embrace. A young man with wavy black hair in a denim jacket is seen from behind; the two hands of a woman with mustard yellow sleeves lie on his back, her face is hidden behind his shoulder. No sign and no letters anywhere",
-   "refs": []
-  },
-  "13.2": {
-   "prompt": "Night, warm lamp. Close-up of a wooden kitchen table: exactly one cup of milk tea. The hand of a woman with a mustard yellow sleeve holds a steel spoon full of white sugar above it, sugar falls into the tea. No faces. No sign and no letters anywhere",
-   "refs": []
-  },
-  "13.3": {
-   "prompt": "Night at a rain-wet window, one soft lamp. Close-up of exactly one man, Ishaan, his eyes closed, a gentle hopeful face, his head leaning against the window. No sign and no letters anywhere",
-   "refs": [
-    "ishaan"
-   ]
-  },
-  "13.4": {
-   "prompt": "Night in a bedroom, one soft lamp. Exactly one woman lies in bed under a white blanket, turned away from us, seen from behind: only her long straight black hair on the pillow and one mustard yellow sleeve are seen. No sign and no letters anywhere",
-   "refs": []
-  },
-  "13.5": {
-   "prompt": "Three o'clock at night, moonlight. Through a half open glass door we look onto a dark balcony: exactly one woman with long straight black hair in a mustard yellow kurta stands there, seen from behind, a phone at her ear. No sign and no letters anywhere",
-   "refs": []
-  },
-  "13.6": {
-   "prompt": "Night, cold moonlight. Close-up from above of exactly one man, Ishaan, lying on his back on a white pillow, wide awake, both eyes wide open, looking straight at us, tense. No sign and no letters anywhere",
-   "refs": [
-    "ishaan"
-   ]
   },
   "14.1": {
    "prompt": "Bright morning in a small kitchen, sunlight. A table with two plates of parathas and two cups of tea. Behind the table sits exactly one man, Ishaan, in his denim jacket, and smiles at us, his eyes watchful. No sign and no letters anywhere",
@@ -144,6 +82,178 @@
   },
   "20.5": {
    "prompt": "Bright sunny morning at the open front door of an old Indian house with flower pots. Exactly two women embrace tightly. One with long wavy black hair in a mustard yellow kurta is seen from behind; the maroon sleeves and hands of the other lie on her back, her face is hidden. No sign and no letters anywhere",
+   "refs": []
+  }
+ },
+ "upar-wala-kamra": {
+  "10.7": {
+   "prompt": "Blue moonlit night on a smooth white snow hill, clear cold air, sharp picture. A line of small footprints leads up the hill. Exactly one small girl in a blue dress runs up the hill, seen from behind, in the middle of the picture. Dark pine trees at the top. No sign and no letters anywhere",
+   "refs": []
+  }
+ },
+ "109vi-seedhi": {
+  "4.5": {
+   "prompt": "Night on the stone steps of an old stepwell. Exactly three village men in white kurtas and turbans come down the steps, each holds one flaming torch, seen from below, warm firelight on the stone. No sign and no letters anywhere",
+   "refs": []
+  },
+  "4.8": {
+   "prompt": "Night, firelight. Close-up of exactly one very old woman, Dadi Kesar, in a white odhni, her bony finger points straight at us, intense stare, darkness behind her. No sign and no letters anywhere",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "5.2": {
+   "prompt": "Night in a mud hut. Exactly one very old woman, Dadi Kesar, in a white odhni, sits on the floor behind one small burning oil lamp and looks at us, deep shadows. No sign and no letters anywhere",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "5.3": {
+   "prompt": "Night in a mud hut. Close-up of exactly one small clay oil lamp, its flame has just gone out, a thin thread of white smoke rises. Behind it, soft, the hands of an old woman with thick silver bangles lie in her lap. No face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "5.7": {
+   "prompt": "Night, torch light on black water. Out of the water rises exactly one pale arm of a woman with dark henna on the hand and many red glass bangles, fingers spread, drops of water around it. No face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "6.4": {
+   "prompt": "Night, cold green light. Exactly one man in a maroon shirt, seen from behind, walks down the steps of an old stone stepwell. On his shoulder lies one pale hand of a woman with dark henna and red bangles. No sign and no letters anywhere",
+   "refs": []
+  },
+  "6.5": {
+   "prompt": "Night, cold green light. Close-up of exactly one pair of thick black glasses lying on a wet stone step, water drops on the lenses, black water behind. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "6.8": {
+   "prompt": "Night, cold green light. Close-up of exactly one man with a full black beard and wet black hair on his forehead, grey pale skin, his eyes are completely white, his mouth smiles much too wide. No sign and no letters anywhere",
+   "refs": []
+  },
+  "7.8": {
+   "prompt": "Seen from under water, dark green murky water. Close-up of exactly one pale woman with closed lips, long black hair floats across her face and hides most of it, one eye open. No sign and no letters anywhere",
+   "refs": []
+  },
+  "11.1": {
+   "prompt": "Rajasthan in 1897, early morning. Exactly one old farmer in a white turban and a white kurta stands in the courtyard of a mud house, seen from the front, both hands pressed together, frightened and sad. No sign and no letters anywhere",
+   "refs": []
+  },
+  "12.1": {
+   "prompt": "Rajasthan in 1897, full moon night at an old stone stepwell. In front exactly one small sacred fire burns in a square pit of bricks, flower garlands around it, many small oil lamps on the steps behind. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "12.6": {
+   "prompt": "Rajasthan in 1897, night. Close-up of calm black water between stone walls, warm torchlight on it. Exactly one piece of red cloth with a gold border floats on the water. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "12.8": {
+   "prompt": "Rajasthan in 1897, night, torchlight. Close-up of two arms: the strong hand of a man with a gold embroidered sleeve grips the wrist of a woman with red glass bangles and a red sleeve. No faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.1": {
+   "prompt": "Rajasthan in 1897, night. Seen from above: a line of village men in white turbans walks down the steep steps of a deep stone stepwell, some carry flaming torches, long shadows. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.2": {
+   "prompt": "Rajasthan in 1897, night at the bottom of a stone stepwell, wet mud, one torch on the wall. In front of us a small dark empty chamber of heavy new stone blocks is being built into the foot of the steps, a hammer and a chisel lie in front of it. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.4": {
+   "prompt": "Rajasthan in 1897, night, torchlight. Close-up of a wall of heavy stones with one narrow dark gap. Through the gap exactly one eye of a woman with black kohl looks at us, furious. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.5": {
+   "prompt": "Rajasthan in 1897, Close-up of an old stone wall, the gaps between the stones closed with fresh wet white lime. In front on the wet ground two burnt-down candles and one trowel. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.6": {
+   "prompt": "Rajasthan in 1897, early morning fog in an old stone stepwell. On a wet stone step above dark green water lie exactly one maroon turban with a jewel and one sword. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "15.1": {
+   "prompt": "Dawn, golden mist. The high old wooden gate of a haveli stands wide open, stone steps in front of it. On the steps lies exactly one young woman in an olive-green jacket on her side, asleep, seen from far away. No sign and no letters anywhere",
+   "refs": []
+  },
+  "15.2": {
+   "prompt": "Dawn, soft golden light on old stone steps. Close-up of exactly one young woman, Riya, in her olive-green jacket, has just woken up, confused and scared, looks at us. No sign and no letters anywhere",
+   "refs": [
+    "riya"
+   ]
+  },
+  "15.8": {
+   "prompt": "Dusk, orange sky. Close-up of exactly one man, Kabir, with black glasses, a full black beard and a maroon flannel shirt, lips slightly open, looks at us with a strange calm smile. No sign and no letters anywhere",
+   "refs": [
+    "kabir"
+   ]
+  },
+  "16.1": {
+   "prompt": "A plain small doctor's room, daylight. Exactly one grey-haired Indian doctor in a white coat holds a thin glass thermometer up to the light and looks at it, shocked. Bare white walls. No sign and no letters anywhere",
+   "refs": []
+  },
+  "16.2": {
+   "prompt": "Cold white light, a bare white wall. Exactly one man, Kabir, with black glasses, a full black beard and a maroon flannel shirt, very pale, sits still and smiles calmly at us. No sign and no letters anywhere",
+   "refs": [
+    "kabir"
+   ]
+  },
+  "16.3": {
+   "prompt": "Night in a mud hut, one candle. On a rope cot sleeps exactly one man under a grey blanket, seen from behind. On the wall above him falls the big dark shadow of a woman with long hair. No sign and no letters anywhere",
+   "refs": []
+  },
+  "16.5": {
+   "prompt": "Bright daylight in a mud courtyard. Exactly one very old woman, Dadi Kesar, in a white odhni, holds a string of wooden prayer beads up in front of her, frightened, looks at us. No sign and no letters anywhere",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "16.6": {
+   "prompt": "Night, moonlight from a small window in a dark hut. Exactly one man stands still beside an empty rope cot, a dark silhouette, a long red bridal veil hangs from his hand. No sign and no letters anywhere",
+   "refs": []
+  },
+  "17.2": {
+   "prompt": "Close-up in soft window light on a dark wooden table: exactly one hand, closed in a fist, pale and bluish. A red silk scarf with a gold border is tied very tight around the wrist, one big knot. No face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "17.3": {
+   "prompt": "Dusk in the desert. Exactly one very old woman, Dadi Kesar, in a white odhni with thick silver bangles, stands in the door of a mud hut, her arm stretched out, and points far away to the side. No sign and no letters anywhere",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "19.2": {
+   "prompt": "Morning sunlight. Close-up of two open hands of a woman, in them lies exactly one old tarnished silver ankle chain with many tiny round bells, long and broken open. No sign and no letters anywhere",
+   "refs": []
+  },
+  "19.3": {
+   "prompt": "Morning, sunlight from behind. Close-up of exactly one very old woman, Dadi Kesar, in a white odhni, looks down, sad, with wet eyes. No sign and no letters anywhere",
+   "refs": [
+    "kesar"
+   ]
+  },
+  "19.4": {
+   "prompt": "Rajasthan in 1897, grey dawn at an old stone stepwell. Exactly one young village woman in a faded blue odhni kneels on the wet steps, seen from behind, her head bowed over something in her hands. No sign and no letters anywhere",
+   "refs": []
+  },
+  "20.3": {
+   "prompt": "High noon at an old sandstone stepwell with green water, steps on all sides. A diver has just jumped in: one big white splash in the middle of the water, one long rope runs from the splash up to the steps in front. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "20.7": {
+   "prompt": "Under water, murky green water. Exactly one diver in a black wetsuit with an oxygen tank, seen from behind, pushes with both hands against a big mossy stone slab. Dark haze around him. No sign and no letters anywhere",
+   "refs": []
+  },
+  "20.8": {
+   "prompt": "Sunlight on old stone steps above green water. Close-up of two hands of a woman with olive-green sleeves, they grip one thick rope that is pulled tight down into the water. No face. No sign and no letters anywhere",
+   "refs": []
+  },
+  "24.2": {
+   "prompt": "Night in a dark corridor. On the wall exactly one big old painting in a gold frame burns, flames eat it from below, the painting is black and melting, only a maroon turban is still to be seen. No sign and no letters anywhere",
+   "refs": []
+  },
+  "24.7": {
+   "prompt": "Night over a desert village with flat roofs. Far behind the houses a red glow and white steam rise out of the ground into the dark sky. No sign and no letters anywhere",
+   "refs": []
+  },
+  "25.1": {
+   "prompt": "A silent desert village under a dark grey cloudy sky. One empty sandy lane between mud houses, all doors are closed. No people. No sign and no letters anywhere",
    "refs": []
   }
  }
