@@ -16,7 +16,7 @@
 //     (the last 30 are kept). "Back up now" on #/admin does the same.
 // The refresh token is stored in D1, encrypted with a key derived from SESSION_SECRET.
 
-import { json, httpError, readJson, isMock, randomHex, hmacHex, sameText } from "./util.js";
+import { json, httpError, readJson, isMock, randomHex, hmacHex, sameText, keyRange } from "./util.js";
 import { requireUser, isAdmin } from "./auth.js";
 
 const SCOPE = "https://www.googleapis.com/auth/drive.file";
@@ -204,13 +204,13 @@ export async function driveGet(env, key) {
 
 /** Removes Drive copies of every key starting with `prefix`. */
 export async function driveDeletePrefix(env, prefix) {
-  const { results } = await env.DB.prepare("SELECT key, file_id FROM drive_files WHERE substr(key, 1, ?) = ?")
-    .bind(prefix.length, prefix).all();
+  const { results } = await env.DB.prepare("SELECT key, file_id FROM drive_files WHERE key >= ? AND key < ?")
+    .bind(...keyRange(prefix)).all();
   if (!results.length) return;
   if (await getSetting(env, TOKEN_KEY)) {
     await Promise.all(results.map((r) => driveFetch(env, "DELETE", `${g(env).api}/files/${r.file_id}`).catch(() => null)));
   }
-  await env.DB.prepare("DELETE FROM drive_files WHERE substr(key, 1, ?) = ?").bind(prefix.length, prefix).run();
+  await env.DB.prepare("DELETE FROM drive_files WHERE key >= ? AND key < ?").bind(...keyRange(prefix)).run();
 }
 
 // ---------- Backup ----------
