@@ -810,11 +810,10 @@
     },
     {
      "narration": "तभी बाहर से एक चीख़ आई। तारा। वो चुपके से पापा के पीछे-पीछे आई थी, और खिड़की के बाहर से सब सुन चुकी थी। अब वो बर्फ़ीले तूफ़ान में अकेली भाग रही थी, पहाड़ी की तरफ़।",
-     "image_prompt": "Night, a heavy snowstorm on a dark hill. A line of small footprints in the snow leads away from us. Far away exactly one small girl in a blue dress runs up the hill, seen from behind, tiny in the blowing snow. No sign and no letters anywhere",
+     "image_prompt": "Blue moonlit night on a smooth white snow hill, clear cold air, sharp picture. A line of small footprints leads up the hill. Exactly one small girl in a blue dress runs up the hill, seen from behind, in the middle of the picture. Dark pine trees at the top. No sign and no letters anywhere",
      "camera": "zoom-out",
      "refs": [],
-     "image_prompt_first": "a small girl in a grey sweater running alone into a blizzard on a dark snowy hillside, seen through a frosted window, snow swirling",
-     "qc_ok": true
+     "image_prompt_first": "a small girl in a grey sweater running alone into a blizzard on a dark snowy hillside, seen through a frosted window, snow swirling"
     }
    ],
    "music": "heartbreaking emotional film score, solo sarangi and soft strings, slow, sorrowful, no drums"

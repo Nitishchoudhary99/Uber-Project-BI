@@ -307,7 +307,7 @@
    "scenes": [
     {
      "narration": "अस्पताल में एक नई नाइट नर्स आई थी, बहुत ख़ामोश। पर वो जानती थी कि ईशान को अस्पताल की चाय पसंद नहीं। वो जानती थी कि वो दाईं करवट नहीं सो पाता।",
-     "image_prompt": "Night in a hospital room, one soft lamp. In front on a small white table stands exactly one glass of tea, untouched. Behind it, soft, exactly one nurse in a white uniform stands at the window, seen from behind. No sign and no letters anywhere",
+     "image_prompt": "Night in a hospital room, one soft lamp. In front on a small table stands exactly one glass of tea, untouched. Behind it, soft, exactly one nurse in a pale uniform stands at the dark window, seen from behind. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "pyaar",
@@ -332,7 +332,7 @@
     },
     {
      "narration": "'चाँदनी?' वो पलटी, उसकी आँखों में आँसू थे। और वो बिना कुछ कहे, कमरे से भाग गई।",
-     "image_prompt": "Night, a long empty hospital corridor in cold light. Exactly one nurse in a white uniform hurries away from us, seen from behind, her long black hair flying. No sign and no letters anywhere",
+     "image_prompt": "Night in a dark hospital room. Bright cold light falls through the open plain door. In the doorway exactly one nurse in a pale uniform with long black hair leaves the room, seen from behind. No sign and no letters anywhere",
      "camera": "pan-left",
      "refs": [],
      "who": "ishaan",
@@ -341,7 +341,7 @@
     },
     {
      "narration": "सुबह माँ आईं, और इस बार वो टूट गईं। 'उसका नाम नैना है, बेटा। तुम्हारी पत्नी। हादसे के बाद कुणाल ने कहा कि गलती नैना की थी, कि उसे देखकर तुम्हारी हालत बिगड़ जाएगी। मैंने उसे दूर कर दिया।'",
-     "image_prompt": "Soft morning light in a hospital room. Exactly one grey-haired woman in a cream cotton saree sits on the edge of a white bed, seen from behind, her head bowed, her shoulders low. No sign and no letters anywhere",
+     "image_prompt": "Soft morning light in a hospital room. On a white blanket lies exactly one pair of reading glasses with a thin chain, and beside it exactly one crumpled white handkerchief, wet with tears. Behind, soft, a bright window. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "who": "maa",
@@ -1085,20 +1085,18 @@
    "scenes": [
     {
      "narration": "सुबह ईशान ने 'नैना' को नाश्ते पर बुलाया। पराठे, हँसी, पुरानी बातें। जैसे कल रात कुछ हुआ ही न हो। अच्छा रेडियो होस्ट, अच्छा एक्टर भी होता है।",
-     "image_prompt": "Bright morning in a small kitchen, sunlight. Exactly two people sit at breakfast with parathas and tea and laugh together. On the left Ishaan laughs, but his eyes watch her carefully. On the right Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away",
+     "image_prompt": "Bright morning in a small kitchen, sunlight. A table with two plates of parathas and two cups of tea. Behind the table sits exactly one man, Ishaan, in his denim jacket, and smiles at us, his eyes watchful. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ishaan",
-      "meera"
+      "ishaan"
      ],
      "image_prompt_first": "a man smiling at breakfast across from a woman in a yellow dupatta, sunlight"
     },
     {
      "narration": "फिर रसोई में, माँ के कान में, उसने सब बताया। माँ ने उसका हाथ दबाया। 'मुझे कल रात ही शक हो गया था, बेटा। चाय की चीनी।'",
-     "image_prompt": "Bright morning in a small home kitchen with a gas stove and steel pots, daylight from a window. Exactly two people side by side at the stove, both facing the viewer. On the left Ishaan's mother Sudha, grey hair in a bun, glasses, plain cream cotton saree, stirs a pot, her face serious and alarmed. On the right, one step behind her shoulder, Ishaan in his denim jacket speaks quietly with a tense face, one hand on her shoulder. There is clear space between their faces",
+     "image_prompt": "Bright morning in a small home kitchen. Exactly one old woman, Sudha, in her cream cotton saree, holds a small steel bowl of white sugar in both hands and looks up at us, serious and alarmed. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ishaan",
       "maa"
      ],
      "image_prompt_first": "a son and mother whispering in a small kitchen, worried faces"
@@ -1144,10 +1142,9 @@
     },
     {
      "narration": "उसी शाम 'नैना' ने मेज़ पर कागज़ रखे। आवाज़ में शहद। 'स्टेशन राय साहब को दे दो, ईशान। हम कहीं दूर चलें। सिर्फ़ हम दोनों।' ईशान ने उसकी आँखों में देखा, और पेन उठा लिया।",
-     "image_prompt": "Evening in a living room, warm lamp. Exactly two people at a table. On the left Meera disguised as her twin sister: she wears a mustard yellow embroidered kurta with a yellow dupatta, no leather jacket; only her long straight hair and red lipstick give her away; she pushes a legal paper across the table with a sweet smile. On the right Ishaan holds a pen over the paper and looks straight into her eyes, calm",
+     "image_prompt": "Evening in a living room, one warm lamp. Exactly one man, Ishaan, in his denim jacket, sits at an empty wooden table, a black pen in his raised hand, and looks straight at us, calm and serious. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "meera",
       "ishaan"
      ],
      "mood": "dar",
@@ -1296,9 +1293,10 @@
     },
     {
      "narration": "राय पुराने गोमती पुल को गिराकर वहाँ अपना मॉल बनाना चाहता था। पर सरकार ने इजाज़त नहीं दी। पुल शहर की विरासत था।",
-     "image_prompt": "the old Gomti river bridge in Lucknow at dusk, crowds walking, a construction company sign",
+     "image_prompt": "Dusk over a wide calm river. Exactly one long old stone bridge with many round arches, warm lamps on it, small figures of people walk across. No sign and no letters anywhere",
      "camera": "pan-right",
-     "refs": []
+     "refs": [],
+     "image_prompt_first": "the old Gomti river bridge in Lucknow at dusk, crowds walking, a construction company sign"
     },
     {
      "narration": "तो उसने तय किया था, पुल हादसे में गिरेगा। नक्शे पर लाल गोला। तारीख़, कल। शरद पूर्णिमा का मेला। समय, ठीक रात के ग्यारह बजे। जिस वक़्त ईशान का शो लाइव होता है।",
@@ -1320,12 +1318,13 @@
    "scenes": [
     {
      "narration": "नैना ने काँपते हाथों से ईशान को फ़ोन किया। पहली घंटी पर उसने उठाया। 'नैना?' उसकी आवाज़ में इतनी राहत थी कि वो रो पड़ा। 'तुम ठीक हो?' 'मैं ठीक हूँ। पर शहर नहीं, ईशान।'",
-     "image_prompt": "a man answering a phone with tears of relief in a radio station corridor",
+     "image_prompt": "Night in a dim corridor, one warm lamp. Close-up of exactly one man, Ishaan, in his denim jacket, a phone at his ear, his eyes closed, deeply relieved. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
       "ishaan"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a man answering a phone with tears of relief in a radio station corridor"
     },
     {
      "narration": "नैना ने सब बताया। पुल, मेला, बम, ग्यारह बजे। ईशान का चेहरा सफ़ेद पड़ गया। 'राय चाहता है, मैं ठीक ग्यारह बजे शो पर बोलूँ। ताकि पूरा शहर रेडियो से चिपका रहे, और पुल पर ही रहे।'",
@@ -1348,11 +1347,9 @@
     },
     {
      "narration": "स्टेशन में राय ने ख़ुद ईशान के लिए माइक ठीक किया। और बगल की कुर्सी पर माँ को बिठाया, मुँह पर टेप। 'बेटा, बस वही बोलना, जो कहा है।'",
-     "image_prompt": "Night in a small radio studio, one plain red lamp without letters glows on the wall. Exactly three people. In the middle a young man of 31 with wavy black hair, a light beard and a blue denim jacket, Ishaan, sits at the microphone, tense and pale. On the left stands an old man of 58 with silver hair, grey beard, gold-rimmed glasses and a black bandhgala, Rajeev Rai; he bends down and turns the microphone towards the young man with a cold look. On the right sits the mother Sudha in a cotton saree, a strip of tape over her mouth, her eyes full of fear",
+     "image_prompt": "Night in a small dark room, red light. Exactly one old woman, Sudha, in her cream cotton saree, sits on a chair, a strip of grey tape over her mouth, her eyes full of fear. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ishaan",
-      "rai",
       "maa"
      ],
      "mood": "dar",
@@ -1370,7 +1367,7 @@
     },
     {
      "narration": "दीवार पर घड़ी। दस बजकर पचपन मिनट। और फिर, लाल बत्ती जली। 'ऑन एयर'।",
-     "image_prompt": "A dark radio studio seen past a big microphone: on the wall a plain round clock without numbers, its long hand just before the top, and next to it one bare red lamp that has just lit up and paints the whole room red. No people, no letters, no sign",
+     "image_prompt": "A dark radio studio. In front exactly one big silver microphone. Behind it on the dark wall exactly one bare round red lamp has just lit up and paints the whole room red. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",

@@ -1230,11 +1230,9 @@
    "scenes": [
     {
      "narration": "अगली सुबह ठाकुर का संदेसा रुक्मणी के बापू तक पहुँचा। 'तुम्हारी बेटी हवेली की शोभा बनेगी।' बापू के हाथ काँप गए।",
-     "image_prompt": "1897 sepia, a poor Rajasthani farmer in a mud courtyard receiving a message from a haveli servant, fear on his face, Rukmini watching from a doorway, ensure Rukmini has kohl-lined eyes, a gold nose ring, is wearing a red odhni with a gold border, and silver anklets. Make sure Rukmini's attire matches the description exactly.",
+     "image_prompt": "Rajasthan in 1897, early morning. Exactly one old farmer in a white turban and a white kurta stands in the courtyard of a mud house, seen from the front, both hands pressed together, frightened and sad. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "rukmini_alive"
-     ],
+     "refs": [],
      "fx": [
       "dust"
      ],
@@ -1656,30 +1654,26 @@
    "scenes": [
     {
      "narration": "सुबह की पहली किरण के साथ हवेली का दरवाज़ा अपने आप खुल गया। रिया बाहर की सीढ़ियों पर बेहोश पड़ी मिली।",
-     "image_prompt": "Dawn light at the haveli gate, Riya lying unconscious on stone steps, Aarav and Kabir running to her, golden mist",
+     "image_prompt": "Dawn, golden mist. The high old wooden gate of a haveli stands wide open, stone steps in front of it. On the steps lies exactly one young woman in an olive-green jacket on her side, asleep, seen from far away. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "riya",
-      "aarav",
-      "kabir"
-     ],
+     "refs": [],
      "fx": [
       "fog",
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Dawn light at the haveli gate, Riya lying unconscious on stone steps, Aarav and Kabir running to her, golden mist"
     },
     {
      "narration": "होश आया तो रिया को कुछ याद नहीं था। बस इतना, कि किसी ने उसके कान में गाना गाया था।",
-     "image_prompt": "Riya waking up in Aarav's arms on the haveli steps at dawn, confused and scared, Kabir standing behind them",
+     "image_prompt": "Dawn, soft golden light on old stone steps. Close-up of exactly one young woman, Riya, in her olive-green jacket, has just woken up, confused and scared, looks at us. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
-      "riya",
-      "aarav",
-      "kabir"
+      "riya"
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "image_prompt_first": "Riya waking up in Aarav's arms on the haveli steps at dawn, confused and scared, Kabir standing behind them"
     },
     {
      "narration": "आरव ने कबीर को गले लगा लिया। 'तू ज़िंदा है!' कबीर ने भी उसे गले लगाया। पर उसका शरीर बर्फ़ जैसा ठंडा था।",
@@ -1747,17 +1741,17 @@
     },
     {
      "narration": "रिया पलटी। कबीर मुस्कुरा रहा था। और गुनगुना रहा था — 'बन्ना रे...' — एक औरत की आवाज़ में।",
-     "image_prompt": "Kabir smiling eerily at dusk, lips parted mid-song, Riya backing away in terror in the foreground, orange sky",
+     "image_prompt": "Dusk, orange sky. Close-up of exactly one man, Kabir, with black glasses, a full black beard and a maroon flannel shirt, lips slightly open, looks at us with a strange calm smile. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
-      "kabir",
-      "riya"
+      "kabir"
      ],
      "fx": [
       "dust",
       "flicker"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "image_prompt_first": "Kabir smiling eerily at dusk, lips parted mid-song, Riya backing away in terror in the foreground, orange sky"
     }
    ]
   },
@@ -1767,12 +1761,9 @@
    "scenes": [
     {
      "narration": "आरव कबीर को बीस किलोमीटर दूर क़स्बे के डॉक्टर के पास ले गया। डॉक्टर ने थर्मामीटर देखा, फिर दोबारा देखा।",
-     "image_prompt": "A small-town government clinic in Rajasthan, daylight. Exactly three people. A grey-haired Indian doctor in a white coat with a stethoscope holds up a mercury thermometer and stares at it in disbelief; Kabir, in glasses and a maroon shirt, sits on the patient bed with an empty stare; Aarav in his black hoodie stands beside the bed, worried. Plain bare walls, no posters, no letters",
+     "image_prompt": "A plain small doctor's room, daylight. Exactly one grey-haired Indian doctor in a white coat holds a thin glass thermometer up to the light and looks at it, shocked. Bare white walls. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "kabir",
-      "aarav"
-     ],
+     "refs": [],
      "fx": [
       "flicker"
      ],
@@ -1780,7 +1771,7 @@
     },
     {
      "narration": "'उन्तीस डिग्री? ये नामुमकिन है। इतने ठंडे शरीर में कोई ज़िंदा नहीं रह सकता।' कबीर बस मुस्कुराता रहा।",
-     "image_prompt": "A small doctor's room, cold white light. In front an Indian doctor of 60 with grey hair and a white coat holds a thin glass thermometer up to the light and stares at it, shocked, eyes wide; behind him on the examination bed sits Kabir in glasses and a maroon shirt, pale as wax, and smiles calmly. Two men in all, both faces sharp",
+     "image_prompt": "Cold white light, a bare white wall. Exactly one man, Kabir, with black glasses, a full black beard and a maroon flannel shirt, very pale, sits still and smiles calmly at us. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
       "kabir"
@@ -1790,15 +1781,14 @@
     },
     {
      "narration": "उस रात कबीर नींद में बोलने लगा। पुरानी, ठेठ मारवाड़ी में। ऐसे शब्द, जो सौ साल से किसी ने नहीं बोले थे।",
-     "image_prompt": "Kabir asleep on a cot at night with his mouth moving, candlelight, shadows on the wall forming the shape of a woman",
+     "image_prompt": "Night in a mud hut, one candle. On a rope cot sleeps exactly one man under a grey blanket, seen from behind. On the wall above him falls the big dark shadow of a woman with long hair. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "kabir"
-     ],
+     "refs": [],
      "fx": [
       "flicker"
      ],
-     "motion": "His lips move continuously while he sleeps, the shadow on the wall shifts"
+     "motion": "His lips move continuously while he sleeps, the shadow on the wall shifts",
+     "image_prompt_first": "Kabir asleep on a cot at night with his mouth moving, candlelight, shadows on the wall forming the shape of a woman"
     },
     {
      "narration": "सुबह कमरे की हर दीवार पर कोयले से लिखा था — तीन फेरे। तीन फेरे। तीन फेरे। सैकड़ों बार।",
@@ -1815,28 +1805,26 @@
     },
     {
      "narration": "केसर दादी ने कबीर को देखा और पीछे हट गई। 'ये लड़का अब सिर्फ़ एक बर्तन है। वो इसके अंदर बैठी है, और इसके ज़रिए तुम तक पहुँच रही है।'",
-     "image_prompt": "Dadi Kesar recoiling from Kabir in a courtyard, holding up prayer beads, Kabir staring at her calmly, harsh daylight",
+     "image_prompt": "Bright daylight in a mud courtyard. Exactly one very old woman, Dadi Kesar, in a white odhni, holds a string of wooden prayer beads up in front of her, frightened, looks at us. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
-      "kesar",
-      "kabir"
+      "kesar"
      ],
      "fx": [
       "dust"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Dadi Kesar recoiling from Kabir in a courtyard, holding up prayer beads, Kabir staring at her calmly, harsh daylight"
     },
     {
      "narration": "रात को आरव की नींद टूटी। उसकी चारपाई के पास कोई खड़ा था। कबीर। हाथ में एक लाल चुनरी।",
-     "image_prompt": "Night, Aarav waking on a cot to see Kabir standing over him in the dark holding a red bridal veil, moonlight from a window",
+     "image_prompt": "Night, moonlight from a small window in a dark hut. Exactly one man stands still beside an empty rope cot, a dark silhouette, a long red bridal veil hangs from his hand. No sign and no letters anywhere",
      "camera": "zoom-in",
-     "refs": [
-      "aarav",
-      "kabir"
-     ],
+     "refs": [],
      "fx": [
       "fog"
-     ]
+     ],
+     "image_prompt_first": "Night, Aarav waking on a cot to see Kabir standing over him in the dark holding a red bridal veil, moonlight from a window"
     },
     {
      "narration": "आरव हिल नहीं पा रहा था, जैसे शरीर पत्थर हो गया हो। कबीर ने झुककर चुनरी का सिरा उसकी कलाई पर बाँधना शुरू किया।",
@@ -1884,19 +1872,17 @@
     },
     {
      "narration": "हर घंटे चुनरी थोड़ी और कसती जा रही थी। उसकी कलाई नीली पड़ने लगी थी, और उँगलियाँ ठंडी।",
-     "image_prompt": "Close-up in soft window light, dark wooden table. A wide red silk bridal scarf with a broad gold border is wrapped many times, thick and very tight like a bandage, around the wrist of exactly one young man, tied in one big hard knot, its long loose red end hangs down over the edge of the table. His hand is closed in a fist, the skin pale and bluish. Exactly one hand, no face. No sign and no letters anywhere",
+     "image_prompt": "Close-up in soft window light on a dark wooden table: exactly one hand, closed in a fist, pale and bluish. A red silk scarf with a gold border is tied very tight around the wrist, one big knot. No face. No sign and no letters anywhere",
      "camera": "zoom-in",
      "image_prompt_first": "Close-up of a wrist turning blue under a tight red bridal cloth, veins visible, trembling fingers",
      "refs": []
     },
     {
      "narration": "केसर दादी बोली, 'अब सिर्फ़ एक आदमी तुम्हारी मदद कर सकता है। बाबा भैरवनाथ। श्मशान वाले।'",
-     "image_prompt": "The doorway of a mud hut in the desert at dusk. Exactly three people. Dadi Kesar, a very old Rajasthani woman in a white odhni with thick silver bangles and one cloudy eye, stands in the doorway and points far away across the dunes; facing her outside stand Aarav in his black hoodie and Riya in her olive jacket over a white t-shirt, listening. Only one man in the picture",
+     "image_prompt": "Dusk in the desert. Exactly one very old woman, Dadi Kesar, in a white odhni with thick silver bangles, stands in the door of a mud hut, her arm stretched out, and points far away to the side. No sign and no letters anywhere",
      "camera": "pan-right",
      "refs": [
-      "kesar",
-      "aarav",
-      "riya"
+      "kesar"
      ],
      "fx": [
       "dust"
@@ -2118,7 +2104,7 @@
     },
     {
      "narration": "दीवार पर वही टूटी पायल टँगी थी। रिया ने उसे उतारा। उस पर बारीक अक्षरों में खुदा था — 'रुक्मणी, मोहन की'।",
-     "image_prompt": "Close-up of a young woman's two hands holding one old tarnished silver anklet, a wide curved chain with tiny bells, broken open at the clasp, faint worn scratches on its inner side, morning sunlight on the metal, a mud wall with an empty nail behind. It is an anklet for the foot, not a ring. No readable letters",
+     "image_prompt": "Morning sunlight. Close-up of two open hands of a woman, in them lies exactly one old tarnished silver ankle chain with many tiny round bells, long and broken open. No sign and no letters anywhere",
      "camera": "zoom-in",
      "fx": [
       "dust",
@@ -2129,25 +2115,27 @@
     },
     {
      "narration": "दादी लौटी तो रिया ने पायल आगे कर दी। दादी ने दीवार की उस फटी फ़ोटो की ओर देखा। 'वो मोहन है। और मोहन की बहन मेरी परदादी थी।'",
-     "image_prompt": "Dadi Kesar in the doorway of her hut with sunlight behind her, looking at the anklet in Riya's hand, tears in her cloudy eye",
+     "image_prompt": "Morning, sunlight from behind. Close-up of exactly one very old woman, Dadi Kesar, in a white odhni, looks down, sad, with wet eyes. No sign and no letters anywhere",
      "camera": "zoom-in",
      "refs": [
-      "kesar",
-      "riya"
+      "kesar"
      ],
      "fx": [
       "glow"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "Dadi Kesar in the doorway of her hut with sunlight behind her, looking at the anklet in Riya's hand, tears in her cloudy eye"
     },
     {
      "narration": "'उस रात वो फेरों में गवाह थी। उसी को ये पायल बावड़ी की सीढ़ी पर मिली थी। तब से हमारा परिवार उस बावड़ी का पहरा देता आया है।'",
-     "image_prompt": "1897 sepia, a young village woman crying at dawn on the stepwell steps, picking up a broken silver anklet from the wet stone",
+     "image_prompt": "Rajasthan in 1897, grey dawn at an old stone stepwell. Exactly one young village woman in a faded blue odhni kneels on the wet steps, seen from behind, her head bowed over something in her hands. No sign and no letters anywhere",
      "camera": "zoom-in",
      "fx": [
       "fog"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "image_prompt_first": "1897 sepia, a young village woman crying at dawn on the stepwell steps, picking up a broken silver anklet from the wet stone",
+     "refs": []
     },
     {
      "narration": "'सब सोचते हैं वो बदला चाहती है। पर मैंने उसे बचपन से रोते सुना है। वो मोहन को पुकारती है। हर अमावस।'",
@@ -2746,11 +2734,13 @@
    "scenes": [
     {
      "narration": "अमावस का दिन। सूरज जैसे जल्दी डूबना चाहता था। गाँव में कोई चूल्हा नहीं जला, कोई बच्चा बाहर नहीं निकला।",
-     "image_prompt": "A silent desert village under a dark heavy sky in the afternoon, empty lanes, no smoke from any chimney, dust swirling",
+     "image_prompt": "A silent desert village under a dark grey cloudy sky. One empty sandy lane between mud houses, all doors are closed. No people. No sign and no letters anywhere",
      "camera": "pan-right",
      "fx": [
       "dust"
-     ]
+     ],
+     "image_prompt_first": "A silent desert village under a dark heavy sky in the afternoon, empty lanes, no smoke from any chimney, dust swirling",
+     "refs": []
     },
     {
      "narration": "केसर दादी एक पुराना संदूक़ लेकर आई। उसमें एक लाल जोड़ा था। 'ये मेरी परदादी ने सँभाला था, रुक्मणी के फेरों के लिए।' फिर उसने रिया की कलाई पर एक नई काली डोरी बाँधी। 'आज रात इसकी ज़रूरत पड़ेगी।'",
