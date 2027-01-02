@@ -317,17 +317,17 @@
      "fx": [
       "fog"
      ],
-     "qc_ok": true
+     "image_prompt_first": "a line of villagers with lanterns searching a foggy mountain village, the teacher running the other way up toward the forest cave"
     },
     {
      "narration": "गुफा के मुहाने पर, एक बड़े पत्थर के पास, मुन्नी सो रही थी। सुरक्षित। और उसके ऊपर एक पुराना ऊनी शॉल था, ओस से भीगा हुआ।",
-     "image_prompt": "the little girl asleep beside a large rock at a cave mouth, covered with an old woollen shawl wet with dew, gentle moonlight, peaceful",
+     "image_prompt": "the little girl asleep beside a large rock at a cave mouth, covered with an old woollen shawl wet with dew, soft blue night light, no moon, peaceful",
      "camera": "push-in",
      "refs": [
       "munni"
      ],
      "mood": "pyaar",
-     "qc_ok": true
+     "image_prompt_first": "the little girl asleep beside a large rock at a cave mouth, covered with an old woollen shawl wet with dew, gentle moonlight, peaceful"
     },
     {
      "narration": "गौरी ने उसे गोद में उठाया तो मुन्नी ने आँखें खोलीं। 'दीदी, कोई मुझे गुफा के अंदर ले जा रहा था। जंगल वाली अम्मा ने मुझे बचा लिया।'",
@@ -349,7 +349,7 @@
       "gauri"
      ],
      "mood": "dukh",
-     "qc_ok": true
+     "image_prompt_first": "close-up of trembling hands holding an old woollen shawl with a faded embroidered name, a tear falling on it"
     },
     {
      "narration": "पर सुबह प्रधान के आदमी आए और मुन्नी को ले गए। 'बच्ची को हमारे घर रखेंगे, सुरक्षित।' जाते हुए मुन्नी ने पीछे मुड़कर गौरी को देखा। उसकी आँखों में डर था।",
@@ -408,7 +408,8 @@
       "gauri",
       "gajendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the teacher pushing through a crowd with torches, shouting at the village head, his cruel smile in firelight"
     },
     {
      "narration": "'उसने छोटू को बचाने की कोशिश की थी। तो हमने उसे भी गुफा में बंद कर दिया। तब से वो जंगल में भटकती है, और गाँव वालों को डराती है। डायन।'",
@@ -418,7 +419,8 @@
       "gajendra"
      ],
      "who": "gajendra",
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "the village head confessing coldly by torchlight, a flashback image of a woman in blue being pushed into a dark cave"
     },
     {
      "narration": "गौरी की आँखें जल उठीं। उसकी माँ डायन नहीं थी। वो बीस साल से इस आदमी से बच्चों को बचा रही थी।",
@@ -501,8 +503,7 @@
      ],
      "who": "chhotu",
      "mood": "dukh",
-     "image_prompt_first": "a glowing small boy ghost sitting beside his weeping elder sister outside a cave, her hand passing through his light, first light of dawn over mountains",
-     "qc_ok": true
+     "image_prompt_first": "a glowing small boy ghost sitting beside his weeping elder sister outside a cave, her hand passing through his light, first light of dawn over mountains"
     },
     {
      "narration": "माँ उसके सामने थी, पहली बार बिना डर के। 'उस रात मैं तुझे बस दिखाना चाहती थी कि बच्चे कहाँ हैं। तूने मेरा नाम साफ़ कर दिया, मेरी गौरी। अब हम सब आज़ाद हैं।' और सारी रोशनियाँ आसमान की ओर उठ गईं।",
@@ -1076,7 +1077,8 @@
      "refs": [
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a little girl sitting on a wooden porch at dusk staring at a distant mine, villagers whispering"
     },
     {
      "narration": "पर मुन्नी के अंदर, बहुत गहरे, एक अँधेरे में, असली मुन्नी अब भी थी। सिकुड़ी हुई, डरी हुई। पर उसकी मुट्ठी में रोशनी का एक धागा था। दीदी की लोरी।",
@@ -1096,7 +1098,8 @@
       "chhotu",
       "munni"
      ],
-     "mood": "pyaar"
+     "mood": "pyaar",
+     "image_prompt_first": "a glowing boy spirit at a village window at night, a little girl inside"
     },
     {
      "narration": "मुन्नी ने सिर पकड़ लिया। उसके मुँह से दो आवाज़ें निकलीं। एक बूढ़े आदमी की, भारी। एक छोटी बच्ची की, रोती हुई। खिड़की के शीशे पर पाला जमने लगा।",
@@ -1115,7 +1118,8 @@
       "munni",
       "chhotu"
      ],
-     "mood": "khushi"
+     "mood": "khushi",
+     "image_prompt_first": "a little girl opening clear brown eyes, determined, the glowing boy beside her"
     },
     {
      "narration": "वो चुपके से घर से निकली। एक हाथ में लालटेन। गले में वो पुराना शॉल, जिस पर किनारे पर कढ़ा था, शारदा। धुंध में उसके छोटे क़दम गुम होते गए।",
@@ -1210,12 +1214,13 @@
     },
     {
      "narration": "उसी रात गाँव की खिड़कियों से लोगों ने देखा। मास्टरनी लालटेन लिए जंगल की तरफ़ जा रही थी। और उसके पीछे, एक लंबी, चुप कतार में, गाँव के सारे बच्चे।",
-     "image_prompt": "a woman with a lantern walking into a misty forest at night followed by a silent line of village children",
+     "image_prompt": "A pitch-dark night with a black starry sky, thick mist, a path through a dark deodar forest. The only light is the warm lantern. Gauri in her maroon kurta and grey shawl walks in front, holding up the lit lantern, her face calm and empty. Close behind her back follows a long silent line of little village children, boys and girls, in woollen sweaters, one behind the other, their faces pale and sleepy, arms hanging down, the line goes back into the dark. No sign and no letters anywhere",
      "camera": "drone-in",
      "refs": [
       "gauri"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a woman with a lantern walking into a misty forest at night followed by a silent line of village children"
     }
    ]
   },
@@ -1229,7 +1234,8 @@
      "image_prompt": "village mothers screaming in a torch-lit square, men grabbing axes and sticks",
      "camera": "push-in",
      "refs": [],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "village mothers screaming in a torch-lit square, men grabbing axes and sticks"
     },
     {
      "narration": "पर जंगल में, गौरी के अंदर, एक लड़ाई चल रही थी। मसान बच्चों को खदान की तरफ़ खींच रहा था। और गौरी, अपनी आख़िरी ताक़त से, हर क़दम पर, उन्हें दूसरी तरफ़ मोड़ रही थी। पहाड़ी के पुराने देवी मंदिर की तरफ़।",
@@ -1276,7 +1282,8 @@
      "refs": [
       "devendra"
      ],
-     "mood": "gussa"
+     "mood": "gussa",
+     "image_prompt_first": "a mob with torches and axes surrounding a hill temple at dawn, the slick man leading"
     },
     {
      "narration": "देवेंद्र चिल्लाया, 'देख लो! ये बच्चों को मंदिर में बलि देने लाई है! बीस साल पहले इसकी माँ के साथ जो हुआ था, आज वही होगा!' भीड़ ने कुल्हाड़ियाँ उठा लीं।",
