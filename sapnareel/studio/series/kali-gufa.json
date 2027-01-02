@@ -343,7 +343,7 @@
     },
     {
      "narration": "गौरी ने शॉल को छुआ। किनारे पर टूटे धागों से एक नाम कढ़ा था, शारदा। माँ ये शॉल हर सर्दी ओढ़ती थीं।",
-     "image_prompt": "close-up of trembling hands holding an old woollen shawl with a faded embroidered name, a tear falling on it",
+     "image_prompt": "Night, blue mist, no moon, a stone village at the edge of a deodar forest. Gauri in her maroon kurta and grey shawl stands facing us, close, a hard sad look on her face, and holds up an old grey-green woollen shawl in both fists. On the old shawl one Hindi name is embroidered in worn dark red thread. A tear runs down the wool. Handwritten in Hindi: \"शारदा\"",
      "camera": "push-in",
      "refs": [
       "gauri"
@@ -1151,12 +1151,13 @@
    "scenes": [
     {
      "narration": "मुन्नी भागी। देवदार के विशाल पेड़ों के बीच, पत्थरों पर, झाड़ियों में। पीछे टॉर्चें, गालियाँ। पर उसे एक पुराना रास्ता याद था। हरि काका ने एक बार दिखाया था। बकरियों वाला रास्ता।",
-     "image_prompt": "a little girl running between giant deodar trees at night, torches chasing behind",
+     "image_prompt": "A pitch-dark night, black starry sky, thick mist, giant deodar trunks on both sides. Little Munni in her oversized green sweater runs straight towards us down a stony forest path, frightened, out of breath. Far behind her between the trees small burning torches in the hands of men who chase her. No sign and no letters anywhere",
      "camera": "pan-left",
      "refs": [
       "munni"
      ],
-     "mood": "dar"
+     "mood": "dar",
+     "image_prompt_first": "a little girl running between giant deodar trees at night, torches chasing behind"
     },
     {
      "narration": "रास्ता सीधा खदान के पिछले हिस्से में निकला। अँधेरी सुरंग। और उसके अंत में, लकड़ी की कोठरी। दरारों से झाँकती दो थकी आँखें। 'मुन्नी?'",
