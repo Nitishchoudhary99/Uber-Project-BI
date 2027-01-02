@@ -1,1 +1,150 @@
-{}
+{
+ "upar-wala-kamra": {
+  "8.7": {
+   "prompt": "Grey daylight. Close-up of the front corner of exactly one old blue truck after a crash: above the front wheel the blue steel is pushed inwards and crumpled, one big old dent with sharp folds, shiny new blue paint over it, some rust. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "11.4": {
+   "prompt": "Night in an attic room, warm candle light. On an old wooden swing lies exactly one small yellow knitted cardigan for a child. Behind it a small window with snow. No people. No sign and no letters anywhere",
+   "refs": []
+  }
+ },
+ "raat-gyarah-baje": {
+  "3.4": {
+   "prompt": "Night, heavy rain, a steep wet hill road between dark trees. Straight ahead exactly one big truck comes towards us, its two blinding white headlights shine on the wet road. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "4.1": {
+   "prompt": "Night in a hospital room, one soft lamp. In front on a small table stands exactly one glass of tea, untouched. Behind it, soft, exactly one nurse in a pale uniform stands at the dark window, seen from behind. No sign and no letters anywhere",
+   "refs": []
+  },
+  "4.3": {
+   "prompt": "Night in a dark hospital room. Bright cold light falls through the open plain door. In the doorway exactly one nurse in a pale uniform with long black hair leaves the room, seen from behind. No sign and no letters anywhere",
+   "refs": []
+  },
+  "4.4": {
+   "prompt": "Soft morning light. Close-up on a white blanket: the wrinkled hand of an old woman with one thin gold bangle holds the hand of a young man tightly. No faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "8.6": {
+   "prompt": "Night in a dark empty room, low to the floor. In front exactly one mobile phone lies on the floor, its empty screen shines blue. Behind it a broken wooden door stands wide open and cold light falls in. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "9.7": {
+   "prompt": "Night in a bare prison cell, one beam of light. On the prison bed a thin grey pillow, and half under it exactly one tiny piece of plain white paper, folded into a small tight square. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "10.1": {
+   "prompt": "Portrait against a dark grey wall, bright hard light. Exactly one man, Rajeev Rai, with silver hair, gold-rimmed glasses and a black bandhgala, looks straight at us, proud and cold. No sign and no letters anywhere",
+   "refs": [
+    "rai"
+   ]
+  },
+  "12.7": {
+   "prompt": "Night in an elegant room. Close-up of exactly one woman, Meera, with long straight black hair, red lipstick and a mustard yellow dupatta around her neck. She looks straight at us with cold eyes and closed lips. No sign and no letters anywhere",
+   "refs": [
+    "meera"
+   ]
+  },
+  "13.1": {
+   "prompt": "Midnight at the open door of a flat, warm light. Exactly two people embrace. A young man with wavy black hair in a denim jacket is seen from behind; the two hands of a woman with mustard yellow sleeves lie on his back, her face is hidden behind his shoulder. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.2": {
+   "prompt": "Night, warm lamp. Close-up of a wooden kitchen table: exactly one cup of milk tea. The hand of a woman with a mustard yellow sleeve holds a steel spoon full of white sugar above it, sugar falls into the tea. No faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.3": {
+   "prompt": "Night at a rain-wet window, one soft lamp. Close-up of exactly one man, Ishaan, his eyes closed, a gentle hopeful face, his head leaning against the window. No sign and no letters anywhere",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "13.4": {
+   "prompt": "Night in a bedroom, one soft lamp. Exactly one woman lies in bed under a white blanket, turned away from us, seen from behind: only her long straight black hair on the pillow and one mustard yellow sleeve are seen. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.5": {
+   "prompt": "Three o'clock at night, moonlight. Through a half open glass door we look onto a dark balcony: exactly one woman with long straight black hair in a mustard yellow kurta stands there, seen from behind, a phone at her ear. No sign and no letters anywhere",
+   "refs": []
+  },
+  "13.6": {
+   "prompt": "Night, cold moonlight. Close-up from above of exactly one man, Ishaan, lying on his back on a white pillow, wide awake, both eyes wide open, looking straight at us, tense. No sign and no letters anywhere",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "14.1": {
+   "prompt": "Bright morning in a small kitchen, sunlight. A table with two plates of parathas and two cups of tea. Behind the table sits exactly one man, Ishaan, in his denim jacket, and smiles at us, his eyes watchful. No sign and no letters anywhere",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "14.2": {
+   "prompt": "Bright morning in a small home kitchen. Exactly one old woman, Sudha, in her cream cotton saree, holds a small steel bowl of white sugar in both hands and looks up at us, serious and alarmed. No sign and no letters anywhere",
+   "refs": [
+    "maa"
+   ]
+  },
+  "14.7": {
+   "prompt": "Evening in a living room, one warm lamp. Exactly one man, Ishaan, in his denim jacket, sits at an empty wooden table, a black pen in his raised hand, and looks straight at us, calm and serious. No sign and no letters anywhere",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "15.2": {
+   "prompt": "Night in a dark elegant office high above the city, city lights behind a glass wall. Close to the dark floor: the shards of one broken whisky glass in a small puddle. Behind them exactly one pair of black women's boots. No faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "16.6": {
+   "prompt": "Dusk over a wide calm river. Exactly one long old stone bridge with many round arches, warm lamps on it, small figures of people walk across. No sign and no letters anywhere",
+   "refs": []
+  },
+  "17.1": {
+   "prompt": "Night in a dim corridor, one warm lamp. Close-up of exactly one man, Ishaan, in his denim jacket, a phone at his ear, his eyes closed, deeply relieved. No sign and no letters anywhere",
+   "refs": [
+    "ishaan"
+   ]
+  },
+  "17.4": {
+   "prompt": "Night in a small dark room, red light. Exactly one old woman, Sudha, in her cream cotton saree, sits on a chair, a strip of grey tape over her mouth, her eyes full of fear. No sign and no letters anywhere",
+   "refs": [
+    "maa"
+   ]
+  },
+  "17.6": {
+   "prompt": "A dark radio studio. In front exactly one big silver microphone. Behind it on the dark wall exactly one bare round red lamp has just lit up and paints the whole room red. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "18.1": {
+   "prompt": "Night, a festival, strings of golden lights and a full moon. In front exactly one big grey loudspeaker on a post. Below it, soft, many people seen from behind, all looking up at it. No sign and no letters anywhere",
+   "refs": []
+  },
+  "18.7": {
+   "prompt": "Night, torchlight in the dark. Close-up of exactly one grey metal box with red, blue and green wires and one small glowing red light. Two muddy hands hold small pliers above the wires. No faces. No sign and no letters anywhere",
+   "refs": []
+  },
+  "19.3": {
+   "prompt": "Night under an old stone bridge, dark water. Exactly one woman with long wavy black hair in a mustard yellow kurta sits alone on the muddy bank, seen from behind, her knees drawn up. High above her strings of golden lights and a full moon. No sign and no letters anywhere",
+   "refs": []
+  },
+  "19.5": {
+   "prompt": "Night in a dark room, blue and red light falls through a window. In the middle stands exactly one empty wooden chair, on the floor in front of it a crumpled strip of grey tape. No people. No sign and no letters anywhere",
+   "refs": []
+  },
+  "20.1": {
+   "prompt": "Night, pouring rain. High up on the open steel platform of a tall radio tower, tiny city lights far below, one red lamp. Exactly two people seen from far away: a man in black at the railing holds the wrist of an old woman in a cream saree. No sign and no letters anywhere",
+   "refs": []
+  },
+  "20.2": {
+   "prompt": "Night, pouring rain, high above tiny city lights. Exactly one man, Rajeev Rai, with wet silver hair, gold-rimmed glasses and a black bandhgala, stands at a steel railing, both arms spread wide, and shouts at us in despair. No sign and no letters anywhere",
+   "refs": [
+    "rai"
+   ]
+  },
+  "20.5": {
+   "prompt": "Bright sunny morning at the open front door of an old Indian house with flower pots. Exactly two women embrace tightly. One with long wavy black hair in a mustard yellow kurta is seen from behind; the maroon sleeves and hands of the other lie on her back, her face is hidden. No sign and no letters anywhere",
+   "refs": []
+  }
+ }
+}

@@ -659,7 +659,8 @@
      "camera": "pan-left",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps"
+     "image_prompt_first": "a car speeding away from an ashram at night, a flash of a red saree in the window, an old man fallen on the steps",
+     "qc_ok": true
     }
    ]
   },
@@ -1312,7 +1313,8 @@
      "camera": "drone-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window"
+     "image_prompt_first": "a crumbling old palace in Jodhpur at dusk, a woman in a faded red saree at a broken window",
+     "qc_ok": true
     },
     {
      "narration": "उसने पुराना फ़ोन घुमाया। 'विक्रम की वसीयत में एक शर्त है। अगर अनन्या माँ बनने से पहले मर गई, तो सब कुछ ट्रस्ट को जाएगा। और ट्रस्टी, मैं हूँ।'",
@@ -1320,7 +1322,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a cruel woman on an old landline phone in a candle-lit ruined palace room"
+     "image_prompt_first": "a cruel woman on an old landline phone in a candle-lit ruined palace room",
+     "qc_ok": true
     },
     {
      "narration": "उधर उदयपुर में अनन्या रिपोर्ट हाथ में लिए खड़ी थी। आँखों से आँसू, होंठों पर हँसी। 'राघव, तुम पापा बनने वाले हो।' राघव ने उसे गोद में उठा लिया।",
@@ -1496,14 +1499,16 @@
      "camera": "push-in",
      "refs": [],
      "mood": "gussa",
-     "image_prompt_first": "a woman on a throne holding out papers and a pen, torchlight flickering on her face"
+     "image_prompt_first": "a woman on a throne holding out papers and a pen, torchlight flickering on her face",
+     "qc_ok": true
     },
     {
      "narration": "राघव आगे बढ़ा। पर अनन्या ने उसे रोक दिया। वो सिंहासन के सामने गई, और कामिनी की आँखों में देखा। 'आपको सच में पैसा चाहिए? या कोई माफ़ी माँगे?'",
      "image_prompt": "Night in a ruined palace hall with burning torches on the stone walls. Exactly two women in sarees stand face to face in front of an old stone throne, seen from the side, both only dark silhouettes against the torch light. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
-     "image_prompt_first": "a pregnant young woman stepping forward to face a cruel woman on a throne, unafraid"
+     "image_prompt_first": "a pregnant young woman stepping forward to face a cruel woman on a throne, unafraid",
+     "qc_ok": true
     },
     {
      "narration": "कामिनी हँसी। पर अनन्या ने एक पुरानी तस्वीर निकाली। एक छोटी बच्ची, कामिनी की गोद में। 'ये आपकी बेटी है ना? मीनू? जो पाँच साल की उम्र में चली गई?'",
@@ -1522,7 +1527,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dukh",
-     "image_prompt_first": "a cruel woman breaking into tears on a throne, clutching her chest, torchlight"
+     "image_prompt_first": "a cruel woman breaking into tears on a throne, clutching her chest, torchlight",
+     "qc_ok": true
     },
     {
      "narration": "तभी खंभों के पीछे से एक आवाज़ आई। 'ये झूठ है, माँ।' और मशाल की रोशनी में, एक आदमी आगे आया। समर। ज़िंदा।",
@@ -1530,7 +1536,8 @@
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
-     "image_prompt_first": "a man stepping out of darkness behind pillars in a torch-lit hall, everyone turning in shock"
+     "image_prompt_first": "a man stepping out of darkness behind pillars in a torch-lit hall, everyone turning in shock",
+     "qc_ok": true
     }
    ]
   },

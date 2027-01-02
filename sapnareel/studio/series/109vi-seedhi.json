@@ -433,7 +433,8 @@
      ],
      "motion": "Water drips; the footprints glisten as the light moves along them",
      "image_prompt_first": "A long dark corridor of an old rest house, small wet bare footprints on the stone floor leading to a closed door, phone light, shining puddles",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "उसने आरव को जगाया। दोनों ने कबीर का दरवाज़ा खटखटाया। कोई जवाब नहीं। दरवाज़ा अंदर से बंद था।",
@@ -490,7 +491,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "They run across the sand, kicking up dust"
+     "motion": "They run across the sand, kicking up dust",
+     "qc_ok": true
     },
     {
      "narration": "बावड़ी की सीढ़ियों पर गीले निशान नीचे उतरते जा रहे थे। और एक सौ आठवीं सीढ़ी पर कबीर के हेडफ़ोन पड़े थे।",
@@ -498,7 +500,8 @@
      "camera": "zoom-in",
      "fx": [
       "fog"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "हेडफ़ोन से अब भी आवाज़ आ रही थी। वही गीत... और उसके बीच कबीर की धीमी आवाज़, 'आरव... ये मुझे नीचे ले जा रही है...'",
@@ -510,7 +513,8 @@
      "fx": [
       "flicker"
      ],
-     "who": "kabir"
+     "who": "kabir",
+     "qc_ok": true
     },
     {
      "narration": "पानी में हलचल हुई। धीरे-धीरे, सतह पर एक लाल चुनरी तैरती हुई ऊपर आई, जैसे किसी ने नीचे से भेजी हो।",
@@ -521,7 +525,8 @@
      ],
      "motion": "The red veil rises slowly and spreads out on the water surface",
      "image_prompt_first": "A red bridal veil with gold embroidery floating up to the surface of black water in the stepwell, ripples, moonlight",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "आरव पानी में कूदने ही वाला था कि मशालों की रोशनी पड़ी। गाँव के आदमी आ गए थे। उन्होंने उसे पीछे खींच लिया।",
@@ -542,7 +547,8 @@
      "fx": [
       "embers"
      ],
-     "who": "sarpanch"
+     "who": "sarpanch",
+     "qc_ok": true
     },
     {
      "narration": "रिया रो रही थी। आरव ग़ुस्से में चिल्लाया, 'आख़िर वो है कौन? चाहती क्या है?' भीड़ में सन्नाटा छा गया।",
@@ -556,7 +562,8 @@
       "embers"
      ],
      "who": "aarav",
-     "image_prompt_first": "Riya crying, Aarav shouting angrily at a silent crowd of villagers holding torches at the stepwell rim at night"
+     "image_prompt_first": "Riya crying, Aarav shouting angrily at a silent crowd of villagers holding torches at the stepwell rim at night",
+     "qc_ok": true
     },
     {
      "narration": "भीड़ को चीरती हुई केसर दादी आगे आई। 'वो तेरे लिए आई है, आरव। उस लड़के को तो उसने बस चारा बनाया है।'",
@@ -587,7 +594,8 @@
       "flicker"
      ],
      "image_prompt_first": "Interior of a tiny mud hut at night, a single oil lamp, old faded photographs on the walls, dried lemon and chilli charms, a broken silver anklet hanging on a black thread",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "दादी बोली, 'अठारह सौ सत्तानवे। कालीसर का ठाकुर था जसवंत सिंह। और गाँव में एक लड़की थी, रुक्मणी। इतनी सुंदर कि चाँद भी उससे जलता था।'",
@@ -625,7 +633,8 @@
      ],
      "who": "kesar",
      "image_prompt_first": "Close-up of old wrinkled hands with silver bangles tying a black thread around a young man's wrist, oil lamp light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "रिया की नज़र दीवार पर टँगी एक फटी हुई, पीली पड़ चुकी फ़ोटो पर पड़ी। उसमें बावड़ी के पास एक जवान लड़का खड़ा था, सिर पर केसरिया साफ़ा। दादी ने फ़ौरन नज़र फेर ली।",
@@ -637,7 +646,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "An old torn sepia photograph pinned to a mud wall showing Mohan standing beside a stepwell, a woman's hand reaching towards it"
+     "image_prompt_first": "An old torn sepia photograph pinned to a mud wall showing Mohan standing beside a stepwell, a woman's hand reaching towards it",
+     "qc_ok": true
     },
     {
      "narration": "उस रात आरव को सपना आया। वो बावड़ी के किनारे खड़ा था, हाथ में तलवार, सिर पर जड़ाऊ पगड़ी। और नीचे पानी में कोई चीख़ रहा था।",
@@ -649,7 +659,8 @@
      "fx": [
       "fog",
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "पानी से एक हाथ निकला। मेंहदी वाला, चूड़ियों से भरा। उसने आरव का पैर पकड़ा और नीचे खींच लिया।",
@@ -672,7 +683,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Aarav sitting up in bed in terror in a dark room, sweating, his open hands full of wet sand falling between his fingers, moonlight"
+     "image_prompt_first": "Aarav sitting up in bed in terror in a dark room, sweating, his open hands full of wet sand falling between his fingers, moonlight",
+     "qc_ok": true
     }
    ]
   },
@@ -691,7 +703,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Aarav wiping an old cracked mirror in a rustic bathroom, morning light, steam"
+     "image_prompt_first": "Aarav wiping an old cracked mirror in a rustic bathroom, morning light, steam",
+     "qc_ok": true
     },
     {
      "narration": "घनी, ऊपर मुड़ी मूँछें। सिर पर जड़ाऊ साफ़ा। आँखों में बेरहम ठंडक। उसने पलक झपकाई, और आईने में फिर से वो ख़ुद था।",
@@ -703,7 +716,8 @@
      "fx": [
       "flicker"
      ],
-     "motion": "The reflection stares without blinking, then flickers"
+     "motion": "The reflection stares without blinking, then flickers",
+     "qc_ok": true
     },
     {
      "narration": "उधर रिया को धर्मशाला की छत पर कबीर का कैमरा मिला। पानी से भीगा हुआ, पर चालू। आख़िरी रिकॉर्डिंग रात तीन बजकर नौ मिनट की थी।",
@@ -714,7 +728,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वीडियो में कबीर बावड़ी की सीढ़ियाँ उतर रहा था, धीरे-धीरे, जैसे नींद में हो। और उसके कंधे पर एक हाथ था — मेंहदी वाला हाथ।",
@@ -751,7 +766,8 @@
      ],
      "fx": [
       "glow"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "वीडियो के आख़िरी सेकंड में कबीर धीरे से पलटा, और सीधा कैमरे में देखने लगा।",
@@ -763,7 +779,8 @@
      "fx": [
       "fog"
      ],
-     "image_prompt_first": "Grainy night-vision footage, Kabir on the stepwell stairs turning towards the camera, his face in shadow"
+     "image_prompt_first": "Grainy night-vision footage, Kabir on the stepwell stairs turning towards the camera, his face in shadow",
+     "qc_ok": true
     },
     {
      "narration": "आरव के हाथ से कैमरा गिरते-गिरते बचा। कबीर की आँखों में पुतलियाँ ही नहीं थीं। और उसके चेहरे पर जो मुस्कान थी, वो कबीर की नहीं थी।",
@@ -795,7 +812,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Harsh midday sun inside the stepwell, Aarav and Riya descending geometric stone stairs, strong shadows, heat haze"
+     "image_prompt_first": "Harsh midday sun inside the stepwell, Aarav and Riya descending geometric stone stairs, strong shadows, heat haze",
+     "qc_ok": true
     },
     {
      "narration": "नीचे का पानी हरा और गाढ़ा था, काई की गंध से भरा। उसमें झाँकने पर अपना चेहरा भी साफ़ नहीं दिखता था।",
@@ -803,7 +821,8 @@
      "camera": "zoom-in",
      "refs": [
       "aarav"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव ने रस्सी से एक वॉटरप्रूफ़ कैमरा बाँधा और पानी में उतार दिया। रस्सी नीचे जाती रही। दस फ़ुट। बीस। तीस।",
@@ -816,7 +835,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "The rope slides down into the water, bubbles rising"
+     "motion": "The rope slides down into the water, bubbles rising",
+     "qc_ok": true
     },
     {
      "narration": "फ़ोन पर लाइव तस्वीर आ रही थी। हरा अँधेरा, तैरती काई... और फिर, पत्थर की सीढ़ियाँ। पानी के नीचे भी सीढ़ियाँ थीं, जो और नीचे जा रही थीं।",
@@ -827,7 +847,8 @@
       "fog"
      ],
      "image_prompt_first": "Underwater view in murky green water, ancient carved stone steps going further down into darkness, floating particles, a weak beam of light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "एक सीढ़ी पर कुछ खुदा हुआ था। रिया ने ज़ूम किया। पुरानी लिखावट में, पत्थर पर — एक सौ नौ।",
@@ -837,7 +858,8 @@
       "dust"
      ],
      "image_prompt_first": "Underwater close-up of an ancient carved stone step with an old engraved inscription, algae around it, murky green light",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "उसके नीचे एक पत्थर का दरवाज़ा था, चूने से बंद। और उस पर हाथों के निशान थे। छोटे, नाज़ुक हाथ। सैकड़ों बार। जैसे किसी ने तीन दिन तक वो दरवाज़ा पीटा हो।",
@@ -848,7 +870,8 @@
      ],
      "motion": "Particles drift slowly past the handprints in the murky water",
      "image_prompt_first": "Underwater view of a sealed ancient stone door with many small handprints pressed into the plaster, eerie green murk",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "अचानक रस्सी ज़ोर से खिंची। आरव लगभग गिर पड़ा। कोई नीचे से कैमरा खींच रहा था।",
@@ -862,7 +885,8 @@
       "dust"
      ],
      "motion": "The rope jerks violently and they are pulled forward",
-     "image_prompt_first": "Aarav struggling to hold a taut yellow rope at the water's edge, being pulled forward, Riya grabbing his waist, splashing"
+     "image_prompt_first": "Aarav struggling to hold a taut yellow rope at the water's edge, being pulled forward, Riya grabbing his waist, splashing",
+     "qc_ok": true
     },
     {
      "narration": "फ़ोन की स्क्रीन पर एक चेहरा लेंस से चिपक गया था। सफ़ेद, फूला हुआ, बालों से ढका। फिर स्क्रीन काली हो गई।",
@@ -913,7 +937,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "A massive old wooden haveli door with iron studs and a big rusty lock smeared with red vermilion, Aarav raising a stone to smash it"
+     "image_prompt_first": "A massive old wooden haveli door with iron studs and a big rusty lock smeared with red vermilion, Aarav raising a stone to smash it",
+     "qc_ok": true
     },
     {
      "narration": "अंदर सवा सौ साल की धूल थी। टूटे झूमर, फटे परदे, और दीवारों पर उल्टे लटके चमगादड़। हवा में किसी पुराने इत्र की महक थी।",
@@ -1225,7 +1250,8 @@
      ],
      "motion": "Flames rise and sway, embers float into the night sky",
      "who": "bapu",
-     "image_prompt_first": "1897 sepia, a wheat field burning at night, villagers throwing water, flames and smoke, a farmer on his knees"
+     "image_prompt_first": "1897 sepia, a wheat field burning at night, villagers throwing water, flames and smoke, a farmer on his knees",
+     "qc_ok": true
     },
     {
      "narration": "ठाकुर ने गाँव का लगान दुगना कर दिया। जो सिर उठाता, उसे कोड़े पड़ते। पूरा कालीसर डर के साये में जीने लगा।",
@@ -1237,7 +1263,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "1897 sepia, Thakur Jaswant Singh on a raised stone platform watching his guards punish a villager in a dusty square, a frightened crowd"
+     "image_prompt_first": "1897 sepia, Thakur Jaswant Singh on a raised stone platform watching his guards punish a villager in a dusty square, a frightened crowd",
+     "qc_ok": true
     },
     {
      "narration": "रात को रुक्मणी चुपके से बावड़ी पहुँची। मोहन वहाँ उसका इंतज़ार कर रहा था। उसकी आँखों में आँसू थे, और ग़ुस्सा भी।",
@@ -1335,7 +1362,8 @@
       "glow"
      ],
      "motion": "They walk slowly around the fire, the flames rising",
-     "image_prompt_first": "1897, Rukmini and Mohan circling a small sacred fire with their clothes tied in a knot, an old priest chanting, a young woman watching happily"
+     "image_prompt_first": "1897, Rukmini and Mohan circling a small sacred fire with their clothes tied in a knot, an old priest chanting, a young woman watching happily",
+     "qc_ok": true
     },
     {
      "narration": "तभी ऊपर मशालें चमकीं। ठाकुर जसवंत अपने लठैतों के साथ आ पहुँचा। उसकी आवाज़ बावड़ी में गूँजी, 'रोक दो ये तमाशा!'",
@@ -1377,7 +1405,8 @@
       "fog"
      ],
      "motion": "Water churns violently, then slowly calms",
-     "image_prompt_first": "1897, night, Mohan being pushed into the dark stepwell water by men, splashing, torchlight on the water, Rukmini held back on the steps"
+     "image_prompt_first": "1897, night, Mohan being pushed into the dark stepwell water by men, splashing, torchlight on the water, Rukmini held back on the steps",
+     "qc_ok": true
     },
     {
      "narration": "रुक्मणी चीख़ती रही। पानी में बुलबुले उठते रहे... और फिर रुक गए। बावड़ी शांत हो गई, जैसे कुछ हुआ ही न हो।",
@@ -1449,7 +1478,8 @@
       "flicker"
      ],
      "motion": "She stares unblinking as the torchlight trembles over her face",
-     "image_prompt_first": "1897, Rukmini in her red bridal dress standing inside a narrow dark stone chamber, staring defiantly out, torchlight on her face"
+     "image_prompt_first": "1897, Rukmini in her red bridal dress standing inside a narrow dark stone chamber, staring defiantly out, torchlight on her face",
+     "qc_ok": true
     },
     {
      "narration": "आख़िरी पत्थर लगने से पहले वो बोली, 'तेरे ख़ून का हर बेटा इसी सीढ़ी पर उतरेगा, ठाकुर। जब तक मेरे फेरे पूरे नहीं होते।'",
@@ -1495,7 +1525,8 @@
       "flicker"
      ],
      "who": "aarav",
-     "image_prompt_first": "Present day, a dark haveli room, Riya closing the old diary, Aarav with tears in his eyes, a lantern between them"
+     "image_prompt_first": "Present day, a dark haveli room, Riya closing the old diary, Aarav with tears in his eyes, a lantern between them",
+     "qc_ok": true
     },
     {
      "narration": "तभी लालटेन अपने आप बुझ गई। और अँधेरी हवेली के किसी कोने से आवाज़ आई। छन्न... छन्न... छन्न।",
@@ -1527,7 +1558,8 @@
      "fx": [
       "flicker"
      ],
-     "image_prompt_first": "Aarav pulling hard at a heavy carved wooden door in a dark haveli, a phone torch in his other hand, Riya behind him"
+     "image_prompt_first": "Aarav pulling hard at a heavy carved wooden door in a dark haveli, a phone torch in his other hand, Riya behind him",
+     "qc_ok": true
     },
     {
      "narration": "कमरे के हर आईने पर भाप जम गई। और उस भाप पर, किसी अनदेखी उँगली ने लिखना शुरू किया — दूल्हा... दूल्हा... दूल्हा।",
@@ -1563,7 +1595,8 @@
      "fx": [
       "flicker"
      ],
-     "image_prompt_first": "Aarav alone in a dark flooded haveli room, spinning around in panic, a phone glowing under shallow water on the floor"
+     "image_prompt_first": "Aarav alone in a dark flooded haveli room, spinning around in panic, a phone glowing under shallow water on the floor",
+     "qc_ok": true
     },
     {
      "narration": "आरव रिया को पुकारता हुआ गलियारों में भागा। हर मोड़ पर एक नया दरवाज़ा, और हर दरवाज़े के पीछे और अँधेरा।",
@@ -1660,7 +1693,8 @@
       "fog"
      ],
      "motion": "Kabir's eyes slowly drift to look at the camera",
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "कबीर बिल्कुल ठीक लग रहा था। हँस रहा था, बातें कर रहा था। पर उससे काई और गीली मिट्टी की गंध आती थी।",
@@ -1673,7 +1707,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Kabir laughing at a roadside dhaba table, his skin pale and damp, green moss stains on his collar, Aarav and Riya staring at him uneasily"
+     "image_prompt_first": "Kabir laughing at a roadside dhaba table, his skin pale and damp, green moss stains on his collar, Aarav and Riya staring at him uneasily",
+     "qc_ok": true
     },
     {
      "narration": "रिया ने ग़ौर किया। कबीर पलक नहीं झपका रहा था। एक बार भी नहीं। पूरे दस मिनट।",
@@ -1681,7 +1716,8 @@
      "camera": "zoom-in",
      "refs": [
       "kabir"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "शाम को रिया कुएँ से पानी भर रही थी। कबीर चुपचाप उसके पीछे आकर खड़ा हो गया। रिया ने पानी में देखा।",
@@ -1693,7 +1729,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "पानी में कबीर की परछाईं नहीं थी। वहाँ एक दुल्हन खड़ी थी, लाल जोड़े में, चेहरा बालों से ढका।",
@@ -1705,7 +1742,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The reflection ripples and the bride slowly lifts her head"
+     "motion": "The reflection ripples and the bride slowly lifts her head",
+     "qc_ok": true
     },
     {
      "narration": "रिया पलटी। कबीर मुस्कुरा रहा था। और गुनगुना रहा था — 'बन्ना रे...' — एक औरत की आवाज़ में।",
@@ -1772,7 +1810,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Walls of an old room covered with the same short scrawl repeated hundreds of times in charcoal, morning light, Riya standing in shock"
+     "image_prompt_first": "Walls of an old room covered with the same short scrawl repeated hundreds of times in charcoal, morning light, Riya standing in shock",
+     "qc_ok": true
     },
     {
      "narration": "केसर दादी ने कबीर को देखा और पीछे हट गई। 'ये लड़का अब सिर्फ़ एक बर्तन है। वो इसके अंदर बैठी है, और इसके ज़रिए तुम तक पहुँच रही है।'",
@@ -1806,7 +1845,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The red cloth winds around the wrist and the black thread snaps"
+     "motion": "The red cloth winds around the wrist and the black thread snaps",
+     "qc_ok": true
     },
     {
      "narration": "काली डोरी टूट गई। और कबीर ने गाँठ कसते हुए फुसफुसाया, 'गठबंधन हो गया, ठाकुर।'",
@@ -1819,7 +1859,8 @@
      "fx": [
       "flicker"
      ],
-     "who": "rukmini"
+     "who": "rukmini",
+     "qc_ok": true
     }
    ]
   },
@@ -1838,7 +1879,8 @@
      "fx": [
       "dust"
      ],
-     "image_prompt_first": "Aarav desperately trying to cut a red cloth knot on his wrist with scissors, the scissors breaking, morning light, Riya watching"
+     "image_prompt_first": "Aarav desperately trying to cut a red cloth knot on his wrist with scissors, the scissors breaking, morning light, Riya watching",
+     "qc_ok": true
     },
     {
      "narration": "हर घंटे चुनरी थोड़ी और कसती जा रही थी। उसकी कलाई नीली पड़ने लगी थी, और उँगलियाँ ठंडी।",
@@ -1929,7 +1971,8 @@
       "flicker"
      ],
      "who": "bhairav",
-     "image_prompt_first": "Baba Bhairavnath pointing at Kabir, who stands smiling at the edge of the firelight, Aarav and Riya between them, dark desert night"
+     "image_prompt_first": "Baba Bhairavnath pointing at Kabir, who stands smiling at the edge of the firelight, Aarav and Riya between them, dark desert night",
+     "qc_ok": true
     }
    ]
   },
@@ -2070,7 +2113,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दीवार पर वही टूटी पायल टँगी थी। रिया ने उसे उतारा। उस पर बारीक अक्षरों में खुदा था — 'रुक्मणी, मोहन की'।",
@@ -2116,7 +2160,8 @@
      "fx": [
       "dust"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "qc_ok": true
     },
     {
      "narration": "'मोहन की लाश कभी नहीं मिली। ठाकुर ने उसे पत्थर के नीचे दबवा दिया था। वो आज भी उसी पानी में है।'",
@@ -2128,7 +2173,8 @@
      "motion": "Silt drifts slowly around the stone",
      "who": "kesar",
      "image_prompt_first": "Underwater darkness, a large stone slab lying on the stepwell floor, a faint skeletal hand visible under it with a red thread bracelet, murky green",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "रिया का दिल ज़ोर से धड़का। 'तो अगर मोहन मिल जाए... तो फेरे पूरे हो सकते हैं? आरव के बिना?'",
@@ -2141,7 +2187,8 @@
      "fx": [
       "glow"
      ],
-     "who": "riya"
+     "who": "riya",
+     "qc_ok": true
     },
     {
      "narration": "दादी ने आँखें बंद कर लीं। 'पता नहीं, बिटिया। पर जब तक मोहन नहीं मिलेगा, उसके फेरे कभी पूरे नहीं होंगे।'",
@@ -2153,7 +2200,8 @@
      "fx": [
       "flicker"
      ],
-     "who": "kesar"
+     "who": "kesar",
+     "qc_ok": true
     }
    ]
   },
@@ -2172,7 +2220,8 @@
      "fx": [
       "dust"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "जैसलमेर से गोताख़ोरी का सामान आया। ऑक्सीजन सिलेंडर, मास्क, और लंबी रस्सी। गाँव वाले दूर से तमाशा देख रहे थे।",
@@ -2180,7 +2229,8 @@
      "camera": "pan-right",
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "दोपहर बारह बजे, जब सूरज सबसे ऊपर था, आरव ने पानी में छलाँग लगाई। रिया ने रस्सी थामी।",
@@ -2204,7 +2254,8 @@
       "dust"
      ],
      "motion": "Aarav swims slowly forward, bubbles rising from his regulator",
-     "image_prompt_first": "Underwater, Aarav in a diving mask with a torch in murky green water, particles floating, carved stone walls barely visible"
+     "image_prompt_first": "Underwater, Aarav in a diving mask with a torch in murky green water, particles floating, carved stone walls barely visible",
+     "qc_ok": true
     },
     {
      "narration": "सीढ़ियाँ नीचे जाती रहीं। दीवारों पर कमल और मोर उकेरे थे। मोहन के हाथों का काम, सवा सौ साल बाद भी ज़िंदा।",
@@ -2214,7 +2265,8 @@
       "dust"
      ],
      "image_prompt_first": "Underwater carved stone walls with lotus and peacock reliefs covered in algae, a diver's torch beam revealing them",
-     "refs": []
+     "refs": [],
+     "qc_ok": true
     },
     {
      "narration": "एक बड़े पत्थर के नीचे कुछ चमका। आरव ने काई हटाई। हड्डियों का एक हाथ। और उसकी कलाई पर, लाल धागे का कंगन।",
@@ -2223,7 +2275,8 @@
      "fx": [
       "dust"
      ],
-     "motion": "Silt swirls as the glove brushes it away"
+     "motion": "Silt swirls as the glove brushes it away",
+     "qc_ok": true
     },
     {
      "narration": "आरव ने पत्थर को धकेलना चाहा। तभी पानी में हलचल हुई, जैसे कोई बहुत बड़ी चीज़ पास से गुज़री हो।",
@@ -2596,7 +2649,8 @@
      "camera": "zoom-out",
      "fx": [
       "embers"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव ने देखा, जलते गलियारे में ठाकुर की वो बड़ी तस्वीर अब भी टँगी थी। आग उसका चेहरा पिघला रही थी।",
@@ -2621,7 +2675,8 @@
       "embers",
       "flicker"
      ],
-     "image_prompt_first": "A burning portrait with melted paint revealing a different face underneath, the face of Aarav, staring out, flames"
+     "image_prompt_first": "A burning portrait with melted paint revealing a different face underneath, the face of Aarav, staring out, flames",
+     "qc_ok": true
     },
     {
      "narration": "सुबह सरपंच ग़ुस्से में आया। 'तुम लोगों ने सवा सौ साल की चुप्पी तोड़ दी। अब पूरा गाँव भुगतेगा।'",
@@ -2633,7 +2688,8 @@
      "fx": [
       "dust"
      ],
-     "who": "sarpanch"
+     "who": "sarpanch",
+     "qc_ok": true
     },
     {
      "narration": "बाबा भैरवनाथ ने आसमान की ओर देखा। 'कल अमावस है। कल रात या तो ये श्राप ख़त्म होगा... या ये लड़का।'",
@@ -2646,7 +2702,8 @@
       "dust",
       "fog"
      ],
-     "who": "bhairav"
+     "who": "bhairav",
+     "qc_ok": true
     },
     {
      "narration": "उस शाम रिया आरव के पास बैठी। 'तुम्हें कुछ नहीं होगा। मैं होने नहीं दूँगी।' आरव ने उसका हाथ थाम लिया।",
@@ -2659,7 +2716,8 @@
      "fx": [
       "glow"
      ],
-     "who": "riya"
+     "who": "riya",
+     "qc_ok": true
     },
     {
      "narration": "रात को बावड़ी से एक आवाज़ आई, जैसे पानी उबल रहा हो। पूरा गाँव छतों पर चढ़ गया।",
@@ -2677,7 +2735,8 @@
      "fx": [
       "fog"
      ],
-     "motion": "The red water ripples and the moon's reflection trembles"
+     "motion": "The red water ripples and the moon's reflection trembles",
+     "qc_ok": true
     }
    ]
   },
@@ -2706,7 +2765,8 @@
       "glow"
      ],
      "who": "kesar",
-     "image_prompt_first": "Dadi Kesar opening an old wooden box revealing a folded red bridal lehenga with old gold embroidery, Aarav and Riya watching"
+     "image_prompt_first": "Dadi Kesar opening an old wooden box revealing a folded red bridal lehenga with old gold embroidery, Aarav and Riya watching",
+     "qc_ok": true
     },
     {
      "narration": "बाबा भैरवनाथ ने बावड़ी के मुहाने पर एक बड़ा मंडल बनाया। हल्दी, सिंदूर और राख से। बीच में हवन-कुंड।",
@@ -2717,7 +2777,8 @@
      ],
      "fx": [
       "dust"
-     ]
+     ],
+     "qc_ok": true
     },
     {
      "narration": "आरव ने अपना फ़ैसला सुनाया। 'मैं नीचे जाऊँगा। मोहन को ऊपर लाऊँगा। और अगर उसे मेरी ज़रूरत हुई... तो मैं वहीं रुक जाऊँगा।'",
@@ -2729,7 +2790,8 @@
      "fx": [
       "dust"
      ],
-     "who": "aarav"
+     "who": "aarav",
+     "qc_ok": true
     },
     {
      "narration": "रिया ने उसका कॉलर पकड़ा। 'तुम्हें लौटना होगा, आरव। तुम्हारे बिना ये कहानी कभी पूरी नहीं होगी।'",
@@ -2743,7 +2805,8 @@
       "glow"
      ],
      "who": "riya",
-     "image_prompt_first": "Riya gripping Aarav's collar, tears in her eyes, both close, the last light of dusk behind them"
+     "image_prompt_first": "Riya gripping Aarav's collar, tears in her eyes, both close, the last light of dusk behind them",
+     "qc_ok": true
     },
     {
      "narration": "कबीर कमज़ोर था, पर साथ खड़ा था। उसकी आँखें अब भूरी थीं। 'इस बार रस्सी मैं पकड़ूँगा, भाई। अपने होश में।'",
