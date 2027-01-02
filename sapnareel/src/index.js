@@ -467,6 +467,10 @@ async function storySoFar(env, eps) {
   };
 }
 
+// Workers AI answers with error 4006 once the day's free allowance (shared by the whole account) is spent.
+const aiUsedUp = (err) => /\b4006\b|free allocation/i.test(String(err?.message));
+const AI_USED_UP = "Today's free AI limit is finished, so new stories can't be made right now. Please try again in a few hours. All episodes keep playing as usual.";
+
 async function writeScript(env, { idea, style, count, lang, continuation = null, cliffhanger = false }) {
   const langRule =
     lang === "hi"
@@ -515,6 +519,7 @@ async function writeScript(env, { idea, style, count, lang, continuation = null,
       data = null;
     } catch (err) {
       console.error(`Script model ${model} failed:`, err.message);
+      if (aiUsedUp(err)) throw httpError(503, AI_USED_UP); // every model shares the same daily allowance
     }
   }
   if (!data) throw httpError(502, "The script model returned an unexpected answer. Please try again.");
@@ -583,7 +588,10 @@ async function renderScene(env, id, idx) {
       await putMedia(env, imageKey, gem.bytes, gem.type);
     } else {
       // Flux paints a square; vertical stories show its middle on a phone screen, so keep the subject centred.
-      const img = await env.AI.run(IMAGE_MODEL, { prompt, steps: 4 });
+      const img = await env.AI.run(IMAGE_MODEL, { prompt, steps: 4 }).catch((err) => {
+        console.error("Image model failed:", err.message);
+        throw aiUsedUp(err) ? httpError(503, AI_USED_UP) : httpError(502, "The picture could not be painted. Please try again.");
+      });
       if (!img?.image) throw httpError(502, "Image model returned no image");
       imageKey = `${id}/${idx}.jpg`;
       await putMedia(env, imageKey, base64ToBytes(img.image), "image/jpeg");
