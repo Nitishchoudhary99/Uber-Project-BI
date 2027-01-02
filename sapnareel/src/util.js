@@ -82,3 +82,9 @@ export async function readJson(request) {
     throw httpError(400, "Bad JSON");
   });
 }
+
+/** The first and last key that can start with `prefix`, for "key >= ? AND key < ?". The database finds those rows by the key's
+ *  index; substr(key, ...) or LIKE reads the whole table each time, and D1 counts every row read. */
+export function keyRange(prefix) {
+  return [prefix, `${prefix}\u{10ffff}`];
+}

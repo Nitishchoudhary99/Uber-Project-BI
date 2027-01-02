@@ -6,7 +6,7 @@
 //   POST /api/stories/:id/video/start          { type, size } -> { chunk_size }
 //   PUT  /api/stories/:id/video/chunk?start=N  raw bytes      -> { done, next } or { done, video_key }
 
-import { json, httpError, readJson } from "./util.js";
+import { json, httpError, readJson, keyRange } from "./util.js";
 import { driveReady, driveStartUpload, driveUploadChunk, driveRemember, driveDeletePrefix, driveCheckUpload, driveRoom, VIDEO_MAX_BYTES } from "./drive.js";
 import { levelKey } from "./hls.js";
 
@@ -160,7 +160,7 @@ function uploadKey(id, light) {
 
 /** Lighter copies of a film that was made again are of no use. */
 async function dropOldCopies(env, id, size) {
-  const { results } = await env.DB.prepare("SELECT key FROM drive_files WHERE key LIKE ?").bind(`${id}/v%-%.mp4`).all();
+  const { results } = await env.DB.prepare("SELECT key FROM drive_files WHERE key >= ? AND key < ? AND key LIKE ?").bind(...keyRange(`${id}/v`), `${id}/v%-%.mp4`).all();
   for (const { key } of results) if (!key.endsWith(`-${size}.mp4`)) await driveDeletePrefix(env, key);
 }
 

@@ -7,7 +7,7 @@
 // Files from Drive and D1 are kept in Cloudflare's edge cache (on a custom domain), so each is
 // read from storage about once per region.
 
-import { httpError } from "./util.js";
+import { httpError, keyRange } from "./util.js";
 import { driveReady, drivePut, driveGet, driveDeletePrefix, driveStream } from "./drive.js";
 
 const encoder = new TextEncoder();
@@ -45,7 +45,7 @@ export async function deleteMediaPrefix(env, prefix) {
   }
   // Also clear Drive and D1, wherever the story's files were saved.
   await driveDeletePrefix(env, prefix);
-  await env.DB.prepare("DELETE FROM media WHERE substr(key, 1, ?) = ?").bind(prefix.length, prefix).run();
+  await env.DB.prepare("DELETE FROM media WHERE key >= ? AND key < ?").bind(...keyRange(prefix)).run();
 }
 
 /** GET /media/<key>, with byte ranges (audio seeking). */
