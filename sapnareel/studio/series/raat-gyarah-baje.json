@@ -1169,12 +1169,9 @@
     },
     {
      "narration": "राय टावर। राय ने कागज़ खोले, दस्तख़त देखा, और व्हिस्की का गिलास दीवार पर दे मारा। काँच के टुकड़े मीरा के पैरों के पास आकर गिरे।",
-     "image_prompt": "Night in a dark elegant office high above the city, city lights behind the glass front. Exactly two people. On the left behind a heavy desk with papers stands Rajeev Rai in his black bandhgala, shouting with rage, brows drawn together, mouth open, his fist on the desk. On the right Meera in her black leather jacket flinches back, frightened, both hands raised in front of her. Ensure Meera does not wear a bindi. On the floor at her feet lie the shards of a broken whisky glass in a small wet puddle.",
+     "image_prompt": "Night in a dark elegant office high above the city. Close to the dark wooden floor: the sharp shards of exactly one broken whisky glass in a small golden puddle, they glitter in the light. Behind, soft, a glass wall and the lights of the city. No people, no shoes. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "rai",
-      "meera"
-     ],
+     "refs": [],
      "mood": "gussa",
      "image_prompt_first": "a powerful man hurling a glass at a wall in a penthouse office, a frightened woman nearby"
     },
@@ -1493,11 +1490,9 @@
     },
     {
      "narration": "ऊपर किनारे पर लोग तालियाँ बजा रहे थे, गले मिल रहे थे। किसी को नहीं पता था कि पुल के नीचे, कीचड़ में बैठी एक औरत, बच्चों की तरह रो रही थी।",
-     "image_prompt": "Night under an old stone river bridge. In front Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta, stained with mud, sits alone in the mud against the huge pillar, knees drawn up, both hands in her lap, and cries like a child with relief, face lifted. Far above her on the bridge small figures of people wave and embrace under strings of golden lights and the full moon. No rain",
+     "image_prompt": "Night under an old stone bridge, dark water. Exactly one woman with long wavy black hair in a mustard yellow kurta sits alone on the muddy bank, seen from behind, her knees drawn up. High above her strings of golden lights and a full moon. No sign and no letters anywhere",
      "camera": "zoom-out",
-     "refs": [
-      "naina"
-     ],
+     "refs": [],
      "mood": "pyaar",
      "image_prompt_first": "a cheering crowd on the riverbank and a woman crying alone under the bridge"
     },
@@ -1515,7 +1510,7 @@
     },
     {
      "narration": "एम्बुलेंस आई, पुलिस आई। पर राय की कुर्सी ख़ाली थी। और बगल की कुर्सी पर, कटी हुई टेप पड़ी थी।",
-     "image_prompt": "A dark radio studio after the shooting, blue and red ambulance light flashing through a broken window. In the middle stand two empty chairs; torn grey tape hangs from the armrests of one of them. No people, no letters",
+     "image_prompt": "Night in a dark radio studio without windows. Blue light from the left and red light from the right fall on the bare wall. In the middle stands exactly one empty wooden chair, a torn strip of grey tape lies on its seat. No people. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [],
      "mood": "dar",
@@ -1550,21 +1545,17 @@
    "scenes": [
     {
      "narration": "रेडियो टावर। ज़मीन से दो सौ फ़ुट ऊपर। बारिश, और ऐसी हवा जो इंसान को उड़ा ले जाए। राय सबसे ऊपर, किनारे पर खड़ा था, माँ की कलाई पकड़े।",
-     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain and storm, a steel railing, the lights of the city tiny far below, a red warning lamp above. Exactly two people, one arm's length between them. On the right Rajeev Rai, 58, silver hair stuck to his forehead by the rain, trimmed grey beard, gold-rimmed glasses, short black jacket and black trousers, stands with his back against the railing, desperate, crying, mouth open in a scream; his stretched arm holds the left wrist of Sudha. On the left Sudha, 58, grey hair in a bun, glasses, plain cream cotton saree, leans away from him with all her strength and is afraid",
+     "image_prompt": "Night, pouring rain and black storm clouds. Seen from far below: exactly one very tall thin steel radio tower rises into the sky, one red lamp glows at its top, a flash of lightning behind it. No people. No sign and no letters anywhere",
      "camera": "tilt-up",
-     "refs": [
-      "maa",
-      "rai"
-     ],
+     "refs": [],
      "mood": "dar",
      "image_prompt_first": "the top of a tall radio tower in rain at night, a silver-haired man holding an old woman near the edge"
     },
     {
      "narration": "ईशान भीगी सीढ़ियाँ चढ़कर ऊपर पहुँचा। राय चिल्लाया, 'मैंने सब तेरे लिए किया! ये शहर, ये ताक़त, सब तेरा होता!'",
-     "image_prompt": "High up on the open steel platform of a tall radio tower at night in pouring rain, a steel railing, the lights of the city tiny far below, a red warning lamp above. In front, seen from behind, Ishaan, 31, wavy black hair, light beard, dark blue kurta with a denim jacket, soaked, has just come up the steel stairs, one hand on the railing. Opposite him Rajeev Rai, 58, silver swept-back hair, trimmed grey beard, gold-rimmed glasses, black bandhgala, soaked, shouts at him in despair with wide open mouth and both arms spread. Exactly two people",
+     "image_prompt": "Night, pouring rain, high above tiny city lights. Exactly one man, Rajeev Rai, with wet silver hair, gold-rimmed glasses and a black bandhgala, stands at a steel railing, both arms spread wide, and shouts at us in despair. No sign and no letters anywhere",
      "camera": "push-in",
      "refs": [
-      "ishaan",
       "rai"
      ],
      "mood": "gussa",
@@ -1595,12 +1586,9 @@
     },
     {
      "narration": "कुछ हफ़्ते बाद मीरा अस्पताल से घर आई। दरवाज़े पर नैना खड़ी थी। दोनों बहनें कुछ नहीं बोलीं। बस लिपट गईं। बरसों बाद, एक साथ रोईं, और फिर एक साथ हँसीं।",
-     "image_prompt": "Bright sunny morning at the open front door of an old Indian house with flower pots. Exactly two twin sisters embrace tightly on the doorstep, cheek to cheek, tears on their faces, both begin to laugh. On the left Naina, 29, long wavy black hair, small black bindi, mustard yellow embroidered kurta. On the right Meera, 29, long completely straight black hair, no bindi, red lipstick, plain maroon kurta and a light grey shawl, a small bag at her feet",
+     "image_prompt": "Bright sunny morning at the open front door of an old Indian house with flower pots. Exactly two women embrace tightly. One with long wavy black hair in a mustard yellow kurta is seen from behind; the maroon sleeves and hands of the other lie on her back, her face is hidden. No sign and no letters anywhere",
      "camera": "push-in",
-     "refs": [
-      "naina",
-      "meera"
-     ],
+     "refs": [],
      "mood": "pyaar",
      "image_prompt_first": "two identical twin sisters hugging and crying in a sunlit hospital room"
     },
